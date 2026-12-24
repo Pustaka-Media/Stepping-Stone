@@ -617,7 +617,7 @@
   <h4>Definisi &amp; notasi</h4><p>Tekanan simpan maksimum ($p_{\max}$, bar); volume gua ($V_c$, $\text{m}^3$); rasio tekanan ($r_p = p_{\max}/p_{\min}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan aliran massa udara dan kalor pada mode pengisian (kompresi) dan pengosongan (ekspansi) untuk menentukan apakah kalor kompresi dibuang atau disimpan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pembangkit CAES Huntorf di Jerman (beroperasi sejak 1978, $321\,\text{MW}$) menggunakan gua garam bawah tanah sedalam $\sim 650\,\text{m}$ untuk menyimpan udara bertekanan dan melepaskannya saat beban puncak. Latihan: sebutkan mengapa gua garam bawah tanah lebih ekonomis dibanding tangki baja permukaan untuk kapasitas ratusan MWh.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas mekanika batuan geologi atau proses pelarutan gua garam (<em>solution mining</em>). Sumber: Cleary et al. (2015) / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanika batuan geologi atau proses pelarutan gua garam (<em>solution mining</em>). Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan keluarga penyimpanan mekanik setelah PHS (Bab 4–5).</p>
   <h4>Kesalahan umum</h4><p>Menganggap CAES komersial konvensional (diabatik) tidak menggunakan bahan bakar sama sekali.</p>
   </details>
@@ -630,7 +630,7 @@
   <h4>Definisi &amp; notasi</h4><p>$\eta_{\text{RT,CAES}} = \frac{E_{\text{out}}}{E_M + \eta_T E_T}$, di mana $\eta_T$ adalah efisiensi pembangkit termal pembanding (mis. $0{,}45$–$0{,}55$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan input listrik kompresor dengan energi listrik ekuivalen dari gas alam yang dibakar, lalu bagi energi listrik keluar dengan total tersebut. Gunakan <em>recuperator</em> untuk menurunkan konsumsi gas.</p>
   <h4>Contoh &amp; latihan</h4><p>Sistem diabatik konvensional seperti Huntorf (tanpa <em>recuperator</em>) mencapai RTE sekitar $42\%$, sementara McIntosh di Alabama ($110\,\text{MW}$, beroperasi sejak 1991 dengan <em>recuperator</em> panas gas buang) mencapai sekitar $54\%$. Latihan: hitung energi listrik keluar bila input kompresi $100\,\text{MWh}$ pada efisiensi konversi setara $54\%$ (ilustrasi neraca sederhana).</p>
-  <h4>Batas Cakupan</h4><p>Model energi tidak membahas stoikiometri ruang bakar turbin gas secara rinci (lihat Buku 16/27). Sumber: Cleary et al. (2015) / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
+  <h4>Batas Cakupan</h4><p>Model energi tidak membahas stoikiometri ruang bakar turbin gas secara rinci (lihat Buku 16/27). Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
   <h4>Keterkaitan</h4><p>Meneruskan Bab 9A menuju alternatif bebas gas alam pada Bab 9C.</p>
   <h4>Kesalahan umum</h4><p>Menghitung efisiensi CAES diabatik hanya sebagai $E_{\text{out}}/E_M$ tanpa memasukkan energi gas alam yang dibakar.</p>
   </details>
@@ -643,7 +643,7 @@
   <h4>Definisi &amp; notasi</h4><p>Efisiensi penangkapan termal ($\eta_{\text{TES}}$); suhu panas kompresi ($T_c$, $200\text{–}600^\circ\text{C}$ tergantung tahap kompresi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lacak neraca energi panas: kalor yang dibangkitkan saat kompresi harus cukup untuk memanaskan ulang laju massa udara yang sama saat ekspansi dikurangi rugi termal dinding TES.</p>
   <h4>Contoh &amp; latihan</h4><p>Proyek AA-CAES skala jaringan modern menargetkan RTE $70\text{–}75\%$, sehingga menghilangkan ketergantungan pada gas alam seperti yang dialami Huntorf dan McIntosh. Latihan: sebutkan satu tantangan desain utama kompresor pada suhu keluar $>500^\circ\text{C}$.</p>
-  <h4>Batas Cakupan</h4><p>Masih banyak dalam tahap demonstrasi dan komersialisasi awal dibanding PHS atau LFP. Sumber: Cleary et al. (2015) / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
+  <h4>Batas Cakupan</h4><p>Masih banyak dalam tahap demonstrasi dan komersialisasi awal dibanding PHS atau LFP. Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Bab 9B dan membuka bahasan varian isotermal di Bab 9D.</p>
   <h4>Kesalahan umum</h4><p>Menganggap AA-CAES sudah tersedia luas di semua wilayah tanpa kendala geologi gua penyimpanan.</p>
   </details>
@@ -656,7 +656,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kerja spesifik isotermal ideal: $w_{\text{iso}} = R_{\text{udara}} T_0 \ln\left(\frac{p_2}{p_1}\right)$ (kJ/kg), dengan $R_{\text{udara}} = 0{,}287\,\text{kJ/(kg}\cdot\text{K)}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kerja spesifik kompresi isotermal terhadap adiabatik untuk rasio tekanan yang sama guna melihat potensi penghematan energi teoritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengompresi udara dari $p_1 = 1\,\text{bar}$ ke $p_2 = 50\,\text{bar}$ secara isotermal pada $T_0 = 300\,\text{K}$ membutuhkan kerja ideal $w_{\text{iso}} = 0{,}287 \times 300 \times \ln(50) = 336{,}8\,\text{kJ/kg}$ ($93{,}6\,\text{Wh/kg}$). Secara teoritis RTE isotermal dapat mendekati $70\text{–}80\%$, namun tantangan laju perpindahan panas membuatnya umumnya diarahkan ke skala kecil-menengah. Latihan: hitung $w_{\text{iso}}$ bila tekanan target $p_2 = 20\,\text{bar}$.</p>
-  <h4>Batas Cakupan</h4><p>Analisis bersifat ideal untuk gas sempurna; mengabaikan rugi pompa air dan gesekan katup. Sumber: Cleary et al. (2015) / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
+  <h4>Batas Cakupan</h4><p>Analisis bersifat ideal untuk gas sempurna; mengabaikan rugi pompa air dan gesekan katup. Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 9C sebelum evaluasi kelayakan ruang bawah tanah di Bab 9E.</p>
   <h4>Kesalahan umum</h4><p>Mengira kompresi isotermal dapat tercapai pada kompresor sentrifugal kecepatan tinggi konvensional tanpa mekanisme pendingin langsung.</p>
   </details>
@@ -669,7 +669,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kepadatan energi volumetrik efektif ($\sim 2\text{–}6\,\text{kWh/m}^3$ tergantung tekanan dan siklus).</p>
   <h4>Rumus &amp; prosedur</h4><p>Perkirakan volume gua minimum dari kapasitas energi target dibagi kepadatan energi volumetrik efektif, lalu periksa apakah formasi geologi lokal mendukung.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah instalasi CAES berkapasitas $200\,\text{MWh}$ dengan kepadatan energi efektif $4\,\text{kWh/m}^3$ memerlukan volume rongga bawah tanah sekitar $50.000\,\text{m}^3$ (setara balok $50\,\text{m} \times 50\,\text{m} \times 20\,\text{m}$). Latihan: sebutkan satu keunggulan waktu konstruksi/lingkungan CAES bawah tanah dibanding pembangunan bendungan besar di lembah sungai.</p>
-  <h4>Batas Cakupan</h4><p>Penilaian geologi rinci Indonesia berada di luar cakupan buku ini. Sumber: Cleary et al. (2015) / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
+  <h4>Batas Cakupan</h4><p>Penilaian geologi rinci Indonesia berada di luar cakupan buku ini. Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage; U.S. DOE (2020).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 9 dan mengantar pembaca ke penyimpanan energi mekanik cepat (<em>flywheel</em>) di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Merencanakan pembangunan CAES skala utilitas hanya di atas tanah dengan tangki baja bertekanan tinggi tanpa menghitung lonjakan biaya modal.</p>
   </details>
@@ -1214,7 +1214,7 @@
   <h4>Definisi &amp; notasi</h4><p>Estimasi biaya historis $\sim \text{USD }800\,\text{juta}$; riwayat studi sejak 1990-an, pembatalan pinjaman sementara pada 2017 akibat risiko longsor jalan akses, dan pembaruan pembiayaan Bank Dunia (proyek P172256).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uraikan parameter teknis utama proyek lalu hubungkan dengan tantangan waktu pengembangan infrastruktur penyimpanan skala gigawatt.</p>
   <h4>Contoh &amp; latihan</h4><p>Upper Cisokan ($1.040\,\text{MW}$) dirancang untuk menggeser energi berbiaya rendah saat beban rendah ke waktu beban puncak malam di sistem Jawa-Bali. Proyek ini membuktikan dua pelajaran penting: (1) umur layanan dan skala daya PHS tak tertandingi, namun (2) risiko geoteknik akses jalan dan pembebasan lahan dapat menunda jadwal hingga bertahun-tahun. Latihan: hitung total daya serapan mode pompa bila keempat unit beroperasi penuh serentak ($4 \times 275 = 1.100\,\text{MW}$).</p>
-  <h4>Batas Cakupan</h4><p>Status jadwal penyelesaian aktual mengikuti laporan resmi PLN terbaru dan tidak diasumsikan di luar dokumen terverifikasi. Sumber: World Bank (2019), P172256 Java-Bali PSH; Geological Society (2023), CAES; PLN (2019).</p>
+  <h4>Batas Cakupan</h4><p>Status jadwal penyelesaian aktual mengikuti laporan resmi PLN terbaru dan tidak diasumsikan di luar dokumen terverifikasi. Sumber: World Bank (2019), P172256 Java-Bali PSH; PT PLN (Persero) (2019), Upper Cisokan PSH Documentation.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4–5 pada konteks nyata ketenagalistrikan Indonesia.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tantangan jadwal konstruksi geoteknik ketika membandingkan rencana PLTA pompa dengan BESS modular.</p>
   </details>
@@ -1227,7 +1227,7 @@
   <h4>Definisi &amp; notasi</h4><p>Perbandingan kapasitas daya (MW), keberadaan <em>recuperator</em>, tahun mulai operasi, dan efisiensi siklus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis bagaimana penambahan <em>recuperator</em> pada McIntosh memangkas konsumsi bahan bakar gas alam dan menaikkan efisiensi siklus sebesar $\sim 12$ poin persentase dibanding Huntorf.</p>
   <h4>Contoh &amp; latihan</h4><p>Meski hanya berkapasitas $110\,\text{MW}$ dibanding Huntorf ($321\,\text{MW}$), pembangkit McIntosh mencatat lompatan efisiensi dari $\sim 42\%$ ke $\sim 54\%$ berkat pemulihan panas gas buang ekspander sebelum udara memasuki ruang bakar ulang. Latihan: sebutkan mengapa proyek CAES baru modern beralih ke rancangan adiabatik (AA-CAES) dibanding meniru desain diabatik Huntorf.</p>
-  <h4>Batas Cakupan</h4><p>Rujukan spesifikasi historis mengacu pada literatur kajian CAES (2023). Sumber: World Bank (2019), P172256 Java-Bali PSH; Geological Society (2023), CAES; PLN (2019).</p>
+  <h4>Batas Cakupan</h4><p>Rujukan spesifikasi historis mengacu pada literatur kajian CAES (2023). Sumber: Cleary et al. / Geological Society (2023), Compressed Air Energy Storage (CAES): Current Status; U.S. DOE (2020), Electricity Storage Technologies Report.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan langsung konsep termodinamika Bab 9 pada fasilitas komersial nyata.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan CAES gagal secara teknis hanya karena jumlah proyek lamanya sedikit; keterbatasan utamanya terletak pada ketersediaan geologi gua garam dan efisiensi diabatik.</p>
   </details>
@@ -1240,7 +1240,7 @@
   <h4>Definisi &amp; notasi</h4><p>Throughput seumur hidup per modul $>4.375\,\text{MWh}$; efisiensi satu arah $>93\%$; RTE sesaat $>85\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi mengapa pasar layanan bantu berbasis kinerja (seperti FERC Order 755 <em>pay-for-performance</em>) sangat menguntungkan teknologi berkecepatan respon tinggi seperti <em>flywheel</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Modul <em>flywheel</em> tunggal berdimensi tinggi $\sim 208\,\text{cm}$ dan diameter $\sim 120\,\text{cm}$ dapat menghasilkan hingga $195\,\text{kW}$ terus-menerus selama menit-menit puncak koreksi frekuensi dengan $1.700\text{–}4.000$ siklus penuh per tahun tanpa mengalami degradasi kapasitas elektrokimia. Latihan: hitung jumlah modul $160\,\text{kW}$ yang dibutuhkan untuk menyusun fasilitas $20\,\text{MW}$ ($125$ modul).</p>
-  <h4>Batas Cakupan</h4><p>Detail skema pembayaran pasar regulasi luar negeri hanya digunakan sebagai konteks teknis. Sumber: World Bank (2019), P172256 Java-Bali PSH; Geological Society (2023), CAES; PLN (2019).</p>
+  <h4>Batas Cakupan</h4><p>Detail skema pembayaran pasar regulasi luar negeri hanya digunakan sebagai konteks teknis. Sumber: Beacon Power (2014), Flywheel Energy Storage Systems Technical Overview; U.S. DOE (2020), Electricity Storage Technologies Report.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan fisika rotasi Bab 10 dan layanan frekuensi Bab 14A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap fasilitas <em>flywheel</em> $20\,\text{MW}$ dapat digunakan sebagai cadangan listrik malam berdurasi $4\,\text{jam}$.</p>
   </details>
@@ -1253,7 +1253,7 @@
   <h4>Definisi &amp; notasi</h4><p>Skala proyek modern ($100\text{–}400+\,\text{MW}$ dengan durasi $2\text{–}4\,\text{jam}$); dominasi kimia LFP berpendingin cair.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kecepatan pembangunan BESS modular ($1\text{–}2\,\text{tahun}$) terhadap PLTA pompa ($7\text{–}12\,\text{tahun}$) untuk menjawab pertumbuhan cepat penetrasi surya.</p>
   <h4>Contoh &amp; latihan</h4><p>Penambahan $11\,\text{GWh}$ BESS skala utilitas dalam satu bulan (Mei 2025 di Tiongkok) setara dengan lebih dari $27$ fasilitas raksasa berkapasitas $100\,\text{MW}/400\,\text{MWh}$, menunjukkan kematangan rantai pasok kontainer LFP saat ini. Latihan: sebutkan dua keuntungan teknis memasang BESS bersebelahan dengan PLTS (<em>co-located</em>) dibanding terpisah.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas kebijakan subsidi pajak negara tertentu secara rinci. Sumber: World Bank (2019), P172256 Java-Bali PSH; Geological Society (2023), CAES; PLN (2019).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas kebijakan subsidi pajak negara tertentu secara rinci. Sumber: NREL (2025), Cost Projections for Utility-Scale Battery Storage; IEA (2024), Renewables 2024; Lazard (2025), LCOE+ & LCOS.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 1D, Bab 6, dan Bab 15 dalam satu gambaran adopsi dunia nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengira BESS skala utilitas hanya cocok untuk jaringan mikro pulau terpencil dan belum matang di sistem interkoneksi besar.</p>
   </details>
@@ -1266,7 +1266,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kesesuaian teknologi berdasarkan ukuran sistem (MW), durasi, dan kesiapan infrastruktur pelabuhan/akses logistik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan kebutuhan tiap pulau: pulau kecil berbeban $<50\,\text{MW}$ lebih cocok dengan kontainer LFP modular, sedangkan sistem gigawatt dengan topografi lembah curam dapat mengevaluasi PLTA pompa.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah pulau terpencil dengan beban puncak malam $10\,\text{MW}$ yang saat ini bergantung pada PLTD diesel (biaya bahan bakar tinggi) akan memperoleh penurunan jam operasi diesel signifikan dengan memasang PLTS + BESS $10\,\text{MW}/40\,\text{MWh}$ ($4\,\text{jam}$) berfitur inverter <em>grid-forming</em>. Latihan: tentukan teknologi penyimpanan yang kurang cocok untuk pulau kecil berdataran rendah dan jelaskan alasannya.</p>
-  <h4>Batas Cakupan</h4><p>Rekomendasi kebijakan dan peta jalan RUPTL nasional dibahas terpadu di Buku 35. Sumber: World Bank (2019), P172256 Java-Bali PSH; Geological Society (2023), CAES; PLN (2019).</p>
+  <h4>Batas Cakupan</h4><p>Rekomendasi kebijakan dan peta jalan RUPTL nasional dibahas terpadu di Buku 35. Sumber: World Bank (2019), P172256 Java-Bali PSH; IEA (2024), Renewables 2024; NREL (2025), Cost Projections for Utility-Scale Battery Storage.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 17 dan mengantar sintesis akhir di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyalin mentah solusi penyimpanan benua Eropa (mis. CAES gua garam besar) untuk diterapkan seragam di seluruh pulau kecil Indonesia.</p>
   </details>
