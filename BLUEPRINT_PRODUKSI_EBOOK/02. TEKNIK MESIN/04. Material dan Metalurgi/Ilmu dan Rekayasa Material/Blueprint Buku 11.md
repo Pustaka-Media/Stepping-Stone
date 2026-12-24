@@ -29,7 +29,7 @@
   <p>Menyusun matriks kepatuhan: setiap syarat kode harus memiliki klausa padanan pada PO dan kolom verifikasi pada MTC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bejana tekan bertekanan $2{,}0\ \mathrm{MPa}$ mensyaratkan pelat SA-516 Gr 70 ($R_e \ge 260\ \mathrm{MPa}$) dan sertifikat EN 10204 3.1; tanpa klausa 3.1 di PO, pemasok dapat mengirim 2.2 yang tidak sah untuk komponen tekan.</p>
+  <p>Contoh: bejana tekan bertekanan $2{,}0\ \mathrm{MPa}$ mensyaratkan pelat SA-516 Gr 70 ($R_e \ge 260\ \mathrm{MPa}$) dan sertifikat EN 10204 3.1; tanpa klausa 3.1 di PO, pemasok dapat mengirim 2.2 yang tidak sah untuk komponen tekan. Latihan: Terapkan aturan pada subbab <em>Hierarki spesifikasi desain, standar produk, dan kode konstruksi</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus desain bejana tekan tebal atau metode pengujian tarik laboratorium (Buku 05).</p>
@@ -60,7 +60,7 @@
   <p>Verifikasi satu-ke-satu: setiap potongan fisik harus mengarah ke tepat satu heat number dan satu baris MTC asli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1 pelat baja karbon $12\ \mathrm{mm} \times 1.500\ \mathrm{mm} \times 6.000\ \mathrm{mm}$ ($ho=7.850\ \mathrm{kg/m^3}$) bermassa $847{,}80\ \mathrm{kg}$; jika dipotong menjadi 6 bagian, total massa + skrap harus mendekati $847{,}80\ \mathrm{kg}$ dengan heat number sama.</p>
+  <p>Contoh: 1 pelat baja karbon $12\ \mathrm{mm} \times 1.500\ \mathrm{mm} \times 6.000\ \mathrm{mm}$ ($\rho=7.850\ \mathrm{kg/m^3}$) bermassa $847{,}80\ \mathrm{kg}$; jika dipotong menjadi 6 bagian, total massa + skrap harus mendekati $847{,}80\ \mathrm{kg}$ dengan heat number sama. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Rantai kepercayaan dari tungku peleburan hingga komponen jadi</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metalurgi proses peleburan BOF/EAF secara detail.</p>
@@ -91,7 +91,7 @@
   <p>Klasifikasi risiko: gunakan 3 tingkat (Kritis/Tinggi/Rendah) untuk menentukan ketatnya dokumen (3.2, 3.1, atau 2.1/2.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: substitusi pelat S275JR ($R_e=275\ \mathrm{MPa}$) menjadi SS400 ($t=20\ \mathrm{mm}$, $R_e=235\ \mathrm{MPa}$) pada luas penampang $2.000\ \mathrm{mm^2}$ menurunkan gaya luluh dari $550{,}0\ \mathrm{kN}$ ke $470{,}0\ \mathrm{kN}$ (turun $14{,}55\%$).</p>
+  <p>Contoh: kesalahan penerimaan baut M20 Grade 4.6 ($R_e=240\ \mathrm{MPa}$) sebagai pengganti Grade 8.8 ($R_e=640\ \mathrm{MPa}$) pada luas tegangan tarik $A_s=245\ \mathrm{mm^2}$ memangkas kapasitas luluh dari $156{,}80\ \mathrm{kN}$ menjadi $58{,}80\ \mathrm{kN}$ (turun $62{,}50\%$). Latihan: Terapkan aturan pada subbab <em>Konsekuensi kegagalan verifikasi material pada keselamatan dan biaya</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis kegagalan fraktografi SEM (Buku 05).</p>
@@ -122,7 +122,7 @@
   <p>Audit nomenklatur PO: larang frasa ambigu seperti 'include MTC' tanpa menyebut standar dokumen (mis. EN 10204 3.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PO menuliskan 'S355J2 + MTC' tanpa 'EN 10204 3.1'; pemasok melampirkan dokumen 2.2 bertipikal produksi. Secara komersial disebut MTC, tetapi gagal memenuhi syarat inspeksi spesifik.</p>
+  <p>Contoh: PO menuliskan 'S355J2 + MTC' tanpa 'EN 10204 3.1'; pemasok melampirkan dokumen 2.2 bertipikal produksi. Secara komersial disebut MTC, tetapi gagal memenuhi syarat inspeksi spesifik. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas operasi spektrometer OES atau XRF genggam secara operasional.</p>
@@ -153,7 +153,7 @@
   <p>Gunakan buku ini untuk validasi dokumen &amp; identitas material; rujuk Buku 05 saat mengevaluasi validitas alat/prosedur uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika nilai $R_e$ di MTC tampak janggal rendah, Buku 11 memandu keputusan karantina dan peninjauan ulang dokumen; kalibrasi ekstensiometer mesin tarik merujuk ke Buku 05.</p>
+  <p>Contoh: jika nilai $R_e$ di MTC tampak janggal rendah, Buku 11 memandu keputusan karantina dan peninjauan ulang dokumen; kalibrasi ekstensiometer mesin tarik merujuk ke Buku 05. Latihan: Terapkan aturan pada subbab <em>Batas cakupan buku dan peta keterkaitan dengan Buku 05, 10, 12, dan 60</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menduplikasi prosedur audit ISO 9001 pabrik pemasok penuh (Buku 60).</p>
@@ -191,7 +191,7 @@
   <p>Konversi cepat: untuk 4140, kode `41` = Cr-Mo, `40` = nominal $0{,}40\%\ \mathrm{C}$ (rentang tipikal $0{,}38–0{,}43\%$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbandingan AISI 1045 (nominal $0{,}45\%\ \mathrm{C}$, tanpa Cr/Mo disengaja) vs AISI 4140 (nominal $0{,}40\%\ \mathrm{C}$, Cr $\approx 0{,}95\%$, Mo $\approx 0{,}20\%$); keduanya tidak boleh ditukar untuk poros berbeban kejut.</p>
+  <p>Contoh: perbandingan AISI 1045 (nominal $0{,}45\%\ \mathrm{C}$, tanpa Cr/Mo disengaja) vs AISI 4140 (nominal $0{,}40\%\ \mathrm{C}$, Cr $\approx 0{,}95\%$, Mo $\approx 0{,}20\%$); keduanya tidak boleh ditukar untuk poros berbeban kejut. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan poros atau kurva perlakuan panas Jominy secara mendalam.</p>
@@ -222,7 +222,7 @@
   <p>Pengecekan kritis pada MTC: verifikasi keberadaan `L` bila komponen akan dilas tanpa solution annealing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC tertulis AISI 304 dengan $\mathrm{C}=0{,}052\%$ untuk pesanan 304L ($\mathrm{C} \le 0{,}030\%$) harus ditolak karena melampaui batas $0{,}022$ poin persen dan rentan korosi intergranular.</p>
+  <p>Contoh: MTC tertulis AISI 304 dengan $\mathrm{C}=0{,}052\%$ untuk pesanan 304L ($\mathrm{C} \le 0{,}030\%$) harus ditolak karena melampaui batas $0{,}022$ poin persen dan rentan korosi intergranular. Latihan: Terapkan aturan pada subbab <em>Penamaan baja tahan karat seri 200, 300, dan 400 serta akhiran L/H/N</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme elektrokimia korosi sumuran (pitting).</p>
@@ -253,7 +253,7 @@
   <p>Verifikasi silang: selalu cocokkan kode UNS pada MTC dengan indeks ASTM E527 dan spesifikasi produknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kode `S31600` (316) vs `S31603` (316L) berbeda pada angka terakhir yang menandakan batas karbon maksimum $0{,}08\%$ vs $0{,}030\%$.</p>
+  <p>Contoh: kode `S31600` (316) vs `S31603` (316L) berbeda pada angka terakhir yang menandakan batas karbon maksimum $0{,}08\%$ vs $0{,}030\%$. Latihan: Terapkan aturan pada subbab <em>Unified Numbering System (UNS) ASTM E527 sebagai indeks lintas standar</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses komersialisasi penamaan dagang paduan nikel.</p>
@@ -284,7 +284,7 @@
   <p>Selalu pasangkan kode kimia dengan standar produk: mis. 'SAE 4140 quenched &amp; tempered per ASTM A193 Gr B7'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pemesanan 'batang AISI 4140' tanpa kondisi perlakuan panas dapat dikirim dalam kondisi anil ($\approx 197\ \mathrm{HBW}$, $R_m \approx 680\ \mathrm{MPa}$) alih-alih Q&amp;T ($R_m \ge 860\ \mathrm{MPa}$).</p>
+  <p>Contoh: pemesanan 'batang AISI 4140' tanpa kondisi perlakuan panas dapat dikirim dalam kondisi anil ($\approx 197\ \mathrm{HBW}$, $R_m \approx 680\ \mathrm{MPa}$) alih-alih Q&amp;T ($R_m \ge 860\ \mathrm{MPa}$). Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Batas penggunaan label 'AISI' pada dokumen modern dan transisi ke ASTM/SAE</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan sejarah lengkap komite SAE/ASTM.</p>
@@ -315,7 +315,7 @@
   <p>Cek silang dua kolom batas spesifikasi sekaligus pada MTC sebelum menyetujui material dual-certified.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat 316/316L aktual $\mathrm{C}=0{,}024\%$, $R_p0{,}2=240\ \mathrm{MPa}$, $R_m=565\ \mathrm{MPa}$ memenuhi batas $\mathrm{C}\le0{,}030\%$ (316L) dan $R_p0{,}2\ge205$, $R_m\ge515\ \mathrm{MPa}$ (316) → LULUS.</p>
+  <p>Contoh: pelat 316/316L aktual $\mathrm{C}=0{,}024\%$, $R_p0{,}2=240\ \mathrm{MPa}$, $R_m=565\ \mathrm{MPa}$ memenuhi batas $\mathrm{C}\le0{,}030\%$ (316L) dan $R_p0{,}2\ge205$, $R_m\ge515\ \mathrm{MPa}$ (316) → LULUS. Latihan: Terapkan aturan pada subbab <em>Studi kasus verifikasi penomoran ganda (dual certification) 304/304L dan 316/316L</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian korosi intergranular ASTM A262.</p>
@@ -353,7 +353,7 @@
   <p>Periksa tahun edisi spesifikasi pada MTC agar tidak memakai edisi kadaluarsa yang telah mengubah batas P/S atau uji impak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: konversi kelas tegangan pada A516 Gr 70 merujuk ke $70\ \mathrm{ksi} = 70 \times 6{,}894757 = 482{,}63\ \mathrm{MPa}$, dibulatkan standar metrik menjadi batas bawah $R_m = 485\ \mathrm{MPa}$ dan $R_e = 260\ \mathrm{MPa}$ ($38\ \mathrm{ksi} = 262{,}00\ \mathrm{MPa}$).</p>
+  <p>Contoh: konversi kelas tegangan pada A516 Gr 70 merujuk ke $70\ \mathrm{ksi} = 70 \times 6{,}894757 = 482{,}63\ \mathrm{MPa}$, dibulatkan standar metrik menjadi batas bawah $R_m = 485\ \mathrm{MPa}$ dan $R_e = 260\ \mathrm{MPa}$ ($38\ \mathrm{ksi} = 262{,}00\ \mathrm{MPa}$). Latihan: Terapkan aturan pada subbab <em>Anatomi kode spesifikasi ASTM (huruf, nomor, tahun edisi, M, grade, class)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail prosedur komite konsensus ASTM.</p>
@@ -384,7 +384,7 @@
   <p>Cocokkan tahun edisi `SA-xxx` pada MTC terhadap tabel adopsi ASME Section II Part A edisi kontrak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bejana tekan dengan $P=2{,}0\ \mathrm{MPa}$, $R=800\ \mathrm{mm}$, $E=0{,}85$; dengan SA-516 Gr 70 ($S=138\ \mathrm{MPa}$) tebal minimum $t=2{,}0\times800/(138\times0{,}85-0{,}6\times2{,}0)=13{,}78\ \mathrm{mm}$, sedangkan SA-36 ($S=115\ \mathrm{MPa}$) butuh $16{,}57\ \mathrm{mm}$ ($+20{,}2\%$).</p>
+  <p>Contoh: bejana tekan dengan $P=2{,}0\ \mathrm{MPa}$, $R=800\ \mathrm{mm}$, $E=0{,}85$; dengan SA-516 Gr 70 ($S=138\ \mathrm{MPa}$) tebal minimum $t=2{,}0\times800/(138\times0{,}85-0{,}6\times2{,}0)=13{,}78\ \mathrm{mm}$, sedangkan SA-36 ($S=115\ \mathrm{MPa}$) butuh $16{,}57\ \mathrm{mm}$ ($+20{,}2\%$). Latihan: Terapkan aturan pada subbab <em>Perbedaan ASTM A vs ASME SA dan syarat kode bejana tekan BPVC</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan perhitungan lengkap bejana tekan ASME Section VIII Div 1.</p>
@@ -415,7 +415,7 @@
   <p>Selalu baca dua dokumen sekaligus: spesifikasi produk + spesifikasi payungnya (mis. A516 + A20).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat ASTM A516 Gr 70 tebal $50\ \mathrm{mm}$ wajib dinormalisasi (normalized) sesuai klausa perlakuan panas karena tebal $&gt;40\ \mathrm{mm}$, sedangkan $t\le40\ \mathrm{mm}$ boleh as-rolled.</p>
+  <p>Contoh: pelat ASTM A516 Gr 70 tebal $50\ \mathrm{mm}$ wajib dinormalisasi (normalized) sesuai klausa perlakuan panas karena tebal $&gt;40\ \mathrm{mm}$, sedangkan $t\le40\ \mathrm{mm}$ boleh as-rolled. Latihan: Terapkan aturan pada subbab <em>Peran spesifikasi syarat pengiriman umum (ASTM A6/A6M dan A20/A20M)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail toleransi kerataan/gelombang mekanik pelat.</p>
@@ -446,7 +446,7 @@
   <p>Buat kartu cek cepat berisi kolom wajib (kondisi pasok, batas C/Mn/P/S, $R_e, R_m$, elongasi minimum).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat A516 Gr 70 tebal $25\ \mathrm{mm}$ ($6–40\ \mathrm{mm}$) wajib elongasi minimum $21\%$ (panjang ukur $50\ \mathrm{mm}$); jika MTC hanya mencatat $18\%$, status harus ditolak/karantina.</p>
+  <p>Contoh: pelat A516 Gr 70 tebal $25\ \mathrm{mm}$ ($6–40\ \mathrm{mm}$) wajib elongasi minimum $21\%$ (panjang ukur $50\ \mathrm{mm}$); jika MTC hanya mencatat $18\%$, status harus ditolak/karantina. Latihan: Terapkan aturan pada subbab <em>Profil spesifikasi ASTM kunci: A36, A516 Gr 70, dan A240 Tipe 304/316L</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail spesifikasi pipa (ASTM A106/A312) secara menyeluruh selain perbandingannya.</p>
@@ -477,7 +477,7 @@
   <p>Pastikan setiap kode `S` yang diminta di PO muncul hasilnya secara numerik (bukan sekadar 'complies').</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PO meminta `SA-516 Gr 70 + S5 (-46 °C)`; MTC wajib mencantumkan tiga angka energi serap Charpy dan rata-ratanya pada $-46^\circ\mathrm{C}$.</p>
+  <p>Contoh: PO meminta `SA-516 Gr 70 + S5 (-46 °C)`; MTC wajib mencantumkan tiga angka energi serap Charpy dan rata-ratanya pada $-46^\circ\mathrm{C}$. Latihan: Terapkan aturan pada subbab <em>Membaca klausa Supplementary Requirements (S-clauses) pada pesanan</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan teknik pelaksanaan uji ultrasonik pelat (Buku 05).</p>
@@ -515,7 +515,7 @@
   <p>Langkah baca: pecah `S355J2+N` menjadi `S` (struktural), `355` ($R_{eH}\ge355\ \mathrm{MPa}$), `J2` ($27\ \mathrm{J}$ di $-20^\circ\mathrm{C}$), `+N` (dinormalisasi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbedaan S355JR vs S355J2 terletak pada suhu uji impak ($+20^\circ\mathrm{C}$ vs $-20^\circ\mathrm{C}$); pada iklim dingin atau beban kejut, JR tidak boleh menggantikan J2.</p>
+  <p>Contoh: perbedaan S355JR vs S355J2 terletak pada suhu uji impak ($+20^\circ\mathrm{C}$ vs $-20^\circ\mathrm{C}$); pada iklim dingin atau beban kejut, JR tidak boleh menggantikan J2. Latihan: Terapkan aturan pada subbab <em>Arsitektur kode simbol EN 10027-1 berdasarkan kegunaan dan sifat mekanik</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar baja perkakas EN ISO 4957 secara mendalam.</p>
@@ -546,7 +546,7 @@
   <p>Gunakan Werkstoffnummer sebagai kunci pencocokan bebas salah ketik di sistem ERP dan MTC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nama `X2CrNiMo17-12-2` rawan salah ketik, sedangkan nomor `1.4404` langsung mengunci padanan 316L secara tegas.</p>
+  <p>Contoh: nama `X2CrNiMo17-12-2` rawan salah ketik, sedangkan nomor `1.4404` langsung mengunci padanan 316L secara tegas. Latihan: Terapkan aturan pada subbab <em>Sistem nomor material EN 10027-2 (Werkstoffnummer `1.xxxx`)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kelompok logam nonfero (`2.xxxx`, `3.xxxx`).</p>
@@ -577,7 +577,7 @@
   <p>Periksa kolom `Delivery Condition` pada MTC sebelum melepas pelat untuk fabrikasi las.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat EN 10025-2 S355J2+N yang di-forming panas di atas suhu transformasi kehilangan struktur normalisasinya dan wajib dinormalisasi ulang.</p>
+  <p>Contoh: pelat EN 10025-2 S355J2+N yang di-forming panas di atas suhu transformasi kehilangan struktur normalisasinya dan wajib dinormalisasi ulang. Latihan: Terapkan aturan pada subbab <em>Kode kondisi pengiriman EN: +AR, +N, +M, +QT, dan +SR</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagram CCT/TTT untuk proses quenching (dibahas di mata kuliah perlakuan panas).</p>
@@ -608,7 +608,7 @@
   <p>Periksa 5 parameter kunci MTC S355J2: $R_{eH}$, $R_m$, Charpy $-20^\circ\mathrm{C}$, $\mathrm{P/S}$, dan kandungan Al.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC S355J2 menunjukkan $\mathrm{P}=0{,}028\%$ (melebihi $0{,}025\%$ pada analisis tuang) → harus masuk karantina NCR karena melanggar batas standar EN 10025-2.</p>
+  <p>Contoh: MTC S355J2 menunjukkan $\mathrm{P}=0{,}028\%$ (melebihi $0{,}025\%$ pada analisis tuang) → harus masuk karantina NCR karena melanggar batas standar EN 10025-2. Latihan: Terapkan aturan pada subbab <em>Profil teknis EN 10025-2 S355J2 (1.0577) dan batas kimia/mekanik</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan variasi batas tebal $t&gt;150\ \mathrm{mm}$ secara tabel penuh.</p>
@@ -639,7 +639,7 @@
   <p>Pastikan kadar belerang (S) $\le 0{,}015\%$ dan sifat tarik suhu tinggi (bila disyaratkan) tercantum di MTC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: S355J2 memiliki $R_m=470–630\ \mathrm{MPa}$ dan $\mathrm{S}\le0{,}025\%$, sedangkan P355GH menuntut $\mathrm{S}\le0{,}015\%$ dan $R_m=510–650\ \mathrm{MPa}$; keduanya tidak dapat dipertukarkan untuk bejana tekan PED.</p>
+  <p>Contoh: S355J2 memiliki $R_m=470–630\ \mathrm{MPa}$ dan $\mathrm{S}\le0{,}025\%$, sedangkan P355GH menuntut $\mathrm{S}\le0{,}015\%$ dan $R_m=510–650\ \mathrm{MPa}$; keduanya tidak dapat dipertukarkan untuk bejana tekan PED. Latihan: Terapkan aturan pada subbab <em>Profil teknis EN 10028-2 P355GH (1.0473) untuk peralatan bertekanan</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kategori PED 2014/68/EU secara hukum penuh.</p>
@@ -670,7 +670,7 @@
   <p>Arsipkan keduanya secara terpisah tetapi tertaut dengan nomor batch/heat pada berkas serah terima.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pemasok struktur baja mengirim berkas DoP bertanda CE saja tanpa MTC 3.1; untuk sambungan las kritis jembatan, tim QA tetap harus meminta MTC 3.1.</p>
+  <p>Contoh: pemasok struktur baja mengirim berkas DoP bertanda CE saja tanpa MTC 3.1; untuk sambungan las kritis jembatan, tim QA tetap harus meminta MTC 3.1. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas prosedur notifikasi badan sertifikasi Eropa.</p>
@@ -708,7 +708,7 @@
   <p>Bedakan segera kelas yang dijamin sifat mekaniknya saja (`SS`) vs yang dijamin komposisi &amp; ketangguhannya (`SM`).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SS400 memiliki $R_m=400–510\ \mathrm{MPa}$ tetapi komposisi C dan Mn tidak dibatasi standar JIS G 3101; sebaliknya SM400B menetapkan batas karbon dan energi impak.</p>
+  <p>Contoh: SS400 memiliki $R_m=400–510\ \mathrm{MPa}$ tetapi komposisi C dan Mn tidak dibatasi standar JIS G 3101; sebaliknya SM400B menetapkan batas karbon dan energi impak. Latihan: Terapkan aturan pada subbab <em>Logika kode baja JIS: SS, SM, SxxC, SCM, dan SUS</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar JIS untuk pipa bertekanan (STPG/STPT) secara rinci.</p>
@@ -739,7 +739,7 @@
   <p>Pada PO fabrikasi las tebal, tambahkan klausul batas maksimum ekuivalen karbon ($CEV$) di luar teks standar JIS G 3101.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat SS400 dari pabrik A mengandung $\mathrm{C}=0{,}27\%, \mathrm{Mn}=1{,}15\%$ sehingga $CE_{\mathrm{IIW}}=0{,}27+1{,}15/6=0{,}4617$ (rawan retak las tanpa preheat), walau lolos semua syarat tertulis JIS G 3101.</p>
+  <p>Contoh: pelat SS400 dari pabrik A mengandung $\mathrm{C}=0{,}27\%, \mathrm{Mn}=1{,}15\%$ sehingga $CE_{\mathrm{IIW}}=0{,}27+1{,}15/6=0{,}4617$ (rawan retak las tanpa preheat), walau lolos semua syarat tertulis JIS G 3101. Latihan: Terapkan aturan pada subbab <em>Anatomi spesifikasi JIS G 3101 SS400 dan jebakan kimia terbuka</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan prosedur WPS/PQR pengelasan secara operasional.</p>
@@ -770,7 +770,7 @@
   <p>Bandingkan batas atas dan bawah tiap unsur: jika aktual $\mathrm{C}=0{,}49\%$, lolos AISI 1045 tetapi GAGAL memenuhi batas atas S45C ($0{,}48\%$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batang poros S45C dengan $\mathrm{P}=0{,}034\%$ dan $\mathrm{S}=0{,}038\%$ memenuhi AISI 1045 tetapi tidak memenuhi JIS G 4051 sehingga harus ditahan untuk klarifikasi desain.</p>
+  <p>Contoh: batang poros S45C dengan $\mathrm{P}=0{,}034\%$ dan $\mathrm{S}=0{,}038\%$ memenuhi AISI 1045 tetapi tidak memenuhi JIS G 4051 sehingga harus ditahan untuk klarifikasi desain. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>JIS G 4051 S45C untuk komponen mesin dan perbedaannya dengan AISI 1045</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas grafik pengerasan induksi poros S45C.</p>
@@ -801,7 +801,7 @@
   <p>Periksa batas atas $R_e$! Pada tulangan tahan gempa, kuat luluh yang terlalu tinggi justru GAGAL standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel A BjTS 420B ($d=16\ \mathrm{mm}$): $YS=465\ \mathrm{MPa}$, $TS=615\ \mathrm{MPa}$, $TS/YS=1{,}323 \ge 1{,}25$ (LULUS). Sampel B: $YS=558\ \mathrm{MPa}$ ($&gt;545\ \mathrm{MPa}$), $TS=660\ \mathrm{MPa}$, $TS/YS=1{,}183 &lt; 1{,}25$ (GAGAL pada dua kriteria sekaligus!).</p>
+  <p>Contoh: sampel A BjTS 420B ($d=16\ \mathrm{mm}$): $YS=465\ \mathrm{MPa}$, $TS=615\ \mathrm{MPa}$, $TS/YS=1{,}323 \ge 1{,}25$ (LULUS). Sampel B: $YS=558\ \mathrm{MPa}$ ($&gt;545\ \mathrm{MPa}$), $TS=660\ \mathrm{MPa}$, $TS/YS=1{,}183 &lt; 1{,}25$ (GAGAL pada dua kriteria sekaligus!). Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan struktur beton bertulang tahan gempa SNI 2847.</p>
@@ -832,7 +832,7 @@
   <p>Periksa apakah nomor SNI pada sertifikat cocok dengan bentuk produk yang dikirim (pelat vs profil L/U).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: konversi satuan dari MTC berbahasa Jepang/lama: $245\ \mathrm{MPa} = 24{,}98\ \mathrm{kgf/mm^2}$, $400\ \mathrm{MPa} = 40{,}79\ \mathrm{kgf/mm^2}$, $510\ \mathrm{MPa} = 52{,}01\ \mathrm{kgf/mm^2}$.</p>
+  <p>Contoh: konversi satuan dari MTC berbahasa Jepang/lama: $245\ \mathrm{MPa} = 24{,}98\ \mathrm{kgf/mm^2}$, $400\ \mathrm{MPa} = 40{,}79\ \mathrm{kgf/mm^2}$, $510\ \mathrm{MPa} = 52{,}01\ \mathrm{kgf/mm^2}$. Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses sertifikasi SPPT-SNI pabrik.</p>
@@ -870,7 +870,7 @@
   <p>Gunakan matriks 5 pilar sebelum menyetujui permohonan Technical Query (TQ) substitusi material.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbandingan SS400 vs ASTM A36 vs EN 10025-2 S275JR menunjukkan perbedaan nyata pada batas karbon, ketangguhan impak $+20^\circ\mathrm{C}$ (wajib di S275JR), dan batas atas $R_m$ ($510$ vs $550$ vs $560\ \mathrm{MPa}$).</p>
+  <p>Contoh: perbandingan SS400 vs ASTM A36 vs EN 10025-2 S275JR menunjukkan perbedaan nyata pada batas karbon, ketangguhan impak $+20^\circ\mathrm{C}$ (wajib di S275JR), dan batas atas $R_m$ ($510$ vs $550$ vs $560\ \mathrm{MPa}$). Latihan: Terapkan aturan pada subbab <em>Prinsip 'comparable' bukan 'equivalent' dalam tabel lintas standar</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyalin seluruh isi buku ASTM DS67.</p>
@@ -901,7 +901,7 @@
   <p>Cek tiga parameter saat substitusi naik: tegangan luluh minimum, $CEV$ maksimum untuk las, dan toleransi ketebalan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada batang tarik $A=2.000\ \mathrm{mm^2}$, mengganti S275JR ($R_e=275\ \mathrm{MPa}$) dengan SS400 ($t=20\ \mathrm{mm}, R_e=235\ \mathrm{MPa}$) memangkas kapasitas luluh dari $550{,}0\ \mathrm{kN}$ menjadi $470{,}0\ \mathrm{kN}$ (defisit $80{,}0\ \mathrm{kN}$ atau $-14{,}55\%$).</p>
+  <p>Contoh: pada batang tarik $A=2.000\ \mathrm{mm^2}$, mengganti S275JR ($R_e=275\ \mathrm{MPa}$) dengan SS400 ($t=20\ \mathrm{mm}, R_e=235\ \mathrm{MPa}$) memangkas kapasitas luluh dari $550{,}0\ \mathrm{kN}$ menjadi $470{,}0\ \mathrm{kN}$ (defisit $80{,}0\ \mathrm{kN}$ atau $-14{,}55\%$). Latihan: Terapkan aturan pada subbab <em>Analisis substitusi baja struktural: SS400 vs ASTM A36 vs S275JR</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis kelelahan (fatigue) sambungan las jembatan.</p>
@@ -932,7 +932,7 @@
   <p>Evaluasi baik sisi kekuatan ($R_m$ lebih tinggi bisa menuntut ulang PWHT/formability) maupun batas kode yang diizinkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat P355GH yang lebih kuat memiliki $R_e$ jauh lebih tinggi ($355$ vs $260\ \mathrm{MPa}$); jika digunakan dalam perancangan bejana ASME tanpa evaluasi tegangan izin ASME Section II-D, sertifikasi stamp U tidak dapat diterbitkan.</p>
+  <p>Contoh: pelat P355GH yang lebih kuat memiliki $R_e$ jauh lebih tinggi ($355$ vs $260\ \mathrm{MPa}$); jika digunakan dalam perancangan bejana ASME tanpa evaluasi tegangan izin ASME Section II-D, sertifikasi stamp U tidak dapat diterbitkan. Latihan: Terapkan aturan pada subbab <em>Analisis substitusi baja bejana tekan: SA-516 Gr 70 vs EN 10028-2 P355GH</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus tegangan izin kode ASME/EN.</p>
@@ -963,7 +963,7 @@
   <p>Pada lingkungan klorida/laut, larang substitusi 316L ke 304L; pada las berat, larang substitusi 304L ke 304.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil XRF menunjukkan $\mathrm{Cr}=18{,}2\%, \mathrm{Ni}=8{,}4\%, \mathrm{Mo}=0{,}1\%$ pada material berlabel 316L → jelas salah grade (sebenarnya 304/304L) dan wajib segera dikarantina.</p>
+  <p>Contoh: hasil XRF menunjukkan $\mathrm{Cr}=18{,}2\%, \mathrm{Ni}=8{,}4\%, \mathrm{Mo}=0{,}1\%$ pada material berlabel 316L → jelas salah grade (sebenarnya 304/304L) dan wajib segera dikarantina. Latihan: Terapkan aturan pada subbab <em>Jebakan substitusi baja tahan karat: 304 vs 304L vs 316 vs 316L</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalkulasi PREN (Pitting Resistance Equivalent Number) secara mendalam selain konsep peran Mo.</p>
@@ -994,7 +994,7 @@
   <p>Catat setiap substitusi yang disetujui pada daftar deviasi material permanen (dossier peralatan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: stokis menawarkan SA-516 Gr 70 dengan syarat tambahan S5 ($-46^\circ\mathrm{C}$) untuk menggantikan pesanan tanpa S5; insinyur dapat menyetujui karena memenuhi seluruh syarat dasar dan lebih ketat.</p>
+  <p>Contoh: stokis menawarkan SA-516 Gr 70 dengan syarat tambahan S5 ($-46^\circ\mathrm{C}$) untuk menggantikan pesanan tanpa S5; insinyur dapat menyetujui karena memenuhi seluruh syarat dasar dan lebih ketat. Latihan: Terapkan aturan pada subbab <em>Alur persetujuan substitusi material (Technical Query &amp; Engineering Concession)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas negosiasi klaim harga kontrak pengadaan.</p>
@@ -1032,7 +1032,7 @@
   <p>Gunakan pertanyaan uji: 'Apakah angka kuat tarik ini diukur dari heat number yang tercetak pada pelat di dermaga saya?'</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika PO membeli 4 batang AS4140 untuk poros turbin, laporan 2.2 dengan angka tipikal tahun lalu tidak menjawab apakah 4 batang tersebut telah lolos uji kekuatan dan impak.</p>
+  <p>Contoh: jika PO membeli 4 batang AS4140 untuk poros turbin, laporan 2.2 dengan angka tipikal tahun lalu tidak menjawab apakah 4 batang tersebut telah lolos uji kekuatan dan impak. Latihan: Terapkan aturan pada subbab <em>Inspeksi non-spesifik vs inspeksi spesifik</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aturan pengambilan sampel statistik ISO 2859-1.</p>
@@ -1063,7 +1063,7 @@
   <p>Batasi 2.1/2.2 hanya untuk komponen non-kritis (braket ringan, penutup debu, pelat lantai non-struktural).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pengadaan baut M8 kelas 4.6 untuk penutup panel non-struktural cukup memakai dokumen 2.1/2.2 sesuai PO.</p>
+  <p>Contoh: pengadaan baut M8 kelas 4.6 untuk penutup panel non-struktural cukup memakai dokumen 2.1/2.2 sesuai PO. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Dokumen EN 10204 Tipe 2.1 (Declaration of Compliance) dan Tipe 2.2 (Test Report)</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dokumen kepatuhan bahan kimia RoHS/REACH.</p>
@@ -1094,7 +1094,7 @@
   <p>Verifikasi 4 poin: referensi PO, heat number cocok fisik, angka uji aktual lengkap, serta jabatan penanda tangan independen dari produksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sertifikat bertajuk 'EN 10204 3.1' tetapi ditandatangani oleh 'Production Supervisor' melanggar definisi independensi standar dan harus ditolak atau diklarifikasi.</p>
+  <p>Contoh: sertifikat bertajuk 'EN 10204 3.1' tetapi ditandatangani oleh 'Production Supervisor' melanggar definisi independensi standar dan harus ditolak atau diklarifikasi. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Dokumen EN 10204 Tipe 3.1 (Inspection Certificate)</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas persyaratan akreditasi laboratorium ISO/IEC 17025 secara mendalam.</p>
@@ -1125,7 +1125,7 @@
   <p>Rencanakan titik tahan (witness/hold point) dalam Inspection and Test Plan (ITP) sebelum produksi dimulai—3.2 tidak dapat dipesan mendadak setelah barang terkirim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk bejana tekan ekspor Eropa dengan badan terakreditasi, inspektur pihak ketiga menyaksikan uji tarik/impak di pabrik dan membubuhkan stempel &amp; tanda tangan kedua pada MTC 3.2.</p>
+  <p>Contoh: untuk bejana tekan ekspor Eropa dengan badan terakreditasi, inspektur pihak ketiga menyaksikan uji tarik/impak di pabrik dan membubuhkan stempel &amp; tanda tangan kedua pada MTC 3.2. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Dokumen EN 10204 Tipe 3.2 (Inspection Certificate dengan Pihak Ketiga)</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rincian tarif atau kontrak jasa badan inspeksi pihak ketiga.</p>
@@ -1156,7 +1156,7 @@
   <p>Bila stokis hanya memotong pelat, minta salinan MTC 3.1 pabrik asli + surat keterlacakan potongan; bila pemroses mengubah sifat metalurgi, wajib terbit MTC baru untuk kondisi akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bengkel CNC membubut batang S45C tanpa perlakuan panas: MTC asli pabrik baja tetap berlaku disertai sertifikat dimensi tambahan dari bengkel. Jika bengkel juga melakukan Q&amp;T, wajib ada uji &amp; dokumen baru.</p>
+  <p>Contoh: bengkel CNC membubut batang S45C tanpa perlakuan panas: MTC asli pabrik baja tetap berlaku disertai sertifikat dimensi tambahan dari bengkel. Jika bengkel juga melakukan Q&amp;T, wajib ada uji &amp; dokumen baru. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Hubungan EN 10204:2004, ISO 10474:2013, dan aturan transfer hasil uji</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aspek hukum lisensi paten standar CEN/ISO.</p>
@@ -1194,7 +1194,7 @@
   <p>Audit kronologi tanggal sebelum membaca angka teknis untuk menangkap sertifikat salin-tempel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barang tiba tanggal 10 Juni, MTC bertanggal 12 Juni, dan tanggal uji tercatat 15 Juni (masa depan!) → anomali kronologi jelas; tahan barang di karantina.</p>
+  <p>Contoh: barang tiba tanggal 10 Juni, MTC bertanggal 12 Juni, dan tanggal uji tercatat 15 Juni (masa depan!) → anomali kronologi jelas; tahan barang di karantina. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Blok header: identitas produsen, pelanggan, nomor PO, dan nomor sertifikat</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain grafis atau format XML/e-MTC secara pemrograman.</p>
@@ -1219,13 +1219,13 @@
   <p>Isi: jenis produk (pelat/pipa/batang), spesifikasi + grade + edisi, dimensi nominal, jumlah batang/lembar, massa bersih, dan kondisi perlakuan panas.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rekonsiliasi massa: $m = n \cdot (t \cdot b \cdot L \cdot \rho)$ untuk pelat baja ($ho \approx 7.850\ \mathrm{kg/m^3}$).</p>
+  <p>Rekonsiliasi massa: $m = n \cdot (t \cdot b \cdot L \cdot \rho)$ untuk pelat baja ($\rho \approx 7.850\ \mathrm{kg/m^3}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung massa teoritis dan bandingkan dengan berat di MTC serta timbangan gudang (toleransi wajar akibat toleransi tebal ~ $\pm 3–5\%$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 12 pelat baja $12\ \mathrm{mm} \times 1.500\ \mathrm{mm} \times 6.000\ \mathrm{mm}$ bermassa teoritis $12 \times 847{,}80 = 10.173{,}60\ \mathrm{kg}$ ($10{,}174\ \mathrm{ton}$). Jika MTC mencatat massa total heat $9{,}50\ \mathrm{ton}$, ada selisih $0{,}674\ \mathrm{ton}$ yang wajib diinvestigasi.</p>
+  <p>Contoh: 100 batang bundar baja $\varnothing 50\ \mathrm{mm} \times 6.000\ \mathrm{mm}$ bervolume $0{,}011781\ \mathrm{m^3/batang}$ ($92{,}48\ \mathrm{kg/batang}$) sehingga massa total $9{,}248\ \mathrm{ton}$. Jika surat jalan mengirim 125 batang ($11{,}560\ \mathrm{ton}$) tetapi MTC heat tersebut hanya mencatat $9{,}50\ \mathrm{ton}$, selisih $2{,}060\ \mathrm{ton}$ wajib ditahan dan diinvestigasi. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kalibrasi jembatan timbang gudang.</p>
@@ -1256,7 +1256,7 @@
   <p>Cocokkan praktik deoksidasi dan kandungan Al/Si pada MTC terhadap syarat standar produk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC ASTM A516 Gr 70 wajib menunjukkan baja *killed* dan *fine austenitic grain practice* (terutama bila $t&gt;40\ \mathrm{mm}$ atau untuk layanan suhu rendah).</p>
+  <p>Contoh: MTC ASTM A516 Gr 70 wajib menunjukkan baja *killed* dan *fine austenitic grain practice* (terutama bila $t&gt;40\ \mathrm{mm}$ atau untuk layanan suhu rendah). Latihan: Terapkan aturan pada subbab <em>Blok proses pembuatan baja dan deoksidasi</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan termodinamika tungku BOF/EAF secara mendalam.</p>
@@ -1287,7 +1287,7 @@
   <p>Selalu konversikan satuan sebelum membandingkan angka; tandai warna hijau (lulus), kuning (tepi batas $\le 5\%$), merah (gagal).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: `N = 85` dalam kolom `ppm` berarti $0{,}0085\ \mathrm{wt\%}$, bukan $85\%$! Sebaliknya `P = 0,04` untuk batas $0{,}035\%$ jelas GAGAL meski hanya berbeda $0{,}005$ poin persen.</p>
+  <p>Contoh: `N = 85` dalam kolom `ppm` berarti $0{,}0085\ \mathrm{wt\%}$, bukan $85\%$! Sebaliknya `P = 0,04` untuk batas $0{,}035\%$ jelas GAGAL meski hanya berbeda $0{,}005$ poin persen. Latihan: Terapkan aturan pada subbab <em>Blok analisis kimia dan properti mekanik (baca cepat dan cross-check)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan prinsip operasi mesin uji tarik atau spektrometer (Buku 05).</p>
@@ -1312,13 +1312,13 @@
   <p>Uji tambahan yang sering tercantum: `UT` (ultrasonic), `MPI/DPI`, `Bend Test`, `Flattening`, `IGC` (ASTM A262), `NACE MR0175/ISO 15156`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Catatan kaki MTC sering menyimpan informasi kritis (mis. 'retes performed per ASTM A20 clause...').</p>
+  <p>Catatan kaki MTC sering menyimpan informasi kritis (mis. 'retest performed per ASTM A20 clause...').</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Baca seluruh catatan kaki dan remark di bagian bawah halaman 1–2 MTC kata demi kata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di catatan kaki tertulis 'Charpy test performed on base plate before simulated PWHT'; padahal PO mensyaratkan uji pada kondisi simulated PWHT (S3).</p>
+  <p>Contoh: di catatan kaki tertulis 'Charpy test performed on base plate before simulated PWHT'; padahal PO mensyaratkan uji pada kondisi simulated PWHT (S3). Latihan: Terapkan aturan pada subbab <em>Blok pengujian tambahan (NDT, bending, IGC, HIC) dan catatan kaki</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik inspeksi ultrasonik atau uji korosi HIC secara prosedural.</p>
@@ -1349,7 +1349,7 @@
   <p>Uji keabsahan digital: pindai tautan/QR resmi atau konfirmasi ke domain email pabrikan bila menemukan tanda mencurigakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC memuat stempel gambar JPEG buram dengan resolusi rendah dan font kolom angka berbeda-beda → tanda bahaya pemalsuan; eskalasi ke prosedur Bab 17.</p>
+  <p>Contoh: MTC memuat stempel gambar JPEG buram dengan resolusi rendah dan font kolom angka berbeda-beda → tanda bahaya pemalsuan; eskalasi ke prosedur Bab 17. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Blok pengesahan: tanda tangan, stempel, jabatan, dan validitas digital</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas keamanan kriptografi sertifikat digital secara teknis.</p>
@@ -1387,7 +1387,7 @@
   <p>Pastikan Anda membandingkan kolom analisis yang tepat terhadap tabel batas standar yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ASTM A516 Gr 70 ($t\le 12{,}5\ \mathrm{mm}$) membatasi karbon analisis tuang $\le 0{,}27\%$, sementara analisis produk mengizinkan toleransi sedikit lebih tinggi (cek tabel ASTM A20/A516 untuk tebal terkait).</p>
+  <p>Contoh: ASTM A516 Gr 70 ($t\le 12{,}5\ \mathrm{mm}$) membatasi karbon analisis tuang $\le 0{,}27\%$, sementara analisis produk mengizinkan toleransi sedikit lebih tinggi (cek tabel ASTM A20/A516 untuk tebal terkait). Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode spektrometri emisi optik (OES) atau pembakaran LECO.</p>
@@ -1418,7 +1418,7 @@
   <p>Tandai tren mendekati batas atas C dan P/S pada MTC meskipun secara numerik masih 'lulus'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua pelat A516 Gr 70 sama-sama lulus: Pelat A ($\mathrm{C}=0{,}19\%, \mathrm{S}=0{,}008\%$) jauh lebih baik untuk las dan layanan hidrogen dibanding Pelat B ($\mathrm{C}=0{,}26\%, \mathrm{S}=0{,}033\%$).</p>
+  <p>Contoh: dua pelat A516 Gr 70 sama-sama lulus: Pelat A ($\mathrm{C}=0{,}19\%, \mathrm{S}=0{,}008\%$) jauh lebih baik untuk las dan layanan hidrogen dibanding Pelat B ($\mathrm{C}=0{,}26\%, \mathrm{S}=0{,}033\%$). Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagram fasa Fe-Fe3C secara teoretis.</p>
@@ -1449,7 +1449,7 @@
   <p>Pastikan seluruh unsur sisa yang masuk dalam rumus $CE$ tercatat nilainya di MTC (bukan kosong atau `-`).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kolom `Cr, Ni, Mo, Cu` dibiarkan kosong pada baja EAF, inspektur tidak dapat menghitung $CE_{\mathrm{IIW}}$ secara jujur; minta analisis ulang/addendum dari pabrik.</p>
+  <p>Contoh: jika kolom `Cr, Ni, Mo, Cu` dibiarkan kosong pada baja EAF, inspektur tidak dapat menghitung $CE_{\mathrm{IIW}}$ secara jujur; minta analisis ulang/addendum dari pabrik. Latihan: Terapkan aturan pada subbab <em>Unsur paduan mikro dan sisa (residual): Nb, V, Ti, Cr, Ni, Mo, Cu, Al, N</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan mekanisme kinetika presipitasi karbida mikro paduan.</p>
@@ -1480,7 +1480,7 @@
   <p>Selalu rujuk klausa *significant digits* / *rounding* pada standar produk yang berlaku (mis. ASTM A20/A6).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC S45C menulis `C = 0,484%` terhadap batas `0,42–0,48%`: tanpa merujuk aturan pembulatan resmi standar, inspektur wajib menahan barang untuk konfirmasi QA.</p>
+  <p>Contoh: MTC S45C menulis `C = 0,484%` terhadap batas `0,42–0,48%`: tanpa merujuk aturan pembulatan resmi standar, inspektur wajib menahan barang untuk konfirmasi QA. Latihan: Terapkan aturan pada subbab <em>Pembulatan angka signifikan dan aturan batas atas/bawah (ASTM E29)</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas statistika ketidakpastian pengukuran laboratorium ISO/IEC 17025.</p>
@@ -1511,7 +1511,7 @@
   <p>Buat tabel cek silang margin untuk setiap unsur utama dan tandai bila margin $&lt; 10\%$ dari batas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Heat X (S355J2) $\mathrm{P}=0{,}012\%, \mathrm{S}=0{,}006\%, \mathrm{Al}=0{,}035\%$ vs Heat Y $\mathrm{P}=0{,}024\%, \mathrm{S}=0{,}023\%, \mathrm{Al}=0{,}021\%$. Keduanya lulus, namun Heat X diprioritaskan untuk sambungan beban lelah/suhu rendah.</p>
+  <p>Contoh: Heat X (S355J2) $\mathrm{P}=0{,}012\%, \mathrm{S}=0{,}006\%, \mathrm{Al}=0{,}035\%$ vs Heat Y $\mathrm{P}=0{,}024\%, \mathrm{S}=0{,}023\%, \mathrm{Al}=0{,}021\%$. Keduanya lulus, namun Heat X diprioritaskan untuk sambungan beban lelah/suhu rendah. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Studi perbandingan dua MTC: lulus tipis vs lulus nyaman</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemilihan pemasok berbasis harga komersial.</p>
@@ -1549,7 +1549,7 @@
   <p>Hitung ulang nilai $CE$ yang tercetak di MTC menggunakan angka kimia baris yang sama untuk menghindari salah hitung pemasok.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat ASTM A516 Gr 70 ($\mathrm{C}=0{,}22, \mathrm{Mn}=1{,}08, \mathrm{Cr}=0{,}04, \mathrm{Mo}=0{,}02, \mathrm{V}=0{,}005, \mathrm{Ni}=0{,}05, \mathrm{Cu}=0{,}06$) → $CE_{\mathrm{IIW}} = 0{,}22 + 0{,}18 + 0{,}013 + 0{,}0073 = 0{,}4203$ (memenuhi batas umum $\le 0{,}43$).</p>
+  <p>Contoh: pelat ASTM A516 Gr 70 ($\mathrm{C}=0{,}22, \mathrm{Si}=0{,}28, \mathrm{Mn}=1{,}08, \mathrm{Cr}=0{,}04, \mathrm{Mo}=0{,}02, \mathrm{V}=0{,}005, \mathrm{Ni}=0{,}05, \mathrm{Cu}=0{,}06$) → $CE_{\mathrm{IIW}} = 0{,}22 + 0{,}18 + 0{,}013 + 0{,}0073 = 0{,}4203$ (memenuhi batas umum $\le 0{,}43$). Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain prosedur pengelasan (WPS) atau pemilihan elektroda secara rinci.</p>
@@ -1580,7 +1580,7 @@
   <p>Gunakan $P_{cm}$ bersama $CE_{\mathrm{IIW}}$ bila MTC mencantumkan boron (`B`) atau karbon rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat EN 10025-2 S355J2 ($\mathrm{C}=0{,}17, \mathrm{Si}=0{,}35, \mathrm{Mn}=1{,}42, \mathrm{Cr}=0{,}05, \mathrm{Mo}=0{,}01, \mathrm{V}=0{,}01, \mathrm{Ni}=0{,}04, \mathrm{Cu}=0{,}03, \mathrm{B}=0$) → $CE_{\mathrm{IIW}}=0{,}4253$ ($\le 0{,}45$) dan $P_{cm}=0{,}2590$.</p>
+  <p>Contoh: pelat EN 10025-2 S355J2 ($\mathrm{C}=0{,}17, \mathrm{Si}=0{,}35, \mathrm{Mn}=1{,}42, \mathrm{Cr}=0{,}05, \mathrm{Mo}=0{,}01, \mathrm{V}=0{,}01, \mathrm{Ni}=0{,}04, \mathrm{Cu}=0{,}03, \mathrm{B}=0$) → $CE_{\mathrm{IIW}}=0{,}4253$ ($\le 0{,}45$) dan $P_{cm}=0{,}2590$. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian tekuk/kekerasan kualifikasi WPS (Buku 05).</p>
@@ -1611,7 +1611,7 @@
   <p>Laporkan ke tim welding engineer bila menemukan heat number baru dengan kenaikan $CE \ge 0{,}05$ dibanding lot sebelumnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua pelat SS400: Lot 1 ($\mathrm{C}=0{,}16, \mathrm{Mn}=0{,}72 \Rightarrow CE=0{,}28$) vs Lot 2 ($\mathrm{C}=0{,}27, \mathrm{Mn}=1{,}15 \Rightarrow CE=0{,}4617$). Lot 2 berisiko retak dingin jika dilas memakai parameter Lot 1.</p>
+  <p>Contoh: dua pelat ASTM A36: Lot 1 ($\mathrm{C}=0{,}18, \mathrm{Mn}=0{,}84 \Rightarrow CE_{\mathrm{IIW}}=0{,}3200$) vs Lot 2 ($\mathrm{C}=0{,}25, \mathrm{Mn}=1{,}05, \mathrm{Cr}=0{,}12, \mathrm{Cu}=0{,}15 \Rightarrow CE_{\mathrm{IIW}}=0{,}4590$). Lot 2 menuntut evaluasi pemanasan awal sebelum dilas memakai prosedur Lot 1. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan suhu preheat rinci menurut EN 1011-2/AWS D1.1.</p>
@@ -1642,7 +1642,7 @@
   <p>Tandai setiap material dengan $CE &gt; 0{,}60$ sebagai kategori *restricted weldability* di kartu gudang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: AISI 4140 → $CE_{\mathrm{IIW}} = 0{,}40 + 0{,}88/6 + (0{,}95+0{,}20)/5 = 0{,}40 + 0{,}1467 + 0{,}2300 = 0{,}7767$. Pengelasan tanpa preheat dan PWHT hampir pasti memicu retak dingin.</p>
+  <p>Contoh: AISI 4140 → $CE_{\mathrm{IIW}} = 0{,}40 + 0{,}88/6 + (0{,}95+0{,}20)/5 = 0{,}40 + 0{,}1467 + 0{,}2300 = 0{,}7767$. Pengelasan tanpa preheat dan PWHT hampir pasti memicu retak dingin. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur las perbaikan poros 4140 secara rinci.</p>
@@ -1673,7 +1673,7 @@
   <p>Audit kesesuaian $CE$ hasil hitung ulang terhadap batas PO pada gerbang penerimaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyek pipa struktur mencantumkan `EN 10025-2 S355J2, max CEV (IIW) = 0.43 (cast analysis)`; MTC menunjukkan `CEV = 0.44` → meski lulus standar EN ($0{,}45$), **gagal** syarat PO sehingga harus dikarantina.</p>
+  <p>Contoh: proyek pipa struktur mencantumkan `EN 10025-2 S355J2, max CEV (IIW) = 0.43 (cast analysis)`; MTC menunjukkan `CEV = 0.44` → meski lulus standar EN ($0{,}45$), **gagal** syarat PO sehingga harus dikarantina. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Klausul batas maksimum CEV pada pesanan pembelian (PO)</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klaim biaya tambahan pabrik untuk pembatasan CEV ketat.</p>
@@ -1711,13 +1711,13 @@
   <p>Cek header kolom MTC: pastikan metode penentuan luluh sesuai standar produk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada MTC baja struktural EN 10025-2 S355J2, `ReH = 385 MPa` ($\ge 355\ \mathrm{MPa}$); sedangkan pada baja tahan karat ASTM A240 316L, yang dibandingkan adalah `Rp0,2` ($\ge 170\ \mathrm{MPa}$).</p>
+  <p>Contoh: pada MTC baja struktural EN 10025-2 S355J2, `ReH = 385 MPa` ($\ge 355\ \mathrm{MPa}$); sedangkan pada baja tahan karat ASTM A240 316L, yang dibandingkan adalah `Rp0,2` ($\ge 170\ \mathrm{MPa}$). Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan cara mengkalibrasi ekstensiometer atau menarik kurva tegangan-regangan (Buku 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Terkait ke verifikasi standar ASTM/EN di Bab 3–4. Rujukan utama: Callister &amp; Rethwisch (2018), Bab 6; SNI 2052:2017 (2017); ASTM A516/A516M (2023).</p>
+  <p>Terkait ke verifikasi standar ASTM/EN di Bab 3–4. Rujukan utama: Callister &amp; Rethwisch (2018), Bab 6; EN 10025-2 (2019); ASTM A240/A240M (2023); ASTM A516/A516M (2023).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan nilai $R_{p1,0}$ (yang umum di Eropa untuk austenitik) dengan $R_{p0,2}$ saat memeriksa batas desain.</p>
@@ -1742,7 +1742,7 @@
   <p>Selalu lakukan konversi sebelum melakukan perbandingan lulus/gagal pada lembar kerja penerimaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC berbahasa Jepang mencantumkan `YS = 26,5 kgf/mm²` dan `TS = 44,0 kgf/mm²` → konversi: `YS = 259,9 MPa`, `TS = 431,5 MPa` (keduanya memenuhi SS400 tebal $\le 16\ \mathrm{mm}$).</p>
+  <p>Contoh: MTC berbahasa Jepang mencantumkan `YS = 26,5 kgf/mm²` dan `TS = 44,0 kgf/mm²` → konversi: `YS = 259,9 MPa`, `TS = 431,5 MPa` (keduanya memenuhi SS400 tebal $\le 16\ \mathrm{mm}$). Latihan: Terapkan aturan pada subbab <em>Konversi satuan tegangan dan pencegahan salah baca desimal</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sejarah sistem satuan CGS/Imperial.</p>
@@ -1773,7 +1773,7 @@
   <p>Cocokkan baik angka $A\%$ maupun jenis panjang ukur yang tertera pada MTC terhadap tabel standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SNI 2052:2017 BjTS 420B mensyaratkan elongasi min $14\%$ dalam panjang ukur $200\ \mathrm{mm}$ ($d\le19\ \mathrm{mm}$); nilai $15\%$ dalam $L_0=50\ \mathrm{mm}$ tidak otomatis membuktikan lolos syarat $200\ \mathrm{mm}$.</p>
+  <p>Contoh: SNI 2052:2017 BjTS 420B mensyaratkan elongasi min $14\%$ dalam panjang ukur $200\ \mathrm{mm}$ ($d\le19\ \mathrm{mm}$); nilai $15\%$ dalam $L_0=50\ \mathrm{mm}$ tidak otomatis membuktikan lolos syarat $200\ \mathrm{mm}$. Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus geometri pengurangan luas ($Z\%$) di mesin uji (Buku 05).</p>
@@ -1804,7 +1804,7 @@
   <p>Selalu cek **dua sisi batas** (minimum DAN maksimum) untuk $R_e$ dan $R_m$ pada standar yang mengaturnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel A BjTS 420B: $YS=465\ \mathrm{MPa}, TS=615\ \mathrm{MPa} \Rightarrow TS/YS=1{,}323$ (LULUS). Sampel B: $YS=558\ \mathrm{MPa}$ ($&gt;545\ \mathrm{MPa}$) dan $TS/YS=1{,}183$ ($&lt;1{,}25$) → GAGAL ganda.</p>
+  <p>Contoh: dua pelat ASTM A516 Gr 70 ($R_m=485–620\ \mathrm{MPa}$): Pelat X mencatat $R_m=590\ \mathrm{MPa}$ (LULUS) dan $R_e=315\ \mathrm{MPa}$, sedangkan Pelat Y mencatat $R_m=635\ \mathrm{MPa}$ ($+15\ \mathrm{MPa}$ di atas batas atas $620\ \mathrm{MPa}$) → GAGAL batas atas dan berisiko daktilitas turun. Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis sendi plastis struktur beton bertulang.</p>
@@ -1835,7 +1835,7 @@
   <p>Cek kolom `Direction/Orientation` (`L` / `T`) dan ketebalan aktual pelat terhadap penurunan batas $R_e$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat JIS G 3101 SS400 tebal $32\ \mathrm{mm}$ memiliki batas $R_e \ge 235\ \mathrm{MPa}$ (bukan $245\ \mathrm{MPa}$). Selain itu, jika MTC pelat lebar mencantumkan `L` padahal standar menuntut `T`, minta klarifikasi pabrik.</p>
+  <p>Contoh: pelat JIS G 3101 SS400 tebal $32\ \mathrm{mm}$ memiliki batas $R_e \ge 235\ \mathrm{MPa}$ (bukan $245\ \mathrm{MPa}$). Selain itu, jika MTC pelat lebar mencantumkan `L` padahal standar menuntut `T`, minta klarifikasi pabrik. Latihan: Terapkan aturan pada subbab <em>Arah pengambilan spesimen (longitudinal vs transversal) dan efek ketebalan</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pemotongan spesimen di bengkel uji (Buku 05).</p>
@@ -1873,7 +1873,7 @@
   <p>Gunakan korelasi hanya untuk uji kewajaran (sanity check) MTC, bukan pengganti uji tarik wajib.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: MTC baja karbon mencantumkan `Rm = 510 MPa` namun `HBW = 240` (estimasi $R_m \approx 828\ \mathrm{MPa}$). Selisih besar menandakan potensi salah ketik, salah baris heat, atau ketidakseragaman perlakuan panas → karantina.</p>
+  <p>Contoh: MTC baja karbon mencantumkan `Rm = 510 MPa` namun `HBW = 240` (estimasi $R_m \approx 828\ \mathrm{MPa}$). Selisih besar menandakan potensi salah ketik, salah baris heat, atau ketidakseragaman perlakuan panas → karantina. Latihan: Ubah satu nilai sifat mekanik pada kasus di atas mendekati batas standar, lalu putuskan status lulus/tolak beserta selisih numeriknya dalam $\mathrm{MPa}$ atau poin persen (petunjuk: pastikan kedua sisi batas minimum dan maksimum diperiksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan teknik pengukuran indentor Brinell/Rockwell/Vickers (Buku 05).</p>
@@ -1904,7 +1904,7 @@
   <p>Periksa apakah setiap lot memenuhi batas kekerasan maksimum sekaligus kondisi perlakuan panas PWHT/annealing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baut/pipa dengan kekerasan `25 HRC` untuk jalur gas asam $\mathrm{H_2S}$ GAGAL syarat NACE meski kuat tariknya memenuhi standar ASTM.</p>
+  <p>Contoh: baut/pipa dengan kekerasan `25 HRC` untuk jalur gas asam $\mathrm{H_2S}$ GAGAL syarat NACE meski kuat tariknya memenuhi standar ASTM. Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji laboratorium SSC NACE TM0177.</p>
@@ -1935,7 +1935,7 @@
   <p>Selalu cek **tiga hal**: (1) rata-rata, (2) nilai tunggal terendah, (3) suhu uji dan ukuran spesimen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel 1 `[38, 42, 35] J` → rata-rata $38{,}33\ \mathrm{J}$, min $35\ \mathrm{J}$ (**LULUS**). Sampel 2 `[35, 30, 17] J` → rata-rata $27{,}33\ \mathrm{J}$ ($\ge 27\ \mathrm{J}$), **TETAPI** 1 spesimen `17 J` ($&lt; 18{,}9\ \mathrm{J}$) → **GAGAL!**</p>
+  <p>Contoh: sampel 1 `[38, 42, 35] J` → rata-rata $38{,}33\ \mathrm{J}$, min $35\ \mathrm{J}$ (**LULUS**). Sampel 2 `[35, 30, 17] J` → rata-rata $27{,}33\ \mathrm{J}$ ($\ge 27\ \mathrm{J}$), **TETAPI** 1 spesimen `17 J` ($&lt; 18{,}9\ \mathrm{J}$) → **GAGAL!** Latihan: Evaluasi skenario satu spesimen turun $5\ \mathrm{J}$ atau $10\ \mathrm{HBW}$ dari contoh di atas, lalu verifikasi status keberterimaan terhadap aturan rata-rata dan minimum tunggal (petunjuk: periksa apakah syarat minimum individu dan kondisi perlakuan panas tetap terpenuhi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanika perpatahan atau kurva DBTT rinci (Buku 05).</p>
@@ -1966,7 +1966,7 @@
   <p>Pastikan tidak ada angka yang terlewat bila PO meminta pelaporan shear fracture atau lateral expansion.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PO menuntut uji Charpy pada $-46^\circ\mathrm{C}$ (`S5`), namun MTC melaporkan uji pada $-20^\circ\mathrm{C}$ → tidak memenuhi syarat dan wajib dikarantina.</p>
+  <p>Contoh: PO menuntut uji Charpy pada $-46^\circ\mathrm{C}$ (`S5`), namun MTC melaporkan uji pada $-20^\circ\mathrm{C}$ → tidak memenuhi syarat dan wajib dikarantina. Latihan: Terapkan aturan pada subbab <em>Verifikasi energi lateral expansion dan persentase shear fracture</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan teknik visual pengukuran persentase patahan ulet di laboratorium.</p>
@@ -1997,7 +1997,7 @@
   <p>Cocokkan kolom `Heat Treatment Condition` serta lampiran grafik/catatan suhu bila diminta PO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat SA-516 Gr 70 tebal $50\ \mathrm{mm}$ wajib `Normalized`; jika MTC mencantumkan `As-Rolled`, material melanggar syarat ASTM A516 ($t&gt;40\ \mathrm{mm}$).</p>
+  <p>Contoh: pelat SA-516 Gr 70 tebal $50\ \mathrm{mm}$ wajib `Normalized`; jika MTC mencantumkan `As-Rolled`, material melanggar syarat ASTM A516 ($t&gt;40\ \mathrm{mm}$). Latihan: Evaluasi skenario satu spesimen turun $5\ \mathrm{J}$ atau $10\ \mathrm{HBW}$ dari contoh di atas, lalu verifikasi status keberterimaan terhadap aturan rata-rata dan minimum tunggal (petunjuk: periksa apakah syarat minimum individu dan kondisi perlakuan panas tetap terpenuhi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain siklus tungku perlakuan panas industri.</p>
@@ -2035,7 +2035,7 @@
   <p>Pastikan pencocokan dilakukan hingga level `heat + lot perlakuan panas` bila material telah di-Q&amp;T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Heat `H-88412` dibagi menjadi Lot A (di-normalisasi di tungku 1) dan Lot B (di-normalisasi di tungku 2). Komposisi kimia boleh sama, tetapi hasil uji tarik Lot A dan Lot B wajib terpisah.</p>
+  <p>Contoh: Heat `H-88412` dibagi menjadi Lot A (di-normalisasi di tungku 1) dan Lot B (di-normalisasi di tungku 2). Komposisi kimia boleh sama, tetapi hasil uji tarik Lot A dan Lot B wajib terpisah. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas arsitektur database ERP secara pemrograman.</p>
@@ -2066,7 +2066,7 @@
   <p>Simulasikan skenario recall: dari satu nomor heat, daftar seluruh barang yang terpakai dan masih di gudang harus dapat ditarik dalam hitungan menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik baja mengeluarkan *safety alert* untuk Heat `X-109` karena kesalahan kimia; perusahaan yang menyimpan pohon ketertelusuran dapat segera mengisolasi 3 komponen jadi dan 2 sisa pelat tanpa membongkar seluruh stok.</p>
+  <p>Contoh: pabrik baja mengeluarkan *safety alert* untuk Heat `X-109` karena kesalahan kimia; perusahaan yang menyimpan pohon ketertelusuran dapat segera mengisolasi 3 komponen jadi dan 2 sisa pelat tanpa membongkar seluruh stok. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manajemen krisis komunikasi publik saat recall.</p>
@@ -2097,7 +2097,7 @@
   <p>Tetapkan tingkat granularitas pada PO dan sistem gudang sejak awal proyek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat badan bejana tekan wajib terlacak hingga nomor pelat unik (`Plate No.`), sedangkan baut penutup kotak listrik cukup terlacak hingga nomor lot produksi.</p>
+  <p>Contoh: pelat badan bejana tekan wajib terlacak hingga nomor pelat unik (`Plate No.`), sedangkan baut penutup kotak listrik cukup terlacak hingga nomor lot produksi. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar kode batang GS1 atau RFID perangkat keras.</p>
@@ -2122,13 +2122,13 @@
   <p>Hukum kekekalan massa: $\sum m_{\mathrm{terpakai}} + \sum m_{\mathrm{sisa}} + \sum m_{\mathrm{skrap}} \le m_{\mathrm{MTC}}$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pelat baja: $m = t \cdot b \cdot L \cdot \rho$ ($ho \approx 7.850\ \mathrm{kg/m^3}$).</p>
+  <p>Untuk batang bundar pejal baja: $m = \frac{\pi}{4} d^2 \cdot L \cdot \rho$ ($\rho = 7.850\ \mathrm{kg/m^3}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat pemotongan keluar dan massa sisa pada log stok per heat number.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu MTC mencakup 12 pelat $12\times1.500\times6.000\ \mathrm{mm}$ ($10{,}174\ \mathrm{ton}$). Jika catatan pemakaian total pabrik sudah mencapai $12{,}717\ \mathrm{ton}$ (15 pelat), jelas terjadi kelebihan alokasi 3 pelat tanpa MTC sah!</p>
+  <p>Contoh: satu MTC mencakup 12 pelat $12\times1.500\times6.000\ \mathrm{mm}$ ($10{,}174\ \mathrm{ton}$). Jika catatan pemakaian total pabrik sudah mencapai $12{,}717\ \mathrm{ton}$ (15 pelat), jelas terjadi kelebihan alokasi 3 pelat tanpa MTC sah! Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas akuntansi biaya persediaan FIFO/LIFO.</p>
@@ -2159,7 +2159,7 @@
   <p>Gunakan kartu remnant atau stempel permanen rendah-tegangan sebelum melepaskan sisa ke rak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sisa pelat SA-516 Gr 70 ($1.500\times1.200\times12\ \mathrm{mm}$, massa $169{,}56\ \mathrm{kg}$) yang tidak ditandai ulang kehilangan nilai keterlacakan dan tidak boleh dipakai pada proyek bertekanan.</p>
+  <p>Contoh: sisa pelat SA-516 Gr 70 ($1.500\times1.200\times12\ \mathrm{mm}$, massa $169{,}56\ \mathrm{kg}$) yang tidak ditandai ulang kehilangan nilai keterlacakan dan tidak boleh dipakai pada proyek bertekanan. Latihan: Terapkan aturan pada subbab <em>Manajemen sisa pelat (remnant/offcut) dan risiko pencampuran</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perangkat lunak optimasi nesting potong CNC.</p>
@@ -2190,7 +2190,7 @@
   <p>Simpan salinan cadangan digital (read-only) yang terhubung ke ID peralatan (asset tag) dan peta las (weld map).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: berkas `PO2026-0412_SA516Gr70_H88412_3.1_20261225.pdf` memudahkan audit pihak ketiga 7 tahun kemudian dibanding nama acak `scan004.pdf`.</p>
+  <p>Contoh: berkas `PO2026-0412_SA516Gr70_H88412_3.1_20261225.pdf` memudahkan audit pihak ketiga 7 tahun kemudian dibanding nama acak `scan004.pdf`. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Arsip digital dan durasi retensi dokumen mutu</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemilihan vendor cloud storage atau backup TI.</p>
@@ -2228,7 +2228,7 @@
   <p>Tentukan metode penandaan yang diizinkan di PO berdasarkan jenis paduan dan tebal dinding.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menandai pipa tipis 316L dengan spidol industri biasa berkadar klorida tinggi dapat memicu retak korosi tegangan (SCC) saat pemanasan atau operasi; wajib gunakan spidol tersertifikasi low-halogen.</p>
+  <p>Contoh: menandai pipa tipis 316L dengan spidol industri biasa berkadar klorida tinggi dapat memicu retak korosi tegangan (SCC) saat pemanasan atau operasi; wajib gunakan spidol tersertifikasi low-halogen. Latihan: Terapkan aturan pada subbab <em>Metode penandaan fisik: hard stamp, low-stress stamp, laser, dan cat</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mesin pengukir laser industri secara perangkat keras.</p>
@@ -2259,7 +2259,7 @@
   <p>Terbitkan tabel kode warna internal pabrik dan tempelkan di rak gudang; selalu pasangkan dengan tag/stempel heat number.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pemasok A memberi ujung hijau untuk SS400 sementara pemasok B memberi ujung hijau untuk S355J2 → jika hanya mengandalkan cat, risiko salah ambil sangat tinggi.</p>
+  <p>Contoh: pemasok A memberi ujung hijau untuk SS400 sementara pemasok B memberi ujung hijau untuk S355J2 → jika hanya mengandalkan cat, risiko salah ambil sangat tinggi. Latihan: Terapkan aturan pada subbab <em>Sistem kode warna (color coding) dan batas keandalannya</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas spesifikasi teknis cat epoxy tahan cuaca.</p>
@@ -2290,7 +2290,7 @@
   <p>Sediakan stasiun penandaan langsung di sebelah mesin potong (plasma/laser/band saw).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa `6 m` berheat `P-552` dipotong menjadi 3 spool masing-masing `1,8 m` dan sisa `0,6 m`. Keempat segmen wajib diberi tanda `316L / P-552` sebelum pemotongan selesai.</p>
+  <p>Contoh: pipa `6 m` berheat `P-552` dipotong menjadi 3 spool masing-masing `1,8 m` dan sisa `0,6 m`. Keempat segmen wajib diberi tanda `316L / P-552` sebelum pemotongan selesai. Latihan: Terapkan aturan pada subbab <em>Prosedur resmi transfer tanda (mark transfer) saat pemotongan</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengoperasian mesin potong plasma atau gergaji pita.</p>
@@ -2321,7 +2321,7 @@
   <p>Pastikan perubahan heat number di tengah sambungan langsung tercatat pada peta las *as-built*.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sambungan las pipa W-14 menghubungkan pipa Heat `P-552` ke flensa Heat `F-901` menggunakan kawat las Lot `ER316L-77`. Semua nomor terikat pada satu baris catatan QA.</p>
+  <p>Contoh: sambungan las pipa W-14 menghubungkan pipa Heat `P-552` ke flensa Heat `F-901` menggunakan kawat las Lot `ER316L-77`. Semua nomor terikat pada satu baris catatan QA. Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik pengelasan atau inspeksi radiografi (RT) hasil las.</p>
@@ -2352,7 +2352,7 @@
   <p>Sertakan titik cek `Verify Heat Mark Intact` pada lembar perintah kerja (*traveler*) setelah setiap operasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros 4140 yang dibubut sepanjang tubuhnya dipindahkan tanda heat-nya ke muka ujung datar (end face) dan dikaitkan dengan label logam tahan panas sebelum masuk perlakuan panas.</p>
+  <p>Contoh: poros 4140 yang dibubut sepanjang tubuhnya dipindahkan tanda heat-nya ke muka ujung datar (end face) dan dikaitkan dengan label logam tahan panas sebelum masuk perlakuan panas. Latihan: Terapkan aturan pada subbab <em>Penanganan kondisi khusus: blasting, coating, dan pemesinan CNC</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas parameter kekasaran permukaan blasting Sa 2.5.</p>
@@ -2390,7 +2390,7 @@
   <p>Gunakan formulir checklist satu halaman yang ditandatangani bersama oleh penerima gudang dan inspektur QA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pengiriman 10 pelat S355J2 lolos langkah 1–4, namun gagal langkah 6 karena nilai `Al = 0,008%` ($&lt; 0{,}020\%$ tanpa pengikat nitrogen lain) → ditahan di area karantina.</p>
+  <p>Contoh: pengiriman 10 pelat S355J2 lolos langkah 1–4, namun gagal langkah 6 karena nilai `Al = 0,008%` ($&lt; 0{,}020\%$ tanpa pengikat nitrogen lain) → ditahan di area karantina. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Daftar periksa 7 langkah penerimaan material masuk</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur logistik bongkar muat derek/forklift.</p>
@@ -2421,7 +2421,7 @@
   <p>Pasang label yang mudah terbaca dan kunci status sistem ERP agar material Hold/Reject tidak dapat di-issue ke produksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batang 316L datang tanpa stempel heat number di ujungnya meski MTC 3.1 terlampir → status **Karantina (Hold)**, bukan langsung Tolak, menunggu verifikasi PMI dan konfirmasi pabrik.</p>
+  <p>Contoh: batang 316L datang tanpa stempel heat number di ujungnya meski MTC 3.1 terlampir → status **Karantina (Hold)**, bukan langsung Tolak, menunggu verifikasi PMI dan konfirmasi pabrik. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Tiga keputusan penerimaan: Terima (Accepted), Karantina (Hold), dan Tolak (Rejected)</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyelesaian sengketa kontrak pengembalian barang.</p>
@@ -2452,7 +2452,7 @@
   <p>Untuk komponen kritis keselamatan, lakukan **100% verifikasi identitas/PMI**, bukan sampling acak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lot $N=50$ batang berisi $K=5$ batang salah grade: jika diambil $n=3$, peluang lolos $P=72{,}40\%$; untuk $n=5$, $P=57{,}66\%$; bahkan untuk $n=10$, peluang lolos masih $31{,}06\%$!</p>
+  <p>Contoh: lot $N=50$ batang berisi $K=5$ batang salah grade: jika diambil $n=3$, peluang lolos $P=72{,}40\%$; untuk $n=5$, $P=57{,}66\%$; bahkan untuk $n=10$, peluang lolos masih $31{,}06\%$! Latihan: Hitung ulang massa teoritis bila jumlah unit pada kasus di atas bertambah $20\%$, lalu tentukan apakah total massa pengiriman melampaui kapasitas tercatat pada sertifikat heat (petunjuk: kalikan massa teoritis awal dengan $1{,}20$ dan bandingkan terhadap massa heat MTC).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan tabel AQL ISO 2859-1 penuh.</p>
@@ -2483,7 +2483,7 @@
   <p>Ukur ketebalan aktual di minimal 3 titik acak menggunakan jangka sorong/mikrometer/UT thickness gauge.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat nominal `12 mm` dipesan menurut ASTM A20; toleransi bawah pelat umumnya `-0,3 mm` ($11{,}7\ \mathrm{mm}$). Jika terbaca $11{,}2\ \mathrm{mm}$, status **Tolak/NCR**.</p>
+  <p>Contoh: pelat nominal `12 mm` dipesan menurut ASTM A20; toleransi bawah pelat umumnya `-0,3 mm` ($11{,}7\ \mathrm{mm}$). Jika terbaca $11{,}2\ \mathrm{mm}$, status **Tolak/NCR**. Latihan: Terapkan aturan pada subbab <em>Pemeriksaan kondisi fisik awal: karat, laminasi, dimensi, dan cacat permukaan</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan teknik inspeksi NDT laminasi internal (Buku 05).</p>
@@ -2514,7 +2514,7 @@
   <p>Terapkan blokir otomatis sistem (*system gate*) sehingga kode Hold/Reject tidak bisa dipilih operator gudang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lot baru diterima sebagai `GRN-2026-088` berstatus `QA-HOLD`; setelah verifikasi MTC + PMI tuntas, QA mengubah status ke `UNRESTRICTED` untuk produksi.</p>
+  <p>Contoh: lot baru diterima sebagai `GRN-2026-088` berstatus `QA-HOLD`; setelah verifikasi MTC + PMI tuntas, QA mengubah status ke `UNRESTRICTED` untuk produksi. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Pencatatan penerimaan dan pembaruan status pada sistem ERP/WMS</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konfigurasi teknis perangkat lunak SAP/Oracle.</p>
@@ -2552,7 +2552,7 @@
   <p>Hindari pernyataan subjektif seperti 'kualitas kurang bagus'; selalu tulis angka dan pasal spesifik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Pelat SA-516 Gr 70 Heat H-902 menunjukkan elongasi $18\%$ (ukur $50\ \mathrm{mm}$), di bawah syarat minimum $21\%$ per ASTM A516/A516M untuk $t=25\ \mathrm{mm}$.'</p>
+  <p>Contoh: 'Pelat SA-516 Gr 70 Heat H-902 menunjukkan elongasi $18\%$ (ukur $50\ \mathrm{mm}$), di bawah syarat minimum $21\%$ per ASTM A516/A516M untuk $t=25\ \mathrm{mm}$.' Latihan: Hitung ulang $CE_{\mathrm{IIW}}$ untuk lot pembanding dengan kenaikan $\mathrm{C}$ sebesar $+0{,}03\%$ dan tentukan apakah masih memenuhi batas $\le 0{,}43$ (petunjuk: setiap $+0{,}03\%$ $\mathrm{C}$ menaikkan $CE_{\mathrm{IIW}}$ sebesar $+0{,}0300$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas investigasi akar masalah 8D penuh di pabrik pemasok (Buku 60).</p>
@@ -2583,7 +2583,7 @@
   <p>Buat jejak keputusan permanen di dossier peralatan untuk setiap barang berstatus Use-As-Is atau Re-grade.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pelat S355J2 dengan $\mathrm{C}=0{,}19\%$ gagal uji Charpy $-20^\circ\mathrm{C}$ namun memenuhi $+20^\circ\mathrm{C}$ dapat di-*re-grade* menjadi S355JR untuk struktur dalam ruang non-kritis setelah persetujuan tertulis.</p>
+  <p>Contoh: pelat S355J2 dengan $\mathrm{C}=0{,}19\%$ gagal uji Charpy $-20^\circ\mathrm{C}$ namun memenuhi $+20^\circ\mathrm{C}$ dapat di-*re-grade* menjadi S355JR untuk struktur dalam ruang non-kritis setelah persetujuan tertulis. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Empat opsi disposisi: Use-As-Is, Rework/Repair, Return/Scrap, dan Re-grade</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur hukum ganti rugi komersial.</p>
@@ -2614,7 +2614,7 @@
   <p>Bersihkan karat, cat, dan lapisan oksida lokal sebelum pembacaan PMI agar hasil kimia akurat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: XRF langsung memisahkan 304 (`Mo &lt; 0,2%`) dari 316 (`Mo ≈ 2,1%`), tetapi **tidak** bisa membedakan 304 ($\mathrm{C}\le0{,}08\%$) dari 304L ($\mathrm{C}\le0{,}030\%$); pembedaan itu butuh OES atau MTC sah.</p>
+  <p>Contoh: XRF langsung memisahkan 304 (`Mo &lt; 0,2%`) dari 316 (`Mo ≈ 2,1%`), tetapi **tidak** bisa membedakan 304 ($\mathrm{C}\le0{,}08\%$) dari 304L ($\mathrm{C}\le0{,}030\%$); pembedaan itu butuh OES atau MTC sah. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Peran dan batas Positive Material Identification (PMI: XRF &amp; OES)</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fisika sinar-X fluoresensi atau kalibrasi laboratorium alat PMI (Buku 05).</p>
@@ -2645,7 +2645,7 @@
   <p>Tolak MTC yang mencantumkan hasil ulang tanpa menjelaskan alasan kegagalan awal dan pasal izin retest-nya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu uji Charpy dari set awal menunjukkan rata-rata $24\ \mathrm{J}$ (di bawah $27\ \mathrm{J}$). Sesuai aturan retest, harus diambil set baru dan memenuhi batas tanpa menyembunyikan angka gagal pertama.</p>
+  <p>Contoh: satu uji Charpy dari set awal menunjukkan rata-rata $24\ \mathrm{J}$ (di bawah $27\ \mathrm{J}$). Sesuai aturan retest, harus diambil set baru dan memenuhi batas tanpa menyembunyikan angka gagal pertama. Latihan: Terapkan aturan pada subbab <em>Aturan uji ulang (retest) resmi menurut ASTM A20 dan EN 10025</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan statistika variabilitas uji tarik.</p>
@@ -2676,7 +2676,7 @@
   <p>Tinjau tren NCR per kuartal untuk menentukan apakah pemasok perlu dinaikkan tingkat inspeksinya (mis. dari 3.1 ke 3.2 atau witness test).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika pemasok mengalami 3 kasus MTC tidak lengkap dalam 6 bulan, tingkat pengawasan penerimaan otomatis dinaikkan menjadi 100% hold &amp; verifikasi ke pabrik asal.</p>
+  <p>Contoh: jika pemasok mengalami 3 kasus MTC tidak lengkap dalam 6 bulan, tingkat pengawasan penerimaan otomatis dinaikkan menjadi 100% hold &amp; verifikasi ke pabrik asal. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Penutupan NCR, pembaruan dossier, dan umpan balik ke skor pemasok</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan sistem audit pemasok penuh ISO 9001 (Buku 60).</p>
@@ -2714,7 +2714,7 @@
   <p>Tolak segera setiap sertifikat yang kolom angka wajibnya berisi `-`, `N/A`, tanda strip panjang, atau hanya kata `OK`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dokumen bertajuk `Mill Test Certificate 3.1` hanya menampilkan baris standar spesifikasi min/max tanpa kolom `Actual Result` untuk Heat terkait → secara fungsional adalah sertifikat kosong.</p>
+  <p>Contoh: dokumen bertajuk `Mill Test Certificate 3.1` hanya menampilkan baris standar spesifikasi min/max tanpa kolom `Actual Result` untuk Heat terkait → secara fungsional adalah sertifikat kosong. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Anatomi 'sertifikat kosong' dan dokumen kepatuhan tanpa bukti uji</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penindakan hukum pidana pemalsuan dokumen.</p>
@@ -2745,7 +2745,7 @@
   <p>Bila menemukan ≥2 tanda bahaya, bekukan lot dan kirim permintaan konfirmasi langsung ke departemen QA pabrik produsen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua pengiriman dengan Heat `A-101` dan `A-209` menampilkan angka uji tarik `492,3 MPa` dan kimia 10 unsur yang identik hingga 3 angka desimal → probabilitas terjadi alami nyaris nol; indikasi kuat salin-tempel palsu.</p>
+  <p>Contoh: dua pengiriman dengan Heat `A-101` dan `A-209` menampilkan angka uji tarik `492,3 MPa` dan kimia 10 unsur yang identik hingga 3 angka desimal → probabilitas terjadi alami nyaris nol; indikasi kuat salin-tempel palsu. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Tanda bahaya visual dan numerik pada MTC palsu atau dimodifikasi</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perangkat lunak forensik metadata PDF tingkat lanjut.</p>
@@ -2776,7 +2776,7 @@
   <p>Wajibkan pemeriksaan silang `Work Order` vs `Heat Mark` pada benda kerja sebelum operasi potong pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua tumpukan batang bundar AISI 1045 dan AISI 4140 diletakkan bersebelahan; operator mengambil batang dari tumpukan kiri tanpa mengecek ujung stempel. Produk lolos MTC di gudang, tetapi **gagal fatal** di lapangan.</p>
+  <p>Contoh: dua tumpukan batang bundar AISI 1045 dan AISI 4140 diletakkan bersebelahan; operator mengambil batang dari tumpukan kiri tanpa mengecek ujung stempel. Produk lolos MTC di gudang, tetapi **gagal fatal** di lapangan. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Pola kesalahan manusia: menukar grade di gudang dan lantai produksi</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain psikologi ergonomi pabrik.</p>
@@ -2807,7 +2807,7 @@
   <p>Ketik ulang alamat situs web resmi pabrik secara manual dari sumber terpercaya, jangan asal mengeklik tautan asing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: QR pada MTC mengarah ke domain mirip nama pabrik baja (mis. akhiran `.co` tak dikenal, bukan domain resmi korporat) → segera eskalasi sebagai dugaan pemalsuan.</p>
+  <p>Contoh: QR pada MTC mengarah ke domain mirip nama pabrik baja (mis. akhiran `.co` tak dikenal, bukan domain resmi korporat) → segera eskalasi sebagai dugaan pemalsuan. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Verifikasi langsung ke pabrik (mill verification) dan portal QR/e-MTC</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas infrastruktur keamanan siber e-MTC.</p>
@@ -2838,7 +2838,7 @@
   <p>Tempelkan daftar periksa 10 poin ini di meja inspeksi penerimaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat audit 10 poin pada lot pipa baru ditemukan (2) kronologi janggal dan (9) nilai HBW tidak selaras dengan Rm → lot langsung dibekukan sebelum sempat masuk lini las.</p>
+  <p>Contoh: saat audit 10 poin pada lot pipa baru ditemukan (2) kronologi janggal dan (9) nilai HBW tidak selaras dengan Rm → lot langsung dibekukan sebelum sempat masuk lini las. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Daftar periksa audit cepat 10 poin anti-penipuan material</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan audit mutu pemasok penuh (Buku 60).</p>
@@ -2876,7 +2876,7 @@
   <p>Lakukan review teknis (*technical PO review*) oleh QA/insinyur material sebelum PO diterbitkan ke pemasok.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membandingkan PO buruk `'Plate 25 mm A516 Gr 70 + cert'` (tanpa edisi, kondisi pasok, S5, batas CE, dan tipe EN 10204) vs PO lengkap 7 elemen yang menghilangkan ruang tafsir ganda.</p>
+  <p>Contoh: membandingkan PO buruk `'Plate 25 mm A516 Gr 70 + cert'` (tanpa edisi, kondisi pasok, S5, batas CE, dan tipe EN 10204) vs PO lengkap 7 elemen yang menghilangkan ruang tafsir ganda. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Anatomi klausul material lengkap pada Purchase Order (PO)</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klausul hukum pengiriman Incoterms atau syarat pembayaran.</p>
@@ -2907,7 +2907,7 @@
   <p>Batasi jumlah perantara pada material berisiko tinggi dan cantumkan klausul wajib lampirkan *original mill certificate*.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk pembelian pelat bejana tekan melalui stokis, PO wajib menyatakan 'copy of original mill EN 10204 3.1 required; re-typed trader certificate NOT accepted'.</p>
+  <p>Contoh: untuk pembelian pelat bejana tekan melalui stokis, PO wajib menyatakan 'copy of original mill EN 10204 3.1 required; re-typed trader certificate NOT accepted'. Latihan: Terapkan aturan pada subbab <em>Perbedaan membeli langsung dari pabrik (mill) vs stokis/distributor</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas negosiasi harga minimum order quantity (MOQ) pabrik.</p>
@@ -2938,7 +2938,7 @@
   <p>Minta satu sampel MTC asli dari heat terdahulu saat menyeleksi pemasok baru untuk mengecek kelengkapan formatnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: calon stokis yang tidak mampu menunjukkan prosedur pemisahan rak sisa pelat dan contoh MTC 3.1 asli tidak boleh dimasukkan ke AVL untuk komponen bertekanan.</p>
+  <p>Contoh: calon stokis yang tidak mampu menunjukkan prosedur pemisahan rak sisa pelat dan contoh MTC 3.1 asli tidak boleh dimasukkan ke AVL untuk komponen bertekanan. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Pengantar kualifikasi pemasok berbasis risiko dokumen (AVL/AML)</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas daftar periksa audit ISO 9001 penuh di lokasi pemasok (milik Buku 60 Teknik Produksi dan Manufaktur).</p>
@@ -2969,7 +2969,7 @@
   <p>Lakukan verifikasi *draft* MTC **sebelum** truk diberangkatkan untuk menghindari biaya bongkar muat dan pengembalian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: meminta pemasok mengirim scan MTC 3.1 dua hari sebelum jadwal kirim berhasil menangkap kesalahan `S5 (-20 °C)` alih-alih `(-46 °C)` tanpa ongkos kirim balik.</p>
+  <p>Contoh: meminta pemasok mengirim scan MTC 3.1 dua hari sebelum jadwal kirim berhasil menangkap kesalahan `S5 (-20 °C)` alih-alih `(-46 °C)` tanpa ongkos kirim balik. Latihan: Terapkan aturan pada subbab <em>Menyusun Inspection and Test Plan (ITP) ringkas untuk pengadaan material</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengelolaan proyek EPC atau jadwal pengadaan global.</p>
@@ -3000,7 +3000,7 @@
   <p>Koordinasikan klausul teknis dengan tim hukum/pengadaan agar selaras dengan syarat kontrak utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: klausa PO memberi hak melakukan check-analysis OES pada 1 sampel acak; bila kadar C melebihi batas spesifikasi, seluruh lot dikembalikan atas beban pemasok.</p>
+  <p>Contoh: klausa PO memberi hak melakukan check-analysis OES pada 1 sampel acak; bila kadar C melebihi batas spesifikasi, seluruh lot dikembalikan atas beban pemasok. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Klausul hak akses verifikasi, PMI, dan penolakan tanpa biaya</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memberi nasihat hukum litigasi kontrak.</p>
@@ -3032,13 +3032,13 @@
   <p>Kasus: PO meminta 12 pelat `25×1500×6000 mm SA-516 Gr 70 Normalized + S5 (-46 °C) + max CE(IIW)=0,43 + EN 10204 3.1`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Audit kuantitatif: $CE_{\mathrm{IIW}}=0{,}4203$ ($\le 0{,}43$), $P_{cm}=0{,}2910$, $R_e \ge 260\ \mathrm{MPa}$, $R_m=485–620\ \mathrm{MPa}$, $A\% \ge 21\%$, dan verifikasi Charpy $-46^\circ\mathrm{C}$.</p>
+  <p>Audit kuantitatif dari komposisi contoh ($\mathrm{C}=0{,}22\%, \mathrm{Si}=0{,}28\%, \mathrm{Mn}=1{,}08\%, \mathrm{Cr}=0{,}04\%, \mathrm{Mo}=0{,}02\%, \mathrm{V}=0{,}005\%, \mathrm{Ni}=0{,}05\%, \mathrm{Cu}=0{,}06\%$): $CE_{\mathrm{IIW}}=0{,}4203$ ($\le 0{,}43$), $P_{cm}=0{,}2910$, $R_e \ge 260\ \mathrm{MPa}$, $R_m=485–620\ \mathrm{MPa}$, $A\% \ge 21\%$, dan verifikasi Charpy $-46^\circ\mathrm{C}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Rekonsiliasi massa teoritis, cek stempel heat number rendah-tegangan, cek tanda tangan independen, lalu tetapkan status Accepted.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perhitungan tebal desain bejana ($P=2{,}0\ \mathrm{MPa}, R=800\ \mathrm{mm}, E=0{,}85$) membuktikan kebutuhan $13{,}78\ \mathrm{mm}$ pada SA-516 Gr 70 vs $16{,}57\ \mathrm{mm}$ pada SA-36 (+20,2%), menegaskan mengapa substitusi terlarang.</p>
+  <p>Contoh: perhitungan tebal desain bejana ($P=2{,}0\ \mathrm{MPa}, R=800\ \mathrm{mm}, E=0{,}85$) membuktikan kebutuhan $13{,}78\ \mathrm{mm}$ pada SA-516 Gr 70 vs $16{,}57\ \mathrm{mm}$ pada SA-36 (+20,2%), menegaskan mengapa substitusi terlarang. Latihan: Susun satu kalimat klausul verifikasi atau keputusan disposisi untuk kasus <em>Studi kasus 1: Penerimaan pelat bejana tekan SA-516 Gr 70</em> dengan mencantumkan kriteria lulus numerik dan dokumen bukti yang wajib dilampirkan (petunjuk: hindari kata umum seperti &ldquo;standar&rdquo; atau &ldquo;sesuai&rdquo; tanpa nomor spesifikasi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan desain nosel atau pengelasan penuh ASME VIII.</p>
@@ -3069,7 +3069,7 @@
   <p>Keluarkan penolakan substitusi tertulis dan rekomendasikan alternatif setara/lebih tinggi (mis. SM400B/S355J2 dengan evaluasi las).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil keputusan TQ terdokumentasi mencegah penurunan faktor keamanan $14{,}55\%$ dan potensi retak dingin sambungan las.</p>
+  <p>Contoh: hasil keputusan TQ terdokumentasi mencegah penurunan faktor keamanan $14{,}55\%$ dan potensi retak dingin sambungan las. Latihan: Terapkan aturan pada subbab <em>Studi kasus 2: Mencegah substitusi S275JR menjadi SS400 dan jebakan CE</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas redesain struktur baja dengan profil lebih tebal.</p>
@@ -3100,7 +3100,7 @@
   <p>Terbitkan NCR, pisahkan 5 batang merah untuk RTV, dan tingkatkan pemasok ke pengawasan ketat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: inspeksi 100% XRF menyelamatkan lini pipa kimia dari kegagalan korosi klorida yang takkan terdeteksi bila hanya mengandalkan sampling 3 batang.</p>
+  <p>Contoh: inspeksi 100% XRF menyelamatkan lini pipa kimia dari kegagalan korosi klorida yang takkan terdeteksi bila hanya mengandalkan sampling 3 batang. Latihan: Buat daftar 3 poin audit cepat untuk kasus pada subbab <em>Studi kasus 3: Investigasi campur grade 304L vs 316L dan MTC meragukan</em> dan tetapkan tindakan disposisi bila satu poin gagal diverifikasi (petunjuk: wajib tahan di area karantina sebelum pelepasan produksi hingga bukti independen diterima).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas investigasi litigasi ganti rugi antar perusahaan.</p>
@@ -3131,7 +3131,7 @@
   <p>Gunakan Buku 11 sebagai gerbang pertama sebelum melangkah ke seleksi aplikasi komponen atau audit vendor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat menyusun studi kasus bilah turbin/rangka sepeda (Buku 12), keandalan data sifat material selalu bersandar pada kepatuhan spesifikasi dan MTC yang dibahas di Buku 11.</p>
+  <p>Contoh: saat menyusun studi kasus bilah turbin/rangka sepeda (Buku 12), keandalan data sifat material selalu bersandar pada kepatuhan spesifikasi dan MTC yang dibahas di Buku 11. Latihan: Terapkan aturan pada subbab <em>Jembatan ke Buku 10, Buku 12, Buku 05, dan Buku 60</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak merangkum isi bab dari buku-buku tetangga.</p>
@@ -3162,7 +3162,7 @@
   <p>Gunakan daftar ini sebagai titik awal penulisan naskah penuh dan verifikasi pembaruan edisi standar sebelum terbit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rujukan utama meliputi Bringas (*Handbook of Comparative World Steel Standards*, 5th ed., ASTM International, 2016, ISBN `978-0-8031-7077-3` / 3rd ed. DS67C-EB `978-0-8031-8674-3`), Callister &amp; Rethwisch (10th ed., Wiley, 2018, ISBN `978-1-119-40549-8`), EN 10204:2004, ISO 10474:2013, ASTM A516/A516M, ASTM A6/A6M, ASTM A20/A20M, ASTM E527, EN 10025-2, EN 10028-2, JIS G 3101, JIS G 4051, dan SNI 2052:2017.</p>
+  <p>Contoh: rujukan utama meliputi Bringas (*Handbook of Comparative World Steel Standards*, 5th ed., ASTM International, 2016, ISBN `978-0-8031-7077-3` / 3rd ed. DS67C-EB `978-0-8031-8674-3`), Callister &amp; Rethwisch (10th ed., Wiley, 2018, ISBN `978-1-119-40549-8`), EN 10204:2004, ISO 10474:2013, ASTM A516/A516M, ASTM A6/A6M, ASTM A20/A20M, ASTM E527, EN 10025-2, EN 10028-2, JIS G 3101, JIS G 4051, dan SNI 2052:2017. Latihan: Terapkan aturan pada subbab <em>Peta referensi primer, buku teks, dan standar terverifikasi</em> ke satu baris PO tiruan, identifikasi parameter wajib yang paling rawan terlewat, dan tuliskan kriteria terima/tolak yang terukur (petunjuk: cocokkan nomor standar, kelas/grade, kondisi pasokan, dan jenis dokumen inspeksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan pustaka tak terverifikasi atau tautan tidak resmi.</p>
