@@ -1,2455 +1,1516 @@
-<h1>Blueprint Buku 31: Biomassa dan Biogas: Konversi Energi dari Organik</h1>
+<h1>Biomassa dan Biogas: Konversi Energi dari Organik</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku 31 membahas pembangkit listrik dan energi panas berbasis biomassa dan biogas: karakterisasi jenis biomassa (kayu, limbah pertanian, limbah industri kelapa sawit dan sekam padi), kandungan air serta nilai kalor bawah (LHV) dan atas (HHV), jalur konversi termokimia (pembakaran langsung stoker dan fluidized bed, gasifikasi, pirolisis, torefaksi) dan biokimia (anaerobic digestion/biogas dan fermentasi pengantar), co-firing biomassa dengan batubara, PLTBm dan PLTBg di Indonesia, emisi pembakaran biomassa (partikulat, NOx, SOx, CO), serta keberlanjutan bahan baku dan pengantar bioliquid. Tidak membahas detail kimia reaktor katalitik, produksi biofuel skala industri penuh, emisi mesin kendaraan (Buku 20), atau bahan bakar nabati mesin bakar dalam (Buku 23).</p>
+<h2>Identitas dan Ruang Lingkup Buku 31</h2>
 
-<h2>Daftar Rujukan Utama</h2>
-<ol>
-  <li>Basu, P. (2018). <em>Biomass Gasification, Pyrolysis and Torrefaction: Practical Design and Theory</em> (ed. ke-3). Elsevier / Academic Press. ISBN <code>978-0-12-812992-0</code>. https://shop.elsevier.com/books/biomass-gasification-pyrolysis-and-torrefaction/basu/978-0-12-812992-0</li>
-  <li>Wellinger, A., Murphy, J. D., & Baxter, D. (Ed.). (2013). <em>The Biogas Handbook: Science, Production and Applications</em>. Woodhead Publishing / Elsevier. ISBN <code>978-0-85709-498-8</code>. https://shop.elsevier.com/books/the-biogas-handbook/wellinger/978-0-85709-498-8</li>
-  <li>Twidell, J. (2021). <em>Renewable Energy Resources</em> (ed. ke-4). Routledge. ISBN <code>978-0-415-63358-1</code>. https://www.routledge.com/Renewable-Energy-Resources/Twidell/p/book/9780415633581</li>
-</ol>
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 03. Konversi Energi dan Termofluida<br>
+<strong>Rumpun:</strong> Pembangkit Daya Termal dan Mesin Energi Terbarukan<br>
+<strong>Level Pembaca:</strong> Mahasiswa teknik mesin, praktisi pembangkit daya, dan insinyur energi terbarukan.<br>
+<strong>Cakupan Utama:</strong> Sifat fisik dan kalor biomassa (kayu, limbah pertanian, limbah kelapa sawit, sekam padi), praperlakuan, stoikiometri dan efisiensi pembakaran langsung (stoker dan fluidized bed), masalah abu/alkali/korosi klorida, gasifikasi dan pembersihan syngas, pirolisis (biochar dan bio-oil), pencernaan anaerobik (biogas dan POME), pengantar fermentasi dan bioliquid untuk burner, co-firing batubara-biomassa (Permen ESDM No. 12/2023), konfigurasi PLTBm dan PLTBg di Indonesia, pengendalian emisi cerobong (Permen LHK No. P.15/2019), keberlanjutan, analisis tekno-ekonomi, dan keselamatan operasi.</p>
+
+<p><strong>Batas Cakupan:</strong> Buku ini membahas konversi energi biomassa padat dan biogas untuk pembangkit listrik/panas stasioner (PLTBm, PLTBg, dan co-firing PLTU) serta pengantar bioliquid pada burner boiler. Buku ini <strong>tidak</strong> membahas emisi gas buang mesin kendaraan (dicakup pada Buku 20 cabang Konversi Energi dan Termofluida), <strong>tidak</strong> membahas bahan bakar nabati teresterifikasi untuk mesin kendaraan (dicakup pada Buku 23 cabang Konversi Energi dan Termofluida), <strong>tidak</strong> membahas perancangan detail siklus Rankine turbin uap penuh (dicakup pada Buku 25), serta <strong>tidak</strong> membahas kimia sintesis biofuel skala kilang industri atau kinetika reaktor kimia penuh.</p>
 
 <h2>Daftar Bab Buku 31</h2>
 
 <details>
-<summary><h2>Bab 1: Peta Biomassa dan Biogas sebagai Energi Terbarukan</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Peta Biomassa dan Biogas sebagai Energi Terbarukan: Membedakan karbon biogenik terbarukan dari karbon fosil dalam neraca emisi gas rumah kaca hingga Menjelaskan tantangan logistik volume penyimpanan dan transportasi bahan baku organik.</p>
-<details>
-<summary><h3>A. Pengertian biomassa, bioenergi, dan siklus karbon biogenik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.A: Membedakan karbon biogenik terbarukan dari karbon fosil dalam neraca emisi gas rumah kaca. Batas: Tidak membahas perhitungan perdagangan kredit karbon internasional.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan karbon biogenik terbarukan dari karbon fosil dalam neraca emisi gas rumah kaca.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biomassa sebagai materi organik non-fosil dari fotosintesis</li>
-    <li>Siklus karbon biogenik tertutup vs pelepasan karbon fosil satu arah</li>
-    <li>Peran energi matahari tersimpan dalam ikatan kimia karbohidrat dan lignin</li>
-    <li>Kapan biomassa benar-benar bersifat netral karbon (pertumbuhan ulang seimbang)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biomassa adalah seluruh bahan organik berasal dari tumbuhan atau hewan yang dapat dimanfaatkan sebagai sumber energi, sedangkan bioenergi mencakup panas, listrik, maupun bahan bakar turunannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Reaksi fotosintesis ringkas: $6\text{CO}_2 + 6\text{H}_2\text{O} + h\nu \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pembakaran $1$ ton pelet kayu kering melepaskan sekitar $1,8$ ton $\text{CO}_2$ biogenik; bila hutan ditanam kembali secara berkelanjutan, jumlah setara akan diserap ulang dalam siklus pertumbuhan. Latihan: mengapa pembakaran biomassa dari pembukaan hutan primer tidak netral karbon? Jawaban: karena cadangan karbon yang tersimpan ratusan tahun terlepas sekaligus tanpa penyerapan ulang sepadan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan perdagangan kredit karbon internasional.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar seluruh pembahasan Buku 31. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua pembakaran biomassa otomatis bebas emisi karbon tanpa memeriksa asal bahan bakunya.</p>
-</details>
-<details>
-<summary><h3>B. Klasifikasi sumber biomassa: kayu, limbah pertanian, dan limbah industri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Mengelompokkan bahan baku biomassa berdasarkan sifat fisik, kadar air, dan ketersediaannya. Batas: Tidak membahas budidaya tanaman energi secara agronomi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengelompokkan bahan baku biomassa berdasarkan sifat fisik, kadar air, dan ketersediaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biomassa berkayu: serbuk gergaji, serpihan kayu (wood chip), pelet, kayu energi</li>
-    <li>Limbah pertanian: sekam padi, jerami, tongkol jagung, bagas tebu</li>
-    <li>Limbah agroindustri: cangkang sawit (PKS), tandan kosong (EFB), serat (fiber), POME</li>
-    <li>Limbah organik basah: kotoran ternak, lumpur IPAL, sampah organik kota</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jenis biomassa menentukan jalur konversi terbaiknya: bahan baku kering cocok untuk proses termokimia (pembakaran, gasifikasi, pirolisis), sedangkan bahan baku basah cocok untuk pencernaan anaerobik (biogas).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan praktis awal: kadar air $MC &lt; 30\% \rightarrow$ termokimia; $MC &gt; 50\% \rightarrow$ biokimia (biogas).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: limbah cair pabrik kelapa sawit (POME) dengan kadar air $&gt; 90\%$ tidak ekonomis dibakar langsung, tetapi sangat ideal diumpankan ke reaktor biogas. Sebaliknya, cangkang sawit (PKS) berkadar air $\approx 12\%$ sangat bernilai untuk boiler PLTBm. Latihan: jalur konversi mana yang cocok untuk kotoran sapi segar ($MC \approx 85\%$)? Jawaban: pencernaan anaerobik (biogas).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas budidaya tanaman energi secara agronomi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menentukan pemilihan teknologi di Bab 4 sampai Bab 9. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membakar limbah sangat basah langsung di tungku tanpa pengeringan atau seleksi jalur biokimia.</p>
-</details>
-<details>
-<summary><h3>C. Keunggulan dispatchable bioenergi dibanding surya dan angin</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Menjelaskan peran strategis PLTBm dan PLTBg sebagai pembangkit beban dasar (baseload) terbarukan. Batas: Tidak membahas sistem penyimpanan baterai (BESS).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan peran strategis PLTBm dan PLTBg sebagai pembangkit beban dasar (baseload) terbarukan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kemampuan penyimpanan energi secara alami dalam bentuk stok bahan baku</li>
-    <li>Faktor kapasitas (capacity factor) tipikal PLTBm ($65\text{--}85\%$) vs surya ($15\text{--}20\%$)</li>
-    <li>Kemampuan mengatur output sesuai beban (dispatchable)</li>
-    <li>Sinergi dengan energi intermiten dalam jaringan listrik pulau</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berbeda dari surya dan angin yang bergantung pada cuaca harian, pembangkit biomassa dan biogas dapat beroperasi 24 jam selama pasokan bahan bakunya dikelola stabil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Faktor kapasitas: $CF = \frac{E_{\text{aktual (MWh/tahun)}}}{P_{\text{terpasang (MW)}} \times 8760}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTBm $10$ MW yang beroperasi setara $6500$ jam penuh setahun menghasilkan $65.000$ MWh dengan $CF = 6500/8760 \approx 74,2\%$. Latihan: berapa kali lipat energi tahunannya dibanding PLTS $10$ MW dengan $CF = 18\%$? Jawaban: sekitar $74,2/18 \approx 4,1$ kali lipat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem penyimpanan baterai (BESS).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi peta bauran energi Bab 12. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai keekonomian pembangkit hanya dari Rp/MW terpasang tanpa melihat faktor kapasitas tahunan.</p>
-</details>
-<details>
-<summary><h3>D. Struktur kimia biomassa: selulosa, hemiselulosa, dan lignin</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Menghubungkan komposisi biopolimer dinding sel terhadap nilai kalor dan kemudahan konversi. Batas: Tidak membahas struktur molekul kimia organik secara mendalam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghubungkan komposisi biopolimer dinding sel terhadap nilai kalor dan kemudahan konversi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Selulosa ($40\text{--}50\%$): polimer glukosa kristal, mudah terdekomposisi di $300\text{--}375\,^\circ$C</li>
-    <li>Hemiselulosa ($20\text{--}35\%$): polimer amorf, mulai terurai di $200\text{--}300\,^\circ$C</li>
-    <li>Lignin ($15\text{--}30\%$): struktur aromatik keras, nilai kalor paling tinggi dan sulit diurai mikroba</li>
-    <li>Pengaruh kadar lignin tinggi terhadap yield biogas yang lebih rendah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tiga komponen utama penyusun biomassa lignoselulosa memiliki perilaku termal dan biodegradabilitas yang jauh berbeda, sehingga memengaruhi pilihan teknologi konversi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Fraksi organik kering: $\text{Selulosa} + \text{Hemiselulosa} + \text{Lignin} + \text{Ekstraktif} \approx 100\%$ (bebas abu).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kayu keras memiliki lignin sekitar $25\%$ dan nilai kalor tinggi ($\approx 19$ MJ/kg kering), sedangkan jerami padi hanya sekitar $12\text{--}15\%$ lignin sehingga lebih mudah dicerna mikroba namun nilai kalornya lebih rendah ($\approx 15$ MJ/kg kering). Latihan: komponen mana yang terurai paling dulu saat biomassa dipanaskan pada pirolisis? Jawaban: hemiselulosa ($200\text{--}300\,^\circ$C).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas struktur molekul kimia organik secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari proses pirolisis Bab 7 dan biogas Bab 8. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira lignin mudah difermentasi menjadi etanol atau biogas tanpa pra-perlakuan.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan jalur konversi energi dari organik (peta Buku 31)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Menyajikan peta utuh konversi biomassa menuju listrik, panas, syngas, biochar, dan biogas. Batas: Tidak membahas proses Fischer-Tropsch bahan bakar penerbangan SAF penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan peta utuh konversi biomassa menuju listrik, panas, syngas, biochar, dan biogas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jalur termokimia: pembakaran langsung, gasifikasi, pirolisis, torefaksi</li>
-    <li>Jalur biokimia: pencernaan anaerobik (biogas) dan fermentasi (bioetanol pengantar)</li>
-    <li>Jalur kimia/fisika: densifikasi pelet dan pengantar bioliquid</li>
-    <li>Peta bab dari sifat bahan bakar (Bab 2-3) menuju studi kasus Indonesia (Bab 12-15)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap jalur konversi membutuhkan rentang suhu, keberadaan oksigen, dan kadar air bahan baku yang berbeda serta menghasilkan produk energi akhir yang berlainan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Spektrum oksigen (ER = Equivalence Ratio): Pembakaran ($ER &gt; 1$), Gasifikasi ($ER \approx 0,25\text{--}0,35$), Pirolisis ($ER = 0$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila tujuan utamanya memproduksi listrik di PLTBm $10$ MW dari cangkang sawit, pembakaran langsung dalam boiler uap Rankine paling matang secara komersial. Bila ingin bahan bakar gas untuk genset $500$ kW dari kayu kering, gasifikasi lebih fleksibel. Latihan: berapa nilai <em>equivalence ratio</em> pada pirolisis murni? Jawaban: $ER = 0$ (tanpa oksigen bebas).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas proses Fischer-Tropsch bahan bakar penerbangan SAF penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Acuan navigasi untuk seluruh Buku 31. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan istilah gasifikasi (oksidasi parsial) dengan pirolisis (tanpa oksigen) atau pembakaran penuh.</p>
-</details>
-<details>
-<summary><h3>F. Perbandingan densitas energi biomassa terhadap batubara dan gas alam</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Menjelaskan tantangan logistik volume penyimpanan dan transportasi bahan baku organik. Batas: Tidak membahas pemodelan rantai pasok optimasi rute truk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan tantangan logistik volume penyimpanan dan transportasi bahan baku organik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Densitas curah (bulk density): jerami ($100\text{--}150\,\text{kg/m}^3$), serpihan kayu ($250\text{--}350$), pelet ($600\text{--}700$)</li>
-    <li>Nilai kalor kering: biomassa ($14\text{--}20$ MJ/kg) vs batubara sub-bituminus ($20\text{--}25$ MJ/kg) vs gas alam ($50$ MJ/kg)</li>
-    <li>Densitas energi volumetrik ($\text{GJ/m}^3$) sebagai penggerak biaya truk</li>
-    <li>Alasan radius pasokan PLTBm umumnya dibatasi $30\text{--}50$ km</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena densitas curah dan nilai kalor per kilogram biomassa jauh lebih rendah daripada batubara, biaya logistik pengangkutan biomassa cepat melambung bila jaraknya terlalu jauh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Densitas energi volumetrik: $E_v = \rho_{\text{bulk}} \cdot LHV$ (satuan $\text{MJ/m}^3$ atau $\text{GJ/m}^3$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: serbuk gergaji kering ($\rho_{\text{bulk}} = 200\,\text{kg/m}^3$, $LHV = 16$ MJ/kg) memiliki $E_v = 3,2\,\text{GJ/m}^3$, sedangkan pelet kayu ($\rho_{\text{bulk}} = 650\,\text{kg/m}^3$, $LHV = 17$ MJ/kg) mencapai $E_v = 11,05\,\text{GJ/m}^3$ ($3,5\times$ lebih padat!). Latihan: mengapa densifikasi pelet penting untuk ekspor atau co-firing? Jawaban: memangkas volume kapal dan biaya truk secara drastis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan rantai pasok optimasi rute truk.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 11 (co-firing) dan Bab 14 (studi kasus). Rujukan: Basu (2018), Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merencanakan PLTBm besar tanpa membatasi jarak ekonomis pasokan bahan baku lokal.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 2: Karakterisasi Biomassa: Proksimat, Ultimat, dan Nilai Kalor</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 mencakup 5 subbab (A s.d. E) dengan fokus pada Karakterisasi Biomassa: Proksimat, Ultimat, dan Nilai Kalor: Membaca komposisi kerja utama biomassa untuk memprediksi perilaku pembakaran di tungku hingga Mengantisipasi kerusakan pipa boiler akibat kandungan kalium (K), natrium (Na), dan klorin (Cl).</p>
-<details>
-<summary><h3>A. Analisis proksimat: kadar air, zat terbang, karbon tetap, dan abu</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.A: Membaca komposisi kerja utama biomassa untuk memprediksi perilaku pembakaran di tungku. Batas: Tidak membahas prosedur uji laboratorium ASTM E871/E872 terperinci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membaca komposisi kerja utama biomassa untuk memprediksi perilaku pembakaran di tungku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kadar air (Moisture, $M$): menurunkan LHV dan menyerap panas penguapan</li>
-    <li>Zat terbang (Volatile Matter, $VM$): biomassa sangat tinggi ($70\text{--}85\%$ db) dibanding batubara ($20\text{--}40\%$)</li>
-    <li>Karbon tetap (Fixed Carbon, $FC$): terbakar lebih lambat sebagai arang</li>
-    <li>Kadar abu (Ash, $A$): sekam padi bisa mencapai $15\text{--}20\%$!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Analisis proksimat membagi biomassa menjadi empat fraksi standar yang langsung menentukan ukuran ruang bakar, sistem udara sekunder, dan kapasitas penanganan abu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Basis terima (<em>as-received</em>): $M + VM + FC + A = 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kayu kering tipikal memiliki $VM \approx 80\%$, $FC \approx 18\%$, dan $A \approx 2\%$ (basis kering). Karena $VM$ sangat tinggi, nyala api biomassa panjang dan membutuhkan suplai udara sekunder di atas grate. Latihan: mengapa sekam padi menuntut desain pembuangan abu khusus? Jawaban: karena kadar abunya sangat tinggi ($15\text{--}20\%$, dominan silika $\text{SiO}_2$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur uji laboratorium ASTM E871/E872 terperinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi input utama Bab 4 (pembakaran). Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan persentase dari basis kering (<em>dry basis</em>) dengan kadar air <em>as-received</em>.</p>
-</details>
-<details>
-<summary><h3>B. Basis pelaporan komposisi: as-received, air-dried, dry basis, dan daf</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.B: Mengonversi nilai komposisi dan kalor antar basis standar tanpa salah skala. Batas: Tidak membahas uji laboratorium pengeringan oven.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengonversi nilai komposisi dan kalor antar basis standar tanpa salah skala.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>As-received</em> (ar): kondisi nyata saat tiba di pabrik</li>
-    <li><em>Dry basis</em> (db): bebas air ($M = 0$)</li>
-    <li><em>Dry ash-free</em> (daf): bebas air dan bebas abu</li>
-    <li>Rumus konversi cepat: $X_{\text{ar}} = X_{\text{db}} (1 - M_{\text{ar}})$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kebingungan antar basis pelaporan (<em>dry basis</em> vs <em>as-received</em>) adalah penyebab paling sering salah hitung konsumsi bahan bakar di pabrik biomassa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$X_{\text{db}} = \frac{X_{\text{ar}}}{1 - M_{\text{ar}}}$; $X_{\text{daf}} = \frac{X_{\text{ar}}}{1 - M_{\text{ar}} - A_{\text{ar}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah limbah kayu memiliki $VM_{\text{db}} = 80\%$ dan tiba di pabrik dengan kadar air $M_{\text{ar}} = 40\%$. Nilai pada basis <em>as-received</em> adalah $VM_{\text{ar}} = 80\% \times (1 - 0,40) = 48\%$. Latihan: bila $HHV_{\text{db}} = 19$ MJ/kg dan $M_{\text{ar}} = 30\%$, berapa $HHV_{\text{ar}}$? Jawaban: $19 \times 0,70 = 13,3$ MJ/kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas uji laboratorium pengeringan oven.</p>
-  <h4>Keterkaitan</h4>
-  <p>Wajib dikuasai sebelum menghitung LHV Bab 2.D. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai nilai $HHV_{\text{db}}$ kering untuk menghitung kebutuhan bahan bakar basah di lapangan.</p>
-</details>
-<details>
-<summary><h3>C. Analisis ultimat (C, H, O, N, S) dan estimasi kebutuhan udara</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.C: Mengetahui rasio unsur kimia penyusun biomassa untuk menghitung emisi dan udara stoikiometri. Batas: Tidak membahas reaksi kinetika pembentukan dioksin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengetahui rasio unsur kimia penyusun biomassa untuk menghitung emisi dan udara stoikiometri.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biomassa kaya oksigen ($O \approx 35\text{--}45\%$) dibanding batubara ($5\text{--}15\%$)</li>
-    <li>Kandungan sulfur ($S$) biomassa umumnya sangat rendah ($&lt; 0,1\%$)</li>
-    <li>Kandungan nitrogen ($N$) menentukan potensi $\text{NO}_x$ bahan bakar</li>
-    <li>Rumus stoikiometri udara kering berbasis massa C, H, O, S</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tingginya kandungan oksigen internal pada biomassa menyebabkan nilai kalor per kilogramnya lebih rendah daripada batubara, namun sekaligus menurunkan kebutuhan udara pembakaran per kilogram bahan bakar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kebutuhan udara stoikiometri (kg udara/kg bb): $A/F_s = \frac{1}{0,232}\left(\frac{8}{3}C + 8H + S - O\right)$ (fraksi massa).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kayu kering dengan $C = 0,50, H = 0,06, O = 0,43, S = 0$ membutuhkan $A/F_s = \frac{1}{0,232}(1,333 + 0,48 - 0,43) \approx 5,96$ kg udara/kg kayu (bandingkan dengan batubara $\approx 9\text{--}11$ kg/kg!). Latihan: mengapa adanya unsur oksigen ($-O$) menurunkan kebutuhan udara? Jawaban: karena sebagian oksigen yang diperlukan reaksi sudah tersedia di dalam molekul biomassa.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas reaksi kinetika pembentukan dioksin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan perhitungan emisi Bab 13. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan persen massa ($50$) alih-alih fraksi massa ($0,50$) ke rumus $A/F_s$.</p>
-</details>
-<details>
-<summary><h3>D. Perbedaan HHV vs LHV dan pengaruh kadar air ($MC$)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menghitung nilai kalor bawah (<em>lower heating value</em>) dari nilai kalor atas dan kadar air. Batas: Tidak membahas koreksi panas sensibel gas buang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung nilai kalor bawah (<em>lower heating value</em>) dari nilai kalor atas dan kadar air.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>HHV (kalorimeter bom): uap air hasil pembakaran diasumsikan mengembun</li>
-    <li>LHV (operasi boiler normal): uap air keluar sebagai gas buang panas</li>
-    <li>Rumus koreksi kadar air: $LHV_{\text{ar}} = HHV_{\text{db}}(1 - M) - 2,442(M + 9 H(1 - M))$ (MJ/kg)</li>
-    <li>Anjloknya LHV saat $MC$ melewati $50\%$ (titik batas pembakaran mandiri)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di dalam boiler standar yang tidak dilengkapi <em>flue-gas condenser</em>, panas laten penguapan air ($2,442$ MJ/kg pada $25\,^\circ$C) terbuang bersama cerobong sehingga $LHV$ menjadi ukuran energi efektif sebenarnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$LHV_{\text{ar}} = HHV_{\text{db}}(1 - M) - 2,442 \left[M + 9 H_{\text{db}}(1 - M)\right]$ (MJ/kg).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kayu kering ($HHV_{\text{db}} = 19,0$ MJ/kg, $H_{\text{db}} = 0,06$) pada kondisi basah $M = 0,50$ memiliki $LHV_{\text{ar}} = 19(0,5) - 2,442[0,5 + 9(0,06)(0,5)] = 9,5 - 2,442(0,77) \approx 7,62$ MJ/kg! Bandingkan pada kondisi kering $M = 0,10$: $LHV_{\text{ar}} = 17,1 - 2,442(0,586) \approx 15,67$ MJ/kg (dua kali lebih tinggi!). Latihan: pada $M$ berapa api kayu sulit menyala stabil? Jawaban: umumnya di atas $M = 55\text{--}60\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi panas sensibel gas buang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar perhitungan laju umpan boiler Bab 4 dan Bab 14. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $LHV_{\text{ar}}$ hanya sebesar $HHV_{\text{db}}(1 - M)$ tanpa mengurangkan panas laten penguapan air.</p>
-</details>
-<details>
-<summary><h3>E. Sifat abu biomassa: slagging, fouling, dan titik leleh rendah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.E: Mengantisipasi kerusakan pipa boiler akibat kandungan kalium (K), natrium (Na), dan klorin (Cl). Batas: Tidak membahas kimia aditif kaolin secara mendalam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengantisipasi kerusakan pipa boiler akibat kandungan kalium (K), natrium (Na), dan klorin (Cl).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mineral alkali (K, Na) menurunkan titik leleh abu menjadi $700\text{--}900\,^\circ$C</li>
-    <li>Slagging (terak leleh di zona radiasi) dan fouling (kerak di pipa konveksi)</li>
-    <li>Risiko korosi suhu tinggi akibat klorin ($\text{HCl}$ / $\text{KCl}$) pada superheater</li>
-    <li>Perbandingan abu jerami (rawan slagging) vs kayu bersih (aman)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berbeda dari abu batubara yang umumnya meleleh di atas $1200\,^\circ$C, abu jerami dan tandan kosong sawit kaya kalium sehingga dapat membentuk terak lengket yang menyumbat boiler jauh lebih cepat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio alkali praktis: $\frac{\text{K}_2\text{O} + \text{Na}_2\text{O}}{\text{SiO}_2}$ dipakai menilai kecenderungan slagging.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: abu tandan kosong sawit (EFB) mengandung kalium tinggi ($\text{K}_2\text{O}$ bisa $&gt; 30\%$ berat abu) sehingga rawan mengerak pada pipa superheater di atas suhu uap $450\,^\circ$C. Latihan: mengapa pencucian ringan (leaching) oleh air hujan justru membantu mengurangi fouling pada jerami? Jawaban: karena air melarutkan sebagian garam kalium dan klorin yang mudah larut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kimia aditif kaolin secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi risiko pembakaran di Bab 4 dan co-firing Bab 11. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan batas suhu uap superheater boiler batubara ($540\,^\circ$C) untuk pembakaran jerami murni.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 3: Pra-Perlakuan dan Persiapan Bahan Baku Biomassa</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Pra-Perlakuan dan Persiapan Bahan Baku Biomassa: Menghitung energi penguapan dan keuntungan kenaikan LHV sebelum biomassa masuk boiler hingga Mencegah kebakaran spontan akibat aktivitas mikroba dan oksidasi pada tumpukan biomassa besar.</p>
-<details>
-<summary><h3>A. Pengeringan alami vs pengeringan termal (rotary/belt dryer)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Menghitung energi penguapan dan keuntungan kenaikan LHV sebelum biomassa masuk boiler. Batas: Tidak membahas desain psikrometrik udara pengering penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung energi penguapan dan keuntungan kenaikan LHV sebelum biomassa masuk boiler.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengeringan udara terbuka: murah tetapi lambat dan bergantung musim hujan</li>
-    <li>Pengeringan mekanis (rotary dryer/belt dryer) memanfaatkan panas sisa gas buang</li>
-    <li>Kebutuhan energi spesifik pengeringan: $3,0\text{--}4,0$ MJ per kg air teruapkan</li>
-    <li>Neraca massa pengeringan berbasis massa padatan kering konstan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena massa padatan kering tidak berubah selama pengeringan, perhitungan penurunan berat total bahan baku harus selalu dihitung lewat neraca padatan kering.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$m_{\text{keluar}} = m_{\text{masuk}} \cdot \frac{1 - M_{\text{masuk}}}{1 - M_{\text{keluar}}}$; $m_{\text{air}} = m_{\text{masuk}} - m_{\text{keluar}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $1000$ kg serpihan kayu berkadar air $50\%$ dikeringkan hingga $20\%$. Massa akhir bukan $700$ kg, melainkan $1000 \times (0,50/0,80) = 625$ kg, sehingga air yang diuapkan adalah <strong>$375$ kg</strong>! Latihan: bila dryer butuh $3,5$ MJ/kg air, berapa energi panas dibutuhkan? Jawaban: $375 \times 3,5 = 1.312,5$ MJ.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain psikrometrik udara pengering penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Meningkatkan $LHV$ yang dihitung di Bab 2.D. Rujukan: Basu (2018), Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung massa air yang hilang hanya dengan mengurangkan $(50\% - 20\%) \times 1000 = 300$ kg.</p>
-</details>
-<details>
-<summary><h3>B. Pencacahan dan penggilingan (size reduction)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Menyesuaikan ukuran partikel bahan baku dengan jenis tungku atau gasifier. Batas: Tidak membahas mekanika aus pisau hammer mill.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyesuaikan ukuran partikel bahan baku dengan jenis tungku atau gasifier.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Stoker grate: toleran ukuran besar ($20\text{--}100$ mm)</li>
-    <li>Fluidized bed: ukuran sedang seragam ($5\text{--}30$ mm)</li>
-    <li>Co-firing pulverized coal: sangat halus ($&lt; 1\text{--}3$ mm)</li>
-    <li>Alasan biomassa berserat jauh lebih boros energi giling dibanding batubara rapuh</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Struktur berserat biomassa membuatnya sulit digiling halus (memerlukan energi listrik tinggi); karena itu, torefaksi atau pemilihan boiler fluidized bed sering menjadi solusi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Indeks kemudahan giling: batubara ($HGI \approx 50\text{--}70$) vs biomassa mentah ($HGI &lt; 20$, sulit digiling).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menggiling kayu mentah hingga ukuran $1$ mm untuk co-firing PLTU batubara dapat memakan energi $100\text{--}200$ kWh/ton (jauh lebih besar dari batubara $\approx 15$ kWh/ton). Latihan: mengapa pembakaran fluidized bed lebih disukai untuk limbah pertanian beraneka bentuk? Jawaban: cukup dicacah kasar dan toleran ukuran partikel lebih lebar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas mekanika aus pisau hammer mill.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung langsung ke Bab 4 dan Bab 11. Rujukan: Basu (2018), Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merencanakan ukuran umpan serbuk halus tanpa memperhitungkan lonjakan konsumsi listrik mesin penggiling.</p>
-</details>
-<details>
-<summary><h3>C. Densifikasi: briket dan pelet biomassa</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Meningkatkan densitas curah, keseragaman aliran umpan, dan ketahanan transportasi. Batas: Tidak membahas desain die ring mesin pellet mill.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Meningkatkan densitas curah, keseragaman aliran umpan, dan ketahanan transportasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Proses kompresi tinggi dengan panas gesekan yang melunakkan lignin alami sebagai pengikat</li>
-    <li>Kelebihan pelet: $\rho_{\text{bulk}} \approx 650\,\text{kg/m}^3$, kadar air $&lt; 10\%$, mudah dialirkan di screw feeder</li>
-    <li>Standar mutu pelet kayu (diameter $6\text{--}8$ mm, kadar abu rendah, durabilitas tinggi)</li>
-    <li>Energi pembuatan pelet sekitar $100\text{--}150$ kWh/ton (kecil dibanding $LHV$ $4700$ kWh/ton)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Peletisasi mengubah residu pertanian dan serbuk kayu yang ringan serta berdebu menjadi bahan bakar standar padat yang berperilaku hampir seperti batubara butiran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio energi proses: $\frac{E_{\text{peletisasi}}}{LHV_{\text{pelet}}} \approx \frac{120}{4700} \approx 2,6\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengganti serbuk gergaji ($\rho = 180\,\text{kg/m}^3$) menjadi pelet ($\rho = 650\,\text{kg/m}^3$) mengurangi jumlah truk pengiriman lebih dari $3,6$ kali lipat! Latihan: komponen kimia alami apa dalam kayu yang berfungsi sebagai lem saat peletisasi panas? Jawaban: lignin yang melunak di atas $100\,^\circ$C lalu mengeras saat dingin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain die ring mesin pellet mill.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengatasi kendala densitas Bab 1.F. Rujukan: Basu (2018), Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membuat pelet dari bahan baku berkadar air $&gt; 25\%$ (menyebabkan uap pecah di die).</p>
-</details>
-<details>
-<summary><h3>D. Torefaksi: pemanggangan ringan untuk menghasilkan 'bio-coal'</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.D: Memahami proses termal $200\text{--}300\,^\circ$C tanpa oksigen untuk meningkatkan sifat co-firing biomassa. Batas: Tidak membahas rancangan reaktor rotary torefaksi detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami proses termal $200\text{--}300\,^\circ$C tanpa oksigen untuk meningkatkan sifat co-firing biomassa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Suhu operasi $200\text{--}300\,^\circ$C pada kondisi inert (tanpa oksigen)</li>
-    <li>Hasil: massa turun $20\text{--}30\%$, namun energi tersisa $85\text{--}90\%$ (<em>energy yield</em> tinggi!)</li>
-    <li>Keunggulan besar: menjadi rapuh (mudah digiling!) dan hidrofobik (tahan lembap)</li>
-    <li>Nilai kalor naik dari $18$ MJ/kg menjadi $22\text{--}24$ MJ/kg</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Torefaksi memecah hemiselulosa yang bersifat menyerap air dan berserat sehingga menghasilkan padatan hitam yang nyaris menyamai sifat fisik batubara sub-bituminus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{Energy Yield} = \text{Mass Yield} \times \frac{HHV_{\text{torefaksi}}}{HHV_{\text{awal}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila torefaksi menghasilkan massa $75\%$ ($MY = 0,75$) dengan kenaikan $HHV$ dari $18$ menjadi $21,6$ MJ/kg ($1,2\times$), maka <em>energy yield</em>-nya adalah $0,75 \times 1,2 = 0,90$ ($90\%$!). Latihan: mengapa <em>energy yield</em> torefaksi bisa sangat tinggi meski massa berkurang $25\%$? Jawaban: karena massa yang terbuang sebagian besar adalah air dan oksigen bernilai kalor rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rancangan reaktor rotary torefaksi detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani pra-perlakuan ke Bab 7 (pirolisis) dan Bab 11 (co-firing). Rujukan: Basu (2018), Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan torefaksi ($250\,^\circ$C) dengan karbonisasi arang penuh ($500\,^\circ$C).</p>
-</details>
-<details>
-<summary><h3>E. Penyimpanan aman dan mitigasi risiko swa-bakar (self-heating)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Mencegah kebakaran spontan akibat aktivitas mikroba dan oksidasi pada tumpukan biomassa besar. Batas: Tidak membahas standar proteksi ledakan ATEX/NFPA 652 penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mencegah kebakaran spontan akibat aktivitas mikroba dan oksidasi pada tumpukan biomassa besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penyebab pemanasan spontan: respirasi mikroba ($&lt; 60\,^\circ$C) dilanjutkan oksidasi kimia ($&gt; 80\,^\circ$C)</li>
-    <li>Pemantauan suhu tumpukan menggunakan termokopel tusuk</li>
-    <li>Prinsip FIFO (First-In, First-Out) dan batas tinggi tumpukan serpihan kayu</li>
-    <li>Risiko ledakan debu biomassa kering di silo tertutup</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tumpukan serpihan kayu basah maupun silo pelet kering yang tidak terpantau dapat mengalami kenaikan suhu internal hingga terbakar sendiri dalam beberapa minggu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambang waspada tumpukan: $T &gt; 55\,^\circ$C (pantau ketat); $T &gt; 70\,^\circ$C (bongkar dan dinginkan!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah gudang penyimpanan serpihan kayu setinggi $8$ m menunjukkan suhu inti $68\,^\circ$C pada minggu ketiga. Tindakan aman segera adalah membongkar area panas secara bertahap (jangan langsung menyemprotkan air bertekanan ke silo debu tertutup!). Latihan: mengapa tumpukan pelet kering juga harus dijaga dari kebocoran air? Jawaban: pelet yang membasah mengembang, hancur menjadi serbuk, dan memicu aktivitas biologis panas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar proteksi ledakan ATEX/NFPA 652 penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup persiapan bahan baku sebelum masuk ke boiler Bab 4. Rujukan: Basu (2018), Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menumpuk biomassa basah setinggi mungkin tanpa ventilasi atau pemantauan suhu.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 4: Pembakaran Langsung: Boiler Stoker dan Fluidized Bed</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 mencakup 5 subbab (A s.d. E) dengan fokus pada Pembakaran Langsung: Boiler Stoker dan Fluidized Bed: Memahami urutan pengeringan, devolatilisasi, dan pembakaran arang untuk mengatur suplai udara hingga Memilih teknologi boiler pembakaran langsung paling sesuai berdasarkan skala dan bahan baku.</p>
-<details>
-<summary><h3>A. Tiga tahap pembakaran partikel biomassa di dalam ruang bakar</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.A: Memahami urutan pengeringan, devolatilisasi, dan pembakaran arang untuk mengatur suplai udara. Batas: Tidak membahas CFD pembakaran ruang bakar boiler.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami urutan pengeringan, devolatilisasi, dan pembakaran arang untuk mengatur suplai udara.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tahap 1: Pengeringan ($\approx 100\,^\circ$C)</li>
-    <li>Tahap 2: Devolatilisasi / pirolisis ($250\text{--}500\,^\circ$C) melepas $70\text{--}85\%$ gas mudah terbakar</li>
-    <li>Tahap 3: Pembakaran arang (char burnout, $700\text{--}950\,^\circ$C)</li>
-    <li>Aturan udara bertingkat: udara primer di bawah grate, udara sekunder di atas grate</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena sebagian besar massa biomassa menguap sebagai gas terbang ($VM$), ruang bakar harus menyediakan volume cukup besar dan udara sekunder di bagian atas agar gas terbakar sempurna menjadi $\text{CO}_2$ dan $\text{H}_2\text{O}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip 3T pembakaran bersih: <em>Time</em> (waktu tinggal cukup), <em>Temperature</em> ($&gt; 850\,^\circ$C), <em>Turbulence</em> (pencampuran udara baik).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika udara sekunder terlalu kecil saat membakar serbuk kayu kering, nyala api kekurangan oksigen di zona atas sehingga menghasilkan asap hitam pekat dan konsentrasi $\text{CO}$ tinggi. Latihan: mengapa pembakaran arang membutuhkan waktu tinggal lebih lama daripada gas terbang? Jawaban: karena reaksi heterogen padat-gas berlangsung lebih lambat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas CFD pembakaran ruang bakar boiler.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan Bab 4.B-4.E. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasok seluruh udara pembakaran hanya dari bawah grate tanpa udara sekunder.</p>
-</details>
-<details>
-<summary><h3>B. Boiler grate / stoker (fixed, traveling, dan reciprocating grate)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.B: Mengenal cara kerja, kelebihan, dan batas kapasitas boiler tipe grate untuk PLTBm. Batas: Tidak membahas perhitungan mekanik rantai grate baja tahan panas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenal cara kerja, kelebihan, dan batas kapasitas boiler tipe grate untuk PLTBm.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Traveling grate (spreader stoker): umpan dilempar di atas rantai berjalan</li>
-    <li>Reciprocating grate: cocok untuk biomassa basah dan bervariasi (hingga $MC \approx 55\%$)</li>
-    <li>Rentang kapasitas tipikal: $1$ hingga $30\text{--}50$ MWth</li>
-    <li>Kelebihan: tangguh, toleran ukuran besar; kekurangan: excess air tinggi ($40\text{--}60\%$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Boiler stoker/grate adalah kuda beban klasik di pabrik kelapa sawit dan gula karena mudah dioperasikan serta mampu membakar tandan kosong, serat, dan bagas yang bentuknya tidak seragam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelebihan udara (<em>excess air</em>): $EA = \frac{\text{Udara aktual} - \text{Udara stoikiometri}}{\text{Udara stoikiometri}} \times 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika $A/F_s = 6,0$ kg/kg dan boiler grate bekerja pada $EA = 50\%$, maka kebutuhan udara aktualnya adalah $6,0 \times 1,50 = 9,0$ kg udara/kg biomassa. Latihan: mengapa <em>excess air</em> yang terlalu tinggi menurunkan efisiensi boiler? Jawaban: karena udara berlebih ikut dipanaskan lalu terbuang panas melalui cerobong.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan mekanik rantai grate baja tahan panas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai pada studi kasus PLTBm sawit Bab 14. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menutup damper udara terlalu rapat demi menekan $EA$ hingga memicu lonjakan $\text{CO}$ dan jelaga.</p>
-</details>
-<details>
-<summary><h3>C. Boiler fluidized bed: BFB dan CFB</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Membandingkan keunggulan <em>bubbling</em> (BFB) dan <em>circulating fluidized bed</em> (CFB) untuk biomassa. Batas: Tidak membahas perhitungan kecepatan fluidisasi minimum Ergun penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan keunggulan <em>bubbling</em> (BFB) dan <em>circulating fluidized bed</em> (CFB) untuk biomassa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Media unggun pasir silika inert yang terfluidisasi oleh hembusan udara bawah</li>
-    <li>Suhu operasi merata dan lebih rendah ($800\text{--}900\,^\circ$C): menekan $\text{NO}_x$ termal!</li>
-    <li>BFB cocok untuk $10\text{--}50$ MWe; CFB cocok untuk skala lebih besar ($30\text{--}300$ MWe)</li>
-    <li>Kemampuan injeksi batu kapur (limestone) untuk menangkap $\text{SO}_2$ langsung di tungku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kapasitas panas pasir yang sangat besar dalam unggun terfluidisasi memungkinkan boiler BFB/CFB membakar biomassa berkadar air berfluktuasi maupun campuran multi-bahan bakar dengan stabil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada CFB, partikel pasir dan arang yang terbawa keluar ruang bakar ditangkap siklon lalu dikembalikan (<em>recirculated</em>) ke dasar tungku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah PLTBm CFB membakar campuran cangkang sawit, serpihan kayu, dan batubara pada suhu $850\,^\circ$C. Karena suhunya di bawah $900\,^\circ$C, pembentukan $\text{NO}_x$ termal jauh lebih rendah dibandingkan boiler batubara bubuk ($1400\,^\circ$C). Latihan: risiko apa yang muncul pada pasir BFB jika membakar jerami kaya kalium? Jawaban: aglomerasi (butiran pasir saling menempel akibat abu leleh hingga kehilangan fluidisasi!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan kecepatan fluidisasi minimum Ergun penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 4.B dan co-firing Bab 11. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan fluidized bed pada suhu melebihi titik leleh abu biomassa ($&gt; 950\,^\circ$C).</p>
-</details>
-<details>
-<summary><h3>D. Efisiensi boiler biomassa dan neraca rugi panas utama</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.D: Menghitung efisiensi termal boiler serta mengidentifikasi sumber kehilangan energi terbesar. Batas: Tidak membahas standar uji lengkap ASME PTC 4.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung efisiensi termal boiler serta mengidentifikasi sumber kehilangan energi terbesar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Efisiensi langsung: $\eta_b = \frac{\dot{m}_s (h_s - h_{fw})}{\dot{m}_f \cdot LHV_{\text{ar}}}$</li>
-    <li>Rugi terbesar 1: panas gas buang kering ($T_{\text{stack}}$ tinggi)</li>
-    <li>Rugi terbesar 2: panas laten uap air (bahan bakar basah)</li>
-    <li>Rugi lain: pembakaran tak sempurna ($\text{CO}$/karbon di abu) dan radiasi dinding</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Efisiensi boiler biomassa tipikal berada di kisaran $75\text{--}88\%$ berbasis $LHV$ (lebih rendah dari boiler gas alam akibat kadar air bahan bakar dan <em>excess air</em> yang lebih tinggi).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh: $\dot{m}_s = 10$ kg/s uap ($h_s - h_{fw} = 2800$ kJ/kg), $\dot{m}_f = 2,5$ kg/s ($LHV = 14$ MJ/kg) $\Rightarrow \eta_b = 28000 / 35000 = 80\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memasang <em>economizer</em> (pemanas air umpan) untuk menurunkan suhu gas buang dari $200\,^\circ$C ke $140\,^\circ$C dapat mendongkrak efisiensi boiler sekitar $2,5\text{--}3,5\%$! Latihan: mengapa suhu gas buang tidak boleh diturunkan di bawah titik embun asam ($\approx 120\text{--}130\,^\circ$C)? Jawaban: agar uap air dan asam tidak mengembun serta mengkorosi cerobong/ducting.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar uji lengkap ASME PTC 4.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung dipakai pada perhitungan daya PLTBm Bab 5. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung efisiensi boiler menggunakan $HHV$ saat dibandingkan dengan angka katalog berbasis $LHV$.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan perbandingan stoker grate vs BFB vs CFB</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Memilih teknologi boiler pembakaran langsung paling sesuai berdasarkan skala dan bahan baku. Batas: Tidak mencakup kalkulasi finansial IRR proyek.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memilih teknologi boiler pembakaran langsung paling sesuai berdasarkan skala dan bahan baku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Skala kecil-menengah ($&lt; 15$ MWe), bahan baku beragam: Stoker/Grate</li>
-    <li>Skala menengah ($10\text{--}50$ MWe), kadar air tinggi: BFB</li>
-    <li>Skala besar ($&gt; 30$ MWe), multi-bahan bakar & emisi ketat: CFB</li>
-    <li>Tabel perbandingan biaya modal, excess air, dan kemudahan operasi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan teknologi boiler menentukan tidak hanya biaya investasi awal, tetapi juga fleksibilitas membeli jenis bahan bakar biomassa termurah yang tersedia selama 20 tahun operasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan berbasis: <code>[Kapasitas MWe | Kadar air MC | Variasi abu/alkali | Target emisi NOx/SOx]</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik kelapa sawit berkapasitas $45$ ton TBS/jam yang membakar fiber dan cangkang untuk listrik sendiri ($3\text{--}5$ MWe) umumnya memilih boiler grate sederhana karena handal dan ekonomis. Latihan: bila sebuah PLTBm $50$ MWe juga harus siap co-firing batubara dengan $\text{SO}_2$ rendah, teknologi mana yang unggul? Jawaban: CFB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kalkulasi finansial IRR proyek.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan masuk ke siklus daya PLTBm Bab 5. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih boiler CFB mahal untuk pembangkit listrik mini skala $2$ MWe.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 5: Siklus Daya PLTBm dan Kogenerasi (CHP)</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 mencakup 5 subbab (A s.d. E) dengan fokus pada Siklus Daya PLTBm dan Kogenerasi (CHP): Menghitung daya listrik bersih PLTBm dari laju umpan bahan bakar dan efisiensi siklus hingga Menyatukan kadar air, LHV, efisiensi boiler, dan daya listrik dalam satu lembar hitung.</p>
-<details>
-<summary><h3>A. Siklus Rankine uap untuk PLTBm dan batas efisiensi listrik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.A: Menghitung daya listrik bersih PLTBm dari laju umpan bahan bakar dan efisiensi siklus. Batas: Tidak membahas diagram Mollier uap superheated secara detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung daya listrik bersih PLTBm dari laju umpan bahan bakar dan efisiensi siklus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aliran energi: bahan bakar $\rightarrow$ boiler ($\eta_b$) $\rightarrow$ turbin uap ($\eta_t$) $\rightarrow$ generator ($\eta_g$)</li>
-    <li>Efisiensi listrik bersih PLTBm kecil ($&lt; 10$ MW): $20\text{--}26\%$</li>
-    <li>PLTBm modern ($&gt; 30$ MW, tekanan uap tinggi): $28\text{--}34\%$</li>
-    <li>Pengurangan beban pemakaian sendiri (parasitic load: fan, pompa, conveyor) $\approx 8\text{--}12\%$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena ukuran PLTBm jauh lebih kecil dibanding PLTU batubara $600$ MW, tekanan dan suhu uapnya lebih rendah sehingga efisiensi listrik murninya berkisar di $22\text{--}32\%$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{net}} = \dot{m}_f \cdot LHV_{\text{ar}} \cdot \eta_{\text{net}}$ (dengan $\eta_{\text{net}} = \eta_b \eta_{\text{Rankine}} \eta_g (1 - f_{\text{aux}})$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTBm berkapasitas $P_{\text{net}} = 10$ MW dengan $\eta_{\text{net}} = 25\%$ dan bahan bakar $LHV = 12$ MJ/kg membutuhkan laju umpan $\dot{m}_f = 10 / (12 \times 0,25) = 3,33$ kg/s ($12$ ton/jam!). Latihan: dalam $7000$ jam operasi setahun, berapa ton biomassa yang dibutuhkan? Jawaban: $12 \times 7000 = 84.000$ ton/tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas diagram Mollier uap superheated secara detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 4.D ke kebutuhan pasokan Bab 14. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan efisiensi listrik PLTU besar ($40\%$) saat menghitung kebutuhan bahan bakar PLTBm mini $5$ MW.</p>
-</details>
-<details>
-<summary><h3>B. Kogenerasi / CHP (Combined Heat and Power) di industri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.B: Meningkatkan pemanfaatan energi total biomassa hingga $75\text{--}85\%$ dengan memanfaatkan panas buang. Batas: Tidak membahas desain turbin uap sudu bertingkat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Meningkatkan pemanfaatan energi total biomassa hingga $75\text{--}85\%$ dengan memanfaatkan panas buang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konfigurasi back-pressure turbine untuk pabrik sawit, gula, dan kertas</li>
-    <li>Konfigurasi extraction-condensing turbine untuk fleksibilitas rasio listrik-panas</li>
-    <li>Panas uap bertekanan rendah ($2\text{--}4$ bar) dipakai untuk sterilisasi TBS, pengeringan, atau penguapan nira</li>
-    <li>Efisiensi total: $\eta_{\text{CHP}} = (P_{\text{listrik}} + \dot{Q}_{\text{panas}}) / (\dot{m}_f \cdot LHV)$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di pabrik kelapa sawit dan pabrik gula, CHP adalah alasan utama mengapa biomassa begitu menguntungkan karena uap proses yang sebelumnya terbuang kini menghasilkan listrik gratis sekaligus memenuhi kebutuhan panas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\eta_{\text{CHP}} = \frac{P_{\text{net}} + \dot{Q}_{\text{proses}}}{\dot{m}_f \cdot LHV_{\text{ar}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: input biomassa $20$ MWth menghasilkan $4$ MW listrik ($20\%$) sekaligus $12$ MWth uap proses ($60\%$). Efisiensi total CHP mencapai <strong>$80\%$</strong>! Latihan: mengapa efisiensi listrik murni turbin back-pressure lebih rendah dari turbin kondensasi? Jawaban: karena uap diekspansikan tidak sampai vakum kondensor, melainkan berhenti di tekanan $3$ bar agar tetap panas untuk proses pabrik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain turbin uap sudu bertingkat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Kunci memahami ekonomi pabrik sawit Bab 14. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membuang uap keluaran ke menara pendingin di pabrik yang sebenarnya membutuhkan panas proses.</p>
-</details>
-<details>
-<summary><h3>C. Siklus Rankine Organik (ORC) untuk PLTBm skala kecil ($&lt; 2$ MW)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.C: Mengenal alternatif fluida organik bertitik didih rendah untuk sistem biomassa modular. Batas: Tidak membahas pemilihan fluida kerja ORC secara termodinamika penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenal alternatif fluida organik bertitik didih rendah untuk sistem biomassa modular.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keterbatasan turbin uap air pada skala di bawah $1\text{--}2$ MW (biaya & efisiensi)</li>
-    <li>Penggunaan fluida organik (siloksan/hidrokarbon) dalam loop tertutup</li>
-    <li>Tidak memerlukan pengolahan air umpan ultra-murni maupun operator boiler berlisensi tinggi</li>
-    <li>Efisiensi listrik tipikal ORC biomassa: $15\text{--}22\%$ (plus panas sisa $60\text{--}70\%$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem ORC biomassa sangat populer di fasilitas kayu dan pemanas distrik Eropa karena dapat beroperasi otomatis tanpa awak dan tahan terhadap beban parsial.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panas boiler minyak termal ($300\,^\circ$C) memanaskan fluida organik ORC untuk memutar turbin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: unit CHP ORC $1,0$ MWe di penggergajian kayu menghasilkan listrik $1,0$ MW sekaligus air panas $4,0$ MWth untuk mengeringkan papan kayu di kiln dryer. Latihan: mengapa fluida organik lebih disukai dari air pada skala $500$ kW? Jawaban: tekanan lebih rendah, putaran turbin moderat, dan uap tidak membentuk tetesan air saat ekspansi (dry fluid).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemilihan fluida kerja ORC secara termodinamika penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alternatif modular dari siklus uap Bab 5.A. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih siklus ORC suhu rendah untuk pembangkit skala besar $50$ MW.</p>
-</details>
-<details>
-<summary><h3>D. Perhitungan rasio listrik-terhadap-panas (power-to-heat ratio)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.D: Menentukan kesesuaian antara profil kebutuhan pabrik dan jenis siklus pembangkit. Batas: Tidak membahas tarif listrik feed-in tariff PLN.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan kesesuaian antara profil kebutuhan pabrik dan jenis siklus pembangkit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi $PHR = P_{\text{listrik}} / \dot{Q}_{\text{panas}}$</li>
-    <li>Back-pressure steam turbine: $PHR \approx 0,1\text{--}0,3$</li>
-    <li>Gasifier + mesin gas / turbin gas: $PHR \approx 0,5\text{--}1,0$</li>
-    <li>Evaluasi apakah pabrik perlu menjual kelebihan listrik ke jaringan PLN</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio $PHR$ membantu insinyur memutuskan apakah lebih baik memilih turbin uap back-pressure sederhana atau sistem gasifikasi-mesin gas yang porsi listriknya jauh lebih besar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$PHR = \frac{P_{\text{net (MWe)}}}{\dot{Q}_{\text{proses (MWth)}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik kertas membutuhkan $3$ MWe listrik dan $15$ MWth panas ($PHR = 0,20$). Turbin uap back-pressure sangat cocok! Sebaliknya, desa terpencil butuh $1$ MWe listrik tanpa kebutuhan panas ($PHR \gg 1$). Latihan: teknologi mana yang lebih cocok untuk desa terpencil tersebut? Jawaban: sistem kondensasi atau gasifier/biogas dengan mesin gas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tarif listrik feed-in tariff PLN.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 6 (gasifikasi) dan Bab 8 (biogas). Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang turbin back-pressure di lokasi yang hampir tidak membutuhkan panas proses.</p>
-</details>
-<details>
-<summary><h3>E. Contoh perhitungan neraca massa dan energi PLTBm sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.E: Menyatukan kadar air, LHV, efisiensi boiler, dan daya listrik dalam satu lembar hitung. Batas: Tidak membahas perhitungan air pendingin menara pendingin.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan kadar air, LHV, efisiensi boiler, dan daya listrik dalam satu lembar hitung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Target: $P_{\text{net}} = 5$ MWe; faktor kapasitas $80\%$; $7008$ jam/tahun</li>
-    <li>Bahan bakar: cangkang sawit ($LHV_{\text{ar}} = 16$ MJ/kg, abu $4\%$)</li>
-    <li>Hitung $\dot{m}_f$ (kg/s dan ton/tahun) pada $\eta_{\text{net}} = 24\%$</li>
-    <li>Hitung produksi abu tahunan yang harus dikelola</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu neraca massa-energi lengkap langsung mengungkapkan kebutuhan lahan penyimpanan bahan bakar, jumlah truk harian, serta volume abu per tahun.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m}_f = \frac{P_{\text{net}}}{\eta_{\text{net}} \cdot LHV_{\text{ar}}}$; $\dot{m}_{\text{abu}} = \dot{m}_f \cdot A_{\text{ar}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): $\dot{m}_f = 5 / (0,24 \times 16) = 1,302$ kg/s ($4,69$ ton/jam). Dalam setahun ($7008$ jam): $4,69 \times 7008 \approx 32.850$ ton/tahun ($\approx 110$ ton/hari atau $4\text{--}5$ truk besar/hari!). Produksi abu: $0,04 \times 32.850 \approx 1.314$ ton/tahun. Latihan: bila bahan bakar diganti sekam padi ($LHV = 12$ MJ/kg, abu $18\%$), berapa ton abu per tahun? Jawaban: $0,18 \times (32850 \times 16/12) \approx 7.884$ ton/tahun ($6\times$ lebih banyak!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan air pendingin menara pendingin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Templat hitung cepat untuk Bab 14. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan limbah abu padat dalam perencanaan operasional PLTBm.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Gasifikasi Biomassa: Mengubah Padatan Menjadi Syngas</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 mencakup 5 subbab (A s.d. E) dengan fokus pada Gasifikasi Biomassa: Mengubah Padatan Menjadi Syngas: Memahami bagaimana biomassa padat diubah menjadi gas mampu bakar ($\text{CO}, \text{H}_2, \text{CH}_4$) hingga Menentukan kapan gasifikasi unggul dibanding pembakaran langsung boiler.</p>
-<details>
-<summary><h3>A. Prinsip oksidasi parsial dan empat zona gasifier</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.A: Memahami bagaimana biomassa padat diubah menjadi gas mampu bakar ($\text{CO}, \text{H}_2, \text{CH}_4$). Batas: Tidak membahas pemodelan kesetimbangan Gibbs penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami bagaimana biomassa padat diubah menjadi gas mampu bakar ($\text{CO}, \text{H}_2, \text{CH}_4$).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Zona 1: Pengeringan ($100\text{--}150\,^\circ$C)</li>
-    <li>Zona 2: Pirolisis ($250\text{--}500\,^\circ$C)</li>
-    <li>Zona 3: Oksidasi/pembakaran parsial ($900\text{--}1200\,^\circ$C) sebagai penyedia panas</li>
-    <li>Zona 4: Reduksi ($700\text{--}900\,^\circ$C): reaksi Boudouard dan water-gas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gasifikasi memasok oksigen jauh di bawah kebutuhan stoikiometri (<em>equivalence ratio</em> $ER \approx 0,25\text{--}0,35$) sehingga sebagian kecil biomassa terbakar guna memasok panas bagi reaksi endotermik yang menghasilkan gas sintesis (syngas).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Reaksi reduksi inti: $\text{C} + \text{CO}_2 \rightarrow 2\text{CO}$ (Boudouard); $\text{C} + \text{H}_2\text{O} \rightarrow \text{CO} + \text{H}_2$ (water-gas).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan agen penggasifikasi udara, komposisi syngas tipikal adalah $15\text{--}20\%$ $\text{CO}$, $12\text{--}18\%$ $\text{H}_2$, $1\text{--}3\%$ $\text{CH}_4$, sisanya $\text{N}_2$ dan $\text{CO}_2$, sehingga $LHV \approx 4,5\text{--}5,5\,\text{MJ/Nm}^3$. Latihan: mengapa memakai oksigen murni atau uap menghasilkan $LHV$ syngas dua kali lebih tinggi ($10\text{--}14\,\text{MJ/Nm}^3$)? Jawaban: karena tidak terencerkan oleh nitrogen udara ($\approx 50\%$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan kesetimbangan Gibbs penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi jalur termokimia Bab 1.E. Rujukan: Basu (2018), Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan kebocoran udara berlebih ($ER &gt; 0,5$) yang mengubah gasifikasi menjadi pembakaran penuh ber-LHV rendah.</p>
-</details>
-<details>
-<summary><h3>B. Jenis reaktor: updraft, downdraft, dan fluidized bed gasifier</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.B: Memilih konfigurasi gasifier yang tepat menurut skala daya dan toleransi tar. Batas: Tidak membahas desain leher (throat) downdraft mekanis detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memilih konfigurasi gasifier yang tepat menurut skala daya dan toleransi tar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Updraft (aliran berlawanan): efisiensi termal tinggi, tetapi kandungan tar sangat tinggi ($10\text{--}100\,\text{g/Nm}^3$)</li>
-    <li>Downdraft (aliran searah): tar sangat rendah ($&lt; 1\,\text{g/Nm}^3$), ideal untuk mesin gas kecil ($&lt; 1$ MWe)</li>
-    <li>Fluidized bed gasifier: skalabilitas besar ($2\text{--}50$ MWth), suhu seragam</li>
-    <li>Kapan downdraft gagal (bahan baku berabu tinggi atau sangat halus)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbedaan arah aliran udara dan biomassa di dalam gasifier secara drastis mengubah kadar tar yang terbawa keluar bersama syngas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan praktis: mesin gas butuh tar $&lt; 50\text{--}100\,\text{mg/Nm}^3$ $\Rightarrow$ downdraft + pembersihan gas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pembangkit desa $100$ kWe dari serpihan kayu kering, gasifier downdraft dipilih karena uap tar langsung retak (<em>cracked</em>) saat melewati zona oksidasi bersuhu $1000\,^\circ$C di leher reaktor (<em>throat</em>). Latihan: mengapa gasifier updraft lebih cocok dipakai untuk burner tungku pemanas langsung ketimbang mesin piston? Jawaban: burner panas tidak tersumbat tar seperti katup mesin piston.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain leher (throat) downdraft mekanis detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung langsung ke pembersihan tar Bab 6.C. Rujukan: Basu (2018), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang gasifier updraft langsung ke mesin gas tanpa sistem perengkah tar ekstensif.</p>
-</details>
-<details>
-<summary><h3>C. Masalah tar dan sistem pembersihan syngas (gas cleaning)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.C: Mengidentifikasi bahaya kondensasi tar dan tahapan pembersihan agar mesin gas aman beroperasi. Batas: Tidak membahas sintesis bahan bakar cair Fischer-Tropsch.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi bahaya kondensasi tar dan tahapan pembersihan agar mesin gas aman beroperasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tar: hidrokarbon aromatik berat yang mengembun menjadi cairan lengket di bawah $300\,^\circ$C</li>
-    <li>Dampak fatal: menyumbat filter, mengerakkan katup masuk, dan merusak turbocharger mesin</li>
-    <li>Metode primer (di dalam reaktor): suhu tinggi dan katalis dolomit</li>
-    <li>Metode sekunder: siklon debu, scrubber basah/Venturi, dan bag filter</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penanganan tar dan abu halus adalah penyebab paling umum kegagalan proyek gasifikasi biomassa komersial ketika syngas dialirkan ke mesin pembakaran dalam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkaian standar: <code>Gasifier -&gt; Siklon -&gt; Pendingin gas -&gt; Scrubber/Filter tar -&gt; Demister -&gt; Mesin gas</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika syngas $400\,^\circ$C yang membawa $500\,\text{mg/Nm}^3$ tar langsung didinginkan di manifold mesin, tar berubah menjadi aspal hitam yang menghentikan mesin dalam beberapa jam. Latihan: mengapa suhu gas masuk mesin juga harus diturunkan hingga $\approx 40\,^\circ$C? Jawaban: agar densitas udara-syngas tinggi dan daya mesin tidak merosot (<em>derating</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sintesis bahan bakar cair Fischer-Tropsch.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan tantangan operasional gasifier Bab 6.B. Rujukan: Basu (2018), Bab 6 & 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pengolahan air limbah pencuci tar dari wet scrubber.</p>
-</details>
-<details>
-<summary><h3>D. Efisiensi gas dingin (CGE) dan efisiensi listrik sistem gasifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.D: Menghitung kinerja konversi energi dari padatan biomassa menuju syngas dan listrik. Batas: Tidak membahas sistem IGCC bertekanan tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung kinerja konversi energi dari padatan biomassa menuju syngas dan listrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Cold Gas Efficiency</em> (CGE): rasio energi kimia syngas dingin terhadap energi biomassa masuk</li>
-    <li>Rentang tipikal CGE: $60\text{--}78\%$</li>
-    <li>Kaitan CGE dengan <em>Hot Gas Efficiency</em> (bila panas sensibel syngas ikut dipakai)</li>
-    <li>Efisiensi listrik total: $\eta_{\text{el}} = \text{CGE} \times \eta_{\text{mesin gas}}$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gasifikasi yang dikawinkan dengan mesin gas dapat mencapai efisiensi listrik $22\text{--}28\%$ pada skala kecil ($&lt; 2$ MWe), mengalahkan efisiensi siklus Rankine uap di skala yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{CGE} = \frac{\dot{V}_{\text{syngas}} \cdot LHV_{\text{syngas}}}{\dot{m}_f \cdot LHV_{\text{biomassa}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila biomassa $100$ kg/jam ($LHV = 16$ MJ/kg) menghasilkan $240\,\text{Nm}^3/\text{jam}$ syngas ($LHV = 5,0\,\text{MJ/Nm}^3$), maka $\text{CGE} = (240 \times 5)/(100 \times 16) = 1200/1600 = 75\%$. Bila mesin gas ber-efisiensi $32\%$, efisiensi listrik sistem adalah $0,75 \times 0,32 = 24\%$! Latihan: berapa daya listrik bersih yang dihasilkan? Jawaban: $0,24 \times (1600/3,6) \approx 106,7$ kWe.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem IGCC bertekanan tinggi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membandingkan efisiensi gasifikasi terhadap Rankine Bab 5.A. Rujukan: Basu (2018), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai efisiensi mesin gas berbahan bakar gas alam ($40\%$) tanpa memperhitungkan <em>derating</em> syngas.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan kesesuaian bahan baku dan batas praktis gasifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.E: Menentukan kapan gasifikasi unggul dibanding pembakaran langsung boiler. Batas: Tidak membahas gasifikasi plasma sampah kota.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan kapan gasifikasi unggul dibanding pembakaran langsung boiler.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat kadar air ketat: $MC &lt; 15\text{--}20\%$ (umumnya butuh pengering)</li>
-    <li>Keunggulan di skala mikro ($50$ kW s.d. $2$ MW) dan desa terpencil tanpa air pendingin besar</li>
-    <li>Tantangan operasional: beban perawatan pembersihan tar dan abu</li>
-    <li>Bandingkan kematangan komersial terhadap PLTBm boiler Rankine</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gasifikasi menawarkan efisiensi listrik lebih baik di skala kecil tanpa perlu boiler bertekanan tinggi, namun menuntut disiplin mutu bahan baku dan operator yang terlatih.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist umpan gasifier: <code>[MC &lt; 20% | ukuran seragam | abu rendah &amp; titik leleh tinggi]</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sekam padi berkadar abu tinggi ($18\%$) sangat menantang bagi gasifier downdraft standar kecuali didesain khusus agar abu silika tidak membentuk jembatan (<em>bridging</em>) di leher reaktor. Latihan: bila pasokan air sangat terbatas di pulau kering, mengapa gasifikasi lebih menarik daripada PLTBm uap? Jawaban: karena tidak memerlukan kondensor siklus uap berkapasitas air besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gasifikasi plasma sampah kota.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan gasifikasi sebelum pirolisis Bab 7. Rujukan: Basu (2018), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan kayu basah $MC = 45\%$ langsung ke dalam gasifier downdraft.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 7: Pirolisis: Bio-Oil, Biochar, dan Gas</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 mencakup 5 subbab (A s.d. E) dengan fokus pada Pirolisis: Bio-Oil, Biochar, dan Gas: Memetakan dekomposisi termal biomassa tanpa oksigen menjadi padatan, cairan, dan gas hingga Menyatukan ketiga teknologi termokimia utama pada satu matriks keputusan.</p>
-<details>
-<summary><h3>A. Pengertian pirolisis dan tiga produk utamanya</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.A: Memetakan dekomposisi termal biomassa tanpa oksigen menjadi padatan, cairan, dan gas. Batas: Tidak membahas pirolisis plastik limbah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan dekomposisi termal biomassa tanpa oksigen menjadi padatan, cairan, dan gas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biochar (arang padat kaya karbon, cocok untuk tanah dan reduktor industri)</li>
-    <li>Bio-oil (cairan gelap asam dan berair, <em>pyrolysis oil</em>)</li>
-    <li>Gas tak terkondensasi (syngas ringan: $\text{CO}, \text{CO}_2, \text{CH}_4, \text{H}_2$)</li>
-    <li>Pengaruh suhu dan laju pemanasan terhadap proporsi ketiga produk</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pirolisis memanaskan biomassa dalam lingkungan bebas oksigen ($ER = 0$) pada suhu $350\text{--}600\,^\circ$C sehingga rantai polimer terpecah menjadi arang, uap minyak, dan gas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca massa bebas abu: $m_{\text{biomassa}} = m_{\text{biochar}} + m_{\text{bio-oil}} + m_{\text{gas}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pirolisis cepat $100$ kg kayu kering pada $500\,^\circ$C dengan waktu tinggal uap $&lt; 2$ s dapat menghasilkan sekitar $65$ kg bio-oil, $18$ kg biochar, dan $17$ kg gas. Latihan: mengapa gas pirolisis sering dibakar kembali di dalam reaktor? Jawaban: untuk menyediakan panas pemanasan pirolisis sehingga sistem mandiri energi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pirolisis plastik limbah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan spektrum $ER$ Bab 1.E. Rujukan: Basu (2018), Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua produk pirolisis keluar dalam bentuk cairan murni siap dimasukkan ke tangki diesel.</p>
-</details>
-<details>
-<summary><h3>B. Pirolisis lambat (karbonisasi) vs pirolisis cepat (fast pyrolysis)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.B: Membedakan tujuan operasi, waktu tinggal, dan distribusi hasil kedua mode pirolisis. Batas: Tidak membahas kinetika Arrhenius multi-komponen penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan tujuan operasi, waktu tinggal, dan distribusi hasil kedua mode pirolisis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pirolisis lambat: pemanasan lambat, suhu $350\text{--}500\,^\circ$C, waktu jam $\rightarrow$ dominan <strong>biochar</strong> ($30\text{--}35\%$)</li>
-    <li>Pirolisis cepat: pemanasan super cepat, suhu $\approx 500\,^\circ$C, uap $&lt; 2$ s + pendinginan cepat $\rightarrow$ dominan <strong>bio-oil</strong> ($60\text{--}75\%$)</li>
-    <li>Syarat partikel pirolisis cepat: sangat halus ($&lt; 2$ mm) dan kering ($MC &lt; 10\%$)</li>
-    <li>Aplikasi biochar: pembenah tanah, penyerap karbon, dan briket arang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mempercepat laju pemanasan dan segera mendinginkan uap pirolisis mencegah reaksi perengkahan sekunder sehingga hasil cairan (bio-oil) mencapai maksimum.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target waktu tinggal uap pirolisis cepat: $t_{\text{vapor}} &lt; 2$ s, lalu <em>quench</em> cepat di kondensor.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tungku arang tradisional bekerja dengan pirolisis lambat selama berhari-hari untuk memaksimalkan arang padat (biochar), sedangkan reaktor fluidized bed pirolisis cepat menyelesaikan reaksi partikel dalam hitungan detik untuk memanen bio-oil. Latihan: apa yang terjadi jika uap pirolisis cepat dibiarkan terlalu lama di zona panas $600\,^\circ$C? Jawaban: uap terpecah lebih lanjut menjadi gas sehingga hasil bio-oil anjlok.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kinetika Arrhenius multi-komponen penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 7.A dan torefaksi Bab 3.D. Rujukan: Basu (2018), Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan kayu gelondongan besar ke dalam reaktor pirolisis cepat.</p>
-</details>
-<details>
-<summary><h3>C. Sifat fisik bio-oil dan pengantar bioliquid</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Memahami mengapa bio-oil pirolisis berbeda jauh dari minyak bumi atau biodiesel. Batas: Tidak membahas reaksi hidrodeoksigenasi katalitik skala kilang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami mengapa bio-oil pirolisis berbeda jauh dari minyak bumi atau biodiesel.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kadar air tinggi ($15\text{--}30\%$) dan oksigen tinggi ($35\text{--}40\%$)</li>
-    <li>Bersifat sangat asam ($pH \approx 2,5\text{--}3,0$): korosif terhadap baja karbon biasa!</li>
-    <li>Nilai kalor $LHV \approx 16\text{--}18$ MJ/kg (kurang dari separuh diesel $43$ MJ/kg)</li>
-    <li>Pengantar singkat bioliquid lainnya: minyak nabati murni (SVO) dan kebutuhan <em>upgrading</em> (hidrodeoksigenasi)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bio-oil mentah tidak dapat dicampur dengan solar maupun digunakan langsung di mesin kendaraan tanpa proses pemurnian (<em>upgrading</em>) mahal dan tangki tahan asam (stainless steel).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Perbandingan: bio-oil ($LHV \approx 17$ MJ/kg, $pH \approx 2,5$) vs diesel ($LHV \approx 43$ MJ/kg, netral).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena bio-oil memiliki $LHV$ sekitar $17$ MJ/kg tetapi densitasnya tinggi ($\approx 1200\,\text{kg/m}^3$), kandungan energi volumetriknya mencapai $20,4\,\text{GJ/m}^3$ (sekitar separuh solar $36\,\text{GJ/m}^3$!). Latihan: ke mana bahan bakar nabati untuk mesin kendaraan dibahas tuntas? Jawaban: di <strong>Buku 23</strong> (Konversi Energi dan Termofluida).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas reaksi hidrodeoksigenasi katalitik skala kilang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memenuhi cakupan pengantar bioliquid sambil menjaga batas Buku 23. Rujukan: Basu (2018), Bab 5 & 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan tangki baja karbon biasa untuk menyimpan bio-oil asam dalam jangka panjang.</p>
-</details>
-<details>
-<summary><h3>D. Potensi biochar sebagai bahan bakar padat dan penyimpan karbon</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.D: Menilai sifat bakar, nilai kalor, dan nilai tambah lingkungan dari biochar. Batas: Tidak membahas uji aktivasi karbon aktif kimia.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menilai sifat bakar, nilai kalor, dan nilai tambah lingkungan dari biochar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Nilai kalor biochar tinggi: $26\text{--}32$ MJ/kg (menyamai batubara kualitas baik!)</li>
-    <li>Kadar karbon tetap tinggi ($60\text{--}85\%$) dan bersifat stabil di dalam tanah ratusan tahun</li>
-    <li>Pemanfaatan ganda: briket bakar rumah tangga/industri atau sekuestrasi karbon tanah</li>
-    <li>Dampak suhu pirolisis terhadap luas permukaan pori biochar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biochar dari cangkang sawit atau tempurung kelapa merupakan komoditas bernilai ekspor tinggi yang jauh lebih stabil dan berenergi padat daripada limbah asalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Perkiraan <em>carbon sequestration</em>: $1$ ton biochar ($\approx 75\%$ C) setara penahanan sekitar $2,75$ ton $\text{CO}_2$ ekuivalen ($0,75 \times 44/12$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pirolisis $4$ ton cangkang sawit menghasilkan sekitar $1$ ton biochar ($HHV \approx 30$ MJ/kg) bernilai tinggi untuk industri baja hijau atau pertanian. Latihan: mengapa biochar tidak mudah terurai mikroba tanah seperti kompos biasa? Jawaban: karena struktur karbon aromatik terkondensasinya sangat tahan terhadap degradasi biologis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas uji aktivasi karbon aktif kimia.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus karbon Bab 1.A. Rujukan: Basu (2018), Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membakar biochar berpori tinggi sembarangan ketika nilai pasarnya sebagai karbon aktif/soil amendment jauh lebih besar.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan perbandingan pembakaran vs gasifikasi vs pirolisis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Menyatukan ketiga teknologi termokimia utama pada satu matriks keputusan. Batas: Tidak membahas likuefaksi hidrotermal (HTL) secara mendalam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan ketiga teknologi termokimia utama pada satu matriks keputusan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Suhu, <em>equivalence ratio</em> ($ER$), kadar air maksimum, dan produk utama</li>
-    <li>Kematangan komersial: pembakaran (sangat matang) vs gasifikasi (menengah) vs pirolisis cepat (berkembang)</li>
-    <li>Fokus produk: listrik/panas (pembakaran), syngas mesin/sintesis (gasifikasi), biochar/bio-oil (pirolisis)</li>
-    <li>Daftar periksa pemilihan cepat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tidak ada teknologi termokimia tunggal yang menang di semua kondisi; pemilihan ditentukan oleh produk energi akhir yang dicari serta toleransi biaya dan risiko operasional.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tiga angka pembeda: Pembakaran ($ER &gt; 1$), Gasifikasi ($ER \approx 0,3$), Pirolisis ($ER = 0$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah perusahaan sawit ingin listrik andal 24 jam tanpa risiko tinggi $\rightarrow$ pembakaran langsung (PLTBm). Pengusaha tempurung kelapa ingin arang aktif + panas pengering $\rightarrow$ pirolisis lambat. Latihan: bila ingin memproduksi syngas untuk burner pengering keramik, teknologi mana yang pas? Jawaban: gasifikasi updraft sederhana.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas likuefaksi hidrotermal (HTL) secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup jalur termokimia sebelum masuk ke biogas Bab 8. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih teknologi pirolisis cepat yang kompleks hanya untuk sekadar membangkitkan panas uap sederhana.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 8: Pencernaan Anaerobik (Anaerobic Digestion) dan Biogas</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 mencakup 5 subbab (A s.d. E) dengan fokus pada Pencernaan Anaerobik (Anaerobic Digestion) dan Biogas: Memahami urutan mikrobiologi yang mengubah limbah organik basah menjadi metana ($\text{CH}_4$) hingga Memanfaatkan sisa keluar digester untuk meningkatkan nilai ekonomi dan keberlanjutan proyek.</p>
-<details>
-<summary><h3>A. Empat tahap biokimia pencernaan anaerobik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.A: Memahami urutan mikrobiologi yang mengubah limbah organik basah menjadi metana ($\text{CH}_4$). Batas: Tidak membahas taksonomi mikroba arkea secara biologi molekuler.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami urutan mikrobiologi yang mengubah limbah organik basah menjadi metana ($\text{CH}_4$).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tahap 1: Hidrolisis (pemecahan polimer besar menjadi gula, asam amino, asam lemak)</li>
-    <li>Tahap 2: Asidogenesis (pembentukan asam lemak volatil / VFA)</li>
-    <li>Tahap 3: Asetogenesis (konversi VFA menjadi asam asetat, $\text{H}_2$, dan $\text{CO}_2$)</li>
-    <li>Tahap 4: Metanogenesis (mikroba arkea sensitif menghasilkan $\text{CH}_4$ dan $\text{CO}_2$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pencernaan anaerobik adalah kerja sama konsorsium empat kelompok mikroba dalam kondisi kedap oksigen; tahap metanogenesis paling lambat dan paling sensitif terhadap perubahan pH maupun suhu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Reaksi skematis glukosa: $\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow 3\text{CH}_4 + 3\text{CO}_2$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika reaktor biogas diberi umpan limbah karbohidrat terlalu banyak mendadak, tahap asidogenesis menghasilkan VFA terlalu cepat sehingga pH anjlok di bawah $6,0$ dan melumpuhkan mikroba metanogen (<em>sour digester</em>). Latihan: tahap mana yang biasanya menjadi pembatas kecepatan pada substrat berserat seperti jerami? Jawaban: tahap hidrolisis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas taksonomi mikroba arkea secara biologi molekuler.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan operasional PLTBg Bab 9 dan Bab 15. Rujukan: Wellinger dkk. (2013), Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira seluruh proses biogas hanya melibatkan satu jenis bakteri saja.</p>
-</details>
-<details>
-<summary><h3>B. Komposisi biogas, nilai kalor, dan kebutuhan pemurnian $\text{H}_2\text{S}$</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.B: Menghitung nilai kalor biogas dari persentase metana serta mengenali gas pengotor berbahaya. Batas: Tidak membahas detail teknologi <em>biogas upgrading</em> menjadi biometana pipa gas alam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung nilai kalor biogas dari persentase metana serta mengenali gas pengotor berbahaya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Komposisi tipikal: $55\text{--}65\%$ $\text{CH}_4$, $35\text{--}45\%$ $\text{CO}_2$, $0,1\text{--}1\%$ $\text{H}_2\text{S}$, uap air jenuh</li>
-    <li>Nilai kalor metana murni: $LHV \approx 35,8\,\text{MJ/Nm}^3$</li>
-    <li>Nilai kalor biogas ($60\%$ $\text{CH}_4$): $\approx 21,5\,\text{MJ/Nm}^3$ ($\approx 6,0\,\text{kWh/Nm}^3$)</li>
-    <li>Bahaya $\text{H}_2\text{S}$: korosi hebat pada mesin gas (membentuk $\text{H}_2\text{SO}_4$) dan racun mematikan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kandungan metana menentukan langsung nilai kalor biogas, sementara penghilangan $\text{H}_2\text{S}$ (desulfurisasi) dan pengeringan air wajib dilakukan sebelum biogas masuk mesin gas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$LHV_{\text{biogas}} = y_{\text{CH}_4} \times 35,8\,\text{MJ/Nm}^3$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: biogas POME mengandung $62\%$ $\text{CH}_4$, sehingga $LHV = 0,62 \times 35,8 \approx 22,2\,\text{MJ/Nm}^3$ ($\approx 6,17\,\text{kWh/Nm}^3$). Dengan efisiensi listrik mesin gas $38\%$, setiap $1\,\text{Nm}^3$ biogas menghasilkan sekitar $2,34$ kWh listrik! Latihan: batas aman $\text{H}_2\text{S}$ untuk mesin gas umumnya di bawah berapa ppm? Jawaban: umumnya $&lt; 100\text{--}200$ ppm (bahkan $&lt; 50$ ppm pada beberapa merek).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail teknologi <em>biogas upgrading</em> menjadi biometana pipa gas alam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung langsung ke perhitungan PLTBg Bab 9 dan Bab 15. Rujukan: Wellinger dkk. (2013), Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalirkan biogas basah kaya $\text{H}_2\text{S}$ ($&gt; 2000$ ppm) langsung ke mesin gas baru.</p>
-</details>
-<details>
-<summary><h3>C. Parameter kunci operasi digester: suhu, pH, rasio C/N, dan HRT</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.C: Menjaga kestabilan biologis digester agar produksi metana optimal sepanjang tahun. Batas: Tidak membahas kontrol online spektroskopi FOS/TAC lengkap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjaga kestabilan biologis digester agar produksi metana optimal sepanjang tahun.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Suhu mesofilik ($35\text{--}40\,^\circ$C, stabil) vs termofilik ($50\text{--}55\,^\circ$C, cepat tapi sensitif)</li>
-    <li>Rentang pH ideal metanogen: $6,8\text{--}7,5$</li>
-    <li>Rasio karbon-nitrogen optimal: $C/N \approx 20:1$ hingga $30:1$</li>
-    <li>Waktu tinggal hidraulik: $HRT = V_{\text{digester}} / Q_{\text{umpan}}$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Stabilitas digester jauh lebih penting daripada mengejar laju produksi sesaat tertinggi; perubahan suhu $&gt; 2\,^\circ$C per hari saja dapat menekan produksi biogas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$HRT = \frac{V_{\text{reaktor (m}^3\text{)}}}{Q_{\text{umpan (m}^3\text{/hari)}}}$ (hari).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah tangki digester bervolume cair $3000\,\text{m}^3$ menerima umpan $100\,\text{m}^3/\text{hari}$ limbah cair. Maka $HRT = 3000/100 = 30$ hari. Latihan: bila limbah ayam memiliki $C/N \approx 7:1$ (terlalu kaya nitrogen, berisiko keracunan amonia!), bagaimana cara menyeimbangkannya? Jawaban: ko-digesti dengan limbah kaya karbon seperti jerami atau tandan kosong sawit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kontrol online spektroskopi FOS/TAC lengkap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari desain ukuran reaktor Bab 9. Rujukan: Wellinger dkk. (2013), Bab 5 & 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan limbah sangat asam atau terlalu kaya protein/nitrogen tanpa penyangga pH atau ko-digesti.</p>
-</details>
-<details>
-<summary><h3>D. Jenis digester: kubah tetap, laguna tertutup, CSTR, dan UASB</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Memilih tipe reaktor biogas sesuai skala, jenis limbah (padat vs cair), dan anggaran. Batas: Tidak membahas rekayasa geoteknik fondasi membran HDPE.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memilih tipe reaktor biogas sesuai skala, jenis limbah (padat vs cair), dan anggaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Skala rumah tangga/ternak kecil: <em>fixed dome</em> (kubah tetap) atau <em>floating drum</em></li>
-    <li>Skala industri limbah cair sawit (POME): <em>covered lagoon</em> (murah, luas lahan besar) atau CSTR</li>
-    <li>Limbah cair industri berpadatan rendah (tapioka, bir): reaktor laju tinggi UASB/EGSB</li>
-    <li>Kompromi biaya investasi vs waktu tinggal (HRT) dan efisiensi penangkapan metana</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan tipe digester sangat bergantung pada kadar padatan total (<em>Total Solids</em>, TS) limbah dan ketersediaan lahan pabrik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan cepat: POME lahan luas $\rightarrow$ covered lagoon ($HRT \approx 35\text{--}50$ hari); CSTR ($15\text{--}25$ hari); UASB ($&lt; 3$ hari).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: banyak pabrik kelapa sawit di Indonesia memilih <em>covered lagoon</em> berlapis geomembran HDPE karena biayanya relatif terjangkau dan ketersediaan lahan di sekitar kebun mencukupi. Latihan: mengapa reaktor UASB tidak cocok untuk kotoran sapi berserat tinggi? Jawaban: padatan tersuspensi tinggi akan merusak dan menyumbat lapisan <em>granular sludge</em> UASB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rekayasa geoteknik fondasi membran HDPE.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung dipakai pada studi kasus PLTBg POME Bab 15. Rujukan: Wellinger dkk. (2013), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih reaktor CSTR mahal tanpa menghitung apakah ketersediaan lahan cukup untuk covered lagoon.</p>
-</details>
-<details>
-<summary><h3>E. Pemanfaatan digestat sebagai pupuk organik cair/padat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.E: Memanfaatkan sisa keluar digester untuk meningkatkan nilai ekonomi dan keberlanjutan proyek. Batas: Tidak membahas standar regulasi pupuk pertanian nasional penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memanfaatkan sisa keluar digester untuk meningkatkan nilai ekonomi dan keberlanjutan proyek.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Digestat mempertahankan hampir seluruh unsur hara (N, P, K) dari bahan baku awal</li>
-    <li>Pengurangan bau busuk dan bakteri patogen dibanding limbah mentah</li>
-    <li>Pemisahan fraksi cair (irigasi lahan kebun) dan fraksi padat (kompos)</li>
-    <li>Sinergi tertutup di perkebunan sawit: POME $\rightarrow$ biogas + pupuk kebun</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pencernaan anaerobik hanya mengubah karbon, hidrogen, dan oksigen menjadi biogas; unsur hara penting seperti nitrogen dan fosfor tetap utuh di dalam digestat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca massa: $\text{Umpan organik} \rightarrow \text{Biogas} + \text{Digestat kaya NPK}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setelah diolah melalui digester biogas, limbah cair POME yang sebelumnya mencemari sungai dapat diaplikasikan langsung sebagai <em>land application</em> bernilai pupuk bagi ribuan hektar pohon sawit. Latihan: mengapa digestat harus tetap disimpan tertutup sementara waktu bila masih aktif? Jawaban: untuk mencegah pelepasan sisa metana liar (<em>fugitive emissions</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar regulasi pupuk pertanian nasional penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi aspek keberlanjutan Bab 13. Rujukan: Wellinger dkk. (2013), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memperlakukan digestat sebagai limbah tak berguna yang dibuang ke saluran terbuka.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 9: Teknologi PLTBg, Pembersihan Gas, dan Pemanfaatan</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 mencakup 5 subbab (A s.d. E) dengan fokus pada Teknologi PLTBg, Pembersihan Gas, dan Pemanfaatan: Menyiapkan biogas mentah agar aman dan awet digunakan pada mesin pembakaran dalam hingga Menyusun alur utuh dari pengumpanan limbah hingga penyaluran daya listrik.</p>
-<details>
-<summary><h3>A. Pengolahan gas biogas: desulfurisasi biologis, kimia, dan pengeringan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.A: Menyiapkan biogas mentah agar aman dan awet digunakan pada mesin pembakaran dalam. Batas: Tidak membahas pemisahan $\text{CO}_2$ tekanan tinggi PSA/membran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyiapkan biogas mentah agar aman dan awet digunakan pada mesin pembakaran dalam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Desulfurisasi biologis: injeksi udara kecil ($2\text{--}5\%$) atau <em>biotrickling filter</em> (mengubah $\text{H}_2\text{S} \rightarrow S$)</li>
-    <li>Desulfurisasi kimia: <em>iron sponge</em> / media besi oksida atau karbon aktif</li>
-    <li>Pengeringan gas (<em>dehumidification</em>): <em>chiller</em> pendingin + <em>condensate trap</em> agar uap air turun</li>
-    <li>Pemantauan rutin $\text{CH}_4$, $\text{CO}_2$, $\text{O}_2$, dan $\text{H}_2\text{S}$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biaya terbesar kegagalan mesin gas PLTBg di Indonesia sering kali bukan berasal dari mesinnya, melainkan dari kegagalan unit <em>scrubber</em> $\text{H}_2\text{S}$ dan <em>chiller</em> pengering gas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Oksidasi biologis ringan: $2\text{H}_2\text{S} + \text{O}_2 \rightarrow 2\text{S} + 2\text{H}_2\text{O}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: biogas POME mentah keluar dari laguna pada suhu $40\,^\circ$C (jenuh uap air $\approx 7\%$) dan $\text{H}_2\text{S} = 1800$ ppm. Setelah melewati <em>biotrickling filter</em> dan <em>chiller</em> $5\,^\circ$C, $\text{H}_2\text{S}$ turun ke $&lt; 100$ ppm dan gas aman masuk genset! Latihan: mengapa injeksi udara untuk desulfurisasi tidak boleh melebihi $5\%$? Jawaban: menghindari risiko campuran mudah meledak di dalam ruang gas dan mencegah <em>derating</em> nilai kalor oleh nitrogen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemisahan $\text{CO}_2$ tekanan tinggi PSA/membran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8.B pada skala instalasi nyata. Rujukan: Wellinger dkk. (2013), Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pembuangan kondensat air secara rutin di sepanjang jalur pipa biogas menuju genset.</p>
-</details>
-<details>
-<summary><h3>B. Mesin gas biogas (CHP), flare darurat, dan perhitungan daya PLTBg</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.B: Menghitung kapasitas terpasang PLTBg dari laju alir biogas dan efisiensi mesin gas. Batas: Tidak membahas pemeliharaan internal piston mesin gas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung kapasitas terpasang PLTBg dari laju alir biogas dan efisiensi mesin gas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rentang efisiensi listrik mesin gas biogas modern: $36\text{--}42\%$ (skala $0,5\text{--}3$ MWe)</li>
-    <li>Kebutuhan <em>biogas flare</em> otomatis untuk membakar gas berlebih saat genset berhenti</li>
-    <li>Mengapa membakar metana di flare wajib (GWP $\text{CH}_4 \approx 28\times \text{CO}_2$!)</li>
-    <li>Pemanfaatan panas gas buang dan jaket air mesin untuk memanaskan digester</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena produksi biogas berlangsung terus-menerus 24 jam bahkan saat genset sedang perawatan, sistem PLTBg wajib dilengkapi <em>enclosed flare</em> pengaman berpenyala otomatis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{el}} = \frac{\dot{V}_{\text{biogas (Nm}^3\text{/jam)}} \cdot y_{\text{CH}_4} \cdot 35,8 \cdot \eta_{\text{el}}}{3600}$ (MW).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik sawit memproduksi $500\,\text{Nm}^3/\text{jam}$ biogas ($60\%$ $\text{CH}_4$). Dengan $\eta_{\text{el}} = 38\%$, daya listrik yang dihasilkan adalah $P_{\text{el}} = (500 \times 0,60 \times 35,8 \times 0,38)/3600 \approx 1,13$ MWe! Latihan: bila dalam 1 jam genset padam, mengapa gas harus dibakar di flare bukan dibuang ke udara? Jawaban: melepas metana murni menimbulkan efek pemanasan global $28$ kali lebih parah daripada $\text{CO}_2$ hasil pembakaran flare.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemeliharaan internal piston mesin gas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai langsung pada Studi Kasus PLTBg Bab 15. Rujukan: Wellinger dkk. (2013), Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mendesain kapasitas genset tepat sama dengan aliran puncak tanpa buffer gasholder atau flare.</p>
-</details>
-<details>
-<summary><h3>C. Pemilihan ukuran gasholder (penampung gas) penyangga beban</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.C: Menjaga tekanan gas tetap stabil menuju mesin gas saat produksi atau beban berfluktuasi. Batas: Tidak membahas perhitungan kompresor biogas tekanan tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjaga tekanan gas tetap stabil menuju mesin gas saat produksi atau beban berfluktuasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Fungsi gasholder: penyangga antara laju produksi biologis kontinu dan permintaan listrik</li>
-    <li>Gasholder membran ganda (<em>double-membrane dome</em>) yang umum di industri</li>
-    <li>Kapasitas penyangga tipikal: $2\text{--}6$ jam produksi biogas nominal</li>
-    <li>Sistem pengaman tekanan lebih (pressure relief valve) dan tekanan rendah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mesin gas membutuhkan tekanan pasokan stabil (umumnya $20\text{--}100$ mbar); gasholder meredam fluktuasi pasokan harian saat limbah pabrik masuk tidak merata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu penyangga: $t_{\text{buffer}} = \frac{V_{\text{gasholder}}}{\dot{V}_{\text{biogas}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada laju biogas $500\,\text{Nm}^3/\text{jam}$, gasholder bervolume efektif $1500\,\text{Nm}^3$ menyediakan penyangga selama $3$ jam operasi penuh. Latihan: apa yang terjadi jika tidak ada gasholder saat genset tiba-tiba turun beban ke $50\%$? Jawaban: tekanan di ruang gas naik cepat dan memicu <em>flare</em> membuang setengah energi biogas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan kompresor biogas tekanan tinggi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi komponen mekanis PLTBg Bab 9.B. Rujukan: Wellinger dkk. (2013), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasang katup <em>water seal</em> atau <em>vacuum breaker</em> pada kubah gas.</p>
-</details>
-<details>
-<summary><h3>D. Keselamatan kerja PLTBg: ledakan, racun $\text{H}_2\text{S}$, dan ruang terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.D: Mengidentifikasi bahaya utama instalasi biogas dan prosedur pencegahannya. Batas: Tidak menggantikan dokumen K3 resmi pabrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi bahaya utama instalasi biogas dan prosedur pencegahannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas ledak metana di udara (LEL $5\%$, UEL $15\%$ volume)</li>
-    <li>Toksisitas mematikan $\text{H}_2\text{S}$ (melumpuhkan penciuman pada $&gt; 100$ ppm, fatal cepat $&gt; 500$ ppm)</li>
-    <li>Pemasangan <em>flame arrestor</em> di jalur pipa menuju flare dan genset</li>
-    <li>Prosedur wajib detektor gas portabel dan izin masuk ruang terbatas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Instalasi biogas menggabungkan tiga risiko besar sekaligus: gas mudah meledak, gas beracun mematikan, dan ruang tertutup miskin oksigen.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Zonasi proteksi listrik tahan ledak (<em>Ex-proof</em>) wajib di sekitar reaktor, gasholder, dan ruang blower biogas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seorang teknisi yang masuk ke bak penampung digestat tanpa alat ukur $\text{H}_2\text{S}$ dan ventilasi paksa dapat pingsan dalam hitungan detik akibat konsentrasi gas beracun di dasar bak. Latihan: fungsi apa yang diemban <em>flame arrestor</em> pada pipa biogas? Jawaban: mencegah lidah api dari flare atau genset merambat balik masuk ke dalam gasholder.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan dokumen K3 resmi pabrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Wajib diperhatikan di Studi Kasus Bab 15. Rujukan: Wellinger dkk. (2013), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bau telur busuk $\text{H}_2\text{S}$ yang tiba-tiba hilang berarti udara sudah aman (padahal saraf penciuman justru lumpuh!).</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan integrasi PLTBg dengan sistem pabrik dan jaringan listrik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.E: Menyusun alur utuh dari pengumpanan limbah hingga penyaluran daya listrik. Batas: Tidak membahas interkoneksi tegangan menengah kelistrikan (Bidang 04).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun alur utuh dari pengumpanan limbah hingga penyaluran daya listrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Alur proses: limbah $\rightarrow$ pra-perlakuan/cooling $\rightarrow$ digester $\rightarrow$ pembersihan gas $\rightarrow$ genset CHP / PLN</li>
-    <li>Faktor pemakaian sendiri (parasitic load) PLTBg tipikal: $8\text{--}12\%$</li>
-    <li>Pemanfaatan listrik untuk internal pabrik (<em>captive power</em>) vs ekspor <em>excess power</em></li>
-    <li>Keandalan operasional dan jadwal <em>overhaul</em> mesin gas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Faktor kapasitas tinggi PLTBg ($70\text{--}85\%$) menjadikannya salah satu pembangkit energi terbarukan paling menguntungkan secara arus kas bagi industri agro.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{net}} = P_{\text{gross}} (1 - f_{\text{aux}})$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila daya bruto genset PLTBg adalah $2,0$ MW dan beban pompa, pengaduk, blower, serta chiller menghabiskan $10\%$, maka daya bersih siap jual/pakai adalah $1,8$ MW. Latihan: mengapa mendinginkan POME dari $80\,^\circ$C ke $38\,^\circ$C sebelum masuk digester sangat penting? Jawaban: suhu $&gt; 60\,^\circ$C langsung mematikan konsorsium mikroba mesofilik di dalam digester!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas interkoneksi tegangan menengah kelistrikan (Bidang 04).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan biogas sebelum fermentasi Bab 10. Rujukan: Wellinger dkk. (2013), Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung produksi listrik tahunan tanpa mengurangkan <em>parasitic load</em> dan jadwal <em>downtime</em> servis mesin.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 10: Fermentasi dan Pengantar Biofuel Cair (Bioetanol)</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 mencakup 5 subbab (A s.d. E) dengan fokus pada Fermentasi dan Pengantar Biofuel Cair (Bioetanol): Memahami reaksi biokimia dasar konversi glukosa menjadi etanol oleh ragi hingga Membantu memilih produk akhir organik yang paling sesuai dengan pasar energi lokal.</p>
-<details>
-<summary><h3>A. Pengertian fermentasi gula/pati menjadi bioetanol (generasi 1)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.A: Memahami reaksi biokimia dasar konversi glukosa menjadi etanol oleh ragi. Batas: Tidak membahas desain pabrik distilasi etanol skala industri penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami reaksi biokimia dasar konversi glukosa menjadi etanol oleh ragi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Reaksi stoikiometri: $\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow 2\text{C}_2\text{H}_5\text{OH} + 2\text{CO}_2$</li>
-    <li>Hasil massa teoritis maksimum: $0,511$ kg etanol per kg glukosa</li>
-    <li>Bahan baku generasi 1: tetes tebu (molases), nira sorgum, singkong, jagung</li>
-    <li>Pengantar generasi 2: hidrolisis selulosa/lignoselulosa yang jauh lebih sulit</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fermentasi menggunakan ragi (<em>Saccharomyces cerevisiae</em>) pada kondisi anaerobik untuk menghasilkan bioetanol yang dapat dicampur ke dalam bensin (gasohol).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Yield teoritis: $\frac{2 \times 46}{180} = 0,511$ g etanol/g glukosa (aktual $\approx 90\%$ teoritis).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $1000$ kg glukosa menghasilkan secara teoritis $511$ kg etanol (sekitar $648$ L etanol pada densitas $0,789$ kg/L), atau secara aktual sekitar $580$ L. Latihan: produk sampingan gas apa yang dilepaskan dalam jumlah hampir sama beratnya ($489$ kg)? Jawaban: gas $\text{CO}_2$ biogenik berkepekatan tinggi yang dapat ditangkap untuk industri minuman/pangan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain pabrik distilasi etanol skala industri penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga batas terhadap Buku 23 (bahan bakar nabati mesin). Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh pati atau selulosa otomatis langsung dapat difermentasi ragi tanpa hidrolisis menjadi gula sederhana.</p>
-</details>
-<details>
-<summary><h3>B. Konsep pemurnian etanol: distilasi dan dehidrasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.B: Menjelaskan mengapa etanol hanya dapat dimurnikan sampai $95,6\%$ dengan distilasi biasa. Batas: Tidak membahas perancangan kolom distilasi baki (McCabe-Thiele).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa etanol hanya dapat dimurnikan sampai $95,6\%$ dengan distilasi biasa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Campuran <em>bir fermentasi</em> hanya berkadar $8\text{--}12\%$ etanol</li>
-    <li>Titik azeotrop etanol-air pada $95,6\%$ berat ($78,2\,^\circ$C)</li>
-    <li>Kebutuhan saringan molekuler (<em>molecular sieve</em>) untuk mencapai <em>fuel-grade</em> $99,5\%+$</li>
-    <li>Konsumsi energi termal distilasi yang tinggi (bisa disuplai dari bagas tebu!)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mencampur etanol ke dalam bensin membutuhkan kemurnian di atas $99,5\%$ (anhidrat) agar tidak terpisah menjadi fase air di dalam tangki kendaraan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca energi pabrik gula-etanol: uap panas bagas tebu menyediakan panas distilasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk memisahkan $1$ liter etanol murni dari larutan encer $10\%$, air yang ikut diuapkan dan dikondensasikan membutuhkan energi panas cukup besar ($\approx 6\text{--}8$ MJ/L etanol tanpa integrasi panas). Latihan: mengapa distilasi biasa mentok di $95,6\%$? Jawaban: karena terbentuk campuran azeotrop di mana komposisi uap persis sama dengan komposisi cairan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan kolom distilasi baki (McCabe-Thiele).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 10.A. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur etanol hidrat ($95\%$) langsung ke dalam bensin untuk kendaraan modern.</p>
-</details>
-<details>
-<summary><h3>C. Neraca energi (EROI) bahan bakar bioetanol dan biodiesel</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.C: Menilai apakah suatu jalur biofuel benar-benar menghasilkan lebih banyak energi daripada yang dipakai. Batas: Tidak membahas analisis LCA penuh ISO 14040.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menilai apakah suatu jalur biofuel benar-benar menghasilkan lebih banyak energi daripada yang dipakai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi <em>Energy Return on Investment</em> (EROI) = Energi keluaran / Energi input fosil</li>
-    <li>Etanol tebu Brasil (panas dari bagas): $EROI \approx 6\text{--}8$ (sangat baik!)</li>
-    <li>Etanol jagung konvensional: $EROI \approx 1,2\text{--}1,6$ (tipis)</li>
-    <li>Peran besar pemanfaatan limbah residu sebagai energi proses pabrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung EROI mencegah proyek biofuel yang diam-diam mengonsumsi solar traktor, pupuk, dan gas alam hampir sama besarnya dengan energi bahan bakar yang dihasilkan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$EROI = \frac{E_{\text{biofuel keluar}}}{E_{\text{input pertanian + proses}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: apabila memproduksi $100$ MJ bioetanol memerlukan $70$ MJ energi fosil (pupuk + traktor + gas distilasi), maka $EROI = 100/70 = 1,43$ (manfaat iklim terbatas). Jika panas distilasi memakai bagas tebu, input fosil turun menjadi $15$ MJ sehingga $EROI = 6,67$! Latihan: berapa batas minimum EROI agar biofuel layak disebut sumber energi bersih? Jawaban: wajib jauh di atas $1,0$ (idealnya $&gt; 3$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis LCA penuh ISO 14040.</p>
-  <h4>Keterkaitan</h4>
-  <p>Terhubung ke keberlanjutan Bab 13. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengklaim biofuel ramah lingkungan hanya karena berasal dari tanaman tanpa memeriksa energi fosil inputnya.</p>
-</details>
-<details>
-<summary><h3>D. Pengantar singkat biodiesel dan bioliquid untuk pembangkit stasioner</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.D: Menyajikan gambaran umum perbedaan etanol, biodiesel (FAME), dan minyak nabati murni (SVO). Batas: Tidak membahas detail kimia katalis dan pemurnian gliserol (di luar cakupan seri ini).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan gambaran umum perbedaan etanol, biodiesel (FAME), dan minyak nabati murni (SVO).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biodiesel (FAME): transesterifikasi minyak sawit/jelantah + metanol dengan katalis</li>
-    <li>SVO (<em>Straight Vegetable Oil</em>): dapat langsung dibakar di boiler atau mesin diesel lambat tertentu dengan pemanasan awal</li>
-    <li>Nilai kalor biodiesel ($\approx 37\text{--}39$ MJ/kg) vs solar ($43$ MJ/kg)</li>
-    <li>Batas cakupan: aplikasi biofuel pada mesin bakar dalam dibahas penuh di <strong>Buku 23</strong></li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biodiesel dan bioliquid menjadi jembatan penting untuk mendekarbonisasi pembangkit diesel terpencil (PLTD) di pulau-pulau kecil sebelum digantikan sistem hibrida.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Transesterifikasi ringkas: $\text{Trigliserida} + 3\text{CH}_3\text{OH} \rightarrow 3\text{FAME} + \text{Gliserol}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mencampur $35\%$ biodiesel sawit ke dalam solar (program B35 di Indonesia) menurunkan nilai kalor campuran hanya sedikit ($\approx 3\%$) namun menurunkan emisi sulfur dan partikulat secara berarti. Latihan: mengapa viskositas tinggi minyak sawit murni menjadi masalah jika dipakai dingin? Jawaban: aliran kental memperburuk atomisasi injektor (solusi: pemanasan awal atau transesterifikasi).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail kimia katalis dan pemurnian gliserol (di luar cakupan seri ini).</p>
-  <h4>Keterkaitan</h4>
-  <p>Batas tegas menuju Buku 23. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan biodiesel (FAME) dengan bio-oil hasil pirolisis yang bersifat asam.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan perbandingan biogas vs bioetanol vs biomassa padat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.E: Membantu memilih produk akhir organik yang paling sesuai dengan pasar energi lokal. Batas: Tidak membahas ekonomi makro harga komoditas biofuel global.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membantu memilih produk akhir organik yang paling sesuai dengan pasar energi lokal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Biomassa padat (PLTBm): unggul untuk listrik baseload & panas industri</li>
-    <li>Biogas (PLTBg): unggul untuk limbah cair/basah berbau & genset fleksibel</li>
-    <li>Bioetanol/biodiesel: unggul untuk transportasi & penyimpanan bahan bakar cair</li>
-    <li>Keterkaitan konsep <em>biorefinery</em> terpadu (nol limbah)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di masa depan, pabrik agro modern tidak hanya memilih satu jalur konversi, melainkan menggabungkannya dalam <em>biorefinery</em> agar setiap fraksi limbah menjadi energi atau produk bernilai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh integrasi pabrik sawit: PKS/fiber $\rightarrow$ PLTBm; POME $\rightarrow$ PLTBg + pupuk; tandan kosong $\rightarrow$ pelet/kompos.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu pabrik kelapa sawit yang mengelola seluruh limbahnya tidak lagi membutuhkan listrik PLN maupun solar genset, bahkan mampu menjual kelebihan listrik hijau ke desa sekitar. Latihan: mengapa porsi bahan bakar cair tetap sulit digantikan oleh biomassa padat? Jawaban: karena kendaraan membutuhkan densitas energi tinggi dan kemudahan pemompaan cairan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas ekonomi makro harga komoditas biofuel global.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan fermentasi sebelum co-firing Bab 11. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksa satu limbah industri diolah dengan satu teknologi tunggal yang tidak cocok kadar airnya.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 11: Biomassa Co-Firing dengan Batubara di PLTU</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 mencakup 5 subbab (A s.d. E) dengan fokus pada Biomassa Co-Firing dengan Batubara di PLTU: Memahami cara mencampur biomassa ke dalam PLTU batubara eksisting untuk memangkas emisi $\text{CO}_2$ hingga Langkah evaluasi teknis dan pasokan sebelum menjalankan uji coba co-firing komersial.</p>
-<details>
-<summary><h3>A. Pengertian co-firing dan tiga konfigurasi utamanya</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.A: Memahami cara mencampur biomassa ke dalam PLTU batubara eksisting untuk memangkas emisi $\text{CO}_2$. Batas: Tidak membahas desain detail burner swirl batubara bubuk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami cara mencampur biomassa ke dalam PLTU batubara eksisting untuk memangkas emisi $\text{CO}_2$.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Direct co-firing: dicampur langsung ke tungku batubara yang sama (termurah & paling umum)</li>
-    <li>Indirect co-firing: biomassa digasifikasi dulu lalu syngas dibakar di boiler batubara</li>
-    <li>Parallel co-firing: boiler biomassa terpisah yang memasok uap ke header turbin sama</li>
-    <li>Perbandingan rasio campuran tipikal: $5\%$ hingga $20\%$ berbasis energi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Co-firing memanfaatkan efisiensi listrik tinggi ($35\text{--}42\%$) serta infrastruktur PLTU batubara yang sudah terbangun tanpa harus membangun pembangkit baru dari nol.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Porsi energi biomassa: $x_E = \frac{\dot{m}_b \cdot LHV_b}{\dot{m}_b \cdot LHV_b + \dot{m}_c \cdot LHV_c} \times 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada PLTU $100$ MW yang membakar $50$ ton/jam batubara ($LHV = 20$ MJ/kg, total $1000$ GJ/jam), mengganti $5\%$ <strong>energi</strong> ($50$ GJ/jam) memakai serbuk kayu ($LHV = 16$ MJ/kg) membutuhkan $50000/16 = 3,125$ ton/jam biomassa (laju batubara turun menjadi $0,95 \times 50 = 47,5$ ton/jam agar total input panas tetap $1000$ GJ/jam, sehingga fraksi massa biomassa adalah $3,125 / (47,5 + 3,125) = 3,125 / 50,625 \approx 6,17\%$ berbasis massa). Latihan: mengapa rasio massa selalu sedikit lebih besar daripada rasio energi? Jawaban: karena $LHV$ biomassa umumnya lebih rendah daripada batubara.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain detail burner swirl batubara bubuk.</p>
-  <h4>Keterkaitan</h4>
-  <p>Program unggulan transisi energi PLN di Indonesia. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung $5\%$ co-firing berbasis massa dan mengira penurunan emisi $\text{CO}_2$-nya tepat $5\%$.</p>
-</details>
-<details>
-<summary><h3>B. Dampak co-firing terhadap efisiensi boiler, penggilingan, dan derating</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Mengevaluasi batasan teknis saat persentase biomassa dinaikkan melewati $10\%$ energi. Batas: Tidak membahas simulasi pembakaran multi-burner CFD.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi batasan teknis saat persentase biomassa dinaikkan melewati $10\%$ energi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kenaikan beban penggilingan (pulverizer) karena biomassa mentah berserat</li>
-    <li>Penurunan tipis efisiensi boiler ($0,2\text{--}1\%$) akibat kadar air biomassa lebih tinggi</li>
-    <li>Potensi <em>derating</em> daya bila laju umpan volumetrik mentok di sistem conveyor/burner</li>
-    <li>Solusi: gunakan pelet kayu kering atau biomassa tertorefaksi (<em>bio-coal</em>)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada rasio rendah ($3\text{--}5\%$ energi), direct co-firing biasanya berjalan mulus di PLTU batubara tanpa modifikasi besar; di atas $10\text{--}15\%$, sistem umpan dan penggiling terpisah mutlak diperlukan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengurangan emisi $\text{CO}_2$ fosil kira-kira sebanding lurus dengan fraksi energi biomassa $x_E$ (bila sumber berkelanjutan).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTU $300$ MW dengan rasio co-firing $5\%$ energi beroperasi $7000$ jam/tahun dapat menghindari pelepasan sekitar $100.000$ ton $\text{CO}_2$ fosil per tahun! Latihan: mengapa biomassa tertorefaksi sangat diminati untuk co-firing $&gt; 20\%$? Jawaban: karena sifat rapuh dan keringnya memungkinkan digiling bersama batubara di <em>pulverizer</em> eksisting.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas simulasi pembakaran multi-burner CFD.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3.B dan Bab 3.D ke PLTU nyata. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menaikkan campuran serpihan kayu mentah menjadi $30\%$ langsung di <em>pulverizer</em> batubara tanpa uji coba.</p>
-</details>
-<details>
-<summary><h3>C. Interaksi abu co-firing: slagging, fouling, dan mutu fly ash beton</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.C: Mencegah efek samping kimia abu campuran terhadap pipa boiler dan penjualan <em>fly ash</em>. Batas: Tidak membahas standar pengujian laboratorium semen penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mencegah efek samping kimia abu campuran terhadap pipa boiler dan penjualan <em>fly ash</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan titik leleh abu campuran akibat kalium (K) dan natrium (Na) dari biomassa</li>
-    <li>Pengaruh klorin (Cl) terhadap korosi pipa superheater</li>
-    <li>Dampak pada standar mutu <em>fly ash</em> sebagai bahan tambahan semen (SNI/ASTM C618)</li>
-    <li>Batas praktis: menjaga alkali campuran tetap rendah untuk boiler PC</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Banyak PLTU batubara menjual <em>fly ash</em>-nya ke pabrik semen; menambahkan biomassa kaya alkali secara berlebihan dapat merusak spesifikasi kimia abu sehingga tidak laku dijual.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeriksaan mutu abu: pantau rasio $\text{K}_2\text{O}, \text{Na}_2\text{O}, \text{Cl},$ dan karbon tak terbakar (LOI) pada fly ash.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mencampur $5\%$ cangkang sawit (kadar abu rendah $\approx 3\%$) hanya mengubah sedikit komposisi abu total batubara, sedangkan mencampur $20\%$ jerami (abu $15\%$ kaya kalium) dapat memicu slagging hebat. Latihan: mengapa cangkang sawit dan serbuk gergaji jauh lebih disukai PLTU daripada jerami? Jawaban: kadar abu dan kandungan kalium-klorinnya jauh lebih rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar pengujian laboratorium semen penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan risiko abu Bab 2.E. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan dampak perubahan kimia abu terhadap kontrak penjualan FABA (<em>Fly Ash Bottom Ash</em>).</p>
-</details>
-<details>
-<summary><h3>D. Keuntungan lingkungan co-firing: $\text{SO}_2$, $\text{NO}_x$, dan $\text{CO}_2$</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.D: Mengukur dampak penurunan polutan udara saat biomassa rendah sulfur menggantikan sebagian batubara. Batas: Tidak membahas detail teknologi desulfurisasi gas buang basah (FGD).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengukur dampak penurunan polutan udara saat biomassa rendah sulfur menggantikan sebagian batubara.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penurunan $\text{SO}_2$ langsung karena sulfur biomassa sangat rendah ($&lt; 0,1\%$)</li>
-    <li>Potensi penurunan $\text{NO}_x$ (kandungan volatil tinggi membantu zona reduksi <em>reburning</em>)</li>
-    <li>Pengurangan jejak karbon fosil secara cepat dengan biaya modal jauh lebih rendah daripada PLTBm baru</li>
-    <li>Pentingnya verifikasi rantai pasok biomassa berkelanjutan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selain memangkas emisi $\text{CO}_2$ fosil, co-firing secara langsung meringankan beban alat penangkap sulfur (<em>FGD</em>) karena biomassa hampir tidak mengandung sulfur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Persentase penurunan $\text{SO}_2 \approx x_E$ (pada kadar sulfur batubara tetap).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila PLTU membakar batubara bersulfur $0,8\%$ lalu mengganti $10\%$ energi dengan serbuk kayu ($S \approx 0,02\%$), emisi $\text{SO}_2$ per MWh langsung turun hampir $10\%$! Latihan: mengapa co-firing sering disebut 'solusi transisi cepat' (<em>low-hanging fruit</em>) bagi PLTU? Jawaban: biaya modifikasi rendah dan dapat langsung mengurangi emisi dalam hitungan bulan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail teknologi desulfurisasi gas buang basah (FGD).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan emisi lengkap Bab 13. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengklaim co-firing $5\%$ mampu menjadikan PLTU batubara 'nol emisi' tanpa rencana pensiun bertahap.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan daftar periksa kelayakan co-firing PLTU</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.E: Langkah evaluasi teknis dan pasokan sebelum menjalankan uji coba co-firing komersial. Batas: Tidak membahas skema penetapan harga biomassa oleh PLN.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Langkah evaluasi teknis dan pasokan sebelum menjalankan uji coba co-firing komersial.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Uji laboratorium proksimat, ultimat, LHV, titik leleh abu, dan Cl bahan baku</li>
-    <li>Verifikasi kapasitas penyimpanan tertutup dan pencegahan swa-bakar</li>
-    <li>Uji coba bertahap (<em>trial run</em>): mulai $1\% \rightarrow 3\% \rightarrow 5\%$ sambil memantau suhu dinding dan emisi</li>
-    <li>Pastikan kontrak pasokan jangka panjang dan jarak angkut ekonomis</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji coba bertahap dari persentase kecil memberi data nyata mengenai perilaku penggilingan, kestabilan nyala api, dan pengendapan abu sebelum komitmen kontrak bertahun-tahun.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tahapan wajib: <code>Uji Lab -&gt; Uji Coba 1-3% -&gt; Evaluasi Slagging &amp; FABA -&gt; Operasi 5%+</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: banyak PLTU di Indonesia sukses menguji <em>wood chip</em>, serbuk gergaji, dan pelet sampah (RDF/BBJP) pada rasio $1\text{--}5\%$ sebelum meningkatkannya secara bertahap. Latihan: mengapa uji titik leleh abu wajib dilakukan sebelum trial run? Jawaban: agar terak leleh tidak jatuh dan merusak pipa bawah boiler (<em>slagging shutdown</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas skema penetapan harga biomassa oleh PLN.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan ke konteks Indonesia Bab 12. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menandatangani kontrak pasokan biomassa tanpa verifikasi kadar air dan stabilitas pasokan musiman.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 12: PLTBm dan PLTBg di Indonesia: Potensi Sawit dan Sekam Padi</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 mencakup 5 subbab (A s.d. E) dengan fokus pada PLTBm dan PLTBg di Indonesia: Potensi Sawit dan Sekam Padi: Memetakan jenis limbah pertanian dan perkebunan terbesar di Indonesia serta sebarannya hingga Mengantisipasi kendala nyata operasi PLTBm/PLTBg di luar Pulau Jawa.</p>
-<details>
-<summary><h3>A. Peta potensi biomassa Indonesia dan limbah utama agroindustri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.A: Memetakan jenis limbah pertanian dan perkebunan terbesar di Indonesia serta sebarannya. Batas: Tidak membahas statistik kuota ekspor cangkang sawit terbaru.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan jenis limbah pertanian dan perkebunan terbesar di Indonesia serta sebarannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kelapa sawit (Sumatra dan Kalimantan): PKS, fiber, EFB, dan POME</li>
-    <li>Padi (Jawa, Sulawesi Selatan, Sumatra): sekam padi dan jerami</li>
-    <li>Tebu (Jawa Timur, Lampung): bagas tebu dan pucuk tebu</li>
-    <li>Limbah kayu dan karet: serpihan industri kayu lapis dan penggergajian</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebagai produsen minyak sawit dan beras terkemuka dunia, Indonesia memiliki potensi ribuan megawatt bioenergi berbasis residu yang tidak bersaing dengan lahan pangan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Potensi nasional: ribuan MW dari residu sawit, tebu, padi, dan kehutanan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setiap $1$ ton Tandan Buah Segar (TBS) kelapa sawit yang diolah di pabrik menghasilkan sekitar $230$ kg tandan kosong (EFB), $130$ kg serat (fiber), $60$ kg cangkang (PKS), dan $0,65\,\text{m}^3$ limbah cair (POME)! Latihan: mana dari keempat limbah sawit tersebut yang paling kering dan paling tinggi nilai kalornya? Jawaban: cangkang sawit (PKS, $LHV \approx 16\text{--}18$ MJ/kg).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas statistik kuota ekspor cangkang sawit terbaru.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan klasifikasi Bab 1.B pada konteks Indonesia. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan persaingan harga cangkang sawit (PKS) akibat tingginya permintaan pasar ekspor.</p>
-</details>
-<details>
-<summary><h3>B. Pemanfaatan limbah kelapa sawit: PKS, fiber, EFB, dan POME</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.B: Menghitung potensi energi listrik dan panas gabungan dari satu pabrik kelapa sawit (PKS) $45$ ton TBS/jam. Batas: Tidak membahas detail pengolahan CPO pabrik kelapa sawit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung potensi energi listrik dan panas gabungan dari satu pabrik kelapa sawit (PKS) $45$ ton TBS/jam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PKS ($6\%$ TBS) dan fiber ($13\%$ TBS) sebagai bahan bakar utama boiler pabrik</li>
-    <li>EFB ($23\%$ TBS): tinggi kadar air ($60\%$) dan kalium, butuh pencacahan/pengeringan sebelum dibakar</li>
-    <li>POME ($\approx 0,65\,\text{m}^3/$ton TBS): sangat cocok untuk PLTBg biogas ($20\text{--}28\,\text{Nm}^3/\text{m}^3$ POME)</li>
-    <li>Potensi surplus listrik PLTBm + PLTBg mencapai $2\text{--}4$ MW per pabrik skala menengah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu pabrik kelapa sawit (PKS) $45$ ton TBS/jam sebenarnya merupakan kompleks pembangkit bioenergi mini yang mampu mencukupi kebutuhan pabrik sekaligus melistriki ribuan rumah di sekitarnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi biogas POME: $\dot{V}_{\text{biogas}} = \dot{V}_{\text{POME}} \times (22\text{--}28\,\text{Nm}^3/\text{m}^3)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik $45$ ton TBS/jam beroperasi $20$ jam/hari ($900$ ton TBS/hari) menghasilkan sekitar $900 \times 0,65 = 585\,\text{m}^3/\text{hari}$ POME. Dengan hasil $25\,\text{Nm}^3$ biogas/$\text{m}^3$ POME, terkumpul $14.625\,\text{Nm}^3/\text{hari}$ ($609\,\text{Nm}^3/\text{jam}$) biogas $\rightarrow$ setara PLTBg $\approx 1,3$ MWe! Latihan: mengapa EFB sering dijadikan kompos atau mulsa ketimbang dibakar langsung? Jawaban: kadar air dan kaliumnya yang tinggi merugikan efisiensi dan memicu fouling boiler.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail pengolahan CPO pabrik kelapa sawit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung mendasari Studi Kasus Bab 14 dan 15. Rujukan: Wellinger dkk. (2013), Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap cangkang sawit selalu gratis dan melimpah tanpa menghitung alternatif nilai jual ekspornya.</p>
-</details>
-<details>
-<summary><h3>C. Pemanfaatan sekam padi di sentra penggilingan gabah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.C: Mengevaluasi peluang dan kendala teknis membangkitkan listrik dari sekam padi. Batas: Tidak membahas teknologi ekstraksi silika murni solar-grade.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi peluang dan kendala teknis membangkitkan listrik dari sekam padi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Massa sekam padi sekitar $20\text{--}22\%$ berat gabah kering giling</li>
-    <li>Nilai kalor sekam kering cukup baik ($LHV \approx 12\text{--}14$ MJ/kg, $MC \approx 10\text{--}12\%$)</li>
-    <li>Kendala besar: kadar abu sangat tinggi ($15\text{--}20\%$, dominan silika $\text{SiO}_2$) dan densitas curah rendah ($\approx 100\,\text{kg/m}^3$)</li>
-    <li>Nilai tambah abu sekam padi (RHA) sebagai bahan pozzolan beton atau isolasi termal</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sekam padi kering mudah disimpan dan tidak cepat membusuk, namun kandungan silika abunya yang abrasif menuntut desain boiler atau gasifier tahan aus serta manajemen abu besar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Potensi sekam: $1$ ton gabah $\approx 200$ kg sekam $\approx 2,6$ GJ energi primer ($\approx 160\text{--}180$ kWh listrik bersih pada $\eta = 24\%$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penggilingan padi skala besar yang mengolah $10$ ton gabah/jam menghasilkan $2$ ton sekam/jam, cukup untuk menggerakkan PLTBm atau gasifikasi sekitar $1,5$ MWe (jauh melebihi kebutuhan listrik mesin penggiling itu sendiri!). Latihan: mengapa densitas curah sekam ($100\,\text{kg/m}^3$) menjadi kendala bila sekam harus dikumpulkan dari banyak penggilingan kecil? Jawaban: biaya angkutan truk menjadi terlalu mahal untuk radius $&gt; 30$ km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknologi ekstraksi silika murni solar-grade.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi sifat abu Bab 2.A dan Bab 2.E. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merancang PLTBm sekam padi besar yang bergantung pada puluhan penggilingan kecil tanpa kontrak pasokan terpusat.</p>
-</details>
-<details>
-<summary><h3>D. Model bisnis PLTBm/PLTBg di Indonesia: captive vs IPP vs co-firing</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.D: Membandingkan tiga model pemanfaatan bioenergi yang lazim dijalankan industri di Indonesia. Batas: Tidak membahas regulasi tarif EBT rinci per tahun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan tiga model pemanfaatan bioenergi yang lazim dijalankan industri di Indonesia.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Captive power</em>: listrik dipakai sendiri untuk operasional pabrik (paling cepat BEP)</li>
-    <li><em>Excess power</em> / IPP: penjualan listrik ke jaringan PLN melalui kontrak PPA</li>
-    <li>Pemasok biomassa untuk program <em>co-firing</em> PLTU PLN</li>
-    <li>Tantangan umum: keandalan jaringan transmisi terpencil dan kepastian harga bahan baku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Banyak pabrik sawit dan gula memulai dari <em>captive power</em> untuk memangkas biaya solar sendiri, lalu berkembang ke <em>excess power</em> atau pasokan co-firing begitu kepastian kontrak jangka panjang tercapai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pendapatan listrik tahunan $= P_{\text{net (kW)}} \times \text{Jam Operasi} \times \text{Tarif (Rp/kWh)}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: PLTBg $1,5$ MW beroperasi $7500$ jam/tahun ($11,25$ GWh/tahun) pada skenario penghematan solar Rp $1.800$/kWh setara penghematan Rp $20,25$ miliar/tahun. Latihan: risiko terbesar apa yang bisa menghancurkan proyek IPP PLTBm independen tanpa kebun sendiri? Jawaban: kenaikan tajam harga bahan baku residu (misal PKS) di tengah kontrak harga jual listrik tetap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas regulasi tarif EBT rinci per tahun.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjang keputusan proyek di Bab 14-15. Rujukan: Twidell (2021), Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membangun PLTBm independen tanpa memiliki kendali atau kontrak harga tetap atas bahan bakunya.</p>
-</details>
-<details>
-<summary><h3>E. Tantangan infrastruktur dan ketersediaan suku cadang di lokasi terpencil</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.E: Mengantisipasi kendala nyata operasi PLTBm/PLTBg di luar Pulau Jawa. Batas: Tidak membahas manajemen logistik perkapalan antarpulau.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengantisipasi kendala nyata operasi PLTBm/PLTBg di luar Pulau Jawa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keterbatasan teknisi terlatih di dekat perkebunan</li>
-    <li>Waktu tunggu impor suku cadang mesin gas, scrubber, atau pompa boiler</li>
-    <li>Akses jalan berlumpur saat musim hujan yang menghambat truk bahan baku</li>
-    <li>Pentingnya stok suku cadang kritis dan pelatihan operator lokal</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keberhasilan teknis sebuah pembangkit bioenergi di Indonesia tidak berhenti pada hari komisioning, melainkan ditentukan oleh ketersediaan stok bahan baku musim hujan dan keandalan perawatan rutin.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target ketersediaan (<em>availability</em>) PLTBm/PLTBg sehat: $&gt; 85\text{--}90\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: stok bahan baku cadangan (<em>buffer stockpile</em>) tertutup minimal $15\text{--}30$ hari konsumsi melindungi PLTBm dari gangguan panen atau jalan terputus saat musim hujan lebat. Latihan: mengapa kesederhanaan teknologi (seperti boiler grate) sering mengalahkan sistem rumit ber-efisiensi $2\%$ lebih tinggi di daerah terpencil? Jawaban: perawatan jauh lebih mudah dan <em>downtime</em> jauh lebih rendah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas manajemen logistik perkapalan antarpulau.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup konteks Indonesia sebelum emisi Bab 13. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tidak menyiapkan gudang penyimpanan tertutup yang cukup untuk menghadapi musim hujan panjang.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: Emisi Pembakaran Biomassa dan Keberlanjutan</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 mencakup 5 subbab (A s.d. E) dengan fokus pada Emisi Pembakaran Biomassa dan Keberlanjutan: Memahami mekanisme pembentukan keempat emisi utama pembakaran biomassa di boiler hingga Menempatkan kinerja lingkungan bioenergi dalam perspektif sistem kelistrikan modern.</p>
-<details>
-<summary><h3>A. Polutan udara utama: partikulat (PM), $\text{NO}_x$, $\text{SO}_x$, dan CO</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.A: Memahami mekanisme pembentukan keempat emisi utama pembakaran biomassa di boiler. Batas: Tidak membahas emisi mesin kendaraan (milik Buku 20).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami mekanisme pembentukan keempat emisi utama pembakaran biomassa di boiler.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Partikulat (PM10/PM2.5): abu terbang halus dan jelaga akibat pembakaran tak sempurna</li>
-    <li>$\text{NO}_x$: berasal dari nitrogen di dalam biomassa (<em>fuel</em> $\text{NO}_x$) dan suhu tinggi (<em>thermal</em> $\text{NO}_x$)</li>
-    <li>$\text{SO}_x$: sangat rendah karena sulfur biomassa umumnya $&lt; 0,1\%$</li>
-    <li>$\text{CO}$: indikator langsung kurangnya oksigen, suhu, atau waktu tinggal</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meskipun biomassa dapat rendah karbon fosil, pembakaran biomassa di tungku terbuka atau boiler tanpa pengendali emisi tetap melepaskan partikulat halus berbahaya serta $\text{NO}_x$ dan $\text{CO}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Koreksi baku mutu konsentrasi ke kadar $\text{O}_2$ acuan (misal $7\%$ atau $11\%$): $C_{\text{ref}} = C_{\text{ukur}} \cdot \frac{21 - O_{2,\text{ref}}}{21 - O_{2,\text{ukur}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cerobong PLTBm mengukur partikulat $40\,\text{mg/Nm}^3$ pada $\text{O}_2$ aktual $11\%$. Bila baku mutu mengacu ke $\text{O}_2 = 7\%$, konsentrasi terkoreksinya adalah $40 \times (21-7)/(21-11) = 40 \times 1,4 = 56\,\text{mg/Nm}^3$. Latihan: mengapa baku mutu wajib dikoreksi ke $\text{O}_2$ acuan tertentu? Jawaban: agar pengenceran gas buang dengan udara berlebih tidak dapat dipakai memanipulasi hasil ukur emisi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas emisi mesin kendaraan (milik Buku 20).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memenuhi cakupan emisi eksplisit Buku 31. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira emisi $\text{CO}$ tinggi hanya masalah lingkungan, padahal juga menandakan pemborosan energi bahan bakar.</p>
-</details>
-<details>
-<summary><h3>B. Teknologi pengendali emisi cerobong: siklon, ESP, dan baghouse</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.B: Memilih alat penangkap partikulat sesuai target baku mutu lingkungan yang berlaku. Batas: Tidak membahas desain pelat elektroda ESP detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memilih alat penangkap partikulat sesuai target baku mutu lingkungan yang berlaku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Multisiklon: murah dan tangguh, efektif untuk debu kasar ($&gt; 10\,\mu\text{m}$, efisiensi $75\text{--}85\%$)</li>
-    <li><em>Electrostatic Precipitator</em> (ESP): efisien tinggi ($&gt; 99\%$), jatuh tekanan rendah, biaya modal tinggi</li>
-    <li><em>Baghouse / Fabric Filter</em>: sangat efisien untuk PM2.5 ($&gt; 99,5\%$), namun peka terhadap percikan bara dan embun asam</li>
-    <li>Kombinasi umum PLTBm modern: siklon (penangkap bara) + baghouse atau ESP</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Siklon jarang mencukupi untuk baku mutu modern PLTBm; umumnya diperlukan ESP atau <em>baghouse filter</em> untuk menangkap debu halus PM2.5 di bawah ambang $30\text{--}50\,\text{mg/Nm}^3$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Efisiensi penangkapan: $\eta_{\text{PM}} = \frac{\dot{m}_{\text{masuk}} - \dot{m}_{\text{keluar}}}{\dot{m}_{\text{masuk}}} \times 100\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gas buang mengandung $2000\,\text{mg/Nm}^3$ abu terbang. Dengan multisiklon saja ($\eta = 80\%$), masih lolos $400\,\text{mg/Nm}^3$ (gagal baku mutu!). Memasang ESP ($\eta = 99\%$) menurunkan emisi menjadi $20\,\text{mg/Nm}^3$ (lolos aman!). Latihan: mengapa siklon sering dipasang di depan baghouse pada boiler biomassa? Jawaban: untuk menangkap percikan bara panas agar tidak membakar kain filter.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain pelat elektroda ESP detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 13.A. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasang <em>baghouse</em> langsung pada gas buang suhu $250\,^\circ$C tanpa perlindungan percikan bara api.</p>
-</details>
-<details>
-<summary><h3>C. Pengendalian $\text{NO}_x$ dan CO melalui pembakaran bertingkat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.C: Menekan emisi $\text{NO}_x$ dan $\text{CO}$ langsung di dalam ruang bakar sebelum gas keluar cerobong. Batas: Tidak membahas desain katalis SCR penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menekan emisi $\text{NO}_x$ dan $\text{CO}$ langsung di dalam ruang bakar sebelum gas keluar cerobong.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Staged combustion</em>: udara primer kurang-stoikiometri di bawah, udara sekunder di atas (<em>overfire air</em>)</li>
-    <li>Menjaga suhu puncak ruang bakar di kisaran $850\text{--}950\,^\circ$C (hindari $&gt; 1200\,^\circ$C)</li>
-    <li>Pengenalan singkat SNCR (injeksi urea/amonia) bila diperlukan untuk $\text{NO}_x$ ketat</li>
-    <li>Pemantauan kontinu $\text{O}_2$ dan $\text{CO}$ menggunakan sensor cerobong</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengaturan rasio udara primer-sekunder yang cermat mampu memangkas emisi $\text{NO}_x$ bahan bakar secara signifikan sekaligus menjaga kadar $\text{CO}$ tetap sangat rendah ($&lt; 100$ ppm).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target operasi bersih: $\text{O}_2$ cerobong $\approx 4\text{--}6\%$ (kering) dan $\text{CO} &lt; 100\text{--}200$ ppm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menurunkan <em>excess air</em> yang semula terlalu tinggi juga membantu menurunkan konsumsi listrik kipas ID fan sekaligus menaikkan efisiensi boiler. Latihan: mengapa suhu di atas $1300\,^\circ$C memperburuk $\text{NO}_x$ secara eksponensial? Jawaban: karena oksigen dan nitrogen di udara mulai bereaksi membentuk *thermal $\text{NO}_x$*.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain katalis SCR penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 4.A dan Bab 13.A. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menurunkan suhu tungku terlalu rendah ($&lt; 700\,^\circ$C) hingga $\text{CO}$ melonjak tinggi.</p>
-</details>
-<details>
-<summary><h3>D. Keberlanjutan bahan baku: deforestasi, air, dan kompetisi pangan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.D: Mengevaluasi kriteria keberlanjutan agar proyek bioenergi benar-benar berdampak positif. Batas: Tidak membahas standar audit legalitas kehutanan penuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi kriteria keberlanjutan agar proyek bioenergi benar-benar berdampak positif.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Utamakan residu/limbah nyata (PKS, sekam, POME, bagas) daripada menebang hutan alam</li>
-    <li>Hindari alih fungsi lahan gambut dalam (emisi karbon tanah raksasa!)</li>
-    <li>Pertahankan keseimbangan nutrisi tanah (kembalikan sebagian abu/digestat ke kebun)</li>
-    <li>Sertifikasi rantai pasok (misal ISPO, RSPO, FSC) untuk transparansi asal bahan baku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bioenergi hanya pantas disebut energi hijau jika seluruh rantai pasoknya, dari lahan, air, transportasi, hingga pengelolaan limbah abu, tidak merusak ekosistem.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hirarki keberlanjutan: <code>Limbah/residu lokal &gt; Hutan tanaman lestari &gt; Tanaman pangan (hindari!)</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyek PLTBm yang memanfaatkan cangkang dan serat sisa olahan sawit eksisting jauh lebih berkelanjutan daripada proyek yang menebang hutan sekunder untuk membuat <em>wood chip</em>. Latihan: mengapa penggunaan limbah cair POME untuk PLTBg memberikan keuntungan iklim ganda? Jawaban: menggantikan listrik fosil sekaligus mencegah pelepasan gas metana liar dari kolam limbah terbuka.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas standar audit legalitas kehutanan penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus karbon Bab 1.A. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan asal-usul kayu saat membeli biomassa dari pihak ketiga.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan perbandingan jejak emisi PLTBm, PLTBg, dan PLTU batubara</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.E: Menempatkan kinerja lingkungan bioenergi dalam perspektif sistem kelistrikan modern. Batas: Tidak membahas perdagangan kredit karbon pasar sukarela.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menempatkan kinerja lingkungan bioenergi dalam perspektif sistem kelistrikan modern.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PLTU batubara konvensional: $\approx 850\text{--}1000\,\text{g CO}_2\text{/kWh}$</li>
-    <li>PLTBm residu lokal (siklus tertutup): $\approx 30\text{--}80\,\text{g CO}_2\text{e/kWh}$</li>
-    <li>PLTBg POME (menghindari metana kolam): bisa bernilai <strong>negatif karbon</strong>!</li>
-    <li>Pelajaran: manajemen metana pada limbah basah memiliki dampak iklim luar biasa cepat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penangkapan metana dari kolam limbah organik (POME atau tempat pembuangan akhir) untuk PLTBg adalah salah satu tindakan penurunan emisi gas rumah kaca paling hemat biaya di dunia.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Penghematan emisi PLTBg dibanding PLTU: $\Delta E \approx (0,9\,\text{ton CO}_2/\text{MWh}) + E_{\text{metana dicegah}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika PLTBg $1,5$ MW menghasilkan $10.000$ MWh/tahun, penggantian listrik batubara saja sudah menghindari $9.000$ ton $\text{CO}_2$/tahun, belum lagi ditambah pencegahan metana kolam terbuka! Latihan: mengapa angka $\text{CO}_2$e PLTBm tidak tepat nol mutlak? Jawaban: masih ada emisi truk pengangkut, traktor, dan pemakaian listrik tambahan saat startup.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perdagangan kredit karbon pasar sukarela.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bab lingkungan sebelum studi kasus Bab 14-15. Rujukan: Twidell (2021), Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengklaim PLTBm memiliki jejak siklus hidup tepat $0\,\text{g CO}_2\text{/kWh}$.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 14: Studi Kasus 1: Perancangan PLTBm Berbasis Limbah Kelapa Sawit</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Studi Kasus 1: Perancangan PLTBm Berbasis Limbah Kelapa Sawit: Menyusun parameter lengkap studi kasus PLTBm $10$ MWe di dekat sentra pabrik kelapa sawit hingga Menyatukan seluruh angka desain PLTBm $10$ MWe dalam satu lembar keputusan akhir.</p>
-<details>
-<summary><h3>A. Deskripsi fasilitas, pasokan limbah, dan target daya</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.A: Menyusun parameter lengkap studi kasus PLTBm $10$ MWe di dekat sentra pabrik kelapa sawit. Batas: Tidak membahas studi geoteknik lahan PLTBm.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun parameter lengkap studi kasus PLTBm $10$ MWe di dekat sentra pabrik kelapa sawit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Target daya bersih: $P_{\text{net}} = 10$ MWe; faktor kapasitas $80\%$ ($7008$ jam/tahun)</li>
-    <li>Produksi listrik tahunan: $70.080$ MWh/tahun</li>
-    <li>Bahan bakar campuran: $60\%$ fiber/EFB tercacah kering ($LHV = 12$ MJ/kg) + $40\%$ PKS ($LHV = 16$ MJ/kg)</li>
-    <li>Teknologi pilihan: boiler BFB + turbin uap kondensasi ($\eta_{\text{net}} = 26\%$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menggabungkan beberapa jenis limbah sawit dalam boiler BFB menekan ketergantungan pada satu jenis bahan baku yang harganya rawan bergejolak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Nilai kalor campuran rata-rata: $LHV_{\text{camp}} = 0,60(12) + 0,40(16) = 13,6$ MJ/kg.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $P_{\text{net}} = 10$ MW dan $\eta_{\text{net}} = 26\%$, daya termal bahan bakar yang dibutuhkan adalah $10 / 0,26 = 38,46$ MWth. Latihan: bila rasio fiber/EFB berubah menjadi $80\%$, apakah $LHV_{\text{camp}}$ naik atau turun? Jawaban: turun menjadi $0,8(12) + 0,2(16) = 12,8$ MJ/kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas studi geoteknik lahan PLTBm.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 4 dan Bab 5 secara terpadu. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Merancang PLTBm $10$ MW bergantung $100\%$ pada cangkang sawit tanpa pasokan cadangan.</p>
-</details>
-<details>
-<summary><h3>B. Perhitungan konsumsi bahan bakar, stok gudang, dan lalu lintas truk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.B: Menerjemahkan daya listrik menjadi ton/jam, ton/tahun, dan kebutuhan logistik harian. Batas: Tidak membahas desain struktur baja gudang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerjemahkan daya listrik menjadi ton/jam, ton/tahun, dan kebutuhan logistik harian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Laju umpan massa: $\dot{m}_f = 38,46 / 13,6 = 2,828$ kg/s ($10,18$ ton/jam)</li>
-    <li>Konsumsi harian ($24$ jam): $\approx 244$ ton/hari</li>
-    <li>Konsumsi tahunan ($7008$ jam): $\approx 71.340$ ton/tahun</li>
-    <li>Kebutuhan gudang tertutup $20$ hari ($\approx 4.900$ ton) dan $\approx 16$ rit truk ($15$ ton)/hari</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menerjemahkan MW ke jumlah truk harian sering mengungkap kendala praktis jalan akses dan kebutuhan luas gudang tertutup sebelum konstruksi dimulai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m}_f = \frac{P_{\text{net}}}{\eta_{\text{net}} \cdot LHV_{\text{camp}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan densitas curah campuran $\approx 300\,\text{kg/m}^3$, stok cadangan $4.900$ ton membutuhkan volume gudang sekitar $16.300\,\text{m}^3$ (misal gudang $40\,\text{m} \times 80\,\text{m}$ dengan tinggi tumpukan $5$ m!). Latihan: bila <em>buffer</em> gudang hanya $2$ hari, apa risiko terbesar saat musim hujan? Jawaban: PLTBm terpaksa padam (<em>forced outage</em>) karena pasokan truk terhenti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain struktur baja gudang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 1.F dan Bab 3.E. Rujukan: Basu (2018), Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan volume curah bahan bakar saat menentukan ukuran lahan gudang.</p>
-</details>
-<details>
-<summary><h3>C. Pemilihan sistem pengendali emisi dan penanganan abu</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.C: Menentukan kapasitas alat penangkap debu dan strategi pengelolaan abu padat tahunan. Batas: Tidak membahas analisis laboratorium toksisitas lindian TCLP.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan kapasitas alat penangkap debu dan strategi pengelolaan abu padat tahunan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kadar abu campuran diperkirakan $5\%$ berat</li>
-    <li>Produksi abu total: $0,05 \times 71.340 \approx 3.567$ ton/tahun ($\approx 10$ ton/hari)</li>
-    <li>Pengendali emisi: siklon penangkap bara + <em>baghouse filter</em> ($\eta &gt; 99\%$)</li>
-    <li>Pemanfaatan kembali abu sebagai pupuk kalium/mineral kebun</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengembalikan abu kaya kalium hasil pembakaran biomassa sawit kembali ke lahan perkebunan menutup siklus hara sekaligus menghapus biaya pembuangan limbah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Massa abu: $\dot{m}_{\text{abu}} = \dot{m}_f \cdot A_{\text{camp}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila abu tidak dikelola dengan baik, $3.567$ ton/tahun akan cepat memenuhi area pembuangan dan berpotensi mencemari air tanah oleh lindian alkali. Latihan: mengapa ESP atau <em>baghouse</em> tetap wajib meski sulfur biomassa sangat rendah? Jawaban: karena baku mutu partikulat halus (PM) sangat ketat dan abu terbang biomassa berjumlah besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis laboratorium toksisitas lindian TCLP.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 13.B dan 13.D. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tidak menyediakan silo penyimpanan abu tertutup sehingga debu abu beterbangan ke desa sekitar.</p>
-</details>
-<details>
-<summary><h3>D. Evaluasi sensitivitas kadar air bahan bakar terhadap daya keluaran</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.D: Menghitung dampak lonjakan kadar air saat musim hujan terhadap efisiensi PLTBm. Batas: Tidak membahas simulasi dinamis kontrol pembakaran boiler.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung dampak lonjakan kadar air saat musim hujan terhadap efisiensi PLTBm.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kondisi kering normal: $LHV = 13,6$ MJ/kg</li>
-    <li>Kondisi musim hujan (air naik $+10\%$): $LHV$ turun menjadi $\approx 11,5$ MJ/kg ($-15\%$)</li>
-    <li>Konsekuensi: laju umpan harus naik $18\%$ menjadi $12,0$ ton/jam untuk menjaga $10$ MWe</li>
-    <li>Bila <em>screw feeder</em> mentok di $11$ ton/jam, PLTBm mengalami <em>derating</em> menjadi $\approx 9,1$ MWe!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Merancang kapasitas <em>conveyor</em> dan <em>feeder</em> $25\text{--}30\%$ di atas kebutuhan nominal adalah langkah pengamanan sederhana untuk menghadapi bahan baku basah di musim hujan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{maks}} = \dot{m}_{f,\max} \cdot LHV_{\text{basah}} \cdot \eta_{\text{net}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika efisiensi boiler juga ikut turun sedikit dari $82\%$ ke $79\%$ akibat air berlebih, output listrik maksimum bahkan bisa merosot mendekati $8,8$ MWe. Latihan: mitigasi operasional apa yang dapat dipakai? Jawaban: atap gudang penyimpanan rapat, prinsip pengeringan udara sisa, dan cadangan cangkang kering PKS.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas simulasi dinamis kontrol pembakaran boiler.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2.D dan Bab 4.D. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menentukan kapasitas <em>conveyor</em> tepat pas $10,2$ ton/jam tanpa margin musim hujan.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan neraca proyek dan indikator kelayakan teknis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Menyatukan seluruh angka desain PLTBm $10$ MWe dalam satu lembar keputusan akhir. Batas: Tidak mencakup kalkulasi bunga pinjaman bank dan pajak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatukan seluruh angka desain PLTBm $10$ MWe dalam satu lembar keputusan akhir.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kapasitas bersih: $10$ MWe ($70,08$ GWh/tahun)</li>
-    <li>Bahan bakar: $71.340$ ton/tahun campuran sawit ($LHV = 13,6$ MJ/kg)</li>
-    <li>Abu tahunan: $3.567$ ton/tahun (didaur ulang ke kebun)</li>
-    <li>Penghematan emisi vs batubara ($\approx 0,9$ tCO2/MWh): $\approx 63.000$ ton $\text{CO}_2$/tahun</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Studi kasus PLTBm ini memperlihatkan bagaimana sifat bahan bakar, desain boiler, ukuran gudang, dan pengendali emisi saling mengunci sebagai satu sistem rekayasa utuh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist final: <code>[LHV musiman | Kapasitas feeder +25% | Stok 20 hari | ESP/Baghouse | Daur ulang abu]</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan penghematan $63.000$ ton $\text{CO}_2$/tahun, proyek ini memenuhi kriteria dekarbonisasi industri sekaligus menyediakan pasokan listrik stabil 24 jam. Latihan: faktor apa yang paling krusial untuk dikunci sebelum membangun PLTBm? Jawaban: kontrak pasokan dan kepastian harga/kualitas bahan bakar jangka panjang ($15\text{--}20$ tahun).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kalkulasi bunga pinjaman bank dan pajak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Studi Kasus 1. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya berfokus pada efisiensi termal turbin dan melupakan logistik serta mutu bahan baku.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 15: Studi Kasus 2: Perancangan PLTBg Berbasis POME</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 mencakup 5 subbab (A s.d. E) dengan fokus pada Studi Kasus 2: Perancangan PLTBg Berbasis POME: Menghitung debit POME, beban COD, dan perkiraan produksi biogas harian pada PKS $60$ ton TBS/jam hingga Menghitung manfaat iklim ganda PLTBg POME dibandingkan kolam limbah terbuka.</p>
-<details>
-<summary><h3>A. Karakteristik limbah POME dan potensi produksi biogas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.A: Menghitung debit POME, beban COD, dan perkiraan produksi biogas harian pada PKS $60$ ton TBS/jam. Batas: Tidak membahas uji laboratorium COD dikromat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung debit POME, beban COD, dan perkiraan produksi biogas harian pada PKS $60$ ton TBS/jam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kapasitas PKS: $60$ ton TBS/jam $\times 20$ jam/hari $= 1.200$ ton TBS/hari</li>
-    <li>Volume POME ($\approx 0,65\,\text{m}^3/$ton TBS): $780\,\text{m}^3/\text{hari}$</li>
-    <li>Konsentrasi COD tipikal: $50\text{--}60\,\text{kg/m}^3$ ($55$ kg/m3 rata-rata)</li>
-    <li>Yield metana praktis: $0,25\text{--}0,30\,\text{Nm}^3\,\text{CH}_4/$kg COD tersisihkan (efisiensi COD $80\%$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung produksi biogas berdasarkan beban organik COD yang tersisihkan jauh lebih akurat dibandingkan sekadar mengalikan angka volume POME mentah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{V}_{\text{CH}_4} = Q_{\text{POME}} \times \text{COD} \times \eta_{\text{COD}} \times Y_{\text{CH}_4}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: beban COD $= 780 \times 55 = 42.900$ kg COD/hari. Dengan $\eta_{\text{COD}} = 80\%$ ($34.320$ kg COD tersisihkan) dan $Y_{\text{CH}_4} = 0,28\,\text{Nm}^3/$kg COD, produksi metana adalah <strong>$9.610\,\text{Nm}^3\,\text{CH}_4$/hari</strong>! Pada kadar $\text{CH}_4 = 60\%$, total biogas mencapai <strong>$16.017\,\text{Nm}^3$/hari</strong> ($667\,\text{Nm}^3/\text{jam}$). Latihan: mengapa suhu POME masuk digester harus didinginkan dari $80\,^\circ$C ke $38\,^\circ$C? Jawaban: menjaga kehidupan mikroba mesofilik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas uji laboratorium COD dikromat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 8 dan Bab 12.B. Rujukan: Wellinger dkk. (2013), Bab 2 & 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $100\%$ beban COD berubah seluruhnya menjadi metana.</p>
-</details>
-<details>
-<summary><h3>B. Penentuan ukuran laguna tertutup (covered lagoon) dan gasholder</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.B: Menghitung volume kolam digester dan kapasitas penampung gas penyangga. Batas: Tidak membahas analisis angin pada kubah geomembran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung volume kolam digester dan kapasitas penampung gas penyangga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih waktu tinggal hidraulik $HRT = 40$ hari untuk stabilitas tinggi</li>
-    <li>Volume cair aktif: $V = Q \times HRT = 780 \times 40 = 31.200\,\text{m}^3$</li>
-    <li>Kedalaman efektif kolam $5$ m $\rightarrow$ luas dasar rata-rata $\approx 6.240\,\text{m}^2$ ($\approx 80\,\text{m} \times 80\,\text{m}$)</li>
-    <li>Ruang kubah gas HDPE di atas kolam sekaligus berfungsi sebagai gasholder penyangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keunggulan besar <em>covered lagoon</em> adalah ruang penyimpanan gas yang sangat besar menyatu langsung di bawah kubah membran HDPE di atas permukaan kolam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V_{\text{cair}} = Q_{\text{POME}} \times HRT$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan tinggi gembung kubah gas rata-rata $1,5$ m di atas luas $6.400\,\text{m}^2$, volume penyangga gas mendekati $9.600\,\text{m}^3$ ($14$ jam produksi biogas!), sangat ideal meredam libur pabrik hari Minggu. Latihan: mengapa dasar kolam wajib dilapisi geomembran HDPE (bottom liner)? Jawaban: mencegah rembesan limbah POME mencemari air tanah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis angin pada kubah geomembran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 8.C-8.D dan Bab 9.C. Rujukan: Wellinger dkk. (2013), Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menambahkan ruang <em>freeboard</em> dan penangkap lumpur di dasar laguna.</p>
-</details>
-<details>
-<summary><h3>C. Kapasitas mesin gas PLTBg dan daya listrik bersih tahunan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.C: Menghitung daya terpasang genset, <em>parasitic load</em>, dan listrik bersih per tahun. Batas: Tidak membahas sinkronisasi paralel dua genset listrik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung daya terpasang genset, <em>parasitic load</em>, dan listrik bersih per tahun.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Energi metana per jam: $(9.610/24) \times 35,8 = 14.335$ MJ/jam ($3,98$ MWth)</li>
-    <li>Efisiensi listrik mesin gas biogas: $\eta_{\text{el}} = 38\%$</li>
-    <li>Daya bruto: $P_{\text{gross}} = 3,98 \times 0,38 \approx 1,51$ MWe</li>
-    <li>Beban sendiri ($10\%$) $\rightarrow P_{\text{net}} \approx 1,36$ MWe ($\approx 10.200$ MWh/tahun pada $7500$ jam)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan kapasitas $1,36$ MWe bersih dari limbah cair semata, pabrik sawit ini mampu menutup sebagian besar kebutuhan listrik kompleks perumahan dan pabrik pengolahan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{net}} = \dot{V}_{\text{CH}_4/\text{s}} \cdot 35,8 \cdot \eta_{\text{el}} \cdot (1 - f_{\text{aux}})$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memilih dua unit genset $800$ kWe ($1,6$ MWe total) memberikan fleksibilitas perawatan jauh lebih baik dibanding satu unit $1,6$ MWe (saat satu mesin servis, separuh gas masih bisa dibangkitkan menjadi listrik!). Latihan: mengapa konfigurasi 2 unit lebih disukai? Jawaban: menjaga arus kas tetap berjalan dan mengurangi pembakaran gas terbuang di flare.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sinkronisasi paralel dua genset listrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 9.B dan 9.E. Rujukan: Wellinger dkk. (2013), Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memasang satu unit mesin gas raksasa sehingga seluruh biogas terbuang di flare saat <em>overhaul</em>.</p>
-</details>
-<details>
-<summary><h3>D. Sistem pembersihan $\text{H}_2\text{S}$, pengeringan, dan flare pengaman</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.D: Merancang rangkaian perlindungan mesin gas dari korosi sulfida dan uap air. Batas: Tidak membahas rancangan sistem kontrol PLC SCADA PLTBg.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merancang rangkaian perlindungan mesin gas dari korosi sulfida dan uap air.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kadar $\text{H}_2\text{S}$ tipikal biogas POME: $1500\text{--}2500$ ppm</li>
-    <li>Sistem <em>biotrickling filter</em> untuk memangkas $\text{H}_2\text{S}$ ke $&lt; 100$ ppm</li>
-    <li><em>Chiller</em> pendingin gas hingga $5\,^\circ$C untuk membuang kelembapan berlebih</li>
-    <li><em>Enclosed flare</em> otomatis berkapasitas $100\%$ ($700\,\text{Nm}^3/\text{jam}$) + <em>flame arrestor</em></li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Biaya operasional tambahan dari penggantian oli mesin dini akibat $\text{H}_2\text{S}$ tinggi dapat segera memakan keuntungan proyek bila unit desulfurisasi tidak dirawat dengan baik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target mutu masuk genset: $\text{H}_2\text{S} &lt; 100$ ppm, $RH &lt; 80\%$, $T &lt; 40\,^\circ$C, partikulat debu nihil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada laju $667\,\text{Nm}^3/\text{jam}$ dengan $\text{H}_2\text{S} = 2000$ ppm, massa sulfur yang harus ditangkap sekitar $45$ kg/hari! Mengetahui angka ini sejak awal mencegah pembelian filter karbon kecil yang langsung jenuh dalam dua hari. Latihan: mengapa <em>biotrickling filter</em> lebih ekonomis untuk beban sulfur sebesar $45$ kg/hari? Jawaban: tidak perlu mengganti media karbon mahal terus-menerus.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rancangan sistem kontrol PLC SCADA PLTBg.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 9.A dan Bab 9.D. Rujukan: Wellinger dkk. (2013), Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih cartridge karbon aktif kecil untuk laju beban $\text{H}_2\text{S}$ puluhan kilogram per hari.</p>
-</details>
-<details>
-<summary><h3>E. Evaluasi penurunan emisi metana dan ringkasan kelayakan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.E: Menghitung manfaat iklim ganda PLTBg POME dibandingkan kolam limbah terbuka. Batas: Tidak membahas mekanisme sertifikasi kredit karbon Verra/Gold Standard.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung manfaat iklim ganda PLTBg POME dibandingkan kolam limbah terbuka.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Metana tertangkap: $9.610\,\text{Nm}^3/\text{hari}$ ($\approx 6,88$ ton $\text{CH}_4$/hari, $\rho = 0,716$ kg/Nm3)</li>
-    <li>Dalam $300$ hari kerja: $\approx 2.064$ ton $\text{CH}_4$/tahun dicegah lepas ke atmosfer!</li>
-    <li>Dengan $GWP_{100} = 28$, itu setara <strong>$57.790$ ton $\text{CO}_2$e/tahun</strong> (belum termasuk penggantian listrik fosil!)</li>
-    <li>Dampak tambahan: penghapusan bau busuk di sekitar desa penyangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penghindaran emisi metana kolam terbuka menjadikan PLTBg POME salah satu solusi mitigasi perubahan iklim paling berdampak tinggi per megawatt terpasang di Asia Tenggara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$E_{\text{CH}_4\text{ dicegah}} = \dot{V}_{\text{CH}_4} \cdot 0,716 \cdot GWP_{100}$ (kg $\text{CO}_2$e).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika ditambah penghematan listrik batubara ($10.200$ MWh $\times 0,9 = 9.180$ ton $\text{CO}_2$/tahun), total penurunan emisi mencapai lebih dari <strong>$66.900$ ton $\text{CO}_2$e/tahun</strong> dari satu pabrik sawit saja! Latihan: berapa kali lipat kontribusi pencegahan metana dibanding penggantian listrik PLN? Jawaban: sekitar $6$ kali lebih besar ($57.790$ vs $9.180$ ton $\text{CO}_2$e).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas mekanisme sertifikasi kredit karbon Verra/Gold Standard.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Studi Kasus 2. Rujukan: Wellinger dkk. (2013), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menghitung penghematan listrik fosil dan lupa mencatat manfaat penghindaran emisi metana.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 16: Ringkasan Lintas Teknologi dan Matriks Pemilihan</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 mencakup 5 subbab (A s.d. E) dengan fokus pada Ringkasan Lintas Teknologi dan Matriks Pemilihan: Membandingkan keempat teknologi utama berdasarkan kadar air, skala, efisiensi, dan risiko hingga Menyajikan arah pengembangan jangka panjang bioenergi rendah karbon.</p>
-<details>
-<summary><h3>A. Matriks keputusan penuh: PLTBm vs PLTBg vs Gasifikasi vs Pirolisis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.A: Membandingkan keempat teknologi utama berdasarkan kadar air, skala, efisiensi, dan risiko. Batas: Tidak membahas tenaga surya atau angin (Buku 29-30).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan keempat teknologi utama berdasarkan kadar air, skala, efisiensi, dan risiko.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kadar air optimal: PLTBm ($15\text{--}50\%$), Gasifikasi ($&lt; 20\%$), Pirolisis cepat ($&lt; 10\%$), PLTBg ($&gt; 70\%$)</li>
-    <li>Skala lazim: PLTBm ($3\text{--}50$ MW), Gasifikasi ($0,05\text{--}5$ MW), PLTBg ($0,5\text{--}5$ MW)</li>
-    <li>Efisiensi listrik bersih: PLTBg ($36\text{--}42\%$ dari gas), PLTBm ($22\text{--}32\%$)</li>
-    <li>Kematangan komersial dan kompleksitas operasi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memilih teknologi yang cocok dengan kadar air bahan baku sejak hari pertama adalah kunci utama menghindari kerugian investasi bioenergi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan satu kalimat: <code>Basah -&gt; PLTBg | Kering besar -&gt; PLTBm | Kering kecil -&gt; Gasifier/ORC | Arang/Cair -&gt; Pirolisis</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk limbah cair tapioka ($MC = 96\%$), satu-satunya pilihan rasional adalah PLTBg (UASB/covered lagoon). Untuk ampas tebu ($MC = 48\%$), PLTBm boiler grate CHP adalah standar industri global. Latihan: bila ingin listrik $200$ kW dari pelet kayu kering di pulau kecil tanpa air melimpah, pilihan mana yang terbaik? Jawaban: gasifikasi downdraft atau unit ORC kecil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tenaga surya atau angin (Buku 29-30).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan seluruh Bab 4 sampai Bab 10. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksa satu jenis teknologi untuk semua kondisi kadar air dan skala daya.</p>
-</details>
-<details>
-<summary><h3>B. Kesalahan fatal paling umum pada proyek biomassa dan biogas</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Merangkum 5 kegagalan nyata paling sering terjadi di industri agar dapat dihindari. Batas: Tidak membahas sengketa hukum kontrak EPC.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum 5 kegagalan nyata paling sering terjadi di industri agar dapat dihindari.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>1. Salah basis kalor ($HHV_{\text{db}}$ dipakai sebagai $LHV_{\text{ar}}$ bahan bakar basah)</li>
-    <li>2. Mengabaikan lonjakan harga atau musim kering/hujan bahan baku</li>
-    <li>3. Mengabaikan titik leleh abu rendah (kalium/klorin) yang memicu <em>slagging</em></li>
-    <li>4. Meremehkan sistem pembersihan $\text{H}_2\text{S}$ (biogas) atau tar (gasifikasi)</li>
-    <li>5. Tidak menyiapkan ruang penyimpanan tertutup atau manajemen abu/digestat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hampir semua proyek bioenergi yang mangkrak bukan gagal karena prinsip sainsnya salah, melainkan karena kelima kesalahan rekayasa dan rantai pasok di atas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip mitigasi: <code>Verifikasi lab -&gt; Buffer pasokan -&gt; Margin musim hujan -&gt; Gas cleaning tangguh</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah PLTBm sekam padi tutup setelah setahun beroperasi karena tidak memperhitungkan jarak angkut truk yang melambung saat penggilingan lokal menjual sekam ke pesaing. Latihan: mana yang harus dikunci lebih dulu sebelum tanda tangan kontrak boiler? Jawaban: kontrak pasokan bahan baku dan uji komposisi abu/LHV aktualnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sengketa hukum kontrak EPC.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum pelajaran dari seluruh Buku 31. Rujukan: Basu (2018), Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membangun instalasi dengan asumsi harga bahan baku nol sepanjang 20 tahun.</p>
-</details>
-<details>
-<summary><h3>C. Panduan membaca lembar data (datasheet) PLTBm dan PLTBg</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.C: Mengidentifikasi parameter kritis saat mengevaluasi penawaran vendor pembangkit. Batas: Tidak membahas negosiasi legal kontrak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi parameter kritis saat mengevaluasi penawaran vendor pembangkit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Periksa apakah efisiensi boiler/mesin memakai basis $LHV$ atau $HHV$</li>
-    <li>Periksa apakah daya yang dijanjikan adalah <em>gross</em> atau <em>net</em> (sesudah <em>parasitic load</em>)</li>
-    <li>Periksa batas maksimum kadar air, abu, dan klorin pada garansi kinerja boiler</li>
-    <li>Periksa batas $\text{H}_2\text{S}$, kelembapan, dan jadwal <em>overhaul</em> pada garansi genset biogas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbedaan definisi $HHV$ vs $LHV$ atau daya bruto vs bersih dapat membuat dua penawaran vendor tampak berbeda efisiensi $10\%$ padahal kinerjanya identik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Samakan selalu pembanding ke: <code>[P_net (MWe) | LHV_ar | Kondisi suhu ambien 30 C]</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Vendor A menjanjikan efisiensi $28\%$ berbasis $LHV$ bersih (<em>net</em>), sedangkan Vendor B menulis $30\%$ berbasis <em>gross</em>. Jika <em>parasitic load</em> $10\%$, efisiensi bersih Vendor B sebenarnya hanya $27\%$! Latihan: mengapa klausul garansi kadar air bahan bakar wajib dibaca cermat? Jawaban: karena garansi boiler gugur bila limbah musiman sedikit melampaui batas kadar air yang tertulis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas negosiasi legal kontrak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu insinyur mengambil keputusan pengadaan. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan dua proposal mesin tanpa menyamakan basis $LHV$/$HHV$ dan daya <em>gross</em>/<em>net</em>.</p>
-</details>
-<details>
-<summary><h3>D. Indikator keberhasilan operasi harian PLTBm dan PLTBg</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.D: Menyusun KPI (<em>Key Performance Indicators</em>) ringkas untuk pemantauan operasi. Batas: Tidak membahas perangkat lunak DCS/SCADA (Bidang Kontrol).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun KPI (<em>Key Performance Indicators</em>) ringkas untuk pemantauan operasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Faktor kapasitas ($CF$) dan ketersediaan (<em>availability</em> $&gt; 85\%$)</li>
-    <li>Konsumsi bahan bakar spesifik (<em>Specific Fuel Consumption</em>, kg/kWh)</li>
-    <li>Stabilitas emisi ($\text{CO} &lt; 100$ ppm, partikulat di bawah baku mutu)</li>
-    <li>Untuk PLTBg: kadar $\text{CH}_4$ ($55\text{--}65\%$), pH digester ($6,8\text{--}7,5$), dan $\text{H}_2\text{S}$ keluar scrubber ($&lt; 100$ ppm)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memantau empat indikator harian ini memastikan penyimpangan efisiensi, korosi, atau ketidakstabilan biologis tertangkap dini sebelum memicu kerusakan besar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target SFC PLTBm: $\text{SFC} = \frac{\dot{m}_f}{P_{\text{net}}}$ (misal $\approx 1,0$ kg/kWh pada $LHV = 14$ MJ/kg dan $\eta = 25\%$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila SFC PLTBm merangkak naik dari $1,0$ ke $1,2$ kg/kWh dalam satu bulan, periksa segera kenaikan kadar air bahan bakar, kerak pipa boiler, atau kebocoran kondensor. Latihan: bila $\text{H}_2\text{S}$ keluar <em>biotrickling filter</em> naik tiba-tiba dari $60$ ke $400$ ppm, apa tindakan pertama? Jawaban: periksa pompa resirkulasi nutrisi/air, pasokan udara injeksi kecil, dan kejenuhan media.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perangkat lunak DCS/SCADA (Bidang Kontrol).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup sintesis operasional sebelum bank soal Bab 17. Rujukan: Wellinger dkk. (2013), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memantau total kWh listrik harian tanpa melacak laju bahan baku dan parameter $\text{H}_2\text{S}$.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan masa depan bioenergi: BECCS dan biorefinery</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.E: Menyajikan arah pengembangan jangka panjang bioenergi rendah karbon. Batas: Tidak membahas rincian teknik penyimpanan geologis $\text{CO}_2$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan arah pengembangan jangka panjang bioenergi rendah karbon.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>BECCS (<em>Bioenergy with Carbon Capture and Storage</em>): emisi bersih negatif</li>
-    <li>Integrasi biochar, bioetanol generasi 2, dan bahan bakar penerbangan berkelanjutan (SAF)</li>
-    <li>Digitalisasi pemantauan rantai pasok dan kualitas bahan baku</li>
-    <li>Peran abadi PLTBm/PLTBg sebagai penstabil jaringan surya dan angin</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di era transisi energi global, biomassa dan biogas semakin difokuskan pada sektor yang sulit dielektrifikasi serta sebagai penyedia listrik beban dasar penyeimbang surya dan angin.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konsep emisi negatif: $\text{CO}_2$ diserap tanaman $\rightarrow$ dibangkitkan listrik $\rightarrow$ ditangkap dan disimpan geologis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penangkapan $\text{CO}_2$ murni dari keluaran fermentasi etanol atau peningkatan biogas menjadi biometana menawarkan biaya tangkap karbon jauh lebih murah daripada dari cerobong PLTU encer. Latihan: mengapa residu organik tetap menjadi pilihan utama masa depan dibanding tanaman pangan? Jawaban: menghindari persaingan pangan dan alih fungsi hutan alam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rincian teknik penyimpanan geologis $\text{CO}_2$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup sintesis Buku 31 sebelum latihan mandiri Bab 17. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira perkembangan panel surya murah menghapus kebutuhan pembangkit bioenergi penyeimbang.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 17: Bank Soal dan Latihan Terpadu Biomassa dan Biogas</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 mencakup 5 subbab (A s.d. E) dengan fokus pada Bank Soal dan Latihan Terpadu Biomassa dan Biogas: Melatih ketelitian mengonversi <em>dry basis</em> ke <em>as-received</em> dan mengurangkan panas laten air hingga Menghitung laju massa biomassa untuk mencapai target $x_E = 5\%$ dan $10\%$ energi.</p>
-<details>
-<summary><h3>A. Latihan konversi basis komposisi dan perhitungan $LHV_{\text{ar}}$</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.A: Melatih ketelitian mengonversi <em>dry basis</em> ke <em>as-received</em> dan mengurangkan panas laten air. Batas: Tidak menyertakan koreksi panas abu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Melatih ketelitian mengonversi <em>dry basis</em> ke <em>as-received</em> dan mengurangkan panas laten air.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Cangkang sawit kering memiliki $HHV_{\text{db}} = 20,0$ MJ/kg, $H_{\text{db}} = 0,06$, $A_{\text{db}} = 0,04$</li>
-    <li>Tiba di pabrik dengan kadar air $M_{\text{ar}} = 0,20$ ($20\%$)</li>
-    <li>Hitung $A_{\text{ar}}$ dan $LHV_{\text{ar}}$ (MJ/kg)</li>
-    <li>Bandingkan dengan kasus basah saat $M_{\text{ar}} = 0,45$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketelitian konversi basis adalah kompetensi hitung pertama yang wajib dikuasai sebelum merancang boiler atau menyusun harga bahan bakar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$LHV_{\text{ar}} = HHV_{\text{db}}(1 - M) - 2,442[M + 9 H_{\text{db}}(1 - M)]$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): pada $M = 0,20$: $A_{\text{ar}} = 0,04(0,80) = 0,032$ ($3,2\%$). $LHV_{\text{ar}} = 20(0,80) - 2,442[0,20 + 9(0,06)(0,80)] = 16,0 - 2,442(0,632) \approx 14,46$ MJ/kg! Pada $M = 0,45$: $LHV_{\text{ar}} = 11,0 - 2,442[0,45 + 0,297] = 11,0 - 1,82 = 9,18$ MJ/kg (anjlok $36,5\%$!). Latihan: bila harga cangkang tetap sama per ton basah, mana yang lebih mahal per MJ energi? Jawaban: yang basah ($M = 0,45$), jauh lebih mahal!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyertakan koreksi panas abu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji Bab 2.B dan 2.D. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan $H_{\text{db}}$ dengan $(1 - M)$ di dalam suku panas laten air.</p>
-</details>
-<details>
-<summary><h3>B. Latihan neraca pengeringan dan torefaksi biomassa</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.B: Melatih perhitungan massa padatan kering tetap dan <em>energy yield</em>. Batas: Tidak membahas perhitungan ukuran drum pengering.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Melatih perhitungan massa padatan kering tetap dan <em>energy yield</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$2.000$ kg serpihan kayu ($M_1 = 50\%$) dikeringkan hingga $M_2 = 15\%$</li>
-    <li>Hitung massa akhir dan massa air yang diuapkan</li>
-    <li>Hitung energi panas pengeringan jika butuh $3,5$ MJ/kg air</li>
-    <li>Pada torefaksi ($MY = 0,72$, $HHV: 18 \rightarrow 22,5$ MJ/kg), hitung <em>energy yield</em></li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Neraca padatan kering menghindarkan kesalahan intuitif yang sering muncul saat membandingkan dua persentase kadar air berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$m_2 = m_1 \frac{1 - M_1}{1 - M_2}$; $EY = MY \times (HHV_2/HHV_1)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): $m_2 = 2000 \times (0,50/0,85) \approx 1176,5$ kg. Air yang diuapkan $= 2000 - 1176,5 = 823,5$ kg. Energi pengeringan $= 823,5 \times 3,5 \approx 2.882$ MJ. Torefaksi: $EY = 0,72 \times (22,5/18) = 0,72 \times 1,25 = 0,90$ ($90\%$). Latihan: mengapa energi pengeringan tetap harus dibandingkan terhadap energi panas sisa gas buang? Jawaban: memanfaatkan panas sisa boiler membuat pengeringan jauh lebih ekonomis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan ukuran drum pengering.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji Bab 3.A dan 3.D. Rujukan: Basu (2018), Bab 4 & 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan $50\% - 15\% = 35\%$ lalu mengalikan dengan $2000$ kg ($700$ kg ,  salah!).</p>
-</details>
-<details>
-<summary><h3>C. Latihan daya listrik PLTBm, CHP, dan gasifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.C: Membandingkan kebutuhan bahan bakar harian untuk siklus Rankine, CHP, dan gasifier. Batas: Tidak menyertakan <em>parasitic load</em> tambahan di luar $\eta_{\text{net}}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan kebutuhan bahan bakar harian untuk siklus Rankine, CHP, dan gasifier.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PLTBm $6$ MWe ($\eta_{\text{net}} = 24\%$) memakai bahan bakar $LHV = 12,5$ MJ/kg</li>
-    <li>Hitung laju umpan $\dot{m}_f$ (kg/s dan ton/hari)</li>
-    <li>Hitung efisiensi CHP bila juga memasok $14$ MWth uap proses</li>
-    <li>Bandingkan CGE gasifier: $150$ kg/jam kayu ($16$ MJ/kg) $\rightarrow 360\,\text{Nm}^3/\text{jam}$ syngas ($4,8\,\text{MJ/Nm}^3$)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Latihan ini memverifikasi kemampuan berpindah mulus antar indikator efisiensi listrik murni, CHP, dan <em>Cold Gas Efficiency</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$\dot{m}_f = \frac{P_{\text{net}}}{\eta_{\text{net}} LHV}$; $\text{CGE} = \frac{\dot{V}_g LHV_g}{\dot{m}_f LHV_f}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): PLTBm membutuhkan $\dot{m}_f = 6 / (0,24 \times 12,5) = 2,0$ kg/s ($7,2$ ton/jam atau $172,8$ ton/hari). Input termal $= 6/0,24 = 25$ MWth, sehingga $\eta_{\text{CHP}} = (6 + 14)/25 = 80\%$. Gasifier: $\text{CGE} = (360 \times 4,8)/(150 \times 16) = 1728/2400 = 72\%$. Latihan: bila mesin gas ber-efisiensi $30\%$, berapa kWe dari gasifier tersebut? Jawaban: $0,30 \times (1728/3,6) = 144$ kWe.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyertakan <em>parasitic load</em> tambahan di luar $\eta_{\text{net}}$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji Bab 5 dan Bab 6. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengonversi MJ/jam ke kW (bagi $3,6$) saat menghitung daya dari gasifier.</p>
-</details>
-<details>
-<summary><h3>D. Latihan desain cepat PLTBg dan koreksi emisi $\text{O}_2$ cerobong</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.D: Menghitung volume digester, daya PLTBg, dan koreksi baku mutu gas buang. Batas: Tidak menyertakan perhitungan beban sulfur $\text{H}_2\text{S}$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung volume digester, daya PLTBg, dan koreksi baku mutu gas buang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Limbah cair $Q = 400\,\text{m}^3/\text{hari}$, target $HRT = 35$ hari</li>
-    <li>Produksi biogas $24\,\text{Nm}^3/\text{m}^3$ limbah ($62\%$ $\text{CH}_4$); $\eta_{\text{el}} = 38\%$, $f_{\text{aux}} = 10\%$</li>
-    <li>Hitung volume digester $V$ dan daya bersih $P_{\text{net}}$</li>
-    <li>Koreksi konsentrasi $\text{NO}_x = 250\,\text{mg/Nm}^3$ (ukur di $11\%$ $\text{O}_2$) ke acuan $7\%$ $\text{O}_2$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua keterampilan hitung terpenting pada bioenergi (ukuran digester/daya dan koreksi emisi) digabungkan pada satu soal terpadu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>$V = Q \cdot HRT$; $C_{\text{ref}} = C_{\text{ukur}} \frac{21 - O_{2,\text{ref}}}{21 - O_{2,\text{ukur}}}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): $V = 400 \times 35 = 14.000\,\text{m}^3$. Biogas harian $= 400 \times 24 = 9.600\,\text{Nm}^3/\text{hari}$ ($400\,\text{Nm}^3/\text{jam}$). $P_{\text{gross}} = (400 \times 0,62 \times 35,8 \times 0,38)/3600 \approx 0,937$ MW, sehingga $P_{\text{net}} = 0,937 \times 0,90 \approx 0,843$ MWe ($843$ kWe). Koreksi $\text{NO}_x = 250 \times (21-7)/(21-11) = 350\,\text{mg/Nm}^3$. Latihan: apakah angka terkoreksi makin besar atau kecil jika $O_{2,\text{ukur}} &gt; O_{2,\text{ref}}$? Jawaban: makin besar (karena gas buang sebelumnya terencerkan udara berlebih).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyertakan perhitungan beban sulfur $\text{H}_2\text{S}$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji Bab 8, 9, dan 13.A. Rujukan: Wellinger dkk. (2013), Bab 8 & 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membalik pecahan $(21 - O_{2,\text{ukur}})/(21 - O_{2,\text{ref}})$ saat mengoreksi emisi.</p>
-</details>
-<details>
-<summary><h3>E. Latihan co-firing PLTU berbasis fraksi energi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.E: Menghitung laju massa biomassa untuk mencapai target $x_E = 5\%$ dan $10\%$ energi. Batas: Tidak membahas <em>derating</em> penggilingan pulverizer.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung laju massa biomassa untuk mencapai target $x_E = 5\%$ dan $10\%$ energi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PLTU membakar $80$ ton/jam batubara ($LHV_c = 21$ MJ/kg)</li>
-    <li>Biomassa: pelet kayu kering ($LHV_b = 17$ MJ/kg)</li>
-    <li>Hitung $\dot{m}_b$ dan $\dot{m}_c$ baru agar total daya panas tetap sama pada $x_E = 5\%$</li>
-    <li>Hitung pengurangan emisi $\text{CO}_2$ fosil bila batubara melepaskan $2,0$ ton $\text{CO}_2$/ton</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung co-firing berbasis energi (bukan massa) adalah standar resmi pelaporan energi terbarukan dan kredit karbon pembangkit listrik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Input panas tetap: $\dot{Q} = \dot{m}_{c,0} LHV_c$; $\dot{m}_b = x_E \dot{Q} / LHV_b$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (penyelesaian): total input panas $\dot{Q} = 80 \times 21 = 1.680$ GJ/jam. Untuk $x_E = 5\%$: biomassa butuh $0,05 \times 1680 = 84$ GJ/jam $\Rightarrow \dot{m}_b = 84/17 \approx 4,94$ ton/jam! Batubara tersisa $0,95 \times 80 = 76$ ton/jam (berkurang $4$ ton/jam). Penghematan $\text{CO}_2$ fosil $= 4 \times 2,0 = 8,0$ ton $\text{CO}_2$/jam! Latihan: berapa penghematan bila berjalan $7000$ jam/tahun? Jawaban: <strong>$56.000$ ton $\text{CO}_2$/tahun</strong>.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>derating</em> penggilingan pulverizer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji pemahaman Bab 11.A dan 11.D. Rujukan: Basu (2018), Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengganti $5\%$ massa batubara ($4$ ton) dengan $4$ ton pelet kayu dan lupa menambah massa agar energi panas tetap sama.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 18: Checklist Akhir Penguasaan dan Glosarium Ringkas</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Checklist Akhir Penguasaan dan Glosarium Ringkas: Memastikan seluruh aspek kunci sudah diverifikasi sebelum memasuki tahap desain detail hingga Menunjukkan posisi bioenergi bersama pembangkit energi terbarukan lain di rumpun ini.</p>
-<details>
-<summary><h3>A. Daftar periksa pra-studi kelayakan proyek PLTBm dan PLTBg</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.A: Memastikan seluruh aspek kunci sudah diverifikasi sebelum memasuki tahap desain detail. Batas: Tidak menggantikan kajian AMDAL atau kelayakan hukum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memastikan seluruh aspek kunci sudah diverifikasi sebelum memasuki tahap desain detail.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lakukan uji lab bahan baku musiman (proksimat, ultimat, LHV, abu, Cl / COD, TS, VS)</li>
-    <li>Pilih teknologi sesuai kadar air dan skala daya</li>
-    <li>Kunci pasokan bahan baku jangka panjang dan ruang gudang tertutup</li>
-    <li>Verifikasi sistem pembersihan emisi (ESP/baghouse) atau gas ($\text{H}_2\text{S}$, chiller, flare)</li>
-    <li>Rencanakan pengelolaan abu padat atau digestat cair secara ramah lingkungan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Daftar periksa singkat ini menutup celah risiko paling umum yang sering membatalkan proyek bioenergi di tahap konstruksi atau tahun pertama operasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip utama: pastikan neraca energi, neraca massa, dan rantai pasok bahan baku selaras 100%.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebelum memesan genset PLTBg, pastikan kadar $\text{H}_2\text{S}$ puncak sudah terukur dan kapasitas scrubber memiliki margin $30\%$. Latihan: dokumen apa yang biasanya paling sulit diperoleh namun paling menentukan kelayakan bank proyek PLTBm? Jawaban: kontrak pasokan bahan baku jangka panjang dengan harga terukur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan kajian AMDAL atau kelayakan hukum.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh Bab 1-17. Rujukan: Twidell (2021), Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyusun anggaran mesin lebih dahulu sebelum mengunci pasokan bahan baku.</p>
-</details>
-<details>
-<summary><h3>B. Tabel ringkas rumus utama Buku 31</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.B: Menghimpun seluruh persamaan inti konversi biomassa, biogas, dan co-firing dalam satu halaman. Batas: Tidak mencantumkan persamaan kinetika reaksi kimia detail.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghimpun seluruh persamaan inti konversi biomassa, biogas, dan co-firing dalam satu halaman.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>$LHV_{\text{ar}} = HHV_{\text{db}}(1 - M) - 2,442[M + 9H_{\text{db}}(1 - M)]$</li>
-    <li>PLTBm: $P_{\text{net}} = \dot{m}_f LHV_{\text{ar}} \eta_{\text{net}}$; Gasifikasi: $\text{CGE} = (\dot{V}_g LHV_g)/(\dot{m}_f LHV_f)$</li>
-    <li>Biogas: $LHV = y_{\text{CH}_4} \times 35,8\,\text{MJ/Nm}^3$; $HRT = V/Q$</li>
-    <li>Co-firing: $x_E = (\dot{m}_b LHV_b)/(\dot{m}_b LHV_b + \dot{m}_c LHV_c)$; Emisi: $C_{\text{ref}} = C_{\text{ukur}}(21-O_{2,\text{ref}})/(21-O_{2,\text{ukur}})$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu halaman acuan rumus mempercepat pengecekan cepat (<em>sanity check</em>) laporan teknis maupun perhitungan di lapangan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ingat angka cepat: $1\,\text{kWh} = 3,6$ MJ; $1\,\text{Nm}^3\,\text{CH}_4 \approx 35,8$ MJ $\approx 9,94$ kWh termal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan angka cepat $1\,\text{Nm}^3$ biogas ($60\%$ $\text{CH}_4$) $\approx 6$ kWh termal, pada $\eta_{\text{el}} = 38\%$ Anda langsung tahu menghasilkan $\approx 2,28$ kWh listrik! Latihan: hitung cepat energi termal $500\,\text{Nm}^3/\text{jam}$ biogas ($60\%$ $\text{CH}_4$)! Jawaban: $500 \times 6 = 3000$ kWth ($3,0$ MWth).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencantumkan persamaan kinetika reaksi kimia detail.</p>
-  <h4>Keterkaitan</h4>
-  <p>Acuan cepat lintas seluruh Buku 31. Rujukan: Basu (2018), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur satuan MJ/s (MW) dengan MJ/jam tanpa membagi $3600$.</p>
-</details>
-<details>
-<summary><h3>C. Glosarium istilah utama biomassa dan biogas (Indonesia-Inggris)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.C: Menyelaraskan istilah teknis lintas buku teks internasional dan industri Indonesia. Batas: Tidak menjadi kamus kehutanan atau agronomi lengkap.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyelaraskan istilah teknis lintas buku teks internasional dan industri Indonesia.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lower/Higher Heating Value / nilai kalor bawah dan atas ($LHV$/$HHV$)</li>
-    <li>Equivalence Ratio / rasio ekivalensi udara ($ER$)</li>
-    <li>Cold Gas Efficiency / efisiensi gas dingin (CGE)</li>
-    <li>Anaerobic Digestion / pencernaan anaerobik</li>
-    <li>Hydraulic Retention Time / waktu tinggal hidraulik (HRT)</li>
-    <li>Slagging and fouling / terak leleh dan kerak abu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memahami padanan istilah Inggris-Indonesia membantu pembaca menelusuri datasheet peralatan boiler, gasifier, dan digester biogas tanpa salah tafsir.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatan limbah sawit Indonesia: PKS (<em>Palm Kernel Shell</em>), EFB (<em>Empty Fruit Bunch</em>), POME (<em>Palm Oil Mill Effluent</em>).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: istilah <em>co-digestion</em> berarti mencampur dua atau lebih substrat berbeda (misal kotoran sapi + jerami) untuk menyeimbangkan rasio $C/N$. Latihan: apa kepanjangan <em>POME</em> dalam konteks pabrik sawit? Jawaban: <em>Palm Oil Mill Effluent</em> (limbah cair pabrik kelapa sawit).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menjadi kamus kehutanan atau agronomi lengkap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi terminologi menuju Buku 32. Rujukan: Wellinger dkk. (2013), Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tertukar singkatan PKS (pabrik kelapa sawit) dengan PKS (palm kernel shell / cangkang sawit) tanpa konteks.</p>
-</details>
-<details>
-<summary><h3>D. Tabel nilai kalor cepat dan karakteristik bahan baku acuan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Memberikan patokan awal angka $LHV$, kadar air, dan abu untuk estimasi kasar di lapangan. Batas: Tidak menggantikan hasil uji laboratorium resmi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memberikan patokan awal angka $LHV$, kadar air, dan abu untuk estimasi kasar di lapangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pelet kayu: $MC \approx 8\%$, $LHV \approx 17$ MJ/kg, abu $&lt; 1\%$</li>
-    <li>Cangkang sawit (PKS): $MC \approx 12\%$, $LHV \approx 16\text{--}18$ MJ/kg, abu $3\text{--}5\%$</li>
-    <li>Sekam padi: $MC \approx 10\text{--}12\%$, $LHV \approx 12\text{--}14$ MJ/kg, abu $15\text{--}20\%$</li>
-    <li>Biogas ($60\%$ $\text{CH}_4$): $LHV \approx 21,5\,\text{MJ/Nm}^3$</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memiliki kisaran nilai acuan di kepala memungkinkan Anda segera mengenali apakah angka dalam sebuah proposal atau laporan tampak tidak masuk akal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan angka ini hanya untuk pra-estimasi; selalu lakukan uji bom kalorimeter untuk kontrak komersial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila seseorang mengklaim sekam padi memiliki $LHV = 25$ MJ/kg dan abu $2\%$, Anda langsung tahu data tersebut keliru (kemungkinan tercampur data batubara atau biochar!). Latihan: berapa kisaran normal kadar metana dalam biogas POME sehat? Jawaban: $55\text{--}65\%$ volume.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan hasil uji laboratorium resmi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu pengecekan cepat Bab 17. Rujukan: Basu (2018), Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai nilai rata-rata literatur sebagai jaminan transaksi pembelian bahan baku bernilai miliaran.</p>
-</details>
-<details>
-<summary><h3>E. Peta jembatan ke Buku 32 (PLTA) dan Buku 33 (Energi Laut)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Menunjukkan posisi bioenergi bersama pembangkit energi terbarukan lain di rumpun ini. Batas: Tidak membahas detail desain PLTA (Buku 32).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan posisi bioenergi bersama pembangkit energi terbarukan lain di rumpun ini.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Buku 31: energi kimia organik tersimpan (PLTBm, PLTBg, co-firing)</li>
-    <li>Buku 32: energi potensial gravitasi air (PLTA, bendungan, penstock, turbin)</li>
-    <li>Buku 33: energi gerak & termal laut (pasang surut, ombak, arus, OTEC)</li>
-    <li>Kesamaan konsep: <em>capacity factor</em>, <em>dispatchability</em>, dan evaluasi lingkungan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan tuntasnya Buku 31, Anda telah menguasai pembangkitan energi terbarukan berbasis bahan organik; langkah berikutnya di rumpun ini adalah beralih ke energi air gravitasi pada Buku 32.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan rumpun: <code>Buku 31 (Biomassa/Biogas) -&gt; Buku 32 (PLTA) -&gt; Buku 33 (Energi Laut)</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem kelistrikan pulau hijau yang ideal sering menggabungkan PLTS (siang murah), PLTA (penyimpan potensial/beban puncak), dan PLTBm/PLTBg (beban dasar stabil 24 jam). Latihan: sumber mana yang memiliki waktu mulai (<em>start-up</em>) tercepat untuk menutup lonjakan beban mendadak: PLTBm uap atau PLTA? Jawaban: PLTA (hitungan detik hingga menit, jauh lebih cepat daripada memanaskan boiler uap!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail desain PLTA (Buku 32).</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup resmi Buku 31 dan penghubung ke Buku 32. Rujukan: Twidell (2021), Bab 6 & 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melihat teknologi energi terbarukan secara terpisah tanpa melihat sinerginya dalam jaringan listrik.</p>
-</details>
-</details>
+<summary><h2>Bab 1: Klasifikasi, Potensi, dan Sifat Fisik Biomassa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan ragam bahan baku biomassa padat dan basah yang relevan bagi pembangkit termal di Indonesia beserta karakteristik fisiknya sebelum memasuki proses konversi energi.</p>
+
+  <details>
+  <summary><h3>A. Biomassa kayu dan residu kehutanan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengklasifikasikan jenis kayu energi, serpihan kayu, dan serbuk gergaji berdasarkan densitas dan struktur selulosa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengelompokkan biomassa kayu (wood chips, sawdust, bark) dan menilai kelayakannya sebagai bahan bakar padat pembangkit uap.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan biomassa kayu keras dan kayu lunak; komposisi selulosa (40% hingga 50%), hemiselulosa (20% hingga 35%), dan lignin (18% hingga 35%); peran kulit kayu (bark) yang kaya abu terhadap pengoperasian tungku.</p>
+  <h4>Definisi &amp; notasi</h4><p>ρ_b = kerapatan curah (kg/m³); ρ_p = kerapatan partikel (kg/m³); d_p = diameter ekivalen partikel (mm); fraksi massa selulosa, hemiselulosa, dan lignin (% basis kering).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio kerapatan energi volumetrik dengan E_v = ρ_b × LHV (MJ/m³). Bandingkan kayu serpih kering udara dengan batu bara sub-bituminous pada volume bunker yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Serbuk gergaji karet memiliki ρ_b = 220 kg/m³ dan LHV = 14,5 MJ/kg sehingga E_v = 3.190 MJ/m³. Dibandingkan batu bara sub-bituminous (ρ_b = 820 kg/m³, LHV = 21,0 MJ/kg, E_v = 17.220 MJ/m³), bunker biomassa membutuhkan volume sekitar 5,40 kali lebih besar untuk energi yang setara. Latihan: Hitung volume gudang untuk menyimpan 1.000 GJ energi termal dari serpihan kayu berkerapatan curah 280 kg/m³ dan LHV 15,2 MJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Membahas biomassa kayu sebagai bahan bakar pembangkit; tidak membahas silvikultur, kehutanan industri, atau produksi kayu lapis.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi Bab 2 (nilai kalor) dan Bab 3 (penanganan & peletisasi). Rujukan: Basu & Kaushal (2023), Bab 4; van Loo & Koppejan (2010), Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan massa biomassa kayu basah sebanding dengan energi bersihnya tanpa memperhitungkan kerapatan curah yang sangat rendah pada serpihan kayu segar.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Limbah pertanian dan sekam padi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan potensi musiman serta sifat fisik jerami padi, sekam padi, tongkol jagung, dan ampas tebu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung potensi massa limbah pertanian dari rasio produk-residu (RPR) dan mengidentifikasi tantangan kadar silika tinggi pada sekam padi.</p>
+  <h4>Poin bahasan</h4><p>Konsep Residue-to-Product Ratio (RPR); ketersediaan musiman dan persaingan penggunaan pakan ternak atau kompos; kandungan silika (SiO2) pada abu sekam padi yang mencapai 85% hingga 95% dari total abu.</p>
+  <h4>Definisi &amp; notasi</h4><p>RPR = massa residu / massa panen utama (kg/kg); M_res = RPR × M_panen (ton/tahun); w_ash = fraksi abu basis kering (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan pasokan biomassa tahunan efektif dengan M_eff = RPR × M_panen × f_ava × (1 - f_use), di mana f_ava adalah faktor ketersediaan koleksi dan f_use adalah fraksi untuk keperluan non-energi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabupaten sentra padi memanen 400.000 ton gabah kering giling per tahun. Dengan RPR sekam = 0,22, f_ava = 0,85, dan f_use = 0,20, maka M_eff = 0,22 × 400.000 × 0,85 × 0,80 = 59.840 ton sekam/tahun. Latihan: Jika pabrik gula menghasilkan 650.000 ton tebu/tahun dengan RPR ampas tebu (bagasse) 0,28 dan f_use = 0,10 untuk kertas, hitung massa ampas yang tersedia untuk ketel uap.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada limbah padat pertanian sebagai bahan bakar; tidak mencakup agronomi budi daya tanaman pangan maupun rekayasa kimia pemurnian silika.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 5 (tungku sekam padi) dan Bab 15 (potensi nasional). Rujukan: Klass (1998), Bab 5; Basu & Kaushal (2023), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan total produksi panen dengan RPR tanpa mengurangkan biaya angkut, kehilangan panen, dan pemanfaatan lokal oleh petani.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Limbah industri pengolahan dan kelapa sawit</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan aliran limbah padat (TKKS, serabut, cangkang) dan cair (POME) dari pabrik kelapa sawit serta industri kayu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun neraca massa residu pabrik kelapa sawit (PKS) per ton tandan buah segar (TBS) yang diolah.</p>
+  <h4>Poin bahasan</h4><p>Rasio khas residu terhadap TBS: tandan kosong kelapa sawit (TKKS) sekitar 21% hingga 23%, serabut mesokarp (fiber) 12% hingga 14%, cangkang inti sawit (shell/PKS) 5% hingga 7%, dan POME 0,6 hingga 0,7 m³/ton TBS.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_i = y_i × M_TBS (ton/jam); V_POME = y_POME × M_TBS (m³/jam); COD = Chemical Oxygen Demand (kg/m³).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel neraca residu per jam operasi PKS berkapasitas tertentu, lalu pisahkan residu padat kering untuk ketel uap dan aliran cair untuk digester anaerobik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PKS berkapasitas 45 ton TBS/jam menghasilkan sekitar 9,9 ton/jam TKKS (y = 0,22), 5,85 ton/jam serabut (y = 0,13), 2,7 ton/jam cangkang (y = 0,06), dan 29,25 m³/jam POME (y = 0,65 m³/ton TBS). Latihan: Hitung laju produksi harian (20 jam operasi) serabut dan cangkang untuk PKS berkapasitas 60 ton TBS/jam.</p>
+  <h4>Batas Cakupan</h4><p>Hanya memetakan kuantitas dan sifat fisik limbah industri untuk konversi energi; tidak membahas proses ekstraksi minyak sawit (CPO) maupun pengolahan limbah B3 kimiawi.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke Bab 12 (digester POME) dan Bab 15 (PLTBm dan PLTBg di Indonesia). Rujukan: Klass (1998), Bab 5; van Loo & Koppejan (2010), Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kadar air TKKS segar (sekitar 60% hingga 65%) dengan cangkang sawit (10% hingga 15%) saat memperkirakan daya ketel.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kerapatan curah, porositas, dan ukuran partikel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan dampak geometri partikel, distribusi ukuran, dan sifat aliran curah terhadap sistem konveyor dan pengumpanan boiler.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengukur indeks aliran curah biomassa dan menilai potensi penyumbatan (bridging) pada hopper dan screw feeder.</p>
+  <h4>Poin bahasan</h4><p>Kerapatan curah (bulk density), kerapatan partikel (particle density), porositas unggun ε = 1 - (ρ_b/ρ_p), sudut diam (angle of repose), dan parameter distribusi ukuran d_50 serta d_90.</p>
+  <h4>Definisi &amp; notasi</h4><p>ε = 1 - ρ_b / ρ_p (tak berdimensi); Rasio Hausner HR = ρ_tap / ρ_loose; Indeks Carr CI = 100 × (1 - ρ_loose / ρ_tap) (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji tuang untuk mendapatkan ρ_loose dan ρ_tap, lalu hitung HR dan CI. Nilai HR > 1,40 menandakan aliran curah buruk yang memerlukan pengaduk mekanis di dasar hopper.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sekam padi dengan ρ_loose = 110 kg/m³ dan ρ_tap = 148 kg/m³ memiliki HR = 148/110 = 1,35 dan CI = 25,7% (aliran agak buruk hingga kohesif). Jika ρ_p = 1.150 kg/m³, porositas unggunnya ε = 1 - 110/1.150 = 0,904 (90,4%). Latihan: Hitung ε, HR, dan CI untuk pelet kayu dengan ρ_loose = 630 kg/m³, ρ_tap = 685 kg/m³, dan ρ_p = 1.250 kg/m³.</p>
+  <h4>Batas Cakupan</h4><p>Membahas karakter fisik aliran bahan bakar padat; tidak mencakup perancangan struktur baja silo berskala sipil.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perancangan penanganan bahan di Bab 3 dan pengumpanan stoker di Bab 5. Rujukan: Basu & Kaushal (2023), Bab 14; van Loo & Koppejan (2010), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan ukuran ayakan rata-rata tanpa memeriksa d_90 atau bentuk berserat panjang yang mudah melilit pada screw conveyor.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Struktur porositas, kadar abu, dan sifat volatil awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan perbedaan mendasar kandungan zat terbang (volatile matter) dan karbon tetap antara biomassa dan batubara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa biomassa menyala lebih cepat pada suhu lebih rendah dibanding batubara akibat tingginya zat terbang.</p>
+  <h4>Poin bahasan</h4><p>Zat terbang (VM), karbon tetap (FC), abu (A), dan kadar air (MC); perbandingan rasio VM/FC yang tinggi pada biomassa (umumnya 3,5 hingga 6,0) dibanding batubara bitumen (0,5 hingga 1,0).</p>
+  <h4>Definisi &amp; notasi</h4><p>VM/FC = fraksi massa volatile matter terhadap fixed carbon (basis kering atau kering bebas abu); rasio O/C dan H/C pada diagram van Krevelen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot titik bahan bakar pada diagram van Krevelen menggunakan rasio atom O/C (sumbu x) dan H/C (sumbu y) untuk membedakan biomassa mentah, torrefaksi, lignit, dan antrasit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kayu pinus dengan VM = 81% dan FC = 17% (basis kering) memiliki VM/FC = 4,76, jauh melampaui batubara bitumen khas (VM = 34%, FC = 54%, VM/FC = 0,63). Konsekuensinya, sekitar 80% massa kering kayu dilepas sebagai gas sebelum pembakaran arang dimulai. Latihan: Hitung rasio VM/FC untuk cangkang sawit (VM = 70%, FC = 26%, A = 4% db).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar sifat fisik-kimia sebelum analisis laboratorium formal di Bab 2; tidak membahas kinetika reaksi kimia dekomposisi termal (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Mengarah langsung ke Bab 2 (proksimat-ultimat) dan Bab 4 (udara sekunder pembakaran). Rujukan: Basu & Kaushal (2023), Bab 4; Brown (2019), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan porsi energi biomassa yang dilepas pada fase nyala api dengan batubara sehingga suplai udara sekunder dirancang terlalu kecil.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Analisis Proksimat, Ultimat, dan Nilai Kalor Biomassa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas metode karakterisasi laboratorium biomassa serta konversi basis pelaporan (as-received, dry, daf) untuk menghitung energi bersih secara akurat.</p>
+
+  <details>
+  <summary><h3>A. Analisis proksimat dan konversi basis pelaporan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan konversi nilai kadar abu, zat terbang, dan karbon tetap antar basis as-received (ar), air-dried (ad), dry basis (db), dan dry ash-free (daf).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi hasil uji laboratorium proksimat dari basis kering ke basis terima (as-received) tanpa galat normalisasi.</p>
+  <h4>Poin bahasan</h4><p>Prosedur ASTM D3172/E870; relasi M_ar + A_ar + VM_ar + FC_ar = 100%; faktor konversi dari basis db ke basis ar: f = 1 - M_ar/100.</p>
+  <h4>Definisi &amp; notasi</h4><p>X_ar = X_db × (1 - M_ar); X_daf = X_db / (1 - A_db), dengan semua fraksi dinyatakan dalam desimal (0 sampai 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi seluruh komponen ke basis yang sama sebelum memasukkan nilai ke rumus kalor atau neraca massa pembakaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Serbuk gergaji memiliki hasil uji basis kering VM_db = 80,0%, FC_db = 18,0%, A_db = 2,0%. Jika kadar air basis terima M_ar = 30,0%, maka VM_ar = 56,0%, FC_ar = 12,6%, A_ar = 1,4%, dan jumlahnya 30,0 + 56,0 + 12,6 + 1,4 = 100,0%. Pada basis daf, VM_daf = 80,0 / 0,98 = 81,63%. Latihan: Konversikan hasil analisis sekam padi (VM_db = 65%, FC_db = 17%, A_db = 18%) ke basis ar untuk M_ar = 12%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada konversi basis proksimat biomassa padat; tidak membahas kalibrasi alat TGA atau spektroskopi laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat wajib untuk perhitungan HHV/LHV pada Subbab 2C dan 2D. Rujukan: Basu & Kaushal (2023), Bab 4 & 15; van Loo & Koppejan (2010), Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan nilai VM_db dari satu laporan dengan M_ar dari laporan lain tanpa mengalikan VM_db dengan faktor (1 - M_ar).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Analisis ultimat (C, H, O, N, S, Cl)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan peran masing-masing unsur kimia utama dalam menentukan kebutuhan udara, nilai kalor, dan risiko emisi maupun korosi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kelengkapan analisis ultimat dan menghitung fraksi oksigen melalui selisih massa.</p>
+  <h4>Poin bahasan</h4><p>Unsur mayor C, H, O; unsur minor N, S, Cl; metode penentuan oksigen by difference pada basis kering atau daf.</p>
+  <h4>Definisi &amp; notasi</h4><p>O_db = 100% - (C_db + H_db + N_db + S_db + Cl_db + A_db); konversi mol n_i = (w_i / 100) / M_i (kmol/kg biomassa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung komposisi molar per 1 kg bahan bakar kering untuk input langsung ke persamaan stoikiometri pembakaran dan gasifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cangkang sawit kering memiliki C = 49,5%, H = 6,0%, N = 0,4%, S = 0,05%, Cl = 0,05%, dan A = 4,0%. Maka O_db = 100 - (49,5 + 6,0 + 0,4 + 0,05 + 0,05 + 4,0) = 40,0%. Nilai rasio atom H/C = (6,0/1,008)/(49,5/12,011) = 1,44 dan O/C = (40,0/16,00)/(49,5/12,011) = 0,61. Latihan: Tentukan O_db dan rasio atom O/C untuk kayu kering (C = 50,0%, H = 6,1%, N = 0,2%, S = 0,02%, A = 1,0%).</p>
+  <h4>Batas Cakupan</h4><p>Analisis unsur sebagai dasar stoikiometri termal; tidak membahas teknik instrumentasi CHNS analyzer secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam korelasi Channiwala-Parikh (2D) dan perhitungan udara teoritis (Bab 4). Rujukan: Basu & Kaushal (2023), Bab 4; Brown (2019), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan fraksi klorida (Cl) yang kecil namun sangat menentukan korosi suhu tinggi pada pipa superheater.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Hubungan Higher Heating Value (HHV) dan Lower Heating Value (LHV)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan hubungan termodinamika antara nilai kalor atas dan bawah dengan memperhitungkan entalpi penguapan air.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung LHV basis terima (LHV_ar) dari HHV basis kering (HHV_db), fraksi hidrogen (H), dan kadar air (M_ar).</p>
+  <h4>Poin bahasan</h4><p>Entalpi laten penguapan air h_fg pada suhu referensi 25 °C (sekitar 2,442 MJ/kg H2O); air berasal dari penguapan kelembapan bebas (M) dan oksidasi hidrogen (9H).</p>
+  <h4>Definisi &amp; notasi</h4><p>LHV_db = HHV_db - 2,442 × (8,936 × H_db); LHV_ar = HHV_db × (1 - M_ar) - 2,442 × (M_ar + 8,936 × H_db × (1 - M_ar)) [MJ/kg, fraksi desimal].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan semua fraksi (M_ar, H_db) dalam bentuk desimal dan satuan kalor konsisten (MJ/kg atau kJ/kg) sebelum substitusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kayu dengan HHV_db = 19,50 MJ/kg dan H_db = 0,060 memiliki LHV_db = 19,50 - 2,442 × (8,936 × 0,060) = 19,50 - 1,309 = 18,19 MJ/kg. Bila kadar air terima M_ar = 0,30, maka LHV_ar = 19,50 × 0,70 - 2,442 × (0,30 + 8,936 × 0,060 × 0,70) = 13,65 - 2,442 × 0,6753 = 12,00 MJ/kg. Latihan: Hitung LHV_ar untuk TKKS dengan HHV_db = 18,8 MJ/kg, H_db = 0,059, dan M_ar = 0,55.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada kondisi referensi standar 25 °C; tidak membahas kondensasi gas buang di bawah titik embun (condensing boiler).</p>
+  <h4>Keterkaitan</h4><p>Merupakan rumus inti bagi Subbab 2E (penalti kadar air) dan efisiensi ketel di Bab 4. Rujukan: van Loo & Koppejan (2010), Bab 2; Basu & Kaushal (2023), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangi energi penguapan hanya dengan faktor M_ar tanpa mengalikan HHV_db dengan (1 - M_ar) sehingga mengabaikan efek pengenceran massa kering.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Korelasi empiris nilai kalor (Channiwala-Parikh)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan estimasi HHV biomassa langsung dari data analisis ultimat dan kadar abu untuk validasi awal hasil bom kalorimeter.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan HHV basis kering menggunakan korelasi Channiwala-Parikh dan mengevaluasi deviasinya terhadap uji bom kalorimeter.</p>
+  <h4>Poin bahasan</h4><p>Korelasi terpadu Channiwala & Parikh (2002) yang berlaku untuk rentang biomassa padat, cair, dan batu bara.</p>
+  <h4>Definisi &amp; notasi</h4><p>HHV_db = 0,3491·C + 1,1783·H + 0,1005·S - 0,1034·O - 0,0151·N - 0,0211·A [MJ/kg], dengan C, H, S, O, N, A dalam % basis kering.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan persentase massa unsur basis kering dan pastikan jumlah totalnya 100%, lalu bandingkan selisih relatifnya terhadap nilai kalorimeter terukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk cangkang sawit (C = 49,5%, H = 6,0%, S = 0,05%, O = 40,0%, N = 0,4%, A = 4,0%), diperoleh HHV_db = 0,3491(49,5) + 1,1783(6,0) + 0,1005(0,05) - 0,1034(40,0) - 0,0151(0,4) - 0,0211(4,0) = 17,280 + 7,070 + 0,005 - 4,136 - 0,006 - 0,084 = 20,13 MJ/kg. Latihan: Hitung HHV_db sekam padi (C = 38,2%, H = 4,7%, O = 38,5%, N = 0,4%, S = 0,06%, A = 18,14%).</p>
+  <h4>Batas Cakupan</h4><p>Korelasi empiris untuk estimasi teknik dengan ketelitian sekitar ±1,5% hingga ±3%; tidak menggantikan pengujian bom kalorimeter resmi untuk kontrak jual beli bahan bakar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 2B dan diverifikasi ulang saat membahas co-firing di Bab 14. Rujukan: Basu & Kaushal (2023), Bab 4; Brown (2019), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka fraksi desimal (0,495) alih-alih persentase (49,5) ke dalam koefisien Channiwala-Parikh.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Sensitivitas energi bersih terhadap kadar air</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis penurunan tajam LHV_ar pada kadar air tinggi serta ambang batas penyalaan mandiri (self-sustaining combustion).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas kadar air maksimum agar biomassa masih dapat dibakar tanpa bahan bakar bantu.</p>
+  <h4>Poin bahasan</h4><p>Kadar air kritis (critical moisture content); suhu nyala stabil; penurunan daya keluaran efektif ketel uap dan peningkatan laju alir gas buang basah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Turunan ∂(LHV_ar)/∂M_ar = -(LHV_db + 2,442) [MJ/kg per satuan fraksi air].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat kurva LHV_ar terhadap M_ar dari 0% hingga 70% dengan langkah 10% untuk satu jenis biomassa dan tandai batas kelayakan stoker (M_ar < 50% hingga 55%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada biomassa dengan LHV_db = 18,20 MJ/kg, setiap kenaikan kadar air 10 poin persentase (0,10) menurunkan LHV_ar sebesar 0,10 × (18,20 + 2,442) = 2,06 MJ/kg. Akibatnya, pada M_ar = 60%, LHV_ar turun menjadi sekitar 5,81 MJ/kg sehingga membutuhkan pengeringan awal atau tungku khusus unggun terfluidisasi. Latihan: Tentukan kadar air maksimum agar LHV_ar minimal 10,0 MJ/kg jika LHV_db = 18,5 MJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Analisis termodinamika bahan bakar; aspek mekanis pengeringan dibahas di Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke Bab 3 (praperlakuan pengeringan) dan Bab 6 (pembakaran biomassa basah). Rujukan: van Loo & Koppejan (2010), Bab 2 & 3.</p>
+  <h4>Kesalahan umum</h4><p>Membeli biomassa berdasarkan harga per ton basah tanpa menghitung harga efektif per GJ energi bersih.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Praperlakuan Fisik dan Termokimia Awal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas proses peningkatan mutu biomassa sebelum pembakaran atau gasifikasi melalui pengeringan, pengecilan ukuran, densifikasi, torrefaksi ringan, dan penyimpanan aman.</p>
+
+  <details>
+  <summary><h3>A. Pengeringan mekanis dan termal biomassa</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan efisiensi pengeringan alami, pengeringan tekan (screw press), dan rotary dryer menggunakan panas sisa gas buang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kebutuhan kalor penguapan air dan laju penurunan massa bahan bakar pada pengering putar (rotary dryer).</p>
+  <h4>Poin bahasan</h4><p>Specific Energy Consumption (SEC) pengeringan dalam MJ/kg air menguap; keseimbangan massa air m_w = m_in × (M_1 - M_2) / (1 - M_2).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_out = m_in × (1 - M_1)/(1 - M_2); m_w = m_in - m_out; Q_dry = m_w × SEC (MW atau MJ/jam).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan massa air yang harus diuapkan dari basis neraca padatan kering yang kekal, lalu kalikan dengan SEC spesifik alat pengering (khas 3,2 hingga 4,5 MJ/kg air).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 10.000 kg/jam serpihan kayu berkadar air M_1 = 0,50 dikeringkan menjadi M_2 = 0,20. Massa keluaran m_out = 10.000 × (0,50/0,80) = 6.250 kg/jam sehingga air yang diuapkan m_w = 3.750 kg/jam. Dengan SEC = 3,8 MJ/kg air, kebutuhan kalor pengering adalah Q_dry = 14.250 MJ/jam = 3,96 MW_th. Latihan: Hitung m_w dan Q_dry bila TKKS (M_1 = 0,62) dikeringkan ke M_2 = 0,25 pada laju 8 ton/jam.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada neraca massa dan energi pengeringan biomassa; tidak membahas perancangan perpindahan kalor penukar kalor gas-udara secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Mengatasi penalti kadar air dari Bab 2E dan menyiapkan umpan untuk peletisasi (3C). Rujukan: van Loo & Koppejan (2010), Bab 3; Basu & Kaushal (2023), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus sederhana m_w = m_in × (M_1 - M_2) yang keliru karena mengabaikan perubahan basis total massa basah.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pencacahan, pemotongan, dan penggilingan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan konsumsi energi spesifik pengecilan ukuran chipper dan hammer mill untuk biomassa berserat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan kebutuhan daya penggerak mill berdasarkan rasio reduksi ukuran dan kadar air umpan.</p>
+  <h4>Poin bahasan</h4><p>Konsumsi energi spesifik (kWh/ton), karakteristik berserat biomassa yang menyerap energi deformasi plastis jauh lebih besar daripada batubara getas.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_mill = m_dot × e_s (kW), dengan m_dot dalam ton/jam dan e_s dalam kWh/ton; pengaruh kadar air menaikkan e_s secara non-linier.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih jenis alat (drum chipper untuk ukuran 20 hingga 50 mm; hammer mill untuk < 5 mm) dan pastikan pemisahan logam (magnetic separator) dipasang di hulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hammer mill memproses 5 ton/jam serpihan kayu kering (M = 12%) menjadi partikel < 3 mm untuk co-firing dengan konsumsi spesifik e_s = 32 kWh/ton. Daya poros efektif rata-rata adalah P = 5 × 32 = 160 kW (memerlukan motor terpasang minimal 200 kW dengan margin beban 25%). Latihan: Bandingkan daya penggilingan 10 ton/jam biomassa basah (e_s = 58 kWh/ton) versus kering (e_s = 28 kWh/ton).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan alat dan daya energi mekanik; tidak membahas metalurgi keausan palu baja paduan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan ukuran partikel seragam bagi Bab 3C (pelet) dan Bab 14 (co-firing pulverizer). Rujukan: van Loo & Koppejan (2010), Bab 3; Basu & Kaushal (2023), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan indeks ketergerusan Hardgrove (HGI) batubara secara langsung untuk menghitung daya giling biomassa berserat.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Peletisasi dan briketisasi (densifikasi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mekanisme pengikatan lignin saat pemanasan gesek dalam die bertekanan untuk meningkatkan kerapatan energi volumetrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai peningkatan densitas energi pelet terhadap bahan baku longgar dan memeriksa parameter mutu standar pelet.</p>
+  <h4>Poin bahasan</h4><p>Pelet kayu/biomassa (diameter 6 hingga 8 mm), briket (diameter > 25 mm), suhu transisi gelas lignin (sekitar 100 °C hingga 140 °C), ketahanan mekanis (durability index).</p>
+  <h4>Definisi &amp; notasi</h4><p>E_v,pellet = ρ_b,pellet × LHV_pellet (GJ/m³); faktor pemadatan energi = E_v,pellet / E_v,raw.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi mutu pelet menggunakan kriteria kadar air (< 10%), kerapatan curah (> 600 kg/m³), daya tahan mekanis (> 96,5%), dan kadar abu sesuai kontrak PLTU.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Serbuk gergaji kering (ρ_b = 200 kg/m³, LHV = 16,5 MJ/kg, E_v = 3,30 GJ/m³) dipeletisasi menjadi pelet berkadar air 8% (ρ_b = 650 kg/m³, LHV = 17,2 MJ/kg, E_v = 11,18 GJ/m³). Densitas energi volumetrik meningkat 3,39 kali lipat sehingga memangkas biaya transportasi darat dan laut. Latihan: Hitung faktor pemadatan energi jika sekam padi (ρ_b = 110 kg/m³, LHV = 13,5 MJ/kg) dibriketkan ke ρ_b = 580 kg/m³ dan LHV = 14,5 MJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip densifikasi dan mutu energi; tidak mencakup desain mekanik bantalan dan gear ring die.</p>
+  <h4>Keterkaitan</h4><p>Mendukung efisiensi logistik dan pasokan pelet co-firing di Bab 14. Rujukan: van Loo & Koppejan (2010), Bab 3; Basu & Kaushal (2023), Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengepres biomassa yang terlalu basah (> 18%) sehingga uap air terjebak di dalam die dan menyebabkan pelet hancur mengembang.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Torrefaksi ringan sebagai peningkatan mutu</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pemanasan biomassa tanpa oksigen pada suhu 200 °C hingga 300 °C untuk menurunkan rasio O/C dan membuatnya hidrofobik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rendemen massa, rendemen energi, dan faktor peningkatan nilai kalor dari proses torrefaksi.</p>
+  <h4>Poin bahasan</h4><p>Suhu operasi 200 °C hingga 300 °C; waktu tinggal 15 hingga 60 menit; dekomposisi parsial hemiselulosa; sifat hidrofobik dan getas menyerupai batubara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Y_m = m_torr / m_raw; Y_E = Y_m × (HHV_torr / HHV_raw); faktor pengayaan energi EF = HHV_torr / HHV_raw.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung keseimbangan antara kehilangan massa volatil ringan dengan kenaikan nilai kalor per kilogram agar rendemen energi tetap di atas 85% hingga 90%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada torrefaksi 270 °C selama 30 menit, kayu dengan HHV_raw = 19,2 MJ/kg menghasilkan rendemen massa Y_m = 0,72 dengan HHV_torr = 24,0 MJ/kg. Faktor pengayaan energi EF = 24,0 / 19,2 = 1,25 dan rendemen energi Y_E = 0,72 × 1,25 = 0,90 (90%). Gas volatil yang lepas digunakan kembali untuk memanaskan reaktor torrefaksi. Latihan: Tentukan Y_E jika Y_m = 0,68 dan HHV naik dari 18,5 menjadi 24,8 MJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada torrefaksi sebagai praperlakuan bahan bakar padat; pirolisis suhu tinggi (> 400 °C) dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju co-firing rasio tinggi pada Bab 14. Rujukan: Basu & Kaushal (2023), Bab 5; Brown (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan suhu torrefaksi terlalu tinggi (> 320 °C) sehingga kehilangan energi terlalu besar dan berubah menjadi karbonisasi arang.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penyimpanan, degradasi biologis, dan risiko swa-bakar</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pengelolaan tumpukan biomassa (stockpile), pemantauan suhu inti tumpukan, dan pencegahan pembakaran spontan akibat aktivitas mikroba.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun protokol pemantauan suhu tumpukan dan rotasi FIFO untuk mencegah kehilangan energi serta kebakaran gudang.</p>
+  <h4>Poin bahasan</h4><p>Aktivitas mikroba aerobik (suhu < 65 °C), oksidasi kimia eksotermik (> 80 °C), ambang peringatan suhu inti tumpukan (60 °C), dan kehilangan massa kering akibat degradasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kehilangan energi akibat penyimpanan ΔE = E_0 × (1 - (1 - r)^t), dengan r adalah laju kehilangan bulanan dan t lama penyimpanan (bulan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi tombak termokopel harian pada kedalaman 1 hingga 3 m, batasi tinggi tumpukan (< 6 m untuk serpih basah), dan terapkan prinsip First-In First-Out (FIFO).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tumpukan serpih kayu basah seluas gudang terbuka mengalami degradasi massa 2,5% per bulan (r = 0,025). Setelah disimpan selama 4 bulan tanpa rotasi, sisa energi teoritis adalah (1 - 0,025)^4 = 0,9037 (hilang 9,63%). Untuk stok 5.000 ton dengan LHV 11 MJ/kg, kerugian energinya mencapai 5.297 GJ. Latihan: Bandingkan kehilangan energi setelah 6 bulan penyimpanan pada r = 0,025 (basah) versus r = 0,004 (pelet kering).</p>
+  <h4>Batas Cakupan</h4><p>Pengelolaan keselamatan penyimpanan; spesifikasi zona ATEX debu terperinci dibahas pada Bab 18B.</p>
+  <h4>Keterkaitan</h4><p>Mengakhiri bab praperlakuan dan membuka Bab 4 (pembakaran terkendali). Rujukan: van Loo & Koppejan (2010), Bab 3; Basu & Kaushal (2023), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk biomassa basah melebihi tinggi desain tanpa pemantauan termokopel sehingga suhu inti melampaui 80 °C dan memicu bara tersembunyi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Dasar Stoikiometri dan Termodinamika Pembakaran Biomassa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merumuskan persamaan kesetimbangan massa dan energi pembakaran biomassa untuk menghitung kebutuhan udara, temperatur nyala, kehilangan panas, dan efisiensi ketel.</p>
+
+  <details>
+  <summary><h3>A. Reaksi pembakaran lengkap dan stoikiometri C-H-O-N-S</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan kebutuhan oksigen teoritis per kilogram biomassa langsung dari hasil analisis ultimat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kebutuhan O2 teoritis dan massa udara kering stoikiometrik untuk sebarang komposisi biomassa.</p>
+  <h4>Poin bahasan</h4><p>Reaksi oksidasi C→CO2, H→H2O, S→SO2; pengurangan oksigen bawaan biomassa; fraksi massa oksigen di udara kering (0,2315 kg O2/kg udara).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_O2,th = 2,664·w_C + 7,937·w_H + 0,998·w_S - w_O [kg O2/kg bahan bakar]; AFR_th = m_O2,th / 0,2315 [kg udara/kg bahan bakar].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan fraksi massa basis as-received (desimal) ke rumus m_O2,th, lalu bagi dengan 0,2315 untuk memperoleh Air-Fuel Ratio stoikiometrik (AFR_th).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kayu kering (w_C = 0,500, w_H = 0,060, w_S = 0,000, w_O = 0,430) memerlukan m_O2,th = 2,664(0,500) + 7,937(0,060) - 0,430 = 1,332 + 0,476 - 0,430 = 1,378 kg O2/kg kayu. Maka AFR_th = 1,378 / 0,2315 = 5,95 kg udara/kg kayu kering (bandingkan dengan batubara bitumen sekitar 9,5 hingga 10,5 kg/kg). Latihan: Hitung AFR_th untuk sekam padi basis kering (w_C = 0,382, w_H = 0,047, w_S = 0,001, w_O = 0,385).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi pembakaran sempurna tanpa pembentukan CO dan NOx; udara kering standar tanpa uap air ambien.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar Subbab 4B (udara berlebih) dan Bab 16 (koreksi O2 baku mutu emisi). Rujukan: van Loo & Koppejan (2010), Bab 2; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan oksigen bawaan biomassa (w_O yang sangat besar sekitar 40%) sehingga kebutuhan udara dihitung terlalu besar hampir dua kali lipat.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Udara berlebih (excess air) dan komposisi gas buang kering</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung hubungan antara rasio udara berlebih (λ atau EA) dengan kadar O2 kering di cerobong sebagai parameter kendali pembakaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan persentase udara berlebih aktual dari hasil pengukuran kadar O2 kering pada gas buang.</p>
+  <h4>Poin bahasan</h4><p>Rasio ekuivalensi udara λ = AFR_act / AFR_th; persen udara berlebih EA = (λ - 1) × 100%; korelasi pendekatan kadar O2 kering terukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>λ ≈ 21 / (21 - %O2_dry); AFR_act = λ × AFR_th.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur %O2_dry di economizer outlet, tentukan EA aktual, lalu setel bukaan damper udara sekunder agar EA berada pada rentang optimum (30% hingga 60% untuk stoker kayu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gas buang ketel biomassa menunjukkan kadar O2 kering 6,0%. Rasio udara aktualnya λ ≈ 21 / (21 - 6,0) = 1,40, atau udara berlebih EA = 40%. Bila AFR_th = 5,95 kg/kg, maka AFR_act = 1,40 × 5,95 = 8,33 kg udara/kg kayu. Latihan: Jika sensor O2 menunjukkan 9,5% pada ketel sekam padi, hitung EA dan rasio udara berlebih terhadap desain 45%.</p>
+  <h4>Batas Cakupan</h4><p>Rumus 21/(21 - %O2) merupakan aproksimasi cepat yang sangat baik untuk bahan bakar padat; neraca mol lengkap dipakai untuk perhitungan garansi.</p>
+  <h4>Keterkaitan</h4><p>Digunakan untuk koreksi baku mutu emisi pada Bab 16E. Rujukan: van Loo & Koppejan (2010), Bab 2; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan ketel dengan udara berlebih terlalu tinggi (> 100%) karena takut berasap, padahal justru menaikkan rugi panas cerobong secara drastis.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Temperatur nyala adiabatik dan suhu ruang bakar</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengestimasi temperatur teoritis maksimum gas hasil pembakaran biomassa kering maupun basah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dampak kadar air dan udara berlebih terhadap penurunan temperatur ruang bakar.</p>
+  <h4>Poin bahasan</h4><p>Neraca entalpi tanpa kehilangan panas ke dinding; kapasitas panas rata-rata gas buang c_p,g (sekitar 1,15 hingga 1,25 kJ/(kg·K)).</p>
+  <h4>Definisi &amp; notasi</h4><p>T_ad ≈ T_0 + LHV_ar / ((1 + AFR_act) × c_p,g) [°C atau K].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung massa total gas buang per kg bahan bakar (1 + AFR_act - w_A), lalu bagi LHV_ar dengan kapasitas kalor totalnya untuk memperoleh estimasi T_ad.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kayu kering (LHV = 18.190 kJ/kg, AFR_act = 8,33 kg/kg pada EA 40%, c_p,g = 1,22 kJ/(kg·K), T_0 = 25 °C) menghasilkan T_ad ≈ 25 + 18.190 / (9,33 × 1,22) ≈ 1.623 °C (aktual ruang bakar lebih rendah akibat radiasi dinding air). Bila kayu memiliki kadar air 40%, LHV turun ke sekitar 9.940 kJ/kg dan T_ad turun tajam. Latihan: Estimasi T_ad untuk kayu berkadar air 30% (LHV_ar = 12.000 kJ/kg, AFR_act = 5,83 kg/kg).</p>
+  <h4>Batas Cakupan</h4><p>Model adiabatik mengabaikan disosiasi CO2/H2O dan perpindahan panas radiasi ke dinding waterwall.</p>
+  <h4>Keterkaitan</h4><p>Menentukan batas suhu tungku stoker (Bab 5) dan risiko pelelehan abu (Bab 7). Rujukan: van Loo & Koppejan (2010), Bab 2; Brown (2019), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan suhu nyala > 1.000 °C pada pembakaran biomassa sangat basah tanpa udara pembakaran yang dipanaskan awal (preheated air).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kehilangan panas gas buang, CO, dan karbon tak terbakar</h3></summary>
+
+  <p><strong>Catatan:</strong> Merinci komponen rugi kalor utama pada ketel biomassa sesuai metode kehilangan panas tidak langsung (heat loss method).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rugi kalor gas buang kering (L_g) dan rugi kalor penguapan air (L_m) secara kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Rugi gas buang kering (L_g), rugi air bawaan & hasil hidrogen (L_m), rugi pembakaran tak sempurna CO (L_CO), rugi karbon di abu (L_ub), dan rugi radiasi permukaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>L_g = (m_dg × c_p,dg × (T_stack - T_amb)) / HHV_ar × 100%; L_m = (M_ar + 8,936·H_ar) × (2.442 + c_p,v·(T_stack - T_amb)) / HHV_ar × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan basis HHV atau LHV secara konsisten di pembilang dan penyebut; jangan mencampur HHV di rugi dengan LHV di efisiensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketel biomassa melepaskan gas buang pada T_stack = 165 °C (T_amb = 30 °C, ΔT = 135 K). Dengan m_dg = 6,8 kg/kg, c_p,dg = 1,01 kJ/(kg·K), dan HHV_ar = 14.000 kJ/kg, maka rugi gas buang kering L_g = (6,8 × 1,01 × 135) / 14.000 × 100% = 6,62%. Latihan: Hitung L_g bila suhu cerobong naik menjadi 210 °C akibat fouling economizer.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada komponen rugi dominan ketel biomassa; perhitungan rinci standar ASME PTC 4 dibahas di buku pembangkit uap (Buku 25).</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke Subbab 4E (efisiensi termal ketel). Rujukan: van Loo & Koppejan (2010), Bab 6; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung efisiensi ketel menggunakan basis LHV lalu membandingkannya langsung dengan spesifikasi pabrik yang memakai basis HHV.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Efisiensi termal ketel biomassa (metode langsung & tidak langsung)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung efisiensi ketel biomassa dengan membandingkan metode input-output (langsung) dan metode rugi kalor (tidak langsung).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kinerja ketel biomassa dan mengidentifikasi komponen rugi terbesar yang dapat dioptimalkan.</p>
+  <h4>Poin bahasan</h4><p>Efisiensi langsung η_dir = (m_steam × (h_out - h_in)) / (m_fuel × LHV_ar); efisiensi tidak langsung η_ind = 100% - ΣL_i.</p>
+  <h4>Definisi &amp; notasi</h4><p>η_dir = Q_steam / Q_fuel × 100%; η_ind = 100% - (L_g + L_m + L_CO + L_ub + L_rad).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode tidak langsung untuk diagnosa operasional karena lebih tahan terhadap ketidakpastian pengukuran laju alir bahan bakar biomassa yang tidak homogen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketel PLTBm menghasilkan 40 ton/jam uap (h_out - h_in = 2.950 kJ/kg, Q_steam = 32,78 MW_th) dari 12,5 ton/jam serabut-cangkang (LHV_ar = 12,0 MJ/kg, Q_fuel = 41,67 MW_th). Efisiensi langsung basis LHV adalah η_dir = 32,78 / 41,67 = 78,67%. Latihan: Hitung efisiensi tidak langsung bila L_g = 6,6%, L_m = 10,8%, L_ub = 2,1%, L_CO = 0,4%, dan L_rad = 1,2%.</p>
+  <h4>Batas Cakupan</h4><p>Membahas evaluasi kinerja termal ketel; siklus Rankine turbin uap lengkap ada pada Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Menutup dasar termodinamika pembakaran dan membuka Bab 5 (teknologi tungku stoker). Rujukan: van Loo & Koppejan (2010), Bab 6; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan pengukuran timbangan truk sebagai laju umpan sesaat tanpa mengoreksi variasi kadar air tumpukan.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Teknologi Pembakaran Langsung: Tungku Stoker dan Grate</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas prinsip mekanis, aerodinamika pembakaran berlapis, dan pengendalian tungku stoker serta grate yang paling umum digunakan pada PLTBm skala menengah.</p>
+
+  <details>
+  <summary><h3>A. Konfigurasi traveling grate dan reciprocating grate</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan mekanisme pergerakan bahan bakar padat di atas kisi-kisi grate bergerak dan grate bolak-balik miring.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis grate yang tepat berdasarkan variasi kadar air dan kecenderungan slagging abu biomassa.</p>
+  <h4>Poin bahasan</h4><p>Traveling grate (kisi bergerak mendatar), reciprocating/step grate (kisi miring berundak untuk pengadukan mekanis biomassa basah), dan water-cooled vibrating grate.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban panas luas grate q_g = Q_fuel / A_g [MW/m²]; laju pembebanan volume ruang bakar q_v = Q_fuel / V_f [MW/m³].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan q_g berada pada rentang desain aman (umumnya 0,8 hingga 1,5 MW/m² untuk biomassa berkadar air sedang) guna mencegah suhu logam kisi berlebih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tungku grate dengan beban input bahan bakar Q_fuel = 30 MW_th dirancang dengan q_g = 1,20 MW/m². Luas efektif kisi yang diperlukan adalah A_g = 30 / 1,20 = 25,0 m² (misalnya lebar 5,0 m × panjang 5,0 m). Latihan: Tentukan luas grate untuk ketel 18 MW_th bila batas q_g = 1,0 MW/m² akibat abu sekam padi yang tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan termal-mekanis grate; detail manufaktur batang besi tuang tahan panas berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke Subbab 5C (distribusi udara) dan Bab 6 (perbandingan dengan unggun terfluidisasi). Rujukan: van Loo & Koppejan (2010), Bab 5; Klass (1998), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memilih traveling grate datar tanpa pengadukan mekanis untuk biomassa basah menggumpal (seperti TKKS) sehingga pembakaran tidak tuntas.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Sistem pengumpanan underfeed dan spreader stoker</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja pengumpanan bahan bakar dari bawah (underfeed) versus pelemparan mekanis/pneumatik (spreader stoker).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan respons beban, potensi carryover partikel halus, dan kebutuhan ukuran umpan antara underfeed dan spreader stoker.</p>
+  <h4>Poin bahasan</h4><p>Spreader stoker (pembakaran suspensi sebagian untuk partikel halus dan pembakaran di grate untuk partikel kasar); underfeed stoker (cocok untuk skala kecil < 5 MW_th).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi pembakaran suspensi f_susp bergantung pada distribusi partikel halus (< 2 mm) dan kecepatan udara angkat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi persentase debu halus bahan bakar; jika terlalu tinggi pada spreader stoker, tambahkan sistem pengembalian abu terbang (fly ash reinjection) terkendali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketel spreader stoker serabut sawit membakar 40% massa halus di suspensi dan 60% di atas grate. Jika beban panas total 25 MW_th, maka 10 MW_th dilepas di ruang nyala atas sehingga membutuhkan udara sekunder bertingkat agar CO tidak melonjak. Latihan: Sebutkan dua risiko operasional jika sekam padi murni (sangat ringan) dilempar menggunakan spreader stoker dengan kecepatan udara primer terlalu tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Membahas pengumpanan stoker untuk ketel biomassa; tidak membahas pulverized burner batubara penuh.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan zona udara di Subbab 5C. Rujukan: van Loo & Koppejan (2010), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengumpankan partikel sangat basah ke underfeed stoker sehingga terjadi pemadaman inti unggun dan asap tebal.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Distribusi udara primer dan sekunder (staged combustion)</h3></summary>
+
+  <p><strong>Catatan:</strong> Merancang pembagian udara melalui bawah kisi (under-grate/primary) dan atas kisi (over-fire/secondary) untuk pembakaran tuntas dan NOx rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung alokasi laju alir udara primer dan sekunder sesuai rasio zat terbang biomassa.</p>
+  <h4>Poin bahasan</h4><p>Udara primer (menembus lapisan bahan bakar untuk pengeringan, devolatilisasi, dan pembakaran arang); udara sekunder/OFA (mencampur gas volatil pada zona atas); rasio tipikal 40:60 atau 50:50.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_PA = f_PA × m_air,tot; m_SA = (1 - f_PA) × m_air,tot; rasio momentum semburan udara sekunder untuk penetrasi penuh lebar tungku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atur rasio udara primer agar zona kisi sedikit sub-stoikiometrik (λ_PA ≈ 0,6 hingga 0,8) lalu tuntaskan pembakaran di zona OFA hingga λ_tot ≈ 1,35.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketel 20 MW_th membakar kayu (AFR_act = 8,33 kg/kg, m_fuel = 1,67 kg/s) sehingga m_air,tot = 13,91 kg/s. Dengan pembagian 45% primer dan 55% sekunder, maka m_PA = 6,26 kg/s dan m_SA = 7,65 kg/s. Latihan: Hitung m_PA dan m_SA jika proporsi udara sekunder dinaikkan menjadi 60% untuk menekan NOx bahan bakar.</p>
+  <h4>Batas Cakupan</h4><p>Analisis distribusi massa udara; simulasi CFD pencampuran ruang bakar berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pengendalian NOx pada Bab 16B. Rujukan: van Loo & Koppejan (2010), Bab 5 & 9.</p>
+  <h4>Kesalahan umum</h4><p>Menyalurkan 80% udara lewat bawah kisi sehingga partikel ringan beterbangan dan membentuk lonjakan abu terbang (carryover).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pengendalian beban, slagging, dan pembersihan kisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas strategi respons perubahan beban uap serta pengendalian ketebalan unggun dan suhu kisi untuk mencegah terak (slag).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan urutan penyesuaian kecepatan grate, laju umpan, dan tekanan udara saat beban listrik berubah.</p>
+  <h4>Poin bahasan</h4><p>Rasio turndown (umumnya 3:1 hingga 4:1 pada stoker modern), ketebalan unggun (bed depth), risiko sintering/slagging abu pada grate ketika suhu kisi lokal > 1.000 °C.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu tinggal di grate t_res = L_g / v_g [s atau menit], dengan L_g panjang kisi (m) dan v_g kecepatan grate (m/menit).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat menurunkan beban, kurangi laju umpan dan udara primer terlebih dahulu, lalu perlambat kecepatan grate agar tidak meninggalkan bahan bakar mentah di ujung buangan abu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Traveling grate sepanjang L_g = 6,0 m dioperasikan pada kecepatan v_g = 0,15 m/menit sehingga waktu tinggal t_res = 6,0 / 0,15 = 40 menit. Jika beban turun ke 60%, kecepatan diturunkan ke sekitar 0,09 m/menit (t_res ≈ 66,7 menit) sambil menjaga rasio O2 di kisaran 5% hingga 6%. Latihan: Hitung kecepatan grate yang dibutuhkan agar t_res = 45 menit pada kisi sepanjang 5,4 m.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengendalian operasional; detail logika PLC/DCS khusus vendor tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan masalah abu dan slagging pada Bab 7. Rujukan: van Loo & Koppejan (2010), Bab 5 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan grate bergerak terlalu cepat saat beban puncak sehingga arang aktif jatuh ke ash hopper dan menaikkan rugi karbon tak terbakar.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Studi kasus perancangan awal tungku stoker sekam padi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan konsep luas grate, kapasitas uap, kebutuhan udara, dan penanganan abu silika untuk satu unit ketel sekam padi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun lembar spesifikasi awal (preliminary sizing) tungku grate untuk PLTBm berbahan bakar sekam padi.</p>
+  <h4>Poin bahasan</h4><p>Sifat sekam padi: kadar abu tinggi (16% hingga 20% SiO2), LHV_ar sekitar 13,0 hingga 13,8 MJ/kg, densitas curah rendah (110 kg/m³).</p>
+  <h4>Definisi &amp; notasi</h4><p>m_fuel = Q_boiler / (η_boiler × LHV_ar); m_ash = m_fuel × w_A.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan verifikasi kapasitas ruang penampungan abu dasar dan abu terbang sekaligus memastikan suhu gas keluar ruang bakar cukup rendah untuk mencegah slagging.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm sekam padi 5 MW_e (efisiensi siklus netto 22%, Q_fuel = 22,73 MW_th) menggunakan sekam LHV_ar = 13,5 MJ/kg dan w_A = 0,18. Laju umpan sekam m_fuel = 22,73 / 13,5 = 1,684 kg/s = 6,06 ton/jam, dan laju abu padat m_ash = 0,18 × 6,06 = 1,09 ton/jam. Dengan q_g = 0,95 MW/m², luas grate minimum adalah A_g = 23,9 m². Latihan: Hitung kebutuhan laju sekam dan abu harian (24 jam) untuk unit 10 MW_e dengan efisiensi netto 24%.</p>
+  <h4>Batas Cakupan</h4><p>Ukuran awal tingkat konseptual; gambar fabrikasi detail ketel bukan cakupan blueprint ini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi perbandingan langsung bagi teknologi fluidized bed di Bab 6. Rujukan: van Loo & Koppejan (2010), Bab 5; Klass (1998), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Merancang sistem pembuangan abu sekam padi menggunakan ukuran hopper batubara abu rendah sehingga cepat penuh dan menyumbat ruang bawah kisi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Pembakaran Unggun Terfluidisasi (Fluidized Bed Combustion)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas prinsip aerodinamika fluidisasi dan aplikasi BFB serta CFB untuk biomassa beragam, berkadar air tinggi, dan abu alkali.</p>
+
+  <details>
+  <summary><h3>A. Dinamika kecepatan fluidisasi minimum (U_mf)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan hubungan antara ukuran pasir, kerapatan gas, dan kecepatan udara superfisial yang mulai mengangkat partikel unggun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kecepatan fluidisasi minimum menggunakan persamaan Ergun yang disederhanakan (Wen & Yu).</p>
+  <h4>Poin bahasan</h4><p>Kecepatan superfisial U_0, kecepatan fluidisasi minimum U_mf, bilangan Archimedes Ar, porositas unggun minimum ε_mf.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ar = (d_p³ · ρ_g · (ρ_p - ρ_g) · g) / μ_g²; Re_mf = √(33,7² + 0,0408·Ar) - 33,7; U_mf = (Re_mf · μ_g) / (ρ_g · d_p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung bilangan Archimedes pada suhu operasi (misal 850 °C, bukan suhu ruang), lalu selesaikan Re_mf dan U_mf.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pasir kuarsa d_p = 0,6 mm (6×10⁻⁴ m), ρ_p = 2.650 kg/m³, pada udara 850 °C (ρ_g = 0,314 kg/m³, μ_g = 4,4×10⁻⁵ Pa·s) memberi Ar = ((6e-4)³ × 0,314 × 2.649,7 × 9,81) / (4,4e-5)² = 910,9. Maka Re_mf = √(1.135,69 + 37,16) - 33,7 = 0,55 dan U_mf = (0,55 × 4,4e-5) / (0,314 × 6e-4) = 0,128 m/s. Latihan: Hitung U_mf bila ukuran pasir diperbesar menjadi d_p = 1,0 mm.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan Wen & Yu berlaku untuk partikel sferis seragam; koreksi bentuk partikel diterapkan untuk media tak beraturan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan operasional BFB dan CFB di Subbab 6B dan 6C. Rujukan: Basu & Kaushal (2023), Bab 9 & 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan densitas dan viskositas udara pada 25 °C ke dalam persamaan Ergun untuk unggun bersuhu 850 °C.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan Bubbling (BFB) dan Circulating Fluidized Bed (CFB)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan perbedaan kecepatan gas, sirkulasi padatan lewat siklon, dan fleksibilitas kapasitas antara BFB dan CFB.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih konfigurasi BFB atau CFB berdasarkan kapasitas termal pembangkit dan variasi jenis biomassa.</p>
+  <h4>Poin bahasan</h4><p>BFB (U_0 ≈ 1 hingga 3 m/s, tanpa sirkulasi eksternal dominan, umum 10 hingga 50 MW_th); CFB (U_0 ≈ 4 hingga 7 m/s, dilengkapi siklon dan loop seal, skala > 30 MW_th).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio U_0 / U_mf (tipikal 5 hingga 15 pada BFB); laju sirkulasi padatan eksternal G_s pada CFB (kg/(m²·s)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan BFB untuk biomassa seragam hingga sedang berkadar air tinggi pada skala industri; pilih CFB untuk pembangkit skala besar atau co-firing dengan batu bara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pasir kuarsa U_mf = 0,128 m/s, mode BFB dioperasikan pada U_0 = 1,6 m/s (rasio U_0/U_mf = 12,5). Untuk CFB pada ukuran pasir lebih halus (d_p = 0,25 mm), kecepatan naik ke sekitar 5,0 m/s sehingga padatan terbawa penuh ke siklon panas dan dikembalikan lewat loop seal. Latihan: Bandingkan kebutuhan tekanan blower udara primer antara BFB (tinggi unggun 0,8 m) dan CFB (total inventory lebih besar).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan teknologi pembakaran; mekanika aliran dua-fasa lanjut tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan terhadap stoker pada Subbab 6E. Rujukan: Basu & Kaushal (2023), Bab 12; van Loo & Koppejan (2010), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan CFB selalu unggul di segala skala padahal pada kapasitas kecil (< 10 MW_th) biaya siklon dan kontrol loop seal terlalu mahal.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Media pasir kuarsa dan risiko aglomerasi alkali</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan peran inersia termal pasir kuarsa sekaligus ancaman pembentukan gumpalan (agglomeration) akibat reaksi kalium silikat bertitik leleh rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi tanda awal defluidisasi dan memilih media unggun alternatif (misal dolomit atau alumina) untuk biomassa berkadar alkali tinggi.</p>
+  <h4>Poin bahasan</h4><p>Pembentukan eutektik K2O·nSiO2 pada suhu 700 °C hingga 850 °C yang melapisi butir pasir menjadi lengket; fenomena defluidisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penurunan tekanan unggun ΔP_bed = (1 - ε)·(ρ_p - ρ_g)·g·H_bed; fluktuasi ΔP yang hilang mendadak menandakan kanal/defluidisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau beda tekanan di beberapa titik tinggi unggun dan suhu termokopel; lakukan pengurasan sebagian pasir berkala dan penggantian media segar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Unggun BFB setinggi H_bed = 0,90 m dengan ε = 0,48 dan pasir ρ_p = 2.650 kg/m³ memiliki beda tekanan teoritis ΔP_bed = (0,52 × 2.650 × 9,81 × 0,90) = 12.166 Pa (≈ 12,2 kPa). Jika suhu unggun melokal naik di atas 900 °C pada pembakaran jerami berkadar kalium tinggi, butir pasir melekat dan ΔP turun tidak wajar disertai lonjakan suhu setempat. Latihan: Hitung ΔP_bed untuk unggun H_bed = 1,1 m dengan ε = 0,50.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme kimia alkali lebih mendalam diulas pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke Bab 7 (korosi dan slagging abu biomassa). Rujukan: van Loo & Koppejan (2010), Bab 8; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan unggun BFB pada suhu di atas 920 °C untuk mengejar pembakaran cepat tanpa menyadari risiko aglomerasi pasir mendadak.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pengendalian suhu 800 °C hingga 900 °C dan penekanan NOx/SOx</h3></summary>
+
+  <p><strong>Catatan:</strong> Memanfaatkan kapasitas panas besar media pasir untuk menjaga pembakaran isotermal di bawah ambang pembentukan NOx termal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan suhu operasi rendah FBC dalam menekan NOx dan opsi penambahan batu kapur (limestone) untuk pengikatan SOx.</p>
+  <h4>Poin bahasan</h4><p>NOx termal (mekanisme Zeldovich aktif di atas 1.300 °C); penangkapan SO2 dengan CaCO3 (kalsinasi ke CaO lalu sulfasi ke CaSO4) pada 820 °C hingga 880 °C.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio molar Ca/S (biasanya 1,5 hingga 2,5 pada CFB) untuk menangkap sulfur bahan bakar jika biomassa dicampur batu bara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertahankan suhu unggun stabil pada 830 °C hingga 870 °C melalui pengaturan sirkulasi pasir dan rasio udara primer-sekunder.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketel CFB berbahan bakar campuran 20% biomassa dan 80% batu bara (kadar S = 0,8%) memiliki input sulfur 0,25 ton/jam (7,80 kmol S/jam). Pada rasio Ca/S = 2,0, dibutuhkan 15,63 kmol CaCO3/jam (massa molar 100,09 g/mol) atau sekitar 1,56 ton batu kapur murni/jam. Latihan: Hitung kebutuhan CaCO3/jam bila rasio Ca/S = 1,8 dan input S = 0,18 ton/jam.</p>
+  <h4>Batas Cakupan</h4><p>Kalsinasi-sulfasi in-situ dibahas sebagai keunggulan FBC; sistem FGD basah luar tidak dibahas di bab ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teknologi FBC dengan standar emisi di Bab 16. Rujukan: Basu & Kaushal (2023), Bab 12; van Loo & Koppejan (2010), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan emisi N2O pada suhu unggun terlalu rendah (< 800 °C) saat terlalu fokus menekan NOx termal.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Matriks perbandingan unjuk kerja stoker vs fluidized bed</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun kriteria seleksi objektif antara tungku stoker/grate dengan BFB/CFB untuk proyek PLTBm.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih teknologi pembakaran langsung paling ekonomis dan andal berdasarkan kapasitas, variasi bahan bakar, dan batas emisi.</p>
+  <h4>Poin bahasan</h4><p>Kriteria perbandingan: fleksibilitas kadar air, rentang kapasitas, efisiensi pembakaran, kepekaan terhadap abu alkali, konsumsi daya bantu (fan), dan biaya investasi (CAPEX).</p>
+  <h4>Definisi &amp; notasi</h4><p>Skor tertimbang S_j = Σ (w_i × s_ij) dengan Σ w_i = 1 untuk menyeleksi opsi teknologi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Berikan bobot lebih besar pada fleksibilitas bahan bakar jika pasokan berasal dari limbah musiman yang beragam kadar airnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk PLTBm 12 MW_e berbasis limbah sawit campuran (serabut, cangkang, TKKS basah 55%), BFB unggul pada efisiensi pembakaran (82% vs 78%) dan toleransi kadar air (hingga 60%), meskipun daya fan primer lebih tinggi (+1,2% daya bruto) dibanding reciprocating grate. Latihan: Susun matriks skor tertimbang untuk kasus PLTBm sekam padi murni 5 MW_e.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan tingkat rekayasa konseptual; analisis LCOE penuh disajikan di Bab 17D.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok teknologi pembakaran langsung sebelum masuk ke Bab 7 (masalah abu). Rujukan: van Loo & Koppejan (2010), Bab 5; Klass (1998), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memilih CFB hanya karena efisiensi termal sedikit lebih tinggi tanpa memperhitungkan biaya modal dan perawatan refraktori siklon.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Masalah Abu, Alkali, Slagging, Fouling, dan Korosi Klorida</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas perilaku termokimia abu biomassa pada suhu tinggi serta langkah mitigasi mekanis dan kimiawi untuk menjaga keandalan pipa boiler.</p>
+
+  <details>
+  <summary><h3>A. Komposisi oksida abu dan suhu leleh abu (AFT)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan perbedaan komposisi oksida abu kayu, sekam padi, dan limbah sawit serta pembacaan uji Ash Fusion Temperature.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan empat titik uji AFT (DT, ST, HT, FT) untuk menentukan batas aman suhu gas keluar ruang bakar.</p>
+  <h4>Poin bahasan</h4><p>Oksida asam (SiO2, Al2O3, TiO2) dan oksida basa (Fe2O3, CaO, MgO, Na2O, K2O); empat titik AFT: Deformation (DT), Spherical (ST), Hemispherical (HT), dan Fluid Temperature (FT).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas aman suhu gas masuk superheater umumnya T_FEGT ≤ DT - 100 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan komposisi abu biomassa per lokasi panen karena pemakaian pupuk kalium menaikkan kadar K2O dan menurunkan DT secara drastis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Abu jerami padi kaya kalium memiliki titik deformasi awal DT = 860 °C, jauh di bawah abu batu bara khas (DT = 1.250 °C). Agar abu tidak menempel menjadi kerak cair, suhu gas keluar ruang bakar (FEGT) harus dibatasi maksimal sekitar 760 °C. Latihan: Jika uji AFT cangkang sawit menunjukkan DT = 1.050 °C, tentukan batas maksimum FEGT yang direkomendasikan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi data abu untuk operasi ketel; prosedur uji laboratorium ISO 540 dibahas sekilas saja.</p>
+  <h4>Keterkaitan</h4><p>Dasar bagi perhitungan indeks alkali di Subbab 7B. Rujukan: van Loo & Koppejan (2010), Bab 8; Basu & Kaushal (2023), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan suhu leleh fluida (FT) sebagai acuan suhu desain padahal abu sudah mulai lengket sejak mencapai titik deformasi (DT).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Indeks alkali dan rasio basa-asam abu</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung indikator kuantitatif risiko fouling dan slagging berdasarkan kandungan kalium, natrium, dan rasio oksida.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung Alkali Index (AI) dan rasio B/A untuk mengklasifikasikan tingkat bahaya kerak biomassa.</p>
+  <h4>Poin bahasan</h4><p>Alkali Index (kg oksida alkali per GJ input bahan bakar) dan rasio Basa terhadap Asam (B/A) untuk mengestimasi kecenderungan pelelehan abu.</p>
+  <h4>Definisi &amp; notasi</h4><p>AI = (1000 / HHV_db) × w_A × (w_K2O + w_Na2O) [kg alkali/GJ], dengan w_A dan w_oksida dalam fraksi desimal; ambang aman AI < 0,17, bahaya fouling pasti AI > 0,34.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung AI untuk setiap kandidat biomassa sebelum kontrak jangka panjang; jika AI > 0,34, siapkan strategi pencampuran bahan bakar atau aditif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: TKKS memiliki HHV_db = 18,8 MJ/kg (0,0188 GJ/kg), kadar abu w_A = 0,065, K2O = 0,35, dan Na2O = 0,02. Maka AI = (1 / 0,0188) × 0,065 × (0,35 + 0,02) = 1,28 kg alkali/GJ, jauh melampaui ambang 0,34 sehingga berisiko fouling sangat berat. Latihan: Hitung AI untuk serpih kayu bersih (HHV_db = 19,5 MJ/kg, w_A = 0,012, K2O = 0,08, Na2O = 0,01).</p>
+  <h4>Batas Cakupan</h4><p>Indeks empiris untuk penyaringan awal; tidak menggantikan uji coba pembakaran nyata pada tungku sasaran.</p>
+  <h4>Keterkaitan</h4><p>Dipakai untuk menilai campuran co-firing pada Bab 14. Rujukan: van Loo & Koppejan (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menukar satuan HHV (MJ/kg vs GJ/kg) pada rumus Alkali Index sehingga hasil meleset 1.000 kali.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Mekanisme slagging dan fouling di pipa superheater</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan kerak leleh di zona radiasi ruang bakar (slagging) dengan endapan kondensasi garam alkali di zona konveksi (fouling).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan urutan kondensasi KCl/K2SO4 di permukaan pipa dingin dan dampaknya terhadap koefisien perpindahan kalor.</p>
+  <h4>Poin bahasan</h4><p>Slagging (dinding air & grate), fouling (bank pipa superheater/economizer), penurunan koefisien perpindahan panas keseluruhan U akibat hambatan termal kerak R_f.</p>
+  <h4>Definisi &amp; notasi</h4><p>1/U_dirty = 1/U_clean + R_f [m²·K/W]; kenaikan suhu gas buang cerobong sebagai gejala fouling.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau perbedaan suhu gas masuk-keluar tiap bank pipa dan jadwalkan pengoperasian sootblower berbasis indikator kenaikan ΔP dan suhu cerobong.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa superheater bersih memiliki U_clean = 55 W/(m²·K) (tahanan 0,0182 m²·K/W). Endapan abu alkali tipis membentuk hambatan kerak R_f = 0,012 m²·K/W sehingga U_dirty = 1 / (0,0182 + 0,012) = 33,1 W/(m²·K), turun 39,8%. Latihan: Hitung persentase penurunan U jika R_f meningkat menjadi 0,020 m²·K/W.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme operasional boiler; pemodelan numerik pertumbuhan ketebalan kerak CFD tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan korosi klorida di Subbab 7D. Rujukan: van Loo & Koppejan (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan sootblower terlalu jarang sampai kerak mengeras (sintered) sehingga tidak dapat rontok lagi oleh hembusan uap.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Korosi suhu tinggi akibat KCl (active oxidation)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mekanisme serangan klorin pada lapisan oksida pelindung Cr2O3 pipa baja paduan superheater di atas 450 °C.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas suhu uap maksimum PLTBm agar laju korosi pipa tetap dalam toleransi umur desain.</p>
+  <h4>Poin bahasan</h4><p>Oksidasi aktif (active oxidation): uap KCl mengendap, bereaksi melepas gas Cl2 yang menembus oksida pelindung, membentuk FeCl2 volatil, lalu teroksidasi membentuk oksida keropos.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju korosi tipikal meningkat eksponensial saat suhu logam pipa T_m > 480 °C hingga 520 °C untuk baja feritik rendah paduan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batasi parameter uap PLTBm biomassa tinggi klorida (misal 420 °C hingga 480 °C) atau tingkatkan material superheater ke baja austenitik tahan korosi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa superheater PLTBm TKKS yang awalnya dirancang untuk suhu uap 540 °C (baja T22) mengalami penipisan dinding dari 4,0 mm ke 2,2 mm dalam 18 bulan akibat deposit KCl. Dengan menurunkan suhu uap ke 470 °C dan membatasi kadar Cl bahan bakar < 0,1%, umur pipa dapat diperpanjang di atas 10 tahun. Latihan: Mengapa kandungan belerang (SO2) dari co-firing batubara justru dapat menekan korosi KCl?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batasan suhu dan pemilihan material operasional; tidak membahas elektrokimia korosi basah air umpan.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa PLTBm umumnya memakai parameter uap lebih rendah dibanding PLTU batubara (Buku 25). Rujukan: van Loo & Koppejan (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan efisiensi tinggi PLTU ultra-supercritical (600 °C) dapat diterapkan langsung pada PLTBm biomassa pertanian berkadar klorida tinggi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi mitigasi: aditif kaolin, pencucian air, dan pencampuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi teknik kimia dan fisik untuk mengikat alkali aktif dan meluruhkan klorida sebelum pembakaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung dosis aditif kaolin (alumino-silikat) yang dibutuhkan untuk mengikat kalium menjadi mineral bertitik leleh tinggi.</p>
+  <h4>Poin bahasan</h4><p>Pencucian air (water leaching) untuk mengurangi K dan Cl hingga 60% hingga 80%; aditif kaolin (Al2Si2O5(OH)4) yang mengikat KCl menjadi kalsilit/leusit (> 1.400 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Reaksi ideal: 2 KCl + Al2O3·2SiO2 + H2O → 2 KAlSiO4 (kalsilit) + 2 HCl(g); rasio massa teoritis sekitar 2,84 kg kaolin per kg K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan pencucian air pada TKKS jika tersedia air limbah terolah dan pengeringan tekan; gunakan dosis kaolin 1% hingga 2% berat biomassa untuk mencegah slagging cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Biomassa mengandung kalium 0,6% berat (6 kg K/ton biomassa). Secara stoikiometrik dibutuhkan sekitar 2,84 × 6 = 17,0 kg kaolin/ton biomassa (1,7% berat). Keuntungannya, KCl berubah menjadi KAlSiO4 inert, namun pelepasan HCl ke gas buang wajib dipantau agar memenuhi baku mutu. Latihan: Hitung kebutuhan kaolin per hari untuk ketel yang membakar 240 ton/hari biomassa berkadar K = 0,45%.</p>
+  <h4>Batas Cakupan</h4><p>Mitigasi sisi bahan bakar; pengendalian gas HCl di cerobong dibahas di Bab 16C.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok pembakaran langsung dan membuka Bab 8 (gasifikasi biomassa). Rujukan: van Loo & Koppejan (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan kaolin tanpa memantau kenaikan total beban abu terbang pada alat pengendali partikulat.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Gasifikasi Biomassa: Kimia Reaksi dan Termodinamika</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas proses konversi termokimia parsial biomassa menjadi gas mampu bakar (syngas) melalui pengaturan oksigen sub-stoikiometrik.</p>
+
+  <details>
+  <summary><h3>A. Empat zona proses gasifikasi biomassa</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan urutan termal pengeringan, pirolisis, oksidasi parsial, dan reduksi endotermik di dalam reaktor gasifier.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan profil suhu dan jenis reaksi (eksotermik vs endotermik) pada setiap zona gasifier.</p>
+  <h4>Poin bahasan</h4><p>Zona pengeringan (100 hingga 200 °C), devolatilisasi/pirolisis (250 hingga 500 °C), oksidasi parsial (900 hingga 1.200 °C), dan reduksi arang (650 hingga 900 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Neraca panas internal: kalor dari oksidasi parsial menyuplai kebutuhan energi pengeringan, pirolisis, dan reduksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan oksigen disuplai hanya pada zona oksidasi agar arang yang terbentuk direduksi menjadi CO dan H2, bukan terbakar habis menjadi CO2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gasifier kayu bersuhu oksidasi 1.050 °C, sebagian arang bereaksi dengan O2 melepas panas, lalu gas CO2 dan uap H2O mengalir ke zona reduksi yang bersuhu 750 °C hingga 850 °C untuk diubah menjadi syngas (CO, H2, CH4). Latihan: Urutkan keempat zona dari suhu terendah ke tertinggi dan tandai mana yang menyerap panas.</p>
+  <h4>Batas Cakupan</h4><p>Konsep fenomenologis gasifikasi; konfigurasi aliran reaktor (updraft vs downdraft) dibahas di Bab 9A.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat untuk reaksi kimia di Subbab 8B. Rujukan: Basu & Kaushal (2023), Bab 8; Brown (2019), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh biomassa berubah menjadi gas tanpa adanya residu arang (char) dan abu di dasar reaktor.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Reaksi Boudouard, gas-air, dan metanasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan reaksi kesetimbangan utama yang menentukan komposisi CO, H2, CO2, dan CH4 di dalam syngas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi arah pergeseran komposisi syngas akibat perubahan suhu operasi sesuai prinsip Le Chatelier.</p>
+  <h4>Poin bahasan</h4><p>Reaksi Boudouard (C + CO2 ⇌ 2CO, ΔH = +172 kJ/mol), water-gas (C + H2O ⇌ CO + H2, ΔH = +131 kJ/mol), water-gas shift (CO + H2O ⇌ CO2 + H2, ΔH = -41 kJ/mol), dan metanasi (C + 2H2 ⇌ CH4, ΔH = -74,8 kJ/mol).</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔG°(T) = ΔH° - T·ΔS°; konstanta kesetimbangan K_p = exp(-ΔG° / RT).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Operasikan zona reduksi di atas 800 °C agar reaksi endotermik Boudouard dan water-gas bergeser ke kanan menghasilkan CO dan H2 maksimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada suhu 850 °C (1.123 K), reaksi Boudouard (ΔH = +172 kJ/mol) sangat disukai ke kanan sehingga meningkatkan fraksi CO terhadap CO2. Sebaliknya, bila suhu turun ke 650 °C, keseimbangan bergeser ke kiri menghasilkan CO2 berlebih dan menurunkan nilai kalor syngas. Latihan: Jelaskan pengaruh penambahan uap air berlebih terhadap rasio H2/CO melalui reaksi water-gas shift.</p>
+  <h4>Batas Cakupan</h4><p>Termodinamika kesetimbangan ideal; kinetika permukaan arang tidak dimodelkan secara diferensial.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan rasio ekuivalen di Subbab 8C. Rujukan: Basu & Kaushal (2023), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mendinginkan zona reduksi terlalu cepat sehingga sebagian besar karbon tetap terkunci sebagai CO2 dan arang.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Rasio ekuivalen (ER) dan nilai kalor syngas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan rasio udara aktual terhadap udara stoikiometrik (ER) dengan mutu syngas yang dihasilkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan rentang optimum ER untuk memaksimalkan energi kimia syngas dari gasifier berbahan bakar udara.</p>
+  <h4>Poin bahasan</h4><p>Equivalence Ratio ER = AFR_act / AFR_th (umumnya 0,20 hingga 0,35 untuk gasifikasi); nilai kalor rendah syngas (LHV_gas).</p>
+  <h4>Definisi &amp; notasi</h4><p>LHV_gas = 12,63·y_CO + 10,79·y_H2 + 35,81·y_CH4 [MJ/Nm³], dengan y_i fraksi volume kering (0 sampai 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung LHV_gas dari komposisi kromatografi gas kering dan pastikan ER tidak turun di bawah 0,18 (tar melonjak) atau naik di atas 0,40 (gas terlalu encer).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Syngas kering dari gasifier kayu berbahan bakar udara memiliki komposisi y_CO = 0,20, y_H2 = 0,18, y_CH4 = 0,02, y_CO2 = 0,12, y_N2 = 0,48. Maka LHV_gas = 12,63(0,20) + 10,79(0,18) + 35,81(0,02) = 2,526 + 1,942 + 0,716 = 5,18 MJ/Nm³. Latihan: Hitung LHV_gas untuk syngas beroksigen/uap dengan y_CO = 0,32, y_H2 = 0,38, y_CH4 = 0,05.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk kondisi gas kering standar (0 °C, 1 atm); pengaruh nitrogen sebagai pengencer udara dijelaskan kualitatif.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam perhitungan efisiensi gas dingin di Subbab 8D. Rujukan: Basu & Kaushal (2023), Bab 8; Brown (2019), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan ER dengan angka udara berlebih (λ) pada pembakaran sehingga memasok udara terlalu besar (ER > 1).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Efisiensi gas dingin (CGE) dan gas panas (HGE)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengukur kinerja konversi energi reaktor gasifier berdasarkan penggunaan syngas dingin (mesin gas) atau panas (ketel uap).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung CGE dan HGE dari laju alir syngas, nilai kalor, dan umpan biomassa.</p>
+  <h4>Poin bahasan</h4><p>Cold Gas Efficiency (CGE): hanya menghitung energi kimia syngas bersih pada suhu ruang; Hot Gas Efficiency (HGE): menambahkan kalor sensibel syngas panas.</p>
+  <h4>Definisi &amp; notasi</h4><p>CGE = (V_gas × LHV_gas) / (m_fuel × LHV_fuel) × 100%; HGE = (V_gas × (LHV_gas + c_p,gas·ΔT)) / (m_fuel × LHV_fuel) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan CGE saat mengevaluasi gasifier untuk mesin gas (ICE) dan HGE saat syngas dibakar langsung di close-coupled boiler.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gasifier kayu memproses m_fuel = 100 kg/jam (LHV_fuel = 15,0 MJ/kg) dan menghasilkan V_gas = 220 Nm³/jam syngas (LHV_gas = 5,18 MJ/Nm³). Efisiensi gas dinginnya CGE = (220 × 5,18) / (100 × 15,0) = 1.139,6 / 1.500 = 75,97%. Jika syngas dipakai panas pada 450 °C (c_p,gas = 0,00135 MJ/(Nm³·K), ΔT = 425 K), maka tambahan panas sensibel 126,2 MJ/jam menaikkan HGE ke 84,39%. Latihan: Hitung CGE jika V_gas = 240 Nm³/jam dan LHV_gas = 4,85 MJ/Nm³ untuk umpan 100 kg/jam (LHV = 15,5 MJ/kg).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi batas sistem reaktor gasifier saja; efisiensi listrik total ikut memperhitungkan efisiensi mesin gas atau turbin.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 9 (pembersihan syngas). Rujukan: Basu & Kaushal (2023), Bab 8 & 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan kalor sensibel syngas saat menghitung efisiensi sistem mesin gas yang sebenarnya harus mendinginkan gas hingga suhu ruang.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batasan pembentukan tar dan pengotor syngas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengidentifikasi golongan senyawa tar (primer, sekunder, tersier) serta batas toleransi tar untuk burner, mesin gas, dan turbin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai kecocokan tingkat tar mentah gasifier terhadap perangkat hilir yang dituju.</p>
+  <h4>Poin bahasan</h4><p>Tar (senyawa hidrokarbon aromatik kondensabel lebih berat dari benzena); ambang toleransi khas: burner langsung (< 10 g/Nm³), mesin gas (< 50 hingga 100 mg/Nm³), turbin gas (< 5 mg/Nm³).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsentrasi tar C_tar = m_tar / V_gas [mg/Nm³ atau g/Nm³]; efisiensi penyisihan tar η_tar = (C_in - C_out) / C_in × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan target pembersihan tar sejak awal pemilihan tipe gasifier (updraft vs downdraft) sebelum merancang unit scrubbing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gasifier updraft menghasilkan tar mentah 50 g/Nm³ (50.000 mg/Nm³). Untuk dapat digunakan pada mesin gas (batas 100 mg/Nm³), sistem pembersihan wajib mencapai efisiensi penyisihan η_tar = (50.000 - 100) / 50.000 = 99,80%. Sebaliknya, downdraft menghasilkan tar < 1 g/Nm³ sehingga beban pembersihan jauh lebih ringan. Latihan: Hitung η_tar minimum untuk menurunkan tar 1.200 mg/Nm³ menjadi 5 mg/Nm³ bagi turbin gas.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas teknis tar; desain kimiawi reaktor reformasi katalitik berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Mendasari strategi pembersihan syngas di Bab 9C dan 9D. Rujukan: Basu & Kaushal (2023), Bab 7 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Memasang gasifier updraft yang tinggi tar untuk menggerakkan mesin gas tanpa unit perengkahan tar memadai sehingga katup dan piston cepat macet.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Desain Gasifier: Fixed Bed, Fluidized Bed, dan Pembersihan Syngas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas ragam arsitektur reaktor gasifier serta tahapan pembersihan partikulat, tar, dan pendinginan syngas hingga memenuhi syarat peralatan pembangkit.</p>
+
+  <details>
+  <summary><h3>A. Gasifier downdraft versus updraft (fixed bed)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan arah aliran udara dan gas, posisi zona oksidasi, produksi tar, serta batas skala daya antara tipe downdraft dan updraft.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih arsitektur fixed bed yang sesuai dengan kebutuhan aplikasi panas langsung atau listrik mesin gas.</p>
+  <h4>Poin bahasan</h4><p>Updraft (aliran berlawanan arah, efisiensi panas tinggi, tar sangat tinggi); downdraft (aliran searah melalui throat panas, tar rendah, sensitif terhadap abu leleh dan kadar air).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas tipikal downdraft 10 kW_th hingga 2 MW_th; batas kadar air umpan < 20% hingga 25% untuk downdraft dan hingga 45% untuk updraft.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan downdraft untuk pembangkit listrik mesin gas skala desa/UKM dengan bahan bakar kayu/tempurung kering; gunakan updraft untuk pemanas/ketel industri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pabrik pengolahan kelapa ingin memasok listrik 250 kW_e menggunakan mesin gas dari tempurung kelapa (M = 12%, abu < 2%). Tipe downdraft dipilih karena tar rendah (< 1 g/Nm³) dan kadar air rendah sesuai syarat operasi throat. Latihan: Bandingkan risiko sintering abu pada downdraft jika umpan diganti dari tempurung kelapa menjadi sekam padi berkadar abu 18%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pilihan konfigurasi aliran; gambar mekanik nosel udara (tuyere) tidak disajikan.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan fluidized bed di Subbab 9B. Rujukan: Basu & Kaushal (2023), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Membangun downdraft gasifier berskala terlalu besar (> 5 MW_th) sehingga distribusi udara di throat tidak merata dan tar melonjak.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Gasifier fluidized bed skala menengah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keunggulan gasifier BFB/CFB dalam mengolah biomassa beragam seperti sekam padi dan serpih sawit pada skala 2 hingga 20 MW_th.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kondisi operasi utama (suhu, media unggun, ER) pada gasifier fluidized bed.</p>
+  <h4>Poin bahasan</h4><p>Pencampuran unggun seragam, profil suhu isotermal 750 °C hingga 850 °C, toleransi kadar abu lebih tinggi dibanding fixed bed.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban luas penampang reaktor gasifikasi q_g = Q_fuel / A_r [MW/m²] (umumnya 1,5 hingga 3,5 MW/m² pada atmosferik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung luas penampang bed dari kecepatan superfisial yang dipilih dan pastikan waktu tinggal gas cukup untuk mengurangi pembentukan tar berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gasifier BFB atmosferik berkapasitas input termal Q_fuel = 10 MW_th beroperasi pada intensitas q_g = 2,5 MW/m². Luas penampang unggun yang diperlukan adalah A_r = 10 / 2,5 = 4,0 m² (diameter dalam sekitar D = √(4 × 4,0 / π) = 2,26 m). Latihan: Hitung diameter dalam gasifier BFB untuk input 6 MW_th dengan q_g = 2,2 MW/m².</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada desain konseptual gasifier atmosferik; gasifier bertekanan tinggi untuk IGCC dibahas singkat sebagai wawasan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan unit pembersihan syngas di Subbab 9C dan 9D. Rujukan: Basu & Kaushal (2023), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan diameter penampang terlalu kecil sehingga kecepatan gas melebihi kecepatan terminal partikel arang dan konversi karbon turun.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pemisahan partikulat: siklon dan baghouse filter</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mekanisme pemisahan debu kasar arang-abu dengan siklon diikuti penyaringan debu halus menggunakan bag filter.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan efisiensi tangkap partikel bertingkat pada sistem siklon-baghouse agar debu syngas memenuhi syarat mesin.</p>
+  <h4>Poin bahasan</h4><p>Diameter potong siklon d_50 (umumnya efektif > 5 hingga 10 μm), rugi tekanan siklon (0,8 hingga 1,5 kPa), filter kain tahan panas (bag filter) untuk partikel sub-mikron.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi gabungan η_tot = 1 - (1 - η_1)(1 - η_2); batas debu syngas untuk mesin gas < 10 hingga 50 mg/Nm³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang siklon di hilir gasifier sebelum pendingin gas untuk mencegah penumpukan debu di heat exchanger, lalu pasang filter halus setelah suhu turun di bawah batas kain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gasifier mengeluarkan debu 4.000 mg/Nm³. Siklon pertama (η_1 = 85%) menurunkan beban ke 600 mg/Nm³, lalu baghouse filter (η_2 = 97%) menurunkannya menjadi 18 mg/Nm³. Efisiensi totalnya η_tot = 1 - (0,15 × 0,03) = 99,55%, memenuhi batas mesin gas (< 50 mg/Nm³). Latihan: Hitung konsentrasi debu keluaran jika η_1 = 80% dan η_2 = 95% untuk beban masuk 3.500 mg/Nm³.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip penyaringan syngas; detail struktur baja dan sistem pulse-jet vendor berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke Bab 16D (alat pengendali emisi gas buang). Rujukan: Basu & Kaushal (2023), Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengalirkan syngas panas di atas titik embun tar langsung ke bag filter sehingga tar mengembun menyumbat pori kain secara permanen.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Scrubbing, pendinginan gas, dan cracking tar katalitik</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan metode fisik (wet venturi scrubber, oil scrubber) dengan metode termal/katalitik (dolomit, nikel) dalam mengatasi tar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih kombinasi metode penghilangan tar serta mengevaluasi isu limbah cair scrubber.</p>
+  <h4>Poin bahasan</h4><p>Wet scrubber (pendinginan cepat sekaligus penangkapan tar kondensabel), oil scrubber (penyerapan tar hidrofobik tanpa limbah air), cracking katalitik (dolomit terkalinasi pada 800 hingga 900 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban panas pendinginan gas Q_cool = V_gas × c_p,gas × (T_in - T_out) [kW].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika memakai water scrubber, siapkan unit pengolahan air limbah tertutup (resin/karbon aktif) untuk menangkap fenol dan hidrokarbon aromatik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Laju syngas kering V_gas = 500 Nm³/jam (0,139 Nm³/s) didinginkan dari 350 °C ke 40 °C (ΔT = 310 K, c_p,gas = 1,35 kJ/(Nm³·K)). Beban pendinginan sensibelnya Q_cool = (500/3.600) × 1,35 × 310 = 58,1 kW_th (belum termasuk kondensasi uap air syngas). Latihan: Hitung beban pendinginan bila V_gas = 1.200 Nm³/jam didinginkan dari 400 °C ke 45 °C.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan teknologi pembersihan syngas; tidak mencakup formulasi sintesis katalis nikel industri.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 8E (batas toleransi tar). Rujukan: Basu & Kaushal (2023), Bab 7 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Membuang air hasil cucian wet scrubber langsung ke saluran air terbuka tanpa pengolahan senyawa fenol dan PAH.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Integrasi syngas ke mesin gas dan ketel uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penyesuaian rasio udara-bahan bakar mesin gas (derating daya) dan modifikasi burner ketel saat menggunakan syngas berkalor rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor penurunan daya (derating) mesin gas yang dikonversi dari gas alam ke syngas.</p>
+  <h4>Poin bahasan</h4><p>LHV campuran udara-syngas stoikiometrik dibanding udara-gas alam; penyesuaian pengapian (timing advance) dan rasio kompresi mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor daya teoritis ≈ LHV_mix,syngas / LHV_mix,CH4; nilai tipikal derating mesin gas alam ke syngas sekitar 25% hingga 35%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi suhu masuk manifold mesin (< 40 °C) agar kerapatan massa udara-syngas maksimal dan mencegah ketukan dini (knocking).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gas alam (LHV = 35,8 MJ/Nm³, AFR volume ≈ 9,5) menghasilkan LHV campuran stoikiometrik 35,8 / 10,5 = 3,41 MJ/Nm³. Syngas (LHV = 5,18 MJ/Nm³, AFR volume ≈ 1,15) menghasilkan LHV campuran 5,18 / 2,15 = 2,41 MJ/Nm³. Rasio daya campuran teoritisnya adalah 2,41 / 3,41 = 0,707 (derating sekitar 29,3%). Latihan: Jika genset gas alam berkapasitas 500 kW_e, estimasi daya listrik bersih saat dijalankan dengan syngas tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Integrasi sisi pembangkit listrik; kontrol elektronik ECU mesin pembakaran dalam dibahas pada cabang Motor Bakar.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok gasifikasi dan membuka Bab 10 (pirolisis biomassa). Rujukan: Basu & Kaushal (2023), Bab 8 & 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan genset gas alam 500 kW_e tetap dapat memikul beban penuh 500 kW_e ketika dioperasikan dengan syngas berkalor 5 MJ/Nm³.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Pirolisis Biomassa: Lambat, Cepat, dan Produk Biochar/Bio-oil</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan dekomposisi termal biomassa tanpa oksigen untuk menghasilkan biochar padat, bio-oil cair, dan gas non-kondensabel.</p>
+
+  <details>
+  <summary><h3>A. Dekomposisi termal hemiselulosa, selulosa, dan lignin</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan rentang suhu pemecahan ketiga komponen biopolimer utama biomassa berdasarkan kurva termogravimetri (TGA/DTG).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaitkan komposisi hemiselulosa, selulosa, dan lignin dengan distribusi produk padat, cair, dan gas pirolisis.</p>
+  <h4>Poin bahasan</h4><p>Hemiselulosa terurai pada 220 °C hingga 315 °C; selulosa pada 315 °C hingga 400 °C; lignin terurai lambat sepanjang 160 °C hingga 900 °C dan menghasilkan porsi biochar terbesar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rendemen massa total: Y_char + Y_oil + Y_gas = 100% (basis kering).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan data analisis biopolimer untuk memprediksi potensi arang (kayu keras tinggi lignin memberi biochar lebih tinggi) sebelum memilih kondisi pirolisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemanasan 500 °C, tempurung kelapa berkadar lignin tinggi (30% hingga 35%) dapat menghasilkan biochar 28% hingga 32%, lebih tinggi dibanding jerami padi berkadar lignin rendah (12% hingga 16%). Latihan: Identifikasi fraksi biopolimer mana yang menghasilkan puncak kehilangan massa paling tajam pada kurva DTG sekitar 350 °C.</p>
+  <h4>Batas Cakupan</h4><p>Pemahaman konseptual untuk rekayasa proses; pemodelan kinetika Arrhenius multi-langkah berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemisahan pirolisis lambat (10B) dan cepat (10C). Rujukan: Basu & Kaushal (2023), Bab 6; Brown (2019), Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap biomassa terdekomposisi pada satu titik suhu tunggal seperti senyawa organik murni.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pirolisis lambat (karbonisasi) untuk biochar</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pemanasan lambat (laju < 10 °C/menit) pada suhu 350 °C hingga 550 °C dengan waktu tinggal panjang untuk memaksimalkan arang/biochar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan nilai kalor dan efisiensi energi kimia dari karbonisasi tempurung atau kayu menjadi biochar.</p>
+  <h4>Poin bahasan</h4><p>Waktu tinggal padatan 30 menit hingga beberapa jam; produk utama biochar (30% hingga 35%), gas mampu bakar dan cairan pirolisis digunakan kembali sebagai pemanas tungku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Y_m = m_char / m_raw; Y_E = Y_m × (HHV_char / HHV_raw); peningkatan kadar karbon tetap (FC).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan reaktor tertutup dilengkapi pembakaran gas buang (afterburner) agar asap metana dan tar tidak mencemari lingkungan sekitar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Karbonisasi 1.000 kg tempurung kelapa kering (HHV = 20,2 MJ/kg) pada 450 °C menghasilkan 320 kg biochar (Y_m = 0,32) dengan HHV_char = 29,5 MJ/kg. Rendemen energinya Y_E = 0,32 × (29,5 / 20,2) = 0,467 (46,7%), sementara sisa energi tersimpan pada gas dan uap pirolisis. Latihan: Hitung Y_m dan Y_E jika 500 kg kayu menghasilkan 145 kg biochar (HHV_char = 28,5 MJ/kg dari HHV_raw = 19,0 MJ/kg).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada neraca massa dan energi biochar; teknik aktivasi uap karbon aktif industri tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan torrefaksi ringan di Bab 3D. Rujukan: Basu & Kaushal (2023), Bab 6; Klass (1998), Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan gas volatil hasil karbonisasi terlepas bebas ke udara terbuka sehingga menghilangkan lebih dari setengah energi dan menimbulkan polusi asap.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pirolisis cepat (fast pyrolysis) untuk bio-oil mentah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan syarat laju pemanasan tinggi (> 100 °C/s), suhu ~500 °C, dan pendinginan uap cepat (< 2 detik) untuk memaksimalkan hasil cair.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyebutkan syarat waktu tinggal uap dan ukuran partikel yang diperlukan agar rendemen bio-oil mencapai 60% hingga 75%.</p>
+  <h4>Poin bahasan</h4><p>Suhu optimal 480 °C hingga 520 °C; waktu tinggal uap < 2 detik untuk mencegah perengkahan sekunder menjadi gas; ukuran umpan halus (< 2 mm) dan kering (< 10%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju perpindahan panas partikel; waktu kontak uap τ_v = V_reactor / Q_vapor < 2 s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung waktu tinggal uap secara ketat dan pasang kondensor semprot cepat (quench cooler) langsung di hilir siklon pemisah arang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor fast pyrolysis bervolume efektif V = 0,40 m³ memproses uap panas pada laju alir volumetrik Q_vapor = 0,25 m³/s. Waktu tinggal uapnya τ_v = 0,40 / 0,25 = 1,6 detik (memenuhi syarat < 2 s). Dari 100 kg kayu kering dapat diperoleh sekitar 65 kg bio-oil (HHV ≈ 17 MJ/kg), 18 kg biochar, dan 17 kg gas. Latihan: Hitung τ_v jika laju alir uap turun menjadi 0,15 m³/s dan prediksi dampaknya pada rendemen bio-oil.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada syarat operasi termal; tidak membahas sintesis kilang hidro-treating bio-oil menjadi bahan bakar pesawat.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sifat bio-oil pada Subbab 10E. Rujukan: Basu & Kaushal (2023), Bab 6; Brown (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan serpih kayu berukuran > 10 mm ke reaktor fast pyrolysis sehingga inti partikel terlalu lambat panas dan hasil dominan berubah menjadi arang.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Ragam reaktor pirolisis: auger, fluidized bed, dan ablasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan mekanisme perpindahan kalor dan kerumitan konstruksi antara reaktor ulir (auger), BFB/CFB, dan reaktor ablasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis reaktor pirolisis berdasarkan kapasitas umpan dan target produk utama.</p>
+  <h4>Poin bahasan</h4><p>Auger reactor (cocok pirolisis lambat-menengah, sederhana, skala kecil); BFB/CFB pyrolysis (paling mapan untuk fast pyrolysis skala komersial); ablative reactor (memanfaatkan tekanan gesek mekanis).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas tipikal auger 100 hingga 1.000 kg/jam; fluidized bed 1 hingga 10 ton/jam umpan kering.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan sistem penutup gas (seal) pada inlet dan outlet padat mencegah masuknya oksigen liar yang merusak proses pirolisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik kayu menengah dengan limbah serbuk gergaji 400 kg/jam lebih cocok memakai reaktor auger berpemanas tidak langsung untuk produksi biochar konsisten, sementara unit fast pyrolysis bio-oil 5 ton/jam lebih efisien menggunakan BFB dengan siklon panas. Latihan: Sebutkan satu keunggulan utama dan satu keterbatasan reaktor fluidized bed dibanding reaktor auger.</p>
+  <h4>Batas Cakupan</h4><p>Konsep pemilihan reaktor; perhitungan kekuatan poros auger suhu tinggi berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip BFB Bab 6 dengan aplikasi pirolisis. Rujukan: Basu & Kaushal (2023), Bab 6; Brown (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan keausan mekanis dan biaya perawatan pada cakram panas reaktor ablasi saat beroperasi kontinu.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Karakteristik fisiko-kimia dan stabilitas bio-oil</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai mutu bahan bakar cair bio-oil mentah: kadar air, keasaman (pH), viskositas, kadar oksigen, dan kecenderungan penuaan (aging).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan sifat bio-oil terhadap minyak bakar fosil dan implikasinya pada penyimpanan serta burner.</p>
+  <h4>Poin bahasan</h4><p>Kadar air bio-oil 15% hingga 30%; pH rendah (2,5 hingga 3,0 akibat asam asetat/format); kadar oksigen 35% hingga 40%; HHV 16 hingga 19 MJ/kg; ketidakstabilan polimerisasi saat disimpan panas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan nilai kalor: HHV_bio-oil / HHV_MFO ≈ 17,5 / 42,0 ≈ 0,42 (sekitar 42% dari minyak bakar fosil).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan bio-oil dalam tangki baja tahan karat (SS 316) atau HDPE pada suhu ruang sejuk (< 30 °C) dan hindari kontak dengan baja karbon biasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menggantikan energi 1.000 L minyak bakar industri (MFO, ρ = 0,95 kg/L, LHV = 40,5 MJ/kg, E = 38.475 MJ), dibutuhkan bio-oil (ρ = 1,20 kg/L, LHV = 16,5 MJ/kg) sebanyak 38.475 / (1,20 × 16,5) = 1.943 L (hampir dua kali lipat volume tangki). Latihan: Hitung massa bio-oil yang setara dengan energi 500 kg diesel (LHV = 42,5 MJ/kg).</p>
+  <h4>Batas Cakupan</h4><p>Membahas bio-oil sebagai bahan bakar burner/boiler; pengantar bioliquid untuk mesin dibatasi menuju Buku 23.</p>
+  <h4>Keterkaitan</h4><p>Tersambung ke Bab 13D (pemanfaatan bioliquid di burner). Rujukan: Brown (2019), Bab 4; Basu & Kaushal (2023), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memompa bio-oil asam langsung ke dalam tangki baja karbon dan saluran bahan bakar mesin diesel standar.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Pencernaan Anaerobik (Anaerobic Digestion) untuk Biogas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan konversi biokimia bahan organik basah tanpa oksigen menjadi biogas (CH4 dan CO2) sebagai bahan bakar utama PLTBg.</p>
+
+  <details>
+  <summary><h3>A. Empat tahap mikrobiologi: hidrolisis hingga metanogenesis</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan kerja konsorsium mikroba dari pemecahan polimer organik hingga pembentukan gas metana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan ketergantungan laju reaksi keseluruhan pada tahap pembatas laju (rate-limiting step) sesuai jenis substrat.</p>
+  <h4>Poin bahasan</h4><p>Hidrolisis (polimer ke monomer), asidogenesis (monomer ke asam lemak volatil VFA), asetogenesis (VFA ke asetat, H2, CO2), dan metanogenesis (asetat/H2 menjadi CH4 dan CO2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Komposisi khas biogas mentah: CH4 55% hingga 65%, CO2 35% hingga 45%, H2S 200 hingga 3.000 ppm, uap air jenuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi tahap pembatas: untuk limbah lignoselulosa padat adalah hidrolisis; untuk limbah cair terlarut seperti POME adalah metanogenesis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada reaktor POME yang mengalami kelebihan beban organik mendadak, bakteri asidogenik bekerja lebih cepat dari metanogenik sehingga VFA menumpuk, pH turun di bawah 6,2, dan produksi metana jatuh (souring). Latihan: Sebutkan dua jalur utama pembentukan metana oleh arkea metanogenik (asetoklastik dan hidrogenotrofik).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip proses teknik energi; genetika molekuler bakteri metanogenik berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat untuk perhitungan stoikiometri Buswell di Subbab 11B. Rujukan: Klass (1998), Bab 12; Mudhoo (2012), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh proses pencernaan anaerobik hanya dijalankan oleh satu jenis bakteri yang tahan perubahan pH ekstrem.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Stoikiometri Buswell dan potensi metana teoritis</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung produksi maksimum biogas dan fraksi metana teoritis dari rumus empiris bahan organik (C_c H_h O_o N_n S_s).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan persamaan Buswell atau konversi berbasis COD untuk mengestimasi potensi metana substrat.</p>
+  <h4>Poin bahasan</h4><p>Persamaan Buswell (konversi sempurna bahan organik volatil ke CH4, CO2, NH3, H2S); faktor teoritis 0,35 Nm³ CH4 per kg COD terurai.</p>
+  <h4>Definisi &amp; notasi</h4><p>V_CH4,th = 0,35 × M_COD,removed [Nm³ CH4]; atau dari Buswell koefisien CH4 = c/2 + h/8 - o/4 - 3n/8 - s/4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan nilai teoritis dengan biodegradabilitas aktual (biasanya 65% hingga 85% untuk POME) guna memperoleh perkiraan desain konservatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengolahan POME sebanyak 600 m³/hari memiliki COD masuk 60 kg/m³ (total 36.000 kg COD/hari) dan efisiensi penyisihan COD 80% (28.800 kg COD terurai/hari). Potensi metana teoritisnya V_CH4 = 0,35 × 28.800 = 10.080 Nm³ CH4/hari. Dengan LHV_CH4 = 35,8 MJ/Nm³, energi kimia biogas mencapai 360,9 GJ/hari (≈ 4,18 MW_th). Latihan: Hitung produksi biogas total (Nm³/hari) jika kadar metana biogas adalah 60%.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi stoikiometrik untuk pradesain digester; laju kinetika aktual memerlukan uji Biochemical Methane Potential (BMP).</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung untuk menentukan ukuran PLTBg sawit di Bab 15B. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan faktor 0,35 Nm³ CH4/kg COD pada total COD masuk tanpa mengalikannya dengan efisiensi penyisihan COD digester.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Parameter operasi: HRT, SRT, OLR, dan rasio C/N</h3></summary>
+
+  <p><strong>Catatan:</strong> Merumuskan variabel desain hidrolik dan beban organik yang menentukan kestabilan reaktor biogas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung waktu tinggal hidrolik (HRT) dan laju beban organik (OLR) untuk menghindari wash-out mikroba.</p>
+  <h4>Poin bahasan</h4><p>Hydraulic Retention Time (HRT), Solids Retention Time (SRT), Organic Loading Rate (OLR dalam kg VS/(m³·hari) atau kg COD/(m³·hari)), dan rasio C/N optimal (20:1 hingga 30:1).</p>
+  <h4>Definisi &amp; notasi</h4><p>HRT = V_reactor / Q_in [hari]; OLR = (Q_in × C_COD) / V_reactor [kg COD/(m³·hari)].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan OLR sesuai jenis reaktor: covered lagoon 0,8 hingga 1,5 kg COD/(m³·hari); CSTR 2 hingga 5 kg COD/(m³·hari).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Covered lagoon POME bervolume efektif V = 30.000 m³ menerima debit Q_in = 750 m³/hari dengan konsentrasi COD = 55 kg/m³. Waktu tinggal hidroliknya HRT = 30.000 / 750 = 40 hari, dan beban organiknya OLR = (750 × 55) / 30.000 = 1,375 kg COD/(m³·hari). Latihan: Tentukan volume reaktor CSTR bila diinginkan OLR = 3,5 kg COD/(m³·hari) untuk debit dan COD yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Parameter desain proses biogas; perancangan pondasi sipil kolam berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pemilihan tipe digester di Bab 12A dan 12B. Rujukan: Klass (1998), Bab 12; Mudhoo (2012), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan debit umpan limbah tanpa memperbesar volume reaktor sehingga HRT terlalu pendek (< 15 hari pada lagoon) dan mikroba terbuang keluar.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Rezim suhu mesofilik vs termofilik dan kontrol pH</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan kecepatan produksi metana, kebutuhan panas pemeliharaan, dan stabilitas operasi pada suhu mesofilik serta termofilik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih rezim suhu yang tepat dan memantau rasio VFA/Alkalinitas (FOS/TAC) sebagai indikator kesehatan digester.</p>
+  <h4>Poin bahasan</h4><p>Mesofilik (35 °C hingga 40 °C, stabil, umum di iklim tropis); termofilik (50 °C hingga 55 °C, laju lebih cepat namun sensitif terhadap fluktuasi suhu dan amonia); pH optimal 6,8 hingga 7,4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio FOS/TAC (asam lemak volatil terhadap alkalinitas total); rentang stabil operasi umumnya 0,20 hingga 0,40.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau pH dan rasio FOS/TAC harian; jika FOS/TAC > 0,45, turunkan laju umpan sementara dan tambahkan buffer bikarbonat bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Limbah POME keluar dari PKS pada suhu tinggi (70 °C hingga 80 °C), sehingga wajib didinginkan lewat cooling pond/heat exchanger ke sekitar 38 °C untuk digester mesofilik atau 52 °C untuk termofilik. Pemanfaatan iklim tropis Indonesia menghemat energi pemanas digester sepanjang tahun. Latihan: Mengapa digester mesofilik umumnya lebih dipilih dibanding termofilik untuk limbah tinggi nitrogen seperti kotoran ayam?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kontrol termal dan buffer kimia; desain instrumentasi probe pH industri dibahas sekilas.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan integrasi panas pabrik sawit di Bab 18A. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan POME panas > 60 °C langsung ke dalam digester mesofilik tanpa pendinginan awal sehingga mematikan koloni metanogenik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Inhibitor proses: amonia bebas, sulfida, dan logam berat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis zat toksik yang menghambat aktivitas metanogenik serta batas konsentrasi aman di dalam digester.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali gejala inhibisi amonia bebas (FAN) dan hidrogen sulfida terlarut serta tindakan pencegahannya.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan NH4⁺ dan NH3 bebas (meningkat tajam saat pH dan suhu naik); toksisitas sulfida terlarut (H2S) yang juga bersaing memakan elektron dengan metanogen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang inhibisi tipikal: NH3 bebas > 150 hingga 300 mg/L; sulfida terlarut > 100 hingga 200 mg/L.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan ko-digesti substrat tinggi nitrogen (kotoran ternak) dengan substrat tinggi karbon (jerami/molase) untuk menjaga rasio C/N optimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Digester kotoran ayam murni (rasio C/N sekitar 8:1) sering mengalami penurunan produksi gas akibat akumulasi amonia bebas. Dengan mencampurnya bersama jerami padi (rasio C/N sekitar 60:1) pada proporsi tepat, rasio C/N campuran naik ke sekitar 25:1 sehingga inhibisi teratasi. Latihan: Hitung massa jerami kering (C = 40%, N = 0,6%) yang dicampur per 100 kg kotoran ayam kering (C = 32%, N = 4,0%) agar rasio C/N campuran ≈ 20:1.</p>
+  <h4>Batas Cakupan</h4><p>Batas inhibisi operasional; kimia remediasi logam berat industri berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan penghilangan H2S dari fasa gas di Bab 12C. Rujukan: Klass (1998), Bab 12; Mudhoo (2012), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan pH dengan kapur berlebihan saat digester tinggi amonia sehingga menggeser NH4⁺ menjadi NH3 bebas yang jauh lebih beracun.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Teknologi Digester Biogas dan Pemurnian Biogas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas ragam konstruksi digester dari skala kecil hingga industri POME serta sistem pembersihan gas agar aman dipakai pada mesin gas PLTBg.</p>
+
+  <details>
+  <summary><h3>A. Digester kubah tetap (fixed dome) dan drum apung</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja digester skala rumah tangga/peternakan tanpa pengaduk mekanis serta profil tekanan gasnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan kelebihan, keterbatasan, dan kebutuhan perawatan fixed dome terhadap floating drum.</p>
+  <h4>Poin bahasan</h4><p>Fixed dome (konstruksi beton/bata bawah tanah, umur panjang, tekanan gas bervariasi); floating drum (kubah baja bergerak, tekanan konstan, rawan korosi pada gas holder).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan operasi rendah 0,5 hingga 1,5 kPa (50 hingga 150 mm H2O); kapasitas tipikal 4 hingga 100 m³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan cat pelindung anti-karat pada floating drum dan lakukan uji kebocoran air-udara menyeluruh sebelum pengisian inokulum pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Peternakan sapi perah 40 ekor menghasilkan 1.000 kg kotoran/hari (diencerkan air 1:1 menjadi 2 m³ slurry/hari). Untuk HRT = 30 hari, volume digester aktif minimal V = 60 m³ dengan produksi biogas sekitar 35 hingga 45 Nm³/hari untuk kompor dan genset mini. Latihan: Tentukan volume digester fixed dome untuk 20 ekor sapi (debit slurry 1,0 m³/hari, HRT = 35 hari).</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan skala kecil untuk kelengkapan spektrum teknologi; fokus utama buku tetap pembangkit listrik industri.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke digester industri di Subbab 12B. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Membangun digester tanpa pipa pelepas tekanan lebih (over-pressure relief trap) sehingga berisiko meretakkan kubah beton.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Reaktor CSTR dan covered lagoon untuk POME industri</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan arsitektur reaktor tangki baja berpengaduk (CSTR) dengan kolam laguna tertutup geomembran HDPE pada PLTBg sawit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih CSTR atau covered lagoon berdasarkan ketersediaan lahan, biaya modal, dan target efisiensi COD.</p>
+  <h4>Poin bahasan</h4><p>Covered lagoon (penutup HDPE, lahan luas, CAPEX rendah, HRT 35 hingga 50 hari); CSTR (tangki vertikal terisolasi, pengaduk mekanis, lahan ringkas, HRT 18 hingga 25 hari).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kebutuhan luas lahan covered lagoon (kedalaman 4 hingga 6 m) ≈ V_eff / H_eff [m²]; efisiensi tangkap gas > 95%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang saluran pengurasan endapan (desludging) dan pengaduk bawah (submersible mixer) pada titik mati kolam untuk mencegah pendangkalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PKS 45 ton TBS/jam (POME 600 m³/hari) membutuhkan covered lagoon bervolume 24.000 m³ (HRT = 40 hari). Dengan kedalaman efektif 5,0 m, luas permukaan kolam minimal 4.800 m² (sekitar 60 m × 80 m), belum termasuk tanggul. Sebaliknya, sistem CSTR (HRT = 20 hari, V = 12.000 m³) cukup memakai dua tangki baja berdiameter 20 m dan tinggi 19 m. Latihan: Bandingkan luas tapak yang dibutuhkan bila kedalaman lagoon hanya 4,0 m.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan dan ukuran hidrolik proses; desain sipil penjangkaran geomembran berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Dipakai dalam studi PLTBg sawit pada Bab 15B. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan akumulasi kerak minyak/serat (scum layer) yang dapat menekan pipa pengumpul gas di bawah membran HDPE.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Desulfurisasi biologis dan karbon aktif (H2S)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan cara menurunkan hidrogen sulfida korosif dari ribuan ppm ke batas aman mesin gas (< 100 hingga 200 ppm).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih antara injeksi udara mikro (micro-aeration), biological trickling filter, dan polishing karbon aktif.</p>
+  <h4>Poin bahasan</h4><p>Oksidasi biologis H2S oleh bakteri pengoksidasi sulfur (SOB) menjadi sulfur elemental (S) dan sulfat; adsorpsi kimia pada karbon aktif berimpregnasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Reaksi: 2 H2S + O2 → 2 S + 2 H2O; dosis udara injeksi terkontrol 2% hingga 5% volume biogas (menjaga O2 sisa < 1%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan bio-scrubber sebagai tahap kasar (menurunkan 2.500 ppm ke < 200 ppm) diikuti tabung karbon aktif sebagai pengaman akhir sebelum mesin gas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Biogas PLTBg mengalir pada 500 Nm³/jam dengan kadar H2S = 2.000 ppm (2,0×10⁻³ fraksi mol). Massa sulfur yang harus ditangani adalah sekitar 500 × 0,002 / 22,4 × 34,08 = 1,52 kg H2S/jam (36,5 kg/hari). Bila memakai karbon aktif saja tanpa bio-scrubber, media akan sangat cepat jenuh dan boros biaya. Latihan: Hitung laju beban H2S (kg/hari) untuk aliran 800 Nm³/jam berkadar H2S = 1.500 ppm.</p>
+  <h4>Batas Cakupan</h4><p>Desulfurisasi untuk mesin gas PLTBg; desulfurisasi gas alam tekanan tinggi berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi proteksi korosi mesin gas di Bab 15D. Rujukan: Klass (1998), Bab 12; Mudhoo (2012), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Menginjeksikan udara berlebih (> 8%) untuk menekan H2S sehingga membentuk campuran eksplosif di dalam ruang gas atau menurunkan kadar CH4.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Dehumidifikasi, penghilangan CO2, dan upgrading biometana</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pengeringan uap air melalui pendingin (chiller) dan pemisahan CO2 (membrane/PSA/water scrubbing) untuk menghasilkan biometana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan nilai kalor biogas setelah pemisahan CO2 menuju standar Compressed Biomethane (Bio-CNG).</p>
+  <h4>Poin bahasan</h4><p>Pengembunan uap air (chiller hingga titik embun 3 °C hingga 5 °C); upgrading CO2 untuk menaikkan CH4 dari 60% ke > 95% (biometana).</p>
+  <h4>Definisi &amp; notasi</h4><p>LHV_biogas = y_CH4 × 35,81 [MJ/Nm³]; kehilangan metana (methane slip) wajib dijaga < 1% hingga 2%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk PLTBg yang menyalurkan listrik lewat mesin gas langsung, cukup lakukan dehumidifikasi dan desulfurisasi tanpa perlu upgrading CO2 yang mahal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Biogas mentah (60% CH4) memiliki LHV = 0,60 × 35,81 = 21,49 MJ/Nm³. Setelah melalui pemisahan membran hingga 96% CH4, LHV meningkat menjadi 0,96 × 35,81 = 34,38 MJ/Nm³ (mendekati kualitas gas alam pipa) sehingga layak dikompresi sebagai Bio-CNG. Latihan: Hitung LHV biogas jika kandungan CH4 berhasil dinaikkan dari 58% menjadi 92%.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar upgrading gas; desain kompresor CNG tekanan tinggi (200 bar) berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan penyimpanan di Subbab 12E. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan biogas jenuh air langsung ke ruang bakar mesin gas sehingga mengembun di jalur filter dan merusak busi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penyimpanan biogas, flare darurat, dan keselamatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas desain penampung gas membran ganda, perhitungan daya flare pembakar gas berlebih, serta pencegahan ledakan metana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi flare otomatis dan batas ledak (LEL/UEL) gas metana pada fasilitas PLTBg.</p>
+  <h4>Poin bahasan</h4><p>Lower Explosive Limit (LEL) CH4 ≈ 5% vol di udara; Upper Explosive Limit (UEL) ≈ 15% vol; flare tertutup (enclosed flare) untuk pembakaran gas surplus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya termal flare Q_flare = V_surplus × LHV_biogas [MW_th]; potensi GWP metana sekitar 28 kali CO2 (horizon 100 tahun).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu lengkapi jalur biogas dengan flame arrestor, katup pelepas vakum/tekanan, dan detektor gas CH4/H2S di ruang genset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Aliran biogas surplus 300 Nm³/jam (0,0833 Nm³/s) berkadar CH4 60% (LHV = 21,49 MJ/Nm³) dialirkan ke flare darurat saat genset perawatan. Daya termal flare adalah Q_flare = 0,0833 × 21,49 = 1,79 MW_th. Membakar metana surplus wajib dilakukan agar emisi gas rumah kaca turun drastis dibanding venting langsung. Latihan: Hitung berapa kali lebih kecil dampak CO2-eq jika 1 mol CH4 dibakar menjadi 1 mol CO2.</p>
+  <h4>Batas Cakupan</h4><p>Keselamatan dasar proses gas; klasifikasi area listrik ATEX dibahas lebih rinci di Bab 18B.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok biogas dan membuka Bab 13 (pengantar fermentasi & bioliquid). Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Membuang biogas berlebih langsung ke udara (venting) saat mesin gas berhenti alih-alih mengalirkannya ke flare darurat.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Pengantar Fermentasi dan Bioliquid untuk Energi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberikan pengantar tingkat sistem mengenai konversi biokimia cair (fermentasi etanol) serta pemanfaatan bioliquid pada pembakaran termal.</p>
+
+  <details>
+  <summary><h3>A. Konsep fermentasi etanol dari substrat bergula dan pati</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan stoikiometri Gay-Lussac untuk konversi glukosa oleh ragi (Saccharomyces cerevisiae) menjadi etanol dan CO2.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rendemen etanol teoritis dan membandingkannya dengan rendemen fermentasi praktis.</p>
+  <h4>Poin bahasan</h4><p>Glukosa (C6H12O6) menjadi 2 etanol (C2H5OH) dan 2 CO2; masa molar glukosa 180,16 g/mol dan etanol 46,07 g/mol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rendemen massa teoritis Y_et,th = (2 × 46,07) / 180,16 = 0,511 kg etanol/kg glukosa; efisiensi praktis biasanya 88% hingga 93%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan angka ini hanya untuk memahami neraca dasar bahan baku (molase, nira tebu, singkong); proses distilasi industri tidak didalami di buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 1.000 kg glukosa terfermentasi dengan efisiensi praktis 90%, dihasilkan etanol sebanyak 1.000 × 0,511 × 0,90 = 459,9 kg (atau sekitar 583 L pada kerapatan 0,789 kg/L). Latihan: Hitung massa CO2 yang ikut terbentuk secara teoritis dari fermentasi 1.000 kg glukosa.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar tingkat konsep; sintesis biofuel skala industri berada di luar cakupan seri ini dan penggunaan biofuel mesin berada di Buku 23.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan terhadap substrat lignoselulosa pada Subbab 13B. Rujukan: Klass (1998), Bab 11; Brown (2019), Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan rendemen etanol melebihi batas stoikiometrik 51,1% dari massa glukosa kering.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Tantangan hidrolisis biomassa lignoselulosa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara konseptual mengapa jerami, kayu, dan TKKS jauh lebih sulit difermentasi dibanding gula/pati sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi lignin sebagai penghalang alami serta perlunya praperlakuan sebelum sakarifikasi enzimatik.</p>
+  <h4>Poin bahasan</h4><p>Struktur kompleks selulosa kristalin, hemiselulosa (pentosa/xilosa), dan matriks lignin yang tahan degradasi biologis (recalcitrance).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep bioetanol generasi pertama (gula/pati) versus generasi kedua (lignoselulosa); kebutuhan energi praperlakuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kelayakan jalur biokimia vs jalur termokimia (pembakaran/gasifikasi) untuk residu berkadar lignin tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: TKKS mengandung sekitar 20% hingga 25% lignin sehingga enzim selulase tidak dapat menembus serat tanpa praperlakuan uap bertekanan (steam explosion) atau asam encer yang mahal. Karena itu, di Indonesia TKKS saat ini jauh lebih ekonomis diarahkan ke pengeringan/pembakaran boiler atau kompos daripada fermentasi etanol. Latihan: Sebutkan dua tantangan teknis fermentasi gula pentosa (C5) dibanding glukosa (C6).</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar konseptual; tidak membahas kinetika enzim selulase atau desain kolom distilasi azeotropik.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan komposisi Bab 1A dengan pilihan jalur konversi. Rujukan: Klass (1998), Bab 11; Mudhoo (2012), Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan residu kayu dapat langsung difermentasi dengan ragi roti biasa tanpa praperlakuan dan hidrolisis.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Klasifikasi bioliquid untuk pembangkit termal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenalkan kelompok bahan bakar cair biogenik: minyak nabati murni (CPO/PPO), residu asam lemak (PFAD), gliserol, dan bio-oil pirolisis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan sifat dasar kalor, titik tuang (pour point), dan viskositas tiap kelas bioliquid.</p>
+  <h4>Poin bahasan</h4><p>Bioliquid (bahan bakar cair dari biomassa untuk pembangkit listrik/panas stasioner); perbedaan terhadap biodiesel teresterifikasi (FAME).</p>
+  <h4>Definisi &amp; notasi</h4><p>LHV tipikal: minyak nabati/PFAD ≈ 36 hingga 37 MJ/kg; gliserol mentah ≈ 16 hingga 19 MJ/kg; bio-oil ≈ 16 hingga 18 MJ/kg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Fokuskan evaluasi bioliquid untuk burner boiler atau mesin pembangkit stasioner berkecepatan rendah sesuai batasan cakupan buku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Palm Fatty Acid Distillate (PFAD) merupakan produk samping pemurnian CPO yang padat pada suhu ruang (titik leleh sekitar 42 °C hingga 48 °C) tetapi memiliki LHV tinggi (~36,5 MJ/kg) sehingga banyak dimanfaatkan sebagai bahan bakar boiler industri dengan sistem pemanas tangki dan pipa. Latihan: Bandingkan massa PFAD dan bio-oil yang dibutuhkan untuk menyuplai energi 10 GJ pada boiler industri.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar klasifikasi bioliquid; penggunaan biodiesel/FAME untuk mesin kendaraan dibahas di Buku 23 (Konversi Energi dan Termofluida).</p>
+  <h4>Keterkaitan</h4><p>Mendasari aspek pembakaran burner pada Subbab 13D. Rujukan: Brown (2019), Bab 4; Klass (1998), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut bio-oil pirolisis dan biodiesel (FAME) sebagai cairan yang sama padahal kadar oksigen dan keasamannya bertolak belakang.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Viskositas, titik nyala, dan pemanfaatan bioliquid pada burner</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas syarat atomisasi bahan bakar cair pada nozzle burner serta pemanasan awal (preheating) untuk menurunkan viskositas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan pengaruh suhu pemanasan awal terhadap keberhasilan atomisasi bioliquid di ruang bakar.</p>
+  <h4>Poin bahasan</h4><p>Viskositas kinematik (cSt), titik nyala (flash point), nomor asam total (TAN), dan atomisasi tekanan atau uap/udara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target viskositas atomisasi nozzle burner umumnya 10 hingga 20 cSt; korelasi penurunan viskositas logaritmik terhadap suhu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pipa bioliquid dilengkapi heat tracing (uap atau listrik) dan saringan dupleks guna mencegah penyumbatan nozzle saat start-up dingin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak nabati mentah memiliki viskositas sekitar 35 hingga 45 cSt pada 40 °C (terlalu kental untuk nozzle burner standar) namun turun menjadi sekitar 10 hingga 12 cSt bila dipanaskan hingga 85 °C hingga 95 °C. Pemanasan tidak boleh melampaui suhu titik nyala secara tak terkendali di tangki harian. Latihan: Mengapa bio-oil pirolisis tidak boleh dipanaskan di atas 80 °C dalam waktu lama sebelum masuk nozzle?</p>
+  <h4>Batas Cakupan</h4><p>Pemanfaatan bioliquid pada burner boiler; sistem injeksi common-rail mesin otomotif berada di Buku 23.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan karakter bio-oil Bab 10E. Rujukan: Brown (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan pembakaran bioliquid kental tanpa pembilasan (flushing) pipa menggunakan solar/bahan bakar ringan sehingga nozzle membeku saat dingin.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas cakupan bioliquid dan rujukan lintas buku</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan pemisahan tegas antara pembahasan bioliquid untuk pembangkit termal (buku ini) dengan bahan bakar mesin kendaraan (Buku 23).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah suatu topik bahan bakar nabati termasuk ruang lingkup PLTBm atau cabang Motor Bakar.</p>
+  <h4>Poin bahasan</h4><p>Peta cakupan: Buku 31 (pembangkit biomassa, biogas, pengantar bioliquid boiler); Buku 23 (bahan bakar nabati untuk mesin pembakaran dalam); Buku 20 (emisi mesin kendaraan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria pemetaan: sistem stasioner ketel/burner/PLTBg di buku ini; sistem propulsi kendaraan & cetane/octane di Buku 23.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan bab ini sebagai jembatan navigasi seri Konversi Energi dan Termofluida tanpa mengulang materi mesin kendaraan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika seorang insinyur merancang boiler pemanas minyak sawit menggunakan PFAD, acuan utamanya ada di buku ini. Namun jika ia menguji campuran B35 (FAME 35%) pada mesin diesel truk sawit, acuan teknisnya berada di Buku 23 (bahan bakar nabati) dan Buku 20 (emisi kendaraan). Latihan: Klasifikasikan topik berikut ke Buku 20, 23, atau 31: (a) NOx cerobong PLTBm, (b) angka setana biodiesel, (c) gas buang euro-4 truk.</p>
+  <h4>Batas Cakupan</h4><p>Menjaga bebas tumpang tindih dengan Buku 20 dan Buku 23.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju aplikasi utama PLTU & PLTBm di Bab 14 dan 15. Rujukan: Klass (1998), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan perhitungan cetane number dan emisi gas buang kendaraan bermotor ke dalam laporan kelayakan PLTBm.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Co-firing Biomassa dengan Batubara pada PLTU</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas strategi substitusi parsial batubara menggunakan biomassa pada PLTU yang telah beroperasi sesuai kerangka regulasi di Indonesia.</p>
+
+  <details>
+  <summary><h3>A. Konsep co-firing langsung, tidak langsung, dan paralel</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan tiga konfigurasi integrasi biomassa ke dalam sistem pembangkit listrik tenaga uap eksisting.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih metode co-firing berdasarkan rasio biomassa yang ditargetkan dan biaya modifikasi boiler.</p>
+  <h4>Poin bahasan</h4><p>Direct co-firing (dicampur di coal yard/pulverizer atau burner terpisah, rasio energi 1% hingga 10%); indirect co-firing (digasifikasi dulu menjadi syngas lalu masuk boiler); parallel co-firing (ketel biomassa terpisah menyuplai uap ke header turbin).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi biaya modifikasi: direct rendah, indirect menengah-tinggi, parallel tinggi namun bebas gangguan abu pada boiler utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih direct co-firing untuk substitusi awal 3% hingga 5% tanpa modifikasi struktural besar; pertimbangkan burner terpisah atau indirect bila rasio > 15%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTU berkapasitas 300 MW_e ingin menerapkan substitusi energi biomassa 5% (setara ≈ 15 MW_e output) dengan modal minimal. Skema direct co-firing pencampuran serbuk gergaji/wood pellet di conveyor menuju pulverizer dipilih karena modifikasi burner tidak diperlukan. Latihan: Sebutkan satu keunggulan utama indirect co-firing jika biomassa yang tersedia berupa jerami berkadar klorida tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada arsitektur co-firing; tidak mengulang detail siklus uap PLTU (Buku 25).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis regulasi di Subbab 14B. Rujukan: van Loo & Koppejan (2010), Bab 7; Basu & Kaushal (2023), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba direct co-firing > 20% energi dengan serbuk gergaji mentah di dalam ball/bowl mill batubara tanpa pengujian kapasitas motor mill.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Regulasi Permen ESDM No. 12 Tahun 2023 dan mutu B3m</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan kerangka hukum pemanfaatan Bahan Bakar Biomassa untuk Campuran (B3m) pada PLTU di Indonesia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kewajiban standar mutu B3m, keselamatan kerja, dan skema pelaporan dalam Permen ESDM No. 12/2023.</p>
+  <h4>Poin bahasan</h4><p>Permen ESDM Nomor 12 Tahun 2023 tentang Pemanfaatan Bahan Bakar Biomassa sebagai Campuran Bahan Bakar pada PLTU; rujukan mutu SNI (misal wood pellet, wood chip, sawdust).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kewajiban pemantauan mutu: nilai kalor, kadar air, kadar abu, ukuran butir, dan kadar alkali/klorida; nilai ekonomi karbon co-firing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pemasok B3m memenuhi spesifikasi kontrak dan ketentuan K3 serta pengelolaan lingkungan sebelum pencampuran dimulai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam skema co-firing PLN sesuai Permen ESDM No. 12/2023, wood pellet atau sawdust yang diterima PLTU wajib melalui uji kadar air dan kalor setiap batch pengiriman agar rasio substitusi energi dan pelaporan penurunan emisi CO2 fosil dapat diaudit. Latihan: Jelaskan perbedaan tanggung jawab pelaksana co-firing terhadap keselamatan PLTU dan penyediaan bahan baku B3m menurut regulasi tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Merujuk substansi pokok Permen ESDM No. 12/2023; tidak membahas detail penetapan tarif jual beli tenaga listrik (PPA).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan regulasi dengan perhitungan rasio massa-energi di Subbab 14C. Rujukan: Kementerian ESDM RI (2023), Permen ESDM No. 12/2023.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan biomassa sembarangan tanpa sertifikasi mutu B3m sehingga memicu penyumbatan feeder atau kebakaran spontan di coal yard.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Rasio massa vs rasio energi dan dampak pada pulverizer</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung konversi persentase substitusi energi menjadi persentase massa campuran mengingat LHV biomassa lebih rendah dari batubara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung laju alir massa campuran, nilai kalor efektif campuran, dan perubahan kapasitas pulverizer.</p>
+  <h4>Poin bahasan</h4><p>Rasio energi x_E = (m_b × LHV_b) / (m_b × LHV_b + m_c × LHV_c); rasio massa x_m = m_b / (m_b + m_c).</p>
+  <h4>Definisi &amp; notasi</h4><p>x_m = (x_E / LHV_b) / (x_E / LHV_b + (1 - x_E) / LHV_c); LHV_mix = x_m·LHV_b + (1 - x_m)·LHV_c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu bedakan persentase massa dari persentase energi; karena LHV biomassa lebih kecil, x_m selalu lebih besar dari x_E.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTU membakar batubara (LHV_c = 21,0 MJ/kg) dan ingin mencapai rasio energi biomassa x_E = 5% (0,05) menggunakan wood chip (LHV_b = 14,0 MJ/kg). Rasio massanya adalah x_m = (0,05/14) / (0,05/14 + 0,95/21) = 0,003571 / 0,04881 = 7,32%. LHV campuran turun menjadi 0,0732(14,0) + 0,9268(21,0) = 20,49 MJ/kg. Latihan: Hitung x_m untuk x_E = 10% bila LHV_c = 20,0 MJ/kg dan LHV_b = 13,5 MJ/kg.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan dasar pencampuran; tidak mencakup simulasi aerodinamika burner multi-komponen.</p>
+  <h4>Keterkaitan</h4><p>Dipakai untuk menghitung penurunan emisi CO2 fosil di Subbab 14E. Rujukan: van Loo & Koppejan (2010), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap 5% campuran massa sawdust otomatis menggantikan 5% energi batubara, padahal kontribusi energinya hanya sekitar 3,4%.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Dampak co-firing terhadap efisiensi boiler dan suhu uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengevaluasi perubahan kecil efisiensi termal, kadar air gas buang, dan pergeseran perpindahan panas radiasi-konveksi di boiler.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi arah perubahan rugi gas buang basah dan kinerja economizer saat rasio co-firing meningkat.</p>
+  <h4>Poin bahasan</h4><p>Penambahan kadar air biomassa menaikkan volume gas buang basah; penurunan suhu nyala adiabatik menurunkan perpindahan panas radiasi di furnace dan sedikit menaikkan beban konveksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi penurunan efisiensi termal boiler Δη sekitar 0,1 hingga 0,4 poin persentase untuk setiap 5% energi biomassa mentah (tergantung kadar air).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau suhu uap keluar superheater dan pastikan tidak melebihi batas desain metalurgi akibat pergeseran panas ke zona konveksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada PLTU 100 MW_e (input termal 278 MW_th, η_boiler = 86,0%), co-firing 5% energi biomassa berkadar air 30% menaikkan kadar air rata-rata campuran sehingga efisiensi boiler sedikit turun ke 85,7%. Input termal yang dibutuhkan naik tipis menjadi sekitar 279 MW_th. Latihan: Mengapa wood pellet kering (M < 10%) memberikan penurunan efisiensi boiler jauh lebih kecil dibanding serpih kayu basah (M = 40%)?</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi dampak termal tingkat operasional; pengujian ulang ASME PTC 4 dibahas ringkas.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan Bab 4D (rugi penguapan air) dan Bab 7B (risiko alkali campuran). Rujukan: van Loo & Koppejan (2010), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kenaikan tekanan diferensial pada hopper abu terbang akibat ukuran partikel biomassa yang kurang halus.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kuantifikasi substitusi batubara dan penurunan emisi CO2 fosil</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung penghematan massa batubara tahunan serta pengurangan emisi CO2 fosil langsung (cakupan biogenik) dari program co-firing.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun neraca tahunan penghematan batubara dan reduksi tCO2e untuk satu unit PLTU.</p>
+  <h4>Poin bahasan</h4><p>Faktor emisi CO2 batubara sub-bituminous (sekitar 96,1 kg CO2/GJ atau ≈ 2,02 ton CO2/ton batubara LHV 21 MJ/kg); asumsi netralitas karbon biogenik dalam pelaporan inventarisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δm_coal = (E_total × x_E) / LHV_c [ton/tahun]; ΔCO2 = E_total × x_E × EF_coal [ton CO2/tahun].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan secara transparan antara emisi CO2 fosil yang dihindari dengan emisi siklus hidup rantai pasok (transportasi dan peletisasi biomassa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTU 200 MW_e beroperasi 7.000 jam/tahun dengan efisiensi netto 36% (E_total = 200 × 7.000 × 3,6 / 0,36 = 14.000.000 GJ/tahun). Dengan co-firing x_E = 5% (700.000 GJ/tahun dari biomassa), batubara (LHV = 21 GJ/ton) yang dihemat adalah 33.333 ton/tahun, dan emisi CO2 fosil langsung turun sekitar 700.000 × 0,0961 = 67.270 ton CO2/tahun. Latihan: Hitung penghematan batubara dan CO2 fosil tahunan bila rasio x_E dinaikkan ke 10%.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan reduksi emisi langsung cerobong; analisis keberlanjutan siklus hidup penuh (LCA) dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab co-firing dan membuka Bab 15 (PLTBm & PLTBg di Indonesia). Rujukan: Kementerian ESDM RI (2023), Permen ESDM No. 12/2023; van Loo & Koppejan (2010), Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengkalikan seluruh massa biomassa dengan faktor emisi nol tanpa mengurangi jejak solar truk pengangkut dan listrik pabrik pelet.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: PLTBm dan PLTBg di Indonesia: Pemanfaatan Limbah Sawit dan Padi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan seluruh prinsip termofluida sebelumnya pada dua studi utama pembangkit bioenergi di Indonesia: industri kelapa sawit dan sentra padi.</p>
+
+  <details>
+  <summary><h3>A. Neraca energi limbah padat sawit (TKKS, serabut, cangkang)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun neraca ketersediaan bahan bakar padat PKS setelah memenuhi kebutuhan uap internal pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung surplus energi termal dan potensi ekspor listrik (excess power) sebuah pabrik kelapa sawit.</p>
+  <h4>Poin bahasan</h4><p>Kebutuhan uap proses PKS sekitar 0,50 hingga 0,60 ton uap/ton TBS; serabut dan sebagian cangkang sudah dipakai sendiri untuk boiler internal, sedangkan TKKS dan surplus cangkang berpotensi menjadi bahan bakar PLTBm.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_ekspor = (Q_surplus × η_cycle) - P_aux [MW_e].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan ketersediaan air pendingin, akses interkoneksi jaringan PLN, dan kestabilan pasokan tandan buah segar sepanjang musim kemarau/hujan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PKS 60 ton TBS/jam (20 jam/hari) menghasilkan serabut 7,8 ton/jam (LHV = 11,5 MJ/kg, 24,9 MW_th) dan cangkang 3,6 ton/jam (LHV = 16,5 MJ/kg, 16,5 MW_th). Jika boiler internal hanya memakai 26 MW_th, terdapat surplus cangkang sekitar 15,4 MW_th (di luar potensi TKKS 13,2 ton/jam) yang dapat dipasok ke PLTBm atau dijual sebagai pelet/bahan bakar. Latihan: Hitung daya listrik kotor yang dapat dibangkitkan dari surplus cangkang 15,4 MW_th pada efisiensi netto siklus uap 22%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada neraca energi residu padat; aspek ekonomi kontrak jual beli kelebihan listrik (excess power) disinggung pada Bab 17D.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pemanfaatan limbah cair POME di Subbab 15B. Rujukan: Klass (1998), Bab 5; van Loo & Koppejan (2010), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung seluruh serabut dan cangkang sebagai bahan bakar bebas PLTBm tanpa mengurangkan kebutuhan uap sterilizer PKS.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Karakteristik POME dan potensi listrik PLTBg sawit</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung potensi daya listrik berbasis biogas dari kolam pengolahan limbah cair pabrik kelapa sawit (POME).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kapasitas daya listrik terpasang PLTBg (MW_e) dari kapasitas olah PKS dalam ton TBS/jam.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik POME: debit 0,60 hingga 0,70 m³/ton TBS; COD 50.000 hingga 70.000 mg/L (50 hingga 70 kg/m³); pH asam 4,0 hingga 4,8; suhu 70 °C hingga 80 °C.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_e = (V_CH4 × LHV_CH4 × η_eng) / 86.400 [MW_e], dengan V_CH4 dalam Nm³/hari dan LHV_CH4 = 35,8 MJ/Nm³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor kapasitas realistis (75% hingga 85%) dan perhitungkan kebutuhan listrik pemompaan, blower, serta chiller biogas (parasitic load 6% hingga 10%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PKS 45 ton TBS/jam beroperasi 20 jam/hari (900 ton TBS/hari) menghasilkan 585 m³/hari POME (COD = 60 kg/m³). Dengan efisiensi penyisihan COD 80%, produksi metana V_CH4 = 0,35 × 585 × 60 × 0,80 = 9.828 Nm³/hari (energi kimia 351,8 GJ/hari = 4,07 MW_th). Jika mesin gas memiliki efisiensi listrik netto 38%, daya listrik rata-ratanya adalah P_e = 4,07 × 0,38 = 1,55 MW_e (umum dipasang unit 1,5 hingga 2,0 MW_e). Latihan: Estimasi daya listrik rata-rata PLTBg untuk PKS 60 ton TBS/jam.</p>
+  <h4>Batas Cakupan</h4><p>Studi kapasitas konseptual; tata letak pondasi mesin gas dan transformator step-up berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus Buswell Bab 11B dan sistem CSTR/lagoon Bab 12B. Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasang kapasitas mesin gas berdasarkan debit puncak musim panen raya tanpa tangki penyangga atau flare sehingga mesin sering beroperasi di beban terlalu rendah.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Potensi sekam padi dan jerami di sentra pertanian nasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis tantangan logistik pengumpulan terdesentralisasi dan rasio energi pada pemanfaatan sekam padi sebagai PLTBm.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung radius pengambilan (sourcing radius) yang ekonomis untuk pasokan sekam padi ke PLTBm skala 5 hingga 10 MW_e.</p>
+  <h4>Poin bahasan</h4><p>Kerapatan sebaran biomassa spasial (ton/(km²·tahun)); radius pengumpulan efektif; rasio energi angkut truk terhadap nilai kalor sekam.</p>
+  <h4>Definisi &amp; notasi</h4><p>R_s = √(M_req / (π × d_bio × f_collect)) [km], dengan d_bio kerapatan produksi sekam lokal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batasi radius pengumpulan sekam padi longgar (< 30 hingga 50 km) atau gunakan densifikasi briket jika harus diangkut lebih jauh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm sekam padi 5 MW_e memerlukan sekitar 48.000 ton sekam/tahun. Jika kerapatan sekam lokal d_bio = 40 ton/(km²·tahun) dan faktor koleksi f_collect = 0,60, maka radius pasokan teoritisnya R_s = √(48.000 / (π × 40 × 0,60)) = √636,6 = 25,2 km. Latihan: Hitung R_s jika kebutuhan naik menjadi 96.000 ton/tahun (unit 10 MW_e) pada kepadatan wilayah yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi logistik spasial ideal; peta jalan kabupaten nyata dan biaya angkut aktual dievaluasi per proyek.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan rasio RPR Bab 1B dengan ukuran ketel Bab 5E. Rujukan: Klass (1998), Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan persaingan pasar lokal (sekam untuk pembakaran batu bata dan alas kandang) saat menghitung faktor koleksi f_collect.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Konfigurasi siklus uap PLTBm skala 5 hingga 20 MW</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pemilihan parameter uap hidup, kondensor, dan efisiensi siklus Rankine untuk pembangkit biomassa skala menengah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan pemilihan tekanan uap 45 hingga 65 bar dan suhu 450 °C hingga 485 °C pada PLTBm.</p>
+  <h4>Poin bahasan</h4><p>Siklus Rankine regeneratif dengan 2 hingga 3 feedwater heater; kompromi antara efisiensi siklus dan pencegahan korosi klorida di superheater (Bab 7D).</p>
+  <h4>Definisi &amp; notasi</h4><p>Heat Rate HR = 3.600 / η_net [kJ/kWh]; efisiensi netto PLTBm tipikal 20% hingga 26% (LHV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan opsi kogenerasi (CHP) untuk memasok uap proses industri jika tersedia pabrik berdekatan agar pemanfaatan energi total melampaui 70%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm 10 MW_e dengan parameter uap 60 bar / 470 °C mencapai efisiensi netto 24,5%. Nilai kalor spesifik (Heat Rate) pembangkitnya HR = 3.600 / 0,245 = 14.694 kJ/kWh. Pada faktor kapasitas 80%, produksi listrik tahunannya 70.080 MWh dan membutuhkan input biomassa sebesar 1,03 juta GJ/tahun. Latihan: Hitung Heat Rate dan konsumsi energi tahunan bila efisiensi netto turun menjadi 21,5%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan parameter sistem PLTBm; perhitungan entropi rinci setiap tingkat turbin uap berada di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas korosi Bab 7D dengan efisiensi termal total. Rujukan: van Loo & Koppejan (2010), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan efisiensi netto 38% hingga 40% pada PLTBm 5 MW_e tanpa memodifikasi parameter uap ultra-tinggi yang tidak ekonomis di skala kecil.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Konfigurasi mesin gas PLTBg skala 1 hingga 3 MW</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan blok pembangkit listrik mesin gas pembakaran dalam (ICE) berbasis biogas: pretreatment, cooling, generator, dan pemulihan panas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun neraca energi kasar (listrik, panas jaket air, panas gas buang, rugi radiasi) dari mesin gas PLTBg.</p>
+  <h4>Poin bahasan</h4><p>Efisiensi listrik mesin gas biogas (36% hingga 42%); panas gas buang (20% hingga 25%); panas air pendingin jaket/oli (15% hingga 20%); rugi tak terpulihkan (15% hingga 20%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemanfaatan panas gabungan (CHP): η_CHP = (P_e + Q_rec) / Q_fuel × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Integrasikan panas gas buang atau air jaket untuk memanaskan air umpan boiler PKS agar meningkatkan efisiensi energi keseluruhan pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin gas PLTBg 1,5 MW_e bekerja pada efisiensi listrik 39% sehingga input energi biogas Q_fuel = 1,5 / 0,39 = 3,85 MW_th. Sekitar 0,85 MW_th (22%) keluar sebagai panas gas buang yang dapat dimanfaatkan lewat economizer/boiler air panas, menaikkan efisiensi energi total menjadi 61%. Latihan: Hitung input biogas (MW_th dan Nm³/jam pada LHV 21,5 MJ/Nm³) untuk genset PLTBg 2,0 MW_e dengan η_e = 40%.</p>
+  <h4>Batas Cakupan</h4><p>Neraca energi blok PLTBg; rincian konstruksi katup dan sistem pengapian mesin berada di cabang Motor Bakar.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus PLTBm dan PLTBg sebelum masuk ke Bab 16 (emisi & lingkungan). Rujukan: Klass (1998), Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan mesin gas pada beban di bawah 50% secara terus-menerus sehingga efisiensi listrik turun drastis dan oli mesin cepat terkontaminasi kondensat asam.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Keandalan pasokan musiman dan skema kontrak bahan bakar PLTBm/PLTBg</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai dampak fluktuasi musim panen kelapa sawit dan padi terhadap faktor kapasitas pembangkit serta perancangan cadangan bahan bakar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kebutuhan stok penyangga (buffer stockpile) biomassa kering untuk menjaga operasi pembangkit selama musim panen rendah (musim trek).</p>
+  <h4>Poin bahasan</h4><p>Siklus panen puncak vs musim trek TBS kelapa sawit; panen raya padi dua kali setahun; klausul harga berbasis nilai kalor dan kadar air (penalti kelembapan); opsi bahan bakar cadangan (co-firing cangkang/wood chip) ketika pasokan utama turun.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_buf = massa stok penyangga (ton); D_buf = durasi cadangan operasi (hari); m_day = konsumsi biomassa harian pada beban nominal (ton/hari); CF_min = faktor kapasitas minimum kontrak jual beli listrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kebutuhan stok penyangga dengan M_buf = m_day × D_buf × (1 + f_loss), di mana f_loss adalah faktor susut penyimpanan (sekitar 0,03 hingga 0,08). Lakukan penjadwalan pasokan multi-pemasok dalam radius 50 km agar tidak bergantung pada satu pabrik pengolahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm 10 MW_e mengonsumsi 240 ton/hari sekam/cangkang kering (LHV 13,5 MJ/kg). Untuk menjaga cadangan operasi D_buf = 21 hari selama musim panen rendah dengan susut penyimpanan f_loss = 0,05, stok penyangga minimumnya adalah M_buf = 240 × 21 × 1,05 = 5.292 ton. Latihan: Hitung luas gudang tertutup jika biomassa ditumpuk setinggi rata-rata 4,0 m dengan kerapatan curah 320 kg/m³.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keandalan pasokan teknis-operasional PLTBm/PLTBg di Indonesia; penyusunan klausul hukum kontrak perdata atau PPA berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi kapasitas Bab 15A hingga 15E dan analisis sensitivitas LCOE di Bab 17E. Rujukan: van Loo &amp; Koppejan (2010), Bab 3; Basu &amp; Kaushal (2023), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyusun jadwal pembelian biomassa tanpa penyesuaian indeks kadar air sehingga pemasok terdorong mengirim bahan bakar basah saat harga pasar naik.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Emisi Pembakaran Biomassa dan Pengendalian Pencemar Udara</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas pembentukan pencemar udara dari cerobong PLTBm, mekanisme pengendaliannya, serta pemenuhan baku mutu emisi resmi di Indonesia.</p>
+
+  <details>
+  <summary><h3>A. Pembentukan partikulat PM10 dan PM2,5</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan partikulat abu terbang kasar (fly ash refraktori) dengan aerosol garam alkali halus sub-mikron (PM2,5) pada pembakaran biomassa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa pembakaran biomassa menghasilkan fraksi aerosol halus yang tinggi dan implikasinya terhadap alat penangkap debu.</p>
+  <h4>Poin bahasan</h4><p>Mekanisme pelepasan uap KCl/K2SO4 dan kondensasi nukleasi membentuk PM1/PM2,5; abu kasar mineral membentuk PM10.</p>
+  <h4>Definisi &amp; notasi</h4><p>Distribusi massa partikulat dan efisiensi tangkap fraksional η(d_p) alat pengendali debu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan data beban debu masuk (inlet dust loading) pada desain unit Electrostatic Precipitator (ESP) atau baghouse filter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada boiler sekam padi, abu kasar silika mendominasi PM10 (beban debu keluar economizer sekitar 8 hingga 15 g/Nm³), sedangkan pada boiler jerami atau TKKS, aerosol garam kalium membentuk puncak sub-mikron PM1 yang sulit ditangkap siklon biasa. Latihan: Mengapa PM2,5 dianggap lebih berisiko bagi saluran pernapasan dibanding partikel debu > 10 μm?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada emisi cerobong pembangkit biomassa stasioner; emisi partikulat mesin kendaraan dibahas di Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pemilihan alat penangkap debu di Subbab 16D. Rujukan: van Loo & Koppejan (2010), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan siklon tunggal untuk memenuhi baku mutu partikulat modern di bawah 100 mg/Nm³ pada PLTBm biomassa halus.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Pembentukan NOx bahan bakar dan karbon monoksida (CO)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan dominasi fuel-NOx dibanding thermal-NOx pada boiler biomassa serta kompromi klasik antara NOx dan CO.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan pengaturan udara bertingkat untuk menjaga NOx dan CO tetap di bawah baku mutu secara bersamaan.</p>
+  <h4>Poin bahasan</h4><p>Fuel-NOx (oksidasi nitrogen terikat protein/asam amino dalam biomassa); thermal-NOx (minimal pada T < 1.300 °C); CO sebagai indikator pencampuran buruk atau waktu tinggal kurang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Korelasi empiris: penurunan udara berlebih menurunkan NOx tetapi bila terlalu rendah (< 20% EA pada stoker) memicu lonjakan tajam CO.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari jendela operasi optimum (biasanya O2 kering 4% hingga 6% dengan OFA proporsional) untuk menekan baik NOx maupun CO.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Limbah cangkang sawit mengandung N sekitar 0,4% hingga 0,6%, sedangkan sekam padi dan kayu keras bersih umumnya < 0,3%. Bila udara sekunder tidak menembus pusat ruang bakar, CO melonjak melampaui 500 mg/Nm³ meskipun O2 rata-rata cerobong terlihat cukup (6%). Latihan: Jelaskan perbedaan jalur kimia pengendalian NOx secara primer (air staging) dan sekunder (SNCR injeksi urea).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada emisi cerobong PLTBm; emisi NOx kendaraan berada di Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan distribusi udara primer-sekunder dari Bab 5C. Rujukan: van Loo & Koppejan (2010), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan suhu ruang bakar setinggi mungkin untuk menghapus CO tanpa memantau kenaikan NOx akibat oksidasi nitrogen bahan bakar.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Emisi SOx, HCl, dan gas rumah kaca non-CO2</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan rendahnya SOx dari biomassa murni namun tingginya potensi HCl dari biomassa berkadar klorida, serta metana/N2O.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan emisi SO2 maksimum dari kandungan sulfur bahan bakar menggunakan neraca massa langsung.</p>
+  <h4>Poin bahasan</h4><p>Kadar sulfur biomassa khas 0,02% hingga 0,15% (jauh di bawah batubara 0,5% hingga 2,0%); konversi Cl menjadi HCl(g); emisi metana (CH4) dan dinitrogen oksida (N2O) akibat pembakaran tidak sempurna.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_SO2 = 1,998 × w_S × m_fuel [kg SO2/jam], asumsi konservatif 100% sulfur bahan bakar teroksidasi menjadi SO2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan penginjeksian sorben kering (hydrated lime/Ca(OH)2) di saluran gas buang jika kadar Cl biomassa memicu HCl melampaui ambang batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm membakar 10 ton/jam (10.000 kg/jam) biomassa berkadar S = 0,08% (w_S = 0,0008). Laju emisi SO2 maksimum teoritisnya adalah m_SO2 = 1,998 × 0,0008 × 10.000 = 15,98 kg SO2/jam. Bandingkan dengan batubara berkadar S = 1,0% pada laju yang sama (199,8 kg SO2/jam). Latihan: Hitung laju emisi HCl maksimum (faktor stoikiometrik HCl/Cl = 1,028) jika kadar Cl biomassa 0,15% pada laju 8 ton/jam.</p>
+  <h4>Batas Cakupan</h4><p>Emisi gas asam cerobong PLTBm; tidak mencakup reaksi ozon troposfer atau kimia atmosfer global.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke baku mutu emisi di Subbab 16E. Rujukan: van Loo & Koppejan (2010), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap biomassa selalu bebas gas asam tanpa memeriksa kadar klorida (Cl) yang memicu emisi HCl.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Alat pengendali partikulat: siklon, ESP, dan baghouse filter</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan efisiensi penangkapan, kehilangan tekanan, batas suhu operasi, dan risiko kebakaran antar alat pengendali debu PLTBm.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kombinasi pengendali partikulat yang paling aman dan ekonomis untuk memenuhi baku mutu PLTBm.</p>
+  <h4>Poin bahasan</h4><p>Siklon/multiklon (efisiensi 70% hingga 90% untuk > 10 μm), ESP (efisiensi > 99%, rugi tekan rendah < 0,3 kPa), baghouse filter (efisiensi > 99,5%, sensitif suhu & percikan bara).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan gas melintasi luas kain filter (Air-to-Cloth ratio, A/C = Q_gas / A_filter [m/menit], tipikal 0,8 hingga 1,2 m/menit pada pulse-jet baghouse).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang spark arrestor atau pre-collector multiklon di hulu baghouse pada boiler stoker agar bara menyala tidak membakar kain filter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Boiler PLTBm menghasilkan laju alir gas buang aktual Q_gas = 90.000 m³/jam (1.500 m³/menit) pada 150 °C. Untuk desain baghouse dengan rasio A/C = 1,0 m/menit, dibutuhkan total luas kain filter A_filter = 1.500 m². Pada multi-kompartemen, tambahkan satu kompartemen cadangan untuk pembersihan. Latihan: Hitung luas kain filter yang dibutuhkan bila A/C dipilih konservatif 0,85 m/menit.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan peralatan pengendali debu cerobong; perancangan transformator-rectifier tegangan tinggi ESP berada di cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Menutup rantai pembersihan gas buang sebelum koreksi baku mutu di Subbab 16E. Rujukan: van Loo & Koppejan (2010), Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasang baghouse filter langsung setelah economizer pada pembakaran sekam padi tanpa penahan percikan api (spark arrestor).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Baku mutu emisi PLTBm dalam Permen LHK No. P.15/2019</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan kewajiban kepatuhan baku mutu, koreksi oksigen standar (6% atau 7% tergantung lampiran bahan bakar padat), dan pelaporan berkala.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi hasil pengukuran konsentrasi emisi mentah ke basis referensi oksigen kering standar.</p>
+  <h4>Poin bahasan</h4><p>Peraturan Menteri LHK Nomor P.15/MENLHK/SETJEN/KUM.1/4/2019 tentang Baku Mutu Emisi Pembangkit Listrik Tenaga Termal (mencakup PLTBm dan pembangkit berbahan bakar campuran); kondisi standar 25 °C, 1 atm, kering.</p>
+  <h4>Definisi &amp; notasi</h4><p>C_corr = C_meas × (21 - O2_ref) / (21 - O2_meas) [mg/Nm³].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu pastikan pembacaan C_meas dan O2_meas berada pada basis gas kering pada suhu/tekanan standar yang sama sebelum menerapkan rumus koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hasil uji cerobong PLTBm menunjukkan partikulat mentah C_meas = 75 mg/Nm³ pada kadar oksigen kering terukur O2_meas = 9,0%. Jika dikoreksi ke referensi oksigen kering O2_ref = 6,0%, konsentrasi terkoreksinya adalah C_corr = 75 × (21 - 6) / (21 - 9) = 75 × (15 / 12) = 93,75 mg/Nm³. Latihan: Hitung C_corr untuk NOx mentah 240 mg/Nm³ yang diukur pada O2_meas = 8,5% terhadap referensi O2_ref = 6,0%.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada rumus koreksi dan kerangka kepatuhan Permen LHK No. P.15/2019; tidak menggantikan pengecekan angka lampiran terbaru untuk kapasitas spesifik.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada pemantauan CEMS di Bab 18D. Rujukan: Kementerian LHK RI (2019), Permen LHK No. P.15/2019.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan konsentrasi emisi mentah yang terencer udara berlebih tinggi (O2 > 10%) tanpa mengoreksi ke O2 referensi sehingga tampak seolah-olah memenuhi baku mutu.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Aspek Keberlanjutan, Neraca Karbon, dan Analisis Tekno-Ekonomi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas kelayakan lingkungan jangka panjang, neraca energi bersih, serta evaluasi tekno-ekonomi proyek PLTBm dan PLTBg.</p>
+
+  <details>
+  <summary><h3>A. Prinsip netralitas karbon biogenik dan batasannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan siklus karbon pendek biomassa (biogenik) dengan pelepasan karbon fosil serta menelaah konsep hutang karbon (carbon debt).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan kondisi di mana biomassa benar-benar menurunkan emisi gas rumah kaca versus ketika justru menaikkan emisi jangka pendek.</p>
+  <h4>Poin bahasan</h4><p>Karbon biogenik (residu pertanian tahunan cepat pulih); waktu pemulihan stok karbon (carbon payback period) pada penebangan kayu utuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Emisi bersih siklus hidup = E_rantai_pasok + E_perubahan_lahan - E_fosil_diganti [gCO2e/kWh].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Utamakan residu pertanian/industri (sekam, serabut, cangkang, POME) yang memiliki waktu pemulihan karbon singkat dan tidak memicu deforestasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pemanfaatan cangkang sawit sisa pabrik menggantikan batubara menghasilkan reduksi karbon bersih sekitar 75% hingga 85% setelah memperhitungkan angkutan darat. Sebaliknya, jika kayu ditebang khusus dari hutan alami lambat tumbuh, waktu pengembalian utang karbonnya dapat mencapai puluhan tahun. Latihan: Mengapa penangkapan gas metana dari kolam POME sering menghasilkan emisi bersih negatif atau jauh lebih rendah dibanding pembakaran biomassa kering?</p>
+  <h4>Batas Cakupan</h4><p>Kerangka penilaian keberlanjutan tingkat sistem; metodologi audit ISO 14040 LCA penuh berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perhitungan CO2 langsung pada Bab 14E. Rujukan: Basu & Kaushal (2023), Bab 1 & 2; Brown (2019), Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim seluruh bioenergi selalu 100% bebas karbon (zero carbon) tanpa memeriksa asal lahan dan energi pemrosesan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Konsep Energy Return on Investment (EROI) rantai pasok</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung perbandingan antara energi listrik/panas yang dihasilkan terhadap seluruh energi fosil yang dipakai untuk memanen, mengeringkan, mengangkut, dan memproses biomassa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi apakah suatu rantai pasok biomassa menghasilkan surplus energi bersih yang layak.</p>
+  <h4>Poin bahasan</h4><p>EROI = E_out / E_in; energi parasitik mencakup bahan bakar truk, listrik pencacah/peletisasi, dan bahan bakar pengeringan tambahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>EROI = (M_fuel × LHV_ar × η_plant) / (E_harvest + E_transport + E_pretreat).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan EROI tetap > 3 hingga 5 untuk proyek pembangkit listrik berbasis residu agar manfaat energinya nyata secara sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Satu ton wood pellet yang dikirim ke PLTU menghasilkan listrik bersih 1,45 MWh (5.220 MJ_e). Energi input rantai pasok mencakup pengangkutan lokal 220 MJ, penggilingan/peletisasi 480 MJ, dan pengiriman laut 310 MJ (total 1.010 MJ). Rasio EROI listriknya adalah 5.220 / 1.010 = 5,17. Latihan: Hitung EROI jika jarak pengangkutan darat membengkak hingga menaikkan E_transport ke 1.250 MJ.</p>
+  <h4>Batas Cakupan</h4><p>Analisis energi bersih tingkat proyek; neraca eksergi rinci berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan konsumsi daya penggilingan di Bab 3B. Rujukan: Klass (1998), Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan energi listrik mesin peletisasi dan bahan bakar solar pengeringan saat mempromosikan wood pellet sebagai energi terbarukan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Persaingan lahan, pangan-energi, dan tata kelola limbah</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas risiko kompetisi bahan baku biomassa dengan sektor pangan, pakan ternak, industri kertas/papan partikel, dan keberlanjutan tanah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi dampak sosial-ekonomi pengambilan residu berlebih terhadap kesuburan tanah pertanian.</p>
+  <h4>Poin bahasan</h4><p>Prinsip food-first dan cascading use of biomass; pengembalian nutrisi kalium/fosfor melalui penyebaran abu biomassa terkendali atau digestat cair PLTBg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas aman pengambilan jerami dari sawah (umumnya 30% hingga 60% agar bahan organik tanah tetap terjaga).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Manfaatkan efluen cair digester (digestat) POME untuk land application kebun sawit sesuai izin lingkungan guna menutup siklus nutrisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika 100% jerami padi diambil dari sawah tanpa dikembalikan sebagai kompos atau abu, kandungan kalium dan bahan organik tanah menurun sehingga petani harus membeli pupuk kimia lebih banyak. Pola seimbang menyisakan sebagian residu di lahan dan hanya memanen surplusnya. Latihan: Sebutkan dua industri pesaing yang turut memanfaatkan serbuk gergaji dan cangkang sawit selain sektor listrik.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan rekayasa berkelanjutan; studi sosiologi agraria mendalam berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat evaluasi ketersediaan f_use pada Bab 1B. Rujukan: Basu & Kaushal (2023), Bab 2 & 3.</p>
+  <h4>Kesalahan umum</h4><p>Merencanakan pembangunan kebun energi di atas lahan pangan produktif tanpa menilai dampak kenaikan harga pangan lokal.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Estimasi CAPEX, OPEX, dan LCOE PLTBm/PLTBg</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung biaya pokok penyediaan listrik terlevelisasi (Levelized Cost of Electricity) untuk proyek pembangkit biomassa dan biogas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung LCOE sederhana dan membandingkan pengaruh biaya bahan bakar (feedstock) terhadap daya saing pembangkit.</p>
+  <h4>Poin bahasan</h4><p>Capital Recovery Factor (CRF), biaya investasi spesifik (USD/kW_e), OPEX tetap & variabel, biaya bahan bakar, dan faktor kapasitas tahunan (CF).</p>
+  <h4>Definisi &amp; notasi</h4><p>CRF = [r(1 + r)^n] / [(1 + r)^n - 1]; LCOE = (CAPEX × CRF + OPEX_fix) / E_ann + OPEX_var + Fuel_Cost/kWh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan proyek yang memiliki bahan bakar gratis di lokasi (captive PKS) dari proyek yang harus membeli biomassa di pasar terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBg sawit 2 MW_e memiliki CAPEX total 4,0 juta USD, umur n = 20 tahun, diskonto r = 8% (CRF = 0,10185), OPEX tetap 160.000 USD/tahun, bahan bakar POME gratis, dan produksi E_ann = 2.000 × 8.760 × 0,80 = 14.016.000 kWh/tahun. Biaya modal teranualisasi 407.409 USD + OPEX 160.000 USD = 567.400 USD/tahun, sehingga LCOE ≈ 0,0405 USD/kWh (4,05 sen USD/kWh). Latihan: Hitung LCOE jika CF turun menjadi 65% akibat musim trek panen sawit.</p>
+  <h4>Batas Cakupan</h4><p>Model finansial prastudi kelayakan; skema pajak penghasilan dan pendanaan utang (DSCR) berada di luar cakupan teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke analisis sensitivitas di Subbab 17E. Rujukan: Basu & Kaushal (2023), Bab 3; Brown (2019), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan faktor kapasitas 95% untuk perhitungan LCOE tanpa memasukkan jadwal turun mesin tahunan dan fluktuasi pasokan panen.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Analisis sensitivitas harga bahan bakar dan faktor kapasitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai ketahanan finansial proyek PLTBm terhadap kenaikan harga biomassa pasar dan penurunan ketersediaan pasokan musiman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung besarnya perubahan LCOE akibat kenaikan harga bahan bakar per ton atau penurunan jam operasi tahunan.</p>
+  <h4>Poin bahasan</h4><p>Biaya bahan bakar per kWh: c_fuel = P_fuel / (LHV_ar × η_plant / 3,6) [USD/kWh, P_fuel dalam USD/kg, LHV dalam MJ/kg].</p>
+  <h4>Definisi &amp; notasi</h4><p>Elastisitas biaya listrik terhadap harga bahan bakar: ΔLCOE = ΔP_fuel × HR / 3.600.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan kontrak pasokan biomassa jangka panjang (minimal 5 hingga 10 tahun) dengan mekanisme penyesuaian indeks kadar air untuk menekan risiko volatilitas harga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTBm 10 MW_e (HR = 14.694 kJ/kWh, LHV_ar = 13,5 MJ/kg) membutuhkan 1,09 kg biomassa/kWh. Jika harga sekam/cangkang naik 20 USD/ton (0,020 USD/kg), maka biaya bahan bakar langsung naik ΔLCOE = 1,09 × 0,020 = 0,0218 USD/kWh (2,18 sen USD/kWh). Latihan: Hitung kenaikan LCOE (sen USD/kWh) jika harga bahan bakar naik 15 USD/ton pada PLTBm dengan konsumsi spesifik 1,25 kg/kWh.</p>
+  <h4>Batas Cakupan</h4><p>Analisis sensitivitas teknis-ekonomi satu variabel; simulasi risiko Monte Carlo berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis ekonomi sebelum masuk ke Bab 18 (integrasi, K3, & audit kinerja). Rujukan: Brown (2019), Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan harga limbah biomassa akan tetap nol selamanya padahal permintaan pasar co-firing PLN mendorong kenaikan harga cangkang dan sekam.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Integrasi Sistem, Keselamatan Operasi, dan Audit Kinerja Pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan neraca massa-energi pembangkit, protokol keselamatan debu/gas, pengujian kinerja, pemantauan emisi kontinu, serta matriks keputusan jalur konversi.</p>
+
+  <details>
+  <summary><h3>A. Neraca massa dan energi terintegrasi pabrik sawit/PLTBm</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan aliran residu padat (ketel uap) dan limbah cair (digester biogas) dalam satu diagram sistem kogenerasi terpadu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan total pemanfaatan energi biomassa ketika PLTBm dan PLTBg dijalankan berdampingan.</p>
+  <h4>Poin bahasan</h4><p>Integrasi energi termal (panas buang mesin gas untuk pemanas air umpan boiler) dan listrik bersama (export ke jaringan).</p>
+  <h4>Definisi &amp; notasi</h4><p>η_sys = (P_e,net,PLTBm + P_e,net,PLTBg + Q_process) / (Q_fiber + Q_shell + Q_POME) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan keandalan suplai uap proses tetap diprioritaskan pada pabrik pengolahan utama saat terjadi gangguan pada salah satu pembangkit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PKS 60 ton TBS/jam mengintegrasikan boiler kogenerasi serabut-cangkang (memasok uap proses + 2,5 MW_e listrik) dengan PLTBg POME (menghasilkan 2,0 MW_e listrik). Total kapasitas ekspor listrik ke jaringan meningkat drastis sekaligus memangkas emisi metana kolam terbuka hingga di atas 90%. Latihan: Sebutkan dua sinergi pemanfaatan panas antara unit PLTBg dan unit pengeringan TKKS.</p>
+  <h4>Batas Cakupan</h4><p>Tingkat integrasi konsep sistem; diagram P&ID perpipaan lengkap bukan cakupan blueprint.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan seluruh analisis Bab 1, 11, 12, dan 15. Rujukan: Klass (1998), Bab 14; van Loo & Koppejan (2010), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Merancang kedua unit secara terpisah tanpa memanfaatkan limbah panas gas buang genset PLTBg atau kondensat uap PKS.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Proteksi kebakaran debu biomassa dan zona ATEX biogas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bahaya ledakan debu biomassa halus (dust explosion pentagon) dan klasifikasi area berbahaya gas metana mudah meledak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kontrol pencegahan dasar (venting ledakan, peralatan tahan percikan, ventilasi paksa) di area bahan bakar dan digester.</p>
+  <h4>Poin bahasan</h4><p>Segi lima ledakan debu (bahan bakar halus, oksigen, sumber nyala, dispersi, ruang terbatas); klasifikasi Zona 0, 1, dan 2 pada fasilitas biogas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas bawah ledak debu biomassa kering umumnya 30 hingga 60 g/m³ di udara; CH4 memiliki LEL 5% volume.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang explosion vent pada elevator/silo debu halus, grounding statis pada konveyor, dan peralatan listrik tersertifikasi explosion-proof (Ex d) di zona 1 biogas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang pemurnian biogas dan sekitar valve flare diklasifikasikan sebagai Zona 1 (campuran gas eksplosif mungkin terjadi saat operasi normal). Seluruh lampu, sensor tekanan, dan sakelar wajib bersertifikasi Ex d serta dilengkapi detektor gas H2S (alarm pada 10 ppm) dan CH4 (alarm pada 20% LEL). Latihan: Sebutkan tiga sumber percikan api yang harus dihilangkan di area penggilingan kayu kering.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan prinsip keselamatan operasi; audit kepatuhan HAZOP penuh wajib dilakukan oleh insinyur bersertifikat.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi keamanan penyimpanan Bab 3E dan flare Bab 12E. Rujukan: van Loo & Koppejan (2010), Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kipas ventilasi dan sakelar listrik standar rumah tangga di dalam ruang tertutup kompresor biogas.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Prosedur start-up, shutdown, dan pengujian kinerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun urutan standar penyalaan aman boiler biomassa, penghentian terkendali, serta pengujian serah terima (performance test).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi parameter kunci (suhu uap, tekanan, O2, efisiensi, dan beban stabil) saat uji kinerja 24 hingga 72 jam.</p>
+  <h4>Poin bahasan</h4><p>Purging ruang bakar sebelum penyalaan awal (3 hingga 5 volume udara tungku); laju pemanasan bertahap refraktori (ramp rate < 50 °C/jam) agar bata tahan api tidak retak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji kinerja pada beban kontinu 100% (MCR) dengan batas deviasi suhu uap ±5 °C dan tekanan ±0,5 bar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan catatan sampel bahan bakar representatif selama uji kinerja untuk uji proksimat/kalor laboratorium terakreditasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum mematikan boiler grate biomassa untuk perawatan, hentikan suplai umpan bahan bakar namun biarkan grate dan kipas berjalan hingga seluruh arang padam terkendali guna mencegah pembakaran mundur (back-burn) ke dalam bunker umpan. Latihan: Mengapa laju pemanasan awal dinding refraktori setelah perbaikan tidak boleh dilakukan secara mendadak?</p>
+  <h4>Batas Cakupan</h4><p>Kerangka prosedur operasional umum; SOP rinci setiap tipe boiler mengikuti manual pabrikan (OEM).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori efisiensi Bab 4E dengan praktik lapangan. Rujukan: van Loo & Koppejan (2010), Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan ID fan lebih dahulu daripada FD fan saat gangguan sehingga tekanan ruang bakar menjadi positif dan menyemburkan api keluar pintu inspeksi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pemantauan emisi kontinu (CEMS) dan pelaporan kepatuhan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan prinsip pemasangan titik sampling cerobong, kalibrasi CEMS, dan integrasi pelaporan daring sesuai Permen LHK No. P.15/2019.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi parameter wajib pemantauan kontinu/manual dan lokasi titik ukur isokinetik yang benar.</p>
+  <h4>Poin bahasan</h4><p>Continuous Emission Monitoring System (CEMS) untuk partikulat, SO2, NOx, O2, CO, dan laju alir; aturan jarak titik sampling dari gangguan belokan cerobong (minimal 8D di hulu dan 2D di hilir gangguan bila memungkinkan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat ketersediaan data CEMS tahunan dan normalisasi otomatis ke kondisi standar 25 °C, 1 atm, basis kering, dan O2 referensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji kualitas jaminan berkala (QAL/RATA) oleh laboratorium terregistrasi KLHK untuk memvalidasi pembacaan sensor CEMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah cerobong PLTBm berdiameter dalam D = 2,0 m memiliki lubang sampling (sampling port) berjarak 16 m di atas belokan saluran masuk (8D) dan 4 m di bawah ujung keluar cerobong (2D). Penempatan ini menjamin profil aliran gas laminar sehingga pengukuran debu isokinetik akurat. Latihan: Hitung jarak minimum lubang sampling dari belokan saluran masuk jika diameter cerobong D = 1,5 m.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip rekayasa titik ukur dan kepatuhan regulasi; protokol komunikasi data elektronik SISPEK berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus koreksi O2 dari Bab 16E. Rujukan: Kementerian LHK RI (2019), Permen LHK No. P.15/2019.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sensor CEMS tepat setelah belokan saluran keluar ESP sehingga aliran turbulen membuat data laju alir dan debu bias parah.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Matriks keputusan pemilihan jalur konversi biomassa</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum seluruh buku ke dalam satu kerangka seleksi sistematis dari karakteristik bahan baku hingga teknologi pembangkit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan jalur konversi terbaik (pembakaran langsung, co-firing, gasifikasi, pirolisis, atau pencernaan anaerobik) untuk kasus biomassa baru.</p>
+  <h4>Poin bahasan</h4><p>Kriteria utama: kadar air bahan baku (kering < 20%, sedang 20% hingga 55%, basah > 65%), kadar abu/alkali, skala daya listrik/panas, dan ketersediaan infrastruktur eksisting.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan: M > 65% → Anaerobic Digestion; M < 55% skala besar/PLTU → Co-firing; skala 5 hingga 30 MW_e → Grate/BFB PLTBm; skala < 2 MW_e kering → Gasifikasi; fokus produk biochar/bio-oil → Pirolisis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Validasi keputusan teknis awal dengan ketersediaan pasokan lokal (Bab 1), standar emisi (Bab 16), dan analisis LCOE (Bab 17).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pabrik pengolahan tahu memiliki limbah cair organik COD tinggi (kadar air > 98%) sehingga jalur tepat adalah anaerobic digestion menjadi biogas untuk boiler/genset. Sebaliknya, sebuah daerah penggergajian kayu dengan pasokan serbuk kering 15 ton/jam berdekatan dengan PLTU berpotensi besar masuk ke jalur peletisasi untuk co-firing. Latihan: Pilih jalur konversi paling sesuai untuk (a) POME 500 m³/hari, (b) sekam padi 10 ton/jam, (c) tempurung kelapa kering 300 kg/jam.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis menyeluruh untuk buku ini; studi detail masing-masing sistem lanjutan dirujuk ke literatur khusus yang terdaftar.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 18 bab Blueprint Buku 31. Rujukan: Basu & Kaushal (2023), Bab 1–14; Klass (1998), Bab 1–14; Brown (2019), Bab 1–11.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa satu teknologi favorit (misal gasifikasi atau pirolisis) diterapkan pada semua jenis biomassa tanpa mempertimbangkan kadar air dan skala ekonomi.</p>
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
+<ol>
+<li><strong>Basu, P., &amp; Kaushal, P. (2023).</strong> <em>Biomass Gasification, Pyrolysis, and Torrefaction: Practical Design, Theory, and Climate Change Mitigation</em> (ed. ke-4). Academic Press / Elsevier. ISBN 978-0-443-13784-6.</li>
+<li><strong>van Loo, S., &amp; Koppejan, J. (Eds.). (2010 [asli 2008]).</strong> <em>The Handbook of Biomass Combustion and Co-firing</em>. Routledge / Earthscan. ISBN 978-1-84971-104-3.</li>
+<li><strong>Brown, R. C. (Ed.). (2019).</strong> <em>Thermochemical Processing of Biomass: Conversion into Fuels, Chemicals and Power</em> (ed. ke-2). Wiley. ISBN 978-1-119-41757-6.</li>
+<li><strong>Klass, D. L. (1998).</strong> <em>Biomass for Renewable Energy, Fuels, and Chemicals</em>. Academic Press / Elsevier. ISBN 978-0-12-410950-6.</li>
+<li><strong>Mudhoo, A. (Ed.). (2012).</strong> <em>Biogas Production: Pretreatment Methods in Anaerobic Digestion</em>. Wiley. ISBN 978-1-118-40408-9.</li>
+<li><strong>Kementerian Energi dan Sumber Daya Mineral RI. (2023).</strong> <em>Peraturan Menteri ESDM Nomor 12 Tahun 2023 tentang Pemanfaatan Bahan Bakar Biomassa sebagai Campuran Bahan Bakar pada Pembangkit Listrik Tenaga Uap</em>. JDIH ESDM.</li>
+<li><strong>Kementerian Lingkungan Hidup dan Kehutanan RI. (2019).</strong> <em>Peraturan Menteri LHK Nomor P.15/MENLHK/SETJEN/KUM.1/4/2019 tentang Baku Mutu Emisi Pembangkit Listrik Tenaga Termal</em>. JDIH BPK.</li>
+</ol>
