@@ -59,7 +59,7 @@
   <p><strong>Catatan:</strong> Memperkenalkan besaran energi per satuan massa E (J/kg) yang dipakai standar uji penerimaan lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu mengonversi tinggi jatuh neto H_n menjadi energi hidraulik spesifik E sesuai EN/IEC 60041.</p>
-  <h4>Poin bahasan</h4><p>Definisi E = gH_n + (v₁² − v₂²)/2 + (p₁ − p₂)/ρ; alasan standar internasional memakai E (J/kg) ketimbang head (m).</p>
+  <h4>Poin bahasan</h4><p>Definisi E = g(z₁ − z₂) + (v₁² − v₂²)/2 + (p₁ − p₂)/ρ = gH_n; alasan standar internasional memakai E (J/kg) ketimbang head (m).</p>
   <h4>Definisi &amp; notasi</h4><p>E = energi hidraulik spesifik (J/kg); z = elevasi (m); v = kecepatan aliran (m/s); p = tekanan statis (Pa).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan penampang acuan masuk (1) dan keluar (2). 2. Jumlahkan suku tekanan, kecepatan, dan elevasi. 3. Nilai H_n = E / g.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi jatuh neto H_n = 110 m setara dengan energi hidraulik spesifik E = 1.079,1 J/kg. Latihan: Jika E terukur 833,85 J/kg, hitung tinggi jatuh neto H_n (Jawaban: 85,0 m).</p>
