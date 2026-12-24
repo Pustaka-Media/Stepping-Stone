@@ -1578,7 +1578,7 @@
 <li>Bandingkan Δv_p terhadap lebar satu piksel resolusi spektrograf Δv_res = c / R; syarat sukses adalah Δv_p ≫ Δv_res.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jupiter panas dengan periode P = 3,5 hari dan K_p = 140 km s^-1 berubah kecepatan sekitar 44 km s^-1 selama transit ±0,05 fase. Pada spektrograf R = 100.000 (Δv_res = 3 km s^-1), garis planet melintasi ~15 elemen resolusi sementara garis telurik tetap diam. Latihan: Mengapa teknik ini sangat sulit diterapkan pada planet berperiode panjang (P = 365 hari, K_p ≈ 30 km s^-1)?</p>
+<p>Contoh: Jupiter panas dengan periode P = 3,5 hari dan K_p = 140 km s^-1 berubah kecepatan sekitar 44 km s^-1 selama transit berdurasi total 0,05 fase (±0,025 fase). Pada spektrograf R = 100.000 (Δv_res = 3 km s^-1), garis planet melintasi ~15 elemen resolusi sementara garis telurik tetap diam. Latihan: Mengapa teknik ini sangat sulit diterapkan pada planet berperiode panjang (P = 365 hari, K_p ≈ 30 km s^-1)?</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulas konstruksi optik spektrograf echelle darat (ranah Buku 13).</p>
 <h4>Keterkaitan</h4>
@@ -1609,7 +1609,7 @@
 <p>Fokus pada prinsip pengolahan data deret waktu; detail bahasa pemrograman skrip reduksi tidak diuraikan.</p>
 <h4>Keterkaitan</h4>
 <p>Menghasilkan matriks residu bersih yang siap masuk ke algoritma korelasi silang di subbab C.</p>
-<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; Brogi/MNRAS 522, 2145 (2023) terkait pemrosesan alignment sub-piksel.</p>
+<p><strong>Sumber:</strong> Birkby, J. L. (2018), Handbook of Exoplanets, 1485-1508; van Sluijs, L. et al. (2023), MNRAS, 522, 2145-2170 (doi:10.1093/mnras/stad1103).</p>
 </details>
 <details>
 <summary><h3>C. Fungsi Korelasi Silang (CCF) dan Peta Kecepatan Kp–vsys</h3></summary>
@@ -2038,7 +2038,7 @@
 <li>Hitung propagasi galat massa: (σ_M/M)^2 ≈ (σ_T/T)^2 + (σ_μ/μ)^2 + (σ_H/H)^2 + 4 (σ_R/R)^2.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika spektroskopi transmisi mengunci H = 450 ± 45 km (10%), T = 1.200 ± 120 K (10%), dan μ = 2,3 ± 0,1 (4,3%) pada planet R_p = 7,15 × 10^7 m, maka M_p ≈ 1,86 × 10^27 kg (≈0,98 M_J) dengan ketidakpastian sekitar 15% (sebelum galat awan). Latihan: Mengapa keberadaan awan yang meredam H membuat metode MassSpec menghasilkan batas bawah massa yang keliru (terlalu besar)?</p>
+<p>Contoh: Jika spektroskopi transmisi mengunci H = 450 ± 45 km (10%), T = 1.200 ± 120 K (10%), dan μ = 2,3 ± 0,1 (4,3%) pada planet R_p = 7,15 × 10^7 m, maka M_p ≈ 7,38 × 10^26 kg (≈0,39 M_J) dengan ketidakpastian sekitar 15% (sebelum galat awan). Latihan: Mengapa keberadaan awan yang meredam H membuat metode MassSpec menghasilkan batas bawah massa yang keliru (terlalu besar)?</p>
 <h4>Batas Cakupan</h4>
 <p>Bukan pengganti metode RV presisi tinggi (Buku 19), melainkan pelengkap ketika bintang terlalu redup/aktif untuk RV.</p>
 <h4>Keterkaitan</h4>
@@ -2204,7 +2204,7 @@
 <p>Tetap netral secara ilmiah berdasarkan bukti spektroskopi terverifikasi tanpa membuat klaim definitif biologis.</p>
 <h4>Keterkaitan</h4>
 <p>Menghubungkan studi kasus Bab 9D dengan protokol standar klaim pada subbab E.</p>
-<p><strong>Sumber:</strong> Madhusudhan, N. et al. (2023) sebagaimana dirujuk dalam studi pencarian molekul jejak K2-18 b (2025).</p>
+<p><strong>Sumber:</strong> Madhusudhan, N. et al. (2023), ApJL, 956, L13; Pica-Ciamarra, L. et al. (2025), arXiv:2505.10539.</p>
 </details>
 <details>
 <summary><h3>E. Protokol Konfirmasi Lintas Instrumen untuk Klaim Deteksi Spektral</h3></summary>
