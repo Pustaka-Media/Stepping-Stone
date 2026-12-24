@@ -767,7 +767,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan pendekatan energi rendah: σ<sub>CC</sub> ≈ 9,2 × 10<sup>−44</sup> (E<sub>ν</sub> / MeV)<sup>2</sup> cm<sup>2</sup> (setelah memperhitungkan faktor koreksi f<sub>CC</sub> dan ambang Q = 1,293 MeV). Evaluasi perbandingan jalan bebas rata-rata λ = (n<sub>N</sub> σ)<sup>−1</sup> untuk ν<sub>e</sub> terhadap ν<sub>x</sub> pada kondisi materi yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk energi neutrino E<sub>ν</sub> = 15 MeV di materi kaya neutron (n<sub>n</sub> = 10<sup>35</sup> cm<sup>−3</sup>, Y<sub>p</sub> = 0,15), penampang penyerapan ν<sub>e</sub> pada neutron adalah σ ≈ 2,1 × 10<sup>−41</sup> cm<sup>2</sup> sehingga λ<sub>νe</sub> ≈ 0,48 m. Sementara ν̄<sub>e</sub> hanya menemukan proton yang lebih sedikit sehingga λ<sub>ν̄e</sub> beberapa kali lebih panjang. Latihan: Mengapa neutrino muon dan tau tidak dapat melakukan reaksi arus bermuatan pada suhu interior PNS T ≈ 10–30 MeV?</p>
+  <p>Contoh: Untuk energi neutrino E<sub>ν</sub> = 15 MeV di materi kaya neutron (n<sub>n</sub> = 10<sup>35</sup> cm<sup>−3</sup>, Y<sub>p</sub> = 0,15), penampang penyerapan ν<sub>e</sub> pada neutron adalah σ ≈ 2,1 × 10<sup>−41</sup> cm<sup>2</sup> sehingga λ<sub>νe</sub> = (n<sub>n</sub> σ)<sup>−1</sup> ≈ 4,76 × 10<sup>5</sup> cm ≈ 4,8 km (di zona dekat neutrinosfera; pada interior padat proto-bintang neutron n<sub>n</sub> ≈ 10<sup>39</sup> cm<sup>−3</sup> barulah λ<sub>νe</sub> menyusut menjadi ≈ 0,48 m). Sementara ν̄<sub>e</sub> hanya menemukan proton yang lebih sedikit sehingga λ<sub>ν̄e</sub> beberapa kali lebih panjang. Latihan: Mengapa neutrino muon dan tau tidak dapat melakukan reaksi arus bermuatan pada suhu interior PNS T ≈ 10–30 MeV?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interaksi orde pertama dengan nukleon bebas; efek korelasi nukleon dan reaksi pasangan bremsstrahlung NN → NNνν̄ diringkas pada Bab 7.C.</p>
   <h4>Keterkaitan</h4>
@@ -1219,7 +1219,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rangkai diagram keputusan klasifikasi berbasis tiga sumbu utama progenitor: massa awal M<sub>ZAMS</sub>, metalisitas Z, dan kecepatan rotasi inti awal Ω<sub>0</sub>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suatu supernova di galaksi kerdil bermetalisitas rendah yang memancarkan energi kinetik E<sub>exp</sub> ≈ 15 foe, spektrum Tipe Ic-BL, dan diiringi GRB panjang segera ditempatkan pada jalur magnetorotasional/hipernova alih-alih CCSN neutrino standar. Latihan: Tempatkan SN 1987A (E<sub>exp</sub> ≈ 1,1 foe, M<sub>Ni</sub> ≈ 0,07 M<sub>☉</sub>) ke dalam matriks keempat jalur tersebut.</p>
+  <p>Contoh: Suatu supernova di galaksi kerdil bermetalisitas rendah yang memancarkan energi kinetik E<sub>exp</sub> ≈ 15 foe, spektrum Tipe Ic-BL, dan diiringi GRB panjang segera ditempatkan pada jalur magnetorotasional/hipernova alih-alih CCSN neutrino standar; rasio energi kinetiknya terhadap ECSN (E<sub>exp</sub> ≈ 0,1 foe) mencapai 15 / 0,1 = 150 kali, sedangkan produksi <sup>56</sup>Ni (0,4 M<sub>☉</sub> vs. 0,003 M<sub>☉</sub>) sekitar 133 kali lebih besar. Latihan: Tempatkan SN 1987A (E<sub>exp</sub> ≈ 1,1 foe, M<sub>Ni</sub> ≈ 0,07 M<sub>☉</sub>) ke dalam matriks keempat jalur tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan supernova termonuklir katai putih (Tipe Ia) sebagai jalur kematian bintang masif.</p>
   <h4>Keterkaitan</h4>
@@ -1556,7 +1556,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perkirakan luminositas interaksi dari persamaan L<sub>int</sub> ≈ ½ ε<sub>conv</sub> (Ṁ<sub>CSM</sub> / v<sub>CSM</sub>) v<sub>sh</sub><sup>3</sup>. Evaluasi mengapa laju kehilangan massa tinggi pra-ledakan (Ṁ ~ 10<sup>−3</sup>–10<sup>−1</sup> M<sub>☉</sub> tahun<sup>−1</sup>) sanggup menyinari supernova berkali-kali lebih terang daripada peluruhan <sup>56</sup>Ni.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan kecepatan ejekta v<sub>sh</sub> = 4.000 km s<sup>−1</sup> menumbuk CSM dengan v<sub>CSM</sub> = 100 km s<sup>−1</sup> dan Ṁ<sub>CSM</sub> = 10<sup>−2</sup> M<sub>☉</sub> tahun<sup>−1</sup> (6,3 × 10<sup>20</sup> kg s<sup>−1</sup>) serta efisiensi ε<sub>conv</sub> = 0,2, luminositas interaksi mencapai L<sub>int</sub> ≈ 0,5 × 0,2 × (6,3 × 10<sup>20</sup> / 10<sup>5</sup>) × (4 × 10<sup>6</sup>)<sup>3</sup> ≈ 4 × 10<sup>36</sup> W (4 × 10<sup>43</sup> erg s<sup>−1</sup>) — ~10 kali lebih terang dari Tipe II-P normal! Latihan: Apa perbedaan antara sumber energi utama Tipe IIn dengan Tipe II-P?</p>
+  <p>Contoh: Dengan kecepatan ejekta v<sub>sh</sub> = 8.600 km s<sup>−1</sup> menumbuk CSM dengan v<sub>CSM</sub> = 100 km s<sup>−1</sup> dan Ṁ<sub>CSM</sub> = 10<sup>−1</sup> M<sub>☉</sub> tahun<sup>−1</sup> (6,3 × 10<sup>21</sup> kg s<sup>−1</sup>) serta efisiensi ε<sub>conv</sub> = 0,2, luminositas interaksi mencapai L<sub>int</sub> ≈ 0,5 × 0,2 × (6,3 × 10<sup>21</sup> / 10<sup>5</sup>) × (8,6 × 10<sup>6</sup>)<sup>3</sup> ≈ 4,0 × 10<sup>36</sup> W (4,0 × 10<sup>43</sup> erg s<sup>−1</sup>), sekitar 10 kali lebih terang daripada Tipe II-P normal. Latihan: Apa perbedaan antara sumber energi utama Tipe IIn dengan Tipe II-P?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada fisika interaksi CSM; asal-usul letusan pra-supernova LBV sendiri masih menjadi topik riset terbuka.</p>
   <h4>Keterkaitan</h4>
@@ -1773,7 +1773,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi nilai kritis Γ<sub>C</sub> ≈ 175 untuk memperoleh suhu kristalisasi kerak T<sub>melt</sub> pada kerapatan ρ tertentu di kerak luar bintang neutron.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kerapatan kerak luar ρ = 10<sup>9</sup> g cm<sup>−3</sup> dengan inti besi dominan (Z = 26, A = 56, n<sub>i</sub> ≈ 1,07 × 10<sup>37</sup> m<sup>−3</sup>), diperoleh a<sub>i</sub> ≈ 2,8 × 10<sup>−13</sup> m. Kristalisasi mulai berlangsung di bawah suhu T<sub>melt</sub> ≈ 2,8 × 10<sup>8</sup> K (~0,024 MeV). Latihan: Mengapa kerak padat bintang neutron baru mulai membeku dari lapisan dalam menuju luar dalam beberapa detik hingga menit?</p>
+  <p>Contoh: Pada kerapatan kerak luar ρ = 10<sup>9</sup> g cm<sup>−3</sup> dengan inti besi dominan (Z = 26, A = 56, n<sub>i</sub> ≈ 1,07 × 10<sup>37</sup> m<sup>−3</sup>), diperoleh a<sub>i</sub> ≈ 2,8 × 10<sup>−13</sup> m. Dengan ambang kopling Coulomb Γ<sub>C</sub> ≈ 175, kristalisasi mulai berlangsung di bawah suhu T<sub>melt</sub> = Z<sup>2</sup>e<sup>2</sup> / (4πε<sub>0</sub> a<sub>i</sub> k<sub>B</sub> Γ<sub>C</sub>) ≈ 2,3 × 10<sup>8</sup> K (~0,020 MeV). Latihan: Mengapa kerak padat bintang neutron baru mulai membeku dari lapisan dalam menuju luar dalam beberapa detik hingga menit?</p>
   <h4>Batas Cakupan</h4>
   <p>Rincian transportasi termal konduksi elektron pada kisi kristal kerak tidak diturunkan; fokus pada batas transisi fase.</p>
   <h4>Keterkaitan</h4>
