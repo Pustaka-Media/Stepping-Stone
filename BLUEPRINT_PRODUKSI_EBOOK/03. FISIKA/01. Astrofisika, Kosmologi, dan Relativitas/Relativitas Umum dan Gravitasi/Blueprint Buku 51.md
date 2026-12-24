@@ -23,7 +23,7 @@
   <ul>
     <li>Perbandingan lintasan foton di ruang Euclidean versus ruang-waktu melengkung sekitar massa $M$</li>
     <li>Perbedaan fisik antara pembiasan medium optik dan pembelokan gravitasi yang akromatik</li>
-    <li>Pengenalan besaran parameter impak $\xi$ (atau $b$) dan sudut defleksi terreduksi $\hat{\alpha}$</li>
+    <li>Pengenalan besaran parameter impak $\xi$ (atau $b$) dan sudut defleksi total $\hat{\alpha}$</li>
     <li>Kedudukan historis tulisan Soldner (1801) dan Einstein (1915, 1936)</li>
   </ul>
 
@@ -369,7 +369,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Distinguishing error acak (grain fotografi, seeing) versus error sistematis (skala pelat, astigmatisme termal)</li>
+    <li>Membedakan galat acak (butir fotografi, seeing) versus galat sistematis (skala pelat, astigmatisme termal)</li>
     <li>Uji konsistensi internal antar-bintang dalam satu pelat (plot $\Delta r$ terhadap $1/r$)</li>
     <li>Peran verifikasi independen lintas tim dan lintas panjang gelombang dalam fisika eksperimental</li>
   </ul>
@@ -2693,7 +2693,7 @@
   <p>Langkah estimasi skala: (1) hitung $\theta_E$ untuk $M = 0{,}3\,M_\odot$ pada $D_d = 1\,\text{Gpc}, D_s = 2\,\text{Gpc}, D_{ds} = 1{,}2\,\text{Gpc}$; (2) proyeksi fisik di bidang sumber $\eta_E = D_s \theta_E$; (3) bagi dengan kecepatan transversal efektif $v_\perp \sim 600\,\text{km/s}$ untuk memperoleh $t_E$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Untuk $M = 0{,}3\,M_\odot$ pada jarak tersebut, $\theta_E \approx 0{,}902\,\text{mas} \times \sqrt{0{,}3\times 10^{-11}} \times \sqrt{0{,}6} \approx 1{,}21\,\mu\text{as}$. Di bidang sumber ($D_s = 2\,\text{Gpc}$), ukuran proyeksinya adalah $\eta_E = D_s \theta_E \approx 0{,}0117\,\text{pc} \approx 3{,}6\times 10^{14}\,\text{m}$. Dengan $v_\perp = 600\,\text{km/s}$, waktu lintasnya adalah $t_E \approx 6\times 10^8\,\text{s} \approx 19$ tahun! Latihan: Taksir $\eta_E$ dalam satuan AU jika $M = 1{,}0\,M_\odot$ pada jarak yang sama.</p>
+  <p>Contoh terhitung: Untuk $M = 0{,}3\,M_\odot$ pada jarak tersebut, $\theta_E \approx 0{,}902'' \times \sqrt{0{,}3\times 10^{-11}} \times \sqrt{0{,}6} \approx 1{,}21\times 10^{-6}\,\text{arcsec} = 1{,}21\,\mu\text{as}$. Di bidang sumber ($D_s = 2\,\text{Gpc}$), ukuran proyeksinya adalah $\eta_E = D_s \theta_E \approx 0{,}0117\,\text{pc} \approx 3{,}6\times 10^{14}\,\text{m}$. Dengan $v_\perp = 600\,\text{km/s}$, waktu lintasnya adalah $t_E \approx 6\times 10^8\,\text{s} \approx 19$ tahun! Latihan: Taksir $\eta_E$ dalam satuan AU jika $M = 1{,}0\,M_\odot$ pada jarak yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Simulasi peta magnifikasi <em>inverse ray-shooting</em> kompleks tidak dijabarkan rinci.</p>
@@ -3508,10 +3508,10 @@
   <p>Reproduksibilitas terbuka (<em>open data</em>): kemampuan pihak independen memverifikasi posisi busur, kurva cahaya, dan peta massa dari data mentah/tereduksi yang dipublikasikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pencarian data: (1) gunakan pengidentifikasi katalog resmi (mis. `1E 0657-56`, `Abell 2218`, `SMACS J0723.3-7327`); (2) cocokkan koordinat J2000 dan <em>redshift</em> dari NED sebelum mengunduh citra; (3) catat versi reduksi data, nama instrumen, dan DOI makalah rujukan.</p>
+  <p>Prosedur pencarian data: (1) gunakan pengidentifikasi katalog resmi (mis. <code>1E 0657-56</code>, <code>Abell 2218</code>, <code>SMACS J0723.3-7327</code>); (2) cocokkan koordinat J2000 dan <em>redshift</em> dari NED sebelum mengunduh citra; (3) catat versi reduksi data, nama instrumen, dan DOI makalah rujukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Untuk memverifikasi ulang skala sudut Abell 2218 pada citra arsip, pengguna cukup mengunduh file FITS filter F775W/F625W/F475W dari arsip HST/ACS, membaca kata kunci `CDELT1`/`CDELT2` (umumnya $0{,}05''/\text{piksel}$), sehingga busur sepanjang 124 piksel tepat memiliki panjang angular $124 \times 0{,}05'' = 6{,}20''$. Latihan: Hitung panjang angular sebuah busur yang mencakup 85 piksel pada citra dengan skala $0{,}031''/\text{piksel}$ (khas NIRCam saluran pendek).</p>
+  <p>Contoh terhitung: Untuk memverifikasi ulang skala sudut Abell 2218 pada citra arsip, pengguna cukup mengunduh file FITS filter F775W/F625W/F475W dari arsip HST/ACS, membaca kata kunci <code>CDELT1</code>/<code>CDELT2</code> (umumnya $0{,}05''/\text{piksel}$), sehingga busur sepanjang 124 piksel tepat memiliki panjang angular $124 \times 0{,}05'' = 6{,}20''$. Latihan: Hitung panjang angular sebuah busur yang mencakup 85 piksel pada citra dengan skala $0{,}031''/\text{piksel}$ (khas NIRCam saluran pendek).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skrip pengunduhan API atau tutorial perangkat lunak pemrosesan FITS secara teknis.</p>
@@ -3571,7 +3571,7 @@
   <li><strong>[Abbott2023]</strong> Dark Energy Survey and Kilo-Degree Survey Collaboration (Abbott, T. M. C., et al.). (2023). DES Y3 + KiDS-1000: Consistent cosmology combining cosmic shear surveys. The Open Journal of Astrophysics, 6, 36. https://doi.org/10.21105/astro.2305.17173</li>
   <li><strong>[Abdelsalam1998]</strong> Abdelsalam, H. M., Saha, P., &amp; Williams, L. L. R. (1998). Non-parametric reconstruction of Abell 2218 from strong gravitational lensing. Monthly Notices of the Royal Astronomical Society, 294(4), 734–746.</li>
   <li><strong>[Bartelmann2001]</strong> Bartelmann, M., &amp; Schneider, P. (2001). Weak gravitational lensing. Physics Reports, 340(4–5), 291–472.</li>
-  <li><strong>[Birrer2020]</strong> Birrer, S., Shajib, A. J., Galan, A., Millon, M., Treu, T., Agnello, A., et al. (2020). TDCOSMO IV: Hierarchical time-delay cosmography — joint inference of the Hubble constant and galaxy density profiles. Astronomy &amp; Astrophysics, 643, A165. https://www.cosmologyfromhome.com/wp-content/uploads/2020/08/PAT_Slides_CfH2020_Simon_Birrer.pdf</li>
+  <li><strong>[Birrer2020]</strong> Birrer, S., Shajib, A. J., Galan, A., Millon, M., Treu, T., Agnello, A., et al. (2020). TDCOSMO IV: Hierarchical time-delay cosmography — joint inference of the Hubble constant and galaxy density profiles. Astronomy &amp; Astrophysics, 643, A165. https://doi.org/10.1051/0004-6361/202038861 (arXiv:2007.02941).</li>
   <li><strong>[Blandford1986]</strong> Blandford, R., &amp; Narayan, R. (1986). Fermat's principle, caustics, and the classification of gravitational lens images. The Astrophysical Journal, 310, 568–582.</li>
   <li><strong>[Bolton2008]</strong> Bolton, A. S., Burles, S., Koopmans, L. V. E., Treu, T., Gavazzi, R., Moustakas, L. A., Wayth, R., &amp; Schlegel, D. J. (2008). The Sloan Lens ACS Survey. V. The full ACS strong-lens sample. The Astrophysical Journal, 682(2), 964–984.</li>
   <li><strong>[Bradac2006]</strong> Bradač, M., Clowe, D., Gonzalez, A. H., Marshall, P., Forman, W., Jones, C., et al. (2006). Strong and weak lensing united. III. Measuring the mass distribution of the merging galaxy cluster 1ES 0657-558. The Astrophysical Journal, 652(2), 937–947.</li>
@@ -3587,7 +3587,7 @@
   <li><strong>[Kneib1996]</strong> Kneib, J.-P., Ellis, R. S., Smail, I., Couch, W. J., &amp; Sharples, R. M. (1996). Hubble Space Telescope observations of the lensing cluster Abell 2218. The Astrophysical Journal, 471(2), 643–656.</li>
   <li><strong>[Kneib2004]</strong> Kneib, J.-P., Ellis, R. S., Santos, M. R., &amp; Richard, J. (2004). A probable z ~ 7 galaxy strongly lensed by the rich cluster A2218: Exploring the Dark Ages. The Astrophysical Journal, 607(2), 697–703.</li>
   <li><strong>[Kormann1994]</strong> Kormann, R., Schneider, P., &amp; Bartelmann, M. (1994). Isothermal elliptical gravitational lens models. Astronomy &amp; Astrophysics, 284, 285–299.</li>
-  <li><strong>[Li2026]</strong> Li, X., et al. (2026). Testing gravitational light deflection with SKA-VLBI. arXiv:2606.25549. https://arxiv.org/pdf/2606.25549</li>
+  <li><strong>[Li2026]</strong> Li, Y. J., Li, J. J., Lin, Z. H., Liu, D. J., Dong, Y. W., Hao, C. J., &amp; Xu, Y. (2026). Gravitational Light Deflection with SKA-VLBI and Its Application to Precision Tests of General Relativity. Advancing Astrophysics with the SKA II (AASKAII/Li01). https://doi.org/10.48550/arXiv.2606.25549</li>
   <li><strong>[Longair2015]</strong> Longair, M. (2015). Bending space-time: A commentary on Dyson, Eddington and Davidson (1920) 'A determination of the deflection of light by the Sun's gravitational field'. Philosophical Transactions of the Royal Society A, 373(2039), 20140287. https://royalsocietypublishing.org/rsta/article/373/2039/20140287/114810/Bending-space-time-a-commentary-on-Dyson-Eddington</li>
   <li><strong>[NASA_SMACS0723]</strong> NASA Science (STScI). (2022). Webb's First Deep Field (NIRCam Image, SMACS 0723-73). https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/</li>
   <li><strong>[Narayan1996]</strong> Narayan, R., &amp; Bartelmann, M. (1996). Lectures on gravitational lensing. arXiv:astro-ph/9606001.</li>
