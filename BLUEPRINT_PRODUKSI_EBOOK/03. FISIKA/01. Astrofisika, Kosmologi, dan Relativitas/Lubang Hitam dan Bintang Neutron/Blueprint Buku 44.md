@@ -3,7 +3,7 @@
 <p><strong>Bidang:</strong> 03. FISIKA &nbsp;|&nbsp; <strong>Cabang:</strong> Astrofisika, Kosmologi, dan Relativitas &nbsp;|&nbsp; <strong>Rumpun:</strong> Lubang Hitam dan Bintang Neutron &nbsp;|&nbsp; <strong>Nomor Buku:</strong> 44 &nbsp;|&nbsp; <strong>Bahasa:</strong> Indonesia Baku</p>
 <p><strong>Sasaran Pembaca &amp; Level:</strong> Mahasiswa sarjana (S1) fisika/astronomi dan pembaca sains kuantitatif tingkat menengah-lanjut yang telah menguasai mekanika klasik, termodinamika dasar, relativitas khusus, serta kalkulus diferensial-integral.</p>
 <p><strong>Batas Cakupan:</strong> Blueprint ini membahas geometri lubang hitam Schwarzschild vs pengantar Kerr (rotasi), horizon peristiwa, singularitas dan teorema Penrose, dilatasi waktu serta pergeseran merah gravitasi ekstrem, gaya pasang surut, empat hukum mekanika lubang hitam, entropi Bekenstein–Hawking dan batas informasi, pengantar efek/radiasi Hawking serta paradoks informasi (kurva Page), perbedaan fisik bintang neutron dan lubang hitam, serta bukti keberadaan multi-kanal (biner sinar-X Cygnus X-1, orbit bintang S2/GRAVITY, pengantar bayangan EHT, dan pengantar gelombang gravitasi GW150914). <strong>TIDAK</strong> membahas formalisme relativitas umum penuh dan kalkulus tensor (domain Buku 48–55), fisika ledakan supernova runtuhan inti (Buku 41), persamaan keadaan internal bintang neutron (Buku 42), pulsar dan <em>pulsar timing array</em> (Buku 43), detail interferometri VLBI dan rekonstruksi citra EHT (Buku 45 dan 47), analisis bentuk gelombang merger dan kilonova (Buku 46), maupun umpan balik AGN skala galaksi (Buku 31).</p>
-<p><strong>Struktur:</strong> 18 Bab, 91 Subbab (17 bab × 5 subbab dan Bab 11 × 6 subbab), dilengkapi <em>Brief</em> tujuh label wajib dan satu label opsional (<em>Kesalahan umum</em>) pada setiap subbab, rujukan sumber primer per subbab, serta Daftar Pustaka Utama terpadu (18 sumber primer terverifikasi).</p>
+<p><strong>Struktur:</strong> 18 Bab, 91 Subbab (17 bab × 5 subbab dan Bab 11 × 6 subbab), dilengkapi <em>Brief</em> tujuh label wajib dan satu label opsional (<em>Kesalahan umum</em>) pada setiap subbab, rujukan sumber primer per subbab, serta Daftar Pustaka Utama terpadu (21 sumber primer terverifikasi).</p>
 
 <h2>Daftar Bab Buku 44</h2>
 <ol>
@@ -39,23 +39,23 @@
   <p>Membandingkan prediksi bintang gelap Newtonian (Michell 1783; Laplace 1796) dengan konsekuensi fisis solusi vakum Einstein (Schwarzschild 1916) serta menjelaskan mengapa persamaan Newton secara kebetulan menghasilkan rumus jari-jari yang sama tetapi makna fisis yang berbeda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kriteria kecepatan lepas Newtonian v_esc = √(2GM/R) = c sebagai titik awal historis.</li>
+    <li>Kriteria kecepatan lepas Newtonian $v_{\mathrm{esc}} = \sqrt{2GM/R} = c$ sebagai titik awal historis.</li>
     <li>Kelemahan asumsi mekanika klasik: memperlakukan cahaya sebagai korpuskula bermassa yang melambat saat naik.</li>
     <li>Transisi konseptual menuju kelengkungan ruang-waktu dalam relativitas umum tahun 1915.</li>
     <li>Penemuan solusi vakum simetris bola oleh Karl Schwarzschild (1916) dan pembedaan konsep awal dengan istilah lubang hitam modern.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan lepas v_esc (m/s) adalah kelajuan minimum suatu partikel agar terlepas ke tak hingga tanpa dorongan lanjutan. Konstanta gravitasi G = 6,674 × 10⁻¹¹ m³ kg⁻¹ s⁻², massa benda M (kg), jari-jari R (m), dan kelajuan cahaya di vakum c = 2,998 × 10⁸ m/s.</p>
+  <p>Kecepatan lepas $v_{\mathrm{esc}}$ (m/s) adalah kelajuan minimum suatu partikel agar terlepas ke tak hingga tanpa dorongan lanjutan. Konstanta gravitasi $G = 6{,}674 \times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$, massa benda $M$ (kg), jari-jari $R$ (m), dan kelajuan cahaya di vakum $c = 2{,}998 \times 10^8\,\mathrm{m/s}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Menyamakan energi mekanik nol di tak hingga: (1/2)mv_esc² − GMm/R = 0 sehingga R_dark = 2GM/c². Dalam relativitas umum, nilai r_s = 2GM/c² muncul bukan dari perlambatan cahaya, melainkan dari perubahan struktur kerucut cahaya pada permukaan nol.</p>
+  <p>Menyamakan energi mekanik nol di tak hingga: $\frac{1}{2} m v_{\mathrm{esc}}^2 - \frac{GMm}{R} = 0$ sehingga $R_{\mathrm{dark}} = \frac{2GM}{c^2}$. Dalam relativitas umum, nilai $r_s = \frac{2GM}{c^2}$ muncul bukan dari perlambatan cahaya, melainkan dari perubahan struktur kerucut cahaya pada permukaan nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk massa Bumi M_⊕ = 5,972 × 10²⁴ kg, diperoleh R_dark = 2(6,674×10⁻¹¹)(5,972×10²⁴)/(2,998×10⁸)² ≈ 8,87 × 10⁻³ m (8,87 mm). Latihan: hitung R_dark bagi planet Jupiter (M_J = 1,898 × 10²⁷ kg) dan bandingkan dengan jari-jari fisisnya 7,15 × 10⁷ m.</p>
+  <p>Untuk massa Bumi $M_\oplus = 5{,}972 \times 10^{24}\,\mathrm{kg}$, diperoleh $R_{\mathrm{dark}} = \frac{2(6{,}674 \times 10^{-11})(5{,}972 \times 10^{24})}{(2{,}998 \times 10^8)^2} \approx 8{,}87 \times 10^{-3}\,\mathrm{m}$ ($8{,}87\,\mathrm{mm}$). Latihan: hitung $R_{\mathrm{dark}}$ bagi planet Jupiter ($M_J = 1{,}898 \times 10^{27}\,\mathrm{kg}$) dan bandingkan dengan jari-jari fisisnya $7{,}15 \times 10^7\,\mathrm{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan medan Einstein dari prinsip aksi Einstein–Hilbert; pembahasan formal relativitas umum penuh menjadi domain Buku 48–55.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi fondasi historis dan konseptual sebelum mendefinisikan radius Schwarzschild secara kuantitatif pada Subbab 1B dan metrik ruang-waktunya pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap cahaya berhenti bergerak secara lokal di radius Schwarzschild; pengamat lokal bebas jatuh selalu mengukur kelajuan cahaya tepat sebesar c.</p>
+  <p>Menganggap cahaya berhenti bergerak secara lokal di radius Schwarzschild; pengamat lokal bebas jatuh selalu mengukur kelajuan cahaya tepat sebesar $c$.</p>
   <p><strong>Sumber:</strong> Schwarzschild (1916); Oppenheimer & Snyder (1939), Phys. Rev. 56, 455–459, doi:10.1103/PhysRev.56.455.</p>
   </details>
 
@@ -64,26 +64,26 @@
   <p><strong>Catatan:</strong> Menetapkan parameter panjang gravitasi dasar dan penskalaan linear radius Schwarzschild terhadap massa dalam satuan SI dan satuan astronomi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung radius Schwarzschild r_s dan radius gravitasi r_g untuk objek berrentang massa bintang hingga galaksi serta menafsirkan parameter kekompakan tak berdimensi.</p>
+  <p>Menghitung radius Schwarzschild $r_s$ dan radius gravitasi $r_g$ untuk objek berrentang massa bintang hingga galaksi serta menafsirkan parameter kekompakan tak berdimensi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi radius Schwarzschild r_s = 2GM/c² dan radius gravitasi r_g = GM/c².</li>
-    <li>Faktor konversi praktis: r_s ≈ 2,953 km (M/M_⊙).</li>
-    <li>Parameter kekompakan C = GM/(Rc²) sebagai indikator kekuatan medan gravitasi.</li>
+    <li>Definisi radius Schwarzschild $r_s = 2GM/c^2$ dan radius gravitasi $r_g = GM/c^2$.</li>
+    <li>Faktor konversi praktis: $r_s \approx 2{,}953\,\mathrm{km}\,(M/M_\odot)$.</li>
+    <li>Parameter kekompakan $\mathcal{C} = GM/(Rc^2)$ sebagai indikator kekuatan medan gravitasi.</li>
     <li>Perbandingan kekompakan Matahari, katai putih, bintang neutron, dan lubang hitam.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Radius gravitasi r_g = GM/c² (m); radius Schwarzschild r_s = 2r_g (m); massa Matahari M_⊙ = 1,989 × 10³⁰ kg; kekompakan C = GM/(Rc²) (tak berdimensi, dengan C = 0,5 tepat di r = r_s).</p>
+  <p>Radius gravitasi $r_g = GM/c^2$ (m); radius Schwarzschild $r_s = 2r_g$ (m); massa Matahari $M_\odot = 1{,}989 \times 10^{30}\,\mathrm{kg}$; kekompakan $\mathcal{C} = GM/(Rc^2)$ (tak berdimensi, dengan $\mathcal{C} = 0{,}5$ tepat di $r = r_s$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>r_s = 2GM/c² ≈ 2,953 × 10³ m × (M/M_⊙). Untuk menilai apakah benda mendekati rezim gravitasi kuat, hitung C = r_g/R; benda Newton memiliki C ≪ 1, bintang neutron memiliki C ≈ 0,15–0,25, dan lubang hitam Schwarzschild memiliki C = 0,5 pada horizon.</p>
+  <p>$r_s = 2GM/c^2 \approx 2{,}953 \times 10^3\,\mathrm{m} \times (M/M_\odot)$. Untuk menilai apakah benda mendekati rezim gravitasi kuat, hitung $\mathcal{C} = r_g/R$; benda Newton memiliki $\mathcal{C} \ll 1$, bintang neutron memiliki $\mathcal{C} \approx 0{,}15$–$0{,}25$, dan lubang hitam Schwarzschild memiliki $\mathcal{C} = 0{,}5$ pada horizon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk lubang hitam bermassa M = 10 M_⊙, r_s = 2,953 × 10 = 29,53 km dan r_g = 14,77 km. Untuk M = 4,3 × 10⁶ M_⊙ (skala Sgr A*), r_s ≈ 1,27 × 10⁷ km ≈ 0,085 AU. Latihan: hitung nilai kekompakan C bagi bintang neutron bermassa 1,4 M_⊙ dengan radius 12 km.</p>
+  <p>Untuk lubang hitam bermassa $M = 10\,M_\odot$, $r_s = 2{,}953 \times 10 = 29{,}53\,\mathrm{km}$ dan $r_g = 14{,}77\,\mathrm{km}$. Untuk $M = 4{,}3 \times 10^6\,M_\odot$ (skala Sgr A*), $r_s \approx 1{,}27 \times 10^7\,\mathrm{km} \approx 0{,}085\,\mathrm{AU}$. Latihan: hitung nilai kekompakan $\mathcal{C}$ bagi bintang neutron bermassa $1{,}4\,M_\odot$ dengan radius $12\,\mathrm{km}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku hanya bagi benda simetris bola, tak berotasi, dan tak bermuatan dalam vakum; efek spin dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
   <p>Menyediakan skala panjang baku yang digunakan sepanjang Bab 2–5 serta menjadi tolok ukur perbedaan kekompakan dengan bintang neutron pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan r_g dengan r_s (kesalahan faktor 2) ketika membaca literatur astrofisika modern yang kerap menyatakan jarak piringan akresi dalam satuan r_g.</p>
+  <p>Menyamakan $r_g$ dengan $r_s$ (kesalahan faktor 2) ketika membaca literatur astrofisika modern yang kerap menyatakan jarak piringan akresi dalam satuan $r_g$.</p>
   <p><strong>Sumber:</strong> Schwarzschild (1916); Bardeen, Carter, & Hawking (1973), Comm. Math. Phys. 31, 161–170, doi:10.1007/BF01645742.</p>
   </details>
 
@@ -95,23 +95,23 @@
   <p>Menjelaskan tahap-tahap runtuhan gravitasi bebas tekanan bola debu homogen Oppenheimer–Snyder serta kontras antara waktu runtuh hingga bagi pengamat ikut bergerak dan waktu asimtotik bagi pengamat jauh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Asumsi bola debu homogen, isotropis, tanpa tekanan (p = 0), dan simetris bola.</li>
+    <li>Asumsi bola debu homogen, isotropis, tanpa tekanan ($p = 0$), dan simetris bola.</li>
     <li>Pencocokan solusi interior Friedmann yang menyusut dengan solusi eksterior Schwarzschild.</li>
-    <li>Perhitungan waktu jatuh bebas runtuhan τ_coll dalam waktu sejati materi.</li>
+    <li>Perhitungan waktu jatuh bebas runtuhan $\tau_{\mathrm{coll}}$ dalam waktu sejati materi.</li>
     <li>Keterbatasan idealisasi tanpa tekanan dan pengantar transisi ke runtuhan bintang nyata.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kerapatan awal bola debu ρ_0 (kg/m³), jari-jari awal R_0 (m), waktu runtuh sejati τ_coll (s), dan asumsi debu tak bertekanan (equation of state p = 0).</p>
+  <p>Kerapatan awal bola debu $\rho_0$ ($\mathrm{kg/m^3}$), jari-jari awal $R_0$ (m), waktu runtuh sejati $\tau_{\mathrm{coll}}$ (s), dan asumsi debu tak bertekanan (<em>equation of state</em> $p = 0$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu jatuh bebas dari diam menuju titik pusat: τ_coll = (π/2) √(R_0³/(2GM)) = √(3π/(32Gρ_0)). Nilai ini berbanding terbalik dengan akar kerapatan awal dan tidak bergantung pada massa total jika ρ_0 tetap.</p>
+  <p>Waktu jatuh bebas dari diam menuju titik pusat: $\tau_{\mathrm{coll}} = \frac{\pi}{2}\sqrt{\frac{R_0^3}{2GM}} = \sqrt{\frac{3\pi}{32G\rho_0}}$. Nilai ini berbanding terbalik dengan akar kerapatan awal dan tidak bergantung pada massa total jika $\rho_0$ tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah bola debu bermassa 10 M_⊙ dengan radius awal R_0 = 10⁶ km (10⁹ m) memiliki τ_coll = (π/2)√((10⁹)³ / (2×6,674×10⁻¹¹×1,989×10³¹)) ≈ 964 s (≈16,1 menit). Latihan: hitung τ_coll jika kerapatan awal setara air (ρ_0 = 1000 kg/m³).</p>
+  <p>Sebuah bola debu bermassa $10\,M_\odot$ dengan radius awal $R_0 = 10^6\,\mathrm{km}$ ($10^9\,\mathrm{m}$) memiliki $\tau_{\mathrm{coll}} = \frac{\pi}{2}\sqrt{\frac{(10^9)^3}{2(6{,}674 \times 10^{-11})(1{,}989 \times 10^{31})}} \approx 964\,\mathrm{s}$ ($\approx 16{,}1$ menit). Latihan: hitung $\tau_{\mathrm{coll}}$ jika kerapatan awal setara air ($\rho_0 = 1000\,\mathrm{kg/m^3}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup fisika inti, transfer neutrino, gelombang kejut supernova, maupun ketidakstabilan hidrodinamika 3D yang menjadi bahasan Buku 41.</p>
   <h4>Keterkaitan</h4>
   <p>Menjembatani kondisi statis Subbab 1B dengan dinamika pembentukan horizon pada Bab 2 dan pergeseran merah pengamat jauh pada Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa bintang nyata yang runtuh berhenti sebelum mencapai horizon bagi seluruh pengamat; pengamat yang ikut bergerak melintasi r_s dalam waktu sejati hingga.</p>
+  <p>Menyimpulkan bahwa bintang nyata yang runtuh berhenti sebelum mencapai horizon bagi seluruh pengamat; pengamat yang ikut bergerak melintasi $r_s$ dalam waktu sejati hingga.</p>
   <p><strong>Sumber:</strong> Oppenheimer & Snyder (1939), Phys. Rev. 56, 455–459, doi:10.1103/PhysRev.56.455.</p>
   </details>
 
@@ -123,23 +123,23 @@
   <p>Mengelompokkan lubang hitam berdasarkan rentang massa, radius Schwarzschild karakteristik, dan mekanisme pembentukan astrofisik maupun kosmologisnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lubang hitam primordial (PBH): hipotesis fluktuasi kerapatan alam semesta awal (< 1 M_⊙ hingga ~10² M_⊙).</li>
-    <li>Lubang hitam bermassa bintang (3–100 M_⊙) hasil runtuhan inti bintang masif.</li>
-    <li>Lubang hitam bermassa menengah/IMBH (10²–10⁵ M_⊙) dan tantangan observasinya.</li>
-    <li>Lubang hitam supermasif/SMBH (10⁶–10¹⁰ M_⊙) di pusat galaksi.</li>
+    <li>Lubang hitam primordial (PBH): hipotesis fluktuasi kerapatan alam semesta awal ($< 1\,M_\odot$ hingga $\sim 10^2\,M_\odot$).</li>
+    <li>Lubang hitam bermassa bintang ($3$–$100\,M_\odot$) hasil runtuhan inti bintang masif.</li>
+    <li>Lubang hitam bermassa menengah/IMBH ($10^2$–$10^5\,M_\odot$) dan tantangan observasinya.</li>
+    <li>Lubang hitam supermasif/SMBH ($10^6$–$10^{10}\,M_\odot$) di pusat galaksi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>M_PBH (massa primordial), M_SBH (bermassa bintang, tipikal 5–50 M_⊙), M_IMBH (menengah), M_SMBH (supermasif). Kerapatan rata-rata dalam volume bola radius r_s didefinisikan sebagai ρ_avg = M / ((4/3)π r_s³).</p>
+  <p>$M_{\mathrm{PBH}}$ (massa primordial), $M_{\mathrm{SBH}}$ (bermassa bintang, tipikal $5$–$50\,M_\odot$), $M_{\mathrm{IMBH}}$ (menengah), $M_{\mathrm{SMBH}}$ (supermasif). Kerapatan rata-rata dalam volume bola radius $r_s$ didefinisikan sebagai $\rho_{\mathrm{avg}} = \frac{M}{\frac{4}{3}\pi r_s^3}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>ρ_avg = 3c⁶ / (32π G³ M²). Hubungan kuadrat terbalik menunjukkan bahwa semakin masif sebuah lubang hitam, semakin rendah kerapatan efektif di dalam radius Schwarzschild-nya.</p>
+  <p>$\rho_{\mathrm{avg}} = \frac{3c^6}{32\pi G^3 M^2}$. Hubungan kuadrat terbalik menunjukkan bahwa semakin masif sebuah lubang hitam, semakin rendah kerapatan efektif di dalam radius Schwarzschild-nya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk M = 10 M_⊙ (r_s = 29,53 km), ρ_avg ≈ 1,84 × 10¹⁷ kg/m³ (melampaui orde kerapatan materi nuklir). Untuk M = 10⁹ M_⊙ (r_s ≈ 2,95 × 10¹² m), ρ_avg ≈ 18,4 kg/m³ (lebih rendah daripada kerapatan air). Latihan: tentukan massa lubang hitam yang memiliki ρ_avg tepat sama dengan kerapatan air 1000 kg/m³.</p>
+  <p>Untuk $M = 10\,M_\odot$ ($r_s = 29{,}53\,\mathrm{km}$), $\rho_{\mathrm{avg}} \approx 1{,}84 \times 10^{17}\,\mathrm{kg/m^3}$ (melampaui orde kerapatan materi nuklir). Untuk $M = 10^9\,M_\odot$ ($r_s \approx 2{,}95 \times 10^{12}\,\mathrm{m}$), $\rho_{\mathrm{avg}} \approx 18{,}4\,\mathrm{kg/m^3}$ (lebih rendah daripada kerapatan air). Latihan: tentukan massa lubang hitam yang memiliki $\rho_{\mathrm{avg}}$ tepat sama dengan kerapatan air $1000\,\mathrm{kg/m^3}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Mekanisme pertumbuhan kuasar awal dan ko-evolusi galaksi hanya diperkenalkan ringkas pada Bab 16; rincian umpan balik AGN dirujuk ke Buku 31.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi acuan skala massa untuk membandingkan efek pasang surut (Bab 5), suhu Hawking (Bab 10), dan bukti observasi multi-skala (Bab 13–15).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh lubang hitam memiliki kerapatan luar biasa tinggi di dalam horizonnya; lubang hitam supermasif justru memiliki ρ_avg lebih kecil daripada udara atau air.</p>
+  <p>Menganggap seluruh lubang hitam memiliki kerapatan luar biasa tinggi di dalam horizonnya; lubang hitam supermasif justru memiliki $\rho_{\mathrm{avg}}$ lebih kecil daripada udara atau air.</p>
   <p><strong>Sumber:</strong> Event Horizon Telescope Collaboration (2019), ApJL 875, L1, doi:10.3847/2041-8213/ab0ec7; Miller-Jones et al. (2021), Science 371, 1046–1049, doi:10.1126/science.abb3363.</p>
   </details>
 
@@ -157,18 +157,18 @@
     <li>Topik teori lanjutan: formulasi penuh tensor kelengkungan relativitas umum (Buku 48–55).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prasyarat minimum pembaca: kalkulus diferensial-integral, mekanika klasik energi-momentum, relativitas khusus dasar (faktor Lorentz γ), dan termodinamika radiasi benda hitam.</p>
+  <p>Prasyarat minimum pembaca: kalkulus diferensial-integral, mekanika klasik energi-momentum, relativitas khusus dasar (faktor Lorentz $\gamma$), dan termodinamika radiasi benda hitam.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tidak menggunakan rumus baru; subbab ini menyusun matriks pemetaan prasyarat-keluaran antar-bab: (Bab 1–5: Schwarzschild) → (Bab 6–7: Kerr) → (Bab 8–11: Kuantum & Termodinamika) → (Bab 12–16: Observasi) → (Bab 17–18: Evaluasi & Sintesis).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus pemetaan: pembaca yang ingin mempelajari bagaimana massa batas bintang neutron dihitung dari persamaan Tolman–Oppenheimer–Volkoff merujuk ke Buku 42, sedangkan cara membedakan kandidat > 3 M_⊙ di biner sinar-X dibahas di Bab 12–13 buku ini. Latihan: identifikasi dua buku tetangga yang relevan jika Anda ingin meneliti deteksi gelombang gravitasi nanohertz.</p>
+  <p>Kasus pemetaan: pembaca yang ingin mempelajari bagaimana massa batas bintang neutron dihitung dari persamaan Tolman–Oppenheimer–Volkoff merujuk ke Buku 42, sedangkan cara membedakan kandidat $> 3\,M_\odot$ di biner sinar-X dibahas di Bab 12–13 buku ini. Latihan: identifikasi dua buku tetangga yang relevan jika Anda ingin meneliti deteksi gelombang gravitasi nanohertz.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat ringkasan isi rinci dari buku lain; hanya menetapkan batas antarmuka topik.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 1 dan mengarahkan pembaca langsung menuju analisis metrik Schwarzschild pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan pembuktian keberadaan lubang hitam melalui orbit S2 (yang memerlukan relativitas umum pasca-Newtonian tingkat pertama) dengan penurunan penuh persamaan medan Einstein.</p>
-  <p><strong>Sumber:</strong> Bardeen, Carter, & Hawking (1973), Comm. Math. Phys. 31, 161–170; Hawking (1975), Comm. Math. Phys. 43, 199–220.</p>
+  <p><strong>Sumber:</strong> Bardeen, Carter, &amp; Hawking (1973), <em>Comm. Math. Phys.</em> 31, 161–170, doi:10.1007/BF01645742; Hawking (1975), <em>Comm. Math. Phys.</em> 43, 199–220, doi:10.1007/BF02345020.</p>
   </details>
 
 </details>
@@ -1593,7 +1593,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penguapan ideal yang didominasi Schwarzschild dengan $A \propto M^2 \propto (1 - t/\tau_{\mathrm{evap}})^{2/3}$, perpotongan kasar $S_{\mathrm{BH}}(t_{\mathrm{Page}}) \approx \frac{1}{2} S_{\mathrm{BH}}(0)$ terjadi ketika $M \approx M_0/\sqrt{2}$ (sekitar $t_{\mathrm{Page}} \approx 0{,}65\,\tau_{\mathrm{evap}}$, atau $\approx 0{,}53\,\tau_{\mathrm{evap}}$ bila memasukkan faktor ireversibilitas radiasi Page 1993).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bagi lubang hitam $M_0 = 10\,M_\odot$ ($	au_{\mathrm{evap}} \approx 2{,}1\times10^{70}$ tahun), waktu Page terjadi sekitar $\sim 1{,}1\times10^{70}$ tahun—ketika lubang hitam masih sangat besar ($\sim 7\,M_\odot$) dan kelengkungan di horizon masih amat kecil. Latihan: sketsa grafik $S_{\mathrm{rad}}(t)$ vs $t/\tau_{\mathrm{evap}}$ yang membandingkan prediksi Hawking (1975) dan kurva Page (1993).</p>
+  <p>Bagi lubang hitam $M_0 = 10\,M_\odot$ ($\tau_{\mathrm{evap}} \approx 2{,}1\times10^{70}$ tahun), waktu Page terjadi sekitar $\sim 1{,}1\times10^{70}$ tahun—ketika lubang hitam masih sangat besar ($\sim 7\,M_\odot$) dan kelengkungan di horizon masih amat kecil. Latihan: sketsa grafik $S_{\mathrm{rad}}(t)$ vs $t/\tau_{\mathrm{evap}}$ yang membandingkan prediksi Hawking (1975) dan kurva Page (1993).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan teorema statistik dimensi subsistem acak Page (1993) untuk $m \ll n$.</p>
   <h4>Keterkaitan</h4>
@@ -2240,7 +2240,7 @@
   <p>Menutup seri bukti observasional Bab 13–15 dan mengantar topik pertumbuhan kosmologis SMBH pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyangka salah satu teknik saja (misalnya hanya foto EHT) sudah cukup untuk membuktikan seluruh sifat fisik lubang hitam tanpa dukungan pengukuran massa dinamis independen.</p>
-  <p><strong>Sumber:</strong> Miller-Jones et al. (2021); GRAVITY Collaboration (2020); EHT Collaboration (2022); Abbott et al. (2016).</p>
+  <p><strong>Sumber:</strong> Miller-Jones et al. (2021), <em>Science</em> 371, 1046–1049, doi:10.1126/science.abb3363; GRAVITY Collaboration (2020), <em>A&amp;A</em> 636, L5, doi:10.1051/0004-6361/202037813; EHT Collaboration (2022), <em>ApJL</em> 930, L12, doi:10.3847/2041-8213/ac6674; Abbott et al. (2016), <em>PRL</em> 116, 061102, doi:10.1103/PhysRevLett.116.061102.</p>
   </details>
 
 </details>
@@ -2302,7 +2302,7 @@
   <p>Menerapkan skala Salpeter Subbab 16A untuk menguji hipotesis benih pada Subbab 16C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap SMBH pertama dapat tumbuh langsung dari sisa supernova bintang tunggal biasa tanpa syarat tambahan akresi super-Eddington.</p>
-  <p><strong>Sumber:</strong> Event Horizon Telescope Collaboration (2019), ApJL 875, L1; Shakura & Sunyaev (1973).</p>
+  <p><strong>Sumber:</strong> Salpeter (1964), <em>ApJ</em> 140, 796–800, doi:10.1086/147973; Inayoshi, Visbal, &amp; Haiman (2020), <em>Annu. Rev. Astron. Astrophys.</em> 58, 27–97, doi:10.1146/annurev-astro-120419-014455; Shakura &amp; Sunyaev (1973), <em>A&amp;A</em> 24, 337–355.</p>
   </details>
 
   <details>
@@ -2330,7 +2330,7 @@
   <p>Menyambung dilema Subbab 16B dan menyiapkan pembahasan keberadaan IMBH pada Subbab 16D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap benih berat DCBH dapat terbentuk dengan mudah di sembarang awan gas galaksi modern; kehadiran debu dan unsur logam mendinginkan awan sehingga memicu fragmentasi.</p>
-  <p><strong>Sumber:</strong> Event Horizon Telescope Collaboration (2019), ApJL 875, L1; Penrose (1965).</p>
+  <p><strong>Sumber:</strong> Inayoshi, Visbal, &amp; Haiman (2020), <em>Annu. Rev. Astron. Astrophys.</em> 58, 27–97, doi:10.1146/annurev-astro-120419-014455; Salpeter (1964), <em>ApJ</em> 140, 796–800, doi:10.1086/147973.</p>
   </details>
 
   <details>
@@ -2387,7 +2387,7 @@
   <p>Menutup bahasan astrofisika skala besar Bab 16 sebelum masuk ke evaluasi kritis data dan miskonsepsi pada Bab 17.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gaya gravitasi langsung SMBH pusat mengikat seluruh bintang galaksi; massa SMBH hanya sekitar $\sim 0{,}1\%$ dari massa bintang tonjolan galaksi induk.</p>
-  <p><strong>Sumber:</strong> Event Horizon Telescope Collaboration (2019), ApJL 875, L1; Event Horizon Telescope Collaboration (2022), ApJL 930, L12.</p>
+  <p><strong>Sumber:</strong> Kormendy &amp; Ho (2013), <em>Annu. Rev. Astron. Astrophys.</em> 51, 511–653, doi:10.1146/annurev-astro-082708-101811; Inayoshi, Visbal, &amp; Haiman (2020), <em>Annu. Rev. Astron. Astrophys.</em> 58, 27–97, doi:10.1146/annurev-astro-120419-014455.</p>
   </details>
 
 </details>
@@ -2505,7 +2505,7 @@
   <p>Menyambung catatan kehati-hatian pada Bab 11E–F menuju daftar periksa praktis Subbab 17E.</p>
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan seluruh diagram ekstensi maksimal Kruskal atau fiksi ilmiah lubang cacing dengan bobot bukti yang setara dengan hasil pengukuran S2 dan GW150914.</p>
-  <p><strong>Sumber:</strong> GRAVITY Collaboration (2020); Abbott et al. (2016); Hawking (1975); Page (1993).</p>
+  <p><strong>Sumber:</strong> GRAVITY Collaboration (2020), <em>A&amp;A</em> 636, L5, doi:10.1051/0004-6361/202037813; Abbott et al. (2016), <em>PRL</em> 116, 061102, doi:10.1103/PhysRevLett.116.061102; Hawking (1975), <em>Comm. Math. Phys.</em> 43, 199–220, doi:10.1007/BF02345020; Page (1993), <em>PRL</em> 71, 3743–3746, doi:10.1103/PhysRevLett.71.3743.</p>
   </details>
 
   <details>
@@ -2534,7 +2534,7 @@
   <p>Menutup Bab 17 dan menyiapkan sintesis akhir keseluruhan buku pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima angka headline seperti "lubang hitam pemakan tercepat" tanpa memeriksa apakah laju akresi dinyatakan dalam satuan mutlak ($M_\odot/\text{tahun}$) atau relatif Eddington ($f_{\mathrm{Edd}}$).</p>
-  <p><strong>Sumber:</strong> Miller-Jones et al. (2021); EHT Collaboration (2022); GRAVITY Collaboration (2020).</p>
+  <p><strong>Sumber:</strong> Miller-Jones et al. (2021), <em>Science</em> 371, 1046–1049, doi:10.1126/science.abb3363; EHT Collaboration (2022), <em>ApJL</em> 930, L12, doi:10.3847/2041-8213/ac6674; GRAVITY Collaboration (2020), <em>A&amp;A</em> 636, L5, doi:10.1051/0004-6361/202037813.</p>
   </details>
 
 </details>
@@ -2568,7 +2568,7 @@
   <p>Menyintesis keseluruhan isi Bab 1–17 sebelum menatap perbatasan riset pada Subbab 18B–C.</p>
   <h4>Kesalahan umum</h4>
   <p>Tertukar eksponen $M$ antara daya pancar Hawking ($M^{-2}$) dan suhu Hawking ($M^{-1}$).</p>
-  <p><strong>Sumber:</strong> Bardeen, Carter, & Hawking (1973); Bekenstein (1973); Hawking (1975); Penrose (1965).</p>
+  <p><strong>Sumber:</strong> Bardeen, Carter, &amp; Hawking (1973), <em>Comm. Math. Phys.</em> 31, 161–170, doi:10.1007/BF01645742; Bekenstein (1973), <em>Phys. Rev. D</em> 7, 2333–2346, doi:10.1103/PhysRevD.7.2333; Hawking (1975), <em>Comm. Math. Phys.</em> 43, 199–220, doi:10.1007/BF02345020; Penrose (1965), <em>PRL</em> 14, 57–59, doi:10.1103/PhysRevLett.14.57.</p>
   </details>
 
   <details>
@@ -2680,7 +2680,7 @@
   <p>Menutup seluruh rangkaian <em>Blueprint Buku 44</em> secara tuntas dan terhubung ke seluruh cabang Astrofisika, Kosmologi, dan Relativitas.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung melompat ke simulasi GRMHD 3D tanpa terlebih dahulu menguasai metrik dasar, skala panjang $r_g$, dan syarat batas horizon yang dibangun pada buku ini.</p>
-  <p><strong>Sumber:</strong> Bardeen, Carter, & Hawking (1973); Penrose (1965); Hawking (1975); EHT Collaboration (2022).</p>
+  <p><strong>Sumber:</strong> Bardeen, Carter, &amp; Hawking (1973), <em>Comm. Math. Phys.</em> 31, 161–170, doi:10.1007/BF01645742; Penrose (1965), <em>PRL</em> 14, 57–59, doi:10.1103/PhysRevLett.14.57; Hawking (1975), <em>Comm. Math. Phys.</em> 43, 199–220, doi:10.1007/BF02345020; EHT Collaboration (2022), <em>ApJL</em> 930, L12, doi:10.3847/2041-8213/ac6674.</p>
   </details>
 
 </details>
@@ -2696,13 +2696,16 @@
   <li>GRAVITY Collaboration, Abuter, R., et al. (2018). Detection of the Gravitational Redshift in the Orbit of the Star S2 near the Galactic Centre Massive Black Hole. <em>Astronomy &amp; Astrophysics</em>, 615, L15. https://doi.org/10.1051/0004-6361/201833718</li>
   <li>GRAVITY Collaboration, Abuter, R., et al. (2020). Detection of the Schwarzschild Precession in the Orbit of the Star S2 near the Galactic Centre Massive Black Hole. <em>Astronomy &amp; Astrophysics</em>, 636, L5. https://doi.org/10.1051/0004-6361/202037813</li>
   <li>Hawking, S. W. (1975). Particle Creation by Black Holes. <em>Communications in Mathematical Physics</em>, 43(3), 199–220. https://doi.org/10.1007/BF02345020</li>
+  <li>Inayoshi, K., Visbal, E., &amp; Haiman, Z. (2020). The Assembly of the First Massive Black Holes. <em>Annual Review of Astronomy and Astrophysics</em>, 58, 27–97. https://doi.org/10.1146/annurev-astro-120419-014455</li>
   <li>Kalogera, V., &amp; Baym, G. (1996). The Maximum Mass of a Neutron Star. <em>The Astrophysical Journal Letters</em>, 470(1), L61–L64. https://doi.org/10.1086/310296</li>
   <li>Kerr, R. P. (1963). Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics. <em>Physical Review Letters</em>, 11(5), 237–238. https://doi.org/10.1103/PhysRevLett.11.237</li>
+  <li>Kormendy, J., &amp; Ho, L. C. (2013). Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies. <em>Annual Review of Astronomy and Astrophysics</em>, 51, 511–653. https://doi.org/10.1146/annurev-astro-082708-101811</li>
   <li>Miller-Jones, J. C. A., Bahramian, A., Orosz, J. A., et al. (2021). Cygnus X-1 Contains a 21-Solar Mass Black Hole—Implications for Massive Star Winds. <em>Science</em>, 371(6533), 1046–1049. https://doi.org/10.1126/science.abb3363</li>
   <li>Oppenheimer, J. R., &amp; Snyder, H. (1939). On Continued Gravitational Contraction. <em>Physical Review</em>, 56(5), 455–459. https://doi.org/10.1103/PhysRev.56.455</li>
   <li>Page, D. N. (1993). Information in Black Hole Radiation. <em>Physical Review Letters</em>, 71(23), 3743–3746. https://doi.org/10.1103/PhysRevLett.71.3743</li>
   <li>Penrose, R. (1965). Gravitational Collapse and Space-Time Singularities. <em>Physical Review Letters</em>, 14(3), 57–59. https://doi.org/10.1103/PhysRevLett.14.57</li>
   <li>Rhoades, C. E., Jr., &amp; Ruffini, R. (1974). Maximum Mass of a Neutron Star. <em>Physical Review Letters</em>, 32(6), 324–327. https://doi.org/10.1103/PhysRevLett.32.324</li>
+  <li>Salpeter, E. E. (1964). Accretion of Interstellar Matter by Massive Objects. <em>The Astrophysical Journal</em>, 140, 796–800. https://doi.org/10.1086/147973</li>
   <li>Schwarzschild, K. (1916). Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. <em>Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften</em>, 189–196.</li>
   <li>Shakura, N. I., &amp; Sunyaev, R. A. (1973). Black Holes in Binary Systems. Observational Appearance. <em>Astronomy &amp; Astrophysics</em>, 24, 337–355.</li>
 </ol>
