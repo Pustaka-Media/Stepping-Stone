@@ -4,12 +4,12 @@
 
 <p><strong>Batas Cakupan:</strong> Pembentukan polutan di dalam silinder: HC (unburned hydrocarbon), CO (incomplete combustion), NOx (suhu tinggi), partikulat (diesel dan GDI); faktor-faktor: AFR, timing, suhu, embun/kelembapan; standar emisi Euro 4–7 (terverifikasi: Regulation (EU) 2024/1257) dan regulasi Indonesia (terverifikasi: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017, Euro 4); aftertreatment: three-way catalyst (TWC), lambda control, catalyst monitoring; EGR sekilas; evaporative emission (EVAP); pengukuran emisi (gas analyzer, opacimeter, pengantar PEMS); downsizing, elektrifikasi, dan strategi armada ada di Buku 24 (Konversi Energi dan Termofluida). TIDAK membahas kimia katalisis permukaan mendalam (di luar cakupan seri ini), tidak membahas DPF dan SCR detail (milik Buku 21 (Konversi Energi dan Termofluida)), dan tidak membahas regulasi dan pengujian sertifikasi kendaraan penuh (di luar cakupan seri ini).</p>
 
-<p><strong>Rujukan Primer &amp; Regulasi Utama:</strong> Heywood, J. B. (2018), <em>Internal Combustion Engine Fundamentals</em> (ed. ke-2), McGraw-Hill Education, ISBN 978-1-260-11610-6 (Bab 11); Pulkrabek, W. W. (2014), <em>Engineering Fundamentals of the Internal Combustion Engine</em> (ed. ke-2), Pearson Education, ISBN 978-1-292-02729-6 (Bab 9); Ferguson, C. R., &amp; Kirkpatrick, A. T. (2015), <em>Internal Combustion Engines: Applied Thermosciences</em> (ed. ke-3), John Wiley &amp; Sons, ISBN 978-1-118-53331-4 (Bab 7); Kementerian Lingkungan Hidup dan Kehutanan RI (2017), <em>Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017</em> (Baku Mutu Emisi Euro 4 Kategori M, N, O); European Union (2024), <em>Regulation (EU) 2024/1257</em> (Euro 7 — EUR-Lex).</p>
+<p><strong>Rujukan Primer &amp; Regulasi Utama:</strong> Heywood, J. B. (2018), <em>Internal Combustion Engine Fundamentals</em> (ed. ke-2), McGraw-Hill Education, ISBN 978-1-260-11610-6 (Bab 11); Pulkrabek, W. W. (2014), <em>Engineering Fundamentals of the Internal Combustion Engine</em> (ed. ke-2), Pearson Education, ISBN 978-1-292-02729-6 (Bab 9); Ferguson, C. R., &amp; Kirkpatrick, A. T. (2015), <em>Internal Combustion Engines: Applied Thermosciences</em> (ed. ke-3), John Wiley &amp; Sons, ISBN 978-1-118-53331-4 (Bab 7); Kementerian Lingkungan Hidup dan Kehutanan RI (2017), <em>Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017</em> (Baku Mutu Emisi Euro 4 Kategori M, N, O); European Union (2024), <em>Regulation (EU) 2024/1257</em> (Euro 7 — EUR-Lex); AECC (Association for Emissions Control by Catalyst) (2020), <em>Light-Duty Emissions Standards — Euro 6</em> (rujukan sekunder ringkasan batas emisi Euro 6 dan RDE); Crown Oil, <em>Euro 6 Emissions Standards Guide</em> (rujukan sekunder tabel perbandingan batas emisi Euro 6c/6d/6d-TEMP).</p>
 
 <details>
 <summary><h2>Bab 1: Peta Polutan Gas Buang dan Batas Cakupan Emisi Mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membedakan gas buang produk pembakaran ideal ($\text{CO}_2, ext{H}_2ext{O}, ext{N}_2$) dari polutan terregulasi (HC, CO, NOx, PM/PN) serta menegaskan batas Buku 20 dari DPF/SCR (Buku 21).</p>
+<p><strong>Catatan:</strong> Bab ini membedakan gas buang produk pembakaran ideal ($\text{CO}_2, \text{H}_2\text{O}, \text{N}_2$) dari polutan terregulasi (HC, CO, NOx, PM/PN) serta menegaskan batas Buku 20 dari DPF/SCR (Buku 21).</p>
 
   <details>
   <summary><h3>A. Gas buang ideal vs polutan terregulasi</h3></summary>
@@ -35,7 +35,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi apakah data berasal dari <em>raw gas analyzer</em> (<code>%</code>, <code>ppm</code>) atau <em>chassis/engine dyno</em> (<code>mg/km</code>, <code>g/(kW·h)</code>).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika gas buang memiliki konsentrasi NO = $500\,\text{ppm}$ ($y = 5\times 10^{-4}$), $\dot{m}_e = 0{,}050\,\text{kg/s}$, $M_{\text{NO}} = 30\,\text{g/mol}$, $M_e = 29\,\text{g/mol}$: laju massa NO adalah $0{,}050 \times (5\times 10^{-4}) \times (30/29) = 25{,}9\,\text{mg/s}$. Latihan: hitung emisi dalam <code>g/km</code> jika kendaraan melaju $72\,\text{km/h}$ ($20\,\text{m/s}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur koreksi kelembapan/CVS penuh sertifikasi. Rujukan: Heywood (2018), bab 2 & bab 11.</p>
-  <h4>Keterkaitan</h4><p>Dipakai pada Bab 8 (standar Euro/Indonesia) dan Bab 15 (gas analyzer).</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada Bab 8 (standar Euro/Indonesia) dan Bab 13 (gas analyzer).</p>
   <h4>Kesalahan umum</h4><p>Menyamakan angka <code>0,5% CO</code> pada <em>gas analyzer</em> langsung dengan batas <code>1.000 mg/km</code> Euro 6.</p>
   </details>
 
@@ -58,12 +58,12 @@
   <p><strong>Catatan:</strong> Membandingkan tingkat CO, HC, NOx, dan PM antara pembakaran premiks stoikiometris dan difusi kurus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami alasan mesin bensin cukup memakai TWC sementara diesel membutuhkan DPF/SCR.</p>
-  <h4>Poin bahasan</h4><p>Bensin PFI/DI stoikiometris: $\text{O}_2$ keluar silinder rendah $\to$ TWC sanggup mereduksi NOx sekaligus mengoksidasi CO & HC; Diesel campuran kurus ($\lambda > 1$): CO/HC relatif rendah, namun $\text{O}_2$ tinggi mencegah TWC mereduksi NOx, serta PM/jelaga jauh lebih tinggi.</p>
+  <h4>Poin bahasan</h4><p>Bensin PFI/DI stoikiometris: $\text{O}_2$ keluar silinder rendah $\to$ TWC sanggup mereduksi NOx sekaligus mengoksidasi CO & HC; Diesel campuran kurus ($\lambda > 1$): CO/HC relatif rendah, namun $\text{O}_2$ tinggi mencegah TWC mereduksi NOx, serta PM/jelaga jauh lebih tinggi. Rujukan sekunder perbandingan Euro 6 juga mencantumkan AECC (2020) dan panduan ringkas Crown Oil.</p>
   <h4>Definisi &amp; notasi</h4><p>Kehadiran oksigen bebas ($> 1$–$2\%$) di gas buang diesel mematikan kemampuan reduksi NOx pada katalis tiga arah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi jenis siklus dan $\lambda$ operasi terlebih dahulu sebelum memilih teknologi <em>aftertreatment</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin diesel yang beroperasi pada $\lambda = 1{,}8$ menghasilkan CO sangat rendah ($< 0{,}1\%$), tetapi mengandung sekitar $9\%$ oksigen bebas di knalpot sehingga tidak mungkin memakai TWC untuk menghapus NOx! Latihan: jelaskan alasan mesin bensin GDI modern mulai membutuhkan filter partikulat (GPF).</p>
   <h4>Batas Cakupan</h4><p>Detail DPF dan SCR merupakan cakupan Buku 21. Rujukan: Heywood (2018), bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan TWC (Bab 10) dan batas ke Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan TWC (Bab 9) dan batas ke Buku 21.</p>
   <h4>Kesalahan umum</h4><p>Mencoba memasang <em>three-way catalyst</em> bensin pada mesin diesel untuk menurunkan emisi NOx.</p>
   </details>
 
@@ -77,7 +77,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tekan emisi <em>engine-out</em> serendah mungkin terlebih dahulu tanpa mengorbankan BSFC berlebih -> bersihkan sisanya dengan <em>aftertreatment</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika emisi NOx <em>engine-out</em> adalah $1{.}200\,\text{ppm}$ dan regulasi menuntut keluaran $< 60\,\text{ppm}$, maka katalis wajib mempertahankan efisiensi konversi $\eta_{\text{cat}} \ge (1200 - 60)/1200 = 95{,}0\%$! Latihan: hitung keluaran <em>tailpipe</em> bila $\eta_{\text{cat}}$ turun menjadi $80\%$ akibat penuaan katalis.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan <em>catalyst washcoat</em> kimia. Rujukan: Heywood (2018), bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2–7 (<em>in-cylinder</em>) ke Bab 10–12 (<em>aftertreatment</em>).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2–6 (<em>in-cylinder</em>) ke Bab 9–11 (<em>aftertreatment</em>).</p>
   <h4>Kesalahan umum</h4><p>Menganggap katalis knalpot yang sehat mampu mengatasi kerusakan pembakaran berat (<em>misfire</em> parah).</p>
   </details>
 
@@ -154,7 +154,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Saat melihat HC tiba-tiba melonjak di atas $500$–$1{.}000\,\text{ppm}$ disertai $\text{O}_2$ tinggi, periksa sistem pengapian (<em>busi/koil</em>) atau kompresi sebelum menyalahkan katalis!</p>
   <h4>Contoh &amp; latihan</h4><p>Satu busi mati menyebabkan pembacaan <em>gas analyzer</em> menampilkan <code>HC = 1.800 ppm</code> dan <code>O2 = 5,5%</code> meskipun tiga silinder lain bekerja normal. Menjalankan mobil demikian dalam waktu lama dapat melelehkan TWC karena HC terbakar hebat di dalam katalis! Latihan: bedakan gejala HC tinggi akibat campuran kaya vs <em>misfire</em> dari pembacaan <code>CO</code> dan <code>O2</code>.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma deteksi <em>misfire</em> sensor CKP ECU (Buku 22). Rujukan: Pulkrabek (2014), bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar diagnosis alat ukur <em>gas analyzer</em> Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar diagnosis alat ukur <em>gas analyzer</em> Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan mesin <em>misfire</em> terus berjalan lalu hanya mengganti <em>catalytic converter</em> yang meleleh tanpa memperbaiki koil/busi.</p>
   </details>
 
@@ -187,7 +187,7 @@
   <h4>Poin bahasan</h4><p>Kekurangan oksigen mencegah konversi lengkap $\text{CO} \to \text{CO}_2$; pada $\lambda > 1{,}05$ (kurus), CO <em>engine-out</em> turun rendah ($< 0{,}2\%$–$0{,}3\%$); pada $\lambda = 0{,}85$ (kaya), CO bisa menembus $4\%$–$6\%$.</p>
   <h4>Definisi &amp; notasi</h4><p>Reaksi langkah akhir pembakaran: $\text{CO} + \text{OH} \rightleftharpoons \text{CO}_2 + \text{H}$. Reaksi ini terhambat ketika konsentrasi oksigen habis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Baca <code>% CO</code> pada gas analyzer: jika $> 1\%$ sesudah mesin panas (dengan katalis bekerja), curigai campuran terlalu kaya atau katalis gagal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat AFR bensin turun dari $14{,}7$ ke $12{,}5$ ($\phi = 1{,}18$), tidak ada cukup atom oksigen untuk mengoksidasi semua karbon menjadi $\text{CO}_2$, sehingga CO melonjak drastis. Latihan: jelaskan mengapa mesin diesel ($\lambda pprox 1{,}3$–$3{,}0$) umumnya menghasilkan CO sangat rendah dibanding mesin bensin beban penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat AFR bensin turun dari $14{,}7$ ke $12{,}5$ ($\phi = 1{,}18$), tidak ada cukup atom oksigen untuk mengoksidasi semua karbon menjadi $\text{CO}_2$, sehingga CO melonjak drastis. Latihan: jelaskan mengapa mesin diesel ($\lambda \approx 1{,}3$–$3{,}0$) umumnya menghasilkan CO sangat rendah dibanding mesin bensin beban penuh.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kurva kesetimbangan kimia <em>water-gas shift</em> suhu tinggi secara penuh. Rujukan: Heywood (2018), bab 11.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung AFR Buku 17 Bab 9A ke emisi.</p>
   <h4>Kesalahan umum</h4><p>Mencari penyebab CO tinggi $5\%$ pada pengapian busi padahal masalah utamanya adalah kelebihan bahan bakar (injektor bocor / filter udara buntu).</p>
@@ -266,7 +266,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk menekan NOx <em>in-cylinder</em>, turunkan salah satu dari tiga syarat: suhu puncak, konsentrasi $\text{O}_2$ di zona panas, atau durasi tinggal suhu puncak.</p>
   <h4>Contoh &amp; latihan</h4><p>Mayoritas NOx ($> 90\%$) keluar dari silinder sebagai NO (<em>nitric oxide</em>), lalu sebagian teroksidasi di udara bebas menjadi $\text{NO}_2$ cokelat-kemerahan. Latihan: sebutkan mengapa mesin dengan suhu pembakaran rendah jarang menghasilkan NOx tinggi meski oksigen berlebih.</p>
   <h4>Batas Cakupan</h4><p>Mekanisme <em>prompt NO</em> dan <em>fuel NO</em> sangat kecil pada bensin/diesel modern dibanding <em>thermal NO</em>. Rujukan: Heywood (2018), bab 11.</p>
-  <h4>Keterkaitan</h4><p>Dasar teori bagi Bab 7 (pengaruh AFR/timing) dan Bab 13 (EGR).</p>
+  <h4>Keterkaitan</h4><p>Dasar teori bagi Bab 6 (pengaruh AFR/timing) dan Bab 12 (EGR).</p>
   <h4>Kesalahan umum</h4><p>Menganggap nitrogen dalam udara selamanya bersifat inert pada semua suhu ruang bakar.</p>
   </details>
 
@@ -308,7 +308,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pada pengujian laboratorium resmi, ukur kelembapan relatif ambien dan terapkan faktor koreksi kelembapan NOx standar ($K_H$).</p>
   <h4>Contoh &amp; latihan</h4><p>Di hari sangat lembap, uap air dalam udara masuk bertindak mirip 'EGR alami' ringan yang mengencerkan muatan dan meredam lonjakan suhu puncak ruang bakar. Latihan: jelaskan efek penurunan suhu pendingin mesin (dari $100\,{}^\circ\text{C}$ ke $88\,{}^\circ\text{C}$) terhadap kecenderungan NOx.</p>
   <h4>Batas Cakupan</h4><p>Rumus empiris $K_H$ spesifik mengacu standar uji ISO/UN ECE. Rujukan: Heywood (2018), bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan EGR sebagai pengencer panas pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan EGR sebagai pengencer panas pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan kelembapan saat membandingkan hasil uji NOx antar-musim kemarau dan penghujan.</p>
   </details>
 
@@ -399,7 +399,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan mesin dalam suhu kerja normal dan bebas genangan jelaga lama sebelum melakukan uji akselerasi bebas di <em>opacimeter</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika panjang lintasan optik <em>opacimeter</em> $L = 0{,}43\,\text{m}$ dan opasitas terbaca $N = 25\%$, maka $k = -(1/0{,}43)\ln(0{,}75) = 0{,}669\,\text{m}^{-1}$. Latihan: hitung $k$ jika opasitas naik ke $50\%$ (batas lulus kendaraan tua sering sekitar $1{,}5$–$2{,}5\,\text{m}^{-1}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas <em>condensation particle counter</em> (CPC) laboratorium penuh. Rujukan: Pulkrabek (2014), bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan alat ukur Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan alat ukur Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap lulus uji <em>opacimeter</em> menjamin mesin diesel memenuhi batas jumlah partikel PN Euro 6.</p>
   </details>
 
@@ -415,7 +415,7 @@
   <p><strong>Catatan:</strong> Menyusun peta arah perubahan HC, CO, NOx, dan PM saat campuran digeser dari kaya ke kurus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca dapat memprediksi konsekuensi perubahan AFR pada seluruh jenis emisi sekaligus.</p>
-  <h4>Poin bahasan</h4><p>Kaya ($\lambda < 0{,}95$): CO tinggi, HC tinggi, NOx turun; Stoikiometris ($\lambda = 1{,}00$): jendela wajib TWC; Sedikit kurus ($\lambda pprox 1{,}08$): CO rendah, NOx memuncak; Sangat kurus ($\lambda > 1{,}3$): NOx turun, risiko <em>misfire</em>/HC naik.</p>
+  <h4>Poin bahasan</h4><p>Kaya ($\lambda < 0{,}95$): CO tinggi, HC tinggi, NOx turun; Stoikiometris ($\lambda = 1{,}00$): jendela wajib TWC; Sedikit kurus ($\lambda \approx 1{,}08$): CO rendah, NOx memuncak; Sangat kurus ($\lambda > 1{,}3$): NOx turun, risiko <em>misfire</em>/HC naik.</p>
   <h4>Definisi &amp; notasi</h4><p>Perhatikan tidak ada satu nilai $\lambda$ <em>engine-out</em> yang secara bersamaan meminimalkan seluruh empat polutan tanpa bantuan katalis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan peta respon ini saat menganalisis hasil uji <em>gas analyzer</em> atau menyetel sistem bahan bakar.</p>
   <h4>Contoh &amp; latihan</h4><p>Menurunkan AFR dari $14{,}7$ ke $13{,}0$ demi sedikit tenaga tambahan langsung menaikkan CO beberapa kali lipat dan memboroskan bahan bakar. Latihan: tentukan nilai $\lambda$ target paling efektif bila mesin dilengkapi TWC.</p>
@@ -476,7 +476,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tentukan pasangan gejala (CO, HC, $\text{O}_2$, $\text{CO}_2$, NOx) -> cocokkan ke matriks faktor -> periksa penyebab mekanis termudah lebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika uji menampilkan <code>CO = 0,1%</code>, <code>HC = 40 ppm</code>, <code>O2 = 1,2%</code>, <code>NOx = 1.600 ppm</code>, maka campuran cenderung agak kurus atau katup EGR tersumbat/mesin terlalu panas (bukan kelebihan bahan bakar!). Latihan: diagnosis hasil uji <code>CO = 4,5%</code>, <code>HC = 380 ppm</code>, <code>O2 = 0,2%</code>, <code>CO2 = 11,8%</code>.</p>
   <h4>Batas Cakupan</h4><p>Menutup bagian pembentukan polutan (Bab 1–6) sebelum masuk ke standar regulasi (Bab 7–8). Rujukan: Heywood (2018), bab 11–12; Ferguson & Kirkpatrick (2015), bab 7.</p>
-  <h4>Keterkaitan</h4><p>Dasar interpretasi Bab 15 (<em>gas analyzer</em>).</p>
+  <h4>Keterkaitan</h4><p>Dasar interpretasi Bab 13 (<em>gas analyzer</em>).</p>
   <h4>Kesalahan umum</h4><p>Mengganti <em>catalytic converter</em> sebagai langkah pertama sebelum memeriksa kebocoran vakum atau <em>misfire</em>.</p>
   </details>
 
@@ -664,7 +664,7 @@
   <h4>Definisi &amp; notasi</h4><p>Keseimbangan oksigen di $\lambda = 1{,}00$ membuat CO/HC sisa bertindak sebagai reduktor bagi NOx sekaligus oksigen sisa mengoksidasi kelebihan CO/HC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jaga campuran tepat di sekitar stoikiometris (Bab 10) agar ketiga reaksi bekerja bersamaan pada efisiensi $> 95\%$.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada katalis sehat dengan suhu $> 400\,{}^\circ\text{C}$ dan $\lambda = 1{,}00$, efisiensi konversi CO, HC, dan NOx masing-masing dapat menembus $95$–$99\%$. Latihan: jelaskan apa yang terjadi pada reaksi reduksi NOx jika kadar $\text{O}_2$ gas buang naik menjadi $4\%$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme antara $\text{NH}_3$/$ext{N}_2\text{O}$ sekunder rinci. Rujukan: Pulkrabek (2014), bab 9.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme antara $\text{NH}_3$/$\text{N}_2\text{O}$ sekunder rinci. Rujukan: Pulkrabek (2014), bab 9.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 1D.</p>
   <h4>Kesalahan umum</h4><p>Mengira TWC membutuhkan tambahan cairan urea (AdBlue) seperti SCR diesel.</p>
   </details>
@@ -680,7 +680,7 @@
   <h4>Contoh &amp; latihan</h4><p>Geseran kecil saja dari $\lambda = 1{,}00$ ke $\lambda = 1{,}02$ (AFR $15{,}0$) sudah mampu menjatuhkan efisiensi konversi NOx TWC secara drastis! Itulah alasan ECU mengosilasikan campuran cepat di sekitar $\lambda = 1{,}00$. Latihan: hitung rentang AFR bensin ($\text{AFR}_s = 14{,}7$) yang setara $\lambda \in [0{,}995, 1{,}005]$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma kontrol bahan bakar <em>closed-loop</em> ECU rinci (Buku 22). Rujukan: Heywood (2018), bab 11.</p>
   <h4>Keterkaitan</h4><p>Dasar langsung bagi Bab 10 (<em>lambda control</em>).</p>
-  <h4>Kesalahan umum</h4><p>Menyetel mobil bensin injeksi ber-TWC menjadi agak kurus ($ext{AFR} = 15{,}5$) demi menghemat bensin.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel mobil bensin injeksi ber-TWC menjadi agak kurus ($\text{AFR} = 15{,}5$) demi menghemat bensin.</p>
   </details>
 
   <details>
@@ -784,7 +784,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa <em>fuel trim</em> pada <em>idle</em> dan pada $2{.}500\,\text{rpm}$: bila positif tinggi hanya di <em>idle</em> lalu normal di RPM tinggi, tersangka utama adalah kebocoran vakum!</p>
   <h4>Contoh &amp; latihan</h4><p>Jika pada <em>idle</em> terbaca <code>LTFT = +18%</code> dan turun menjadi <code>+3%</code> pada $2{.}500\,\text{rpm}$, maka udara tak terukur (<em>unmetered air</em>) masuk lewat selang vakum retak di <em>intake manifold</em>. Latihan: diagnosis bila <code>LTFT = -16%</code> secara konstan baik di <em>idle</em> maupun $2{.}500\,\text{rpm}$.</p>
   <h4>Batas Cakupan</h4><p>Rincian algoritma adaptasi ECU ada di Buku 22. Rujukan: Heywood (2018), bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis diagnostik Bab 11 dan 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis diagnostik Bab 11 dan 14.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan peringatan <em>fuel trim</em> $+22\%$ selama lampu <em>check engine</em> belum menyala.</p>
   </details>
 
@@ -894,7 +894,7 @@
   <h4>Poin bahasan</h4><p>Gas buang didominasi $\text{N}_2, \text{CO}_2, \text{H}_2\text{O}$ (kapasitas panas tinggi, tidak ikut terbakar); mengencerkan muatan segar sehingga menyerap panas dan menurunkan $T_{\max}$; juga mengurangi rugi pemompaan (<em>PMEP</em>) pada mesin bensin beban ringan!</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi EGR: $f_{\text{EGR}} = \frac{\dot{m}_{\text{EGR}}}{\dot{m}_a + \dot{m}_f + \dot{m}_{\text{EGR}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aktifkan EGR pada beban ringan–menengah (suhu tinggi/rawan NOx) dan tutup penuh saat <em>idle</em> atau beban penuh (agar stabil dan tak kehilangan daya puncak).</p>
-  <h4>Contoh &amp; latihan</h4><p>Menambahkan $15\%$ gas buang terdinginkan (<em>cooled EGR</em>) pada beban jelajah dapat menurunkan suhu puncak nyala ratusan derajat sehingga NOx <em>engine-out</em> turun lebih dari $50\%$! Latihan: sebutkan dampak positif EGR terhadap PMEP pada mesin bensin <em>part load</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menambahkan $15\%$ gas buang terdinginkan (<em>cooled EGR</em>) pada beban jelajah dapat menurunkan suhu puncak nyala ratusan derajat sehingga NOx <em>engine-out</em> turun lebih dari $50\%$! Latihan: sebutkan dampak positif EGR terhadap PMEP pada mesin bensin <em>part load</em>. Perhitungan numerik: jika $\dot{m}_a = 30\,\text{g/s}$, $\dot{m}_f = 2\,\text{g/s}$, dan $\dot{m}_{\text{EGR}} = 5{,}65\,\text{g/s}$, maka $f_{\text{EGR}} = \frac{5{,}65}{30 + 2 + 5{,}65} \times 100\% = 15{,}0\%$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kendali <em>low-pressure vs high-pressure EGR</em> diesel penuh (Buku 21). Rujukan: Heywood (2018), bab 11.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 4E (pengendalian NOx <em>in-cylinder</em>).</p>
   <h4>Kesalahan umum</h4><p>Membiarkan katup EGR macet terbuka saat <em>idle</em> sehingga mesin tersendat dan mati akibat kelebihan gas inert.</p>
@@ -968,7 +968,7 @@
   <p><strong>Catatan:</strong> Menjelaskan cara molekul gas berbeda menyerap panjang gelombang cahaya inframerah khas masing-masing.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami alasan alat NDIR mampu mengukur CO, $\text{CO}_2$, dan HC tetapi tidak dapat mengukur $\text{O}_2$.</p>
-  <h4>Poin bahasan</h4><p>Gas heteronuklear (CO, $\text{CO}_2$, HC) menyerap pita IR tertentu; hukum Beer-Lambert menghubungkan intensitas serapan dengan konsentrasi; gas diatomik simetris ($\text{O}_2, ext{N}_2$) transparan terhadap IR sehingga butuh sensor elektrokimia.</p>
+  <h4>Poin bahasan</h4><p>Gas heteronuklear (CO, $\text{CO}_2$, HC) menyerap pita IR tertentu; hukum Beer-Lambert menghubungkan intensitas serapan dengan konsentrasi; gas diatomik simetris ($\text{O}_2, \text{N}_2$) transparan terhadap IR sehingga butuh sensor elektrokimia.</p>
   <h4>Definisi &amp; notasi</h4><p>Persyaratan kalibrasi: <em>zeroing</em> dengan udara bersih segar serta <em>span calibration</em> memakai gas standar tersertifikasi secara berkala.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan saringan air dan partikel (<em>moisture trap</em>) pada selang probe bersih agar ruang optik NDIR tidak berembun atau kotor.</p>
   <h4>Contoh &amp; latihan</h4><p>Molekul $\text{CO}_2$ menyerap kuat sekitar panjang gelombang $4{,}26\,\mu\text{m}$, sedangkan CO menyerap di sekitar $4{,}67\,\mu\text{m}$. Latihan: sebutkan alasan <em>moisture trap</em> wajib dipasang pada <em>probe</em> <em>gas analyzer</em>.</p>
@@ -996,7 +996,7 @@
   <p><strong>Catatan:</strong> Menjelaskan secara konseptual bagaimana <em>gas analyzer</em> menghitung angka $\lambda$ dari konsentrasi keempat gas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami alasan kebocoran knalpot atau <em>misfire</em> membuat pembacaan $\lambda$ bengkel tampak kurus.</p>
-  <h4>Poin bahasan</h4><p>Memasukkan rasio H/C bahan bakar (bensin $\approx 1{,}85$), <code>CO</code>, <code>CO2</code>, <code>O2</code>, dan <code>HC</code> (dalam ekuivalen $\text{C}_6$/$ext{C}_3$) ke persamaan kesetimbangan atom Brettschneider.</p>
+  <h4>Poin bahasan</h4><p>Memasukkan rasio H/C bahan bakar (bensin $\approx 1{,}85$), <code>CO</code>, <code>CO2</code>, <code>O2</code>, dan <code>HC</code> (dalam ekuivalen $\text{C}_6$/$\text{C}_3$) ke persamaan kesetimbangan atom Brettschneider.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika seluruh bahan bakar terbakar sempurna dan tak ada udara bocor: $\lambda = 1{,}00$ saat $\text{O}_2$ dan $\text{CO}$ sama-sama mendekati nol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\lambda$ dari <em>gas analyzer</em> terhadap pembacaan <em>live data</em> sensor O2 hulu ECU: bila <em>analyzer</em> kurus tapi ECU tepat $1{,}00$, curigai kebocoran pipa knalpot!</p>
   <h4>Contoh &amp; latihan</h4><p>Pada mobil <em>misfire</em> satu silinder, sisa $\text{O}_2$ tinggi dari silinder yang gagal menyala membuat <em>gas analyzer</em> menampilkan $\lambda = 1{,}25$ (kurus!) meski campuran asli di silinder lain stoikiometris. Latihan: sebutkan faktor eksternal yang membuat nilai $\lambda$ di <em>tailpipe</em> lebih besar daripada di <em>exhaust manifold</em>.</p>
