@@ -185,7 +185,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Integrasi df/dt memberikan τ(f) = (5/256)·(π·f)^(−8/3)·(G·M_c/c³)^(−5/3) dan N_cyc = ∫ f·dt ≈ (1/(32·π^(8/3)))·(G·M_c·f_min/c³)^(−5/3). Prosedur: tentukan f_min (misalnya 30 Hz pada LIGO O2 atau 2 Hz pada ET) → hitung τ dan N_cyc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan G·M☉/c³ ≈ 4,9255×10⁻⁶ s, BNS bermassa chirp 1,188 M☉ mulai dari f_min = 30 Hz menghabiskan sekitar 100 s dan ribuan siklus sebelum merger, yang memungkinkan penentuan M_c GW170817 dengan ketidakpastian di bawah 0,4%. Latihan: hitung peningkatan faktor waktu tinggal τ bila f_min diturunkan dari 20 Hz ke 2 Hz pada Einstein Telescope.</p>
+  <p>Dengan G·M☉/c³ ≈ 4,9255×10⁻⁶ s, BNS bermassa chirp 1,188 M☉ mulai dari f_min = 24 Hz menghabiskan sekitar 101,3 s (sedangkan dari f_min = 30 Hz sekitar 55,9 s) dan ribuan siklus sebelum merger, yang memungkinkan penentuan M_c GW170817 dengan ketidakpastian di bawah 0,4%. Latihan: hitung peningkatan faktor waktu tinggal τ bila f_min diturunkan dari 20 Hz ke 2 Hz pada Einstein Telescope.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus berlaku pada pendekatan Newtonian 0PN tanpa gangguan efek pasang surut materi.</p>
   <h4>Keterkaitan</h4>
@@ -206,7 +206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Orde amplitudo: h ≈ (4/D_L)·(G·M_c/c²)^(5/3)·(π·f/c)^(2/3) untuk orientasi optimal face-on. Prosedur: gabungkan pengukuran M_c dari fase dan h dari amplitudo untuk menyelesaikan D_L secara langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk GW150914 pada D_L ≈ 410 Mpc dan puncak f ≈ 150–250 Hz, amplitudo regangan puncak mencapai h ≈ 1,0×10⁻²¹, setara perubahan panjang lengan 4 km sekitar 4×10⁻¹⁸ m (kurang dari seperseribu diameter proton). Latihan: hitung berapa kali lipat amplitudo h bertambah jika jarak suatu biner identik dikurangi dari 400 Mpc menjadi 40 Mpc.</p>
+  <p>Untuk GW150914 pada D_L ≈ 410 Mpc dan puncak f ≈ 150–250 Hz, amplitudo regangan puncak mencapai h ≈ 1,0×10⁻²¹, setara perubahan panjang lengan 4 km sekitar 4×10⁻¹⁸ m (kira-kira 1/425 diameter proton, dengan diameter proton ≈ 1,7×10⁻¹⁵ m). Latihan: hitung berapa kali lipat amplitudo h bertambah jika jarak suatu biner identik dikurangi dari 400 Mpc menjadi 40 Mpc.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum memasukkan solusi pemisahan degenerasi lewat mode harmonik tinggi maupun sinyal elektromagnetik (dibahas pada Bab 9 dan Bab 14).</p>
   <h4>Keterkaitan</h4>
@@ -1862,7 +1862,7 @@
   <h4>Poin bahasan</h4>
   <p>Dispersi gelombang akibat massa graviton m_g ≠ 0 atau pelanggaran invariansi Lorentz; pergeseran fasa propagasi yang tumbuh sebanding jarak D_L; batas atas massa graviton terketat orde 10⁻²³ eV/c² dari gabungan GWTC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>m_g: massa istirahat graviton (eV/c²); λ_g = h/(m_g·c): panjang gelombang Compton graviton (m).</p>
+  <p>m_g: massa istirahat graviton (eV/c²); λ_g = h/(m_g·c): panjang gelombang Compton graviton (m); A_α: parameter amplitudo dispersi terparametrisasi (satuan eV^(2−α)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kecepatan grup graviton bermassa mengikuti v_g/c ≈ 1 − (m_g·c²/(2·E))², sehingga frekuensi rendah merambat sedikit lebih lambat dan memicu perubahan fase proporsional terhadap D_L/(λ_g²·f). Prosedur: batasi parameter dispersi A_α pada setiap peristiwa lalu gabungkan dalam katalog.</p>
   <h4>Contoh &amp; latihan</h4>
