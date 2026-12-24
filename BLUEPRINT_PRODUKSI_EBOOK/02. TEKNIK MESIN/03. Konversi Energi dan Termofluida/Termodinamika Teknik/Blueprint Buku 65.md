@@ -276,7 +276,7 @@
   <h4>Poin bahasan</h4><p>Mengapa pemperlambatan aliran (gradien tekanan balik / adverse pressure gradient) jauh lebih rentan rugi gesekan dibanding percepatan nosel; perbandingan η_D vs η_N.</p>
   <h4>Definisi &amp; notasi</h4><p>η_D = (h_2s − h_1) / (h_2a − h_1); rujukan Borgnakke &amp; Sonntag (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung h_2a aktual dari SFEE, 2) gunakan P_2 terukur untuk mencari h_2s, 3) hitung η_D untuk mengevaluasi kehilangan tekanan akibat gesekan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada aliran adiabatik tanpa kerja poros, h_2a sama dengan ideal jika V_2 sama, namun gesekan menyebabkan entropi naik sehingga tekanan keluar P_2 aktual lebih rendah dari ideal. Latihan: jelaskan mengapa sudut divergensi diffuser subsonik biasanya dibatasi kecil (≈ 7°–10°).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: udara masuk diffuser memiliki h_1 = 280,5 kJ/kg, entalpi keluar aktual h_2a = 310,9 kJ/kg, dan entalpi isentropik pada tekanan keluar P_2 terukur h_2s = 304,8 kJ/kg, sehingga efisiensi pemulihan tekanan η_D = (304,8 − 280,5) / (310,9 − 280,5) = 0,80 (80%). Latihan: jelaskan mengapa sudut divergensi diffuser subsonik biasanya dibatasi kecil (≈ 7°–10°).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain geometris vane diffuser kompresor sentrifugal.</p>
   <h4>Keterkaitan</h4><p>Melengkapi efisiensi isentropik nosel (Bab 3B).</p>
   <h4>Kesalahan umum</h4><p>Menganggap efisiensi diffuser dapat dihitung dengan rumus persis sama seperti nosel (terbalik pembilang dan penyebutnya).</p>
@@ -367,7 +367,7 @@
   <h4>Poin bahasan</h4><p>Hubungan isentropik T_2s/T_1 = (P_2/P_1)^((k−1)/k); perubahan nilai c_p pada suhu tinggi (1.000–1.500 K); perbandingan metode c_p konstan vs tabel udara.</p>
   <h4>Definisi &amp; notasi</h4><p>w_a = η_T · c_p · T_1 · [1 − (P_2/P_1)^((k−1)/k)]; rujukan Cengel et al. (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) cek tekanan masuk/keluar dan suhu T_1 (wajib Kelvin!), 2) hitung T_2s dengan eksponen (k−1)/k, 3) hitung kerja aktual dengan η_T.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: gas buang (c_p = 1,15 kJ/(kg·K), k = 1,33) berekspansi dari 1.200 K pada rasio tekanan 1/8 memiliki penurunan suhu ideal signifikan sebelum dikalikan η_T. Latihan: sebutkan mengapa suhu T_1 dalam rumus isentropik tidak boleh memakai °C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gas buang (c_p = 1,15 kJ/(kg·K), k = 1,33) berekspansi dari T_1 = 1.200 K pada rasio tekanan 1/8 menghasilkan T_2s = 1.200 × (1/8)^(0,33/1,33) = 716,3 K dan kerja ideal w_s = 1,15 × (1.200 − 716,3) = 556,2 kJ/kg; untuk η_T = 0,88 kerja aktualnya w_a = 489,5 kJ/kg. Latihan: sebutkan mengapa suhu T_1 dalam rumus isentropik tidak boleh memakai °C.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pendinginan film internal sudu turbin gas modern.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori ekspansi uap (5A–5B) dengan aplikasi gas pembakaran.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan nilai suhu dalam °C ke dalam persamaan rasio T_2s/T_1 = (P_2/P_1)^((k−1)/k).</p>
@@ -472,7 +472,7 @@
   <h4>Poin bahasan</h4><p>Urutan kerja: W_isotermal &lt; W_politropik (1 &lt; n &lt; k) &lt; W_isentropik (n = k); alasan industri berupaya mendekati kompresi isotermal.</p>
   <h4>Definisi &amp; notasi</h4><p>w_poly = [n/(n−1)]·R·T_1·[(P_2/P_1)^((n−1)/n) − 1]; w_iso = R·T_1·ln(P_2/P_1); rujukan Moran et al. (2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) identifikasi eksponen proses (n = 1, n = politropik, atau n = k), 2) hitung kerja spesifik tiap model pada PR yang sama, 3) bandingkan efisiensi relatifnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada PR = 6 dan udara T_1 = 300 K, kerja isotermal (n = 1) selalu lebih rendah dibanding isentropik (k = 1,4) sebesar 201,6 kJ/kg. Latihan: urutkan ketiga proses dari yang paling boros ke paling hemat kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk udara (R = 0,287 kJ/(kg·K), T_1 = 300 K, PR = 6), kerja kompresi isotermal (n = 1) adalah w_iso = 154,3 kJ/kg, kerja politropik (n = 1,3) adalah w_poly = 191,1 kJ/kg, dan kerja isentropik (k = 1,4) adalah w_s = 201,6 kJ/kg — membuktikan urutan hemat kerja 154,3 lebih kecil dari 191,1 lebih kecil dari 201,6 kJ/kg. Latihan: urutkan ketiga proses dari yang paling boros ke paling hemat kerja.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik kompresi cair/injeksi minyak secara mendalam.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mengantar perbedaan fluida tak termampatkan (Pompa) di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus kerja sistem tertutup (tanpa faktor n/(n−1)) untuk kompresor aliran tunak.</p>
@@ -626,7 +626,7 @@
   <h4>Poin bahasan</h4><p>Prinsip kerja throttling calorimeter: uap basah (P_1 tinggi) dicekik ke tekanan atmosfer (P_2 rendah) hingga menjadi uap panas lanjut agar T_2 dapat dibaca langsung.</p>
   <h4>Definisi &amp; notasi</h4><p>h_f1 + x_1·h_fg1 = h_2(P_2, T_2); rujukan Moran et al. (2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) ukur P_2 dan T_2 pada ruang kalorimeter panas lanjut, 2) baca h_2 dari tabel uap panas lanjut, 3) hitung x_1 = (h_2 − h_f1) / h_fg1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika tekanan uap utama P_1 tinggi dan hasil cekik keluar di tekanan atmosfer pada suhu panas lanjut, cukup satu pembacaan termometer dan manometer untuk menentukan kadar air uap. Latihan: mengapa alat ini gagal bila uap awal terlalu basah?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uap basah pada P_1 = 1 MPa (h_f1 = 762,8 kJ/kg, h_fg1 = 2.015,3 kJ/kg) dicekik ke P_2 = 100 kPa dan terukur pada suhu panas lanjut T_2 = 120 °C (h_2 = 2.716,6 kJ/kg), sehingga kualitas uap awalnya x_1 = (2.716,6 − 762,8) / 2.015,3 = 0,969 (96,9%). Latihan: mengapa alat ini gagal bila uap awal terlalu basah?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas SOP keselamatan sampling uap tekanan tinggi pabrik.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 8 dan mengantar menuju perangkat perpindahan kalor (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Membaca nilai h_2 dari tabel jenuh padahal uap setelah dicekik sudah berada di daerah panas lanjut.</p>
@@ -661,7 +661,7 @@
   <h4>Poin bahasan</h4><p>Perbedaan entalpi besar antara uap ekstraksi dan air cair; penentuan rasio massa ekstraksi uap y agar campuran keluar tepat sebagai cairan jenuh.</p>
   <h4>Definisi &amp; notasi</h4><p>y·h_uap + (1 − y)·h_air = h_f_keluar; rujukan Moran et al. (2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) samakan tekanan seluruh aliran masuk dan keluar, 2) baca h_uap, h_air, dan h_f_keluar, 3) selesaikan y = (h_f_keluar − h_air)/(h_uap − h_air).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pembangkit daya, hanya sekitar 15%–25% massa uap yang perlu diekstrak untuk menaikkan suhu air umpan dari suhu kondensor ke suhu jenuh pemanas. Latihan: sebutkan syarat tekanan ketiga pipa yang terhubung pada open feedwater heater.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika uap ekstraksi masuk pada h_uap = 2.800 kJ/kg, air umpan dingin pada h_air = 200 kJ/kg, dan campuran keluar jenuh pada h_f_keluar = 700 kJ/kg, maka fraksi ekstraksi uap y = (700 − 200) / (2.800 − 200) = 0,192 (19,2%). Latihan: sebutkan syarat tekanan ketiga pipa yang terhubung pada open feedwater heater.</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci siklus regeneratif penuh (milik Buku 66).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ekstraksi turbin Bab 5E dengan pemanas air umpan.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan suhu uap dan suhu air secara langsung tanpa menggunakan entalpi (mengabaikan kalor laten pengembunan).</p>
@@ -1060,7 +1060,7 @@
   <h4>Poin bahasan</h4><p>Urutan 1→2 (kompresor 1), 2→3 (intercooler ke T_1), 3→4 (kompresor 2); perhitungan kerja total dan kalor intercooler.</p>
   <h4>Definisi &amp; notasi</h4><p>Ẇ_total = Ẇ_C1 + Ẇ_C2; Q̇_IC = ṁ(h_2a − h_3); rujukan Borgnakke &amp; Sonntag (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) bagi rasio tekanan menjadi PR_1 = PR_2 = √PR_total, 2) hitung daya aktual tiap tahap menggunakan η_C, 3) hitung beban pendingin intercooler Q̇_IC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kompresi udara dari 100 kPa ke 600 kPa (PR = 6) dalam dua tahap (masing-masing PR ≈ 2,45) pada ṁ = 0,5 kg/s dengan intercooling ke 300 K menekan daya dan suhu keluar secara signifikan dibanding satu tahap 126,0 kW. Latihan: hitung besar P_x optimum untuk PR total = 9 (kunci: 300 kPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kompresi udara dari 100 kPa ke 600 kPa (PR = 6) dalam dua tahap (masing-masing PR ≈ 2,45) pada ṁ = 0,5 kg/s dengan intercooling ke 300 K menekan daya dan suhu keluar secara signifikan dibanding satu tahap 126,0 kW. Latihan: hitung beban pendingin intercooler Q̇_IC dan daya dua tahap aktual pada data PR = 6 di atas dengan η_C = 0,80 (kunci: PR tiap tahap 2,45, T_2a = 409,4 K, Q̇_IC = 55,0 kW, dan Ẇ_total = 109,9 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak merancang tangki separator kondensat antar-tahap.</p>
   <h4>Keterkaitan</h4><p>Memperluas pengantar subbab 6D menjadi perhitungan rangkaian lengkap.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan efisiensi dua tahap sama dengan 1 tahap dengan hanya mengalikan rasio tekanan.</p>
@@ -1200,7 +1200,7 @@
   <h4>Poin bahasan</h4><p>Bentuk umum dE_CV/dt = Q̇ − Ẇ + Σṁ_in·θ_in − Σṁ_out·θ_out; kapan dm_CV/dt ≠ 0 (mis. pengisian tangki udara kompresor atau pengosongan boiler).</p>
   <h4>Definisi &amp; notasi</h4><p>m_2·u_2 − m_1·u_1 = Q − W + m_in·h_in − m_out·h_out; rujukan Cengel et al. (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) periksa apakah tekanan/massa dalam batas berubah terhadap waktu, 2) jika ya, gunakan bentuk integral waktu (energi dalam u di dalam tangki, entalpi h di jalur pipa!), 3) jangan gunakan SFEE murni.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pengisian tangki udara tekan kosong secara cepat (adiabatik) menaikkan suhu udara di dalam tangki menjadi T_2 = k·T_in (untuk gas ideal, 1,4×300 = 420 K!). Latihan: jelaskan mengapa energi di dalam tangki diwakili oleh u sedangkan aliran pipa diwakili oleh h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tangki kaku adiabatik yang semula berisi udara m_1 = 1,0 kg (u_1 = 214,0 kJ/kg) diisi tambahan m_in = 2,0 kg udara dari saluran berentalpi h_in = 300,0 kJ/kg tanpa kerja poros (W = 0), menghasilkan massa akhir m_2 = 3,0 kg dan energi dalam akhir u_2 = (1,0×214,0 + 2,0×300,0) / 3,0 = 271,3 kJ/kg. Latihan: jelaskan mengapa energi di dalam tangki diwakili oleh u sedangkan aliran pipa diwakili oleh h.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika pengosongan tangki bertahap (ODE numerik).</p>
   <h4>Keterkaitan</h4><p>Menegaskan batas domain dari asumsi tunak Bab 1D.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus SFEE aliran tunak pada kasus pengisian botol oksigen atau kompresor tangki.</p>
@@ -1350,11 +1350,11 @@
   <summary><h3>A. Kasus 1: Modul Udara Tekan Industri (Kompresor + Aftercooler + Katup)</h3></summary>
   <p><strong>Catatan:</strong> Subbab 18A mengulas kasus 1: modul udara tekan industri (kompresor + aftercooler + katup) dalam kerangka studi kasus terpadu aliran tunak skala industri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis jalur pasok udara tekan 0,5 kg/s mulai dari isapan atmosfer hingga titik pemakaian.</p>
-  <h4>Poin bahasan</h4><p>Titik 1 (100 kPa, 300 K) → kompresor η_C = 0,80 PR = 6 → titik 2a (600 kPa, 550,7 K) → aftercooler ke 310 K → katup pengurang tekanan ke 400 kPa.</p>
+  <h4>Tujuan</h4><p>Menganalisis jalur pasok udara tekan baru 0,8 kg/s mulai dari isapan atmosfer hingga titik pemakaian.</p>
+  <h4>Poin bahasan</h4><p>Titik 1 (100 kPa, 305 K) → kompresor η_C = 0,82 PR = 5 → titik 2a (500 kPa, 522,2 K) → aftercooler ke 315 K → katup pengurang tekanan ke 350 kPa.</p>
   <h4>Definisi &amp; notasi</h4><p>Penggabungan Bab 6B, 8B, dan 14A; rujukan Cengel et al. (2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung daya kompresor Ẇ_C, 2) hitung kalor buang aftercooler Q̇_out, 3) evaluasi perubahan suhu melintasi katup cekik (ideal ΔT ≈ 0 vs gas nyata).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: daya kompresor tercatat 126,0 kW dan beban pendingin aftercooler mencapai 121,0 kW — hampir seluruh energi listrik yang masuk kompresor berubah menjadi panas yang wajib dibuang! Latihan: hitung penghematan daya jika rasio tekanan ditekan dari 6 ke 4 (kunci: turun sekitar 33 kW).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: daya kompresor tercatat 174,6 kW (T_2s = 483,1 K, T_2a = 522,2 K) dan beban pendingin aftercooler mencapai 166,6 kW — hampir seluruh daya listrik poros berubah menjadi panas yang wajib dibuang! Latihan: hitung penghematan daya jika rasio tekanan ditekan dari 5 ke 4 pada aliran 0,8 kg/s ini (kunci: daya turun menjadi 145,3 kW sehingga hemat 29,3 kW; catatan: pada data Bab 6B PR 6→4 penghematannya 34,4 kW).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kehilangan tekanan jaringan pipa udara tekan pabrik.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 6, 8, dan 14 dalam satu sistem industri nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengira udara tekan menyimpan energi panas yang dapat dipakai terus tanpa pendinginan aftercooler.</p>
@@ -1379,10 +1379,10 @@
   <p><strong>Catatan:</strong> Subbab 18C mengulas kasus 3: pemanfaatan kalor buang air panas ke udara pengering dalam kerangka studi kasus terpadu aliran tunak skala industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan pompa, penukar kalor, dan saluran udara untuk sistem pengeringan industri.</p>
-  <h4>Poin bahasan</h4><p>Air panas 2,0 kg/s didinginkan 90→40 °C melepas 418,6 kW untuk memanaskan udara 10 kg/s dari 25 °C ke 66,7 °C; evaluasi potensi rugi isolasi.</p>
+  <h4>Poin bahasan</h4><p>Air panas 1,5 kg/s didinginkan 85→45 °C melepas 251,2 kW untuk memanaskan udara pengering 8,0 kg/s dari 28 °C ke 59,2 °C; evaluasi potensi rugi isolasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Penggabungan Bab 10A, 10D, dan 11D; rujukan Borgnakke &amp; Sonntag (2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung Q̇ lepas sisi air, 2) tentukan T_out udara tanpa rugi isolasi, 3) bandingkan dengan skenario rugi kalor 28,6 kW (6,8%).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila rugi isolasi sebesar 28,6 kW terjadi pada sisi udara/casing penukar kalor, suhu udara keluar turun dari 66,7 °C ke sekitar 63,8 °C. Latihan: hitung berapa liter/jam tambahan uap yang diperlukan bila udara wajib tepat 66,7 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1) hitung Q̇ lepas sisi air, 2) tentukan T_out udara tanpa rugi isolasi, 3) bandingkan dengan skenario rugi kalor 15,0 kW (6,0%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila rugi isolasi sebesar 15,0 kW terjadi pada casing penukar kalor, suhu udara keluar turun dari 59,2 °C menjadi 57,4 °C. Latihan: hitung laju aliran air panas minimum jika udara wajib mencapai tepat 59,2 °C dengan rugi 15,0 kW tetap ada.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kurva psikrometrik pengeringan bahan pangan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan perpindahan kalor tekanan konstan dengan aplikasi proses.</p>
   <h4>Kesalahan umum</h4><p>Melupakan evaluasi rugi isolasi pada suhu air panas 90 °C di lingkungan luar.</p>
