@@ -2,6656 +2,1839 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> Korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pabrik; biaya korosi secara global pengantar; klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bawah tanah); korosi versus erosi versus oksidasi; mengapa insinyur material selalu menghitung korosi sejak awal. TIDAK membahas elektrokimia korosi (milik Buku 14 (Material dan Metalurgi)), tidak membahas proteksi dan pelapisan (milik Buku 20 (Material dan Metalurgi) dan Buku 21 (Material dan Metalurgi)), dan tidak membahas cara pengelasan yang memicu sensitasi (milik Buku 17 (Material dan Metalurgi))</p>
+<p><strong>Batas Cakupan:</strong> Korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pabrik; biaya korosi secara global pengantar; klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bawah tanah); korosi versus erosi versus oksidasi; mengapa insinyur material selalu menghitung korosi sejak awal. TIDAK membahas elektrokimia korosi (milik Buku 14 (Material dan Metalurgi)), tidak membahas proteksi dan pelapisan (milik Buku 20 (Material dan Metalurgi) dan Buku 21 (Material dan Metalurgi)), dan tidak membahas cara pengelasan yang memicu sensitasi (milik Buku 17 (Material dan Metalurgi)).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Mengapa Korosi Menjadi Ancaman Terbesar Material Teknik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan korosi sebagai masalah kerusakan material yang berdampak pada keselamatan, biaya, dan keandalan infrastruktur. Pembahasan mencakup pengenalan, arena terjadinya korosi, perbedaan laju kerusakan, dan pertimbangan desain tanpa menguraikan teknik elektrokimia, proteksi, pelapisan, atau pengelasan.</p>
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pengertian korosi sebagai kerusakan material akibat reaksi dengan lingkungannya</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat membedakan korosi dari kerusakan material yang tidak disebabkan oleh reaksi dengan lingkungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi.</p>
-
+  <p>Pembaca mampu menjelaskan korosi sebagai kerusakan atau penurunan mutu material akibat interaksi dan reaksi dengan lingkungannya serta mengenali bahwa proses tersebut dapat mengurangi fungsi komponen [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Korosi mengubah material dari kondisi yang dirancang sehingga sifat atau kemampuannya menjalankan fungsi dapat menurun. Dampaknya bergantung pada material, lingkungan, bentuk komponen, dan lama pemakaian. Kerusakan mekanis seperti benturan dapat terjadi bersamaan dengan korosi, tetapi tidak dengan sendirinya merupakan korosi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Korosi</em> adalah kerusakan material akibat reaksi dengan lingkungannya. <em>Material</em> mencakup bahan pembentuk komponen, sedangkan <em>lingkungan</em> mencakup kondisi yang berkontak atau berinteraksi dengannya selama penggunaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penilaian awal berbasis kehilangan massa kupon, laju korosi dinyatakan dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Di sini W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan kupon dalam cm², dan t adalah lama pengujian dalam jam. Prosedur ringkasnya ialah mencatat massa awal, memaparkan kupon selama waktu yang ditentukan, mengukur kehilangan massa, lalu menghitung CR dengan satuan yang konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. Perhitungannya adalah CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun atau 15,2 mpy; jadi, laju korosi kupon tersebut adalah 0,386 mm/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengertian dan pengukuran awal kerusakan, bukan mekanisme elektrokimia, pemilihan proteksi, pelapisan, atau proses pengelasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pengertian dasar ini menjadi landasan untuk mengenali lokasi korosi, menilai perbedaan bentuk dan lajunya, serta mempertimbangkan dampaknya dalam desain komponen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Jembatan, kapal, pipa, tangki, dan pabrik sebagai arena korosi sehari-hari</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah pembaca dapat menghubungkan paparan lingkungan pada fasilitas nyata dengan potensi kerusakan material.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi jembatan, kapal, pipa, tangki, dan pabrik sebagai contoh fasilitas yang materialnya berinteraksi dengan lingkungan dan dapat mengalami korosi [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jembatan terpapar cuaca dan kondisi setempat; kapal berhadapan dengan lingkungan laut; pipa dan tangki menghadapi lingkungan di sisi luar maupun sisi yang bersentuhan dengan fluida; sementara pabrik memiliki beragam kondisi operasi dan paparan. Ragam paparan membuat inspeksi dan pencatatan kondisi menjadi bagian penting dari pengelolaan aset.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Paparan</em> adalah kondisi lingkungan yang dialami permukaan material selama penggunaan. <em>Kupon uji</em> adalah spesimen material yang digunakan untuk pengamatan atau pengukuran dalam kondisi tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pemetaan awal dilakukan dengan mencatat lokasi komponen, material, kondisi paparan, waktu pengamatan, serta temuan visual. Bila digunakan kupon uji, kehilangan massanya dapat diolah dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); hasil kupon merupakan data pengujian untuk kondisi paparan yang dicatat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh nyata: pada inspeksi rutin sebuah tangki baja, ditemukan karat permukaan pada bagian yang terpapar cuaca. Jawaban: temuan tersebut perlu dicatat bersama lokasi, kondisi paparan, dan tanggal pemeriksaan; karat menjadi indikasi yang perlu dinilai lebih lanjut, tetapi pengamatan visual saja tidak menetapkan laju korosi numerik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini mengenalkan arena dan konteks paparan korosi, bukan merinci rancangan sistem inspeksi industri, metode proteksi, atau pilihan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pengenalan fasilitas nyata membantu pembaca menghubungkan definisi korosi dengan persoalan keselamatan dan keandalan yang dibahas pada laju kerusakan serta desain awal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Pemisahan cakupan: pengantar korosi vs elektrokimia (Buku 14), proteksi/pelapisan (Buku 20–21), dan las (Buku 17)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat menempatkan pengantar korosi dalam cakupan buku tanpa menganggapnya sebagai uraian teknis bidang terkait.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan cakupan pengantar korosi dalam bab ini dari elektrokimia pada Buku 14, proteksi dan pelapisan pada Buku 20–21, serta pengelasan pada Buku 17 [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Bab ini berfokus pada pengertian korosi, konteks kerusakan, contoh fasilitas, dan alasan mempertimbangkannya sejak desain. Elektrokimia, proteksi dan pelapisan, serta pengelasan merupakan pokok bahasan terkait yang dialokasikan pada buku tersendiri, bukan materi untuk dibahas secara terperinci di sini.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Cakupan</em> adalah batas materi yang dibahas dalam suatu bagian. Rujukan Buku 14, Buku 20–21, dan Buku 17 menunjukkan pemisahan topik dalam rangkaian pembelajaran, bukan rumus atau prosedur yang diterapkan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tidak ada rumus khusus untuk menetapkan batas cakupan. Prosedur belajar yang digunakan ialah mengidentifikasi pertanyaan, mencocokkannya dengan topik bab ini, lalu mengarahkan bahasan teknis yang lebih rinci ke buku terkait.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Latihan: seorang pembaca ingin mengetahui mekanisme elektrokimia korosi dan sekaligus memperoleh pengantar tentang alasan komponen perlu dipertimbangkan terhadap korosi. Jawaban: mekanisme elektrokimia dirujuk ke Buku 14, sedangkan alasan dan konteks umum dibahas di bab ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bab ini tidak membahas detail elektrokimia korosi, detail metode proteksi atau pelapisan, maupun pengelasan sebagai pemicu sensitasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pemisahan materi membantu pembaca mengikuti urutan pembelajaran: memahami ancaman korosi terlebih dahulu, lalu mempelajari topik teknis terkait pada buku yang ditetapkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Perbedaan laju korosi yang lambat (karat seragam) dan kegagalan mendadak</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menguji kemampuan pembaca membedakan kerusakan yang tampak berkembang perlahan dari kegagalan yang terjadi mendadak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan perbedaan antara kehilangan material yang berlangsung bertahap dan kegagalan mendadak, serta memahami bahwa laju korosi rata-rata tidak dengan sendirinya meramalkan waktu kegagalan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Karat seragam dapat menunjukkan kehilangan material yang tersebar dan berlangsung bertahap. Namun, komponen dapat gagal mendadak bila kerusakan setempat, beban, kondisi operasi, atau sisa kemampuan menahan beban mencapai keadaan kritis. Karena itu, satu nilai laju rata-rata tidak menggambarkan seluruh kondisi komponen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Karat seragam</em> adalah bentuk kerusakan yang relatif merata pada permukaan. <em>CR</em> menyatakan laju korosi dalam mm/tahun, sedangkan <em>CA</em> adalah kelonggaran korosi yang disediakan dalam desain, dinyatakan dalam mm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk perkiraan sederhana berdasarkan kehilangan massa, CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Perkiraan umur berdasarkan kelonggaran korosi adalah umur (tahun) = CA (mm) / CR (mm/tahun). Perkiraan ini mengandaikan laju tetap dan tidak menggantikan pemeriksaan kondisi aktual atau penilaian keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bila CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil hitung sederhana adalah sekitar 7,77 tahun, tetapi angka tersebut bukan jaminan waktu aman karena laju dapat berubah dan kerusakan setempat dapat menyebabkan kegagalan lebih cepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas perbedaan konseptual dan perkiraan sederhana, bukan analisis rinci mekanisme kegagalan, perhitungan kekuatan struktur, atau penentuan interval inspeksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pemahaman mengenai batas perkiraan laju korosi memperkuat alasan untuk memasukkan kondisi layanan dan konsekuensi kegagalan dalam pertimbangan desain.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Alasan insinyur material wajib memperhitungkan korosi sejak tahap desain awal</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah pembaca mampu mengaitkan paparan lingkungan dan konsekuensi kerusakan dengan keputusan desain sejak awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa insinyur material perlu memperhitungkan korosi sejak tahap desain awal agar fungsi, keselamatan, keandalan, dan kebutuhan pemeliharaan komponen dapat dipertimbangkan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Keputusan awal tentang material, geometri, kondisi penggunaan, dan kebutuhan pemeliharaan dapat memengaruhi ketahanan serta kemudahan pemeriksaan komponen. Mengabaikan korosi berpotensi menambah biaya perbaikan, memperpendek umur guna, atau meningkatkan risiko gangguan dan kegagalan. Pertimbangan awal membantu tim desain mengenali kondisi layanan dan konsekuensi kerusakan sebelum komponen dibuat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Desain awal</em> adalah tahap ketika fungsi, bentuk, material, dan kondisi penggunaan komponen mulai ditetapkan. <em>Umur guna</em> adalah jangka waktu komponen diharapkan dapat memenuhi fungsi yang dirancang dengan kinerja yang dapat diterima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pertimbangan awal dimulai dengan menetapkan fungsi komponen, mendeskripsikan lingkungan dan kondisi operasinya, mengenali dampak jika terjadi kerusakan, lalu merencanakan cara penilaian dan pemeliharaan yang sesuai. Jika tersedia data kupon, CR dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan tetap mencatat batas penerapan data tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dalam desain awal tangki baja dengan kelonggaran korosi CA = 3,0 mm, data rujukan menunjukkan CR = 0,386 mm/tahun. Perkiraan sederhana umur berdasarkan kelonggaran itu adalah 3,0 / 0,386 = 7,77 tahun. Jawaban: hasilnya sekitar 7,77 tahun; insinyur perlu memperlakukannya sebagai perkiraan bersyarat dan mempertimbangkan kondisi layanan serta pemeriksaan, bukan sebagai umur pasti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menguraikan alasan dan langkah pertimbangan umum dalam desain, bukan menetapkan material untuk aplikasi tertentu atau merinci metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: dari Karat ke Katastrof: Pengantar Korosi untuk dipakai pada bab berikutnya, "Mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Dengan menggabungkan pengertian korosi, contoh fasilitas, dan keterbatasan perkiraan laju, insinyur dapat menempatkan risiko korosi sebagai pertimbangan sejak awal proses desain.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini; Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata; Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Skala Biaya Korosi Global dan Dampak Ekonomi Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara membedakan biaya korosi yang tampak langsung dari kerugian ekonomi yang muncul melalui gangguan operasi. Angka dan contoh digunakan untuk menjelaskan skala masalah serta pentingnya menilai biaya sepanjang umur aset.</p>
   <details>
-  <summary><h3>A. Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konsep biaya langsung (perbaikan, penggantian) vs biaya tidak langsung (downtime, kehilangan produksi)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada pengelompokan biaya yang timbul saat komponen terkorosi dan saat operasinya terganggu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan biaya langsung, seperti inspeksi, perbaikan, dan penggantian komponen, dari biaya tidak langsung, seperti downtime dan kehilangan produksi, serta menjelaskan mengapa biaya tidak langsung dapat lebih besar daripada biaya perbaikan; kerangka pembahasan mengacu pada [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian korosi ada di mana-mana: jembatan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Biaya langsung biasanya tercatat pada pengadaan material, tenaga kerja, dan pekerjaan perbaikan. Biaya tidak langsung dapat mencakup pendapatan yang hilang selama penghentian, keterlambatan pengiriman, penggunaan fasilitas alternatif, dan biaya memulai kembali operasi. Penilaian perlu menghindari penghitungan ganda atas pos yang saling tumpang tindih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Biaya langsung (C<sub>langsung</sub>) adalah pengeluaran yang berkaitan langsung dengan pemeriksaan, perbaikan, atau penggantian. Biaya tidak langsung (C<sub>tidak langsung</sub>) adalah kerugian tambahan akibat gangguan operasi. Biaya total kejadian (C<sub>total</sub>) merupakan jumlah biaya yang relevan dari kedua kelompok tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan C<sub>total</sub> = C<sub>langsung</sub> + C<sub>tidak langsung</sub>. Catat durasi penghentian, lalu perkirakan kehilangan produksi dengan mengalikan jumlah unit yang tidak diproduksi dengan margin kontribusi per unit; tambahkan hanya biaya lain yang dapat dibuktikan dan belum tercakup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh ilustratif: perbaikan komponen menelan biaya 12 juta rupiah dan penghentian selama satu sif menyebabkan kehilangan margin produksi sebesar 30 juta rupiah. Jawaban eksplisit: biaya langsung adalah 12 juta rupiah, biaya tidak langsung adalah 30 juta rupiah, dan biaya total kejadian adalah 42 juta rupiah. Angka ini merupakan asumsi latihan, bukan data industri yang diklaim terukur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab berikutnya ("Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan hanya mengelompokkan dan memperkirakan dampak ekonomi; tidak membahas detail elektrokimia korosi, proteksi atau pelapisan, maupun pengelasan pemicu sensitasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan meletakkan bekal bagi seluruh rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ke depan, hasilnya diteruskan ke "Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Pembedaan ini menjadi dasar untuk memahami estimasi skala biaya pada subbab B serta alasan investasi pencegahan dan inspeksi pada subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Persentase estimasi biaya korosi terhadap PDB negara industri (~3%–4% PDB menurut kajian klasik)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan makna estimasi biaya korosi sebagai ukuran ekonomi agregat, bukan tagihan tunggal yang dapat diterapkan sama pada setiap negara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan bahwa kajian klasik mengemukakan estimasi biaya korosi sekitar 3%–4% dari PDB negara industri, serta menyebutkan keterbatasan membandingkan angka tersebut antarnegara dan antarperiode; pembahasan merujuk pada [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan korosi ada di mana-mana: jembatan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Persentase terhadap PDB menunjukkan besarnya dampak ekonomi pada tingkat makro, tetapi hasilnya dipengaruhi oleh definisi biaya, cakupan sektor, metode pengumpulan data, dan tahun pengamatan. Karena itu, rentang 3%–4% perlu diperlakukan sebagai estimasi dari kajian klasik, bukan angka universal atau nilai terkini yang pasti berlaku bagi semua negara industri.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>PDB adalah nilai total barang dan jasa akhir yang dihasilkan dalam suatu perekonomian selama periode tertentu. Rasio biaya korosi terhadap PDB dinyatakan sebagai persentase: biaya korosi yang diestimasi dibandingkan dengan PDB pada cakupan dan periode yang sepadan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Persentase estimasi = (biaya korosi yang dihitung ÷ PDB pada periode yang sama) × 100%. Sebelum menafsirkan hasil, periksa batas sektor, jenis biaya yang dihitung, tahun harga, dan kemungkinan penghitungan ganda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh aritmetika ilustratif: jika PDB suatu negara diasumsikan 1.000 triliun rupiah, rentang 3%–4% setara dengan 30–40 triliun rupiah. Jawaban eksplisit: batas bawah adalah 30 triliun rupiah dan batas atas adalah 40 triliun rupiah. Ini penerapan matematis rentang kajian klasik, bukan estimasi PDB atau biaya korosi aktual suatu negara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rentang tersebut tidak digunakan sebagai ramalan biaya nasional saat ini dan tidak menggantikan analisis berdasarkan data sektor, wilayah, serta tahun tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korosi sumuran dan celah menyerang lokal tanpa tanda luas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perspektif makro pada subbab ini melengkapi penghitungan biaya kejadian pada subbab A dan memberikan konteks bagi keputusan investasi pada subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>C. Contoh sederhana estimasi biaya kehilangan masa pakai akibat ketebalan berkurang lebih cepat</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menguji cara mengubah laju kehilangan ketebalan menjadi perkiraan masa pakai dan membedakan hasil hitung dari prediksi operasional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
+  <p>Pembaca mampu menghitung perkiraan umur berdasarkan kelonggaran korosi dan laju korosi, lalu menjelaskan bahwa ketebalan yang berkurang lebih cepat mempersingkat masa pakai serta dapat meningkatkan biaya penggantian; pendekatan pengukuran dan perhitungan merujuk pada [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kegagalan model korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perkiraan sederhana menghubungkan kelonggaran korosi yang tersedia dengan laju kehilangan ketebalan. Hasilnya merupakan estimasi awal: kondisi operasi, variasi laju korosi, batas ketebalan minimum, dan ketidakpastian pengukuran dapat mengubah keputusan masa pakai sebenarnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>CA adalah kelonggaran korosi dalam milimeter, CR adalah laju korosi dalam milimeter per tahun, dan t adalah perkiraan waktu dalam tahun. Untuk pengukuran kupon kehilangan massa, W adalah kehilangan massa dalam miligram, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan dalam cm², dan t<sub>jam</sub> adalah lama paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Perkiraan umur sederhana: t = CA ÷ CR. Laju korosi kupon: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) ÷ (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); konversi yang digunakan adalah 1 mpy = 0,0254 mm/tahun. Hitung CR dari data kupon, lalu bagi CA dengan CR untuk memperoleh perkiraan umur sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t<sub>jam</sub> = 720 jam (30 hari). CR = (87,6 × 500) ÷ (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jika CA = 3,0 mm, umur sederhana = 3,0 ÷ 0,386 = 7,77 tahun. Jawaban eksplisit: hasil hitungnya 7,77 tahun, dengan asumsi laju tetap; angka ini bukan jaminan umur aman aktual.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ini menganggap laju korosi tetap dan tidak menggantikan inspeksi, penilaian ketebalan minimum, atau evaluasi teknis atas kondisi aset.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perkiraan kehilangan masa pakai dapat digunakan sebagai masukan bagi perbandingan biaya siklus hidup pada subbab E dan penentuan prioritas inspeksi pada subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>D. Mengapa investasi pemilihan material dan inspeksi dini jauh lebih hemat dibanding kegagalan darurat</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai bagaimana pengeluaran pencegahan yang direncanakan dapat dibandingkan dengan biaya langsung dan tidak langsung dari kegagalan darurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan bahwa pemilihan material yang sesuai dan inspeksi dini berpotensi mengurangi kemungkinan serta dampak kegagalan, dan mampu membandingkan biaya pencegahan dengan biaya kegagalan berdasarkan asumsi yang dinyatakan; pembahasan merujuk pada [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Keputusan material sebaiknya mempertimbangkan kondisi layanan, kebutuhan umur, ketersediaan, dan biaya pemeliharaan. Inspeksi terencana dapat membantu menemukan perubahan kondisi sebelum memicu penghentian tak terencana. Manfaat ekonominya bergantung pada kualitas data, efektivitas tindakan, dan konsekuensi kegagalan yang mungkin terjadi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biaya pencegahan (C<sub>pencegahan</sub>) mencakup biaya tambahan pemilihan material dan inspeksi terencana. Biaya kegagalan (C<sub>kegagalan</sub>) mencakup perbaikan darurat serta kerugian operasi yang relevan. Penghematan bersih yang diperkirakan adalah biaya kegagalan yang dihindari dikurangi biaya pencegahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan C<sub>pencegahan</sub> dengan pengurangan risiko yang dinilai: penghematan bersih sederhana = biaya kegagalan yang diharapkan sebelum tindakan − biaya kegagalan yang diharapkan setelah tindakan − C<sub>pencegahan</sub>. Nyatakan peluang dan dampak sebagai asumsi, lalu uji hasilnya terhadap rentang skenario yang masuk akal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ilustratif: peluang kegagalan tahunan diasumsikan turun dari 10% menjadi 3% setelah tindakan, dengan dampak biaya 100 juta rupiah per kejadian; biaya tambahan tindakan adalah 4 juta rupiah per tahun. Biaya kegagalan yang diharapkan turun dari 10 juta menjadi 3 juta rupiah per tahun. Jawaban eksplisit: penghematan bersih yang diperkirakan adalah 10 − 3 − 4 = 3 juta rupiah per tahun. Nilai peluang dan biaya adalah asumsi latihan, bukan angka universal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbandingan sederhana ini tidak menetapkan material tertentu dan tidak membahas detail proteksi atau pelapisan; hasil keputusan memerlukan data layanan dan konsekuensi aset yang relevan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kerangka ini menerapkan pembedaan biaya langsung dan tidak langsung pada subbab A serta membantu mengoreksi keputusan yang hanya berfokus pada harga awal pada subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>E. Kesalahan manajemen yang hanya melihat harga beli material awal tanpa biaya siklus hidup</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini mengidentifikasi risiko keputusan pengadaan yang membandingkan harga beli saja dan mengabaikan biaya selama umur aset.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa harga beli awal saja tidak cukup untuk memilih material, serta menyusun perbandingan sederhana yang memasukkan inspeksi, pemeliharaan, penggantian, dan dampak gangguan operasi; pembahasan ekonomi siklus hidup merujuk pada [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Material dengan harga awal lebih rendah belum tentu menghasilkan biaya total lebih rendah apabila memerlukan inspeksi atau penggantian lebih sering. Perbandingan yang adil menggunakan cakupan layanan, umur evaluasi, asumsi pemeliharaan, dan perlakuan nilai waktu uang yang konsisten. Keputusan juga perlu mempertimbangkan konsekuensi gangguan operasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya siklus hidup adalah gabungan biaya awal dan biaya relevan selama periode evaluasi. Untuk perbandingan sederhana, C<sub>siklus hidup</sub> mencakup harga beli, inspeksi, pemeliharaan, penggantian, dan biaya gangguan yang diperkirakan; setiap komponen harus ditetapkan agar tidak terjadi penghitungan ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan C<sub>siklus hidup</sub> = C<sub>awal</sub> + C<sub>inspeksi</sub> + C<sub>pemeliharaan</sub> + C<sub>penggantian</sub> + C<sub>gangguan</sub> untuk perbandingan nominal sederhana. Samakan periode evaluasi dan, jika diperlukan, diskontokan arus biaya masa depan dengan metode yang dinyatakan secara konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ilustratif selama 10 tahun: pilihan A berharga awal 80 juta rupiah, memerlukan 20 juta rupiah untuk inspeksi dan pemeliharaan, serta 30 juta rupiah untuk satu penggantian. Pilihan B berharga awal 100 juta rupiah, dengan 15 juta rupiah untuk inspeksi dan pemeliharaan serta tanpa penggantian pada asumsi latihan. Jawaban eksplisit: biaya nominal pilihan A adalah 80 + 20 + 30 = 130 juta rupiah, sedangkan pilihan B adalah 100 + 15 = 115 juta rupiah; pilihan B lebih rendah 15 juta rupiah pada asumsi tersebut. Angka ini tidak mencakup diskonto atau biaya gangguan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh tidak menetapkan pilihan material yang sesuai untuk layanan tertentu dan tidak memasukkan diskonto, inflasi, atau risiko yang belum dikuantifikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Analisis ini menggabungkan konsep biaya pada subbab A, estimasi umur pada subbab C, dan pertimbangan pencegahan pada subbab D untuk mendukung keputusan pengadaan yang lebih menyeluruh.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Korosi versus Erosi versus Oksidasi Suhu Tinggi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedakan tiga mekanisme kerusakan material berdasarkan lingkungan, penyebab utama, dan ciri yang dapat diamati. Contoh angka digunakan untuk menunjukkan cara menghitung laju korosi kupon dan perkiraan umur berdasarkan kelonggaran korosi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>A. Definisi korosi basah (lingkungan berair/elektrolit) pada suhu sekitar</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada pengenalan korosi yang berlangsung ketika logam terpapar lingkungan berair pada suhu sekitar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
+  <p>Menjelaskan korosi basah sebagai penurunan mutu logam akibat interaksinya dengan lingkungan berair atau elektrolit pada suhu sekitar, serta membedakannya dari kerusakan mekanis. [S1]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Korosi basah melibatkan lingkungan yang mengandung air dan dapat menghantarkan ion, misalnya air tawar, air laut, atau kondensat. Kerusakan dapat tampak sebagai penipisan merata, lubang setempat, atau produk korosi pada permukaan. Bentuk visual saja belum cukup untuk menetapkan penyebab tanpa mempertimbangkan kondisi operasi dan pemeriksaan material.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Laju korosi kupon, CR, dinyatakan dalam mm/tahun. Besaran W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan kupon dalam cm², dan t adalah waktu paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Untuk mengukur, catat massa kupon sebelum dan sesudah paparan, tentukan luas terpapar, massa jenis, dan lama paparan, lalu masukkan nilainya ke rumus. Konversi yang setara ialah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kupon baja karbon kehilangan massa 500 mg setelah 720 jam, dengan ρ = 7,87 g/cm³ dan A = 20 cm². CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas definisi, pengamatan, dan pengukuran kehilangan massa secara umum; tidak membahas detail elektrokimia, proteksi, pelapisan, atau pengelasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem inhibitor membentuk lapisan tipis penghambat reaksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (proteksi katodik: anoda korban atau arus paksa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perbedaan antara kehilangan material akibat lingkungan berair dan kehilangan akibat tumbukan mekanis menjadi dasar pembandingan dengan erosi pada subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>B. Definisi erosi mekanis akibat tumbukan partikel padat atau kecepatan fluida tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menitikberatkan pada jejak kerusakan yang berkaitan dengan tumbukan partikel atau aliran berkecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
+  <p>Menjelaskan erosi sebagai hilangnya material terutama akibat aksi mekanis tumbukan partikel padat atau aliran fluida berkecepatan tinggi. [S2]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Erosi mekanis dapat terjadi ketika partikel padat terbawa aliran dan menumbuk permukaan, atau ketika fluida bergerak dengan kecepatan tinggi sehingga menimbulkan pengikisan. Ciri yang mungkin dijumpai meliputi alur searah aliran, permukaan tergerus, atau kerusakan terkonsentrasi pada belokan dan penyempitan. Pola tersebut perlu dinilai bersama kondisi operasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Erosi adalah kehilangan atau perubahan bentuk material akibat interaksi mekanis dengan partikel atau fluida. Kecepatan aliran dapat dinyatakan sebagai v, misalnya dalam m/s; nilai v saja tidak cukup untuk menentukan tingkat erosi tanpa informasi material, geometri, dan karakter aliran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Penilaian awal dilakukan dengan memetakan lokasi dan arah kerusakan, mencatat kondisi aliran serta keberadaan partikel, lalu membandingkan ketebalan pada titik terdampak dengan titik acuan. Tidak ada satu rumus universal dalam subbab ini untuk menghitung erosi dari kecepatan saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada inspeksi pipa yang mengalirkan cairan berpartikel, penipisan paling nyata ditemukan di sisi luar belokan dan alurnya searah aliran. Jawaban: pola tersebut konsisten dengan dugaan erosi akibat tumbukan partikel, tetapi perlu dikonfirmasi melalui pemeriksaan kondisi operasi dan permukaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini mencakup pengenalan erosi mekanis dan pemeriksaan indikatif; tidak menguraikan perhitungan desain aliran atau tindakan proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Erosi dapat bekerja bersamaan dengan korosi basah apabila aliran mengikis produk korosi atau lapisan permukaan, sebagaimana dibahas pada subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>C. Definisi oksidasi kering suhu tinggi dan pembentukan kerak oksida (scale)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan oksidasi suhu tinggi dari korosi basah dengan memperhatikan kondisi kering dan kerak oksida.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan oksidasi kering suhu tinggi sebagai reaksi material dengan oksigen atau gas pengoksidasi pada temperatur tinggi, yang dapat menghasilkan kerak oksida atau scale. [S1]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dalam lingkungan suhu tinggi yang relatif kering, permukaan logam dapat bereaksi dengan gas pengoksidasi dan membentuk lapisan oksida. Kerak dapat melekat atau terkelupas; kondisi, komposisi, dan pertumbuhan kerak memengaruhi perlindungan yang diberikannya. Oksidasi kering berbeda dari korosi basah karena berlangsung tanpa lingkungan elektrolit berair sebagai ciri utamanya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Scale adalah kerak oksida yang terbentuk di permukaan material selama paparan suhu tinggi. Δm dapat dipakai untuk menyatakan perubahan massa spesimen, tetapi nilainya perlu ditafsirkan hati-hati karena kerak yang terlepas dapat mengubah hasil penimbangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pengamatan umum mencakup pencatatan temperatur dan waktu paparan, inspeksi kerak, serta pengukuran perubahan massa bila metode pengujian memungkinkan. Penimbangan sebelum dan sesudah paparan harus mencatat apakah kerak yang terlepas ikut dikumpulkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: komponen baja yang bekerja pada gas panas menunjukkan kerak gelap setelah paparan, tanpa bukti lingkungan berair selama operasi. Jawaban: kerak tersebut dapat mengindikasikan oksidasi kering suhu tinggi; pemeriksaan komposisi kerak dan riwayat temperatur diperlukan untuk menguatkan penilaian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengertian oksidasi suhu tinggi dan scale secara umum; tidak membahas rancangan paduan, detail perlindungan permukaan, atau prosedur pengelasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inhibitor membentuk lapisan tipis penghambat reaksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kerak oksida dapat menjadi petunjuk pembeda terhadap produk korosi basah, sedangkan pengelupasan oleh aliran dapat menghubungkan oksidasi permukaan dengan kerusakan erosi–korosi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>D. Efek gabungan erosi–korosi ketika lapisan pelindung terkelupas oleh aliran</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai kemungkinan interaksi antara pengikisan mekanis oleh aliran dan serangan korosif pada permukaan yang terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bahwa erosi–korosi dapat terjadi ketika aliran mengikis atau mengelupas lapisan permukaan sehingga material kembali terpapar lingkungan korosif. [S2]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Efek gabungan dapat lebih merusak daripada erosi atau korosi yang dinilai secara terpisah: aliran menghilangkan produk atau lapisan permukaan, lalu lingkungan menyerang bagian yang terbuka; aliran berikutnya dapat kembali mengikis permukaan tersebut. Indikasi dapat berupa penipisan terarah, permukaan tidak rata, dan lokasi kerusakan yang berhubungan dengan turbulensi atau perubahan arah aliran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Erosi–korosi adalah istilah untuk kehilangan material akibat kontribusi gabungan proses mekanis oleh aliran dan interaksi korosif dengan lingkungan. Istilah ini tidak berarti bahwa setiap penipisan di dalam pipa pasti disebabkan oleh mekanisme gabungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan peta ketebalan, kondisi permukaan, riwayat aliran, dan sifat lingkungan pada titik terdampak dengan area pembanding. Pisahkan bukti kerusakan mekanis dari bukti paparan korosif sebelum menyimpulkan adanya kontribusi gabungan; laju kupon korosi tidak dengan sendirinya mengukur seluruh kontribusi erosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem seng galvanis terkorosi lebih dulu melindungi baja pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada belokan pipa berair yang membawa partikel, ditemukan penipisan terarah dan produk korosi yang tidak merata. Jawaban: erosi–korosi patut dipertimbangkan karena partikel dan aliran dapat mengikis permukaan, sementara lingkungan berair dapat berkontribusi pada korosi; inspeksi dan data operasi dibutuhkan untuk memastikan diagnosis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas interaksi mekanisme dan cara pemeriksaan indikatif, bukan detail elektrokimia atau pemilihan metode proteksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem inhibitor membentuk lapisan tipis penghambat reaksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pembedaan visual dan penyebab utama pada subbab E membantu menyusun diagnosis awal, tetapi kesimpulan tetap perlu didukung pemeriksaan kondisi lapangan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>E. Tabel pembeda ciri visual, penyebab utama, dan contoh lapangan ketiga mekanisme</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan ciri visual, penyebab utama, dan contoh lapangan untuk membantu menyaring dugaan mekanisme kerusakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan korosi basah, erosi mekanis, dan oksidasi kering suhu tinggi menggunakan ciri visual, penyebab utama, serta contoh lapangan sebagai petunjuk awal. [S2]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tabel berikut merangkum ciri yang lazim dijumpai. Ciri visual merupakan petunjuk, bukan bukti tunggal untuk memastikan mekanisme.</p>
+  <table>
+    <thead>
+      <tr><th>Mekanisme</th><th>Ciri visual</th><th>Penyebab utama</th><th>Contoh lapangan</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Korosi basah</td><td>Produk korosi, penipisan merata atau lubang setempat</td><td>Interaksi logam dengan lingkungan berair atau elektrolit</td><td>Kupon baja karbon terpapar air proses</td></tr>
+      <tr><td>Erosi mekanis</td><td>Alur atau permukaan tergerus searah aliran; penipisan lokal</td><td>Tumbukan partikel padat atau aliran fluida berkecepatan tinggi</td><td>Belokan pipa yang membawa cairan berpartikel</td></tr>
+      <tr><td>Oksidasi kering suhu tinggi</td><td>Kerak oksida atau scale pada permukaan panas</td><td>Reaksi permukaan dengan oksigen atau gas pengoksidasi pada suhu tinggi</td><td>Komponen baja yang terpapar gas panas</td></tr>
+    </tbody>
+  </table>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketiga mekanisme merujuk pada penyebab dominan yang berbeda: lingkungan berair untuk korosi basah, aksi mekanis aliran atau partikel untuk erosi, dan reaksi dengan gas pengoksidasi pada suhu tinggi untuk oksidasi kering. Dalam kondisi operasi nyata, lebih dari satu mekanisme dapat berkontribusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan tabel sebagai penyaring awal, lalu catat lokasi dan pola kerusakan, kondisi lingkungan, temperatur, serta kondisi aliran. Untuk kupon korosi, gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); jangan menafsirkan angka itu sebagai ukuran langsung laju erosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh lanjutan: bila kelonggaran korosi CA = 3,0 mm dan CR = 0,386 mm/tahun, perkiraan umur berdasarkan pembagian sederhana ialah 3,0 / 0,386 = 7,77 tahun. Jawaban: perkiraan aritmetisnya 7,77 tahun, dengan asumsi laju tetap dan tanpa faktor lain; nilai ini bukan jaminan umur layanan aktual.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tabel ini menyediakan pembeda kualitatif untuk pengenalan awal, bukan diagnosis final, kriteria penerimaan, atau rekomendasi proteksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem seng galvanis terkorosi lebih dulu melindungi baja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proteksi katodik: anoda korban atau arus paksa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pembandingan ini merangkum konsep subbab A sampai D dan membantu mengarahkan pemeriksaan lanjutan pada mekanisme yang paling sesuai dengan bukti lapangan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Pendalaman: biaya korosi secara global pengantar". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inhibitor membentuk lapisan tipis penghambat reaksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: biaya korosi secara global pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung biaya korosi secara global pengantar; Batas keabsahan dan kegagalan model biaya korosi secara global pengantar; Salah tafsir yang lazim mengenai biaya korosi secara global pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: biaya korosi secara global pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Klasifikasi Korosi Berdasarkan Lingkungan (Atmosfer, Air, Tanah, Kimia)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan lingkungan atmosfer, air, tanah, dan bahan kimia proses sebagai dasar untuk mengenali kondisi yang dapat mempercepat kerusakan logam. Angka pada contoh yang dinyatakan ilustratif digunakan untuk latihan, sedangkan perhitungan kupon mengikuti rumus dan data yang dicantumkan.</p>
   <details>
-  <summary><h3>A. Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Korosi atmosferik: perbedaan udara pedesaan, perkotaan, industri, dan pesisir laut</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada paparan udara, kelembapan, dan kontaminan yang membedakan tingkat agresivitas atmosfer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian pendalaman: biaya korosi secara global pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya korosi secara global pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan atmosfer pedesaan, perkotaan, industri, dan pesisir laut berdasarkan kelembapan serta kontaminan yang mungkin hadir, tanpa menganggap satu kategori selalu memiliki laju korosi yang sama di semua lokasi [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biaya korosi secara global pengantar dalam pendalaman: biaya korosi secara global pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Atmosfer pedesaan umumnya memiliki kadar kontaminan industri dan garam laut yang lebih rendah, tetapi kelembapan dan waktu permukaan basah tetap berpengaruh. Udara perkotaan dapat membawa partikulat dan polutan dari lalu lintas serta kegiatan pembakaran. Atmosfer industri berpotensi mengandung kontaminan proses atau gas pencemar yang komposisinya bergantung pada fasilitas dan kondisi setempat. Atmosfer pesisir membawa aerosol garam; endapan garam yang lembap dapat meningkatkan agresivitas paparan. Jarak dari pantai saja tidak cukup untuk menetapkan tingkat paparan karena arah angin, hujan, bentuk bangunan, dan perlindungan lokasi ikut berpengaruh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya korosi secara global pengantar sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Korosi atmosferik adalah kerusakan logam akibat paparan atmosfer, termasuk siklus pembasahan dan pengeringan serta zat yang mengendap pada permukaan. W adalah kehilangan massa kupon dalam mg, ρ adalah massa jenis logam dalam g/cm³, A adalah luas permukaan kupon dalam cm², dan t adalah lama paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya korosi secara global pengantar diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya korosi secara global pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penilaian kuantitatif dengan kupon, hitung laju korosi rata-rata menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Siapkan kupon dengan bahan dan kondisi permukaan yang diketahui, paparkan pada lokasi yang mewakili, catat lama paparan, lalu ukur kehilangan massa dengan prosedur pembersihan dan penimbangan yang konsisten. Catat pula kondisi lokasi, termasuk kelembapan, endapan, dan lama permukaan basah; satu kupon tidak mewakili seluruh variasi mikroklimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya korosi secara global pengantar dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada biaya korosi secara global pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya korosi secara global pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya korosi secara global pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kasus ilustratif: kupon baja karbon kehilangan massa 500 mg setelah 720 jam; ρ = 7,87 g/cm³ dan A = 20 cm². CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jawaban: laju korosi rata-rata kupon selama periode uji adalah 0,386 mm/tahun; hasil ini menggambarkan kondisi lokasi dan periode uji, bukan angka universal untuk semua atmosfer pesisir atau industri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: biaya korosi secara global pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengaruh lingkungan atmosfer dan cara membandingkan paparan secara umum. Pembahasan tidak mencakup perincian mekanisme elektrokimia, rancangan proteksi atau pelapisan, maupun penetapan batas penerimaan untuk komponen tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya korosi secara global pengantar meletakkan bekal bagi seluruh rangkaian pendalaman: biaya korosi secara global pengantar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya korosi secara global pengantar sebagai bahan mentahnya.</p>
-
+  <p>Perbandingan atmosfer menjadi dasar untuk membedakan paparan udara dari paparan air dan tanah pada subbab berikutnya. Hasil pengamatan lingkungan dapat digunakan sebagai masukan awal dalam pemilihan material, bersama data desain dan kondisi operasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>B. Korosi dalam air tawar, air laut, dan air proses industri</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan jenis air berdasarkan kandungan terlarut, kondisi operasi, dan perubahan mutu selama pemakaian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian pendalaman: biaya korosi secara global pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi perbedaan penting antara air tawar, air laut, dan air proses industri, serta memahami bahwa komposisi dan kondisi operasi perlu dinilai sebelum membandingkan agresivitasnya [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: biaya korosi secara global pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Air tawar dapat berbeda menurut sumber, pH, oksigen terlarut, kesadahan, dan kandungan ion. Air laut mengandung garam terlarut dengan kadar yang relatif tinggi, tetapi suhu, aerasi, aliran, dan pengendapan juga memengaruhi perilaku material. Air proses industri dapat mengandung campuran zat terlarut, padatan, atau bahan kimia yang berubah sesuai proses, pengenceran, dan kontaminasi. Nama jenis air saja tidak cukup untuk memprediksi laju kerusakan; sampel harus mewakili titik dan kondisi operasi yang dinilai.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Air proses adalah air yang digunakan atau terbentuk dalam kegiatan industri dan dapat memiliki komposisi khusus. Kehilangan massa kupon dinyatakan sebagai W dalam mg, massa jenis sebagai ρ dalam g/cm³, luas terpapar sebagai A dalam cm², dan waktu paparan sebagai t dalam jam. CR menyatakan laju korosi rata-rata dalam mm/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rumus kupon adalah CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>), dengan 1 mpy = 0,0254 mm/tahun. Ambil sampel air pada kondisi operasi yang dicatat, ukur parameter relevan sesuai tujuan evaluasi, dan paparkan kupon dengan bahan serta geometri yang diketahui. Catat suhu, aliran, durasi, lokasi, dan perubahan proses; gunakan prosedur pembersihan kupon yang konsisten sebelum penimbangan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: biaya korosi secara global pengantar yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kasus ilustratif air proses: kupon baja karbon memiliki W = 120 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 120) / (7,87 × 20 × 720) = 0,093 mm/tahun (sekitar 3,66 mpy). Jawaban: laju korosi rata-rata kupon pada kondisi uji tersebut sekitar 0,093 mm/tahun; nilai ini tidak dapat langsung dianggap sebagai laju untuk semua air proses karena komposisi dan operasi dapat berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: biaya korosi secara global pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membandingkan kategori air dan menjelaskan pengukuran kupon secara umum. Subbab ini tidak menetapkan spesifikasi kimia untuk air tertentu atau memberikan rancangan perlakuan, proteksi, maupun pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perubahan mutu air dan lamanya kontak merupakan konteks penting saat menafsirkan hasil kupon. Prinsip pencatatan kondisi paparan ini juga berlaku saat membandingkan korosi bawah tanah dan lingkungan kimia proses.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>C. Korosi bawah tanah pada jaringan pipa akibat variasi kelembaban dan kadar garam tanah</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan variasi kondisi tanah sepanjang jalur pipa dan kebutuhan mencatat lokasi pengambilan data.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian pendalaman: biaya korosi secara global pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan bagaimana kelembapan dan kadar garam tanah dapat berbeda di sepanjang jaringan pipa, serta menghubungkan variasi tersebut dengan kebutuhan evaluasi lapangan yang mewakili kondisi setempat [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: biaya korosi secara global pengantar</li>
-    <li>Pokok kegagalan model biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tanah bukan media yang seragam: tekstur, pemadatan, drainase, kadar air, dan kandungan garam dapat berubah menurut kedalaman dan lokasi. Kelembapan memengaruhi lamanya permukaan pipa bersentuhan dengan air tanah, sedangkan garam terlarut dapat mengubah sifat lingkungan yang berkontak dengan logam. Timbunan, daerah tergenang, perubahan jenis tanah, serta pertemuan tanah dengan kondisi berbeda perlu dicatat sebagai variasi sepanjang jalur. Penilaian sebaiknya tidak menganggap satu sampel tanah mewakili seluruh jaringan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada pendalaman: biaya korosi secara global pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Korosi bawah tanah adalah kerusakan logam yang tertanam atau bersentuhan dengan tanah. Kadar air menyatakan jumlah air dalam sampel menurut metode pengukuran yang dipilih, sedangkan kadar garam perlu dinyatakan bersama metode dan dasar pelaporannya agar hasil antar lokasi dapat dibandingkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Petakan jalur dan pilih titik sampel yang mencakup perubahan jenis tanah, drainase, kedalaman, dan kondisi permukaan. Catat posisi, kedalaman, waktu, kelembapan, serta metode pengukuran kadar garam. Bila kupon digunakan, tentukan W, ρ, A, dan t dengan satuan konsisten, kemudian hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Tafsirkan hasil kupon bersama data tanah dan kondisi paparan, bukan sebagai ukuran tunggal untuk keseluruhan jaringan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kasus ilustratif: pada dua titik jalur, sampel tanah menunjukkan kadar air 8% dan 22% menurut metode yang sama; kadar garam terukur masing-masing 0,2% dan 1,1% dengan dasar pelaporan yang sama. Jawaban: titik kedua lebih lembap dan memiliki kadar garam terukur lebih tinggi, sehingga layak diprioritaskan untuk pemeriksaan tambahan; angka tersebut sendiri tidak cukup untuk menetapkan laju korosi atau umur pipa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: biaya korosi secara global pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada variasi kelembapan dan kadar garam serta pendekatan pencatatan kondisi tanah. Penilaian struktural jaringan, metode proteksi, dan desain atau pemilihan sistem pelapisan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: biaya korosi secara global pengantar dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pemetaan variasi tanah melengkapi perbandingan atmosfer dan air karena sama-sama menuntut pengamatan kondisi paparan yang mewakili. Data lapangan dari subbab ini dapat dimasukkan ke indikator awal pemilihan material pada subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>D. Korosi di lingkungan asam, basa, dan bahan kimia proses pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini mengutamakan identifikasi bahan kimia, konsentrasi, suhu, dan perubahan kondisi selama proses berlangsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian pendalaman: biaya korosi secara global pengantar. Pada akhir subbab, pembaca sanggup membedakan biaya korosi secara global pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: biaya korosi secara global pengantar.</p>
-
+  <p>Pembaca mampu membedakan lingkungan asam, basa, dan campuran bahan kimia proses sebagai kategori paparan yang memerlukan identifikasi kondisi operasi sebelum menilai kesesuaian logam [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biaya korosi secara global pengantar dalam pendalaman: biaya korosi secara global pengantar</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Lingkungan asam dan basa dibedakan berdasarkan sifat larutan, tetapi tingkat agresivitasnya tidak dapat ditetapkan hanya dari kategori tersebut. Jenis zat, konsentrasi, suhu, kandungan pengotor, aliran, serta lama kontak dapat mengubah hasil paparan. Bahan kimia proses pabrik dapat mengalami pencampuran, pengenceran, pemanasan, atau perubahan komposisi selama operasi maupun pembersihan. Catatan kondisi normal perlu dilengkapi dengan kemungkinan kondisi sementara yang relevan, seperti penyimpangan proses atau pergantian fluida.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lingkungan asam atau basa adalah larutan yang sifatnya dinyatakan dengan pengukuran yang sesuai, misalnya pH pada kondisi dan metode tertentu. Konsentrasi menyatakan jumlah zat terlarut menurut satuan pelaporan yang ditetapkan. Data pH tidak menggantikan identifikasi jenis bahan kimia, konsentrasi, suhu, dan kondisi operasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Buat daftar seluruh bahan kimia yang bersentuhan dengan komponen, termasuk rentang konsentrasi, suhu, durasi, serta kemungkinan campuran dan perubahan proses. Ambil sampel dengan prosedur keselamatan dan metode analisis yang sesuai. Jika kupon digunakan untuk pengukuran, hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>), lalu laporkan kondisi paparan bersama hasilnya agar perbandingan tidak terlepas dari konteks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kasus ilustratif: suatu kupon terpapar larutan proses pada pH 3,0 dan suhu 40 °C selama 720 jam. Data pH dan suhu saja belum cukup untuk menghitung laju korosi atau menetapkan kesesuaian logam karena jenis zat, konsentrasi, dan kehilangan massa belum diberikan. Jawaban: lengkapi identitas serta konsentrasi bahan kimia dan ukur kehilangan massa kupon; tanpa data itu, kesimpulan laju korosi numerik tidak dapat dibuat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biaya korosi secara global pengantar") dan subbab berikutnya ("Sintesis sementara mengenai biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengenalan kategori lingkungan kimia dan pencatatan kondisi proses. Pembahasan tidak memberikan prosedur penanganan bahan kimia berbahaya, rekomendasi material untuk zat tertentu, atau rincian mekanisme elektrokimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: biaya korosi secara global pengantar dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada biaya korosi secara global pengantar, kekeliruan khas pembaca adalah tertukar antara biaya korosi secara global pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Identifikasi bahan kimia dan kondisi operasi melengkapi penilaian atmosfer, air, dan tanah. Semua informasi tersebut menjadi masukan untuk penyaringan awal lingkungan sebelum pemilihan logam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>E. Indikator cepat membaca agresivitas lingkungan sebelum memilih logam</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menyatukan indikator lingkungan menjadi daftar saring awal, bukan pengganti verifikasi teknis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian pendalaman: biaya korosi secara global pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya korosi secara global pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun pemeriksaan awal yang membandingkan jenis paparan, kondisi operasi, bukti pengukuran, dan ketidakpastian sebelum menggunakan data tersebut dalam proses pemilihan logam [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biaya korosi secara global pengantar dalam pendalaman: biaya korosi secara global pengantar</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Indikator awal meliputi jenis lingkungan, kelembapan atau keberadaan air, kandungan garam dan kontaminan, suhu, aliran, durasi kontak, serta kemungkinan perubahan kondisi. Periksa apakah data berasal dari lokasi dan periode yang mewakili layanan yang direncanakan. Bandingkan hasil kupon hanya jika bahan, luas, waktu, metode pembersihan, dan satuannya jelas. Nilai numerik tidak boleh berdiri sendiri: rentang kondisi, variasi lokasi, konsekuensi kegagalan, dan kebutuhan verifikasi juga perlu dipertimbangkan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Agresivitas lingkungan adalah gambaran kualitatif atau kuantitatif tentang kecenderungan suatu kondisi paparan merusak logam tertentu. CR adalah laju korosi rata-rata kupon dalam mm/tahun; 1 mpy = 0,0254 mm/tahun. CA adalah kelonggaran korosi dalam mm bila nilai tersebut memang ditetapkan untuk perhitungan umur pakai sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm²</sub> × t<sub>jam</sub>). Untuk penyaringan awal, susun catatan jenis lingkungan, suhu, waktu basah atau kontak, komposisi yang diketahui, kondisi aliran, hasil pengukuran, dan ketidakpastian. Bila asumsi laju konstan dinilai layak untuk estimasi sederhana, umur berdasarkan kelonggaran korosi dapat dihitung sebagai umur (tahun) = CA (mm) / CR (mm/tahun). Estimasi ini bukan jaminan umur layanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kasus kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm dan laju dianggap konstan, umur sederhana = 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil hitungnya 0,386 mm/tahun dan estimasi sederhana 7,77 tahun; nilai umur tersebut tidak memperhitungkan perubahan lingkungan atau ketidakpastian laju sepanjang masa layanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Indikator cepat hanya membantu menyaring informasi lingkungan dan menandai kebutuhan data tambahan. Indikator ini tidak menggantikan kajian desain, evaluasi material untuk kondisi spesifik, atau verifikasi oleh pihak yang berwenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: biaya korosi secara global pengantar untuk dipakai pada bab berikutnya, "Teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: biaya korosi secara global pengantar dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini merangkum faktor atmosfer, air, tanah, dan bahan kimia proses yang dibahas sebelumnya. Hasil penyaringan dapat membantu menentukan pertanyaan dan data yang perlu disiapkan sebelum keputusan pemilihan logam dibuat.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme mengapa insinyur material selalu menghitung korosi sejak awal langkah demi langkah; Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata; Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal; Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Korosi Seragam (Uniform Corrosion) dan Estimasi Laju Kehilangan Tebal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengenali korosi seragam dan memperkirakan laju penipisan material dengan data yang terukur. Perhitungan umur pakai di sini merupakan estimasi awal dan tidak menggantikan evaluasi teknis atas kondisi serta persyaratan keselamatan peralatan.</p>
   <details>
-  <summary><h3>A. Mekanisme mengapa insinyur material selalu menghitung korosi sejak awal langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Ciri visual korosi seragam dan mengapa jenis ini paling mudah diprediksi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada pengenalan penipisan yang relatif merata di permukaan logam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa insinyur material selalu menghitung korosi sejak awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat mengenali ciri visual korosi seragam dan menjelaskan mengapa kehilangan tebal rata-rata lebih mudah diperkirakan dibandingkan serangan lokal yang tidak merata [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme mengapa insinyur material selalu menghitung korosi sejak awal langkah demi langkah dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Korosi seragam tampak sebagai perubahan permukaan dan penipisan yang menyebar pada area luas, tanpa satu titik serangan yang jauh lebih dalam daripada bagian sekitarnya. Jenis ini relatif mudah diprediksi karena laju rata-rata dari kupon atau pengukuran berkala dapat dipakai untuk memperkirakan perubahan tebal, dengan asumsi kondisi paparan tetap sebanding.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa insinyur material selalu menghitung korosi sejak awal dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — mengapa insinyur material selalu menghitung korosi sejak awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Korosi seragam adalah penurunan tebal logam yang relatif merata pada permukaan terpapar. Laju korosi, CR, menyatakan kehilangan tebal per satuan waktu; kehilangan tebal selama selang waktu tertentu dinyatakan sebagai Δt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa insinyur material selalu menghitung korosi sejak awal bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa insinyur material selalu menghitung korosi sejak awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa permukaan pada area yang cukup luas, catat perubahan dan lokasi pengukuran, lalu bandingkan hasil pengukuran tebal dari waktu ke waktu. Gunakan nilai kehilangan tebal rata-rata untuk mengestimasi CR hanya jika data menunjukkan penipisan yang cukup merata; pemeriksaan setempat tetap diperlukan untuk mencari bagian yang lebih tipis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal diambil kasus yang memuat mengapa insinyur material selalu menghitung korosi sejak awal, lalu mengapa insinyur material selalu menghitung korosi sejak awal dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa insinyur material selalu menghitung korosi sejak awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa insinyur material selalu menghitung korosi sejak awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pelat memiliki tebal 10,0 mm pada awal pengamatan dan 9,8 mm setahun kemudian, dengan penipisan yang tampak merata. Kehilangan tebalnya 0,2 mm, sehingga laju rata-ratanya 0,2 mm/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Ruang subbab berikutnya ("Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak membahas mekanisme elektrokimia maupun metode perlindungan dan pelapisan. Tampilan yang tampak merata juga tidak membuktikan bahwa seluruh permukaan memiliki tebal yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa insinyur material selalu menghitung korosi sejak awal meletakkan bekal bagi seluruh rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Ke depan, hasilnya diteruskan ke "Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa insinyur material selalu menghitung korosi sejak awal, kekeliruan khas pembaca adalah tertukar antara mengapa insinyur material selalu menghitung korosi sejak awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pengenalan visual menjadi dasar untuk memilih satuan laju korosi pada subbab B dan menilai apakah asumsi penipisan merata layak digunakan pada estimasi umur pakai di subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Satuan laju korosi dalam mm/tahun dan mils per tahun (mpy) beserta konversinya</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan konsistensi satuan saat membandingkan laju kehilangan tebal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa insinyur material selalu menghitung korosi sejak awal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat menggunakan satuan mm/tahun dan mpy serta mengonversi keduanya dengan faktor yang benar [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>CR dalam mm/tahun menyatakan penurunan tebal dalam milimeter selama satu tahun. Mpy berarti mil per tahun, dengan satu mil setara 0,001 inci; hubungan konversi yang digunakan ialah 1 mpy = 0,0254 mm/tahun, atau 1 mm/tahun ≈ 39,37 mpy.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa insinyur material selalu menghitung korosi sejak awal dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — mengapa insinyur material selalu menghitung korosi sejak awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>CR adalah laju korosi dalam mm/tahun atau mpy. Simbol ≈ menunjukkan nilai pendekatan karena hasil konversi dapat dibulatkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa insinyur material selalu menghitung korosi sejak awal bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa insinyur material selalu menghitung korosi sejak awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengubah mpy menjadi mm/tahun, kalikan nilai mpy dengan 0,0254. Untuk mengubah mm/tahun menjadi mpy, bagi nilai mm/tahun dengan 0,0254 atau kalikan dengan 39,37. Pastikan angka yang dibandingkan menggunakan satuan yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal diambil kasus yang memuat mengapa insinyur material selalu menghitung korosi sejak awal, lalu mengapa insinyur material selalu menghitung korosi sejak awal dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa insinyur material selalu menghitung korosi sejak awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa insinyur material selalu menghitung korosi sejak awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: laju 15,2 mpy dikonversi menjadi 15,2 × 0,0254 = 0,38608 mm/tahun, atau sekitar 0,386 mm/tahun. Sebaliknya, 0,386 mm/tahun ÷ 0,0254 ≈ 15,2 mpy.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme mengapa insinyur material selalu menghitung korosi sejak awal langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konversi ini hanya menyetarakan satuan laju kehilangan tebal dan tidak menilai apakah laju tersebut dapat diterima untuk suatu peralatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mengapa insinyur material selalu menghitung korosi sejak awal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mengapa insinyur material selalu menghitung korosi sejak awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa insinyur material selalu menghitung korosi sejak awal, kekeliruan khas pembaca adalah tertukar antara mengapa insinyur material selalu menghitung korosi sejak awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Satuan yang konsisten diperlukan untuk menghitung umur pakai dari kelonggaran korosi pada subbab C serta mengubah kehilangan massa kupon menjadi penurunan tebal pada subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal</h3></summary>
-
+  <summary><h3>C. Perhitungan sederhana umur pakai pelat baja dari kelonggaran korosi (corrosion allowance)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menggunakan kelonggaran korosi sebagai dasar estimasi sederhana, bukan sebagai jaminan masa operasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Pada akhir subbab, pembaca sanggup membedakan mengapa insinyur material selalu menghitung korosi sejak awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal.</p>
-
+  <p>Pembaca dapat memperkirakan umur pakai berdasarkan kelonggaran korosi dan laju kehilangan tebal dengan satuan yang sesuai [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Pokok kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kelonggaran korosi, atau corrosion allowance (CA), adalah tebal tambahan yang disediakan untuk mengakomodasi kehilangan tebal selama masa layanan yang direncanakan. Estimasi umur sederhana menganggap laju korosi konstan dan seluruh CA dapat digunakan untuk kehilangan tebal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa insinyur material selalu menghitung korosi sejak awal dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (mengapa insinyur material selalu menghitung korosi sejak awal) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>CA adalah kelonggaran tebal dalam mm, CR adalah laju korosi dalam mm/tahun, dan umur estimasi adalah hasil pembagian CA dengan CR dalam tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa insinyur material selalu menghitung korosi sejak awal bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa insinyur material selalu menghitung korosi sejak awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan umur estimasi = CA ÷ CR. Samakan satuan tebal CA dengan satuan laju, periksa apakah laju yang digunakan mewakili kondisi layanan, lalu hitung hasilnya. Estimasi ini tidak memasukkan batas tebal minimum atau perubahan kondisi operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal diambil kasus yang memuat mengapa insinyur material selalu menghitung korosi sejak awal, lalu mengapa insinyur material selalu menghitung korosi sejak awal dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa insinyur material selalu menghitung korosi sejak awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa insinyur material selalu menghitung korosi sejak awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika CA = 3,0 mm dan CR = 0,386 mm/tahun, umur estimasi = 3,0 ÷ 0,386 = 7,77 tahun. Jawaban eksplisit: umur pakai sederhana yang dihitung adalah sekitar 7,77 tahun, dengan asumsi laju tetap dan seluruh CA tersedia untuk kehilangan tebal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Ruang subbab sebelumnya ("Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hasil pembagian ini bukan persetujuan untuk terus mengoperasikan peralatan sampai akhir periode. Keputusan nyata perlu mempertimbangkan tebal aktual, tebal minimum yang diizinkan, ketidakpastian pengukuran, dan persyaratan pemeriksaan yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mengapa insinyur material selalu menghitung korosi sejak awal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mengapa insinyur material selalu menghitung korosi sejak awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa insinyur material selalu menghitung korosi sejak awal, kekeliruan khas pembaca adalah tertukar antara mengapa insinyur material selalu menghitung korosi sejak awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhitungan umur pakai bergantung pada CR yang dapat dinyatakan dalam mm/tahun atau dikonversi dari mpy sebagaimana dijelaskan pada subbab B; subbab D menunjukkan salah satu cara memperoleh CR dari kehilangan massa kupon.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal</h3></summary>
-
+  <summary><h3>D. Contoh numerik: kehilangan massa pelat baja dan konversi ke penurunan ketebalan tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menelusuri perhitungan dari kehilangan massa kupon baja karbon hingga laju penurunan tebal per tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa insinyur material selalu menghitung korosi sejak awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat menghitung laju korosi dalam mm/tahun dari kehilangan massa, luas kupon, massa jenis, dan waktu paparan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perhitungan kupon menghubungkan kehilangan massa selama paparan dengan penurunan tebal rata-rata. Hasilnya merupakan estimasi laju untuk kondisi dan periode pengujian tersebut, bukan jaminan bahwa laju di semua bagian atau sepanjang masa layanan sama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa insinyur material selalu menghitung korosi sejak awal, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (mengapa insinyur material selalu menghitung korosi sejak awal) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan kupon dalam cm², dan t adalah waktu paparan dalam jam. CR dinyatakan dalam mm/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa insinyur material selalu menghitung korosi sejak awal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa insinyur material selalu menghitung korosi sejak awal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rumus laju korosi kupon terverifikasi: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Masukkan nilai dengan satuan yang ditetapkan, hitung CR, lalu konversikan ke mpy jika diperlukan dengan membagi nilai mm/tahun dengan 0,0254.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal yang memuat mengapa insinyur material selalu menghitung korosi sejak awal: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada mengapa insinyur material selalu menghitung korosi sejak awal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa insinyur material selalu menghitung korosi sejak awal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa insinyur material selalu menghitung korosi sejak awal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban eksplisit: kehilangan tebal tahunan yang diperkirakan adalah 0,386 mm/tahun, berdasarkan data kupon tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh ini tidak memperhitungkan variasi laju selama waktu paparan, ketidakseragaman kondisi permukaan, maupun ketidakpastian penimbangan dan pengukuran luas. Nilai dari kupon tidak dengan sendirinya menetapkan batas aman operasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mengapa insinyur material selalu menghitung korosi sejak awal" sebagai bekal masuk; tanpa bekal itu, mengapa insinyur material selalu menghitung korosi sejak awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa insinyur material selalu menghitung korosi sejak awal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Nilai CR hasil contoh dapat dipakai dalam estimasi umur sederhana pada subbab C setelah satuannya disamakan dan asumsi penerapannya diperiksa.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal</h3></summary>
-
+  <summary><h3>E. Kapan korosi seragam dapat ditoleransi versus kapan wajib diganti materialnya</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan penilaian penipisan yang masih memenuhi persyaratan dari kondisi yang memerlukan tindakan penggantian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Pada akhir subbab, pembaca sanggup membedakan mengapa insinyur material selalu menghitung korosi sejak awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal.</p>
-
+  <p>Pembaca dapat menjelaskan kriteria umum untuk menoleransi korosi seragam atau menyimpulkan bahwa komponen perlu diganti berdasarkan kondisi dan persyaratan teknis [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Korosi seragam mungkin dapat dikelola selama tebal aktual masih memenuhi tebal minimum yang disyaratkan, laju kehilangan tebal dapat dipantau, dan estimasi sisa masa layanan dapat diterima oleh penanggung jawab teknis. Penggantian atau tindakan teknik lain diperlukan apabila tebal berada di bawah batas minimum yang berlaku, kemampuan menahan beban atau fungsi komponen tidak lagi memenuhi persyaratan, atau ketidakpastian kondisi membuat kelayakan tidak dapat dipastikan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa insinyur material selalu menghitung korosi sejak awal dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — mengapa insinyur material selalu menghitung korosi sejak awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tebal aktual adalah hasil pengukuran pada waktu pemeriksaan. Tebal minimum adalah batas yang ditetapkan oleh desain, standar, atau evaluasi teknis yang berlaku; batas ini tidak dapat ditentukan hanya dari laju korosi rata-rata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa insinyur material selalu menghitung korosi sejak awal bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa insinyur material selalu menghitung korosi sejak awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan tebal aktual yang telah diverifikasi dengan tebal minimum yang berlaku, tinjau tren pengukuran dan CR, lalu nilai sisa kelonggaran serta masa layanan yang diperlukan. Jika hasil menunjukkan tebal kurang dari batas, atau data tidak cukup untuk membuktikan kecukupan, hentikan asumsi bahwa komponen dapat ditoleransi dan lakukan evaluasi serta tindakan yang disetujui pihak berwenang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal diambil kasus yang memuat mengapa insinyur material selalu menghitung korosi sejak awal, lalu mengapa insinyur material selalu menghitung korosi sejak awal dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa insinyur material selalu menghitung korosi sejak awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa insinyur material selalu menghitung korosi sejak awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pelat memiliki tebal aktual 8,0 mm, sedangkan evaluasi teknis yang berlaku menetapkan tebal minimum 7,0 mm. Jawaban eksplisit: selisih tebal sebesar 1,0 mm saja belum cukup untuk menyatakan komponen layak; laju korosi, masa layanan yang dibutuhkan, dan persyaratan pemeriksaan harus ditinjau. Jika pengukuran terverifikasi menunjukkan tebal 6,8 mm, yaitu di bawah batas minimum tersebut, komponen tidak memenuhi batas dan harus ditangani melalui penggantian atau tindakan lain yang disetujui secara teknis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa insinyur material selalu menghitung korosi sejak awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan tebal minimum, jadwal pemeriksaan, atau keputusan kelayakan untuk peralatan tertentu. Penilaian tersebut harus mengikuti standar dan persyaratan desain yang relevan serta dilakukan oleh personel yang berwenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mengapa insinyur material selalu menghitung korosi sejak awal" sebagai bekal masuk; tanpa bekal itu, mengapa insinyur material selalu menghitung korosi sejak awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa insinyur material selalu menghitung korosi sejak awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa insinyur material selalu menghitung korosi sejak awal, kekeliruan khas pembaca adalah tertukar antara mengapa insinyur material selalu menghitung korosi sejak awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Keputusan toleransi memerlukan data inspeksi yang dapat dipercaya dan estimasi CR dari subbab sebelumnya; umur hasil perhitungan sederhana harus selalu dibandingkan dengan kebutuhan layanan dan batas teknis yang berlaku.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mengapa insinyur material selalu menghitung korosi sejak awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa insinyur material selalu menghitung korosi sejak awal secara tepat dalam rangkaian teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa insinyur material selalu menghitung korosi sejak awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa insinyur material selalu menghitung korosi sejak awal dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa insinyur material selalu menghitung korosi sejak awal dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — mengapa insinyur material selalu menghitung korosi sejak awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa insinyur material selalu menghitung korosi sejak awal bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa insinyur material selalu menghitung korosi sejak awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal diambil kasus yang memuat mengapa insinyur material selalu menghitung korosi sejak awal, lalu mengapa insinyur material selalu menghitung korosi sejak awal dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa insinyur material selalu menghitung korosi sejak awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa insinyur material selalu menghitung korosi sejak awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mengapa insinyur material selalu menghitung korosi sejak awal" sebagai bekal masuk; tanpa bekal itu, mengapa insinyur material selalu menghitung korosi sejak awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait mengapa insinyur material selalu menghitung korosi sejak awal dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa insinyur material selalu menghitung korosi sejak awal, kekeliruan khas pembaca adalah tertukar antara mengapa insinyur material selalu menghitung korosi sejak awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme korosi versus erosi versus oksidasi langkah demi langkah; Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi; Penerapan korosi versus erosi versus oksidasi pada kasus nyata; Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Korosi Galvanik: Risiko Pertemuan Dua Logam Berbeda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan risiko korosi yang muncul ketika dua logam berbeda saling terhubung dalam lingkungan yang dapat menghantarkan listrik. Pembahasan berfokus pada pengenalan pasangan logam, pengaruh geometri, contoh lapangan, dan keputusan desain awal tanpa menguraikan mekanisme elektrokimia secara terperinci.</p>
   <details>
-  <summary><h3>A. Mekanisme korosi versus erosi versus oksidasi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Gambaran makro korosi galvanik saat dua logam berbeda terhubung dalam elektrolit</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat mengenali tiga syarat umum korosi galvanik: dua logam berbeda, hubungan listrik, dan elektrolit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Pada akhir subbab, pembaca sanggup membedakan korosi versus erosi versus oksidasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi.</p>
-
+  <p>Menjelaskan gambaran makro korosi galvanik dan mengenali kondisi yang memungkinkan satu logam mengalami kerusakan lebih cepat daripada logam pasangannya [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme korosi versus erosi versus oksidasi langkah demi langkah dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Korosi galvanik dapat terjadi ketika dua logam berbeda terhubung secara listrik dan keduanya bersentuhan dengan elektrolit, misalnya air laut atau air yang mengandung garam. Pada pasangan tersebut, logam yang lebih aktif cenderung mengalami pelarutan dan kerusakan lebih cepat, sedangkan logam yang lebih mulia cenderung menjadi tempat berlangsungnya reaksi katodik. Istilah ini menjelaskan kecenderungan umum, bukan jaminan bahwa kerusakan akan terjadi pada laju tertentu; kondisi lingkungan, luas permukaan, dan rancangan sambungan turut berpengaruh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi versus erosi versus oksidasi, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Pasangan galvanik</em> adalah dua logam berbeda yang terhubung secara listrik dalam lingkungan elektrolit. <em>Elektrolit</em> adalah cairan atau lapisan lembap yang dapat menghantarkan ion. <em>Anoda</em> dan <em>katoda</em> dalam konteks pengamatan makro masing-masing merujuk pada bagian yang cenderung mengalami pelarutan dan bagian tempat berlangsungnya reaksi katodik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi versus erosi versus oksidasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi versus erosi versus oksidasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menilai kehilangan massa kupon dalam pengujian korosi umum, laju korosi dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas permukaan dalam cm², dan t sebagai waktu dalam jam. Hubungan konversinya adalah 1 mpy = 0,0254 mm/tahun. Rumus kupon ini tidak dengan sendirinya memprediksi laju korosi galvanik suatu sambungan; pengujian harus mewakili pasangan logam dan lingkungan yang dikaji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi yang memuat korosi versus erosi versus oksidasi: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi versus erosi versus oksidasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi versus erosi versus oksidasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi versus erosi versus oksidasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon yang diuji selama 720 jam (30 hari) memiliki W = 500 mg, ρ = 7,87 g/cm³, dan A = 20 cm². Perhitungannya adalah CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jawaban: laju korosi kupon berdasarkan data tersebut adalah 0,386 mm/tahun; angka ini bukan laju korosi galvanik yang dapat diterapkan langsung pada pasangan logam lain.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membatasi pembahasan pada gambaran makro dan pengenalan kondisi pemicu. Penurunan elektrokimia terperinci, pemilihan sistem proteksi, dan rincian pelapisan dibahas di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi versus erosi versus oksidasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi versus erosi versus oksidasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Gambaran makro ini menjadi dasar untuk memahami perbedaan tingkat kemuliaan logam pada Subbab B dan pengaruh luas permukaan pada Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi</h3></summary>
-
+  <summary><h3>B. Konsep umum logam lebih mulia vs logam lebih aktif</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai kemampuan pembaca membedakan kecenderungan relatif logam lebih mulia dan lebih aktif tanpa menurunkan persamaan elektrokimia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi versus erosi versus oksidasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguraikan makna umum istilah logam lebih mulia dan lebih aktif serta menggunakannya sebagai petunjuk awal saat menilai pasangan logam berbeda [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung korosi versus erosi versus oksidasi pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dalam suatu lingkungan tertentu, logam yang lebih mulia umumnya lebih tahan terhadap pelarutan dibandingkan logam yang lebih aktif. Jika keduanya terhubung dalam elektrolit, logam yang lebih aktif dapat mengalami kerusakan lebih cepat. Urutan relatif ini bergantung pada lingkungan; karena itu, tabel atau urutan galvanik harus dibaca sesuai kondisi pengukuran dan bukan dianggap sebagai peringkat universal untuk semua situasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Lebih mulia</em> menyatakan kecenderungan relatif untuk lebih tahan terhadap pelarutan dalam lingkungan yang dinilai. <em>Lebih aktif</em> menyatakan kecenderungan relatif untuk lebih mudah mengalami pelarutan dalam pasangan dan lingkungan tersebut. Istilah “relatif” penting: hasil penilaian berlaku untuk pasangan dan kondisi yang dibandingkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak diperlukan rumus untuk klasifikasi awal. Prosedurnya adalah mengidentifikasi kedua logam, menentukan apakah ada hubungan listrik dan elektrolit, lalu memeriksa data kompatibilitas atau urutan galvanik yang sesuai dengan lingkungan layanan. Gunakan hasil tersebut sebagai penyaring risiko, bukan sebagai nilai kuantitatif laju korosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bila baja karbon dan tembaga dihubungkan dalam lingkungan lembap yang mengandung garam, pasangan tersebut perlu ditinjau karena tembaga umumnya lebih mulia daripada baja karbon. Jawaban: baja karbon adalah anggota pasangan yang patut dicurigai mengalami percepatan kerusakan; besar lajunya tidak dapat ditentukan hanya dari urutan kemuliaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme korosi versus erosi versus oksidasi langkah demi langkah") dan subbab berikutnya ("Penerapan korosi versus erosi versus oksidasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini hanya membahas konsep relatif logam lebih mulia dan lebih aktif. Penurunan elektrokimia terperinci, termasuk materi khusus Buku 14, tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme korosi versus erosi versus oksidasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan korosi versus erosi versus oksidasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
+  <p>Konsep ini membantu mengenali logam yang berisiko menjadi anoda, sedangkan Subbab C menjelaskan bagaimana perbandingan luas permukaan dapat memperbesar dampak kerusakan setempat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan korosi versus erosi versus oksidasi pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pengaruh rasio luas permukaan (katoda besar–anoda kecil) pada laju kerusakan baut/paku keling</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat menandai sambungan kecil yang terhubung pada permukaan logam lebih mulia yang jauh lebih luas sebagai risiko desain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Pada akhir subbab, pembaca sanggup membedakan korosi versus erosi versus oksidasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi.</p>
-
+  <p>Menjelaskan mengapa rasio luas permukaan katoda yang besar terhadap anoda yang kecil dapat meningkatkan risiko kerusakan setempat pada baut atau paku keling yang lebih aktif [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan korosi versus erosi versus oksidasi pada kasus nyata dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Dalam pasangan galvanik, luas relatif kedua permukaan memengaruhi seberapa terkonsentrasi dampak korosi pada bagian yang lebih aktif. Jika permukaan katodik yang lebih mulia jauh lebih besar daripada permukaan anodik yang lebih aktif, kerusakan berpotensi terkonsentrasi pada area anoda yang kecil. Kepala baut, batang baut, atau paku keling yang terpapar elektrolit dapat menjadi titik kritis bila ukurannya kecil dibandingkan permukaan logam pasangannya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi versus erosi versus oksidasi, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio luas permukaan dapat dinyatakan secara sederhana sebagai A<sub>katoda</sub>/A<sub>anoda</sub>. Nilai rasio yang besar menandakan luas katoda jauh melebihi luas anoda, tetapi rasio ini saja tidak cukup untuk menghitung laju korosi atau umur sambungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi versus erosi versus oksidasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi versus erosi versus oksidasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan awal, ukur atau perkirakan luas permukaan relevan yang terpapar, lalu bandingkan A<sub>katoda</sub> dengan A<sub>anoda</sub>. Tandai konfigurasi katoda besar–anoda kecil sebagai risiko tinggi untuk ditinjau lebih lanjut. Hindari mengubah rasio luas menjadi angka laju korosi tanpa data pengujian yang sesuai dengan bahan dan lingkungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi yang memuat korosi versus erosi versus oksidasi: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi versus erosi versus oksidasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi versus erosi versus oksidasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi versus erosi versus oksidasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh hipotetis: permukaan logam katodik yang terpapar seluas 100 cm² terhubung dengan baut aktif yang memiliki luas terpapar 2 cm². A<sub>katoda</sub>/A<sub>anoda</sub> = 100/2 = 50. Jawaban: rasio 50:1 merupakan konfigurasi katoda besar–anoda kecil yang patut diwaspadai; angka tersebut menunjukkan perbandingan luas, bukan faktor pengali laju korosi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengaruh kualitatif rasio luas pada risiko kerusakan baut dan paku keling. Perhitungan laju korosi galvanik dan rincian perlindungan permukaan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi versus erosi versus oksidasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (retak korosi tegangan butuh tegangan tarik dan lingkungan khas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Risiko rasio luas membantu menilai sambungan lapangan pada Subbab D dan menjadi pertimbangan dalam langkah desain awal pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi</h3></summary>
-
+  <summary><h3>D. Contoh lapangan pada kapal, atap logam, dan sambungan pipa tembaga–baja</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat menghubungkan keberadaan logam berbeda, kelembapan, dan bentuk sambungan dengan lokasi risiko di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi versus erosi versus oksidasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali situasi pada kapal, atap logam, dan sambungan pipa tembaga–baja yang layak diperiksa karena dapat membentuk pasangan galvanik [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pada kapal, sambungan atau pengikat dari logam berbeda dapat terpapar air laut yang bertindak sebagai elektrolit. Pada atap logam, tumpang tindih lembaran atau pengikat berbeda bahan dapat mengalami pembasahan berulang oleh air hujan dan kondensasi. Pada pipa, sambungan tembaga–baja yang basah dapat memerlukan pemeriksaan kompatibilitas karena kedua logam memiliki kecenderungan relatif yang berbeda. Kehadiran pasangan logam saja tidak membuktikan kerusakan; hubungan listrik dan lingkungan yang sesuai juga perlu dipertimbangkan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi versus erosi versus oksidasi, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Kontak langsung</em> berarti dua logam bersentuhan sehingga dapat terhubung secara listrik. <em>Paparan elektrolit</em> berarti kedua bagian dapat bersentuhan dengan cairan atau kelembapan penghantar. <em>Zona sambungan</em> adalah area di sekitar pengikat, tumpang tindih, atau sambungan pipa yang perlu diperiksa secara visual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi versus erosi versus oksidasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi versus erosi versus oksidasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan daftar pemeriksaan: identifikasi logam yang bersentuhan, catat apakah sambungan terhubung secara listrik, tentukan apakah keduanya terpapar elektrolit, dan amati apakah luas permukaan logam lebih mulia jauh lebih besar. Dokumentasikan lokasi, kondisi basah-kering, dan tanda kerusakan tanpa menyimpulkan laju korosi hanya dari tampilan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi yang memuat korosi versus erosi versus oksidasi: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada korosi versus erosi versus oksidasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi versus erosi versus oksidasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi versus erosi versus oksidasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah sambungan pipa tembaga–baja berada di area lembap dan kedua bagian bersentuhan langsung. Jawaban: sambungan tersebut layak ditandai untuk pemeriksaan kompatibilitas karena tembaga umumnya lebih mulia daripada baja dan kelembapan dapat menyediakan elektrolit; data ini belum cukup untuk menyatakan laju kerusakan numerik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Penerapan korosi versus erosi versus oksidasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh lapangan digunakan untuk mengenali dan menyaring risiko, bukan sebagai petunjuk perbaikan atau rancangan detail sistem proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan korosi versus erosi versus oksidasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi versus erosi versus oksidasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (retak korosi tegangan butuh tegangan tarik dan lingkungan khas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Situasi lapangan yang teridentifikasi menjadi masukan untuk keputusan desain awal dalam menghindari kontak langsung logam tak sejenis pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi</h3></summary>
-
+  <summary><h3>E. Langkah desain awal menghindari kontak logam tak sejenis secara langsung</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah rancangan awal telah mengidentifikasi pasangan logam berbeda dan menghindari kontak langsung yang tidak diperlukan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi versus erosi versus oksidasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyusun langkah desain awal untuk mengurangi kemungkinan terbentuknya pasangan galvanik akibat kontak langsung antara logam tak sejenis dalam lingkungan elektrolit [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Langkah awal dimulai dengan mencatat semua bahan logam yang bertemu pada sambungan, pengikat, pipa, atau struktur. Jika fungsi desain memungkinkan, pilih bahan yang kompatibel untuk bagian yang bersentuhan. Tinjau kembali kebutuhan sambungan listrik dan kemungkinan paparan air, garam, atau kelembapan. Jika kontak logam berbeda tidak dapat dihindari, tandai sambungan tersebut untuk evaluasi teknik lebih lanjut, khususnya bila luas permukaan katoda besar dan luas anoda kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Kompatibilitas galvanik</em> adalah kesesuaian pasangan bahan dalam kondisi lingkungan dan rancangan tertentu sehingga risiko korosi galvanik dapat diterima. <em>Isolasi listrik</em> dalam konteks desain awal berarti mencegah hubungan listrik langsung ant logam berbeda; penerapannya harus diperiksa terhadap fungsi, kekuatan, dan persyaratan keselamatan sambungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ikuti urutan pemeriksaan: (1) inventarisasi logam yang bersentuhan; (2) identifikasi pasangan yang berbeda; (3) nilai keberadaan hubungan listrik dan elektrolit; (4) periksa rasio luas permukaan; (5) pertimbangkan pemilihan bahan yang kompatibel atau pencegahan kontak langsung bila sesuai fungsi; dan (6) dokumentasikan titik yang masih memerlukan evaluasi. Langkah ini merupakan penyaringan desain, bukan pengganti kajian teknik rinci.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: rancangan awal memakai baut baja pada pelat tembaga yang akan berada di area lembap. Jawaban: catat pasangan baja–tembaga dan paparan lembap sebagai risiko; tinjau apakah pilihan bahan sambungan dapat dibuat kompatibel atau kontak langsung dapat dihindari tanpa mengganggu fungsi dan keselamatan. Tanpa data lingkungan dan rancangan rinci, laju korosi maupun umur pakai tidak dapat ditentukan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas penyaringan dan keputusan desain awal untuk menghindari kontak logam tak sejenis. Rincian metode proteksi atau pelapisan, serta materi khusus Buku 20–21, tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
+  <p>Langkah desain ini menerapkan pemahaman tentang pasangan logam, rasio luas permukaan, dan contoh lapangan dari Subbab A hingga D sebelum rancangan diteruskan ke evaluasi teknis.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Pada akhir subbab, pembaca sanggup membedakan korosi versus erosi versus oksidasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi") dan subbab berikutnya ("Sintesis sementara mengenai korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi versus erosi versus oksidasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai korosi versus erosi versus oksidasi dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi versus erosi versus oksidasi dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi versus erosi versus oksidasi bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi versus erosi versus oksidasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi diambil kasus yang memuat korosi versus erosi versus oksidasi, lalu korosi versus erosi versus oksidasi dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi versus erosi versus oksidasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi versus erosi versus oksidasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang korosi versus erosi versus oksidasi dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Korosi Celah (Crevice Corrosion) pada Sambungan dan Endapan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengenalan, pemeriksaan, contoh kasus, dan pencegahan korosi celah pada sambungan serta area tertutup endapan. Uraian berfokus pada kondisi layanan dan prinsip desain, bukan rincian mekanisme elektrokimia, proteksi atau pelapisan, maupun pengelasan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>A. Ciri celah sempit di bawah gasket, baut, pelat tumpang tindih, dan tumpukan kotoran</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini mengidentifikasi lokasi yang dapat menahan cairan atau endapan dan membentuk celah terlindung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
+  <p>Pembaca dapat mengenali geometri dan lokasi celah yang berisiko pada sambungan serta endapan, sesuai pembahasan korosi celah pada [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Celah dapat terbentuk di antara gasket dan permukaan flensa, di bawah kepala atau mur baut, pada pelat tumpang tindih, serta di bawah kotoran yang melekat. Ciri yang perlu dicatat mencakup bukaan sempit, permukaan yang saling berdekatan, cairan yang tertahan, dan akses inspeksi yang terbatas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Korosi celah adalah serangan lokal yang berkaitan dengan lingkungan di dalam celah sempit atau area terlindung. Celah tidak harus tampak sebagai retakan; sambungan rapat dan endapan yang menutupi permukaan juga dapat menciptakan kondisi tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk pemetaan risiko, gunakan urutan pemeriksaan: tandai sambungan, catat lebar dan panjang area tertutup bila dapat diukur, identifikasi kemungkinan cairan tertahan, lalu dokumentasikan kondisi endapan dan akses inspeksi. Tidak ada rumus geometri sederhana yang dapat memastikan keamanan celah tanpa data layanan dan pemeriksaan material.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh lapangan ilustratif: inspeksi sambungan pada tangki menemukan endapan basah sepanjang 120 mm di bawah pelat penyangga. Jawaban: area tersebut dicatat sebagai lokasi berpotensi membentuk celah, dibersihkan sesuai prosedur fasilitas, lalu diperiksa permukaannya setelah akses aman diperoleh; panjang 120 mm sendiri tidak cukup untuk menyimpulkan kedalaman kerusakan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengenalan geometri dan dokumentasi lokasi; penilaian rinci laju serangan setempat memerlukan pemeriksaan dan data khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem proteksi katodik: anoda korban atau arus paksa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inhibitor membentuk lapisan tipis penghambat reaksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pengenalan lokasi celah menjadi dasar untuk memahami pengaruh aliran pada Subbab B dan memilih titik inspeksi pada Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>B. Mengapa area tersembunyi yang minim aliran lebih cepat rusak dibanding permukaan terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan kondisi paparan di dalam celah dengan kondisi permukaan terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat menjelaskan mengapa lingkungan yang tertahan dan pertukaran cairan yang terbatas dapat memperbesar risiko serangan lokal pada area tersembunyi, merujuk [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Di area minim aliran, cairan dan zat terlarut dapat lebih sulit diperbarui atau tersapu dibandingkan pada permukaan terbuka. Perbedaan kondisi setempat dapat berkembang di dalam celah, sementara permukaan di luar celah tetap tampak relatif utuh. Karena itu, inspeksi permukaan terbuka saja tidak selalu mewakili kondisi di bawah sambungan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — proteksi katodik: anoda korban atau arus paksa. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Area tersembunyi adalah permukaan yang tertutup atau terlindung oleh komponen lain maupun endapan. Istilah “minim aliran” menyatakan pertukaran cairan yang terbatas, bukan keadaan aliran yang sepenuhnya nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: inhibitor membentuk lapisan tipis penghambat reaksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengukur kehilangan massa rata-rata kupon, gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai waktu dalam jam. Rumus kupon ini memberi laju rata-rata pada kupon dan tidak dengan sendirinya menentukan laju maksimum di dasar celah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kupon baja karbon kehilangan massa 500 mg selama 720 jam; ρ = 7,87 g/cm³ dan A = 20 cm². Perhitungan: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jawaban: laju rata-rata kupon adalah 0,386 mm/tahun; angka itu bukan ukuran langsung kedalaman serangan lokal di bawah gasket.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menjelaskan hubungan kondisi aliran dengan risiko lingkungan setempat secara kualitatif, tanpa menguraikan rincian elektrokimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem seng galvanis terkorosi lebih dulu melindungi baja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perbedaan antara area tersembunyi dan permukaan terbuka menjelaskan mengapa gejala pada Subbab C dapat luput dan mengapa drainase pada Subbab E penting.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>C. Gejala awal serangan korosi celah yang sering luput dari inspeksi visual biasa</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan tanda yang perlu dicari ketika permukaan sambungan masih tampak utuh dari luar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat menyusun pemeriksaan awal yang mempertimbangkan tanda tersembunyi dan keterbatasan inspeksi visual biasa, sesuai [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tanda yang dapat mengarahkan pemeriksaan lanjutan meliputi noda atau produk korosi yang keluar dari tepi celah, perubahan warna pada garis sambungan, kebocoran rembes, endapan yang kembali basah, serta perubahan lokal ketika sambungan dibuka. Tidak terlihatnya tanda dari luar bukan bukti bahwa permukaan di bawah gasket atau endapan bebas dari kerusakan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Gejala awal adalah petunjuk yang memerlukan verifikasi, bukan diagnosis final. Pemeriksaan visual biasa berarti penilaian dari permukaan yang dapat dilihat tanpa membuka atau membongkar area tertutup.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Catat lokasi, kondisi operasi, keberadaan kelembapan atau endapan, dan perubahan dari pemeriksaan sebelumnya. Bila gejala ditemukan, tentukan metode pemeriksaan lanjutan yang sesuai dengan prosedur keselamatan dan akses; jangan menyimpulkan laju atau sisa ketebalan hanya dari warna noda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada inspeksi bulanan, terlihat noda kecokelatan sepanjang 25 mm di tepi gasket, tetapi tidak ada rembesan. Jawaban: catat noda sebagai indikasi yang perlu ditindaklanjuti, bandingkan dengan foto terdahulu, dan jadwalkan pemeriksaan sambungan sesuai prosedur fasilitas; ketiadaan rembesan tidak meniadakan kemungkinan serangan tersembunyi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daftar gejala ini bersifat panduan inspeksi awal dan tidak menggantikan pemeriksaan teknis untuk memastikan kondisi material.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Temuan inspeksi awal membantu menentukan prioritas pemeriksaan sambungan seperti pada contoh Subbab D dan perbaikan desain Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>D. Contoh kasus pada flensa pipa air laut dan tangki penyimpanan</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menggunakan skenario layanan untuk menghubungkan lokasi celah, tanda lapangan, dan tindakan pemeriksaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat mengenali risiko celah pada flensa pipa air laut dan area sambungan tangki penyimpanan melalui contoh penerapan, merujuk [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Flensa pipa air laut dapat memiliki area tertutup di bawah gasket dan di sekitar pengikat, sementara tangki dapat memiliki sambungan tumpang tindih atau endapan yang menahan kelembapan. Kondisi layanan, bahan, riwayat operasi, dan mutu inspeksi memengaruhi risiko; contoh berikut bersifat ilustratif, bukan laporan kegagalan fasilitas tertentu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelonggaran korosi, CA, adalah ketebalan tambahan yang dialokasikan dalam desain untuk mengakomodasi kehilangan material yang diperkirakan selama umur layanan. CR adalah laju korosi rata-rata yang digunakan dalam perhitungan sederhana, bukan ukuran langsung laju maksimum di celah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Perkiraan umur dari kelonggaran korosi dapat dihitung dengan umur (tahun) = CA (mm) / CR (mm/tahun), apabila CR dianggap konstan dan seluruh kelonggaran tersedia untuk kehilangan material. Hasilnya merupakan estimasi penyaringan dan harus ditinjau bersama data inspeksi serta kondisi operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem seng galvanis terkorosi lebih dulu melindungi baja diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dalam skenario ilustratif, sambungan flensa jalur air laut menunjukkan noda di tepi gasket; pada tangki, endapan lembap ditemukan di dekat sambungan tumpang tindih. Jika CA = 3,0 mm dan CR rata-rata terukur = 0,386 mm/tahun, maka umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban: estimasi matematisnya 7,77 tahun, tetapi nilai tersebut tidak menjamin umur sambungan karena kerusakan lokal di celah dapat berbeda dari laju rata-rata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh ini tidak menetapkan batas operasi, kriteria penerimaan, atau jadwal inspeksi untuk peralatan tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kasus menunjukkan perlunya menggabungkan pengamatan lapangan dengan prinsip desain bebas celah dan drainase yang dibahas pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>E. Prinsip desain bebas celah (sambungan rapi, drainase baik) sebagai pencegahan awal</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah bentuk sambungan dan tata letak memungkinkan cairan mengalir keluar serta area diperiksa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
+  <p>Pembaca dapat menerapkan prinsip desain yang mengurangi celah dan penahanan cairan melalui sambungan rapi serta drainase yang baik, merujuk [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Prinsip pencegahan awal mencakup menghindari tumpang tindih yang tidak perlu, mengurangi kantong atau ruang sempit yang sukar dibersihkan, menyediakan jalur drainase, dan mempertimbangkan akses pemeriksaan serta pemeliharaan. Sambungan hendaknya dirancang konsisten dengan fungsi peralatan dan persyaratan layanan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Desain bebas celah adalah pendekatan desain untuk meminimalkan geometri yang menahan cairan atau membentuk area terlindung, bukan jaminan bahwa korosi tidak akan terjadi. Drainase baik berarti cairan dapat keluar dari area yang dirancang untuk mengalirkannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan peninjauan desain kualitatif: tandai setiap sambungan dan titik rendah, tanyakan apakah cairan dapat tertahan, pastikan jalur pembuangan tidak terhalang, dan tinjau apakah area dapat dibersihkan serta diperiksa. Validasi rancangan terhadap gambar, kondisi operasi, dan ketentuan teknis fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem seng galvanis terkorosi lebih dulu melindungi baja pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah dudukan tangki memiliki bidang datar yang menahan lapisan air selebar 80 mm di dekat sambungan. Jawaban: desain tersebut perlu ditinjau untuk menyediakan pembuangan yang sesuai dan mengurangi area penahan, lalu dikaji kembali dari sisi fungsi struktur dan kemudahan inspeksi; angka 80 mm menandai lebar temuan, bukan ambang aman.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas prinsip desain dan tidak memberikan detail proteksi atau pelapisan maupun spesifikasi sambungan untuk suatu produk tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem inhibitor membentuk lapisan tipis penghambat reaksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proteksi katodik: anoda korban atau arus paksa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Desain yang mengurangi cairan tertahan melengkapi pemeriksaan geometri pada Subbab A dan penanganan gejala awal pada Subbab C.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata; Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Korosi Sumuran (Pitting): Kerusakan Kecil Berdampak Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas korosi sumuran sebagai kerusakan lokal yang dapat menembus material meskipun sebagian besar permukaan masih tampak utuh. Pembahasan berfokus pada ciri, risiko, faktor pemicu, ukuran kedalaman, dan keterbatasan pemeriksaan visual, bukan pada perhitungan laju korosi seragam.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>A. Ciri visual lubang sangat kecil dan dalam di atas permukaan yang tampak bersih</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan perbedaan antara bukaan sumuran yang kecil dan kerusakan yang mungkin memanjang jauh ke dalam material.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu mengenali ciri visual korosi sumuran dan menjelaskan mengapa ukuran bukaan di permukaan tidak selalu menunjukkan kedalaman kerusakan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Korosi sumuran membentuk rongga lokal yang relatif sempit dibandingkan kedalamannya. Bukaan dapat tampak seperti titik kecil pada permukaan yang di sekitarnya masih terlihat bersih atau relatif tidak rusak; bentuk dan ukuran rongga di bawah bukaan tidak selalu dapat dipastikan hanya dari tampilan luar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Sumuran</em> adalah rongga akibat korosi lokal. <em>Bukaan sumuran</em> berarti bagian rongga yang terlihat dari permukaan, sedangkan <em>kedalaman sumuran</em> adalah jarak dari permukaan acuan ke titik terdalam rongga yang terukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus yang dapat menentukan kedalaman rongga hanya dari diameter bukaan. Prosedur pemeriksaan awal: dokumentasikan kondisi permukaan, tandai lokasi indikasi, bersihkan sesuai prosedur inspeksi yang berlaku tanpa mengubah geometri kerusakan, lalu gunakan metode pemeriksaan lanjutan yang sesuai untuk mengukur kedalaman dan luasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh angka: pada kupon inspeksi, satu indikasi memiliki bukaan berdiameter sekitar 0,8 mm. Setelah pengukuran profil, kedalaman maksimumnya 2,4 mm. Jawaban: rasio kedalaman terhadap diameter bukaan adalah 3; indikasi tersebut memperlihatkan bahwa bukaan kecil tidak membuktikan kerusakan dangkal, sehingga kedalaman harus diukur secara terpisah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan kriteria penerimaan komponen dan tidak menguraikan teknik pemeriksaan nondestruktif secara terperinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan meletakkan bekal bagi seluruh rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Ciri visual ini menjadi dasar untuk memahami bahaya pitting pada komponen bertekanan di subbab B dan keterbatasan inspeksi visual di subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Mengapa pitting jauh lebih berbahaya daripada karat seragam pada pipa bertekanan dan tangki</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan dampak penipisan merata dengan penetrasi lokal pada dinding pipa dan tangki.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa pitting dapat menyebabkan kebocoran atau kehilangan integritas lokal lebih cepat daripada karat seragam dengan kehilangan massa rata-rata yang sama [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan korosi ada di mana-mana: jembatan dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada korosi seragam, kehilangan material tersebar lebih merata sehingga penurunan ketebalan umum lebih mudah diperkirakan. Pada pitting, sebagian besar permukaan dapat relatif utuh sementara satu atau beberapa rongga menembus jauh ke dinding; pada pipa bertekanan atau tangki, kerusakan lokal seperti ini dapat menjadi jalur kebocoran sebelum penipisan rata-rata tampak besar. Penilaian keselamatan tetap memerlukan data geometri, kondisi operasi, dan kriteria rekayasa yang berlaku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Penipisan rata-rata</em> adalah pengurangan ketebalan yang dirata-ratakan pada area yang ditetapkan. <em>Kedalaman maksimum</em> adalah ukuran rongga terdalam yang ditemukan; keduanya menggambarkan aspek kerusakan yang berbeda dan tidak dapat saling menggantikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan menafsirkan laju korosi seragam sebagai prediksi tunggal umur komponen yang mengalami pitting. Catat ketebalan dinding, lokasi dan kedalaman indikasi terdalam, cakupan kerusakan, serta kondisi operasi; bandingkan hasilnya dengan persyaratan penilaian integritas yang berlaku. Rumus laju kehilangan massa kupon CR = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>) menghasilkan laju rata-rata dan tidak menyatakan kedalaman pitting maksimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy karena 1 mpy = 0,0254 mm/tahun. Jawaban: angka 0,386 mm/tahun adalah laju kehilangan massa rata-rata kupon, bukan bukti bahwa kedalaman pitting maksimum juga 0,386 mm/tahun. Jika kelonggaran korosi CA = 3,0 mm digunakan bersama asumsi laju seragam tersebut, 3,0 / 0,386 = 7,77 tahun; angka ini bukan estimasi umur yang tervalidasi untuk komponen dengan pitting.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan batas aman tekanan, kriteria kelayakan operasi, atau umur sisa komponen tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Perbedaan antara laju rata-rata dan kedalaman lokal mengantar pada faktor pitting di subbab D serta kebutuhan mendeteksi indikasi yang kecil di subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>C. Peran ion klorida dalam memicu kerusakan lokal pada baja tahan karat</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menghubungkan keberadaan klorida dan kondisi lingkungan dengan kemungkinan munculnya serangan lokal pada baja tahan karat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu menjelaskan secara umum bagaimana ion klorida berkaitan dengan kerusakan pitting lokal pada baja tahan karat tanpa menganggap bahwa keberadaan klorida selalu menjamin terjadinya pitting [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait korosi ada di mana-mana: jembatan dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Ion klorida dapat meningkatkan kecenderungan serangan lokal pada baja tahan karat, khususnya pada kondisi yang mendukung kerusakan setempat dan menghambat pemulihan permukaan. Risiko dipengaruhi pula oleh mutu material, temperatur, lama paparan, kondisi permukaan, serta komposisi dan kondisi lingkungan. Karena itu, satu hasil pengukuran klorida tidak cukup untuk memastikan ada atau tidaknya pitting.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ion klorida ditulis Cl<sup>−</sup>. Konsentrasi klorida menyatakan jumlah klorida dalam media dengan satuan yang harus disebutkan, misalnya mg/L; nilainya perlu dibaca bersama kondisi operasi dan lingkungan material.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tidak digunakan ambang konsentrasi universal untuk memprediksi pitting karena ketahanan bergantung pada material dan kondisi paparan. Catat konsentrasi klorida beserta satuannya, temperatur dan durasi paparan, identitas material, serta lokasi indikasi; cocokkan dengan data material dan pedoman teknis yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus: dua lokasi pada instalasi berbahan baja tahan karat menunjukkan hasil analisis media masing-masing 40 mg/L dan 400 mg/L Cl<sup>−</sup>. Jawaban: lokasi dengan 400 mg/L memiliki konsentrasi terukur sepuluh kali lebih tinggi, tetapi hasil itu saja tidak cukup untuk menyimpulkan bahwa pitting pasti terjadi atau untuk menentukan kedalamannya; material, temperatur, riwayat paparan, dan inspeksi kerusakan tetap perlu dinilai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak membahas rincian mekanisme elektrokimia, pemilihan sistem proteksi atau pelapisan, maupun pengaruh proses pengelasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Peran klorida membantu menafsirkan kondisi yang mendukung kerusakan, sedangkan ukuran ketidakseragaman kedalaman dibahas melalui faktor pitting di subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>D. Konsep faktor pitting (kedalaman maksimum dibagi kedalaman rata-rata)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat menghitung faktor pitting dan menafsirkan batas maknanya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini.</p>
-
+  <p>Pembaca mampu menghitung faktor pitting dari kedalaman maksimum dan kedalaman rata-rata serta menjelaskan bahwa nilai tersebut merangkum ketidakseragaman kedalaman, bukan tingkat keselamatan komponen [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Faktor pitting membandingkan kedalaman terbesar yang terukur dengan kedalaman rata-rata yang dihitung untuk populasi sumuran dan area pemeriksaan yang ditentukan. Nilai tinggi menunjukkan kedalaman maksimum jauh melebihi rata-rata pada data tersebut; perbandingan antarinspeksi hanya bermakna jika definisi area, metode pengukuran, dan cara menghitung rata-rata konsisten.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor pitting, F<sub>p</sub>, didefinisikan sebagai kedalaman maksimum sumuran dibagi kedalaman rata-rata sumuran. Kedua kedalaman harus menggunakan satuan yang sama; F<sub>p</sub> tidak bersatuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>F<sub>p</sub> = kedalaman maksimum / kedalaman rata-rata. Ukur sejumlah sumuran pada area yang ditetapkan, jelaskan cara memperoleh kedalaman rata-rata, tentukan nilai maksimum pada populasi pengukuran yang sama, lalu hitung rasionya. Jangan membandingkan nilai faktor dari data dengan cakupan pemeriksaan atau metode yang berbeda tanpa penjelasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh angka: pada area inspeksi yang ditetapkan, kedalaman sumuran yang terukur adalah 0,4 mm, 0,8 mm, 1,2 mm, dan 1,6 mm. Kedalaman rata-rata = (0,4 + 0,8 + 1,2 + 1,6) / 4 = 1,0 mm; kedalaman maksimum = 1,6 mm. Jawaban: F<sub>p</sub> = 1,6 / 1,0 = 1,6, tanpa satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Faktor pitting bukan nilai penerimaan universal, bukan laju korosi, dan tidak dengan sendirinya menetapkan sisa umur atau kelayakan operasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Faktor pitting bergantung pada data kedalaman yang andal, sehingga keterbatasan pengamatan permukaan pada subbab E perlu diperhatikan saat memperoleh data.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>E. Tantangan mendeteksi pitting dini dengan pemeriksaan visual permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan fungsi pemeriksaan visual sebagai penyaringan awal dari pengukuran kedalaman kerusakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengidentifikasi alasan pitting dini dapat luput dari pemeriksaan visual dan menjelaskan kapan pemeriksaan lanjutan diperlukan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai korosi ada di mana-mana: jembatan dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sumuran dini dapat sangat kecil, tersembunyi oleh kotoran, endapan atau akses terbatas, dan sulit dibedakan dari ketidakteraturan permukaan lain. Pemeriksaan visual menemukan indikasi yang terlihat, tetapi tidak memastikan bentuk rongga di bawah permukaan ataupun kedalaman maksimumnya. Karena itu, catatan lokasi, kondisi permukaan, pencahayaan, dan keterbatasan akses penting untuk menafsirkan hasil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Indikasi visual</em> adalah ciri permukaan yang patut ditinjau lebih lanjut, bukan konfirmasi otomatis adanya pitting. <em>Pemeriksaan lanjutan</em> adalah metode yang dipilih untuk mengonfirmasi dan mengukur kerusakan sesuai geometri komponen dan prosedur yang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tidak ada rumus yang mengubah pengamatan visual saja menjadi kedalaman sumuran yang pasti. Lakukan pemeriksaan visual dengan pencahayaan dan akses yang memadai, dokumentasikan serta tandai indikasi, dan minta pengukuran lanjutan bila terdapat indikasi mencurigakan atau bila konsekuensi kegagalan menuntut kepastian kedalaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus: saat inspeksi tangki, permukaan seluas 1 m² tampak relatif bersih, tetapi ditemukan tiga titik gelap dengan diameter tampak sekitar 1 mm. Jawaban: hasil visual hanya mencatat tiga indikasi dan ukuran tampaknya; pemeriksa tidak dapat menyimpulkan bahwa kedalamannya 1 mm atau bahwa bagian lain bebas pitting. Indikasi perlu didokumentasikan dan kedalamannya diperiksa dengan metode yang sesuai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberikan petunjuk rinci pengoperasian alat inspeksi, interval inspeksi wajib, atau kriteria penerimaan komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Keterbatasan visual menjelaskan mengapa ciri permukaan pada subbab A harus dikonfirmasi dan mengapa pengukuran kedalaman penting untuk menghitung faktor pitting pada subbab D.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Korosi Batas Butir (Intergranular) dan Dealloying (Selektif)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas dua bentuk kerusakan lokal pada paduan: serangan yang mengikuti batas butir dan pelindihan selektif salah satu unsur paduan. Fokusnya adalah mengenali ciri kerusakan, memahami dampak mekanis, serta membedakannya dari kerusakan yang tampak serupa.</p>
   <details>
-  <summary><h3>A. Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengertian makro korosi yang mengikuti jalur batas butir logam</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menekankan pola serangan yang menjalar sepanjang batas antarbutir pada penampang logam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta dapat menjelaskan korosi intergranular sebagai serangan yang terutama mengikuti batas butir, serta membedakannya dari serangan yang merata pada permukaan; konsep ini dibahas dalam [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian korosi ada di mana-mana: jembatan dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Butir adalah kristal-kristal kecil penyusun logam, sedangkan batas butir merupakan daerah pertemuan antarbutir. Secara makro, korosi intergranular dapat tampak sebagai penurunan integritas atau kerapuhan meskipun permukaan tidak menunjukkan kehilangan bahan yang merata. Konfirmasi jalur serangan biasanya memerlukan pemeriksaan penampang, sebab kerusakan dapat berkembang di bawah permukaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Korosi intergranular adalah korosi yang berlangsung secara istimewa di sepanjang batas butir. Istilah <em>intergranular</em> berarti “di antara butir”; istilah ini menerangkan lokasi serangan, bukan ukuran laju atau kedalaman kerusakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus laju yang menggambarkan jalur serangan ini secara lengkap. Prosedur pemeriksaan dasar ialah mendokumentasikan kondisi permukaan, mengambil atau menyiapkan penampang yang representatif, lalu menilai apakah jejak kerusakan mengikuti batas butir atau menembus butir; pemeriksaan laboratorium harus mengikuti metode yang sesuai untuk material dan tujuan evaluasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kupon paduan berukuran 10 mm × 10 mm, pemeriksaan penampang menunjukkan jalur serangan bercabang sepanjang batas butir hingga kedalaman sekitar 0,4 mm, sedangkan bagian tengah butir relatif utuh. Jawaban: pola tersebut konsisten dengan korosi intergranular, tetapi identifikasi mekanisme pemicunya memerlukan pemeriksaan material dan riwayat layan lebih lanjut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengenalan jalur serangan dan tidak menguraikan pemicu metalurgi spesifik, detail elektrokimia, ataupun metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Konsep ini menjadi dasar untuk memahami mengapa kerusakan lokal pada batas butir dapat memengaruhi kekuatan komponen, yang dibahas pada Subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>B. Dampak penurunan kekuatan mekanis drastis meski kehilangan massa tampak kecil</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menghubungkan kehilangan massa rata-rata dengan kemungkinan kerusakan lokal yang mengurangi keutuhan struktur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Peserta dapat menjelaskan mengapa kehilangan massa yang tampak kecil tidak menjamin komponen tetap kuat apabila serangan terkonsentrasi pada jalur batas butir; pembahasan ini merujuk pada [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok hubungan dasar korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pengukuran kehilangan massa merangkum bahan yang hilang dari seluruh kupon, tetapi tidak menunjukkan distribusi kerusakan. Serangan sempit yang menembus batas butir dapat mengurangi luas penampang efektif, mengganggu kesinambungan material, dan memudahkan pemisahan antarbutir. Karena itu, hasil pengukuran massa perlu ditafsirkan bersama pemeriksaan penampang dan penilaian mekanis yang sesuai.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kehilangan massa, <em>W</em>, adalah selisih massa kupon sebelum dan sesudah paparan serta pembersihan yang ditetapkan. <em>CR</em> menyatakan laju korosi rata-rata berdasarkan kehilangan massa, bukan kedalaman maksimum serangan lokal ataupun ukuran langsung kekuatan sisa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kupon dengan satuan yang ditetapkan, laju korosi rata-rata dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversi yang digunakan ialah 1 mpy = 0,0254 mm/tahun. Catat massa, luas permukaan terpapar, massa jenis, dan lama paparan; setelah itu periksa apakah serangan merata atau lokal. Nilai CR tidak boleh dipakai sendirian untuk menyimpulkan kekuatan sisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan sekitar 15,2 mpy. Untuk kelonggaran korosi CA = 3,0 mm, perkiraan umur berdasarkan laju konstan ialah 3,0 / 0,386 = 7,77 tahun. Jawaban: angka tersebut merupakan perkiraan rata-rata; jika pemeriksaan menemukan serangan intergranular lokal, angka itu tidak cukup untuk memastikan komponen aman selama 7,77 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ini tidak memprediksi kedalaman serangan lokal atau kekuatan sisa secara langsung dan bukan pengganti evaluasi rekayasa komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perbedaan antara laju rata-rata dan kerusakan lokal penting saat menilai batas cakupan pemicu sensitisasi, yang ditempatkan pada Buku 17 sebagaimana dijelaskan pada Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>C. Batas cakupan tegas: pemicu sensitisasi akibat panas pengelasan dibahas di Buku 17</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembahasan tetap terbatas pada pengenalan korosi intergranular dan tidak menguraikan pemicu terkait proses pengelasan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta dapat menetapkan bahwa pemicu sensitisasi akibat panas pengelasan berada di luar cakupan bab ini dan dibahas di Buku 17; batas rujukan ini selaras dengan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bab ini memperkenalkan pola kerusakan intergranular dan dampak umumnya tanpa menjelaskan siklus panas pengelasan, kondisi proses, atau mekanisme sensitisasi. Jika pertanyaan berpusat pada pemicu sensitisasi akibat panas pengelasan, pembaca diarahkan ke Buku 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sensitisasi adalah istilah untuk kondisi material yang dapat meningkatkan kerentanannya terhadap serangan tertentu di batas butir. Dalam bab ini, istilah tersebut hanya dipakai untuk menetapkan batas cakupan; tidak disajikan sebagai uraian proses atau resep pengendalian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada rumus atau prosedur proses pengelasan dalam subbab ini. Untuk menjaga cakupan, catat pertanyaan yang menyangkut pemicu sensitisasi akibat panas pengelasan dan rujuk pembahasannya ke Buku 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Suatu laporan inspeksi menyebut adanya serangan di batas butir pada komponen yang pernah menjalani pekerjaan pengelasan, tetapi tidak memberikan data yang cukup untuk menetapkan penyebabnya. Jawaban: simpulkan hanya bahwa pola yang dilaporkan perlu ditinjau sebagai kemungkinan serangan intergranular; jangan menetapkan pemicu dari informasi tersebut dan rujuk pembahasan sensitisasi akibat panas pengelasan ke Buku 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemicu sensitisasi akibat panas pengelasan dibahas di Buku 17; subbab ini tidak membahas rincian proses, parameter, atau prosedur pengelasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Batas ini membantu pembaca memisahkan pengenalan bentuk kerusakan dalam bab ini dari pembahasan pemicu proses di Buku 17.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>D. Pengertian pelindihan selektif (dealloying), contoh dezincification pada kuningan</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada perubahan komposisi dan tampilan material ketika salah satu unsur paduan terlindih secara selektif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta dapat mendefinisikan pelindihan selektif dan mengenali dezincification sebagai contoh pengurangan seng dari kuningan; konsep ini dirujuk dalam [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Dealloying atau pelindihan selektif adalah kerusakan ketika satu unsur paduan terangkat secara istimewa dari material, sehingga komposisi dan sifat bagian yang tersisa berubah. Pada dezincification, seng terlindih dari kuningan, sedangkan bagian yang tersisa dapat menjadi kaya tembaga dan berpori atau rapuh. Penampilan visual saja belum cukup untuk menetapkan komposisi atau tingkat kerusakan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kuningan adalah paduan yang terutama terdiri atas tembaga dan seng. Dezincification adalah bentuk dealloying yang secara selektif mengurangi kandungan seng; istilah ini menerangkan unsur yang hilang, bukan nilai laju korosi tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membandingkan perubahan komposisi, nyatakan fraksi massa seng sebelum dan sesudah paparan dengan dasar analisis yang sama: Δw<sub>Zn</sub> = w<sub>Zn,awal</sub> − w<sub>Zn,akhir</sub>. Nilai positif menunjukkan penurunan fraksi massa seng, tetapi hasil permukaan perlu ditafsirkan bersama pemeriksaan penampang dan metode analisis komposisi yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sampel kuningan menunjukkan fraksi massa seng 30% sebelum paparan dan 18% pada lapisan permukaan yang terpengaruh sesudah paparan. Δw<sub>Zn</sub> = 30% − 18% = 12 poin persentase. Jawaban: hasil tersebut menunjukkan penurunan fraksi massa seng pada lapisan yang dianalisis dan konsisten dengan dezincification; hasil itu sendiri tidak membuktikan bahwa seluruh komponen memiliki komposisi yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengertian, contoh, serta pengenalan perubahan komposisi; rincian elektrokimia dan metode proteksi atau pelapisan tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, kekeliruan khas pembaca adalah tertukar antara korosi ada di mana-mana: jembatan dan kapal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pelindihan selektif dapat menghasilkan material yang tampak rapuh, sehingga perlu dibedakan dari keretakan akibat beban sebagaimana dibahas pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>E. Cara membedakan tampilan logam rapuh akibat dealloying dari retak beban murni</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan petunjuk visual dan hasil analisis material tanpa menjadikan satu ciri tunggal sebagai bukti penyebab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
+  <p>Peserta dapat menyusun pemeriksaan awal untuk membedakan material rapuh akibat dealloying dari retak yang terutama berkaitan dengan beban, dengan tetap mengakui perlunya bukti pendukung; prinsip evaluasi ini merujuk pada [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Dealloying dapat disertai lapisan berpori atau rapuh, perubahan komposisi, dan zona yang menunjukkan hilangnya unsur tertentu. Retak akibat beban murni lebih berkaitan dengan adanya jalur retak dan deformasi atau ciri patahan yang sesuai, tanpa bukti perubahan komposisi akibat pelindihan selektif. Kedua jenis kerusakan dapat terjadi bersamaan, sehingga bentuk patahan saja tidak selalu menentukan penyebab.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Retak beban murni di sini berarti retak yang penjelasan utamanya adalah pembebanan mekanis, tanpa bukti bahwa dealloying menjadi penyebabnya. “Zona terpengaruh” adalah bagian material yang menunjukkan perubahan struktur atau komposisi dibandingkan bagian pembanding yang tidak terpengaruh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan urutan pemeriksaan: dokumentasikan lokasi dan bentuk kerusakan; periksa penampang untuk mencari lapisan berpori atau zona terpengaruh; bandingkan komposisi zona tersebut dengan material pembanding menggunakan analisis yang sesuai; lalu nilai bukti retak dan kondisi pembebanan. Jangan menyimpulkan dealloying hanya dari warna atau kerapuhan, dan jangan menyimpulkan retak beban murni hanya dari adanya retakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada sebuah komponen kuningan, retak terlihat berdekatan dengan lapisan permukaan yang berpori. Analisis menunjukkan fraksi massa seng 29% pada bagian pembanding dan 17% pada lapisan tersebut, yaitu penurunan 12 poin persentase. Jawaban: bukti penurunan seng bersama lapisan berpori konsisten dengan dealloying dan membuat penjelasan retak beban murni tidak memadai; evaluasi tetap perlu memeriksa jalur retak dan kondisi pembebanan untuk menilai apakah beban turut berperan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemeriksaan ini merupakan kerangka pengenalan, bukan penetapan diagnosis forensik atau penilaian kelayakan komponen; hasil harus ditinjau oleh personel yang kompeten.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyatukan pengenalan dealloying dengan penilaian bukti kerusakan mekanis agar perubahan material tidak keliru dianggap sebagai retak beban semata.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai korosi ada di mana-mana: jembatan dalam sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan untuk dipakai pada bab berikutnya, "Pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Retak Korosi Tegangan (SCC) dan Kelelahan Korosi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana gabungan material, lingkungan, dan tegangan dapat menyebabkan retak sebelum kehilangan ketebalan tampak besar. Pembahasan membedakan retak korosi tegangan dari kelelahan korosi serta mengaitkan keduanya dengan inspeksi dan contoh kegagalan peralatan.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>A. Tiga syarat pemicu SCC: material rentan, lingkungan spesifik, dan tegangan tarik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa tiga kondisi yang harus hadir bersama agar retak korosi tegangan dapat berkembang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan bahwa SCC memerlukan material rentan, lingkungan spesifik, dan tegangan tarik secara bersamaan, serta mengenali pengaruh masing-masing syarat tersebut [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung klasifikasi menurut tempat (dalam pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kerentanan bergantung pada jenis material dan kondisi metalurginya; lingkungan pemicu bersifat spesifik terhadap pasangan material–lingkungan; sedangkan tegangan tarik dapat berasal dari beban luar ataupun tegangan sisa. Hilangnya salah satu syarat umumnya mengurangi kemungkinan terjadinya SCC, tetapi tidak membuktikan bahwa komponen bebas dari semua mekanisme kerusakan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Stress corrosion cracking</em> (SCC), atau retak korosi tegangan, adalah retak yang berkembang karena interaksi material rentan, lingkungan tertentu, dan tegangan tarik. Tegangan tarik dinyatakan sebagai σ; tegangan sisa adalah tegangan yang tertinggal di dalam komponen setelah proses pembuatan atau perubahan bentuk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus sederhana yang dapat memastikan SCC hanya dari satu nilai tegangan atau satu hasil pengukuran lingkungan. Prosedur penilaian dimulai dengan mengidentifikasi material dan riwayat kondisinya, mencirikan lingkungan operasi, lalu memetakan tegangan tarik, termasuk tegangan sisa, pada lokasi yang rentan. Ketiga unsur tersebut dinilai sebagai satu kesatuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem inhibitor membentuk lapisan tipis penghambat reaksi diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh angka ilustratif: suatu komponen memiliki tegangan luluh 300 MPa dan tegangan tarik kerja 180 MPa, berada dalam lingkungan yang diketahui dapat memicu SCC bagi material tersebut. Jawaban: karena 180 MPa berada di bawah 300 MPa, kondisi itu tetap tidak menyingkirkan SCC; material rentan, lingkungan pemicu, dan tegangan tarik masih perlu diperiksa bersama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak merinci reaksi elektrokimia, metode proteksi atau pelapisan, maupun pengaruh pengelasan sebagai pemicu sensitasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme meletakkan bekal bagi seluruh rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pemahaman tiga syarat SCC menjadi dasar untuk menilai peran tegangan sisa dan membedakan SCC dari kerusakan akibat beban siklik pada subbab berikutnya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>B. Mengapa tegangan sisa maupun beban kerja di bawah kekuatan luluh dapat memicu retak getas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa mengapa batas kekuatan luluh bukan jaminan bahwa komponen kebal terhadap retak di lingkungan tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerangkan bahwa tegangan sisa dan beban kerja di bawah kekuatan luluh tetap dapat mendorong SCC dan bahwa retaknya dapat tampak getas [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait klasifikasi menurut tempat (dalam dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kekuatan luluh menunjukkan batas awal deformasi plastis dalam kondisi pengujian tertentu, bukan ambang universal yang menjamin tidak terjadinya retak akibat interaksi lingkungan. Tegangan tarik lokal dapat meningkat di sekitar takik, cacat, perubahan geometri, atau ujung retak. Tegangan sisa juga dapat tetap ada ketika beban kerja eksternal rendah. Retak dapat merambat dengan deformasi plastis makroskopis yang terbatas sehingga tampak getas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kekuatan luluh dinyatakan sebagai σ<sub>y</sub>; tegangan kerja sebagai σ<sub>kerja</sub>; dan tegangan sisa sebagai σ<sub>sisa</sub>. Tegangan lokal merupakan keadaan tegangan pada lokasi tertentu dan tidak selalu sama dengan tegangan rata-rata komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk ilustrasi sederhana, tegangan tarik total dapat diperkirakan sebagai σ<sub>total</sub> ≈ σ<sub>kerja</sub> + σ<sub>sisa</sub> bila keduanya searah. Penjumlahan ini bukan pengganti analisis tegangan lokal atau evaluasi retak. Pemeriksaan harus mengidentifikasi lokasi konsentrasi tegangan, riwayat pembebanan, kondisi lingkungan, serta indikasi retak; membandingkan σ<sub>kerja</sub> dengan σ<sub>y</sub> saja tidak cukup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh angka ilustratif: σ<sub>y</sub> = 300 MPa, σ<sub>kerja</sub> = 120 MPa, dan σ<sub>sisa</sub> = 100 MPa searah. Perkiraan σ<sub>total</sub> = 220 MPa, masih di bawah σ<sub>y</sub>. Jawaban: angka tersebut tidak meniadakan risiko SCC apabila material dan lingkungannya rentan, sebab tegangan tarik tetap ada dan tegangan lokal dapat berbeda dari perkiraan rata-rata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh penjumlahan tegangan hanya bersifat pengantar; analisis desain dan mekanika retak terperinci berada di luar cakupan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem inhibitor membentuk lapisan tipis penghambat reaksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
+  <p>Peran tegangan tarik pada SCC dapat dibandingkan dengan peran pembebanan berulang pada kelelahan korosi di Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>C. Perbedaan korosi kelelahan (corrosion fatigue) akibat beban siklik dengan SCC statis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa pola pembebanan dan ciri pembeda antara korosi kelelahan dan SCC.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi menurut tempat (dalam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan korosi kelelahan akibat beban siklik dari SCC yang terkait tegangan tarik berkelanjutan dalam lingkungan spesifik [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Korosi kelelahan terjadi ketika pembebanan berulang berinteraksi dengan lingkungan korosif; retak dapat berkembang pada siklus yang lebih sedikit atau tingkat tegangan yang berbeda dibandingkan kondisi tanpa pengaruh lingkungan. SCC dikaitkan dengan pasangan material–lingkungan tertentu dan tegangan tarik yang dapat bersifat statis atau berubah lambat. Keduanya dapat terjadi bersamaan, sehingga pola patahan atau riwayat beban perlu ditafsirkan dengan bukti lain.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: inhibitor membentuk lapisan tipis penghambat reaksi. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Beban siklik adalah beban yang berubah berulang terhadap waktu. Jumlah siklus dinyatakan sebagai N; tegangan maksimum dan minimum sebagai σ<sub>maks</sub> dan σ<sub>min</sub>. SCC adalah retak akibat interaksi material rentan, lingkungan spesifik, dan tegangan tarik, bukan semata-mata akibat banyaknya siklus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rentang tegangan siklik dapat dinyatakan sebagai Δσ = σ<sub>maks</sub> − σ<sub>min</sub>. Nilai ini membantu menjelaskan perubahan beban, tetapi tidak dengan sendirinya memprediksi umur komponen dalam lingkungan korosif. Prosedur pembeda mencakup penelusuran riwayat siklus, penilaian apakah tegangan tarik berkelanjutan, pemeriksaan lokasi asal retak, dan pencatatan kondisi lingkungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh angka ilustratif: sebuah komponen mengalami tegangan yang berubah antara 40 MPa dan 160 MPa selama 10<sup>6</sup> siklus dalam lingkungan korosif. Δσ = 160 − 40 = 120 MPa. Jawaban: perubahan tegangan dan jumlah siklus membuat korosi kelelahan patut diperiksa; angka tersebut saja tidak cukup untuk menetapkan bahwa mekanismenya pasti korosi kelelahan atau menghitung umur retak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberikan kurva umur lelah, laju perambatan retak, atau prosedur penentuan umur sisa untuk desain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pembedaan mekanisme membantu menafsirkan kegagalan pada sistem bertekanan, struktur jembatan, dan peralatan proses yang dibahas pada Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>D. Contoh kegagalan klasik pada pipa uap, jembatan gantung, dan peralatan proses</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa bagaimana lokasi, beban, dan lingkungan pada tiga jenis aset dapat berkaitan dengan retak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menguraikan pola kegagalan yang perlu diperiksa pada pipa uap, jembatan gantung, dan peralatan proses tanpa menyimpulkan mekanisme hanya dari jenis aset [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada pipa uap, perhatian dapat diarahkan ke area yang mengalami tegangan tarik berkelanjutan, perubahan geometri, dan lingkungan operasi yang relevan. Pada jembatan gantung, kabel dan sambungannya terpapar beban berubah maupun kondisi lingkungan luar, sehingga SCC dan korosi kelelahan perlu dibedakan berdasarkan bukti. Pada peralatan proses, sambungan, tekukan, atau bagian yang menahan tegangan dapat menjadi lokasi pemeriksaan penting. Contoh tersebut menggambarkan pola risiko, bukan pernyataan bahwa semua kegagalan pada aset itu disebabkan SCC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: inhibitor membentuk lapisan tipis penghambat reaksi. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lokasi asal retak adalah daerah tempat retak mulai berkembang. Beban operasi mencakup gaya dan tekanan selama layanan; beban siklik berubah berulang, sedangkan tegangan tarik dapat bertahan selama periode operasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk setiap aset, kumpulkan riwayat operasi dan inspeksi, petakan lokasi indikasi terhadap geometri serta kondisi lingkungan, lalu tentukan apakah bukti lebih sesuai dengan pembebanan statis, siklik, atau gabungan. Pastikan evaluasi dilakukan oleh personel kompeten dan menggunakan kriteria pemeriksaan yang sesuai dengan aset serta tingkat risikonya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Latihan berbasis skenario: pada inspeksi pipa uap ditemukan indikasi retak di lokasi yang mengalami tegangan tarik, tetapi riwayat beban siklik belum tersedia. Jawaban: mekanisme belum dapat dipastikan; kumpulkan riwayat tekanan dan temperatur, karakteristik lingkungan, kondisi material, serta hasil karakterisasi retak sebelum mengklasifikasikannya sebagai SCC atau kelelahan korosi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Sintesis sementara mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak mengidentifikasi insiden historis tertentu tanpa data kasus yang dapat diverifikasi dan tidak menggantikan standar inspeksi untuk masing-masing aset.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem proteksi katodik: anoda korban atau arus paksa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem laju korosi dinyatakan mm/tahun atau mpy, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Variasi aset dan kondisi layanan menunjukkan mengapa inspeksi perlu mempertimbangkan tegangan serta lingkungan secara terpadu, sebagaimana dibahas pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>E. Mengapa inspeksi tanpa pertimbangan kombinasi tegangan–lingkungan sering gagal mencegah bencana</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa keterbatasan inspeksi yang hanya menilai kehilangan ketebalan atau kondisi permukaan tanpa konteks tegangan dan lingkungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa inspeksi yang mengabaikan kombinasi tegangan–lingkungan dapat melewatkan retak berbahaya dan merumuskan unsur pemeriksaan yang lebih menyeluruh [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai klasifikasi menurut tempat (dalam dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pengukuran kehilangan ketebalan tidak selalu mendeteksi retak yang sempit atau retak di bawah permukaan. Pemeriksaan yang hanya mencatat kondisi material tanpa menilai lokasi tegangan tarik dan kondisi lingkungan dapat salah menilai tingkat risiko. Catatan riwayat operasi, perubahan beban, indikasi retak, serta lokasi kritis perlu ditinjau bersama agar keputusan pemeriksaan dan tindak lanjut tidak bertumpu pada satu indikator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kehilangan massa kupon uji dinyatakan sebagai W<sub>mg</sub> dalam mg, rapat massa material sebagai ρ dalam g/cm³, luas kupon sebagai A dalam cm², dan lama paparan sebagai t dalam jam. Laju korosi kupon adalah ukuran kehilangan massa rata-rata, bukan ukuran langsung pertumbuhan retak SCC atau korosi kelelahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Laju korosi kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); konversi yang diberikan adalah 1 mpy = 0,0254 mm/tahun. Untuk pemeriksaan terpadu, tinjau hasil kupon bersama material, lingkungan, tegangan, beban siklik, geometri, dan indikasi retak; jangan gunakan CR sebagai pengganti pemeriksaan retak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem proteksi katodik: anoda korban atau arus paksa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh hitung kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jika kelonggaran korosi CA = 3,0 mm, perkiraan umur berdasarkan laju rata-rata tersebut adalah 3,0 / 0,386 = 7,77 tahun. Jawaban: hasil perhitungan adalah 0,386 mm/tahun dan 7,77 tahun; angka umur ini hanya perkiraan kehilangan ketebalan dan tidak membuktikan bahwa komponen aman dari retak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan kupon mengestimasi kehilangan massa rata-rata dan tidak menetapkan lokasi, mekanisme, atau laju perambatan retak. Penilaian keselamatan aset membutuhkan metode inspeksi dan evaluasi yang sesuai dengan kondisi layanan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem inhibitor membentuk lapisan tipis penghambat reaksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Inspeksi terpadu menghubungkan tiga syarat SCC, peran tegangan sisa, perbedaan pembebanan statis dan siklik, serta contoh kegagalan pada berbagai aset.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan langkah demi langkah; Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Korosi pada Jembatan dan Infrastruktur Baja Terbuka</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas lokasi jembatan baja yang rentan menahan air dan kontaminan serta cara menilai kondisi fisiknya sebelum menentukan tindak lanjut. Uraian menekankan inspeksi, akses, dan drainase tanpa membahas rancangan proteksi atau pelapisan.</p>
   <details>
-  <summary><h3>A. Mekanisme korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Titik rawan korosi jembatan: sambungan baut, tumpuan bantalan, dan area genangan air</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menelusuri sambungan, tumpuan, dan permukaan yang dapat menahan air atau kotoran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
+  <p>Mengidentifikasi geometri dan kondisi yang memusatkan air serta endapan di sekitar sambungan baut, bantalan, dan area genangan, dengan landasan umum dari Jones [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme korosi ada di mana-mana: jembatan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Periksa celah sambungan, sisi bawah pelat, kepala dan mur baut, permukaan bantalan, serta bidang yang terhalang sehingga sulit dibersihkan. Catat air yang tertahan, endapan, perubahan warna, pengelupasan material, dan kehilangan penampang yang tampak; tanda visual tersebut merupakan petunjuk untuk evaluasi lanjutan, bukan ukuran kapasitas struktur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Area genangan</em> adalah bagian permukaan tempat air terkumpul atau mengalir sangat lambat. <em>Sambungan baut</em> adalah pertemuan komponen yang diikat dengan baut; <em>tumpuan bantalan</em> adalah bagian perletakan yang meneruskan beban struktur ke tumpuan di bawahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan urutan pemeriksaan konsisten: identifikasi lokasi, dokumentasikan kondisi dan ukuran, catat adanya air atau endapan, lalu bandingkan dengan catatan inspeksi sebelumnya. Pada pemeriksaan kupon kehilangan massa, laju korosi dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai waktu paparan dalam jam. Konversi yang setara ialah 1 mpy = 0,0254 mm/tahun; hasil kupon bukan pengganti pengukuran kondisi komponen jembatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun; angka ini tidak langsung menyatakan laju kehilangan penampang pada setiap bagian jembatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan kapasitas beban, kriteria penerimaan komponen, atau metode proteksi dan pelapisan. Keputusan teknis untuk komponen struktur memerlukan pemeriksaan oleh tenaga kompeten dan acuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, kekeliruan khas pembaca adalah tertukar antara korosi ada di mana-mana: jembatan dan kapal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lokasi rawan yang teridentifikasi menjadi dasar untuk menilai paparan lingkungan pada Subbab B dan kebutuhan akses serta drainase pada Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>B. Pengaruh semprotan garam jalanan dan udara pesisir terhadap umur baja struktur</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan paparan lingkungan pada permukaan baja yang dekat jalan, pantai, atau jalur aliran air.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bagaimana semprotan garam, kelembapan, dan pola pembasahan dapat meningkatkan kebutuhan pemantauan baja terbuka, dengan landasan umum dari Fontana [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kegagalan model korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Semprotan garam dari jalan dapat mencapai sisi bawah gelagar dan komponen dekat jalur lalu lintas; udara pesisir dapat membawa garam ke permukaan yang terbuka. Paparan dipengaruhi jarak, arah angin, penghalang, frekuensi pembasahan, dan kemampuan air mengalir keluar. Karena kondisi setempat berbeda, klasifikasi paparan saja tidak cukup untuk menentukan sisa umur struktur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Semprotan garam jalanan</em> adalah percikan atau aerosol larutan garam yang berasal dari permukaan jalan dan lalu lintas. <em>Umur pakai berbasis kelonggaran korosi</em> merupakan perkiraan sederhana dari kelonggaran material yang tersedia dibagi laju kehilangan material yang diasumsikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk perkiraan awal yang sederhana, umur (tahun) = CA (mm) / CR (mm/tahun), dengan CA sebagai kelonggaran korosi yang ditetapkan untuk perhitungan dan CR sebagai laju korosi yang relevan. Rumus ini mengasumsikan laju tetap; kondisi paparan, distribusi kerusakan, dan fungsi struktur dapat membuat hasilnya tidak sesuai untuk keputusan keselamatan. Gunakan inspeksi dan penilaian rekayasa untuk menetapkan kondisi aktual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban eksplisit: hasil aritmetika adalah sekitar 7,77 tahun, tetapi angka tersebut hanya perkiraan sederhana dan tidak boleh dipakai sebagai jaminan umur aman jembatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Mekanisme korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberi metode pengendalian garam, rancangan sistem proteksi, atau prediksi umur tersertifikasi. Nilai CR pada contoh kupon tidak otomatis mewakili seluruh permukaan struktur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Penilaian paparan membantu menentukan lokasi dan frekuensi pemeriksaan, yang kemudian perlu dicatat bersama temuan fisik sebagaimana dibahas pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>C. Pelajaran keselamatan dari keruntuhan struktur baja bersejarah akibat korosi tak terdeteksi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada keterbatasan inspeksi visual dan pentingnya membedakan temuan, dugaan, serta penyebab keruntuhan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
+  <p>Mengambil pelajaran keselamatan dari penyelidikan keruntuhan struktur baja dan memahami bahwa kerusakan tersembunyi perlu dinilai secara sistematis, dengan landasan umum dari Jones [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait korosi ada di mana-mana: jembatan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Keruntuhan Jembatan Mianus River di Connecticut pada 1983 menunjukkan pentingnya perhatian terhadap komponen sambungan dan keterbatasan pemeriksaan yang tidak menjangkau bagian tersembunyi. Penyelidikan insiden harus merujuk pada temuan resmi dan membedakan penyebab yang ditetapkan penyelidik dari faktor yang hanya mungkin berkontribusi. Korosi yang tidak terlihat dapat menyulitkan penilaian kondisi, tetapi tidak boleh dinyatakan sebagai penyebab tunggal tanpa dukungan bukti.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Kerusakan tersembunyi</em> adalah kondisi yang tidak dapat dinilai memadai dari permukaan yang terlihat atau dari sudut inspeksi yang tersedia. <em>Temuan inspeksi</em> adalah pengamatan yang terdokumentasi, sedangkan <em>kesimpulan penyebab</em> memerlukan analisis dan bukti yang memadai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tidak ada rumus tunggal untuk menyimpulkan penyebab keruntuhan dari tanda korosi. Prosedur keselamatan adalah mencatat temuan, mengamankan area bila ada indikasi bahaya, melaporkan kondisi mendesak kepada pihak berwenang, dan meminta evaluasi oleh insinyur kompeten. Jangan menyimpulkan kapasitas sisa hanya berdasarkan foto atau pengamatan permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus: dalam inspeksi hipotetis, satu sambungan memiliki celah yang tidak dapat dijangkau alat inspeksi biasa dan ditemukan endapan lembap di dekatnya. Jawaban eksplisit: catat sambungan sebagai area yang memerlukan pemeriksaan lanjutan, dokumentasikan keterbatasan akses, dan eskalasi bila ada deformasi atau kehilangan material yang nyata; jangan menyatakan bahwa sambungan pasti akan gagal atau bahwa korosi telah terbukti sebagai penyebab kerusakan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini bukan rekonstruksi teknis lengkap penyelidikan Mianus River Bridge dan tidak mengatribusikan keruntuhan tersebut semata-mata kepada korosi. Penentuan penyebab suatu insiden harus bersumber pada laporan penyelidikan yang berwenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pelajaran tentang keterbatasan jangkauan inspeksi memperkuat kebutuhan akses yang dirancang sejak awal dan dokumentasi kondisi yang konsisten pada Subbab D dan E.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>D. Peran akses inspeksi dan drainase air hujan dalam merancang jembatan tahan lama</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah bagian penting dapat dijangkau dan apakah air hujan dapat meninggalkan permukaan tanpa tertahan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan bagaimana akses inspeksi dan pengaliran air hujan mendukung pemantauan kondisi baja sepanjang umur layanan, dengan landasan umum dari Fontana [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perencanaan jembatan perlu mempertimbangkan ruang aman untuk mendekati permukaan kritis, pencahayaan dan posisi pengamatan, serta jalur pencatatan temuan. Bentuk permukaan dan arah aliran perlu menghindari kantong air serta saluran yang berakhir pada sambungan atau bantalan. Perubahan desain dan pemeliharaan akses harus mengikuti persyaratan keselamatan kerja dan ketentuan jembatan setempat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Akses inspeksi</em> adalah sarana dan ruang yang memungkinkan pemeriksa mengamati serta mendokumentasikan komponen secara aman. <em>Drainase air hujan</em> adalah pengaturan aliran agar air tidak menggenang pada bagian struktur yang rentan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi rancangan secara kualitatif: tandai arah aliran air, titik rendah, sambungan yang menerima limpasan, dan komponen yang tidak dapat dijangkau; kemudian dokumentasikan hambatan serta kebutuhan akses aman. Pemeriksaan lapangan harus dilakukan dengan prosedur keselamatan dan tidak boleh meminta pekerja memasuki ruang atau posisi berbahaya tanpa pengendalian yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh rancangan hipotetis: inspeksi menemukan 4 titik genangan pada gelagar dan 2 di antaranya berada di atas sambungan yang sulit dijangkau. Jawaban eksplisit: catat keenam titik untuk evaluasi, prioritaskan dua titik yang menggabungkan genangan dan akses terbatas, lalu minta peninjauan drainase dan rencana akses oleh tenaga kompeten; jumlah tersebut bukan ambang kegagalan struktur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberikan ukuran drainase, detail konstruksi, atau rancangan sarana kerja yang dapat diterapkan tanpa perhitungan dan tinjauan standar setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Akses dan drainase yang memadai membuat pemeriksaan titik rawan pada Subbab A lebih konsisten serta mendukung checklist kondisi awal pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>E. Checklist kondisi fisik awal sebelum memutuskan perbaikan atau penggantian komponen</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menyusun catatan awal yang dapat ditinjau sebelum keputusan perbaikan atau penggantian komponen dibuat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyediakan urutan dokumentasi kondisi fisik awal agar keputusan tindak lanjut didasarkan pada temuan yang dapat ditelusuri, dengan landasan umum dari Jones [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Checklist mencakup identitas dan lokasi komponen; tanggal dan kondisi inspeksi; akses yang tersedia; genangan atau endapan; perubahan bentuk; retak atau kehilangan material yang tampak; kondisi sambungan dan bantalan; foto berskala; serta perbandingan dengan catatan terdahulu. Tandai setiap temuan sebagai teramati, belum dapat dipastikan, atau memerlukan pemeriksaan lanjutan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Kondisi awal</em> adalah catatan terstruktur tentang keadaan yang teramati pada saat inspeksi. <em>Perbaikan</em> adalah tindakan untuk menangani kondisi komponen, sedangkan <em>penggantian</em> adalah pemindahan komponen lama dan pemasangan komponen pengganti; pemilihan tindakan bukan keputusan checklist semata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan kerja: identifikasi komponen, dokumentasikan kondisi dan skala ukuran, tentukan apakah ada bahaya mendesak, tandai keterbatasan pemeriksaan, lalu serahkan data untuk evaluasi teknis. Jika kehilangan massa kupon digunakan sebagai data pendukung, hitung CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>); jelaskan bahwa hasil kupon menggambarkan kondisi uji, bukan otomatis kondisi seluruh komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: checklist mencatat satu komponen dengan noda, genangan di dekat sambungan, foto berskala, dan tidak ada catatan ukuran kehilangan penampang. Jawaban eksplisit: data awal belum cukup untuk memutuskan perbaikan atau penggantian; dokumentasikan keterbatasan, minta pengukuran dan evaluasi teknis yang sesuai, serta lakukan eskalasi segera bila inspeksi menemukan indikasi bahaya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Checklist ini tidak menetapkan ambang penerimaan, kapasitas sisa, metode perbaikan, atau keputusan penggantian. Keputusan akhir harus mempertimbangkan penilaian insinyur kompeten, fungsi struktur, serta ketentuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Checklist merangkum pengamatan titik rawan pada Subbab A, paparan lingkungan pada Subbab B, pelajaran keselamatan pada Subbab C, serta kebutuhan akses dan drainase pada Subbab D.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pada akhir subbab, pembaca sanggup membedakan korosi ada di mana-mana: jembatan dari kapal dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai korosi ada di mana-mana: jembatan dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan; Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Korosi pada Pipa Bawah Tanah, Minyak &amp; Gas, dan Tangki</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengenalan risiko korosi pada pipa dan tangki berdasarkan lingkungan, lokasi, serta dampak kegagalannya. Pembahasan berfokus pada inspeksi, penilaian risiko, dan batas cakupan; rincian metode proteksi dibahas pada buku lain.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>A. Karakter korosi eksternal (tanah basah/bergaram) vs internal (air terproduksi/gas asam)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan petunjuk kerusakan dari sisi tanah dan dari sisi fluida yang mengalir di dalam pipa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi ada di mana-mana: jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta mampu membandingkan faktor lingkungan yang berkaitan dengan korosi eksternal dan internal, serta memilih data lapangan yang relevan untuk penilaian awal [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok hubungan dasar korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Korosi eksternal pada pipa tertanam berkaitan dengan kondisi tanah, misalnya kelembapan, kandungan garam, variasi sifat tanah, dan kerusakan fisik permukaan pipa. Korosi internal berkaitan dengan komposisi serta kondisi fluida, termasuk air terproduksi, gas asam, temperatur, dan keberadaan padatan. Pemeriksaan awal dapat mencakup riwayat operasi, lokasi kebocoran, sampel fluida, kondisi tanah, dan hasil pemeriksaan ketebalan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — korosi ada di mana-mana: jembatan; kapal; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Korosi eksternal adalah kerusakan permukaan luar logam akibat lingkungan di sekitarnya; korosi internal adalah kerusakan permukaan yang bersentuhan dengan fluida di dalam peralatan. CR menyatakan laju korosi dalam mm/tahun, W adalah kehilangan massa kupon dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas kupon dalam cm², dan t adalah lama paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Laju korosi kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Prosedur ringkasnya ialah menetapkan lingkungan paparan, mencatat massa awal dan akhir kupon dengan metode yang sesuai, menghitung kehilangan massa, lalu memasukkan nilai ke rumus. Kesimpulan dari kupon harus ditafsirkan bersama data kondisi operasi dan inspeksi pipa; satu kupon tidak mewakili semua lokasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam atau 30 hari. Perhitungannya, CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jawaban: laju korosi kupon adalah 0,386 mm/tahun; hasil ini merupakan indikasi paparan kupon, bukan pengukuran langsung laju kehilangan ketebalan pada seluruh pipa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menguraikan mekanisme elektrokimia secara terperinci, rancangan proteksi atau pelapisan, maupun prosedur perbaikan pipa. Penilaian laju korosi kupon tidak menggantikan pemeriksaan integritas yang direncanakan oleh personel kompeten.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembedaan lingkungan eksternal dan internal menjadi dasar untuk menilai kemungkinan lokasi kerusakan, menentukan data inspeksi yang perlu dikumpulkan, dan memahami risiko kebocoran pada subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>B. Risiko kebocoran tersembunyi, pencemaran tanah, dan bahaya ledakan pada jaringan pipa</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menelusuri bagaimana kebocoran yang tidak segera terlihat dapat berkembang menjadi dampak lingkungan dan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta mampu menjelaskan jalur dampak dari kebocoran pipa tersembunyi, membedakan bahaya pencemaran dari bahaya kebakaran atau ledakan, dan mengenali kebutuhan respons keselamatan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kebocoran di bawah tanah dapat luput dari pengamatan visual, terutama bila fluida meresap atau mengikuti jalur utilitas. Produk minyak dan bahan kimia dapat mencemari tanah atau air tanah; gas mudah terbakar dapat berkumpul di ruang tertutup atau area dengan ventilasi buruk. Indikasi yang perlu ditindaklanjuti meliputi perubahan tekanan atau neraca aliran, alarm deteksi gas, bau yang tidak biasa, perubahan vegetasi, dan temuan saat inspeksi. Indikator tersebut tidak cukup, secara terpisah, untuk memastikan lokasi atau penyebab kebocoran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kebocoran tersembunyi adalah keluarnya fluida dari sistem tanpa tanda yang langsung terlihat di permukaan. L adalah kehilangan fluida dalam liter, q adalah laju kehilangan dalam liter/jam, dan t adalah durasi dalam jam. Bahaya ledakan memerlukan penilaian terhadap bahan yang terlepas, kemungkinan terbentuknya campuran mudah terbakar, sumber penyalaan, dan kondisi ruang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk perkiraan sederhana dengan laju konstan, L = q × t. Dalam pemeriksaan, bandingkan catatan aliran masuk dan keluar serta tekanan, verifikasi instrumen, amankan area sesuai prosedur fasilitas, dan serahkan pelokalan serta penanganan kebocoran kepada petugas yang berwenang. Jangan mendekati atau mengoperasikan sumber penyalaan di area yang diduga mengandung gas mudah terbakar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi ada di mana-mana: jembatan dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi ada di mana-mana: jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kasus ilustratif: jika neraca aliran menunjukkan kehilangan 2,0 liter/jam selama 6 jam dan laju dianggap tetap, perkiraan kehilangan adalah L = 2,0 × 6 = 12 liter. Jawaban: perkiraan kehilangan 12 liter; angka ini bukan pengukuran pencemaran aktual dan perlu diverifikasi melalui pemeriksaan lapangan yang aman.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberikan instruksi untuk memasuki area berbahaya, melakukan penggalian, atau memperbaiki pipa. Respons darurat, pengukuran atmosfer, pelaporan, dan pemulihan lingkungan harus mengikuti prosedur resmi serta melibatkan personel berwenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan sebagai bahan mentahnya.</p>
-
+  <p>Risiko kebocoran menjelaskan pentingnya inspeksi berbasis risiko dan pembelajaran dari kegagalan historis pada subbab C. Dampak lingkungan juga menjadi pertimbangan dalam penentuan prioritas pemeriksaan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>C. Contoh kegagalan pipa transmisi bawah tanah yang mengubah standar keselamatan industri</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menghubungkan kegagalan pipa transmisi bawah tanah dengan pelajaran keselamatan dan penguatan pengawasan industri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Peserta mampu merangkum pelajaran keselamatan dari kegagalan pipa transmisi bawah tanah dan menjelaskan mengapa data kondisi pipa, riwayat inspeksi, serta pengawasan diperlukan untuk mengurangi risiko [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kegagalan model korosi ada di mana-mana: jembatan pada subbab ini</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Contoh historis adalah pecahnya pipa gas transmisi Pacific Gas and Electric di San Bruno, California, pada 9 September 2010. Kecelakaan tersebut menewaskan delapan orang dan menghancurkan puluhan rumah. Investigasi menyoroti pentingnya mutu rekaman pipa, validasi data, penilaian integritas, pengendalian tekanan, serta pengawasan keselamatan. Peristiwa ini mendorong penguatan perhatian regulator dan industri terhadap manajemen keselamatan pipa; perubahan ketentuan tertentu bergantung pada yurisdiksi dan tidak boleh dianggap sebagai satu standar global yang seragam.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kegagalan pipa adalah hilangnya kemampuan pipa menahan fluida dalam kondisi operasi yang ditetapkan. Integritas pipa merujuk pada kemampuan sistem untuk beroperasi dengan risiko yang dapat diterima berdasarkan data desain, operasi, inspeksi, dan pemeliharaan. Tekanan operasi dan ketebalan terukur merupakan contoh data yang harus ditafsirkan dalam konteks desain dan kriteria yang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk pembelajaran, susun urutan: kondisi sebelum kejadian, jenis kegagalan, konsekuensi, temuan investigasi, lalu tindakan perbaikan sistem keselamatan. Hindari menyimpulkan penyebab hanya dari satu gejala. Tinjauan integritas memerlukan pemeriksaan catatan desain dan konstruksi, perubahan operasi, hasil inspeksi, serta tindak lanjut temuan berdasarkan peraturan yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh historis: insiden San Bruno menewaskan 8 orang. Jika latihan meminta peserta menghitung jumlah korban meninggal per kelompok berisi 4 orang dengan pembagian merata, perhitungannya adalah 8 ÷ 4 = 2. Jawaban: terdapat 2 korban meninggal per kelompok dalam pembagian aritmetis tersebut; angka ini hanya latihan hitung dan tidak mengurangi beratnya dampak kecelakaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak merekonstruksi seluruh rangkaian teknis kecelakaan atau menetapkan penyebab untuk kasus lain. Uraian historis bukan pengganti dokumen investigasi resmi maupun ketentuan regulator yang berlaku di lokasi pembaca.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pelajaran dari kegagalan pipa memperkuat kebutuhan mendeteksi risiko kebocoran pada subbab B dan menilai titik rentan yang berbeda pada dasar tangki di subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>D. Area kritis dasar tangki penyimpanan yang bersentuhan langsung dengan uap lembap dan pasir basah</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memusatkan perhatian pada sisi bawah dasar tangki dan zona yang dapat menyimpan kelembapan atau pasir basah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta mampu mengenali kondisi yang membuat dasar tangki penyimpanan rentan terhadap kerusakan, serta menjelaskan kebutuhan pemeriksaan bagian bawah dan pengelolaan temuan secara aman [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Area kritis meliputi permukaan bawah pelat dasar, sambungan pelat, area dekat tepi dasar, serta titik yang berhubungan dengan kelembapan tertahan dan pasir basah. Uap lembap dapat mengembun, sementara pasir basah dapat mempertahankan kontak lembap di bagian bawah. Ketidakrataan penyangga, endapan, perubahan kondisi operasi, dan usia layanan merupakan konteks pemeriksaan yang perlu dicatat. Kebocoran dasar tangki dapat sulit terlihat dari luar dan dapat menimbulkan kehilangan produk atau pencemaran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (korosi ada di mana-mana: jembatan; kapal; pipa) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dasar tangki adalah bagian bawah tangki yang menahan isi dan menyalurkan beban ke penyangga. T<sub>min</sub> adalah ketebalan minimum terukur pada titik pemeriksaan, sedangkan T<sub>acuan</sub> adalah nilai pembanding yang ditetapkan oleh kriteria desain atau inspeksi yang berlaku. Keduanya harus dibandingkan dengan memperhatikan ketidakpastian pengukuran dan lokasi ukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Perubahan ketebalan dapat ditulis sebagai ΔT = T<sub>acuan</sub> − T<sub>min</sub>, tetapi hasilnya tidak dengan sendirinya menentukan kelayakan operasi. Prosedur pemeriksaan harus mencakup peninjauan riwayat tangki, pemetaan lokasi ukur, pemeriksaan yang sesuai dengan standar dan kondisi akses, pencatatan hasil, serta evaluasi oleh personel kompeten. Pembukaan tangki dan pemeriksaan internal wajib mengikuti pengendalian keselamatan fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan yang memuat korosi ada di mana-mana: jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi ada di mana-mana: jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh hitung: sebuah titik dasar tangki memiliki T<sub>acuan</sub> = 10,0 mm dan T<sub>min</sub> = 8,5 mm. Maka ΔT = 10,0 − 8,5 = 1,5 mm. Jawaban: selisih ketebalan pada titik tersebut adalah 1,5 mm; keputusan operasi atau perbaikan tidak dapat ditetapkan dari angka ini saja dan harus mengikuti kriteria yang berlaku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan batas ketebalan yang dapat diterima untuk semua tangki dan tidak menjelaskan rancangan pelapisan, proteksi, atau perbaikan dasar. Pemeriksaan ruang tertutup dan pekerjaan pada tangki hanya boleh dilakukan dengan izin serta pengendalian keselamatan yang sesuai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lokasi dan jenis temuan pada dasar tangki membantu menetapkan prioritas pemeriksaan serta melengkapi pemahaman tentang korosi eksternal pada subbab A.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
+  <summary><h3>E. Pemisahan tegas: metode proteksi katodik dan coating dibahas rinci di Buku 20–21</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan pembaca dapat membedakan pengenalan risiko korosi dari pembahasan rinci metode pengendalian pada buku lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi ada di mana-mana: jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta mampu menetapkan batas materi bab ini: mengenali kebutuhan evaluasi perlindungan tanpa menganggap uraian singkat sebagai panduan penerapan metode proteksi katodik atau coating [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bab ini memperkenalkan konteks pemeriksaan pipa dan tangki serta hubungan temuan inspeksi dengan risiko layanan. Pemilihan, rancangan, pemasangan, pengujian, dan pemeliharaan proteksi katodik maupun coating tidak dibahas rinci di sini dan dirujuk ke Buku 20–21. Temuan yang mengindikasikan kebutuhan evaluasi perlindungan harus diteruskan melalui proses rekayasa dan prosedur fasilitas yang berlaku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Proteksi katodik dan coating adalah istilah metode pengendalian korosi yang cakupan teknisnya berada di luar bab ini. Istilah tersebut digunakan hanya untuk menunjukkan batas materi, bukan sebagai petunjuk pemilihan atau penerapan metode.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak ada rumus perancangan atau prosedur penerapan metode perlindungan dalam subbab ini. Untuk keperluan bab ini, catat lokasi temuan, jenis aset, kondisi lingkungan, hasil inspeksi, tingkat ketidakpastian, dan kebutuhan evaluasi lanjutan; serahkan keputusan teknis kepada pihak kompeten dengan mengacu pada buku khusus serta standar yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kasus: inspeksi menemukan indikasi kehilangan ketebalan pada pipa tertanam, tetapi data yang tersedia belum cukup untuk menentukan metode pengendalian. Jawaban: catat temuan dan ketidakpastian, lakukan penilaian integritas oleh personel kompeten, lalu gunakan Buku 20–21 untuk pembahasan rinci proteksi katodik dan coating; jangan menetapkan metode hanya berdasarkan indikasi awal tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") dan subbab berikutnya ("Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini secara tegas tidak menguraikan teori, perhitungan, pemilihan, atau langkah pemasangan proteksi katodik dan coating. Pembahasan terperinci mengenai kedua metode tersebut berada di Buku 20–21.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pemisahan ini menjaga bab tetap berfokus pada karakter lingkungan, risiko kegagalan, dan pemeriksaan pipa serta tangki, sekaligus mengarahkan pembaca ke Buku 20–21 saat memerlukan pembahasan metode perlindungan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi ada di mana-mana: jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai korosi ada di mana-mana: jembatan dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan</li>
-    <li>Pokok kapal pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — korosi ada di mana-mana: jembatan; kapal; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan diambil kasus yang memuat korosi ada di mana-mana: jembatan, lalu korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi ada di mana-mana: jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan" sebagai bekal masuk; tanpa bekal itu, korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada korosi ada di mana-mana: jembatan, kapal, pipa, tangki, dan dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini; Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah; Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Korosi pada Kapal, Anjungan Lepas Pantai, dan Lingkungan Laut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana kondisi lingkungan laut memengaruhi korosi pada kapal dan struktur lepas pantai, termasuk perbedaan paparan pada berbagai zona. Pembahasan juga mencakup biofouling, kerusakan akibat kavitasi dan erosi, serta pertimbangan material dan kelonggaran korosi.</p>
   <details>
-  <summary><h3>A. Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tiga zona korosi laut: zona terendam penuh, zona pasang surut (splash zone), dan zona atmosfer laut</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan kondisi paparan dan kecenderungan kerusakan pada tiga zona utama struktur laut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi menurut tempat (dalam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta mampu membedakan zona terendam penuh, zona pasang surut atau splash zone, dan zona atmosfer laut berdasarkan kondisi paparan serta kecenderungan korosinya [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian klasifikasi menurut tempat (dalam dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Zona terendam penuh berada di bawah permukaan air dan terus bersentuhan dengan air laut; aliran, oksigen terlarut, suhu, dan organisme yang menempel dapat memengaruhi kondisi kerusakan. Zona pasang surut mengalami perubahan pembasahan dan pengeringan akibat pasang surut. Splash zone menerima percikan dan pembasahan berulang, tetapi tidak selalu terendam. Zona atmosfer laut berada di atas zona percikan dan terpapar udara yang mengandung garam, kelembapan, serta endapan aerosol laut. Batas antarzona dapat berubah mengikuti pasang surut, gelombang, bentuk struktur, dan lokasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Zona terendam penuh adalah bagian struktur yang berada di bawah permukaan air laut selama kondisi operasi normal. Zona pasang surut adalah bagian yang secara berkala tertutup dan terbuka akibat perubahan muka air. Splash zone adalah bagian yang kerap terkena percikan atau semprotan air laut. Zona atmosfer laut adalah bagian yang tidak terendam, tetapi terpapar udara laut dan endapan garam. Istilah zona tersebut merupakan pengelompokan kondisi paparan, bukan jaminan bahwa laju korosinya seragam di seluruh bagian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seng galvanis terkorosi lebih dulu melindungi baja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kupon kehilangan massa, laju korosi rata-rata dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas permukaan kupon dalam cm², dan t sebagai lama paparan dalam jam. Catat posisi kupon dan kondisi paparannya agar hasil dari zona berbeda tidak dibandingkan tanpa konteks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem inhibitor membentuk lapisan tipis penghambat reaksi diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh hitung kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam atau 30 hari. CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara dengan 15,2 mpy. Jawaban eksplisit: laju korosi rata-rata kupon pada kondisi paparan tersebut adalah 0,386 mm/tahun; angka ini tidak boleh dianggap mewakili semua zona laut tanpa data paparan masing-masing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas klasifikasi paparan dan pengamatan umum, bukan perancangan rinci sistem proteksi, pelapisan, atau analisis elektrokimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ke depan, hasilnya diteruskan ke "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pembedaan zona menjadi dasar untuk memahami mengapa splash zone dapat mengalami laju korosi tinggi, bagaimana kerak biofouling membentuk kondisi lokal, dan bagaimana data paparan digunakan saat mempertimbangkan material serta kelonggaran korosi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Mengapa splash zone umumnya mengalami laju korosi tertinggi pada struktur lepas pantai</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menguraikan kaitan pembasahan, pengeringan, dan kondisi laut dengan tingginya kecenderungan korosi di splash zone.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
+  <p>Peserta mampu menjelaskan alasan splash zone pada struktur lepas pantai umumnya memiliki kecenderungan laju korosi tinggi dibandingkan zona laut lainnya [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme klasifikasi menurut tempat (dalam dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pembasahan dan pengeringan berulang dapat meninggalkan garam pada permukaan dan mengubah lama waktu permukaan berada dalam keadaan basah. Gelombang dan percikan memperbarui kontak dengan air laut, sedangkan paparan udara di antara pembasahan menyediakan kondisi yang dapat mempercepat kerusakan. Benturan gelombang, pasir, atau partikel dapat turut mengikis permukaan. Kombinasi kondisi tersebut membuat splash zone sering menuntut perhatian khusus, tetapi laju aktual tetap bergantung pada lokasi, cuaca, geometri, dan kondisi operasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Splash zone adalah wilayah struktur di sekitar muka air yang mengalami percikan dan pembasahan berulang akibat gelombang atau aktivitas laut. Laju korosi adalah kehilangan ketebalan rata-rata per satuan waktu, sedangkan kerusakan lokal dapat berbeda dari nilai rata-rata tersebut. Keduanya perlu dibedakan saat menafsirkan hasil pemeriksaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>) untuk menghitung laju kehilangan massa kupon. Untuk membandingkan splash zone dengan zona lain, gunakan bahan kupon, luas, lama paparan, dan cara evaluasi yang sebanding; dokumentasikan pula posisi dan kondisi paparan. Hasil kupon menunjukkan nilai rata-rata pada kondisi pengujian, bukan prediksi tunggal untuk setiap titik struktur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem inhibitor membentuk lapisan tipis penghambat reaksi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kasus angka: suatu kupon baja karbon yang terpapar selama 720 jam memiliki W = 500 mg, ρ = 7,87 g/cm³, dan A = 20 cm². Perhitungannya menghasilkan CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun. Jawaban eksplisit: nilai rata-ratanya 0,386 mm/tahun atau 15,2 mpy; hasil tersebut menggambarkan kupon pada kondisi paparannya dan belum membuktikan bahwa semua titik splash zone memiliki laju yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menjelaskan faktor lingkungan dan interpretasi umum laju korosi tanpa menguraikan detail elektrokimia atau metode proteksi dan pelapisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proteksi katodik: anoda korban atau arus paksa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pemahaman tentang splash zone membantu menetapkan lokasi pemeriksaan dan memberi konteks bagi pertimbangan kelonggaran korosi pada struktur lepas pantai.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>C. Interaksi organisme laut (biofouling) dengan timbulnya korosi celah di bawah kerak</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai hubungan antara organisme yang menempel, endapan, dan potensi kerusakan lokal di bawah kerak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi menurut tempat (dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Peserta mampu menjelaskan bagaimana biofouling dan endapan dapat membentuk celah atau area tertutup yang mendukung korosi lokal di bawah kerak [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait klasifikasi menurut tempat (dalam dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Biofouling adalah penempelan dan pertumbuhan organisme pada permukaan yang terendam. Lapisan organisme, cangkang, dan endapan dapat membentuk ruang tertutup atau celah di antara kerak dan permukaan logam. Kondisi di bawah kerak dapat berbeda dari air laut di sekitarnya, sehingga kerusakan lokal mungkin berkembang tanpa terlihat dari pemeriksaan visual sederhana. Biofouling tidak selalu berarti korosi pasti terjadi; risiko bergantung pada jenis organisme, bentuk celah, kondisi air, bahan, dan lamanya paparan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Biofouling adalah akumulasi organisme pada permukaan terendam. Korosi celah adalah kerusakan lokal yang berkembang pada ruang sempit atau tertutup, termasuk area di bawah kerak atau endapan. Kerak dalam konteks ini berarti lapisan organisme dan/atau endapan yang menutupi permukaan, bukan ukuran laju korosi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus sederhana yang dapat menyatakan laju korosi celah dari ketebalan biofouling saja. Prosedur pemeriksaan yang wajar mencakup pencatatan lokasi dan luas kerak, pemeriksaan kondisi permukaan setelah kerak dilepas sesuai prosedur kerja yang berlaku, pengukuran kehilangan ketebalan bila diperlukan, serta dokumentasi bentuk dan sebaran kerusakan untuk dibandingkan pada pemeriksaan berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kasus: pada inspeksi sebuah pipa air laut terendam ditemukan kerak setebal sekitar 8 mm pada area sepanjang 0,5 m. Setelah area yang diperiksa dibersihkan dengan prosedur yang sesuai, terlihat cekungan lokal sedalam 1,2 mm pada satu titik. Jawaban eksplisit: temuan tersebut menunjukkan bahwa kerak dapat menutupi kerusakan lokal; ketebalan kerak 8 mm bukan nilai laju korosi dan tidak cukup untuk menghitung laju korosi tanpa data waktu serta pengukuran pembanding.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas hubungan biofouling, celah, dan pemeriksaan kerusakan; pembahasan tidak mencakup metode kimia atau rancangan sistem pengendalian organisme.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
+  <p>Risiko korosi di bawah kerak melengkapi penilaian zona laut dan perlu diperhitungkan saat memilih lokasi inspeksi serta menilai kondisi aktual struktur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>D. Dampak kavitasi dan erosi pada baling-baling kapal serta pompa air laut</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan kerusakan akibat kavitasi dan erosi dari kehilangan material yang terutama berkaitan dengan korosi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta mampu mengenali dampak kavitasi dan erosi pada baling-baling kapal serta pompa air laut, dan menjelaskan bagaimana kerusakan tersebut dapat berkaitan dengan korosi [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kavitasi terjadi ketika gelembung uap terbentuk dalam aliran lalu runtuh pada area bertekanan lebih tinggi, sehingga dapat menimbulkan lubang kecil, permukaan kasar, dan kehilangan material. Pada baling-baling kapal, kerusakan dapat memengaruhi bentuk permukaan dan kinerja. Pada pompa air laut, kondisi aliran dan operasi dapat menyebabkan kerusakan pada komponen yang terpapar. Erosi merupakan kehilangan material akibat tumbukan atau gesekan aliran yang membawa partikel. Permukaan yang rusak dapat lebih rentan terhadap kerusakan lanjutan; karena itu, penilaian perlu membedakan kontribusi mekanis dan korosi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kavitasi adalah pembentukan dan keruntuhan gelembung uap dalam cairan akibat perubahan tekanan setempat. Erosi adalah kehilangan material karena pengaruh mekanis aliran atau partikel. Kerusakan gabungan mengacu pada kondisi ketika pengikisan mekanis dan korosi berkontribusi terhadap kehilangan material, tanpa menganggap salah satunya sebagai penyebab tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Penilaian kavitasi dan erosi tidak dapat diringkas dengan rumus laju korosi kupon saja. Catat lokasi kerusakan, pola permukaan, kondisi operasi yang tersedia, dan perubahan dimensi atau massa antarwaktu. Gunakan pemeriksaan yang konsisten untuk membedakan lubang atau pola kerusakan khas aliran dari kehilangan material yang lebih merata, lalu nilai kemungkinan kontribusi korosi secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus: sebuah baling-baling memiliki kehilangan ketebalan terukur 0,6 mm setelah 12 bulan operasi. Jawaban eksplisit: kehilangan ketebalan rata-rata terukur adalah 0,6 mm dalam 12 bulan, tetapi angka tersebut tidak dapat langsung disebut laju korosi karena kavitasi dan erosi mungkin turut menyumbang; diperlukan pemeriksaan pola kerusakan dan data pembanding untuk menilai penyebabnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini memperkenalkan mekanisme kerusakan dan pendekatan pemeriksaan umum, bukan perhitungan rinci dinamika fluida atau desain baling-baling dan pompa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memisahkan kontribusi kavitasi, erosi, dan korosi membantu menafsirkan data kehilangan material serta menghindari penggunaan angka laju korosi secara keliru.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>E. Prioritas pemilihan material dan kelonggaran korosi untuk struktur maritim</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menghubungkan kondisi layanan dan ketidakpastian laju korosi dengan pertimbangan material serta kelonggaran korosi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi menurut tempat (dalam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta mampu mengidentifikasi prioritas pemilihan material untuk struktur maritim dan menghitung perkiraan umur berdasarkan kelonggaran korosi serta laju korosi yang diberikan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemilihan material perlu mempertimbangkan zona paparan, kondisi air, suhu, kecepatan aliran, beban dan fungsi komponen, kemungkinan biofouling, kemudahan inspeksi, serta konsekuensi kegagalan. Kelonggaran korosi merupakan tambahan ketebalan yang dipertimbangkan terhadap kehilangan material selama masa layanan yang direncanakan. Nilainya perlu didasarkan pada data lingkungan dan laju kerusakan yang relevan; laju korosi rata-rata kupon saja tidak selalu mewakili korosi lokal atau kerusakan akibat erosi dan kavitasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelonggaran korosi (CA) adalah tambahan ketebalan yang disediakan untuk mengakomodasi kehilangan material akibat korosi dalam periode layanan yang ditetapkan. CR adalah laju korosi dalam mm/tahun. Perkiraan umur sederhana berdasarkan kelonggaran adalah umur (tahun) = CA (mm) / CR (mm/tahun), dengan asumsi laju tetap dan mekanisme kerusakan yang relevan telah terwakili.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung CR dari data kupon menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Setelah memperoleh laju yang sesuai untuk kondisi layanan, hitung perkiraan umur dengan umur (tahun) = CA / CR. Periksa konsistensi satuan, nyatakan asumsi laju tetap, dan bandingkan hasil dengan masa layanan yang ditargetkan serta data inspeksi yang tersedia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem inhibitor membentuk lapisan tipis penghambat reaksi diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk CA = 3,0 mm dan CR = 0,386 mm/tahun, umur perkiraan = 3,0 / 0,386 = 7,77 tahun. Jawaban eksplisit: umur berdasarkan asumsi sederhana tersebut adalah sekitar 7,77 tahun. Nilai ini bukan jaminan masa aman karena laju nyata dapat berubah dan kerusakan lokal atau mekanis dapat mengurangi ketebalan lebih cepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas prinsip pemilihan material dan perhitungan sederhana kelonggaran korosi; rincian sistem proteksi, pelapisan, dan prosedur pengelasan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme untuk dipakai pada bab berikutnya, "Bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pertimbangan material dan kelonggaran korosi menyatukan informasi tentang zona paparan, splash zone, biofouling, serta kerusakan akibat kavitasi dan erosi untuk mendukung penilaian struktur maritim.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Korosi pada Pabrik Proses, Ketel, dan Penukar Kalor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan kondisi operasi yang dapat berkaitan dengan korosi pada pabrik proses, ketel, dan penukar kalor. Pembahasan berfokus pada pengenalan titik rawan, dampak penipisan, kondisi air, dan penggunaan catatan operasi tanpa merinci prosedur perbaikan atau desain.</p>
   <details>
-  <summary><h3>A. Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kondisi agresif suhu, tekanan, dan kecepatan fluida di peralatan proses industri</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menyoroti perubahan suhu, tekanan, dan kecepatan fluida yang perlu dicatat saat menilai kondisi peralatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan secara pengantar bagaimana suhu, tekanan, dan kecepatan fluida dapat berkaitan dengan tingkat keagresifan lingkungan operasi serta kebutuhan pemantauan peralatan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Suhu operasi dapat memengaruhi laju proses korosi dan sifat fluida. Tekanan menentukan kondisi operasi dan dapat berubah bersamaan dengan suhu atau laju alir. Kecepatan fluida yang tinggi dapat meningkatkan pengikisan pada lokasi tertentu, sedangkan aliran rendah dapat mendukung pengendapan. Penilaian perlu mempertimbangkan gabungan kondisi tersebut, bahan, fluida, dan riwayat operasi; satu parameter saja tidak cukup untuk memastikan penyebab kerusakan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suhu, T, dinyatakan dalam °C; tekanan, P, dalam kPa atau MPa; dan kecepatan rata-rata fluida, v, dalam m/s. Kondisi agresif adalah keadaan operasi yang berpotensi mempercepat kerusakan material, bukan ukuran tunggal dengan ambang universal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Subbab ini tidak menetapkan rumus laju korosi khusus untuk perubahan suhu, tekanan, atau kecepatan. Prosedur pengantar: catat nilai dan rentang operasi tiap parameter, tandai perubahan atau penyimpangan terhadap kondisi normal, lalu bandingkan catatan tersebut dengan lokasi dan waktu temuan kerusakan. Jangan menyimpulkan sebab-akibat hanya dari korelasi waktu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ilustratif: suatu jalur proses beroperasi pada 80 °C dan kecepatan 1,5 m/s; setelah perubahan operasi, catatan menunjukkan 95 °C dan 2,0 m/s. Jawaban: kedua parameter meningkat, sehingga perubahan itu layak ditandai untuk evaluasi bersama data fluida, material, dan inspeksi; angka tersebut saja tidak membuktikan bahwa korosi meningkat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan tidak mencakup perhitungan desain peralatan, batas operasi aman, penentuan material, ataupun analisis rinci mekanisme korosi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem proteksi katodik: anoda korban atau arus paksa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Subbab ini menjadi konteks bagi pemeriksaan titik rawan tabung pada subbab B dan penilaian keandalan pada subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>B. Titik rawan korosi pada tabung penukar kalor: sisi masuk turbulen dan bawah endapan kerak</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada sisi masuk tabung dan area yang tertutup endapan sebagai lokasi yang patut diperhatikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali sisi masuk yang mengalami aliran turbulen dan area di bawah endapan kerak sebagai lokasi pemeriksaan penting pada tabung penukar kalor [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Perubahan arah dan kondisi aliran di sisi masuk tabung dapat membuat kondisi setempat berbeda dari bagian tabung lain. Endapan kerak dapat menutupi permukaan dan menyulitkan pemeriksaan langsung; kondisi di bawah endapan dapat berbeda dari fluida utama. Pemetaan lokasi, dokumentasi kondisi permukaan, dan perbandingan dengan hasil inspeksi sebelumnya membantu mengenali pola tanpa memastikan mekanisme hanya berdasarkan tampilan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tabung penukar kalor adalah saluran tempat fluida mengalir untuk pertukaran panas. Sisi masuk adalah bagian awal lintasan fluida ke dalam tabung. Endapan kerak adalah material yang menumpuk pada permukaan. Turbulen mengacu pada pola aliran yang tidak teratur; istilah ini tidak dengan sendirinya menetapkan tingkat kerusakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: proteksi katodik: anoda korban atau arus paksa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak digunakan rumus universal untuk menetapkan risiko korosi hanya dari lokasi. Tandai sisi masuk, bagian bawah endapan, dan area pembanding pada peta tabung; catat kondisi inspeksi serta ketebalan bila tersedia; lalu bandingkan temuan pada lokasi yang sama dari waktu ke waktu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem seng galvanis terkorosi lebih dulu melindungi baja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh ilustratif: inspeksi mencatat 12 tabung dengan indikasi penipisan di sisi masuk dan 3 tabung dengan indikasi pada bagian lain dari 60 tabung yang diperiksa. Jawaban: proporsi tabung berindikasi di sisi masuk adalah 12/60 = 20%, sedangkan di bagian lain 3/60 = 5%; perbedaan ini menjadi petunjuk untuk pemeriksaan lanjutan, bukan bukti tunggal penyebab.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak memberikan petunjuk pembongkaran, pembersihan, perbaikan, atau penentuan metode inspeksi khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem inhibitor membentuk lapisan tipis penghambat reaksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lokasi temuan pada tabung perlu dikaitkan dengan kondisi operasi pada subbab A dan dampak penipisan pada subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>C. Dampak penipisan dinding tabung terhadap keandalan termal dan keselamatan operasi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menghubungkan data ketebalan tabung dengan perhatian terhadap kinerja termal dan keselamatan operasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bahwa penipisan dinding tabung dapat mengurangi margin ketebalan, memengaruhi keandalan peralatan, dan memerlukan evaluasi keselamatan oleh pihak berwenang [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penipisan dinding mengurangi material yang tersedia untuk menahan beban operasi. Perubahan kondisi tabung dapat mengganggu keandalan dan berpotensi memengaruhi kinerja perpindahan panas. Besar dampak bergantung pada kondisi desain dan operasi, sehingga keputusan kelayakan harus mengikuti evaluasi teknis yang sesuai, bukan perkiraan dari satu angka ketebalan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ketebalan dinding, t, dinyatakan dalam mm. Kelonggaran korosi, CA, adalah ketebalan tambahan yang disediakan dalam rancangan untuk mengakomodasi kehilangan material selama masa layanan, dinyatakan dalam mm. Laju korosi, CR, dapat dinyatakan dalam mm/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kupon kehilangan massa, CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W dalam mg, ρ dalam g/cm³, A dalam cm², dan waktu paparan dalam jam. Konversi yang diberikan: 1 mpy = 0,0254 mm/tahun. Perkiraan umur sederhana dari kelonggaran korosi adalah umur = CA / CR; hasilnya bukan pengganti evaluasi kelayakan peralatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem seng galvanis terkorosi lebih dulu melindungi baja diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). Perhitungan: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm, perkiraan sederhana umurnya adalah 3,0 / 0,386 = 7,77 tahun. Jawaban ini merupakan ilustrasi hitungan berdasarkan asumsi laju tetap, bukan prediksi umur aman tabung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ilustratif tidak menentukan tekanan yang diizinkan, batas penerimaan, atau kelayakan operasi. Penilaian keselamatan memerlukan data desain, inspeksi yang memadai, dan tinjauan personel kompeten.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Data lokasi temuan dari subbab B dan riwayat kondisi operasi dari subbab E membantu memberi konteks pada perubahan ketebalan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>D. Pengaruh kadar oksigen terlarut dan perubahan pH air umpan secara pengantar</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini meninjau catatan oksigen terlarut dan pH air umpan sebagai bagian dari konteks kondisi operasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali kadar oksigen terlarut dan perubahan pH sebagai parameter air umpan yang perlu dicatat serta ditafsirkan bersama kondisi sistem [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Oksigen terlarut dan pH merupakan karakteristik kimia air yang dapat berkaitan dengan kondisi korosi pada sistem ketel dan peralatan terkait. Pengaruhnya bergantung pada kondisi operasi, material, serta parameter air lainnya. Perubahan mendadak atau tren yang menyimpang perlu ditinjau sebagai petunjuk untuk evaluasi, bukan sebagai diagnosis mandiri.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Oksigen terlarut, O<sub>2</sub>, umumnya dicatat dalam mg/L. pH adalah ukuran yang dinyatakan tanpa satuan. Air umpan adalah air yang masuk ke sistem ketel atau bagian proses terkait.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus pengantar yang dapat mengubah nilai oksigen terlarut dan pH langsung menjadi laju korosi. Catat waktu pengambilan sampel, titik sampel, satuan, nilai, dan metode pengukuran; bandingkan hasil dengan tren historis serta kriteria operasi yang berlaku pada fasilitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh ilustratif: pH air umpan tercatat 9,2 pada satu hari dan 8,7 pada hari berikutnya, sementara oksigen terlarut tercatat 0,02 mg/L pada kedua hari. Jawaban: pH turun 0,5 unit dan oksigen terlarut tercatat sama; perubahan pH patut diverifikasi dan ditinjau bersama catatan lain, tetapi data ini saja tidak cukup untuk menyimpulkan perubahan laju korosi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan target kimia air, dosis bahan kimia, ataupun prosedur pengolahan air umpan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inhibitor membentuk lapisan tipis penghambat reaksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Tren parameter air dapat dibandingkan dengan catatan operasi pada subbab E dan temuan kondisi tabung pada subbab B.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>E. Pentingnya catatan sejarah operasi untuk melacak percepatan korosi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini berfokus pada kelengkapan catatan bertanggal yang dapat dibandingkan dengan temuan inspeksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan penggunaan catatan sejarah operasi untuk menelusuri perubahan kondisi dan menilai apakah temuan korosi muncul bersamaan dengan perubahan operasi [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Catatan yang konsisten membantu menyusun urutan waktu antara perubahan suhu, tekanan, kecepatan fluida, mutu air, gangguan operasi, dan hasil inspeksi. Informasi perlu memiliki tanggal, lokasi peralatan, satuan, serta konteks pengukuran. Catatan yang lengkap mendukung evaluasi, tetapi tidak dengan sendirinya membuktikan penyebab percepatan korosi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sejarah operasi adalah kumpulan catatan kondisi dan kejadian peralatan dari waktu ke waktu. Tren adalah pola perubahan nilai bertanggal. Percepatan korosi berarti laju kehilangan material meningkat dibandingkan periode pembanding yang relevan dan terukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak ada rumus tunggal untuk menentukan sebab percepatan dari catatan operasi. Susun garis waktu; samakan satuan dan titik pengukuran; tandai perubahan operasi, mutu air, dan temuan inspeksi; lalu bandingkan periode yang sepadan. Nyatakan keterbatasan data dan minta penilaian teknis bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh ilustratif: laju kehilangan ketebalan terukur pada dua periode sebanding adalah 0,20 mm/tahun dan 0,35 mm/tahun. Selisihnya 0,15 mm/tahun; kenaikan relatifnya adalah (0,35 − 0,20) / 0,20 × 100% = 75%. Jawaban: laju terukur pada periode kedua 75% lebih tinggi; tren tersebut patut ditinjau bersama perubahan operasi dan mutu data, tetapi belum membuktikan penyebabnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan sistem dokumentasi wajib, interval inspeksi, atau kriteria penerimaan peralatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Catatan historis menghubungkan perubahan kondisi pada subbab A dan D dengan lokasi temuan pada subbab B serta dampaknya pada subbab C.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Teknik analisis terkait biaya korosi secara global pengantar". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem seng galvanis terkorosi lebih dulu melindungi baja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proteksi katodik: anoda korban atau arus paksa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Teknik analisis terkait biaya korosi secara global pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar biaya korosi secara global pengantar; Bukti, data, dan contoh pendukung biaya korosi secara global pengantar; Salah tafsir yang lazim mengenai biaya korosi secara global pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait biaya korosi secara global pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Memahami Ketahanan Material Dasar: Baja Karbon, Baja Tahan Karat, Aluminium, Tembaga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan ketahanan alami empat keluarga logam melalui perilaku produk korosi dan kondisi lingkungan pemakaian. Pembahasan diarahkan pada pemilihan awal material, bukan pada perancangan sistem proteksi atau perhitungan elektrokimia.</p>
   <details>
-  <summary><h3>A. Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Perilaku karat berpori pada baja karbon yang tidak melindungi logam di bawahnya</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai mengapa karat pada baja karbon dapat berpori dan membiarkan korosi berlanjut pada logam di bawahnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan secara makroskopis bahwa karat pada baja karbon umumnya tidak membentuk lapisan rapat dan stabil yang melindungi seluruh permukaan, serta mengenali dampaknya terhadap kehilangan ketebalan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biaya korosi secara global pengantar dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Karat dapat berupa endapan yang berpori, retak, atau mudah terlepas; air dan udara dapat mencapai permukaan melalui celah pada endapan tersebut. Karena itu, keberadaan lapisan karat tidak dengan sendirinya menandakan bahwa korosi telah berhenti. Laju kehilangan logam dipengaruhi lingkungan, lama paparan, luas permukaan, dan keadaan permukaan kupon.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait biaya korosi secara global pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karat adalah kumpulan produk korosi yang tampak pada baja berbasis besi. Laju korosi kupon, CR, dinyatakan dalam mm/tahun; W adalah kehilangan massa dalam mg, ρ adalah massa jenis dalam g/cm³, A adalah luas permukaan dalam cm², dan t adalah waktu paparan dalam jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kupon dengan kehilangan massa yang telah ditentukan melalui prosedur pemeriksaan yang sesuai, gunakan CR (mm/tahun) = (87,6 × W_mg) / (ρ × A_cm2 × t_jam). Konversinya adalah 1 mpy = 0,0254 mm/tahun. Persamaan ini merangkum kehilangan massa selama periode uji; hasilnya bukan jaminan laju yang sama akan berlaku sepanjang umur komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait biaya korosi secara global pengantar yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). Perhitungan menghasilkan CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, atau sekitar 15,2 mpy. Jika kelonggaran korosi CA = 3,0 mm dan laju tersebut diasumsikan tetap, perkiraan umur berdasarkan kelonggaran adalah 3,0 / 0,386 = 7,77 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait biaya korosi secara global pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak membahas mekanisme elektrokimia, metode proteksi, pelapisan, atau prediksi umur rinci untuk kondisi yang berubah-ubah. Perhitungan umur hanya ilustrasi dengan asumsi laju konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya korosi secara global pengantar meletakkan bekal bagi seluruh rangkaian teknik analisis terkait biaya korosi secara global pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perilaku karat berpori menjadi dasar pembanding bagi lapisan pasif pada baja tahan karat dan aluminium, serta membantu pembaca memahami mengapa penilaian ketahanan tidak cukup dilakukan dengan melihat ada atau tidaknya lapisan permukaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>B. Pengertian makro lapisan oksida tipis pelindung (pasif) pada baja tahan karat dan aluminium</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membedakan lapisan pasif yang tipis dan melekat dari endapan karat yang berpori.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan pada tingkat makroskopis bahwa baja tahan karat dan aluminium dapat memiliki lapisan oksida tipis yang melekat dan membatasi serangan lingkungan pada permukaan, tanpa menganggap lapisan tersebut kebal terhadap semua kondisi [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Pokok hubungan dasar biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lapisan pasif umumnya sangat tipis sehingga tidak tampak sebagai kerak tebal. Pada kondisi yang sesuai, lapisan itu menghambat kontak lingkungan dengan logam di bawahnya. Baja tahan karat memperoleh ketahanan terutama dari kandungan kromium, sedangkan aluminium membentuk lapisan oksida permukaan. Kondisi agresif atau kerusakan setempat dapat mengurangi perlindungan tersebut.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait biaya korosi secara global pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pasif berarti keadaan permukaan dengan lapisan pelindung tipis yang membatasi serangan lebih lanjut pada kondisi tertentu. Oksida adalah senyawa yang mengandung oksigen; istilah lapisan pasif di sini merujuk pada gambaran makroskopis, bukan uraian rinci mekanismenya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak ada satu rumus sederhana yang dapat menentukan ketahanan lapisan pasif untuk semua lingkungan. Untuk perbandingan awal, catat jenis logam, kondisi paparan, keberadaan klorida, kemungkinan celah atau penumpukan endapan, dan bukti kerusakan setempat; lalu cocokkan dengan data material untuk kondisi layanan yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dua komponen, satu dari baja tahan karat dan satu dari aluminium, menunjukkan permukaan yang tampak bersih setelah paparan udara biasa. Jawaban: tampilan tersebut konsisten dengan terbentuknya lapisan oksida tipis pelindung, tetapi tidak membuktikan ketahanan yang sama dalam air asin atau pada celah tertutup; kondisi pemakaian tetap harus diperiksa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak merinci komposisi lapisan pada skala mikroskopis, mekanisme elektrokimia, perlakuan permukaan, atau metode pelapisan. Ketahanan yang dijelaskan berlaku sebagai gambaran umum, bukan klaim universal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biaya korosi secara global pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait biaya korosi secara global pengantar dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada biaya korosi secara global pengantar, kekeliruan khas pembaca adalah tertukar antara biaya korosi secara global pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pemahaman tentang lapisan pasif menjadi pembanding bagi perilaku karat baja karbon dan menjadi landasan untuk menilai keterbatasan baja tahan karat pada lingkungan klorida atau area dengan pasokan oksigen terbatas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>C. Ketahanan alami tembaga dan paduannya pada lingkungan air dan udara terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai bagaimana paparan air dan udara dapat membentuk perubahan permukaan pada tembaga serta paduannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya korosi secara global pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bahwa tembaga dan sejumlah paduannya memiliki ketahanan alami yang berguna pada banyak lingkungan air dan udara terbuka, tetapi kinerjanya tetap bergantung pada komposisi paduan dan keadaan paparan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Permukaan tembaga dapat berubah warna selama paparan dan membentuk produk permukaan yang melekat dalam kondisi tertentu. Perubahan warna tidak selalu berarti kehilangan fungsi, tetapi endapan atau perubahan tampilan perlu dinilai sesuai kebutuhan layanan. Keberadaan air, komposisi air, garam, bahan pencemar, dan kontak dengan bahan lain dapat memengaruhi hasil. Paduan tembaga tidak semuanya memiliki ketahanan yang identik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — biaya korosi secara global pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait biaya korosi secara global pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tembaga adalah logam dasar yang digunakan sendiri maupun sebagai unsur utama paduan. Paduan adalah material yang terdiri atas dua atau lebih unsur, dengan tembaga sebagai unsur utama pada paduan tembaga. Ketahanan alami berarti kemampuan material bertahan tanpa mengandalkan lapisan proteksi tambahan sebagai dasar pemilihan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak digunakan rumus tunggal untuk menyatakan ketahanan semua jenis tembaga dan paduannya. Prosedur penilaian awal ialah mengidentifikasi mutu paduan, jenis air atau udara yang akan dihadapi, suhu dan lama paparan, serta persyaratan tampilan dan fungsi; kemudian bandingkan dengan data layanan yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pipa tembaga untuk air dan komponen tembaga yang terpapar udara terbuka menunjukkan perubahan warna setelah digunakan. Jawaban: perubahan warna saja belum cukup untuk menyimpulkan bahwa komponen gagal; penilaian harus memeriksa kebocoran, kehilangan ketebalan, kondisi air atau udara, serta kesesuaian paduan terhadap fungsi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar biaya korosi secara global pengantar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan laju korosi numerik bagi setiap paduan tembaga atau setiap mutu air. Pembahasan juga tidak mencakup desain sambungan, metode proteksi, maupun perhitungan elektrokimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait biaya korosi secara global pengantar dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Ketahanan tembaga memperluas perbandingan pilihan material di luar baja dan aluminium. Faktor lingkungan dan kebutuhan fungsi yang dibahas di sini juga digunakan dalam perbandingan awal biaya dan kinerja.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>D. Mengapa baja tahan karat tetap bisa berkarat di lingkungan klorida tinggi atau minim oksigen</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menguji batas ketahanan baja tahan karat pada lokasi yang kaya klorida atau memiliki akses oksigen yang terbatas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya korosi secara global pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bahwa lapisan pasif pada baja tahan karat tidak menjamin kekebalan, terutama ketika klorida tinggi atau kondisi minim oksigen memperbesar kemungkinan serangan setempat [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biaya korosi secara global pengantar dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Klorida dapat membuat ketahanan permukaan menjadi terbatas pada kondisi tertentu, sehingga serangan setempat dapat muncul meskipun bagian lain masih tampak baik. Celah sempit atau area tertutup dapat mengalami kondisi berbeda dari permukaan terbuka, termasuk akses oksigen yang terbatas. Jenis baja tahan karat, suhu, konsentrasi klorida, geometri, dan lamanya paparan ikut memengaruhi risiko.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya korosi secara global pengantar sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Klorida adalah ion bermuatan negatif yang dapat hadir dalam air asin dan larutan lain. Serangan setempat berarti kerusakan yang terkonsentrasi pada bagian tertentu, bukan kehilangan material yang merata. Lingkungan minim oksigen merujuk pada lokasi dengan pertukaran atau ketersediaan oksigen terbatas dibandingkan permukaan terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya korosi secara global pengantar diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya korosi secara global pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada ambang tunggal yang berlaku bagi semua mutu baja tahan karat dan seluruh lingkungan klorida. Penilaian awal harus mencatat mutu material, suhu, kandungan klorida, geometri celah, kemungkinan endapan, akses oksigen, dan waktu paparan, lalu mencocokkan data tersebut dengan panduan pemilihan material yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya korosi secara global pengantar dari awal sampai akhir: rumusan soal, penerapan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH pada biaya korosi secara global pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya korosi secara global pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya korosi secara global pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: panel baja tahan karat berada dalam lingkungan air asin, dan noda atau kerusakan tampak di bawah endapan pada sambungan sempit. Jawaban: material tidak dapat dianggap kebal hanya karena termasuk baja tahan karat; klorida dan kondisi celah dengan akses oksigen terbatas merupakan faktor yang perlu diperiksa sebelum menentukan kesesuaian material.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menguraikan reaksi elektrokimia, teknik mitigasi, pemilihan sistem pelapisan, atau pemicu yang berkaitan dengan pengelasan. Penentuan mutu yang tepat memerlukan data kondisi layanan dan acuan material yang sesuai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya korosi secara global pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada biaya korosi secara global pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait biaya korosi secara global pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem laju korosi dinyatakan mm/tahun atau mpy, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Subbab ini melengkapi penjelasan lapisan pasif dengan menunjukkan batas penerapannya. Temuan tersebut juga menjadi pertimbangan penting saat membandingkan kinerja dan biaya pada tahap desain awal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biaya korosi secara global pengantar</h3></summary>
-
+  <summary><h3>E. Perbandingan awal kinerja vs biaya antar-keluarga logam untuk panduan desain</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan biaya awal dan kebutuhan ketahanan berdasarkan lingkungan serta fungsi komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Pada akhir subbab, pembaca sanggup membedakan biaya korosi secara global pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait biaya korosi secara global pengantar.</p>
-
+  <p>Menyusun kerangka perbandingan awal antara baja karbon, baja tahan karat, aluminium, serta tembaga dan paduannya agar keputusan desain mempertimbangkan kinerja yang dibutuhkan, kondisi layanan, dan biaya sepanjang pemakaian [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biaya korosi secara global pengantar dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Baja karbon sering menawarkan biaya awal yang menarik, tetapi ketahanan alaminya dapat terbatas pada lingkungan korosif. Baja tahan karat dan aluminium dapat memanfaatkan lapisan pasif pada kondisi tertentu, tetapi kerentanannya berbeda menurut lingkungan dan mutu material. Tembaga dan paduannya dapat sesuai untuk sejumlah layanan air dan udara, namun harga, fungsi, serta kondisi paparannya perlu dinilai. Perbandingan biaya tidak cukup didasarkan pada harga pembelian saja; kebutuhan penggantian, masa layanan, dan konsekuensi kegagalan juga relevan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait biaya korosi secara global pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kinerja adalah kemampuan material memenuhi persyaratan fungsi dan ketahanan dalam kondisi yang ditentukan. Biaya awal adalah biaya pengadaan awal, sedangkan biaya sepanjang pemakaian mempertimbangkan pula masa layanan dan kebutuhan penggantian. CA adalah kelonggaran korosi dalam mm; ρ adalah massa jenis dalam g/cm³.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan laju korosi kupon sebagai salah satu masukan, bukan sebagai satu-satunya dasar desain: CR (mm/tahun) = (87,6 × W_mg) / (ρ × A_cm2 × t_jam). Untuk membandingkan secara awal, tetapkan kondisi lingkungan dan persyaratan fungsi, saring kandidat yang memenuhi, lalu bandingkan biaya awal dan implikasi masa layanan. Umur sederhana dari kelonggaran dapat diperkirakan dengan umur = CA / CR hanya jika asumsi laju konstan dinyatakan secara jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait biaya korosi secara global pengantar diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kupon baja karbon menunjukkan CR = 0,386 mm/tahun dan rancangan menyediakan CA = 3,0 mm. Jawaban: dengan asumsi laju tetap, umur berdasarkan kelonggaran adalah 3,0 / 0,386 = 7,77 tahun. Angka ini bukan perbandingan biaya lengkap; pemilihan akhir perlu membandingkan kandidat lain pada kondisi yang sama serta memasukkan biaya pengadaan, penggantian, dan konsekuensi layanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbandingan ini bersifat panduan awal, bukan rekomendasi pemilihan mutu atau desain final. Harga material, kondisi operasi, bentuk komponen, ketersediaan, dan persyaratan standar dapat mengubah urutan pilihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait biaya korosi secara global pengantar dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyatukan pemahaman tentang karat berpori, lapisan pasif, ketahanan tembaga, dan batas baja tahan karat. Hasilnya dapat digunakan sebagai dasar untuk menyusun daftar kandidat material yang perlu diverifikasi terhadap kondisi desain sebenarnya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian teknik analisis terkait biaya korosi secara global pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar dalam teknik analisis terkait biaya korosi secara global pengantar</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — biaya korosi secara global pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait biaya korosi secara global pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait biaya korosi secara global pengantar yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya korosi secara global pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait biaya korosi secara global pengantar untuk dipakai pada bab berikutnya, "Model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Inspeksi Visual, Pengukuran Ketebalan Dasar, dan Pemantauan Korosi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pemeriksaan visual, kupon uji, dan pengukuran ketebalan ultrasonik sebagai cara dasar untuk memantau kondisi material. Angka hasil inspeksi perlu ditafsirkan sesuai lokasi, waktu, dan batas penerimaan yang ditetapkan untuk peralatan.</p>
   <details>
-  <summary><h3>A. Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tujuan inspeksi berkala untuk menangkap tanda korosi sebelum mencapai batas kritis</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan berkala membantu menemukan perubahan permukaan dan kehilangan ketebalan sebelum kondisi komponen melampaui batas yang ditentukan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan tujuan inspeksi berkala, cara mencatat indikasi yang terlihat, dan perlunya membandingkan temuan dengan riwayat pemeriksaan serta kriteria penerimaan yang relevan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemeriksaan dapat mencakup perubahan warna, kerak, lubang, retak yang tampak, kebocoran, dan perubahan kondisi permukaan. Catatan yang berguna memuat identitas peralatan, lokasi, tanggal, kondisi operasi yang diketahui, metode pemeriksaan, serta foto atau sketsa yang dapat dibandingkan pada pemeriksaan berikutnya. Indikasi visual merupakan petunjuk untuk penilaian lebih lanjut, bukan ukuran langsung laju korosi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Inspeksi berkala adalah pemeriksaan berulang pada selang waktu yang ditetapkan. Indikasi adalah tanda yang memerlukan pencatatan atau evaluasi; batas kritis adalah kriteria penerimaan yang ditetapkan bagi peralatan berdasarkan persyaratan teknis yang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: inhibitor membentuk lapisan tipis penghambat reaksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tidak ada rumus laju korosi yang dapat diturunkan hanya dari tampilan permukaan. Tetapkan titik pemeriksaan yang dapat diidentifikasi ulang, dokumentasikan kondisi dengan metode yang konsisten, catat indikasi dan ukurannya bila memungkinkan, lalu bandingkan hasil dengan catatan terdahulu dan kriteria penerimaan. Eskalasikan temuan yang meragukan kepada personel inspeksi yang kompeten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada pemeriksaan pipa berdiameter 100 mm, ditemukan bercak kerak sepanjang 40 mm di dekat sambungan. Jawaban: catat lokasi dan ukuran indikasi, ambil foto dengan skala, bandingkan dengan dokumentasi sebelumnya, dan tentukan apakah pengukuran ketebalan atau evaluasi lanjutan diperlukan; bercak tersebut sendiri belum cukup untuk menetapkan laju korosi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas tujuan dan pencatatan pemeriksaan, bukan penetapan interval inspeksi khusus, penilaian kelayakan teknis, atau diagnosis rinci mekanisme kerusakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hasil pemeriksaan visual dapat membantu memilih titik pengukuran ketebalan dan menilai apakah lokasi kupon uji mewakili kondisi peralatan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>B. Pengukuran kehilangan massa kupon uji (coupon test) untuk menghitung laju korosi rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Kupon uji memberikan perkiraan kehilangan massa rata-rata selama periode paparan pada lokasi pemasangannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan penggunaan kehilangan massa kupon uji untuk menghitung laju korosi rata-rata dengan memasukkan luas permukaan, massa jenis, dan lama paparan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kupon ditimbang sebelum paparan, ditempatkan pada lokasi yang ditentukan, lalu diambil dan dibersihkan dengan prosedur yang sesuai sebelum penimbangan akhir. Hasil dipengaruhi oleh kesesuaian bahan kupon, keadaan permukaan, kondisi paparan, lokasi, dan ketelitian pencatatan waktu. Laju rata-rata kupon tidak selalu menggambarkan laju lokal tertinggi pada seluruh peralatan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>W<sub>mg</sub> adalah kehilangan massa dalam miligram; ρ adalah massa jenis dalam g/cm³; A<sub>cm2</sub> adalah luas permukaan kupon dalam cm²; t<sub>jam</sub> adalah waktu paparan dalam jam; CR adalah laju korosi rata-rata dalam mm/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Catat massa awal dan akhir, hitung kehilangan massa sebagai selisihnya, gunakan luas permukaan dan massa jenis yang sesuai, masukkan waktu paparan, lalu nyatakan hasil beserta satuan. Konversi yang berlaku adalah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah kupon mengalami kehilangan massa 120 mg setelah 1.000 jam; massanya jenis 7,87 g/cm³ dan luasnya 25 cm². Jawaban: CR = (87,6 × 120) / (7,87 × 25 × 1.000) ≈ 0,0534 mm/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ini menghasilkan laju rata-rata untuk paparan kupon dan tidak dengan sendirinya menetapkan laju korosi maksimum setempat atau kelayakan operasi komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem inhibitor membentuk lapisan tipis penghambat reaksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (retak korosi tegangan butuh tegangan tarik dan lingkungan khas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Data kupon dapat dibandingkan dengan hasil inspeksi visual dan pengukuran ketebalan, dengan mempertimbangkan bahwa setiap metode mengamati lokasi dan besaran yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>C. Contoh numerik: menghitung laju korosi (mm/tahun) dari kehilangan massa kupon baja</h3></summary>
+  <p><strong>Catatan:</strong> Contoh ini memperlihatkan penggunaan rumus kupon baja karbon dan interpretasi sederhana terhadap hasil rata-rata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung laju korosi kupon baja karbon dari data kehilangan massa, massa jenis, luas permukaan, dan lama paparan, lalu menyatakan hasil dalam mm/tahun dan mpy [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ketelitian hasil bergantung pada konsistensi satuan dan data masukan. Umur berdasarkan kelonggaran korosi merupakan perbandingan aritmetis sederhana, bukan jaminan umur aktual, sebab kondisi dan laju korosi dapat berubah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk contoh ini, W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam atau 30 hari. CA adalah kelonggaran korosi yang tersedia, dinyatakan dalam mm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Substitusi: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun. Konversi: 0,386 / 0,0254 ≈ 15,2 mpy. Untuk perbandingan aritmetis umur dari kelonggaran, umur = CA / CR.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem inhibitor membentuk lapisan tipis penghambat reaksi diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan data kupon di atas dan CA = 3,0 mm, hasil laju korosi adalah 0,386 mm/tahun atau 15,2 mpy. Jawaban umur aritmetisnya adalah 3,0 / 0,386 = 7,77 tahun; angka ini merupakan perkiraan sederhana dengan asumsi laju tetap, bukan prediksi umur layanan yang pasti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh ini tidak memasukkan perubahan kondisi operasi, variasi laju korosi lokal, ketidakpastian pengukuran, atau kriteria penilaian kelayakan komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem proteksi katodik: anoda korban atau arus paksa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korosi sumuran dan celah menyerang lokal tanpa tanda luas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hasil kupon dapat menjadi salah satu masukan pemantauan dan perlu ditafsirkan bersama pemeriksaan berkala serta data ketebalan aktual.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>D. Pengantar inspeksi ketebalan ultrasonik (UT) untuk memantau pipa tanpa memotong dinding</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran ultrasonik memungkinkan pemeriksaan ketebalan dari permukaan yang dapat diakses tanpa mengambil potongan dinding pipa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memperkenalkan prinsip dasar pengukuran ketebalan ultrasonik, kebutuhan pencatatan lokasi, dan penggunaan hasil berulang untuk memantau perubahan ketebalan [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Alat UT mengirimkan gelombang suara melalui material dan menggunakan respons pantulan untuk memperkirakan ketebalan. Pengukuran memerlukan permukaan yang sesuai, koplan, alat yang dikalibrasi atau diverifikasi sesuai prosedur, serta operator yang memahami batas metode. Bentuk permukaan, kondisi material, akses, dan teknik pengukuran dapat memengaruhi hasil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>UT adalah pengujian ultrasonik; ketebalan, t, dinyatakan dalam mm. Titik ukur adalah lokasi yang ditandai atau dijelaskan agar dapat ditemukan kembali. Koplan adalah bahan perantara yang membantu penghantaran gelombang antara probe dan permukaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tidak ada rumus laju korosi tunggal yang berlaku tanpa data pembanding. Verifikasi alat menurut prosedur yang sesuai, siapkan permukaan, aplikasikan koplan, lakukan pengukuran pada titik yang terdokumentasi, dan catat hasil serta kondisi pemeriksaan. Bila tersedia dua hasil yang dapat dibandingkan, laju kehilangan ketebalan rata-rata dapat dihitung sebagai Δt / ΔT, dengan Δt sebagai penurunan ketebalan dalam mm dan ΔT sebagai selang waktu dalam tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem inhibitor membentuk lapisan tipis penghambat reaksi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ketebalan pada titik pipa yang sama tercatat 8,0 mm pada tahun pertama dan 7,8 mm setahun kemudian. Jawaban: penurunan ketebalan adalah 0,2 mm dan laju kehilangan ketebalan rata-rata selama selang tersebut adalah 0,2 mm/tahun, dengan asumsi kedua pengukuran sebanding dan ketidakpastiannya telah dipertimbangkan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengantar ini tidak menggantikan prosedur inspeksi UT, kualifikasi personel, evaluasi ketidakpastian, atau penilaian kelayakan komponen berdasarkan ketentuan yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem seng galvanis terkorosi lebih dulu melindungi baja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Data UT berulang melengkapi temuan visual dan dapat digunakan untuk membandingkan kondisi pipa dengan hasil kupon, sambil memperhatikan perbedaan cakupan pengukuran.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>E. Kesalahan menempatkan kupon uji di lokasi aliran yang tidak mewakili titik terparah</h3></summary>
+  <p><strong>Catatan:</strong> Lokasi kupon yang mudah dijangkau belum tentu mencerminkan bagian sistem dengan serangan korosi paling berat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi risiko pemilihan lokasi kupon yang tidak mewakili kondisi aliran setempat dan menjelaskan perlunya pemilihan serta penafsiran lokasi secara cermat [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kondisi aliran dan geometri peralatan dapat berbeda antara bagian lurus, belokan, titik rendah, cabang, dan zona perubahan arah. Kupon yang ditempatkan pada aliran yang lebih tenang dapat menunjukkan kehilangan massa lebih rendah daripada lokasi lain; sebaliknya, satu lokasi yang sangat agresif juga belum tentu mewakili keseluruhan sistem. Catat alasan pemilihan lokasi dan kondisi yang diketahui agar hasil tidak digeneralisasi secara keliru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lokasi representatif adalah lokasi yang dipilih agar hasilnya relevan terhadap kondisi yang hendak dipantau. Titik terparah adalah lokasi yang berdasarkan pengetahuan dan bukti inspeksi berpotensi mengalami kerusakan paling berat; lokasinya perlu ditentukan melalui evaluasi, bukan asumsi semata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rumus kehilangan massa kupon tetap menggunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>), tetapi rumus tersebut tidak memperbaiki pemilihan lokasi yang tidak tepat. Tinjau geometri dan kondisi aliran yang diketahui, dokumentasikan posisi pemasangan, dan bandingkan hasil kupon dengan pengamatan atau pengukuran di lokasi relevan lainnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kupon di bagian pipa lurus menunjukkan CR = 0,10 mm/tahun, sedangkan pengukuran ketebalan pada belokan menunjukkan indikasi penipisan yang lebih besar. Jawaban: jangan menyimpulkan bahwa 0,10 mm/tahun mewakili belokan; periksa kesesuaian lokasi kupon, dokumentasikan perbedaan, dan lakukan pemantauan terarah pada titik yang dicurigai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas keterwakilan lokasi, bukan penentuan rinci mekanisme korosi, desain sistem pemantauan khusus, atau penetapan batas operasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pemilihan lokasi kupon perlu dipadukan dengan inspeksi visual dan pengukuran UT agar pemantauan tidak hanya bergantung pada satu titik atau satu metode.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui besaran penentu dan hubungan dasar klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah; Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Berpikir Korosi Sejak Tahap Desain (Design Against Corrosion)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas keputusan geometri, aliran, sambungan, akses inspeksi, dan ketebalan yang dapat mengurangi risiko kerusakan korosi sejak tahap desain. Contoh angka digunakan untuk latihan perhitungan dan bukan pengganti kriteria desain, data lingkungan, atau penilaian teknis proyek.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>A. Meminimalkan jebakan air, sudut tajam, dan kantong endapan pada rancangan struktur</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah bentuk struktur memungkinkan air mengalir keluar dan endapan dibersihkan, serta menghindari detail geometri yang sulit diperiksa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
+  <p>Peserta mampu mengenali geometri yang berpotensi menahan air atau endapan dan mengusulkan perubahan bentuk yang memudahkan drainase serta pemeriksaan. [S1]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok hubungan dasar klasifikasi menurut tempat (dalam pada subbab ini</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Bahas kemiringan permukaan menuju titik pembuangan, lubang drainase yang dapat diperiksa, penghindaran celah sempit dan kantong tertutup, serta penyederhanaan pertemuan permukaan. Sudut dan peralihan yang mudah dibersihkan lebih diutamakan daripada ceruk yang menahan kotoran. Tinjau geometri berdasarkan orientasi pemasangan dan kemungkinan perubahan posisi atau kemiringan saat struktur beroperasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jebakan air adalah bagian geometri yang menahan cairan setelah proses pengaliran atau pengosongan. Kantong endapan adalah daerah dengan aliran atau akses pembersihan terbatas tempat padatan dapat terkumpul. Drainase adalah pengaliran cairan keluar melalui kemiringan atau bukaan yang dirancang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seng galvanis terkorosi lebih dulu melindungi baja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan pemeriksaan geometri berurutan: tentukan orientasi komponen, telusuri jalur aliran gravitasi, tandai titik rendah dan ruang tertutup, lalu pastikan setiap titik rendah memiliki jalur pembuangan yang dapat diakses. Bila perbedaan elevasi sepanjang lintasan adalah Δh dan panjang lintasan adalah L, kemiringan geometris dapat dinyatakan sebagai i = Δh/L. Nilai kemiringan yang dipilih harus mengikuti persyaratan proyek dan kondisi pemasangan; rumus ini tidak menetapkan nilai desain universal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem inhibitor membentuk lapisan tipis penghambat reaksi diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah baki sepanjang 2,0 m memiliki beda elevasi 20 mm menuju saluran pembuangan. Kemiringannya adalah i = 20/2000 = 0,01 atau 1%. Jawaban eksplisit: lintasan memiliki kemiringan geometris 1% menuju saluran; pemeriksa tetap perlu memastikan tidak ada bibir atau cekungan lokal yang menahan air.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas geometri dan drainase, bukan mekanisme elektrokimia, pemilihan bahan terperinci, atau rancangan sistem pelapisan dan proteksi. Kelayakan kemiringan serta bukaan harus diverifikasi terhadap beban, fungsi, keselamatan, dan ketentuan proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ke depan, hasilnya diteruskan ke "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (seng galvanis terkorosi lebih dulu melindungi baja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Geometri yang mengurangi genangan mendukung pengelolaan aliran pada Subbab B dan meningkatkan kemudahan inspeksi pada Subbab C. Perubahan bentuk tidak menggantikan pemeriksaan kebutuhan ketebalan pada Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Menjaga kecepatan aliran tetap aman agar tidak memicu erosi maupun pengendapan kotoran</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah rentang aliran yang direncanakan menghindari kondisi yang berisiko mengikis permukaan maupun membiarkan padatan mengendap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
+  <p>Peserta mampu menjelaskan bahwa kecepatan aliran perlu ditetapkan sesuai fluida, padatan, geometri, dan material, serta mengenali perlunya batas operasi yang tervalidasi. [S2]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme klasifikasi menurut tempat (dalam dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Bahas hubungan antara kecepatan, perubahan arah aliran, penyempitan, turbulensi lokal, dan kecenderungan padatan mengendap. Kecepatan terlalu tinggi dapat meningkatkan risiko erosi pada lokasi tertentu, sedangkan kecepatan terlalu rendah dapat mendorong pengendapan. Tinjau pula kondisi operasi minimum dan maksimum, perubahan laju alir, serta geometri tikungan dan sambungan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan aliran rata-rata, v, adalah debit volumetrik, Q, dibagi luas penampang aliran, A: v = Q/A. Erosi adalah kehilangan material yang berkaitan dengan aksi aliran atau partikel, sedangkan pengendapan adalah penumpukan padatan dari aliran pada permukaan atau bagian saluran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung v = Q/A untuk setiap kondisi operasi yang relevan, lalu bandingkan hasilnya dengan rentang yang ditentukan melalui data fluida, kandungan padatan, material, geometri, dan pedoman proyek. Tandai lokasi yang mengalami perubahan luas penampang atau arah aliran untuk evaluasi lebih lanjut. Tidak ada satu nilai kecepatan universal yang aman untuk seluruh sistem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem seng galvanis terkorosi lebih dulu melindungi baja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: debit air adalah 0,010 m³/s dan luas penampang pipa 0,0050 m². Kecepatan rata-rata adalah v = 0,010/0,0050 = 2,0 m/s. Jawaban eksplisit: kecepatan rata-rata terhitung 2,0 m/s; angka ini saja belum membuktikan kondisi aman, sehingga harus dibandingkan dengan batas yang sesuai untuk fluida, padatan, material, dan geometri sistem tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini tidak menetapkan batas kecepatan universal atau merinci pemodelan erosi, pengendapan, maupun proteksi permukaan. Penetapan kriteria operasi memerlukan data dan evaluasi teknik untuk sistem yang bersangkutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, kekeliruan khas pembaca adalah tertukar antara klasifikasi menurut tempat (dalam dan luar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pengendalian aliran melengkapi rancangan drainase pada Subbab A dan akses pembersihan pada Subbab C. Jika geometri dan kendali operasi belum memadai, kebutuhan pendekatan tambahan perlu dinilai sesuai batas cakupan Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>C. Memilih bentuk sambungan dan akses perawatan yang memudahkan inspeksi ulang</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah sambungan dan ruang kerja memungkinkan permukaan kritis dilihat, dijangkau, dan diperiksa kembali sepanjang masa operasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta mampu mengidentifikasi sambungan dan tata letak yang menghambat inspeksi serta mengusulkan akses yang aman dan dapat dipelihara. [S1]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung klasifikasi menurut tempat (dalam pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bahas keterjangkauan permukaan, ruang untuk alat inspeksi, akses ke bagian belakang atau sisi bawah komponen, kebutuhan bukaan inspeksi, serta kemungkinan melepas komponen tanpa merusak bagian lain. Pertimbangkan pula keselamatan akses, pencahayaan, ruang kerja, dokumentasi lokasi pemeriksaan, dan kemudahan mengembalikan sistem ke kondisi operasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Inspeksi ulang adalah pemeriksaan berkala terhadap lokasi yang telah ditetapkan untuk mengamati kondisi dan perubahan dari waktu ke waktu. Titik inspeksi adalah lokasi yang dipilih berdasarkan fungsi, riwayat, paparan, dan kemudahan akses.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Susun peta titik inspeksi dengan mencatat identitas komponen, lokasi, metode pemeriksaan yang direncanakan, arah pandang atau jangkauan, dan kebutuhan isolasi atau pembongkaran. Uji rancangan akses melalui tinjauan gambar dan pemeriksaan keterjangkauan; tandai permukaan yang tertutup atau tidak dapat dicapai agar dapat dipertimbangkan sebelum desain dibekukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme yang memuat klasifikasi menurut tempat (dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi menurut tempat (dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: terdapat 12 titik inspeksi yang ditetapkan pada sebuah rak pipa; 3 titik berada di balik penghalang tetap sehingga tidak dapat dijangkau tanpa pembongkaran. Fraksi titik yang sulit diakses adalah 3/12 = 25%. Jawaban eksplisit: seperempat titik inspeksi memerlukan perubahan akses atau prosedur pembongkaran yang direncanakan; angka ini menunjukkan kebutuhan tinjauan, bukan batas penerimaan universal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas rancangan akses dan perencanaan pemeriksaan, bukan prosedur inspeksi bersertifikat, kriteria penerimaan, atau teknik perbaikan. Persyaratan keselamatan kerja dan metode pemeriksaan ditetapkan oleh pihak yang berwenang untuk proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Akses inspeksi membantu memverifikasi kondisi geometri pada Subbab A, aliran pada Subbab B, dan ketebalan pada Subbab D. Temuan inspeksi dapat menjadi masukan untuk meninjau kembali asumsi desain.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>D. Integrasi kelonggaran korosi (corrosion allowance) dalam perhitungan tebal dinding minimum</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah kelonggaran korosi dinyatakan terpisah dari tebal minimum struktural dan didukung asumsi laju serta umur rencana yang jelas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi menurut tempat (dalam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta mampu menjelaskan fungsi kelonggaran korosi dan melakukan estimasi sederhana kehilangan ketebalan berdasarkan laju korosi dan waktu, tanpa menggantikan perhitungan kode desain. [S1]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok kegagalan model klasifikasi menurut tempat (dalam pada subbab ini</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bahas pemisahan tebal minimum yang diperlukan untuk fungsi mekanis dari tambahan tebal yang dialokasikan untuk kehilangan material selama umur rencana. Tinjau sumber laju korosi, mutu dan keterbatasan data, keseragaman asumsi, inspeksi berkala, serta konsekuensi bila laju aktual berbeda dari perkiraan. Ketebalan akhir tetap tunduk pada kode, toleransi manufaktur, beban, dan ketentuan proyek.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — seng galvanis terkorosi lebih dulu melindungi baja. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelonggaran korosi, CA, adalah tambahan ketebalan yang disediakan untuk mengakomodasi kehilangan material yang diperkirakan selama periode tertentu. CR adalah laju korosi dalam mm/tahun, t adalah waktu dalam tahun, dan Δx adalah kehilangan ketebalan terestimasi. Dalam asumsi laju konstan, Δx = CR × t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk estimasi sederhana, hitung Δx = CR × t. Jika tebal minimum struktural adalah x<sub>min</sub>, maka tebal awal konseptual setidaknya x<sub>min</sub> + CA, sebelum mempertimbangkan faktor kode, toleransi, beban, dan persyaratan lainnya. Laju kupon dapat dihitung dengan CR (mm/tahun) = (87,6 × W<sub>mg</sub>)/(ρ × A<sub>cm2</sub> × t<sub>jam</sub>), dengan W sebagai kehilangan massa dalam mg, ρ sebagai massa jenis dalam g/cm³, A sebagai luas dalam cm², dan t sebagai lama paparan dalam jam. Konversi yang diberikan adalah 1 mpy = 0,0254 mm/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem proteksi katodik: anoda korban atau arus paksa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh terverifikasi: kupon baja karbon memiliki W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam. CR = (87,6 × 500)/(7,87 × 20 × 720) = 0,386 mm/tahun, setara 15,2 mpy. Jika CA = 3,0 mm dan laju dianggap tetap, estimasi umur sampai kelonggaran habis adalah 3,0/0,386 = 7,77 tahun. Jawaban eksplisit: laju terhitung 0,386 mm/tahun dan estimasi waktu pemakaian kelonggaran 7,77 tahun; hasil ini bukan jaminan umur aman atau pengganti inspeksi dan perhitungan desain.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi ini mengasumsikan laju konstan dan tidak mencakup variasi lingkungan, serangan lokal, faktor kode, beban, atau penentuan tebal minimum struktural. Pemilihan CA dan tebal desain harus ditetapkan melalui data yang relevan dan verifikasi terhadap standar yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Keandalan asumsi CA bergantung pada kondisi aliran dan geometri yang dibahas pada Subbab A dan B serta kemampuan inspeksi pada Subbab C. Bila asumsi desain tidak cukup untuk mengendalikan risiko, batas pendekatan geometri dibahas pada Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
+  <summary><h3>E. Batas menuju Buku 20–21: kapan desain geometri saja tidak cukup dan butuh pelapisan/proteksi</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menilai apakah risiko yang tersisa setelah perbaikan geometri dan akses memerlukan kajian pendekatan tambahan di luar cakupan bab ini.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
+  <p>Peserta mampu mengenali kondisi ketika perbaikan geometri saja belum memadai dan merujuk kajian pelapisan atau proteksi ke pembahasan Buku 20–21 tanpa merinci metode tersebut. [S2]</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam klasifikasi menurut tempat (dalam dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bahas kebutuhan evaluasi tambahan ketika permukaan tetap terpapar lingkungan yang menuntut, risiko kerusakan masih tidak dapat diterima setelah perbaikan bentuk dan aliran, akses inspeksi terbatas, atau target umur tidak dapat didukung oleh asumsi desain. Keputusan harus mempertimbangkan fungsi komponen, konsekuensi kegagalan, data operasi, kemampuan inspeksi, dan persyaratan proyek. Buku 20–21 menjadi rujukan lanjutan untuk pembahasan pelapisan dan proteksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Risiko sisa adalah risiko yang tetap ada setelah langkah desain yang telah direncanakan diperhitungkan. Tinjauan lanjutan adalah evaluasi oleh pihak berwenang untuk menentukan apakah diperlukan pendekatan di luar pengendalian geometri, tanpa mengasumsikan bahwa satu pendekatan selalu sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: proteksi katodik: anoda korban atau arus paksa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan urutan penapisan: identifikasi lingkungan dan konsekuensi, periksa upaya drainase serta pengendalian aliran, nilai akses inspeksi dan kelayakan CA, lalu dokumentasikan risiko sisa. Bila risiko belum dapat diterima atau asumsi belum didukung, ajukan kajian khusus dan rujuk pembahasan pelapisan atau proteksi ke Buku 20–21. Tahap ini merupakan alur keputusan, bukan rumus pemilihan sistem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu komponen memiliki laju korosi estimasi 0,386 mm/tahun dan CA 3,0 mm. Estimasi sederhana menunjukkan 7,77 tahun sampai kelonggaran habis. Jawaban eksplisit: angka tersebut merupakan hasil pembagian CA dengan CR, tetapi tidak cukup untuk menyatakan komponen aman selama 7,77 tahun; data paparan, konsekuensi, akses inspeksi, variasi laju, dan persyaratan proyek perlu ditinjau. Jika risiko sisa belum dapat diterima, kajian pendekatan tambahan dirujuk ke Buku 20–21.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini hanya menjelaskan kapan diperlukan rujukan lanjutan. Subbab ini tidak menguraikan mekanisme elektrokimia, jenis atau penerapan pelapisan, rancangan proteksi, maupun prosedur pelaksanaannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme untuk dipakai pada bab berikutnya, "Pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem seng galvanis terkorosi lebih dulu melindungi baja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Keputusan rujukan lanjutan menggunakan hasil tinjauan geometri dari Subbab A, aliran dari Subbab B, akses inspeksi dari Subbab C, dan asumsi ketebalan dari Subbab D. Hasilnya menjadi dasar untuk meneruskan kajian sesuai cakupan Buku 20–21.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa langkah demi langkah; Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis Peta Korosi dan Studi Kasus Pemilihan Awal Material</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan pengenalan lingkungan, bentuk korosi, dan penapisan awal material melalui contoh yang dapat diperiksa. Perhitungan umur pakai disajikan sebagai perkiraan awal yang harus dibaca bersama keterbatasan data dan kondisi operasi.</p>
   <details>
-  <summary><h3>A. Mekanisme contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Langkah sistematis mengenali lingkungan, memprediksi jenis korosi, dan menetapkan umur target</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini menelusuri urutan pengumpulan data lingkungan hingga penetapan sasaran umur pakai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyusun langkah awal untuk mencatat kondisi layanan, memperkirakan bentuk korosi yang perlu diperiksa, serta menetapkan umur target dan kebutuhan data berikutnya [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Catat fluida dan komposisinya, suhu, tekanan, kandungan padatan, kecepatan aliran, siklus basah-kering, kondisi permukaan yang terpapar, geometri sambungan, serta variasi kondisi saat operasi dan penghentian. Bedakan paparan merata dari kondisi yang dapat membentuk celah atau lokasi serangan setempat. Tetapkan umur target berdasarkan kebutuhan layanan, lalu identifikasi data inspeksi atau pengujian yang masih diperlukan sebelum keputusan material dibuat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Umur target adalah lama layanan yang direncanakan; umur taksiran adalah hasil perhitungan berdasarkan asumsi tertentu. Lingkungan layanan mencakup kondisi fisik dan kimia yang berinteraksi dengan permukaan material. CA adalah corrosion allowance atau kelonggaran korosi, sedangkan CR adalah laju korosi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan pekerjaan: (1) uraikan layanan dan batas operasinya; (2) petakan bagian yang terpapar dan geometri kritis; (3) daftar bentuk korosi yang masuk akal; (4) tentukan data yang perlu diukur; (5) bandingkan laju korosi terukur dengan CA dan umur target; (6) catat asumsi serta ketidakpastian. Untuk penapisan serangan seragam, umur pendekatan dapat dihitung dengan umur ≈ CA / CR apabila CR dinyatakan dalam mm/tahun dan CA dalam mm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah komponen memiliki CA 2,0 mm dan laju korosi seragam terukur 0,25 mm/tahun. Umur pendekatannya ialah 2,0 / 0,25 = 8 tahun. Jawaban: taksiran awal 8 tahun; hasil ini belum menjamin umur aktual apabila korosi setempat, perubahan operasi, atau ketidakpastian pengukuran belum dinilai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini membahas pengenalan lingkungan dan penapisan awal, bukan perancangan rinci, mekanisme elektrokimia, atau metode perlindungan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem seng galvanis terkorosi lebih dulu melindungi baja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (proteksi katodik: anoda korban atau arus paksa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langkah ini menjadi dasar matriks bentuk korosi pada Subbab B, studi kasus pada Subbab C, dan verifikasi umur pada Subbab D.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>B. Matriks ringkas 8 bentuk korosi klasik (Fontana) beserta gejala visual utamanya</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini mencocokkan delapan bentuk korosi klasik dengan gejala permukaan yang dapat diamati.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali delapan bentuk korosi klasik dan membedakan petunjuk visual awalnya tanpa menganggap tampilan saja sebagai diagnosis pasti [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Matriks ringkas: (1) korosi seragam—penipisan atau perubahan permukaan yang relatif menyebar; (2) korosi galvanik—serangan lebih nyata pada salah satu material dekat pertemuan logam berbeda; (3) korosi celah—serangan terkonsentrasi di bawah gasket, endapan, atau sambungan rapat; (4) pitting—lubang kecil yang dapat lebih dalam daripada bukaan permukaannya; (5) korosi antarbutir—serangan mengikuti batas butir dan mungkin tidak tampak jelas dari luar; (6) pelindian selektif—permukaan berubah warna atau berpori akibat hilangnya unsur tertentu; (7) erosi-korosi—alur, lekukan, atau penipisan terarah pada area aliran; (8) retak korosi tegangan—retak bercabang atau retak terarah yang perlu dikonfirmasi dengan pemeriksaan lebih lanjut.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — seng galvanis terkorosi lebih dulu melindungi baja. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Korosi seragam menyerang area yang relatif luas dengan tingkat yang relatif merata. Korosi setempat mencakup serangan yang terfokus, seperti pitting dan korosi celah. Gejala visual adalah petunjuk pemeriksaan, bukan pengganti identifikasi kondisi material dan layanan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan urutan pemeriksaan: dokumentasikan lokasi dan pola; catat dimensi serta arah alur atau retak; bandingkan gejala dengan bentuk korosi yang mungkin; lalu minta pemeriksaan lanjutan bila kerusakan tersembunyi atau kedalaman serangan belum diketahui. Jangan menyimpulkan laju korosi dari warna atau bentuk saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setelah pembongkaran, ditemukan lubang berdiameter sekitar 2 mm di bawah endapan pada pipa. Jawaban: pitting merupakan dugaan awal yang sesuai dengan lubang kecil, tetapi perlu pengukuran kedalaman dan pemeriksaan lokasi untuk memastikan bahwa itu bukan serangan celah atau kerusakan lain.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Mekanisme contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daftar ini merupakan pengenalan bentuk klasik; diagnosis akhir memerlukan bukti inspeksi, riwayat operasi, dan karakterisasi material.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem inhibitor membentuk lapisan tipis penghambat reaksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Matriks ini membantu memilih risiko yang dibandingkan dalam studi kasus pipa air laut pada Subbab C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>C. Studi kasus terpadu: pipa air laut pesisir — membandingkan risiko seragam, celah, dan pitting</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini membandingkan tiga risiko pada pipa air laut dengan asumsi kasus yang dinyatakan secara terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan peta lingkungan dan gejala korosi untuk membandingkan risiko seragam, korosi celah, dan pitting pada layanan pipa air laut pesisir [S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Air laut pesisir dapat berubah komposisi dan suhu, membawa padatan, serta membasahi permukaan secara berkelanjutan atau berselang. Pada pipa, serangan seragam dapat mengurangi ketebalan secara luas; celah pada sambungan atau di bawah endapan dapat menjadi lokasi serangan setempat; pitting dapat membentuk lubang kecil yang kedalamannya tidak terwakili oleh kehilangan massa rata-rata. Nilai risiko harus mempertimbangkan geometri, kondisi aliran, inspeksi, dan dampak kebocoran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penipisan seragam adalah kehilangan ketebalan yang dirata-ratakan pada area luas. Celah adalah ruang sempit yang terbentuk di antara permukaan atau di bawah endapan. Pitting adalah serangan terlokalisasi berupa lubang. Ketebalan minimum terukur perlu dibedakan dari laju kehilangan massa rata-rata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan tiap risiko dengan mencatat lokasi yang rentan, gejala yang dicari, metode inspeksi yang sesuai, dan konsekuensi bila luput terdeteksi. Untuk penapisan, gunakan laju kehilangan massa untuk perkiraan seragam, tetapi nilai pitting dan celah melalui pemeriksaan setempat serta pengukuran kedalaman; jangan menyamakan kedalaman maksimum dengan CR rata-rata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh asumsi: inspeksi pipa pesisir menemukan penipisan umum rata-rata 0,20 mm/tahun, sementara satu lubang memiliki kedalaman terukur 1,2 mm setelah dua tahun layanan. Jawaban: laju rata-rata penipisan seragam adalah 0,20 mm/tahun; kedalaman lubang menunjukkan serangan setempat yang perlu dinilai terpisah. Angka ini adalah data ilustratif kasus, bukan nilai baku untuk semua pipa air laut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus ini tidak menetapkan material atau sistem perlindungan tertentu dan tidak menguraikan mekanisme elektrokimia; keputusan nyata memerlukan data air, operasi, inspeksi, serta kriteria desain proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem inhibitor membentuk lapisan tipis penghambat reaksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perbandingan ini memperjelas mengapa perhitungan umur berbasis laju rata-rata pada Subbab D harus disertai pemeriksaan korosi setempat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>D. Verifikasi perhitungan umur pakai berdasarkan corrosion allowance dan laju korosi terukur</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memeriksa satuan, substitusi data kupon, dan batas penafsiran umur hasil hitung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung laju korosi kupon dari kehilangan massa, memeriksa konversi satuan, dan memperkirakan umur berdasarkan CA dengan asumsi yang dinyatakan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Data yang diperlukan ialah kehilangan massa W dalam mg, massa jenis ρ dalam g/cm³, luas terpapar A dalam cm², serta lama paparan t dalam jam. Pastikan data kupon mewakili kondisi yang dievaluasi dan catat bahwa nilai rata-rata tidak menggambarkan kedalaman maksimum serangan setempat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: proteksi katodik: anoda korban atau arus paksa. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>CR adalah laju korosi; W adalah kehilangan massa kupon; ρ adalah massa jenis; A adalah luas terpapar; t adalah lama paparan; CA adalah kelonggaran korosi. Satuan hasil CR pada rumus berikut ialah mm/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rumus kupon terverifikasi: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversi: 1 mpy = 0,0254 mm/tahun. Untuk taksiran sederhana umur (tahun) = CA (mm) / CR (mm/tahun). Periksa kesesuaian satuan, substitusi angka, pembulatan, serta asumsi bahwa laju tetap selama periode taksiran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kupon baja karbon: W = 500 mg, ρ = 7,87 g/cm³, A = 20 cm², dan t = 720 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,386 mm/tahun, setara sekitar 15,2 mpy. Jika CA = 3,0 mm, umur pendekatan = 3,0 / 0,386 = 7,77 tahun. Jawaban: CR sekitar 0,386 mm/tahun dan umur hitung sekitar 7,77 tahun; angka umur bukan jaminan layanan, terutama bila terdapat korosi setempat atau laju berubah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ini merupakan perkiraan berdasarkan laju terukur dan CA yang tersedia; tidak menggantikan penilaian ketebalan minimum, ketidakpastian data, atau kriteria penerimaan proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hasil perhitungan mendukung keputusan apakah data tambahan diperlukan sebelum berpindah ke kajian elektrokimia dan proteksi pada buku-buku yang dirujuk dalam Subbab E.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>E. Daftar periksa akhir sebelum melangkah ke elektrokimia korosi (Buku 14) dan proteksi (Buku 20–21)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan data dan asumsi dasar tercatat sebelum pembaca melanjutkan ke pembahasan buku berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memeriksa kesiapan data lingkungan, pola kerusakan, dan perhitungan awal sebelum melanjutkan ke elektrokimia korosi pada Buku 14 dan proteksi pada Buku 20–21 [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Daftar periksa: kondisi fluida dan rentang operasi tercatat; area terpapar dan geometri kritis dipetakan; bentuk korosi yang mungkin telah dibedakan; metode dan hasil pengukuran memiliki satuan; umur target serta CA dinyatakan; asumsi dan ketidakpastian dicatat; korosi setempat tidak disimpulkan dari CR rata-rata; dan pertanyaan yang belum terjawab telah ditandai.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Daftar periksa kesiapan adalah catatan terstruktur untuk menunjukkan data yang tersedia, data yang belum tersedia, dan keputusan yang masih menunggu verifikasi. Status “terpenuhi” tidak berarti material telah dinyatakan aman untuk semua kondisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: seng galvanis terkorosi lebih dulu melindungi baja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tandai tiap butir sebagai tersedia, perlu diverifikasi, atau belum tersedia; sertakan sumber data, tanggal, dan penanggung jawab. Hentikan kesimpulan umur pakai jika satuan tidak cocok, kondisi uji tidak mewakili layanan, atau kerusakan setempat belum dinilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: catatan inspeksi memuat suhu dan CR, tetapi tidak mencatat ketebalan minimum maupun lokasi pitting. Jawaban: status belum siap untuk menyimpulkan umur aman; lengkapi pemetaan lokasi dan pengukuran kedalaman atau ketebalan sebelum kesimpulan lanjutan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini hanya memberi pemeriksaan kesiapan; rincian elektrokimia ditempatkan pada Buku 14 dan rincian proteksi pada Buku 20–21.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Daftar periksa menghubungkan sintesis bab ini dengan bahan lanjutan tanpa menggantikan pembahasan khusus pada buku-buku tersebut.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
+  <summary><h3>F. Ringkasan istilah kunci korosi dan konversi satuan laju korosi siap pakai</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan subbab ini memastikan istilah dan konversi dasar ditulis konsisten untuk pemakaian dalam catatan teknis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kegagalan nyata yang mengubah sejarah (jembatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merangkum istilah yang digunakan dalam bab ini dan menyediakan konversi satuan laju korosi yang dapat diterapkan pada perhitungan awal [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Istilah kunci: korosi seragam, korosi setempat, pitting, celah, laju korosi (CR), kehilangan massa (W), massa jenis (ρ), luas terpapar (A), waktu paparan (t), dan kelonggaran korosi (CA). Nyatakan angka bersama satuannya dan tuliskan apakah nilai merupakan pengukuran, perkiraan, atau asumsi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>CR menyatakan kehilangan ketebalan per satuan waktu pada konteks metode yang digunakan; mpy berarti mil per tahun; mm/tahun berarti milimeter per tahun. CA adalah tebal yang dialokasikan untuk memperhitungkan korosi dalam suatu perhitungan desain, sesuai ketentuan yang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan konversi 1 mpy = 0,0254 mm/tahun dan 1 mm/tahun ≈ 39,37 mpy. Untuk mengubah mpy ke mm/tahun, kalikan nilai mpy dengan 0,0254; untuk mengubah mm/tahun ke mpy, bagi nilai mm/tahun dengan 0,0254. Pertahankan angka penting yang sesuai dengan mutu data.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: CR sebesar 15,2 mpy dikonversi menjadi 15,2 × 0,0254 = 0,38608 mm/tahun, atau sekitar 0,386 mm/tahun. Jawaban: CR ≈ 0,386 mm/tahun; pembulatan mengikuti ketelitian pengukuran asal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konversi ini menyamakan satuan panjang per waktu, bukan menyamakan metode pengukuran atau memastikan bahwa serangan berlangsung seragam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem seng galvanis terkorosi lebih dulu melindungi baja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Istilah dan konversi ini digunakan kembali untuk menafsirkan data kupon, membandingkan laju, serta membaca taksiran umur pada bab ini.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kegagalan nyata yang mengubah sejarah (jembatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan dalam pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem proteksi katodik: anoda korban atau arus paksa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa; Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: proteksi katodik: anoda korban atau arus paksa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem inhibitor membentuk lapisan tipis penghambat reaksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: seng galvanis terkorosi lebih dulu melindungi baja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem proteksi katodik: anoda korban atau arus paksa pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem seng galvanis terkorosi lebih dulu melindungi baja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Unsur istilah yang menyusunnya (contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem inhibitor membentuk lapisan tipis penghambat reaksi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kegagalan nyata yang mengubah sejarah (jembatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan: diketahui dan ditanyakan ditulis lebih dulu, pakem seng galvanis terkorosi lebih dulu melindungi baja diterapkan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kegagalan nyata yang mengubah sejarah (jembatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem inhibitor membentuk lapisan tipis penghambat reaksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (laju korosi dinyatakan mm/tahun atau mpy); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Pembaca dikenalkan pada kosakata pokoknya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diringkas oleh pakem kelompok berikut: proteksi katodik: anoda korban atau arus paksa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kegagalan nyata yang mengubah sejarah (jembatan dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kegagalan nyata yang mengubah sejarah (jembatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem seng galvanis terkorosi lebih dulu melindungi baja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proteksi katodik: anoda korban atau arus paksa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa secara tepat dalam rangkaian contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Pada akhir subbab, pembaca sanggup membedakan contoh kegagalan nyata yang mengubah sejarah (jembatan dari pipa dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh kegagalan nyata yang mengubah sejarah (jembatan dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa</li>
-    <li>Pokok pipa pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — contoh kegagalan nyata yang mengubah sejarah (jembatan; pipa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa bertumpu pada pakem kelompok ini: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa diambil kasus yang memuat contoh kegagalan nyata yang mengubah sejarah (jembatan, lalu contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kegagalan nyata yang mengubah sejarah (jembatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa" sebagai bekal masuk; tanpa bekal itu, contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang korosi versus erosi versus oksidasi". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa dengan pakem proteksi katodik: anoda korban atau arus paksa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kegagalan nyata yang mengubah sejarah (jembatan, pipa, kekeliruan khas pembaca adalah tertukar antara contoh kegagalan nyata yang mengubah sejarah (jembatan dan pipa, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Batas keabsahan uraian tentang korosi versus erosi versus oksidasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme korosi versus erosi versus oksidasi langkah demi langkah; Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi; Penerapan korosi versus erosi versus oksidasi pada kasus nyata; Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang korosi versus erosi versus oksidasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme korosi versus erosi versus oksidasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi versus erosi versus oksidasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme korosi versus erosi versus oksidasi langkah demi langkah dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang korosi versus erosi versus oksidasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi versus erosi versus oksidasi meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada korosi versus erosi versus oksidasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung korosi versus erosi versus oksidasi pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Mekanisme korosi versus erosi versus oksidasi langkah demi langkah") dan subbab berikutnya ("Penerapan korosi versus erosi versus oksidasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme korosi versus erosi versus oksidasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan korosi versus erosi versus oksidasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan korosi versus erosi versus oksidasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi versus erosi versus oksidasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan korosi versus erosi versus oksidasi pada kasus nyata dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi versus erosi versus oksidasi, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi versus erosi versus oksidasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi versus erosi versus oksidasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang korosi versus erosi versus oksidasi yang memuat korosi versus erosi versus oksidasi: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada korosi versus erosi versus oksidasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi versus erosi versus oksidasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi versus erosi versus oksidasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang korosi versus erosi versus oksidasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada korosi versus erosi versus oksidasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (korosi sumuran dan celah menyerang lokal tanpa tanda luas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi versus erosi versus oksidasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Pokok kegagalan model korosi versus erosi versus oksidasi pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Penerapan korosi versus erosi versus oksidasi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan korosi versus erosi versus oksidasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi versus erosi versus oksidasi dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi versus erosi versus oksidasi bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi versus erosi versus oksidasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang korosi versus erosi versus oksidasi diambil kasus yang memuat korosi versus erosi versus oksidasi, lalu korosi versus erosi versus oksidasi dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi versus erosi versus oksidasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi versus erosi versus oksidasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang korosi versus erosi versus oksidasi dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada korosi versus erosi versus oksidasi, kekeliruan khas pembaca adalah tertukar antara korosi versus erosi versus oksidasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang korosi versus erosi versus oksidasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang korosi versus erosi versus oksidasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang korosi versus erosi versus oksidasi untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini; Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah; Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme; Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem seng galvanis terkorosi lebih dulu melindungi baja pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab berikutnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ke depan, hasilnya diteruskan ke "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem inhibitor membentuk lapisan tipis penghambat reaksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi menurut tempat (dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem inhibitor membentuk lapisan tipis penghambat reaksi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem laju korosi dinyatakan mm/tahun atau mpy, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi menurut tempat (dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung klasifikasi menurut tempat (dalam pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: inhibitor membentuk lapisan tipis penghambat reaksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem proteksi katodik: anoda korban atau arus paksa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah") dan subbab berikutnya ("Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pada akhir subbab, pembaca sanggup membedakan klasifikasi menurut tempat (dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (klasifikasi menurut tempat (dalam; luar; aplikasi)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: seng galvanis terkorosi lebih dulu melindungi baja. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: inhibitor membentuk lapisan tipis penghambat reaksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem proteksi katodik: anoda korban atau arus paksa pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inhibitor membentuk lapisan tipis penghambat reaksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi menurut tempat (dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — inhibitor membentuk lapisan tipis penghambat reaksi. Istilah penyusunnya — klasifikasi menurut tempat (dalam; luar; aplikasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diambil kasus yang memuat klasifikasi menurut tempat (dalam, lalu klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi menurut tempat (dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi menurut tempat (dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan klasifikasi menurut tempat (dalam dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Pokok aplikasi) pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: inhibitor membentuk lapisan tipis penghambat reaksi. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi menurut tempat (dalam; luar; aplikasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi menurut tempat (dalam dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi menurut tempat (dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme" sebagai bekal masuk; tanpa bekal itu, klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme untuk dipakai pada bab berikutnya, "Keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada klasifikasi menurut tempat (dalam, luar, aplikasi) dan mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian korosi versus erosi versus oksidasi dan kedudukannya dalam bab ini; Mekanisme korosi versus erosi versus oksidasi langkah demi langkah; Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi; Pertanyaan terbuka terkait korosi versus erosi versus oksidasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian korosi versus erosi versus oksidasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi versus erosi versus oksidasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian korosi versus erosi versus oksidasi dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi versus erosi versus oksidasi dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi versus erosi versus oksidasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi versus erosi versus oksidasi bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi versus erosi versus oksidasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini diambil kasus yang memuat korosi versus erosi versus oksidasi, lalu korosi versus erosi versus oksidasi dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi versus erosi versus oksidasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi versus erosi versus oksidasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme korosi versus erosi versus oksidasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, korosi versus erosi versus oksidasi meletakkan bekal bagi seluruh rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme korosi versus erosi versus oksidasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme korosi versus erosi versus oksidasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme korosi versus erosi versus oksidasi langkah demi langkah dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian korosi versus erosi versus oksidasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian korosi versus erosi versus oksidasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada korosi versus erosi versus oksidasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok korosi versus erosi versus oksidasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung korosi versus erosi versus oksidasi pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah korosi versus erosi versus oksidasi, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (korosi versus erosi versus oksidasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks korosi versus erosi versus oksidasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada korosi versus erosi versus oksidasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini yang memuat korosi versus erosi versus oksidasi: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada korosi versus erosi versus oksidasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada korosi versus erosi versus oksidasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada korosi versus erosi versus oksidasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme korosi versus erosi versus oksidasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme korosi versus erosi versus oksidasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait korosi versus erosi versus oksidasi dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai korosi versus erosi versus oksidasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti korosi versus erosi versus oksidasi sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Istilah penyusunnya — korosi versus erosi versus oksidasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur korosi versus erosi versus oksidasi diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi korosi versus erosi versus oksidasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus korosi versus erosi versus oksidasi dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada korosi versus erosi versus oksidasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data korosi versus erosi versus oksidasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang korosi versus erosi versus oksidasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait korosi versus erosi versus oksidasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan korosi versus erosi versus oksidasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil korosi versus erosi versus oksidasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan korosi versus erosi versus oksidasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan korosi versus erosi versus oksidasi secara tepat dalam rangkaian keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil korosi versus erosi versus oksidasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan korosi versus erosi versus oksidasi dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: korosi versus erosi versus oksidasi dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — korosi versus erosi versus oksidasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada korosi versus erosi versus oksidasi bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal korosi versus erosi versus oksidasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini diambil kasus yang memuat korosi versus erosi versus oksidasi, lalu korosi versus erosi versus oksidasi dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data korosi versus erosi versus oksidasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga korosi versus erosi versus oksidasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang korosi versus erosi versus oksidasi" sebagai bekal masuk; tanpa bekal itu, korosi versus erosi versus oksidasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Studi kasus: biaya korosi secara global pengantar pada sistem nyata". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan korosi versus erosi versus oksidasi dengan bahasan lain di buku ini dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada korosi versus erosi versus oksidasi, kekeliruan khas pembaca adalah tertukar antara korosi versus erosi versus oksidasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Studi kasus: biaya korosi secara global pengantar pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui mekanisme biaya korosi secara global pengantar langkah demi langkah; Bukti, data, dan contoh pendukung biaya korosi secara global pengantar; Batas keabsahan dan kegagalan model biaya korosi secara global pengantar; Salah tafsir yang lazim mengenai biaya korosi secara global pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: biaya korosi secara global pengantar pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme biaya korosi secara global pengantar langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan biaya korosi secara global pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme biaya korosi secara global pengantar langkah demi langkah dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Kerangka: seng galvanis terkorosi lebih dulu melindungi baja; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: biaya korosi secara global pengantar pada sistem nyata diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya korosi secara global pengantar meletakkan bekal bagi seluruh rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: biaya korosi secara global pengantar pada sistem nyata dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada biaya korosi secara global pengantar, kekeliruan khas pembaca adalah tertukar antara biaya korosi secara global pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya korosi secara global pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: biaya korosi secara global pengantar pada sistem nyata yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: biaya korosi secara global pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme biaya korosi secara global pengantar langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme biaya korosi secara global pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem laju korosi dinyatakan mm/tahun atau mpy dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya korosi secara global pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Pokok kegagalan model biaya korosi secara global pengantar pada subbab ini</li>
-    <li>Kerangka: korosi sumuran dan celah menyerang lokal tanpa tanda luas; dimensi hitung terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: laju korosi dinyatakan mm/tahun atau mpy. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: biaya korosi secara global pengantar pada sistem nyata diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya korosi secara global pengantar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: biaya korosi secara global pengantar pada sistem nyata dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya korosi secara global pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biaya korosi secara global pengantar dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya korosi secara global pengantar dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada studi kasus: biaya korosi secara global pengantar pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya korosi secara global pengantar bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya korosi secara global pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: biaya korosi secara global pengantar pada sistem nyata diambil kasus yang memuat biaya korosi secara global pengantar, lalu biaya korosi secara global pengantar dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya korosi secara global pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya korosi secara global pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: biaya korosi secara global pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biaya korosi secara global pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: biaya korosi secara global pengantar pada sistem nyata dengan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada biaya korosi secara global pengantar, kekeliruan khas pembaca adalah tertukar antara biaya korosi secara global pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya korosi secara global pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biaya korosi secara global pengantar dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Kerangka: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; kerangka kerja terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya korosi secara global pengantar sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada studi kasus: biaya korosi secara global pengantar pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya korosi secara global pengantar diringkas oleh pakem kelompok berikut: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya korosi secara global pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya korosi secara global pengantar dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada biaya korosi secara global pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya korosi secara global pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya korosi secara global pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biaya korosi secara global pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya korosi secara global pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan biaya korosi secara global pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biaya korosi secara global pengantar dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: laju korosi dinyatakan mm/tahun atau mpy</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Unsur istilah yang menyusunnya (biaya korosi secara global pengantar) diurai lebih dulu, sebab kekeliruan pada studi kasus: biaya korosi secara global pengantar pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: biaya korosi secara global pengantar pada sistem nyata yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: biaya korosi secara global pengantar pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biaya korosi secara global pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya korosi secara global pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya korosi secara global pengantar secara tepat dalam rangkaian studi kasus: biaya korosi secara global pengantar pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan biaya korosi secara global pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biaya korosi secara global pengantar dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: seng galvanis terkorosi lebih dulu melindungi baja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya korosi secara global pengantar, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: laju korosi dinyatakan mm/tahun atau mpy. Istilah penyusunnya — biaya korosi secara global pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya korosi secara global pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya korosi secara global pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: biaya korosi secara global pengantar pada sistem nyata yang memuat biaya korosi secara global pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada biaya korosi secara global pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya korosi secara global pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya korosi secara global pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: biaya korosi secara global pengantar pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biaya korosi secara global pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biaya korosi secara global pengantar" sebagai bekal masuk; tanpa bekal itu, biaya korosi secara global pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: biaya korosi secara global pengantar pada sistem nyata untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 24: Sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dari Karat ke Katastrof: Pengantar Korosi" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Korosi dan Proteksi Permukaan). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; kerangka kerja terkait: proteksi katodik: anoda korban atau arus paksa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem laju korosi dinyatakan mm/tahun atau mpy diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (diagram Pourbaix memetakan imun, pasif, dan korosi versus pH); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: retak korosi tegangan butuh tegangan tarik dan lingkungan khas; dimensi hitung terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi dengan pakem laju korosi dinyatakan mm/tahun atau mpy; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; dimensi hitung terkait: retak korosi tegangan butuh tegangan tarik dan lingkungan khas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem laju korosi dinyatakan mm/tahun atau mpy pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem korosi sumuran dan celah menyerang lokal tanpa tanda luas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: proteksi katodik: anoda korban atau arus paksa; kerangka kerja terkait: inhibitor membentuk lapisan tipis penghambat reaksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Korosi dan Proteksi Permukaan — korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: retak korosi tegangan butuh tegangan tarik dan lingkungan khas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem laju korosi dinyatakan mm/tahun atau mpy sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi dengan pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: inhibitor membentuk lapisan tipis penghambat reaksi; dimensi hitung terkait: korosi sumuran dan celah menyerang lokal tanpa tanda luas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Korosi dan Proteksi Permukaan: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem laju korosi dinyatakan mm/tahun atau mpy; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: laju korosi dinyatakan mm/tahun atau mpy; kerangka kerja terkait: diagram Pourbaix memetakan imun, pasif, dan korosi versus pH</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Korosi dan Proteksi Permukaan: korosi sumuran dan celah menyerang lokal tanpa tanda luas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: laju korosi dinyatakan mm/tahun atau mpy. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem retak korosi tegangan butuh tegangan tarik dan lingkungan khas diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: dari Karat ke Katastrof: Pengantar Korosi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Korosi dan Proteksi Permukaan. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem diagram Pourbaix memetakan imun, pasif, dan korosi versus pH dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+<li><strong>[S1]</strong> Jones, D. A. (1996). <em>Principles and Prevention of Corrosion</em> (2nd ed.). Prentice Hall / Pearson. ISBN 978-0-13-359993-0. Tautan katalog: https://www.pearson.com/en-us/subject-catalog/p/principles-and-prevention-of-corrosion/P200000003552/9780133599930</li>
+<li><strong>[S2]</strong> Fontana, M. G. (1986). <em>Corrosion Engineering</em> (3rd ed.). McGraw-Hill. ISBN 0-07-021463-8. Tautan katalog: https://opac.aust.edu.ng/bib/8220</li>
+</ul>
