@@ -1,7 +1,7 @@
 <h1>Transisi Energi: EBT, Bauran, dan Biaya di Indonesia</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN &rsaquo; Cabang 03. Konversi Energi dan Termofluida &rsaquo; Rumpun Pembangkit Daya Termal dan Mesin Energi Terbarukan &rsaquo; Buku 35 (Versi 1 — Blueprint Terverifikasi).</p>
-<p><strong>Batas Cakupan:</strong> Transisi energi dan ekonomi sistem kelistrikan: bauran energi primer dan intensitas karbon jaringan di Indonesia; kebijakan RUKN/RUPTL/NZE; formulasi dan perbandingan LCOE riil/nominal antara EBT dan pembangkit termal konvensional; sensitivitas biaya dan kurva pembelajaran; intermitensi VRE, inersia, fleksibilitas jaringan, dan kelayakan LCOS penyimpanan baterai (BESS); mekanisme ekonomi karbon (pajak vs perdagangan emisi), pensiun dini PLTU, optimasi portofolio pembangkit, dampak sektor industri, sistem kepulauan terpencil, serta tata kelola non-teknis. Buku ini TIDAK membahas perancangan rinci modul fotovoltaik atau turbin angin/air (milik Buku 30–34), TIDAK membahas perancangan termodinamika boiler/HRSG (milik Buku 36), dan TIDAK membahas analisis aliran daya/proteksi kelistrikan mendalam (milik Bidang 04 Kelistrikan).</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN &rsaquo; Cabang 03. Konversi Energi dan Termofluida &rsaquo; Rumpun Pembangkit Daya Termal dan Mesin Energi Terbarukan &rsaquo; Buku 35 (Versi 2 — Revisi Pasca-Audit).</p>
+<p><strong>Batas Cakupan:</strong> Transisi energi dan ekonomi sistem kelistrikan: bauran energi primer dan intensitas karbon jaringan di Indonesia; kebijakan RUKN/RUPTL/NZE; formulasi dan perbandingan LCOE riil/nominal antara EBT dan pembangkit termal konvensional; sensitivitas biaya dan kurva pembelajaran; intermitensi VRE, inersia, fleksibilitas jaringan, perbandingan BESS vs OCGT/pumped hydro, dan kelayakan LCOS penyimpanan baterai (BESS); mekanisme ekonomi karbon (pajak vs perdagangan emisi), pensiun dini PLTU, optimasi portofolio pembangkit, dampak sektor industri, sistem kepulauan terpencil, serta tata kelola non-teknis. Buku ini TIDAK membahas perancangan rinci pembangkit individu (Buku 28–34), TIDAK membahas perancangan termodinamika boiler/HRSG (milik Buku 36), dan TIDAK membahas analisis aliran daya/proteksi kelistrikan mendalam (milik Bidang 04 Kelistrikan).</p>
 
 <h2>Daftar Bab Buku 35</h2>
 
@@ -41,7 +41,7 @@
   <h4>Tujuan</h4><p>Pembaca mengevaluasi opsi pengiriman energi: transmisi HVDC bawah laut, LNG domestik, atau pemindahan industri dekat sumber.</p>
   <h4>Poin bahasan</h4><p>Profil kepadatan beban Jawa–Bali (&gt; 70% kebutuhan listrik nasional) vs pulau kepulauan kecil; tantangan biaya transmisi antar-pulau; kerugian daya saluran panjang (I^2R).</p>
   <h4>Definisi &amp; notasi</h4><p>Rugi_transmisi = I^2 * R (W); efisiensi transfer = (P_terima / P_kirim) * 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) identifikasi selisih daya daerah surplus dan defisit; (2) bandingkan biaya kabel bawah laut vs pengangkutan bahan bakar fosil/hidrogen; (3) nilai risiko keandalan satu jalur utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Contoh: Saluran 500 kV yang menyalurkan P_kirim = 500 MW pada arus I = 1.000 A melalui resistansi total jalur R = 25 ohm mengalami Rugi_transmisi = 1.000^2 x 25 = 25 MW sehingga efisiensi transfernya = (475 / 500) x 100% = 95,0%. Latihan: hitung ulang rugi daya jika arus turun menjadi 500 A dengan resistansi jalur tetap (Kunci: 6,25 MW).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran listrik yang menyalurkan 1.000 MW dari Sumatra ke Jawa membutuhkan keandalan tinggi karena gangguan tunggal dapat memicu pelepasan beban (load shedding) skala besar. Latihan: sebutkan dua jenis industri yang cocok didekatkan ke sumber PLTA Kalimantan Utara.</p>
   <h4>Batas Cakupan</h4><p>Tidak merancang konstruksi gardu induk atau isolasi kabel tegangan tinggi (Bidang 04 Kelistrikan). Sumber: Masters (2004), ISBN 0-471-28060-7.</p>
   <h4>Keterkaitan</h4><p>Mendasari pembahasan fleksibilitas jaringan dan interkoneksi pulau pada Bab 10–12.</p>
@@ -224,8 +224,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menghitung CRF dan LCOE tahunan sederhana untuk proyek pembangkit listrik berumur 25–30 tahun.</p>
   <h4>Poin bahasan</h4><p>Konsep nilai sekarang bersih (NPV) biaya dibagi NPV produksi energi; makna Capital Recovery Factor (CRF) sebagai pengubah investasi awal menjadi angsuran tahunan setara; konsistensi nilai riil vs nominal.</p>
-  <h4>Definisi &amp; notasi</h4><p>CRF = [r * (1 + r)^n] / [(1 + r)^n - 1]; LCOE = (CAPEX * CRF + OPEX_tetap) / (CF * 8,760) + Biaya_BB + OPEX_var (USD/MWh).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung CRF sesuai tingkat diskonto r dan umur pakai n; (2) kalikan CAPEX (USD/kW) dengan CRF lalu tambahkan OPEX tetap (USD/kW-tahun); (3) bagi dengan produksi tahunan MWh/kW (CF * 8,760) dan tambahkan biaya bahan bakar per MWh.</p>
+  <h4>Definisi &amp; notasi</h4><p>CRF = [r * (1 + r)^n] / [(1 + r)^n - 1]; LCOE = (CAPEX * CRF + OPEX_tetap) / (CF * 8,76) + Biaya_BB + OPEX_var (USD/MWh).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung CRF sesuai tingkat diskonto r dan umur pakai n; (2) kalikan CAPEX (USD/kW) dengan CRF lalu tambahkan OPEX tetap (USD/kW-tahun); (3) bagi dengan produksi tahunan MWh/kW (CF * 8,76) dan tambahkan biaya bahan bakar per MWh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada r = 8% dan n = 25 tahun, CRF = 0,09368; pada r = 8% dan n = 30 tahun, CRF = 0,08883; pada r = 6% dan n = 25 tahun, CRF = 0,07823. Latihan: hitung CRF untuk proyek berisiko tinggi dengan r = 10% dan n = 25 tahun (verifikasi: 0,11017).</p>
   <h4>Batas Cakupan</h4><p>Belum memasukkan pajak penghasilan, insentif fiskal, dan depresiasi dipercepat (di luar cakupan teknik dasar). Sumber: Zweifel et al. (2017), Bab 4 &amp; 13.</p>
   <h4>Keterkaitan</h4><p>Menjadi mesin hitung utama perbandingan teknologi pada Bab 5 dan sensitivitas Bab 6.</p>
@@ -258,17 +258,17 @@
   <h4>Kesalahan umum</h4><p>Lupa membagi harga panas bahan bakar dengan efisiensi termal pembangkit sehingga meremehkan biaya listrik fosil hingga separuh.</p>
   </details>
   <details>
-  <summary><h3>D. Nilai Waktu Uang, Tingkat Diskonto Riil vs Nominal, dan Inflasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjamin konsistensi penggunaan tingkat diskonto (WACC) dalam membandingkan proyek jangka panjang.</p>
+  <summary><h3>D. Struktur Biaya Modal (WACC) dan Premi Risiko Proyek EBT</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana bobot utang–ekuitas dan risiko negara membentuk biaya modal (WACC) pembangkit EBT.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca menerapkan persamaan Fisher untuk mengonversi suku bunga nominal menjadi suku bunga riil bebas inflasi.</p>
-  <h4>Poin bahasan</h4><p>Pengaruh WACC negara berkembang (8–11%) dibanding negara maju (4–6%) terhadap keekonomian EBT padat modal; persamaan Fisher (1+r_nom) = (1+r_real)(1+i).</p>
-  <h4>Definisi &amp; notasi</h4><p>r_real = [(1 + r_nom) / (1 + i)] - 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tentukan apakah seluruh proyeksi biaya memakai harga konstan hari ini (riil) atau harga naik inflasi (nominal); (2) pastikan r cocok dengan basis biaya tersebut; (3) jangan mencampur keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila WACC nominal 11,2% dan inflasi 3,0%, maka tingkat diskonto riil adalah (1,112/1,03) - 1 = 7,96% (~8%). Latihan: hitung dampak kenaikan WACC dari 6% ke 10% pada proyek PLTS padat modal.</p>
-  <h4>Batas Cakupan</h4><p>Teori struktur modal korporasi CAPM di luar cakupan buku ini. Sumber: Zweifel et al. (2017), Bab 4.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan risiko pembiayaan proyek EBT dengan sensitivitas LCOE Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Mendiskontokan arus biaya harga konstan (riil) dengan suku bunga nominal sehingga menimbulkan bias anti-EBT.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung WACC setelah pajak dari bobot utang, ekuitas, biaya pinjaman, dan tarif pajak penghasilan badan.</p>
+  <h4>Poin bahasan</h4><p>Komponen biaya ekuitas (r_e) vs biaya utang (r_d); dampak premi risiko negara dan ketidakpastian offtaker terhadap WACC negara berkembang (8–11%) dibanding negara maju (4–6%).</p>
+  <h4>Definisi &amp; notasi</h4><p>WACC = w_e x r_e + w_d x r_d x (1 - t), dengan w_e + w_d = 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan rasio pendanaan utang-ekuitas proyek; (2) masukkan biaya pinjaman bank dan imbal hasil ekuitas; (3) terapkan penghematan pajak bunga (tax shield).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proyek PLTS dengan 65% utang (r_d = 7,5%), 35% ekuitas (r_e = 12,0%), dan pajak t = 22% memiliki WACC = 0,35 x 12,0% + 0,65 x 7,5% x 0,78 = 8,00%. Latihan: hitung WACC bila bunga pinjaman hijau turun menjadi 5,5% (Kunci: 6,99%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan model CAPM atau perhitungan beta saham korporasi; konversi tingkat diskonto riil vs nominal dengan persamaan Fisher dibahas penuh pada Subbab 4F. Sumber: Zweifel et al. (2017), Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan risiko pembiayaan proyek EBT dengan konversi LCOE riil/nominal (Subbab 4F) dan sensitivitas biaya modal Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan biaya utang (r_d) semata sebagai tingkat diskonto proyek tanpa memasukkan porsi biaya ekuitas yang jauh lebih mahal.</p>
   </details>
   <details>
   <summary><h3>E. Keterbatasan LCOE sebagai Alat Keputusan Tunggal</h3></summary>
@@ -290,10 +290,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu mengonversi tingkat diskonto nominal ke riil menggunakan persamaan Fisher serta menghitung perbedaan LCOE riil terhadap LCOE nominal tanpa eskalasi.</p>
   <h4>Poin bahasan</h4><p>1) Hubungan Fisher antara tingkat diskonto nominal, inflasi, dan tingkat diskonto riil. 2) Perlakuan eskalasi biaya O&amp;M dan bahan bakar pada arus kas nominal. 3) Dampak kesalahan mencampur arus kas riil dengan diskonto nominal pada evaluasi tarif PPA 20–25 tahun.</p>
   <h4>Definisi &amp; notasi</h4><p>r_nom = tingkat diskonto nominal (fraksi/tahun); i = laju inflasi tahunan (fraksi/tahun); r_real = tingkat diskonto riil (fraksi/tahun); CRF = faktor pemulihan modal (1/tahun); CAPEX = belanja modal (USD/kW); OPEX_fix = biaya operasi dan pemeliharaan tetap (USD/kW-tahun); CF = faktor kapasitas (fraksi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persamaan Fisher: (1 + r_nom) = (1 + r_real)(1 + i), sehingga r_real = (1 + r_nom)/(1 + i) - 1. Faktor pemulihan modal: CRF(r, n) = r(1 + r)^n / ((1 + r)^n - 1). LCOE riil (tanpa eskalasi riil) = (CAPEX x CRF(r_real, n) + OPEX_fix) / (8,760 x CF). Prosedur: (1) pastikan basis harga konstan atau berjalan; (2) samakan basis tingkat diskonto dengan basis arus kas; (3) uji sensitivitas inflasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTS utilitas CAPEX 1.100 USD/kW, OPEX_fix 16 USD/kW-tahun, CF = 0,18, umur n = 25 tahun, r_nom = 10,5%, inflasi i = 3,0%. Didapat r_real = (1,105/1,030) - 1 = 7,28%, CRF(7,28%, 25) = 0,08800, dan produksi tahunan 8.760 x 0,18 = 1.576,8 kWh/kW-tahun (1,5768 MWh/kW-tahun). LCOE riil = (1.100 x 0,08800 + 16) / 1,5768 = 71,54 USD/MWh. Jika arus kas riil keliru didiskonto dengan r_nom = 10,5% (CRF = 0,11443), hasilnya melonjak semu menjadi 89,97 USD/MWh. Latihan: hitung ulang r_real dan LCOE riil bila inflasi naik menjadi 4,5%. (Kunci: r_real = 5,74%, CRF = 0,07632, LCOE riil = 63,39 USD/MWh).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan Fisher: (1 + r_nom) = (1 + r_real)(1 + i), sehingga r_real = (1 + r_nom)/(1 + i) - 1. Faktor pemulihan modal: CRF(r, n) = r(1 + r)^n / ((1 + r)^n - 1). LCOE riil (USD/MWh, tanpa eskalasi riil) = (CAPEX x CRF(r_real, n) + OPEX_fix) / (8,76 x CF), dengan 8,76 MWh/kW-tahun = 8.760 jam/tahun : 1.000. Prosedur: (1) pastikan basis harga konstan atau berjalan; (2) samakan basis tingkat diskonto dengan basis arus kas; (3) uji sensitivitas inflasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PLTS utilitas CAPEX 1.100 USD/kW, OPEX_fix 16 USD/kW-tahun, CF = 0,18, umur n = 25 tahun, r_nom = 10,5%, inflasi i = 3,0%. Didapat r_real = (1,105/1,030) - 1 = 7,28%, CRF(7,28%, 25) = 0,08800, dan produksi tahunan 8,76 x 0,18 = 1,5768 MWh/kW-tahun. LCOE riil = (1.100 x 0,08800 + 16) / 1,5768 = 71,54 USD/MWh. Jika arus kas riil keliru didiskonto dengan r_nom = 10,5% (CRF = 0,11443), hasilnya melonjak semu menjadi 89,97 USD/MWh. Latihan: hitung ulang r_real dan LCOE riil bila inflasi naik menjadi 4,5%. (Kunci: r_real = 5,74%, CRF = 0,07632, LCOE riil = 63,39 USD/MWh).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini dibatasi pada konsistensi inflasi dalam rumus LCOE agregat dan tidak membahas akuntansi pajak tangguhan, lindung nilai valuta asing, ataupun struktur pembiayaan proyek (project finance). Sumber: Zweifel, Praktiknjo, &amp; Erdmann (2017), Energy Economics, Springer, ISBN 978-3-662-53020-7.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: formulasi dasar LCOE dan CRF pada Subbab 4A–4E. Kelanjutan: menjadi dasar pembandingan biaya lintas teknologi pada Bab 5 dan evaluasi sensitivitas pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: formulasi dasar LCOE, CRF, dan WACC pada Subbab 4A–4E. Kelanjutan: menjadi dasar pembandingan biaya lintas teknologi pada Bab 5 dan evaluasi sensitivitas pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mencampur biaya bahan bakar atau O&amp;M berharga konstan (riil) dengan WACC nominal menghasilkan angka LCOE terlalu tinggi bagi teknologi padat modal seperti EBT dan mendistorsi urutan merit biaya.</p>
   </details>
 </details>
@@ -307,7 +307,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mereproduksi perhitungan biaya pembangkitan PLTS dan mengevaluasi penurunan akibat peningkatan PSH atau penurunan CAPEX.</p>
   <h4>Poin bahasan</h4><p>Dominasi biaya modal (~80% dari total LCOE); OPEX rendah (15 USD/kW-tahun); pengaruh lokasi (CF 14% di area berawan vs 18% di NTT) dan degradasi tahunan modul.</p>
-  <h4>Definisi &amp; notasi</h4><p>LCOE_PV = (1.000 * 0,09368 + 15) / (0,16 * 8,760) = 77,54 USD/MWh (ilustratif r=8%, n=25).</p>
+  <h4>Definisi &amp; notasi</h4><p>LCOE_PV = (1.000 * 0,09368 + 15) / (0,16 * 8,76) = 77,54 USD/MWh (ilustratif r=8%, n=25).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan CAPEX, OPEX, CF, r, dan n; (2) hitung CRF; (3) bagi biaya tahunan dengan produksi tahunan MWh/kW.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan CAPEX 1.000 USD/kW, OPEX 15 USD/kW-thn, CF = 16%, r = 8%, dan n = 25 tahun, diperoleh LCOE = 77,54 USD/MWh (7,75 sen/kWh). Latihan: hitung LCOE jika CF meningkat menjadi 19% di daerah kering NTT.</p>
   <h4>Batas Cakupan</h4><p>Angka CAPEX dan OPEX merupakan ilustrasi teknis permodelan, bukan harga lelang kontrak resmi terkini. Sumber: Zweifel et al. (2017), Bab 13.</p>
@@ -320,7 +320,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami trade-off antara CAPEX awal lebih tinggi dan produksi jam-an lebih panjang pada PLTB.</p>
   <h4>Poin bahasan</h4><p>Komponen CAPEX (1.400 USD/kW), OPEX perawatan mekanis–bilah (35 USD/kW-thn), dan CF tipikal lokasi angin baik Indonesia (28–32%); sensitivitas pangkat tiga terhadap kecepatan angin rata-rata.</p>
-  <h4>Definisi &amp; notasi</h4><p>LCOE_wind = (1.400 * 0,09368 + 35) / (0,30 * 8,760) = 63,22 USD/MWh (ilustratif r=8%, n=25).</p>
+  <h4>Definisi &amp; notasi</h4><p>LCOE_wind = (1.400 * 0,09368 + 35) / (0,30 * 8,76) = 63,22 USD/MWh (ilustratif r=8%, n=25).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) verifikasi CF tahunan dari kampanye ukur menara angin; (2) masukkan biaya O&amp;M mekanis yang lebih tinggi daripada PV; (3) bandingkan hasil dengan PLTS dan gas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CAPEX 1.400 USD/kW, OPEX 35 USD/kW-thn, CF = 30%, r = 8%, n = 25 tahun, LCOE PLTB mencapai 63,22 USD/MWh. Latihan: hitung ulang jika lokasi berangin lemah menurunkan CF menjadi 20%.</p>
   <h4>Batas Cakupan</h4><p>Biaya PLTB lepas pantai (offshore) membutuhkan pondasi khusus dan tidak termasuk asumsi darat ini. Sumber: Masters (2004).</p>
@@ -333,8 +333,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menjelaskan bagaimana jam operasi tinggi menyebarkan biaya investasi awal ke volume MWh yang jauh lebih besar.</p>
   <h4>Poin bahasan</h4><p>CAPEX tinggi (4.000 USD/kW mencakup pengeboran sumur), OPEX 80 USD/kW-thn (termasuk make-up well), umur panjang 30 tahun, CF 85% sebagai EBT baseload sejati.</p>
-  <h4>Definisi &amp; notasi</h4><p>LCOE_geo = (4.000 * 0,08883 + 80) / (0,85 * 8,760) = 58,46 USD/MWh (ilustratif r=8%, n=30).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) gunakan CRF untuk n = 30 tahun; (2) kalikan CF 0,85 * 8,760 = 7,446 MWh/kW-thn; (3) bagi biaya tahunan total dengan output besar tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>LCOE_geo = (4.000 * 0,08883 + 80) / (0,85 * 8,76) = 58,46 USD/MWh (ilustratif r=8%, n=30).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) gunakan CRF untuk n = 30 tahun; (2) kalikan CF 0,85 * 8,76 = 7,446 MWh/kW-thn; (3) bagi biaya tahunan total dengan output besar tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Meski CAPEX 4 kali lipat lebih mahal daripada PLTS, dengan CF 85% dan umur 30 tahun, PLTP menghasilkan LCOE ilustratif 58,46 USD/MWh dan bebas biaya cadangan baterai. Latihan: hitung LCOE jika kegagalan pengeboran menaikkan CAPEX menjadi 5.000 USD/kW.</p>
   <h4>Batas Cakupan</h4><p>Biaya eksplorasi gagal (dry hole risk) dapat ditanggung fasilitas de-risking pemerintah terpisah. Sumber: Zweifel et al. (2017), Bab 13.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teknologi termal geotermal Buku 28 ke daya saing biaya baseload.</p>
@@ -347,7 +347,7 @@
   <h4>Tujuan</h4><p>Pembaca membandingkan struktur biaya batubara (CAPEX menengah, bahan bakar murah) vs CCGT (CAPEX lebih rendah, bahan bakar lebih mahal).</p>
   <h4>Poin bahasan</h4><p>Ilustrasi PLTU (CAPEX 1.800 USD/kW, OPEX 45, CF 75%, 30 thn, fuel 35 USD/MWh); CCGT (CAPEX 1.100 USD/kW, OPEX 28, CF 60%, 25 thn, fuel 50 USD/MWh).</p>
   <h4>Definisi &amp; notasi</h4><p>LCOE_coal = 66,19 USD/MWh; LCOE_CCGT = 74,93 USD/MWh (tanpa harga karbon).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung bagian tetap (CAPEX*CRF + OPEX)/(CF*8,760); (2) tambahkan komponen bahan bakar per MWh; (3) evaluasi perubahan saat CF turun akibat penetrasi EBT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung bagian tetap (CAPEX*CRF + OPEX)/(CF*8,76); (2) tambahkan komponen bahan bakar per MWh; (3) evaluasi perubahan saat CF turun akibat penetrasi EBT.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: PLTU (66,19 USD/MWh) terlihat lebih murah dari CCGT (74,93 USD/MWh) sebelum adanya pajak karbon; namun jika CF PLTU dipaksa turun dari 75% ke 40% karena penetrasi surya, biaya tetap per MWh melonjak tajam. Latihan: hitung LCOE PLTU bila CF turun menjadi 45%.</p>
   <h4>Batas Cakupan</h4><p>Belum mencakup biaya eksternalitas polusi udara PM2.5/SOx/NOx dan kesehatan masyarakat. Sumber: Zweifel et al. (2017), Bab 4 &amp; 15.</p>
   <h4>Keterkaitan</h4><p>Menjadi pembanding langsung sebelum penambahan biaya karbon pada Bab 13.</p>
@@ -518,7 +518,7 @@
   <h4>Tujuan</h4><p>Pembaca membedakan respons inersia mekanis alami generator sinkron dari sumber daya berbasis inverter (IBR).</p>
   <h4>Poin bahasan</h4><p>Peran massa berputar turbin uap/gas/air sebagai penyimpan energi kinetik sesaat; kecepatan penurunan frekuensi (RoCoF) saat pembangkit besar mendadak trip; standar pita frekuensi operasi Indonesia (50 +/- 0,2 Hz normal).</p>
   <h4>Definisi &amp; notasi</h4><p>RoCoF = (df/dt) = (Delta_P * f_0) / (2 * H_sys * S_base).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tentukan total inersia sistem saat itu (MVA-s); (2) hitung laju penurunan frekuensi akibat lepasnya unit terbesar; (3) periksa apakah proteksi pelepasan beban sempat bereaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Contoh: Pada sistem S_base = 20.000 MVA, f_0 = 50 Hz, dan konstanta inersia rata-rata H_sys = 4,0 s, lepasnya unit Delta_P = 500 MW menghasilkan RoCoF = (500 x 50) / (2 x 4,0 x 20.000) = 0,156 Hz/s. Jika separuh generator sinkron diganti PLTS tanpa inersia sintetis (H_sys turun ke 2,0 s), RoCoF berlipat menjadi 0,313 Hz/s. Latihan: hitung RoCoF untuk Delta_P = 800 MW pada H_sys = 4,0 s dan S_base = 20.000 MVA (Kunci: 0,250 Hz/s).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem berkapasitas sama, menggantikan separuh generator sinkron dengan PLTS standar tanpa dukungan inersia sintetis akan menggandakan nilai RoCoF saat terjadi gangguan mendadak. Latihan: jelaskan mengapa pulau kecil berjaringan lemah lebih cepat padam akibat kehilangan satu pembangkit dibandingkan Jawa–Bali.</p>
   <h4>Batas Cakupan</h4><p>Detail persamaan ayunan elektro-mekanis transien dirujuk ke Bidang 04 Kelistrikan. Sumber: Masters (2004).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan bahasan intermitensi Bab 7 menuju teknologi penstabil inverter Bab 8B–C.</p>
@@ -665,17 +665,17 @@
   <h4>Kesalahan umum</h4><p>Membeli baterai berdasarkan angka kWh saja tanpa memeriksa batas daya keluar maksimum (MW/C-rate) inverter.</p>
   </details>
   <details>
-  <summary><h3>B. Perhitungan Levelized Cost of Storage (LCOS)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung biaya tambahan per MWh yang keluar dari sistem baterai setelah memperhitungkan siklus dan efisiensi.</p>
+  <summary><h3>B. Perbandingan BESS vs Peaker Gas (OCGT) dan Pumped Hydro</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan opsi penyedia daya beban puncak berdasarkan kurva saring (screening curve) jam operasi tahunan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mengevaluasi dampak harga pengisian listrik, jumlah siklus tahunan, dan kehilangan efisiensi terhadap biaya total PV+BESS.</p>
-  <h4>Poin bahasan</h4><p>Beda LCOE (pembangkitan) dan LCOS (penyimpanan); biaya energi pengisian dibagi efisiensi bolak-balik; pengaruh jumlah siklus per tahun terhadap biaya modal per MWh tersimpan.</p>
-  <h4>Definisi &amp; notasi</h4><p>LCOS = (CAPEX*CRF + OPEX) / (E_discharged_yr) + (Harga_charge / eta_rt).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung total energi terlepas tahunan (siklus/thn * MWh usable); (2) bagi biaya modal tahunan dengan energi tersebut; (3) tambahkan biaya pengisian dibagi efisiensi round-trip.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baterai berharga 300 USD/kWh (CRF=0,117 pada 8%, 15 thn), OPEX 10 USD/kWh-thn, 300 siklus penuh/tahun, eta = 0,88: biaya modal+OPEX = 45,1/300 = 150,3 USD/MWh ditambah rugi pengisian (jika biaya charge 60 USD/MWh → +68,2 USD/MWh). Latihan: hitung penurunan LCOS jika CAPEX baterai turun ke 180 USD/kWh.</p>
-  <h4>Batas Cakupan</h4><p>Umur kalender dan degradasi kapasitas tidak dimodelkan detail per suhu sel. Sumber: Zweifel et al. (2017), Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi metodologi LCOE Bab 4 untuk menganalisis sistem hibrida PLTS+baterai.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan biaya PV dan baterai tanpa memasukkan kehilangan 10–15% energi selama proses pengisian–pengosongan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung titik impas jam operasi tahunan antara BESS durasi 4 jam dan turbin gas siklus terbuka (OCGT).</p>
+  <h4>Poin bahasan</h4><p>Biaya tetap tahunan (FC) vs biaya variabel (VC) antara BESS, OCGT, dan PLTA pompa (pumped hydro); batas geografis topografi pumped hydro dibanding modularitas BESS.</p>
+  <h4>Definisi &amp; notasi</h4><p>TC(H) = FC + (VC x H / 1.000); H_impas = (FC_BESS - FC_OCGT) x 1.000 / (VC_OCGT - VC_BESS).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) susun biaya tetap tahunan dalam USD/kW-tahun dan biaya variabel USD/MWh; (2) samakan kedua garis biaya total TC(H) untuk memperoleh jam operasi titik impas; (3) evaluasi kecocokan durasi puncak sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: BESS 4 jam memiliki FC = 150 USD/kW-tahun dan VC_chg = 60/0,86 = 69,77 USD/MWh, sedangkan OCGT memiliki FC = 85 USD/kW-tahun dan VC = 110 USD/MWh. Titik impas jam operasi H_impas = (150 - 85) x 1.000 / (110 - 69,77) = 1.616 jam/tahun. Di atas jam itu (dengan asumsi listrik pengisian surplus stabil), BESS menjadi lebih hemat biaya energi. Latihan: sebutkan mengapa pumped hydro tetap unggul untuk durasi penyimpanan 8–12 jam pada lokasi berbukit sesuai (Kunci: biaya per kWh kapasitas reservoir air jauh lebih rendah daripada menambah rak baterai).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung pendapatan jasa sistem tambahan (ancillary services). Rumus dan contoh lengkap LCOS baterai dipusatkan pada Subbab 10F. Sumber: Zweifel et al. (2017), Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani pengenalan BESS (Subbab 10A) menuju perhitungan detail LCOS (Subbab 10F).</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan BESS 2 jam dengan OCGT tanpa membedakan apakah sistem memerlukan energi puncak pendek atau pasokan daya berjam-jam.</p>
   </details>
   <details>
   <summary><h3>C. Keunggulan LFP vs Alternatif Penyimpanan Non-Litium</h3></summary>
@@ -726,7 +726,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Energi keluar tahunan per kWh kapasitas: E_out = N_sik x DoD (kWh/kWh-tahun). Komponen modal &amp; O&amp;M: LCOS_cap = (CAPEX_s x CRF(r, n) + OPEX_s) / (E_out / 1.000). Komponen energi pengisian: LCOS_chg = P_chg / eta_rt. LCOS total = LCOS_cap + LCOS_chg. Prosedur: (1) tetapkan profil siklus harian; (2) periksa rugi-rugi eta_rt; (3) jumlahkan kedua komponen LCOS dalam satuan USD/MWh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: BESS Li-ion CAPEX_s = 320 USD/kWh, OPEX_s = 8 USD/kWh-tahun, r = 8%, n = 15 tahun (CRF = 0,11683), N_sik = 365 siklus/tahun, DoD = 0,85, eta_rt = 0,86, dan harga pengisian P_chg = 55 USD/MWh (listrik EBT surplus). Diperoleh E_out = 365 x 0,85 = 310,25 kWh/kWh-tahun (0,31025 MWh/kWh-tahun). LCOS_cap = (320 x 0,11683 + 8) / 0,31025 = 146,29 USD/MWh. LCOS_chg = 55 / 0,86 = 63,95 USD/MWh. LCOS total = 210,24 USD/MWh. Latihan: hitung LCOS total jika CAPEX_s turun menjadi 240 USD/kWh dengan parameter lain tetap. (Kunci: LCOS_cap = 116,16 USD/MWh; LCOS total = 180,11 USD/MWh).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ini menggunakan asumsi degradasi kapasitas rata-rata dan tidak memodelkan penggantian sel (augmentation) secara rinci per tahun ataupun desain elektronika daya PCS. Sumber: Zweifel, Praktiknjo, &amp; Erdmann (2017), Energy Economics, Springer, ISBN 978-3-662-53020-7.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: karakteristik teknis dan durasi penyimpanan BESS pada Subbab 10A–10E serta rumus CRF pada Bab 4. Kelanjutan: menjadi input biaya fleksibilitas pada pemilihan portofolio pembangkit Bab 13 dan studi kasus Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: perbandingan kurva saring BESS vs OCGT pada Subbab 10B serta rumus CRF pada Bab 4. Kelanjutan: menjadi input biaya fleksibilitas pada pemilihan portofolio pembangkit Bab 13 dan studi kasus Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pembagi efisiensi pulang-pergi (eta_rt) pada komponen biaya pengisian membuat LCOS tampak lebih murah 10–20 persen dibandingkan biaya riil per MWh yang keluar ke jaringan.</p>
   </details>
 </details>
@@ -1007,7 +1007,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik tekstil tanpa modal awal besar dapat memasang PLTS atap melalui skema sewa/PPA dengan membayar tarif per kWh lebih rendah dari tarif utilitas lokal selama 15–20 tahun. Latihan: jelaskan keterbatasan REC bila dibeli tanpa pembangunan kapasitas EBT baru.</p>
   <h4>Batas Cakupan</h4><p>Aspek hukum penyusunan kontrak jual beli listrik korporat di luar cakupan buku ini. Sumber: Zweifel et al. (2017), Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menutup dampak sektoral industri sebelum studi kasus simulasi portofolio Bab 15–18.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung klaim penurunan emisi dari pembelian REC dan gleichzeitig juga mengklaim energi fisik gratis tanpa pencatatan transparan.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung klaim penurunan emisi dari pembelian REC dan secara bersamaan juga mengklaim energi fisik gratis tanpa pencatatan transparan.</p>
   </details>
 </details>
 
@@ -1187,7 +1187,7 @@
   <h4>Tujuan</h4><p>Pembaca membandingkan kepastian energi pasang surut/arus laut terhadap biaya pemeliharaan bawah air yang sangat tinggi.</p>
   <h4>Poin bahasan</h4><p>Potensi selat sempit (Selat Lombok, Larantuka, Alas); perbedaan OTEC (Ocean Thermal Energy Conversion) berbasis beda suhu air permukaan–dalam ~20 C; kendala biofouling kerang dan badai laut.</p>
   <h4>Definisi &amp; notasi</h4><p>Daya arus laut P = 0,5 * rho_air * A * v^3 * C_p (rho_air ~ 1.025 kg/m^3).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) bandingkan kecepatan arus laut (m/s) dan kedalaman dasar; (2) hitung biaya instalasi dan perawatan penyelam; (3) evaluasi daya saingnya dibanding PLTS/PLTB pesisir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Contoh: Turbin arus laut dengan luas sapuan A = 20 m^2 pada kecepatan arus v = 2,0 m/s, densitas rho_air = 1.025 kg/m^3, dan C_p = 0,40 membangkitkan daya P = 0,5 x 1.025 x 20 x 2^3 x 0,40 = 32.800 W = 32,8 kW. Meski kerapatan dayanya tinggi, biaya struktur bawah air dan anti-biofouling masih membuat LCOE energi laut tinggi. Latihan: hitung daya yang dihasilkan bila kecepatan arus naik menjadi 2,5 m/s (Kunci: 64,1 kW).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Karena densitas air laut 850 kali lebih tinggi dari udara, arus 2 m/s sudah membawa kerapatan daya setara angin kencang ~19 m/s, namun biaya struktur bawah air dan anti-biofouling tetap membuat LCOE energi laut masih tinggi. Latihan: sebutkan mengapa OTEC hanya efisien di perairan tropis dalam.</p>
   <h4>Batas Cakupan</h4><p>Detail teknik kelautan berada di luar cakupan buku ini. Sumber: Masters (2004).</p>
   <h4>Keterkaitan</h4><p>Melengkapi katalog potensi EBT nasional Bab 1B.</p>
