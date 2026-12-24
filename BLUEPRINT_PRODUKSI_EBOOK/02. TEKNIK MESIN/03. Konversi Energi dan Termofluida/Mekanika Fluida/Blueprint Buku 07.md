@@ -696,7 +696,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan Churchill memudahkan pembuatan fungsi <code>friction_factor(Re, rel_rough)</code> satu rumus yang berjalan mulus dari $Re = 1$ hingga $Re = 10^8$ tanpa lompatan diskontinuitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$f = 8\left[\left(\frac{8}{Re}\right)^{12} + \frac{1}{(A + B)^{3/2}}\right]^{1/12}$ (konsep penggabungan asimtot laminar + turbulen).</p>
+  <p>$f = 8\left[\left(\frac{8}{Re}\right)^{12} + \frac{1}{(A + B)^{3/2}}\right]^{1/12}$ (dengan $A$ suku logaritmik turbulen fungsi $Re$ dan $\varepsilon/D$, serta $B = (37530/Re)^{16}$ suku transisi).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: saat $Re = 500$, suku $(8/500)^{12}$ mendominasi penuh sehingga $f$ kembali tepat ke $8(8/Re) = 64/Re = 0,128$. Latihan: kapan sebaiknya kita tetap memisahkan cabang <code>if Re < 2300</code>? Jawaban: saat perhitungan manual di kelas atau spreadsheet agar nilai mudah diperiksa langkah demi langkah.</p>
   <h4>Batas Cakupan</h4>
@@ -806,7 +806,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Efek gabungan: $\Delta p \propto \frac{f(\varepsilon/D)}{D^5}$; bila $D$ turun $10\%$ ($0,9 D$), faktor $1/0,9^5 \approx 1,69$ ($+69\%$!) bahkan sebelum $f$ naik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa baja baru ($\varepsilon = 0,045$ mm, $D = 100$ mm) memiliki $\varepsilon/D = 0,00045$ ($f \approx 0,019$ pada $Re = 2\times 10^5$). Setelah 15 tahun berkarat ($\varepsilon = 0,9$ mm, $D = 90$ mm), $\varepsilon/D = 0,01$ ($f \approx 0,038$, naik $2\times$) dan $1/0,9^5 = 1,69$, sehingga $h_f$ melonjak **$3,4$ kali lipat**! Latihan: mengapa membersihkan kerak pipa sering jauh lebih hemat daripada mengganti pompa? Jawaban: karena memulihkan $D^5$ dan menurunkan $f$ secara drastis.</p>
+  <p>Contoh: pipa baja baru ($\varepsilon = 0,045$ mm, $D = 100$ mm) memiliki $\varepsilon/D = 0,00045$ ($f \approx 0,019$ pada $Re = 2\times 10^5$). Setelah 15 tahun berkarat ($\varepsilon = 0,9$ mm, $D = 90$ mm), $\varepsilon/D = 0,01$ ($f \approx 0,038$, naik $2\times$) dan $1/0,9^5 = 1,69$, sehingga $h_f$ melonjak <strong>$3,4$ kali lipat</strong>! Latihan: mengapa membersihkan kerak pipa sering jauh lebih hemat daripada mengganti pompa? Jawaban: karena memulihkan $D^5$ dan menurunkan $f$ secara drastis.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kimia descaling atau pigging pipa.</p>
   <h4>Keterkaitan</h4>
@@ -1156,7 +1156,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Laminar: $\frac{\Delta p_{\text{dingin}}}{\Delta p_{\text{panas}}} = \frac{\mu_{\text{dingin}}}{\mu_{\text{panas}}}$ (pada debit tetap).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa pelumas ($D = 0,04$ m, $L = 20$ m) bekerja laminar pada $60\,^\circ$C ($\mu = 0,02$ Pa·s) dengan $\Delta p = 15$ kPa. Saat start dingin di $10\,^\circ$C, viskositas naik ke $\mu = 0,20$ Pa·s. Jatuh tekanan langsung melonjak menjadi **$150$ kPa** ($10\times$)! Latihan: bagaimana cara mencegah pipa melebihi tekanan aman saat start dingin? Jawaban: jalankan pompa pada kecepatan rendah (VFD) atau panaskan oli terlebih dahulu.</p>
+  <p>Contoh: pipa pelumas ($D = 0,04$ m, $L = 20$ m) bekerja laminar pada $60\,^\circ$C ($\mu = 0,02$ Pa·s) dengan $\Delta p = 15$ kPa. Saat start dingin di $10\,^\circ$C, viskositas naik ke $\mu = 0,20$ Pa·s. Jatuh tekanan langsung melonjak menjadi <strong>$150$ kPa</strong> ($10\times$)! Latihan: bagaimana cara mencegah pipa melebihi tekanan aman saat start dingin? Jawaban: jalankan pompa pada kecepatan rendah (VFD) atau panaskan oli terlebih dahulu.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan daya kabel heat tracing termal.</p>
   <h4>Keterkaitan</h4>
@@ -1390,7 +1390,7 @@
   <ul>
     <li>Tebakan awal aman: gunakan hasil Haaland sebagai titik mulai $f_0$</li>
     <li>Iterasi: $x_{k+1} = -2 \log_{10}(\frac{\varepsilon/D}{3,7} + \frac{2,51}{Re} x_k)$ dengan $x = 1/\sqrt{f}$</li>
-    <li>Kondisi berhenti: $|x_{k+1} - x_k| < 10^{-8}$</li>
+    <li>Kondisi berhenti: $|x_{k+1} - x_k| &lt; 10^{-8}$</li>
     <li>Kecepatan konvergensi luar biasa (cukup 2-3 iterasi!)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1417,7 +1417,7 @@
     <li>Tabel perbandingan terhadap Colebrook pada $Re = 10^4, 10^5, 10^6, 10^7$</li>
     <li>Haaland umumnya memiliki galat $< 1,5\%$ pada rentang sangat luas</li>
     <li>Swamee-Jain memiliki galat $< 1,5\text{--}2\%$ di rentang $5000 \le Re \le 10^8$</li>
-    <li>Blasius hanya akurat di pipa halus ($\varepsilon/D = 0$) dan $Re < 10^5$</li>
+    <li>Blasius hanya akurat di pipa halus ($\varepsilon/D = 0$) dan $Re &lt; 10^5$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mengetahui besarnya galat maksimum tiap rumus eksplisit membuat kita percaya diri memilih formula yang paling sederhana tanpa mengorbankan ketepatan rekayasa.</p>
@@ -1440,17 +1440,17 @@
   <p>Menjamin fungsi faktor gesekan tidak mengalami crash pada kasus batas ($Re \le 0$, $\varepsilon = 0$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penanganan $Re < 2300$: kembalikan $64 / Re$ langsung</li>
+    <li>Penanganan $Re &lt; 2300$: kembalikan $64 / Re$ langsung</li>
     <li>Penanganan $Re$ di zona transisi ($2300\text{--}4000$): beri peringatan atau mode konservatif turbulen</li>
     <li>Penanganan $\varepsilon/D = 0$ (pipa halus sempurna) tanpa pembagian nol</li>
-    <li>Penanganan input tidak valid (<code>Re <= 0</code>, <code>eps_D < 0</code>)</li>
+    <li>Penanganan input tidak valid (<code>Re <= 0</code>, <code>eps_D &lt; 0</code>)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi perhitungan pipa yang dipakai berulang di berbagai proyek harus dilengkapi validasi batas sehingga tidak menghasilkan <code>ZeroDivisionError</code> atau <code>NaN</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga kasus uji wajib: (1) <code>Re=1000</code> $\rightarrow 0,064$; (2) <code>Re=1e5, eps_D=0.002</code> $\rightarrow 0,0251$; (3) <code>Re=1e7, eps_D=0.01</code> $\rightarrow 0,0379$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika sebuah script lupa cabang <code>if Re < 2300</code>, memasukkan <code>Re = 500</code> ke rumus Haaland akan menghasilkan $f \approx 0,06$ (bukan $0,128$ yang benar, salah lebih dari $50\%$!). Latihan: mengapa pengujian kasus ekstrem <code>eps_D = 0</code> penting? Jawaban: memastikan tidak ada kesalahan logaritma <code>log10(0)</code>.</p>
+  <p>Contoh: jika sebuah script lupa cabang <code>if Re &lt; 2300</code>, memasukkan <code>Re = 500</code> ke rumus Haaland akan menghasilkan $f \approx 0,06$ (bukan $0,128$ yang benar, salah lebih dari $50\%$!). Latihan: mengapa pengujian kasus ekstrem <code>eps_D = 0</code> penting? Jawaban: memastikan tidak ada kesalahan logaritma <code>log10(0)</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pustaka Python CFD khusus.</p>
   <h4>Keterkaitan</h4>
@@ -1476,7 +1476,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$D = 0,66 \left[\varepsilon^{1,25}\left(\frac{L Q^2}{g h_f}\right)^{4,75} + \nu Q^{9,4}\left(\frac{L}{g h_f}\right)^{5,2}\right]^{0,04}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menggunakan parameter Bab 7.C ($Q = 0,02, L = 100, h_f = 5, \varepsilon = 0,000045, \nu = 10^{-6}$), rumus Swamee-Jain langsung menghasilkan $D \approx 0,104$ m dalam satu kali hitung! Latihan: mengapa langkah verifikasi <code>Re</code> akhir tetap wajib? Jawaban: untuk memastikan aliran benar-benar turbulen ($Re > 4000$) dan nilai $\varepsilon/D$ berada dalam rentang valid Swamee-Jain.</p>
+  <p>Contoh: menggunakan parameter Bab 7.C ($Q = 0,02, L = 100, h_f = 5, \varepsilon = 0,000045, \nu = 10^{-6}$), rumus Swamee-Jain langsung menghasilkan $D \approx 0,104$ m dalam satu kali hitung! Latihan: mengapa langkah verifikasi <code>Re</code> akhir tetap wajib? Jawaban: untuk memastikan aliran benar-benar turbulen ($Re &gt; 4000$) dan nilai $\varepsilon/D$ berada dalam rentang valid Swamee-Jain.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku jika kerugian minor mendominasi (Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -1523,16 +1523,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Newtonian ($n = 1$): air, udara, oli mineral murni ($\tau = \mu \dot{\gamma}$)</li>
-    <li>Pseudoplastik / shear-thinning ($n < 1$): cat, saus, darah, polimer</li>
-    <li>Dilatan / shear-thickening ($n > 1$): campuran pati jagung pekat</li>
+    <li>Pseudoplastik / shear-thinning ($n &lt; 1$): cat, saus, darah, polimer</li>
+    <li>Dilatan / shear-thickening ($n &gt; 1$): campuran pati jagung pekat</li>
     <li>Bingham plastic: pasta gigi, lumpur pengeboran ($\tau = \tau_y + \mu_p \dot{\gamma}$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Banyak fluida industri seperti bubur kertas, lumpur tambang, dan produk pangan memiliki tegangan geser yang tidak sebanding lurus dengan laju geser sehingga butuh model aliran khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Power-law: $\tau = K \dot{\gamma}^n$. Bingham: $\tau = \tau_y + \mu_p \dot{\gamma}$ (untuk $\tau > \tau_y$).</p>
+  <p>Power-law: $\tau = K \dot{\gamma}^n$. Bingham: $\tau = \tau_y + \mu_p \dot{\gamma}$ (untuk $\tau &gt; \tau_y$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pasta gigi tidak mengalir keluar dari pipa tegak saat $\tau < \tau_y$ (yield stress). Begitu ditekan melewati $\tau_y$, ia mulai mengalir seperti cairan kental. Latihan: mengapa cat mudah disapu oleh kuas tetapi tidak menetes dari dinding? Jawaban: cat bersifat shear-thinning ($n < 1$): encer saat digeser cepat kuas, mengental kembali saat diam.</p>
+  <p>Contoh: pasta gigi tidak mengalir keluar dari pipa tegak saat $\tau &lt; \tau_y$ (yield stress). Begitu ditekan melewati $\tau_y$, ia mulai mengalir seperti cairan kental. Latihan: mengapa cat mudah disapu oleh kuas tetapi tidak menetes dari dinding? Jawaban: cat bersifat shear-thinning ($n &lt; 1$): encer saat digeser cepat kuas, mengental kembali saat diam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fluida viskoelastik Weissenberg.</p>
   <h4>Keterkaitan</h4>
@@ -1550,7 +1550,7 @@
   <ul>
     <li>Rumus profil: $u(r) = u_{\max}\left[1 - (r/R)^{(n+1)/n}\right]$</li>
     <li>Saat $n = 1$: kembali ke parabola $(1 - (r/R)^2)$</li>
-    <li>Saat $n < 1$: profil makin rata di tengah (mendekati plug flow)</li>
+    <li>Saat $n &lt; 1$: profil makin rata di tengah (mendekati plug flow)</li>
     <li>Faktor gesekan laminar tetap $f = 64 / Re_{\text{MR}}$ menggunakan Reynolds Metzner-Reed</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1574,21 +1574,21 @@
   <p>Menentukan kapan rumus Darcy-Weisbach cair boleh dipakai untuk pipa udara atau gas alam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Syarat aman: jatuh tekanan relatif $\Delta p / p_1 < 10\%$ dan $Ma &lt; 0,3$</li>
-    <li>Pada $\Delta p / p_1 < 10\%$, variasi rapat massa gas kecil sehingga $\rho_{\text{avg}}$ akurat</li>
-    <li>Jika $\Delta p / p_1 > 10\text{--}20\%$, wajib memakai korelasi aliran gas isotermal atau adiabatik (Fanno)</li>
+    <li>Syarat aman: jatuh tekanan relatif $\Delta p / p_1 &lt; 10\%$ dan $Ma &lt; 0,3$</li>
+    <li>Pada $\Delta p / p_1 &lt; 10\%$, variasi rapat massa gas kecil sehingga $\rho_{\text{avg}}$ akurat</li>
+    <li>Jika $\Delta p / p_1 &gt; 10\text{--}20\%$, wajib memakai korelasi aliran gas isotermal atau adiabatik (Fanno)</li>
     <li>Contoh umum: saluran HVAC dan udara tekan tekanan tinggi pipa pendek</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada saluran udara gedung, $\Delta p$ biasanya hanya ratusan pascal dibandingkan tekanan atmosfer $101.325$ Pa ($< 0,5\%$), sehingga pendekatan tak kompresibel sangat akurat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji cepat: jika $\Delta p / p_1 < 0,10$, gunakan $\Delta p = f \frac{L}{D} \frac{\rho_{\text{avg}} V^2}{2}$.</p>
+  <p>Uji cepat: jika $\Delta p / p_1 &lt; 0,10$, gunakan $\Delta p = f \frac{L}{D} \frac{\rho_{\text{avg}} V^2}{2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa udara tekan $p_1 = 800$ kPa absolut mengalami jatuh tekanan $\Delta p = 40$ kPa. Rasio $\Delta p/p_1 = 40/800 = 0,05$ ($5\% < 10\%$), sehingga rumus Darcy-Weisbach tak kompresibel tetap akurat! Latihan: jika pipa gas yang sama memanjang hingga $\Delta p = 300$ kPa ($37,5\%$), apakah rumus cair masih sah? Jawaban: tidak, karena gas mengembang dan kecepatannya naik tajam di hilir.</p>
+  <p>Contoh: pipa udara tekan $p_1 = 800$ kPa absolut mengalami jatuh tekanan $\Delta p = 40$ kPa. Rasio $\Delta p/p_1 = 40/800 = 0,05$ ($5\% &lt; 10\%$), sehingga rumus Darcy-Weisbach tak kompresibel tetap akurat! Latihan: jika pipa gas yang sama memanjang hingga $\Delta p = 300$ kPa ($37,5\%$), apakah rumus cair masih sah? Jawaban: tidak, karena gas mengembang dan kecepatannya naik tajam di hilir.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penuh persamaan aliran Fanno supersonik.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan batas $Ma &lt; 0,3$ Buku 06 Bab 7.B dengan pipa. Rujukan: Çengel &amp; Cimbala (2018), Bab 8.</p>
+  <p>Mengaitkan batas Mach 0,3 dari Buku 06 Bab 7.B dengan aliran pipa. Rujukan: White & Xue (2021), Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rapat massa tekanan masuk pada pipa gas panjang yang tekanannya turun separuh.</p>
 </details>
@@ -1608,7 +1608,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pipa air bersih, makin lambat makin hemat listrik; tetapi pada pipa lumpur tambang atau limbah padat, terlalu lambat justru mematikan aliran akibat endapan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Target operasi: $V_{\text{deposisi}} < V < V_{\text{erosi}}$.</p>
+  <p>Target operasi: $V_{\text{deposisi}} &lt; V &lt; V_{\text{erosi}}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pipa air limbah mengandung pasir halus harus dirancang mengalir minimal $\approx 0,9\text{--}1,2$ m/s agar pasir tetap terbawa suspensi dan tidak menumpuk di bagian dasar pipa horizontal. Latihan: mengapa kemiringan pipa ke bawah membantu mencegah pengendapan? Jawaban: gravitasi ikut mendorong partikel sepanjang dasar pipa.</p>
   <h4>Batas Cakupan</h4>
@@ -1626,9 +1626,9 @@
   <p>Menerapkan hukum Hagen-Poiseuille pada saluran berdiameter puluhan hingga ratusan mikrometer.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada skala mikro ($D < 1$ mm), nilai $Re$ hampir selalu sangat rendah ($< 100$)</li>
+    <li>Pada skala mikro ($D &lt; 1$ mm), nilai $Re$ hampir selalu sangat rendah ($< 100$)</li>
     <li>Jatuh tekanan sangat besar akibat faktor $1/D^4$</li>
-    <li>Kapan efek slip dinding gas ($Kn > 0,01$) mulai muncul</li>
+    <li>Kapan efek slip dinding gas ($Kn &gt; 0,01$) mulai muncul</li>
     <li>Aplikasi: perangkat lab-on-a-chip dan jarum injeksi medis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1666,7 +1666,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$h_{f,\text{total}} = \frac{8 Q^2}{\pi^2 g} \sum_{i=1}^n \frac{f_i L_i}{D_i^5}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua pipa sama panjang ($L = 50$ m) dan sama $f = 0,02$ disambung seri: segmen A berdiameter $D_A = 0,10$ m dan segmen B $D_B = 0,05$ m. Karena $(0,10/0,05)^5 = 32$, segmen B menyumbang **$32$ kali lebih besar** head loss daripada segmen A ($97\%$ dari total!). Latihan: bagaimana cara paling cepat memangkas rugi tekan jalur tersebut? Jawaban: ganti segmen B yang sempit terlebih dahulu.</p>
+  <p>Contoh: dua pipa sama panjang ($L = 50$ m) dan sama $f = 0,02$ disambung seri: segmen A berdiameter $D_A = 0,10$ m dan segmen B $D_B = 0,05$ m. Karena $(0,10/0,05)^5 = 32$, segmen B menyumbang <strong>$32$ kali lebih besar</strong> head loss daripada segmen A ($97\%$ dari total!). Latihan: bagaimana cara paling cepat memangkas rugi tekan jalur tersebut? Jawaban: ganti segmen B yang sempit terlebih dahulu.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kehilangan minor ekspansi/kontraksi tiba-tiba (Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -1853,7 +1853,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$P_{\text{shaft}} = \frac{\rho g Q H}{\eta_p}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $\rho g Q = 998(9,81)(0,025) = 244,8$ N/s: <strong>DN100</strong> membutuhkan $P = 244,8(38,8)/0,75 \approx 12,66$ kW. <strong>DN125</strong> membutuhkan $P = 244,8(24,55)/0,75 \approx 8,01$ kW (hemat $4,65$ kW!). Dalam $4000$ jam/tahun, penghematan energi mencapai **$18.600$ kWh/tahun**! Latihan: jika tarif listrik Rp $1.500$/kWh, berapa penghematan tahunan? Jawaban: Rp $27,9$ juta setiap tahun.</p>
+  <p>Contoh: dengan $\rho g Q = 998(9,81)(0,025) = 244,8$ N/s: <strong>DN100</strong> membutuhkan $P = 244,8(38,8)/0,75 \approx 12,66$ kW. <strong>DN125</strong> membutuhkan $P = 244,8(24,55)/0,75 \approx 8,01$ kW (hemat $4,65$ kW!). Dalam $4000$ jam/tahun, penghematan energi mencapai <strong>$18.600$ kWh/tahun</strong>! Latihan: jika tarif listrik Rp $1.500$/kWh, berapa penghematan tahunan? Jawaban: Rp $27,9$ juta setiap tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas suku bunga diskonto NPV.</p>
   <h4>Keterkaitan</h4>
