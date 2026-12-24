@@ -1407,7 +1407,7 @@
   <p>Pilih korelasi pelat datar yang sesuai dengan keadaan lapisan batas dan definisi kondisi tepi yang digunakan sumber. Hitung Re<sub>L</sub> serta Sc, evaluasi Sh<sub>L</sub> memakai bentuk laminar atau turbulen yang cocok, lalu peroleh k̄<sub>m</sub> = Sh<sub>L</sub>D<sub>AB</sub>/L. Rumus spesifik harus diambil dari korelasi yang rentang dan asumsi eksperimennya diketahui; jangan mencampur bentuk lokal dengan bentuk rata-rata [S2] (Cussler 3e).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk baki pengering dengan panjang searah angin L, ukur u dan tentukan sifat udara pada kondisi film. Misalkan perhitungan korelasi yang sesuai menghasilkan Sh<sub>L</sub> = S; maka jawaban koefisien rata-ratanya adalah k̄<sub>m</sub> = SD<sub>AB</sub>/L. Karena data numerik L, u, dan D<sub>AB</sub> tidak ditetapkan di sini, S tidak dapat diberi nilai angka tanpa mengarang masukan. Latihan: identifikasi data tambahan yang diperlukan sebelum menghitung laju penguapan.</p>
+  <p>Untuk baki pengering panjang <em>L</em> = 1,0 m dengan kecepatan udara <em>u</em> = 2,0 m/s, sifat udara pada suhu film (<em>ν</em> = 1,56×10<sup>−5</sup> m<sup>2</sup>/s, <em>D<sub>AB</sub></em> = 2,6×10<sup>−5</sup> m<sup>2</sup>/s): diperoleh <em>Re<sub>L</sub></em> = <em>uL/ν</em> = 1,282×10<sup>5</sup> (laminar, &lt; 5×10<sup>5</sup>) dan <em>Sc</em> = <em>ν/D<sub>AB</sub></em> = 0,600. Dengan korelasi pelat datar laminar <em>Sh<sub>L</sub></em> = 0,664 <em>Re<sub>L</sub></em><sup>0,5</sup> <em>Sc</em><sup>1/3</sup> = 200,5, diperoleh koefisien perpindahan massa rata-rata <em>k̄<sub>m</sub></em> = <em>Sh<sub>L</sub>D<sub>AB</sub>/L</em> = <strong>0,00521 m/s</strong>.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model pelat datar mengandaikan permukaan relatif rata dan aliran luar yang mendekati sejajar. Tepi baki, gelombang kolam, perubahan arah angin, serta hambatan aliran di sekitar wadah dapat membuat geometri nyata menyimpang dari model.</p>
@@ -1589,7 +1589,7 @@
 <p>Dari h/(ρ c<sub>p</sub> k<sub>m</sub>) = Le<sup>2/3</sup>, diperoleh k<sub>m</sub> = h/[ρ c<sub>p</sub>Le<sup>2/3</sup>]. Hitung Le<sup>2/3</sup> = 0,850<sup>2/3</sup> ≈ 0,897. Kemudian hitung ρc<sub>p</sub> = 1,184 × 1007 = 1.192,288 kg·J/(m³·K·kg) menurut hasil perkalian numerik. Substitusikan semua nilai dengan satuan yang konsisten; pembulatan akhir mengikuti ketelitian data masukan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perhitungan memberi k<sub>m</sub> = 15/[1,184 × 1007 × 0,850<sup>2/3</sup>] ≈ 0,01403 m/s. Jawaban eksplisit: k<sub>m</sub> = 0,01403 m/s. Latihan: jika h bertambah sementara sifat dan Le tetap, bagaimana berubah estimasi k<sub>m</sub>? Jawaban: k<sub>m</sub> bertambah sebanding dengan h dalam model ini. Contoh penerapan sejenis dibahas dalam Incropera 8e [S1].</p>
+<p>Perhitungan memberi k<sub>m</sub> = 15/[1,184 × 1007 × 0,850<sup>2/3</sup>] ≈ 0,01402 m/s. Jawaban eksplisit: k<sub>m</sub> = 0,01402 m/s. Latihan: jika h bertambah sementara sifat dan Le tetap, bagaimana berubah estimasi k<sub>m</sub>? Jawaban: k<sub>m</sub> bertambah sebanding dengan h dalam model ini. Contoh penerapan sejenis dibahas dalam Incropera 8e [S1].</p>
 
 <h4>Batas Cakupan</h4>
 <p>Nilai tersebut merupakan estimasi berbasis kesetaraan j, bukan pengukuran langsung. Hasil dapat berbeda jika keadaan udara berubah, kondisi permukaan tidak sebanding, atau koefisien h mewakili mekanisme lain.</p>
@@ -1659,7 +1659,7 @@
 <p>Prosedurnya dimulai dengan membaca h dari kurva pabrikan pada laju alir dan keadaan operasi yang sesuai. Berikutnya, tentukan ρ, c<sub>p</sub>, dan Le, lalu estimasi k<sub>m</sub> = h/[ρc<sub>p</sub>Le<sup>2/3</sup>]. Setelah itu, tentukan beda konsentrasi antarmuka–gas dan luas efektif, kemudian integrasikan dṁ<sub>v</sub> pada permukaan kontak. Untuk pendingin evaporatif, keadaan antarmuka dan perubahan kelembapan sepanjang alat dapat berubah; karena itu, hitung per segmen bila perubahan tersebut berarti.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil estimasi Subbab C, k<sub>m</sub> = 0,01403 m/s. Jika beda konsentrasi rata-rata 0,010 kg/m³ dan luas efektif 2,0 m², maka ṁ<sub>v</sub> ≈ 0,01402 × 0,010 × 2,0 = 0,0002804 kg/s. Jawaban: perkiraan laju penguapan adalah 2,804 × 10<sup>−4</sup> kg/s. Contoh penggunaan kurva perpindahan kalor sebagai titik awal desain terkait dibahas dalam Incropera 8e [S1].</p>
+<p>Ambil estimasi Subbab C, k<sub>m</sub> = 0,01402 m/s. Jika beda konsentrasi rata-rata 0,010 kg/m³ dan luas efektif 2,0 m², maka ṁ<sub>v</sub> ≈ 0,01402 × 0,010 × 2,0 = 0,0002804 kg/s. Jawaban: perkiraan laju penguapan adalah 2,804 × 10<sup>−4</sup> kg/s. Contoh penggunaan kurva perpindahan kalor sebagai titik awal desain terkait dibahas dalam Incropera 8e [S1].</p>
 
 <h4>Batas Cakupan</h4>
 <p>Estimasi tidak menggantikan kurva atau data perpindahan massa khusus alat. Pembasahan, distribusi aliran, perubahan sifat, dan kondisi antarmuka dapat memengaruhi kinerja aktual.</p>
@@ -1879,10 +1879,10 @@
 <p>Gunakan <em>h</em> untuk koefisien perpindahan kalor konveksi, <em>T_infty</em> untuk suhu udara jauh dari permukaan, <em>T_s</em> untuk suhu permukaan, <em>N_A</em> untuk fluks molar uap, dan <em>Δ H_vap</em> untuk kalor laten molar. Dalam pendekatan tunak tanpa sumber kalor lain, kalor sensibel yang masuk sama dengan kebutuhan penguapan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Persamaan per satuan luas ialah <em>h(T_infty-T_s)=N_AΔ H_vap</em>. Jika fluks massa digunakan, tulis <em>h(T_infty-T_s)=dot m''Δ h_vap</em>. Tentukan beda suhu, hitung fluks kalor, lalu bagi dengan kalor laten pada suhu antarmuka. Pendekatan neraca ini sejalan dengan pembahasan perpindahan kalor dan penguapan pada Incropera 8e [S1].</p>
+<p>Persamaan per satuan luas ialah <em>h(T_infty-T_s)=N_AΔ H_vap</em>. Jika fluks massa digunakan, tulis <em>h(T_infty-T_s)=ṁ″Δh<sub>vap</sub></em>. Tentukan beda suhu, hitung fluks kalor, lalu bagi dengan kalor laten pada suhu antarmuka. Pendekatan neraca ini sejalan dengan pembahasan perpindahan kalor dan penguapan pada Incropera 8e [S1].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Udara bersuhu 30 °C mengalir melewati permukaan bersuhu 20 °C. Jika <em>h=30 W,m^-2K^-1</em> dan kalor laten air <em>2,4×10^6 J,kg^-1</em>, kalor sensibel yang tersedia ialah <em>30(30-20)=300 W,m^-2</em>. Laju penguapan idealnya <em>300/(2,4×10^6)=1,25×10^-4 kg,m^-2s^-1</em>. Latihan: ulangi jika beda suhu menjadi 6 K; hasilnya <em>7,5×10^-5 kg,m^-2s^-1</em>.</p>
+<p>Udara bersuhu 30 °C mengalir melewati permukaan bersuhu 20 °C. Jika <em>h=30 W/(m<sup>2</sup>·K)</em> dan kalor laten air <em>2,4×10^6 J/kg</em>, kalor sensibel yang tersedia ialah <em>30(30-20)=300 W/m<sup>2</sup></em>. Laju penguapan idealnya <em>300/(2,4×10^6)=1,25×10^-4 kg/(m<sup>2</sup>·s)</em>. Latihan: ulangi jika beda suhu menjadi 6 K; hasilnya <em>7,5×10^-5 kg/(m<sup>2</sup>·s)</em>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Model mengabaikan radiasi, konduksi dari penyangga, perubahan suhu permukaan, dan hambatan perpindahan massa yang dapat membatasi laju nyata.</p>
@@ -1917,7 +1917,7 @@
 <p>Dalam pendekatan koefisien, neraca energi dapat ditulis <em>h(T_db-T_wb)=k_Y[Y_s(T_wb)-Y_infty]h_fg</em>, dengan <em>k_Y</em> berbasis beda kelembapan dan <em>h_fg</em> kalor laten per massa. Tentukan <em>T_wb</em> secara iteratif dari sifat jenuh dan neraca tersebut. Saat <em>Le≈1</em>, keserupaan perpindahan kalor dan massa mendukung kedekatan suhu bola basah dengan suhu jenuh adiabatik, sebagaimana dibahas dalam Treybal 3e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil <em>T_db=30 ^°mathrm C</em>, <em>h=20 W,m^-2K^-1</em>, <em>k_Y=0,010 kg,m^-2s^-1</em> per satuan <em>Y</em>, <em>Y_s-Y_infty=0,008</em>, dan <em>h_fg=2,4×10^6 J,kg^-1</em>. Kalor laten per luas ialah <em>0,010(0,008)(2,4×10^6)=192 W,m^-2</em>. Maka <em>T_db-T_wb=192/20=9,6</em> K, sehingga <em>T_wb=20,4 ^°mathrm C</em> untuk data pendekatan ini.</p>
+<p>Ambil <em>T<sub>db</sub> = 30 °C</em>, <em>h=20 W/(m<sup>2</sup>·K)</em>, <em>k_Y=0,010 kg/(m<sup>2</sup>·s)</em> per satuan <em>Y</em>, <em>Y_s-Y_infty=0,008</em>, dan <em>h_fg=2,4×10^6 J/kg</em>. Kalor laten per luas ialah <em>0,010(0,008)(2,4×10^6)=192 W/m<sup>2</sup></em>. Maka <em>T_db-T_wb=192/20=9,6</em> K, sehingga <em>T_wb=20,4 ^°mathrm C</em> untuk data pendekatan ini.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh tersebut menganggap koefisien dan beda kelembapan diketahui; penentuan sifat jenuh yang akurat memerlukan data psikrometri.</p>
@@ -1952,7 +1952,7 @@
 <p>Model sederhana menyatakan <em>N_A=k_c(y_A,s-y_A,infty)</em>, dengan <em>k_c</em> koefisien perpindahan massa. Laju total molar ialah <em>dot n_A=A_sN_A</em>; untuk laju massa, kalikan dengan massa molar air. Perkirakan keadaan jenuh permukaan, tentukan kelembapan ambien, pilih koefisien yang sesuai dengan kondisi angin, lalu hitung fluks dan kalikan luas. Kerangka penguapan ini konsisten dengan Incropera 8e [S1].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kolam seluas <em>100 m^2</em> memiliki fluks penguapan terukur <em>0,20 kg,m^-2hari^-1</em>. Kehilangan harian adalah <em>100(0,20)=20 kg,hari^-1</em>, atau sekitar 20 L per hari karena massa jenis air mendekati <em>1 kg,L^-1</em>. Jika kondisi angin menaikkan fluks menjadi <em>0,30 kg,m^-2hari^-1</em>, kehilangan menjadi 30 kg per hari. Latihan: hitung kehilangan untuk luas 250 m² pada fluks awal; jawabannya 50 kg per hari.</p>
+<p>Kolam seluas <em>100 m^2</em> memiliki fluks penguapan terukur <em>0,20 kg/(m<sup>2</sup>·hari)</em>. Kehilangan harian adalah <em>100(0,20)=20 kg,hari^-1</em>, atau sekitar 20 L per hari karena massa jenis air mendekati <em>1 kg/L</em>. Jika kondisi angin menaikkan fluks menjadi <em>0,30 kg/(m<sup>2</sup>·hari)</em>, kehilangan menjadi 30 kg per hari. Latihan: hitung kehilangan untuk luas 250 m² pada fluks awal; jawabannya 50 kg per hari.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Model tidak memasukkan hujan, limpasan, perubahan suhu kolam, gelombang, atau variasi angin dan kelembapan sepanjang hari.</p>
@@ -1981,13 +1981,13 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Gunakan <em>dot m_w</em> untuk laju massa air sirkulasi, <em>c_p</em> untuk kalor jenis air, dan <em>T_w,in</em>, <em>T_w,out</em> untuk suhu masuk dan keluar. Beban kalor yang dilepas air adalah <em>Q=dot m_wc_p(T_w,in-T_w,out)</em>. Humidifikasi berarti penambahan uap air ke aliran gas.</p>
+<p>Gunakan <em>ṁ<sub>w</sub></em> untuk laju massa air sirkulasi, <em>c_p</em> untuk kalor jenis air, dan <em>T_w,in</em>, <em>T_w,out</em> untuk suhu masuk dan keluar. Beban kalor yang dilepas air adalah <em>Q=ṁ<sub>w</sub>c_p(T_w,in-T_w,out)</em>. Humidifikasi berarti penambahan uap air ke aliran gas.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung dahulu beban kalor dari sisi air. Kemudian, sebagai neraca energi awal, bandingkan dengan kenaikan entalpi udara lembap, <em>Q≈dot m_da(H_out-H_in)</em>, dengan <em>dot m_da</em> laju massa udara kering dan <em>H</em> entalpi per massa udara kering. Menara nyata memerlukan data kondisi sepanjang kontak dan rugi-rugi. Prinsip humidifikasi serta perpindahan kalor ini diperkenalkan dalam Treybal 3e [S4].</p>
+<p>Hitung dahulu beban kalor dari sisi air. Kemudian, sebagai neraca energi awal, bandingkan dengan kenaikan entalpi udara lembap, <em>Q≈ṁ<sub>da</sub>(H_out-H_in)</em>, dengan <em>ṁ<sub>da</sub></em> laju massa udara kering dan <em>H</em> entalpi per massa udara kering. Menara nyata memerlukan data kondisi sepanjang kontak dan rugi-rugi. Prinsip humidifikasi serta perpindahan kalor ini diperkenalkan dalam Treybal 3e [S4].</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Air bersirkulasi pada <em>10 kg,s^-1</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ,kg^-1K^-1</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg,s^-1</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ,kg^-1</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
+<p>Air bersirkulasi pada <em>10 kg,s^-1</em>, didinginkan dari 40 °C menjadi 30 °C, dengan <em>c_p=4,18 kJ/kgK^-1</em>. Beban kalor yang dilepas ialah <em>10(4,18)(40-30)=418 kW</em>. Jika aliran udara kering <em>20 kg,s^-1</em>, kenaikan entalpi rata-rata yang diperlukan adalah <em>418/20=20,9 kJ/kg</em> udara kering. Latihan: jika laju air menjadi 8 kg/s pada penurunan suhu sama, beban kalor ialah 334,4 kW.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak merancang dimensi menara, distribusi pengisi, kipas, maupun sistem pengendalian hanyutan tetes.</p>
@@ -2019,10 +2019,10 @@
 <p>Rasio kelembapan <em>w</em> adalah massa uap air per massa udara kering. Kelembapan relatif <em>phi</em> membandingkan tekanan parsial uap air dengan tekanan uap jenuh pada suhu yang sama. Entalpi udara lembap <em>H</em> biasanya dinyatakan per satuan massa udara kering. Ketiganya berbeda dan tidak dapat dipertukarkan tanpa hubungan sifat yang sesuai.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk campuran gas ideal, rasio kelembapan dapat dihitung dengan <em>w=0,622,p_v/(P-p_v)</em>, dengan <em>p_v</em> tekanan parsial uap air dan <em>P</em> tekanan total. Tentukan <em>p_v</em> dari data keadaan, gunakan tekanan total, lalu substitusikan ke persamaan. Persamaan ini merupakan pengantar, bukan pengganti prosedur pembacaan bagan. Incropera 8e [S1] menjadi rujukan dasar perpindahan kalor, sedangkan psikrometri dan beban tata udara lengkap dibahas pada Buku 53.</p>
+<p>Untuk campuran gas ideal, rasio kelembapan dapat dihitung dengan <em>w = 0,622 p<sub>v</sub> / (P − p<sub>v</sub>)</em>, dengan <em>p_v</em> tekanan parsial uap air dan <em>P</em> tekanan total. Tentukan <em>p_v</em> dari data keadaan, gunakan tekanan total, lalu substitusikan ke persamaan. Persamaan ini merupakan pengantar, bukan pengganti prosedur pembacaan bagan. Incropera 8e [S1] menjadi rujukan dasar perpindahan kalor, sedangkan psikrometri dan beban tata udara lengkap dibahas pada Buku 53.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada tekanan total <em>P=101,3 kPa</em> dan tekanan parsial uap <em>p_v=2,0 kPa</em>, diperoleh <em>w=0,622(2,0)/(101,3-2,0)=0,0125 kg,uap,kg^-1,udara,kering</em>, setelah pembulatan. Latihan: jika <em>p_v=1,5 kPa</em> pada tekanan total yang sama, hasilnya sekitar <em>0,00936 kg,kg^-1</em>.</p>
+<p>Pada tekanan total <em>P=101,3 kPa</em> dan tekanan parsial uap <em>p_v=2,0 kPa</em>, diperoleh <em>w=0,622(2,0)/(101,3-2,0)=0,0125 kg uap / kg udara kering</em>, setelah pembulatan. Latihan: jika <em>p_v=1,5 kPa</em> pada tekanan total yang sama, hasilnya sekitar <em>0,00936 kg,kg^-1</em>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak menguraikan konstruksi bagan, proses pencampuran aliran, pendinginan dehumidifikasi, maupun perhitungan beban ruang secara menyeluruh.</p>
@@ -2278,10 +2278,10 @@
   <p>Misalkan <em>N_c</em> adalah fluks penguapan, kg air/(m²·s), <em>A</em> luas permukaan basah, dan <em>h_m</em> koefisien perpindahan massa. <em>Y_s</em> ialah kelembapan udara pada antarmuka jenuh di suhu permukaan, sedangkan <em>Y_infty</em> kelembapan udara curah, keduanya dalam kg uap/kg udara kering. <em>T_wb</em> menyatakan suhu bola basah udara.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pendekatan film, <em>N_c=h_m(Y_s-Y_infty)</em>. Laju total penguapan ialah <em>dot m_w=A N_c</em>. Pada kondisi kuasi tunak, panas konveksi <em>hA(T_infty-T_s)</em> memasok panas laten, sehingga <em>hA(T_infty-T_s)≈ dot m_wlambda</em>. Tentukan keadaan udara masuk, evaluasi beda kelembapan dan suhu, lalu hitung laju. Selama permukaan tetap basah, laju ini mendekati laju penguapan air bebas pada suhu bola basah.</p>
+  <p>Untuk pendekatan film, <em>N_c=h_m(Y_s-Y_infty)</em>. Laju total penguapan ialah <em>ṁ<sub>w</sub>=A N_c</em>. Pada kondisi kuasi tunak, panas konveksi <em>hA(T_infty-T_s)</em> memasok panas laten, sehingga <em>hA(T_infty-T_s)≈ ṁ<sub>w</sub>lambda</em>. Tentukan keadaan udara masuk, evaluasi beda kelembapan dan suhu, lalu hitung laju. Selama permukaan tetap basah, laju ini mendekati laju penguapan air bebas pada suhu bola basah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <em>A=0,50</em> m², <em>h_m=0,010</em> kg/(m²·s), dan <em>Y_s-Y_infty=0,020</em>, diperoleh <em>N_c=0,00020</em> kg/(m²·s), sehingga <em>dot m_w=0,00010</em> kg/s atau 0,36 kg/jam. Angka ini perkiraan periode konstan, bukan jaminan laju sepanjang siklus. Treybal 3e [S4] membahas dasar perpindahan pada pengeringan.</p>
+  <p>Untuk <em>A=0,50</em> m², <em>h_m=0,010</em> kg/(m²·s), dan <em>Y_s-Y_infty=0,020</em>, diperoleh <em>N_c=0,00020</em> kg/(m²·s), sehingga <em>ṁ<sub>w</sub>=0,00010</em> kg/s atau 0,36 kg/jam. Angka ini perkiraan periode konstan, bukan jaminan laju sepanjang siklus. Treybal 3e [S4] membahas dasar perpindahan pada pengeringan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model mengabaikan perubahan luas, penyusutan, dan hambatan internal yang berarti. Nilai koefisien serta kondisi udara harus sesuai geometri, rezim aliran, dan tekanan operasi yang sebenarnya.</p>
@@ -2313,7 +2313,7 @@
   <p>Gunakan <em>X_c</em> untuk kadar air kritis pada peralihan periode, <em>X_e</em> untuk kadar air kesetimbangan terhadap udara, dan <em>D_eff</em> untuk difusivitas efektif air di dalam padatan, m²/s. Nilai <em>X_c</em> bukan konstanta universal; ia bergantung pada bahan dan kondisi pengeringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dalam pendekatan difusi sederhana untuk lempeng setebal <em>2L</em>, skala waktu internal adalah <em>t_dsim L^2/D_eff</em>. Untuk estimasi orde pertama, <em>t≈ (L^2/D_eff)ln[(X_i-X_e)/(X_f-X_e)]</em>, dengan asumsi geometri tetap dan difusivitas konstan. Tentukan <em>L</em> dan <em>D_eff</em>, pastikan <em>X_f&gt;X_e</em>, lalu hitung skala waktunya. Model ini bukan pengganti solusi difusi lengkap.</p>
+  <p>Dalam pendekatan difusi sederhana untuk lempeng setebal <em>2L</em>, skala waktu internal adalah <em>t<sub>d</sub> ~ L<sup>2</sup>/D<sub>eff</sub></em>. Untuk estimasi orde pertama, <em>t≈ (L^2/D_eff)ln[(X_i-X_e)/(X_f-X_e)]</em>, dengan asumsi geometri tetap dan difusivitas konstan. Tentukan <em>L</em> dan <em>D_eff</em>, pastikan <em>X_f&gt;X_e</em>, lalu hitung skala waktunya. Model ini bukan pengganti solusi difusi lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk <em>L=0,005</em> m, <em>D_eff=10^-9</em> m²/s, <em>X_i=0,20</em>, <em>X_f=0,05</em>, dan <em>X_e=0,01</em>, diperoleh <em>L^2/D_eff=25,000</em> s dan faktor logaritmik <em>ln(0,19/0,04)=1,558</em>. Maka <em>t≈38,950</em> s atau 10,8 jam. Ini ilustrasi metode difusi internal, bukan nilai rancangan universal; lihat pembahasan perpindahan massa Cussler 3e [S2].</p>
@@ -2380,10 +2380,10 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Δ m_w</em> adalah massa air yang diuapkan, <em>bardot m_w</em> laju rata-rata penguapan, <em>lambda</em> panas laten, dan <em>Q</em> energi panas masukan. Efisiensi termal sederhana <em>eta</em> didefinisikan sebagai panas berguna dibagi panas masukan. Nilainya bergantung pada batas sistem dan definisi panas berguna.</p>
+  <p><em>Δ m_w</em> adalah massa air yang diuapkan, <em>ṁ̄<sub>w</sub></em> laju rata-rata penguapan, <em>lambda</em> panas laten, dan <em>Q</em> energi panas masukan. Efisiensi termal sederhana <em>eta</em> didefinisikan sebagai panas berguna dibagi panas masukan. Nilainya bergantung pada batas sistem dan definisi panas berguna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung <em>Δ m_w=m_s(X_i-X_f)</em>. Estimasi awal waktu dengan <em>t≈Δ m_w/bardot m_w</em>, menggunakan laju representatif untuk seluruh siklus. Beban panas minimum mencakup <em>Q_min≈Δ m_wlambda+m_s c_p,sΔ T+m_w c_p,wΔ T</em>, jika air dan padatan dipanaskan. Dengan <em>eta</em> yang diasumsikan, <em>Q_masuk=Q_min/eta</em>. Laju udara dapat ditaksir dari <em>dot m_da≈dot m_w/(Y_keluar-Y_masuk)</em>.</p>
+  <p>Hitung <em>Δ m_w=m_s(X_i-X_f)</em>. Estimasi awal waktu dengan <em>t≈Δ m_w/ṁ̄<sub>w</sub></em>, menggunakan laju representatif untuk seluruh siklus. Beban panas minimum mencakup <em>Q_min≈Δm<sub>w</sub>λ+m_s c_p,sΔ T+m_w c_p,wΔ T</em>, jika air dan padatan dipanaskan. Dengan <em>eta</em> yang diasumsikan, <em>Q_masuk=Q_min/eta</em>. Laju udara dapat ditaksir dari <em>ṁ<sub>da</sub>≈ṁ<sub>w</sub>/(Y_keluar-Y_masuk)</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika 20 kg padatan kering turun dari <em>X_i=0,50</em> ke <em>X_f=0,10</em>, air yang diuapkan 8 kg. Pada laju rata-rata 2 kg/jam, waktu taksiran 4 jam. Dengan <em>lambda=2,3</em> MJ/kg, panas laten 18,4 MJ; jika hanya komponen ini dihitung dan <em>eta=0,60</em>, panas masukan sekitar 30,7 MJ. Pendekatan neraca awal selaras dengan pengantar pengeringan Cussler 3e [S2].</p>
@@ -2819,10 +2819,10 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><i>V</i><sub>1</sub> dan <i>V</i><sub>2</sub> ialah volume kompartemen (m³), <i>A</i> luas cakram (m²), <i>K</i> faktor geometri efektif (m), dan Δ<i>C</i>=<i>C</i><sub>1</sub>−<i>C</i><sub>2</sub>. Faktor <i>K</i> mencakup porositas, tortuositas, dan ketebalan efektif cakram.</p>
+  <p><i>V</i><sub>1</sub> dan <i>V</i><sub>2</sub> ialah volume kompartemen (m³), <i>A</i> luas cakram (m²), <i>K</i> faktor geometri efektif (m<sup>−1</sup>), dan Δ<i>C</i>=<i>C</i><sub>1</sub>−<i>C</i><sub>2</sub>. Faktor <i>K</i> mencakup porositas, tortuositas, dan ketebalan efektif cakram.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Neraca massa memberi d(Δ<i>C</i>)/d<i>t</i>=−<i>D</i><sub>AB</sub><i>AK</i>(1/<i>V</i><sub>1</sub>+1/<i>V</i><sub>2</sub>)Δ<i>C</i>. Dengan demikian, kemiringan grafik ln(Δ<i>C</i>) terhadap waktu, <i>m</i>, bernilai negatif dan <i>D</i><sub>AB</sub>=−<i>mV</i><sub>1</sub><i>V</i><sub>2</sub>/[<i>AK</i>(<i>V</i><sub>1</sub>+<i>V</i><sub>2</sub>)]. Contoh: <i>m</i>=−0,0020 s⁻¹, <i>V</i><sub>1</sub>=<i>V</i><sub>2</sub>=1,0×10⁻⁴ m³, <i>A</i>=1,0×10⁻³ m², dan <i>K</i>=0,010 m menghasilkan <i>D</i><sub>AB</sub>=1,0×10⁻⁶ m²/s. Pastikan pencampuran tidak merusak cakram dan ambil sampel pada selang waktu konsisten.</p>
+  <p>Neraca massa memberi d(Δ<i>C</i>)/d<i>t</i>=−<i>D</i><sub>AB</sub><i>AK</i>(1/<i>V</i><sub>1</sub>+1/<i>V</i><sub>2</sub>)Δ<i>C</i>. Dengan demikian, kemiringan grafik ln(Δ<i>C</i>) terhadap waktu, <i>m</i>, bernilai negatif dan <i>D</i><sub>AB</sub>=−<i>mV</i><sub>1</sub><i>V</i><sub>2</sub>/[<i>AK</i>(<i>V</i><sub>1</sub>+<i>V</i><sub>2</sub>)]. Contoh: <i>m</i>=−0,0020 s⁻¹, <i>V</i><sub>1</sub>=<i>V</i><sub>2</sub>=1,0×10⁻⁴ m³, <i>A</i>=1,0×10⁻³ m², dan <i>K</i>=100 m<sup>−1</sup> menghasilkan <i>D</i><sub>AB</sub>=1,0×10⁻⁶ m²/s. Pastikan pencampuran tidak merusak cakram dan ambil sampel pada selang waktu konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika kemiringan hasil regresi berubah menjadi −0,0016 s⁻¹ dengan geometri yang sama, difusivitas terhitung ialah 8,0×10⁻⁷ m²/s. Latihan: tentukan perubahan relatif terhadap hasil contoh; jawabannya turun 20%.</p>
@@ -3219,7 +3219,7 @@
 <p>Re = ud/ν, Sc = ν/D<sub>AB</sub>, Sh = k<sub>m</sub>d/D<sub>AB</sub>, Le = α/D<sub>AB</sub> = Sc/Pr, dengan ν viskositas kinematik, α difusivitas termal, dan Pr bilangan Prandtl. Nilai Sh bergantung pada korelasi dan syarat penerapannya; Le menghubungkan difusi panas dan massa.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk prosedur pipa d = 50 mm dan u = 2 m/s, hasil yang ditetapkan ialah Sh = 20,82 dan k<sub>m</sub> = 0,01083 m/s. Gunakan k<sub>m</sub> = ShD<sub>AB</sub>/d untuk memperoleh koefisien dari Sh. Pada pembandingan analogi Chilton–Colburn, nilai h = 15 memberikan k<sub>m</sub> = 0,01403 m/s. Sebagai kondisi terpisah, data d = 50 mm dan u = 4 m/s menghasilkan Re = 12.821, Sc = 0,600, Sh = 36,25, dan k<sub>m</sub> = 0,01885 m/s. Prosedur kelompok tak berdimensi merujuk Incropera edisi kedelapan [S1].</p>
+<p>Untuk prosedur pipa d = 50 mm dan u = 2 m/s, hasil yang ditetapkan ialah Sh = 20,82 dan k<sub>m</sub> = 0,01083 m/s. Gunakan k<sub>m</sub> = ShD<sub>AB</sub>/d untuk memperoleh koefisien dari Sh. Pada pembandingan analogi Chilton–Colburn, nilai h = 15 memberikan k<sub>m</sub> = 0,01402 m/s. Sebagai kondisi terpisah, data d = 50 mm dan u = 4 m/s menghasilkan Re = 12.821, Sc = 0,600, Sh = 36,25, dan k<sub>m</sub> = 0,01885 m/s. Prosedur kelompok tak berdimensi merujuk Incropera edisi kedelapan [S1].</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Pada kasus u = 2 m/s, selisih estimasi terhadap hasil analogi ialah 0,01402 − 0,01083 = 0,00319 m/s. Nilai analogi sekitar 29,5% lebih tinggi daripada hasil korelasi massa, dengan 0,01083 m/s sebagai penyebut. Latihan: hitung persentase selisih dengan memakai nilai analogi sebagai penyebut dan nyatakan basisnya.</p>
@@ -3276,7 +3276,7 @@
 <p><strong>Brief:</strong> Suhu gas keluar perlu diperiksa terhadap titik embun dinding cerobong agar risiko pengembunan dan dampaknya pada operasi tidak diabaikan.</p>
 
 <h4>Tujuan</h4>
-<p>Memeriksa konsistensi suhu gas keluar dengan kondisi titik embun di dinding cerobong serta mengenali data yang dibutuhkan untuk penilaian ambien.</p>
+<p>Berdasarkan Welty edisi ketujuh [S3], memeriksa konsistensi suhu gas keluar dengan kondisi titik embun di dinding cerobong serta mengenali data yang dibutuhkan untuk penilaian ambien.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
