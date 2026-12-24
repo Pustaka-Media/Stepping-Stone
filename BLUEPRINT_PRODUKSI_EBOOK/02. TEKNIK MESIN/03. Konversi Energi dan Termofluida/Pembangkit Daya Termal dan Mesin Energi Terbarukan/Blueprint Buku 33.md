@@ -1,18 +1,19 @@
 <h1>Blueprint Buku 33: Laut yang Bergerak: Pasang Surut, Ombak, dan Arus</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas prinsip konversi energi laut menjadi listrik dari sumber pasang surut (barrage, laguna, dan arus pasang surut), gelombang laut (oskolasi kolom air, attenuator, point absorber, overtopping), arus laut dan selat sempit, serta pengenalan gradien termal laut (OTEC) dan gradien salinitas. Cakupan meliputi fisika gelombang dan pasang surut dasar, tipologi mesin konversi energi laut (WEC dan TEC), tantangan material korosi serta <em>biofouling</em>, sistem tambat dan kabel bawah laut, aspek ekologi pesisir, keekonomian (LCOE), dan potensi kawasan laut Indonesia. Buku ini tidak membahas perancangan struktur lepas pantai berbasis elemen hingga (fatigue lambung penuh), simulasi hidrodinamika CFD tiga dimensi, rekayasa kabel HVDC jarak jauh tingkat lanjutan, maupun desain kimiawi material anti-fouling di laboratorium.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas prinsip konversi energi laut menjadi listrik dari sumber pasang surut (barrage, laguna, dan arus pasang surut), gelombang laut (osilasi kolom air, attenuator, point absorber, overtopping), arus laut dan selat sempit, serta pengenalan gradien termal laut (OTEC) dan gradien salinitas. Cakupan meliputi fisika gelombang dan pasang surut dasar, tipologi mesin konversi energi laut (WEC dan TEC), tantangan material korosi serta <em>biofouling</em>, sistem tambat dan kabel bawah laut, aspek ekologi pesisir, keekonomian (LCOE), dan potensi kawasan laut Indonesia. Buku ini tidak membahas perancangan struktur lepas pantai berbasis elemen hingga (fatigue lambung penuh), simulasi hidrodinamika CFD tiga dimensi, rekayasa kabel HVDC jarak jauh tingkat lanjutan, maupun desain kimiawi material anti-fouling di laboratorium.</p>
 
 <h2>Daftar Rujukan Utama</h2>
 <ol>
   <li>Twidell, J. (2021). <em>Renewable Energy Resources</em> (ed. ke-4). Routledge. ISBN 978-0-415-63358-1. (Rujukan utama Bab 11 Wave power, Bab 12 Tidal power, dan Bab 13 Ocean thermal energy conversion). https://www.routledge.com/Renewable-Energy-Resources/Twidell/p/book/9780415633581</li>
   <li>Peake, S. (Ed.). (2018). <em>Renewable Energy: Power for a Sustainable Future</em> (ed. ke-4). Oxford University Press. ISBN 978-0-19-875975-1. (Rujukan komparatif potensi energi laut global, faktor kapasitas, dan dampak lingkungan).</li>
+  <li>IEC TC 114. <em>IEC TS 62600 Series: Marine Energy ,  Wave, Tidal and Other Water Current Converters</em>. International Electrotechnical Commission. (Standar terminologi, asesmen sumber daya, desain mekanik, dan uji kinerja WEC/TEC).</li>
 </ol>
 
 <h2>Daftar Bab Buku 33</h2>
 
 <details>
 <summary><h2>Bab 1: Gambaran Umum Energi Laut dan Posisi Indonesia</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mencakup 5 subbab (A s.d. E) dengan fokus pada Gambaran Umum Energi Laut dan Posisi Indonesia: Mengelompokkan sumber daya energi laut berdasarkan mekanisme fisik penggeraknya: pasang surut, gelombang, arus laut, dan gradien termal/salinitas hingga Merangkum konsep gelombang, fluida dasar, serta satuan SI yang digunakan secara konsisten di seluruh bab.</p>
+<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Gambaran Umum Energi Laut dan Posisi Indonesia: Mengelompokkan sumber daya energi laut berdasarkan mekanisme fisik penggeraknya: pasang surut, gelombang, arus laut, dan gradien termal/salinitas hingga Memetakan hubungan antarbagian buku dari fisika sumber daya menuju rekayasa struktur, keekonomian, serta standar internasional evaluasi energi laut.</p>
 <details>
 <summary><h3>A. Empat Pilar Utama Sumber Energi Laut</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 1.A: Mengelompokkan sumber daya energi laut berdasarkan mekanisme fisik penggeraknya: pasang surut, gelombang, arus laut, dan gradien termal/salinitas. Batas: Hanya memperkenalkan taksonomi sumber; detail mekanisme masing-masing dibahas pada Bab 2–13.</p>
@@ -27,15 +28,15 @@
     <li>Energi gradien termal laut (OTEC) dan gradien salinitas (<em>osmotic power</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rapat energi air laut jauh melampaui udara karena massa jenis air laut $\rho \approx 1025\text{ kg/m}^3$ sekitar 835 kali massa jenis udara pada permukaan laut ($1{,}225\text{ kg/m}^3$).</p>
+  <p>Rapat energi air laut jauh melampaui udara karena massa jenis air laut $\rho \approx 1025\text{ kg/m}^3$ sekitar 837 kali massa jenis udara pada permukaan laut ($1{,}225\text{ kg/m}^3$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perbandingan daya kinetik per satuan luas pada kecepatan sama: $\frac{P_{\text{air}}}{P_{\text{udara}}} = \frac{\rho_{\text{air}}}{\rho_{\text{udara}}} \approx 835$.</p>
+  <p>Perbandingan daya kinetik per satuan luas pada kecepatan sama: $\frac{P_{\text{air}}}{P_{\text{udara}}} = \frac{\rho_{\text{air}}}{\rho_{\text{udara}}} \approx 837$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Arus laut $2\text{ m/s}$ membawa kerapatan daya $\frac{1}{2} \times 1025 \times 2^3 = 4100\text{ W/m}^2$, setara angin kencang sekitar $18{,}8\text{ m/s}$ di darat.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memperkenalkan taksonomi sumber; detail mekanisme masing-masing dibahas pada Bab 2–13.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi peta jalan keseluruhan isi buku dari energi gerak hingga energi termal laut.</p>
+  <p>Menjadi peta jalan keseluruhan isi buku dari energi gerak hingga energi termal laut. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua energi laut bersifat tidak dapat diprediksi seperti angin, padahal pasang surut dapat diprediksi akurat bertahun-tahun ke depan.</p>
 </details>
@@ -61,7 +62,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas estimasi harga listrik proyek tertentu di pasar energi internasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari analisis keekonomian dan tantangan industri pada Bab 16.</p>
+  <p>Mendasari analisis keekonomian dan tantangan industri pada Bab 16. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan biaya energi laut saat ini langsung serendah PLTS darat tanpa memperhitungkan tahap kurva belajar industri.</p>
 </details>
@@ -87,7 +88,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan peta batimetri resmi untuk penentuan titik koordinat proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi konteks nasional yang diulas kembali secara spesifik pada Bab 17.</p>
+  <p>Menjadi konteks nasional yang diulas kembali secara spesifik pada Bab 17. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalin desain <em>tidal barrage</em> tunggang besar (10 m) dari Eropa Barat ke pesisir Indonesia yang rata-rata bertunggang pasang rendah.</p>
 </details>
@@ -113,7 +114,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan kompresibilitas kecil air laut untuk kedalaman dangkal dan menengah (<1000 m).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi input dasar bagi seluruh persamaan tekanan dan daya di Bab 2–13.</p>
+  <p>Menjadi input dasar bagi seluruh persamaan tekanan dan daya di Bab 2–13. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan massa jenis air tawar ($1000\text{ kg/m}^3$) pada perhitungan daya turbin arus laut sehingga hasil meleset sekitar 2,5 persen.</p>
 </details>
@@ -139,9 +140,35 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup konversi semua satuan navigasi kelautan di luar kebutuhan perhitungan energi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 1 dengan keseluruhan pembahasan teknis Bab 2 hingga 18.</p>
+  <p>Menghubungkan Bab 1 dengan keseluruhan pembahasan teknis Bab 2 hingga 18. [Rujukan: Twidell (2021), Bab 11–13; Peake (2018)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan angka arus dalam knot langsung ke persamaan daya $\frac{1}{2} C_p \rho A v^3$ tanpa konversi ke m/s.</p>
+</details>
+<details>
+<summary><h3>F. Peta Keterkaitan Materi dan Standar Uji Energi Laut</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Memetakan hubungan antarbagian buku dari fisika sumber daya menuju rekayasa struktur, keekonomian, serta standar internasional evaluasi energi laut. Batas: Tidak menyajikan isi pasal lengkap standar berhak cipta IEC TS 62600.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan hubungan antarbagian buku dari fisika sumber daya menuju rekayasa struktur, keekonomian, serta standar internasional evaluasi energi laut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alur belajar: pasang surut (Bab 2–3), arus laut (Bab 4–5), gelombang (Bab 6–9), OTEC dan osmotik (Bab 10–11).</li>
+    <li>Aspek lintas teknologi: struktur dan beban laut (Bab 12), korosi dan <em>biofouling</em> (Bab 13), tambatan dan kabel (Bab 14).</li>
+    <li>Evaluasi akhir: lingkungan (Bab 15), LCOE (Bab 16), potensi Indonesia (Bab 17), serta arah masa depan (Bab 18).</li>
+    <li>Peran seri standar IEC TS 62600 dalam menyamakan definisi pengujian antar-pengembang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Standar internasional seri IEC TS 62600 menyatukan metode karakterisasi sumber daya gelombang, arus pasang surut, dan kinerja pembangkit agar data uji dari berbagai lokasi dapat dibandingkan secara adil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah evaluasi awal situs standar: (1) identifikasi sumber daya dominan, (2) survei data multi-bulan, (3) perhitungan daya bruto dan neto, (4) asesmen risiko korosi/badai, (5) evaluasi ekonomi LCOE.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada uji sumber daya arus laut, standar IEC TS 62600-200 membagi kelas kelayakan berdasarkan ketelitian pengukuran ADCP dan durasi data (minimal 30 hari untuk karakterisasi dasar siklus <em>spring–neap</em>).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan isi pasal lengkap standar berhak cipta IEC TS 62600.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pengantar Bab 1 ke seluruh bab teknis 2 hingga 18. [Rujukan: IEC TC 114, IEC TS 62600-1 & -200]</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke perancangan perangkat tanpa mengikuti urutan karakterisasi sumber daya baku.</p>
 </details>
 </details>
 <details>
@@ -169,7 +196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas teori kesetimbangan (<em>equilibrium tide</em>) secara konseptual; dinamika cekungan nyata dibahas pada Subbab 2.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari siklus pasang purnama–perbani pada Subbab 2.B.</p>
+  <p>Mendasari siklus pasang purnama–perbani pada Subbab 2.B. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira tonjolan pasang di sisi Bumi yang membelakangi Bulan tidak ada, padahal justru disebabkan oleh gaya gravitasi Bulan yang lebih lemah di sisi jauh.</p>
 </details>
@@ -195,7 +222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan perbedaan kecil akibat eksentrisitas orbit Bulan (<em>perigee</em> dan <em>apogee</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung digunakan dalam pemodelan produksi energi bulanan pada Bab 3.</p>
+  <p>Langsung digunakan dalam pemodelan produksi energi bulanan pada Bab 3. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung daya tahunan PLT pasang surut hanya memakai tunggang pasang maksimum saat bulan purnama.</p>
 </details>
@@ -221,7 +248,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan hidrodinamika pasang surut dua dimensi (<em>shallow water equations</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa hanya sedikit teluk di dunia yang memiliki tunggang pasang di atas 5 m.</p>
+  <p>Menjelaskan mengapa hanya sedikit teluk di dunia yang memiliki tunggang pasang di atas 5 m. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua pantai dengan garis lintang sama pasti memiliki tunggang pasang yang sama.</p>
 </details>
@@ -247,7 +274,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur analisis <em>least-squares</em> harmonik pada deret waktu mentah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan data elevasi untuk penjadwalan operasi <em>barrage</em> (Bab 3) dan turbin arus (Bab 5).</p>
+  <p>Menyediakan data elevasi untuk penjadwalan operasi <em>barrage</em> (Bab 3) dan turbin arus (Bab 5). [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan satu data pasang surut sesaat satu hari untuk mewakili karakteristik tahunan suatu selat.</p>
 </details>
@@ -273,7 +300,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep dasar hidrolika selat tanpa memodelkan efek gesekan dasar 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung dari fisika pasang (Bab 2) ke <em>barrage</em> (Bab 3) dan <em>tidal stream</em> (Bab 4–5).</p>
+  <p>Menjadi jembatan langsung dari fisika pasang (Bab 2) ke <em>barrage</em> (Bab 3) dan <em>tidal stream</em> (Bab 4–5). [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan arus laut terkuat selalu terjadi tepat saat air mencapai pasang tertinggi.</p>
 </details>
@@ -303,7 +330,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan luas cekungan $A$ konstan terhadap perubahan elevasi muka air.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi patokan evaluasi kelayakan situs <em>tidal barrage</em> dan <em>lagoon</em>.</p>
+  <p>Menjadi patokan evaluasi kelayakan situs <em>tidal barrage</em> dan <em>lagoon</em>. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan faktor 1/2 dalam persamaan energi sehingga kapasitas potensial terhitung dua kali lipat lebih besar dari fisika nyata.</p>
 </details>
@@ -329,7 +356,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi algoritme waktu buka-tutup pintu air berbasis harga listrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan pilihan turbin bulb pada Subbab 3.C.</p>
+  <p>Terhubung dengan pilihan turbin bulb pada Subbab 3.C. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>tidal barrage</em> dapat menghasilkan daya konstan 24 jam penuh tanpa jeda saat pergantian pasang.</p>
 </details>
@@ -355,7 +382,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail segel poros kedap air laut di dalam nacelle bulb.</p>
   <h4>Keterkaitan</h4>
-  <p>Berelasi erat dengan teori turbin aksial/Kaplan pada <em>Blueprint Buku 32</em>.</p>
+  <p>Berelasi erat dengan teori turbin aksial/Kaplan pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai turbin Francis atau Pelton yang tidak sesuai untuk head rendah (<10 m) berdebit sangat besar.</p>
 </details>
@@ -381,7 +408,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung stabilitas dinding batu (<em>breakwater</em>) terhadap gelombang badai 100-tahunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perbandingan dampak ekologis pada Bab 15.</p>
+  <p>Melengkapi perbandingan dampak ekologis pada Bab 15. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira laguna kecil murah secara spesifik, padahal biaya tanggul per $\text{m}^2$ cekungan justru jauh lebih mahal pada skala kecil.</p>
 </details>
@@ -407,7 +434,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya menggunakan data publik historis untuk pembelajaran konseptual rekayasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan energi potensial pasang surut sebelum beralih ke energi kinetik arus pada Bab 4.</p>
+  <p>Menutup pembahasan energi potensial pasang surut sebelum beralih ke energi kinetik arus pada Bab 4. [Rujukan: Twidell (2021), Bab 12]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan biaya pembangunan <em>tidal barrage</em> baru selalu semurah proyek modifikasi tanggul lama seperti Sihwa Lake.</p>
 </details>
@@ -437,7 +464,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan aliran seragam tak terganggu dan mengabaikan efek halangan kanal (<em>blockage effect</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rumus inti bagi Bab 4 dan Bab 5.</p>
+  <p>Menjadi rumus inti bagi Bab 4 dan Bab 5. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira peningkatan efisiensi desain sudu dapat menembus batas 59,3 persen pada aliran terbuka tanpa <em>duct</em> atau halangan saluran.</p>
 </details>
@@ -463,7 +490,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan integral momentum lengkap Garrett–Cummins.</p>
   <h4>Keterkaitan</h4>
-  <p>Relevan untuk studi kasus selat sempit Indonesia pada Bab 17.</p>
+  <p>Relevan untuk studi kasus selat sempit Indonesia pada Bab 17. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan potensi daya per $\text{m}^2$ dikalikan seluruh luas penampang selat tanpa mempertimbangkan perlambatan aliran.</p>
 </details>
@@ -489,7 +516,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan spektrum turbulensi Kolmogorov 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menentukan tinggi pemasangan hub rotor pada Bab 5.</p>
+  <p>Menentukan tinggi pemasangan hub rotor pada Bab 5. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang rotor terlalu dekat dasar laut untuk menghemat tinggi menara tetapi kehilangan sebagian besar kerapatan daya arus.</p>
 </details>
@@ -515,7 +542,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalibrasi instrumen akustik atau pengolahan deret waktu mentah perangkat lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan data input utama untuk analisis faktor kapasitas arus laut pada Bab 5.</p>
+  <p>Menyediakan data input utama untuk analisis faktor kapasitas arus laut pada Bab 5. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih lokasi hanya berdasarkan pengalaman nelayan setempat tanpa pengukuran profil arus kuantitatif berdurasi penuh.</p>
 </details>
@@ -541,7 +568,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan perangkat lunak simulasi optimasi tata letak larik.</p>
   <h4>Keterkaitan</h4>
-  <p>Setara dengan analisis <em>power curve</em> pada turbin angin dan terhubung ke LCOE Bab 16.</p>
+  <p>Setara dengan analisis <em>power curve</em> pada turbin angin dan terhubung ke LCOE Bab 16. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan rata-rata kecepatan arus dipangkat tiga secara langsung ($\bar{v}^3$), padahal rata-rata pangkat tiga ($\overline{v^3}$) selalu lebih besar daripada $(\bar{v})^3$.</p>
 </details>
@@ -571,7 +598,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan teori momentum elemen sudu (BEMT) secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Merupakan teknologi utama dalam proyek percontohan MeyGen di Skotlandia.</p>
+  <p>Merupakan teknologi utama dalam proyek percontohan MeyGen di Skotlandia. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan risiko kavitasi ujung sudu ketika mempercepat putaran rotor demi memperkecil ukuran <em>gearbox</em>.</p>
 </details>
@@ -597,7 +624,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbandingan detail kurva koefisien torsi terhadap sudut azimut.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberikan opsi praktis untuk sistem skala kecil di Indonesia pada Bab 17.</p>
+  <p>Memberikan opsi praktis untuk sistem skala kecil di Indonesia pada Bab 17. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih tipe Savonius berbasis seretan (<em>drag</em>) untuk pembangkit listrik utama, padahal efisiensi puncaknya rendah ($C_p &lt; 0{,}20$).</p>
 </details>
@@ -623,7 +650,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya memaparkan konsep kerja tanpa mengulas paten atau data uji tertutup pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta inovasi teknologi laut pada Bab 18.</p>
+  <p>Melengkapi peta inovasi teknologi laut pada Bab 18. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai efisiensi turbin ber-diffuser hanya memakai luas rotor dalam sehingga tampak melampaui batas Betz secara semu.</p>
 </details>
@@ -649,7 +676,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak melakukan desain geoteknik tiang pancang atau perhitungan rantai jangkar.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan pembahasan tambatan dan kabel bawah laut pada Bab 14.</p>
+  <p>Terhubung dengan pembahasan tambatan dan kabel bawah laut pada Bab 14. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang fondasi turbin hanya dari berat sendiri tanpa memperhitungkan gaya dorong hidrodinamika ekstrem saat <em>spring tide</em>.</p>
 </details>
@@ -675,7 +702,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menjalankan simulasi numerik <em>wake</em> 3D multi-turbin.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi analogi langsung bagi <em>wind farm layout</em> dalam disiplin energi terbarukan.</p>
+  <p>Menjadi analogi langsung bagi <em>wind farm layout</em> dalam disiplin energi terbarukan. [Rujukan: Twidell (2021), Bab 12; IEC TS 62600-200]</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan turbin dalam jarak rapat (<3 diameter) searah aliran dengan asumsi tiap unit menghasilkan daya nominal penuh.</p>
 </details>
@@ -705,7 +732,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori gelombang non-linear Stokes orde tinggi atau gelombang pecah (<em>breaking waves</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi bagi perhitungan daya gelombang pada Subbab 6.C.</p>
+  <p>Menjadi fondasi bagi perhitungan daya gelombang pada Subbab 6.C. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira massa air bergerak maju sejauh kecepatan gelombang; sebenarnya partikel air hanya bergerak melingkar (orbital) hampir di tempat.</p>
 </details>
@@ -731,7 +758,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas air dalam tanpa menurunkan persamaan batas dasar laut secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa hampir semua mesin konversi gelombang (WEC) berada di dekat permukaan laut.</p>
+  <p>Menjelaskan mengapa hampir semua mesin konversi gelombang (WEC) berada di dekat permukaan laut. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang perangkat penangkap gelombang di dasar perairan dalam (>50 m) dengan mengharapkan gerak orbital penuh.</p>
 </details>
@@ -757,7 +784,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada asumsi air dalam; di perairan dangkal terjadi pendangkalan (<em>shoaling</em>) dan gesekan dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan untuk mengevaluasi lebar perangkat gelombang pada Bab 7–8.</p>
+  <p>Digunakan untuk mengevaluasi lebar perangkat gelombang pada Bab 7–8. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tinggi gelombang maksimum sesaat (<em>rogue wave</em>) untuk menghitung daya rata-rata tahunan.</p>
 </details>
@@ -783,7 +810,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fungsi matematis spektrum Pierson–Moskowitz atau JONSWAP secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan langsung bagi pemilihan lokasi gelombang di Bab 17.</p>
+  <p>Menjadi acuan langsung bagi pemilihan lokasi gelombang di Bab 17. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang mesin gelombang hanya untuk satu periode tunggal dominan sehingga efisiensinya anjlok saat kondisi laut bergeser.</p>
 </details>
@@ -809,7 +836,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung gaya pukulan gelombang (<em>slamming force</em>) tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Diulas dalam aspek keandalan dan asuransi proyek pada Bab 14 dan Bab 16.</p>
+  <p>Diulas dalam aspek keandalan dan asuransi proyek pada Bab 14 dan Bab 16. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengejar efisiensi konversi maksimum tanpa merancang sistem pelepasan beban darurat saat badai besar.</p>
 </details>
@@ -839,7 +866,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan akustik kompresibilitas udara di dalam ruang OWC.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarah langsung ke prinsip kerja turbin udara dua arah pada Subbab 7.B.</p>
+  <p>Mengarah langsung ke prinsip kerja turbin udara dua arah pada Subbab 7.B. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kebisingan tinggi aliran udara kecepatan besar pada lokasi OWC dekat permukiman.</p>
 </details>
@@ -865,7 +892,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kurva koefisien torsi dan tekanan sudu NACA0015 pada turbin Wells.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem pneumatik Bab 7 dengan PTO hidrolik Bab 8–9.</p>
+  <p>Menghubungkan sistem pneumatik Bab 7 dengan PTO hidrolik Bab 8–9. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira turbin Wells sama efisien dengan turbin uap/angin satu arah (efisiensi siklik rata-rata Wells umumnya 40–60 persen).</p>
 </details>
@@ -891,7 +918,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi kelengkungan bidang <em>ramp</em> terhadap spektrum gelombang tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi contoh penggunaan kembali teknologi turbin head rendah dari <em>Blueprint Buku 32</em>.</p>
+  <p>Menjadi contoh penggunaan kembali teknologi turbin head rendah dari <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat dinding kolam terlalu tinggi sehingga hanya gelombang badai jarang yang mampu melimpas.</p>
 </details>
@@ -917,7 +944,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori difraksi-radiasi gelombang 3D (metode Nemoh/WAMIT).</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan untuk membandingkan perangkat Bab 7 dan Bab 8 secara objektif.</p>
+  <p>Digunakan untuk membandingkan perangkat Bab 7 dan Bab 8 secara objektif. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira CWR = 100 persen berarti 100 persen energi seluruh samudra diserap, padahal hanya sebatas selebar perangkat fisik.</p>
 </details>
@@ -943,7 +970,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis refraksi-difraksi pantai lokal menggunakan data batimetri khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembahasan <em>point absorber</em> dan <em>attenuator</em> lepas pantai pada Bab 8.</p>
+  <p>Mengarahkan pembahasan <em>point absorber</em> dan <em>attenuator</em> lepas pantai pada Bab 8. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan perangkat berdaya kecil di tengah laut dalam sehingga biaya kabel bawah laut jauh melampaui nilai listrik yang dihasilkan.</p>
 </details>
@@ -973,7 +1000,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan difraksi <em>hydrodynamic damping</em> dan <em>added mass</em> bergantung frekuensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sangat sering dipakai dalam larik WEC lepas pantai.</p>
+  <p>Sangat sering dipakai dalam larik WEC lepas pantai. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan <em>added mass</em> (massa air yang ikut berakselerasi di sekitar pelampung) saat menghitung periode resonansi.</p>
 </details>
@@ -999,7 +1026,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep mekanis dasar tanpa rincian paten komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Dibandingkan dengan konsep <em>terminator</em> pada Subbab 8.C.</p>
+  <p>Dibandingkan dengan konsep <em>terminator</em> pada Subbab 8.C. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang tambatan kaku pada <em>attenuator</em> sehingga perangkat tidak dapat berputar menyesuaikan perubahan arah gelombang musiman.</p>
 </details>
@@ -1025,7 +1052,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung tekanan dinamis gelombang pecah di zona selancar (<em>surf zone</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi ketiga arsitektur besar WEC (point absorber, attenuator, terminator).</p>
+  <p>Melengkapi ketiga arsitektur besar WEC (point absorber, attenuator, terminator). [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang konsep OWSC di perairan sangat dalam (>50 m) di mana gerak horizontal <em>surge</em> dekat dasar sudah melemah drastis.</p>
 </details>
@@ -1051,7 +1078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas formula kimia polimer elastomer tahan ozon dan air laut.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum teknologi WEC menuju inovasi masa depan di Bab 18.</p>
+  <p>Melengkapi spektrum teknologi WEC menuju inovasi masa depan di Bab 18. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap perangkat terendam bebas sama sekali dari gaya gelombang atau kerusakan sampah dasar laut.</p>
 </details>
@@ -1077,7 +1104,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan merupakan peringkat komersial merek tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rangkuman penghubung ke sistem <em>Power Take-Off</em> (PTO) pada Bab 9.</p>
+  <p>Menjadi rangkuman penghubung ke sistem <em>Power Take-Off</em> (PTO) pada Bab 9. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih desain WEC semata dari angka efisiensi laboratorium tertinggi tanpa mempertimbangkan kemudahan perawatan dan ketahanan badai.</p>
 </details>
@@ -1107,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail kontrol peredaman aktif (<em>latching / reactive control</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan perangkat mekanis Bab 7–8 ke keluaran listrik jaringan.</p>
+  <p>Menghubungkan perangkat mekanis Bab 7–8 ke keluaran listrik jaringan. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menghubungkan generator putaran tinggi standar secara langsung ke gerak gelombang lambat tanpa mekanisme penyetara kecepatan.</p>
 </details>
@@ -1133,7 +1160,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang diagram skematik pipa hidrolik lengkap dengan katup pelepas tekan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengurangi fluktuasi daya sebelum masuk ke generator listrik.</p>
+  <p>Mengurangi fluktuasi daya sebelum masuk ke generator listrik. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kehilangan panas gesekan viskos oli dan kebocoran internal silinder sehingga efisiensi hidrolik nyata hanya 65–80 persen.</p>
 </details>
@@ -1159,7 +1186,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan kerapatan fluks magnet elemen hingga (FEM) magnet NdFeB.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alternatif menarik untuk <em>point absorber</em> tertutup di lepas pantai.</p>
+  <p>Menjadi alternatif menarik untuk <em>point absorber</em> tertutup di lepas pantai. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menghubungkan keluaran AC berfrekuensi berubah-ubah langsung ke jaringan 50 Hz tanpa penyearah dan inverter.</p>
 </details>
@@ -1185,7 +1212,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan teori kontrol optimal Pontryagin.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman PTO sebelum masuk ke sistem kelistrikan laut Bab 14.</p>
+  <p>Melengkapi pemahaman PTO sebelum masuk ke sistem kelistrikan laut Bab 14. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai redaman tetap yang terlalu kaku sehingga perangkat gagal menangkap energi dari gelombang kecil sehari-hari.</p>
 </details>
@@ -1211,7 +1238,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar detail kepatuhan kode jaringan (<em>grid code</em>) IEEE 1547.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem kelistrikan WEC dengan isu jaringan di Bab 14.</p>
+  <p>Menghubungkan sistem kelistrikan WEC dengan isu jaringan di Bab 14. [Rujukan: Twidell (2021), Bab 11; IEC TS 62600-100]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyambungkan satu unit WEC tunggal langsung ke jaringan desa berkapasitas kecil tanpa penyimpan penyangga sesaat.</p>
 </details>
@@ -1241,7 +1268,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep dasar siklus Rankine suhu rendah; bukan perancangan penukar panas pelat titanium detail.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum sumber daya laut pada Bab 1.C.</p>
+  <p>Melengkapi spektrum sumber daya laut pada Bab 1.C. [Rujukan: Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan efisiensi termal OTEC setinggi PLTU uap panas (35–45 persen) atau lupa mengubah Celsius ke Kelvin dalam rumus Carnot.</p>
 </details>
@@ -1267,7 +1294,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbandingan toksisitas amonia dan standar keselamatan ruang mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Berelasi dengan konsep siklus Rankine organik pada mesin konversi energi termal lainnya.</p>
+  <p>Berelasi dengan konsep siklus Rankine organik pada mesin konversi energi termal lainnya. [Rujukan: Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan daya parasit pompa air laut dingin yang dapat menyedot 20–30 persen dari daya bruto turbin.</p>
 </details>
@@ -1293,7 +1320,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis tekuk dinamis (<em>vortex-induced vibration</em>) pipa air dingin sepanjang 1 km.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung ke masalah material korosi dan <em>biofouling</em> pada Bab 13.</p>
+  <p>Menghubungkan langsung ke masalah material korosi dan <em>biofouling</em> pada Bab 13. [Rujukan: Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai baja karbon biasa untuk penukar panas OTEC tanpa memikirkan korosi klorida air laut.</p>
 </details>
@@ -1319,7 +1346,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan studi kelayakan komersial lokasi spesifik di Indonesia.</p>
   <h4>Keterkaitan</h4>
-  <p>Diulas singkat pada konteks peta potensi nasional Bab 17.</p>
+  <p>Diulas singkat pada konteks peta potensi nasional Bab 17. [Rujukan: Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengevaluasi proyek OTEC semata dengan membandingkan tarif listriknya terhadap PLTU batu bara di jaringan utama.</p>
 </details>
@@ -1345,7 +1372,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan penyebaran <em>thermal plume</em> tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tinjauan ekologi menyeluruh pada Bab 15.</p>
+  <p>Melengkapi tinjauan ekologi menyeluruh pada Bab 15. [Rujukan: Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang air dingin langsung di atas perairan pantai dangkal tempat terumbu karang dan ikan pelagis hidup.</p>
 </details>
@@ -1375,7 +1402,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep dasar dan posisi relatifnya dalam energi laut; masih di tahap penelitian lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup deretan sumber energi laut setelah pasang surut, gelombang, arus, dan OTEC.</p>
+  <p>Menutup deretan sumber energi laut setelah pasang surut, gelombang, arus, dan OTEC. [Rujukan: Peake (2018); Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira seluruh tekanan osmosis 25 bar dapat langsung diambil bersih tanpa memperhitungkan energi pompa pra-perlakuan air dan rugi membran.</p>
 </details>
@@ -1401,7 +1428,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sintesis polimer membran <em>thin-film composite</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberikan perspektif ilmiah lengkap bagi pembaca teknik mesin.</p>
+  <p>Memberikan perspektif ilmiah lengkap bagi pembaca teknik mesin. [Rujukan: Peake (2018); Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan konsumsi energi besar untuk menyaring partikel halus air sungai sebelum masuk ke modul membran.</p>
 </details>
@@ -1427,7 +1454,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan Nernst elektrokimia lengkap untuk potensial membran.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman opsi non-mekanik dalam energi laut.</p>
+  <p>Melengkapi pemahaman opsi non-mekanik dalam energi laut. [Rujukan: Peake (2018); Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira muara berlumpur tinggi dapat langsung digunakan tanpa penyaringan awal yang ketat.</p>
 </details>
@@ -1453,7 +1480,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan peta inventarisasi potensi muara nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan isu konservasi muara pada Bab 15.</p>
+  <p>Menghubungkan isu konservasi muara pada Bab 15. [Rujukan: Peake (2018); Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan pembangkit gradien salinitas di sungai musiman yang hampir kering saat musim kemarau.</p>
 </details>
@@ -1479,7 +1506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat prediksi tanggal komersialisasi pasti.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan jenis-jenis sumber daya sebelum masuk ke teknik kelautan terapan di Bab 12–14.</p>
+  <p>Menutup pembahasan jenis-jenis sumber daya sebelum masuk ke teknik kelautan terapan di Bab 12–14. [Rujukan: Peake (2018); Twidell (2021), Bab 13]</p>
   <h4>Kesalahan umum</h4>
   <p>Menghabiskan seluruh anggaran energi terbarukan daerah terpencil untuk teknologi TRL rendah yang belum siap operasi harian.</p>
 </details>
@@ -1509,7 +1536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis difraksi penuh pada struktur beton berdiameter sangat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perhitungan gaya dorong turbin arus pada Subbab 5.D.</p>
+  <p>Melengkapi perhitungan gaya dorong turbin arus pada Subbab 5.D. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan penambahan diameter efektif dan kekasaran akibat tempelan teritip (<em>biofouling</em>) yang menaikkan gaya seretan.</p>
 </details>
@@ -1535,7 +1562,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung tegangan puncak lokal (<em>hot-spot stress</em>) menggunakan elemen hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan strategi pemilihan material tahan korosi pada Bab 13.</p>
+  <p>Terhubung dengan strategi pemilihan material tahan korosi pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang ketebalan poros atau braket laut hanya dari tegangan luluh statis tanpa memeriksa umur lelah siklik.</p>
 </details>
@@ -1561,7 +1588,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan distribusi tekanan profil hidrofoil CFD untuk mendeteksi kavitasi lembar awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sejalan dengan teori kavitasi turbin air pada <em>Blueprint Buku 32</em>.</p>
+  <p>Sejalan dengan teori kavitasi turbin air pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai profil sudu berujung sangat tajam dengan putaran tinggi di dekat permukaan laut yang memicu kavitasi parah.</p>
 </details>
@@ -1587,7 +1614,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan amplitudo getaran kopel fluida-struktur (<em>FSI</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Penting bagi pipa <em>cold water pipe</em> OTEC (Bab 10) dan tiang turbin arus (Bab 5).</p>
+  <p>Penting bagi pipa <em>cold water pipe</em> OTEC (Bab 10) dan tiang turbin arus (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira getaran hanya datang dari ketidakseimbangan rotor, padahal aliran arus lurus pun dapat menggetarkan tiang dan kabel.</p>
 </details>
@@ -1613,7 +1640,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang formula campuran beton tahan sulfat dan klorida.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung ke pembahasan korosi dan <em>biofouling</em> pada Bab 13.</p>
+  <p>Menjadi pengantar langsung ke pembahasan korosi dan <em>biofouling</em> pada Bab 13. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan tebal cat anti-korosi yang sama di zona terendam dalam dan di <em>splash zone</em>.</p>
 </details>
@@ -1643,7 +1670,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji laboratorium laju korosi elektrokimia (kurva polarisasi Tafel).</p>
   <h4>Keterkaitan</h4>
-  <p>Menentukan pilihan proteksi aktif dan pasif pada Subbab 13.B.</p>
+  <p>Menentukan pilihan proteksi aktif dan pasif pada Subbab 13.B. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan baja tahan karat <em>grade</em> 304 (bukan 316L atau dupleks) untuk komponen yang terus terendam air laut.</p>
 </details>
@@ -1669,7 +1696,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung distribusi potensial listrik proteksi katodik dengan metode elemen batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Wajib diterapkan pada turbin bulb <em>barrage</em> (Bab 3) dan struktur baja TEC (Bab 5).</p>
+  <p>Wajib diterapkan pada turbin bulb <em>barrage</em> (Bab 3) dan struktur baja TEC (Bab 5). [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengecat permukaan anoda korban bersama badan baja sehingga anoda kehilangan kontak listrik dengan air laut dan gagal melindungi struktur.</p>
 </details>
@@ -1695,7 +1722,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis laminasi anisotropik komposit ply-by-ply.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung desain sudu rotor pada Bab 5 dan pipa OTEC pada Bab 10.</p>
+  <p>Mendukung desain sudu rotor pada Bab 5 dan pipa OTEC pada Bab 10. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira material komposit bebas perawatan 100 persen; kenyataannya lapisan terluar tetap dapat ditumbuhi teritip dan tergerus pasir.</p>
 </details>
@@ -1721,7 +1748,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas taksonomi biologi spesies teritip dan kerang lokal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kendala operasional utama dalam perhitungan O&M pada Bab 16.</p>
+  <p>Menjadi kendala operasional utama dalam perhitungan O&M pada Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan data interval pembersihan dari perairan dingin Skotlandia untuk proyek energi laut di Indonesia.</p>
 </details>
@@ -1747,7 +1774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup spesifikasi kimiawi formulasi pelapis paten pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan aspek teknis material dengan konservasi lingkungan pada Bab 15.</p>
+  <p>Menghubungkan aspek teknis material dengan konservasi lingkungan pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih cat anti-fouling beracun murah tanpa memeriksa izin lingkungan di kawasan pesisir dan perikanan tangkap.</p>
 </details>
@@ -1777,7 +1804,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak melakukan simulasi dinamika tali tambat berpasangan (seperti OrcaFlex).</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari penataan jarak antar-perangkat dalam larik WEC/TEC.</p>
+  <p>Mendasari penataan jarak antar-perangkat dalam larik WEC/TEC. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tali baja polos tanpa proteksi gesekan di zona kontak dasar laut (<em>touchdown zone</em>).</p>
 </details>
@@ -1803,7 +1830,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan induktansi/kapasitansi kabel transmisi AC tegangan ekstra tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem kelistrikan WEC/TEC menuju gardu darat.</p>
+  <p>Menghubungkan sistem kelistrikan WEC/TEC menuju gardu darat. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai kabel laut statis standar untuk menghubungkan pelampung yang terus naik-turun sehingga inti tembaga patah dalam hitungan bulan.</p>
 </details>
@@ -1823,13 +1850,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk ladang energi laut kecil–menengah yang berjarak beberapa kilometer dari pantai, tegangan menengah (6,6 kV, 11 kV, atau 20 kV) sudah memadai untuk menekan rugi daya di bawah 2–5 persen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$$P_{\text{rugi}} = \left(\frac{P}{\sqrt{3} V \cos\phi}\right)^2 R_{\text{total}}$$</p>
+  <p>$$P_{\text{rugi}} = 3 \left(\frac{P}{\sqrt{3} V \cos\phi}\right)^2 R_{\text{total}} = \frac{P^2 R_{\text{total}}}{V^2 \cos^2\phi}$$</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menyalurkan 2 MW sejauh 5 km ($R = 0{,}2\text{ }\Omega/\text{km}$, total $1\text{ }\Omega$) pada 20 kV ($\cos\phi = 0{,}95$) memberi arus $60{,}8\text{ A}$ dan rugi daya $3 \times 60{,}8^2 \times 1 \approx 11{,}1\text{ kW}$ (~0,55 persen). Pada 400 V rugi akan jauh melampaui daya itu sendiri.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung penurunan daya akibat arus pengisian kapasitif atau efek kulit konduktor.</p>
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan prinsip transmisi daya pada <em>Blueprint Buku 32</em>.</p>
+  <p>Selaras dengan prinsip transmisi daya pada <em>Blueprint Buku 32</em>. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang ekspor daya megawatt menggunakan tegangan rendah 380/400 V melintasi beberapa kilometer bawah laut.</p>
 </details>
@@ -1855,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur teknis penyambungan kabel laut dengan kapal <em>cable-laying vessel</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan tata ruang laut pada Bab 15.</p>
+  <p>Terhubung dengan tata ruang laut pada Bab 15. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggelar kabel telanjang di atas dasar laut dekat jalur pelayaran umum tanpa perlindungan fisik atau pemetaan.</p>
 </details>
@@ -1881,7 +1908,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penjadwalan logistik maritim berbasis prakiraan gelombang probabilistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi faktor biaya OPEX paling dominan pada analisis LCOE Bab 16.</p>
+  <p>Menjadi faktor biaya OPEX paling dominan pada analisis LCOE Bab 16. [Rujukan: Twidell (2021), Bab 11–12; IEC TS 62600-2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap biaya pemeliharaan mesin laut sama rendahnya dengan PLTA darat atau PLTS.</p>
 </details>
@@ -1911,7 +1938,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode survei akustik pasif mamalia laut (<em>hydrophone</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga keseimbangan keberlanjutan di seluruh teknologi Bab 3–11.</p>
+  <p>Menjaga keseimbangan keberlanjutan di seluruh teknologi Bab 3–11. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan risiko tabrakan turbin arus putaran lambat dengan baling-baling kapal cepat tanpa dasar bukti.</p>
 </details>
@@ -1937,7 +1964,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menjalankan model numerik transport sedimen pantai.</p>
   <h4>Keterkaitan</h4>
-  <p>Berkaitan erat dengan pemilihan lokasi <em>shoreline/nearshore</em> pada Bab 7.</p>
+  <p>Berkaitan erat dengan pemilihan lokasi <em>shoreline/nearshore</em> pada Bab 7. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun bendungan pasang surut penuh di muara berlumpur tanpa menghitung laju pengendapan sedimen pasca-penutupan.</p>
 </details>
@@ -1963,7 +1990,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi zonasi laut per provinsi secara pasal per pasal.</p>
   <h4>Keterkaitan</h4>
-  <p>Penting bagi kelancaran tahap studi kelayakan di Bab 16–17.</p>
+  <p>Penting bagi kelancaran tahap studi kelayakan di Bab 16–17. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan titik pemasangan turbin semata dari data kecepatan arus tanpa berkonsultasi dengan komunitas nelayan setempat.</p>
 </details>
@@ -1989,7 +2016,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyusun inventarisasi daur hidup (LCI) terperinci standar ISO 14040.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perbandingan kelayakan lingkungan di Bab 1.</p>
+  <p>Melengkapi perbandingan kelayakan lingkungan di Bab 1. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira energi laut memiliki emisi daur hidup mutlak nol dengan mengabaikan energi produksi baja dan operasional kapal.</p>
 </details>
@@ -2015,7 +2042,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pemotongan baja bawah air dengan las oksigen atau kawat intan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek keberlanjutan sebelum memasuki keekonomian pada Bab 16.</p>
+  <p>Menutup aspek keberlanjutan sebelum memasuki keekonomian pada Bab 16. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda pemikiran soal pembongkaran hingga tahun ke-25 ketika perusahaan pengelola mungkin sudah berubah.</p>
 </details>
@@ -2045,7 +2072,7 @@
   <h4>Batas Cakupan</h4>
   <p>Angka porsi biaya bersifat umum konseptual, bukan penawaran komersial proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi input utama perhitungan LCOE pada Subbab 16.B.</p>
+  <p>Menjadi input utama perhitungan LCOE pada Subbab 16.B. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan LCOE proyek energi laut perdana (FOAK) secara tidak adil terhadap harga energi surya komersial yang sudah diproduksi jutaan megawatt.</p>
 </details>
@@ -2071,7 +2098,7 @@
   <h4>Batas Cakupan</h4>
   <p>Model penyederhanaan tanpa memperhitungkan insentif pajak, depresiasi, dan subsidi energi bersih.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan jalan menuju kelayakan komersial pada pasar terisolasi (pulau kecil).</p>
+  <p>Menunjukkan jalan menuju kelayakan komersial pada pasar terisolasi (pulau kecil). [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tingkat diskonto terlalu rendah (<4 persen) untuk proyek laut berisiko tinggi sehingga LCOE tampak terlalu murah.</p>
 </details>
@@ -2097,7 +2124,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan tarif listrik pulau terpencil resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan strategi komersial ke konteks negara kepulauan Indonesia di Bab 17.</p>
+  <p>Menghubungkan strategi komersial ke konteks negara kepulauan Indonesia di Bab 17. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa proyek energi laut skala kecil bersaing langsung dengan listrik jaringan utama Jawa-Bali yang murah.</p>
 </details>
@@ -2123,7 +2150,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klausul polis asuransi maritim.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis kesiapan teknologi pada Bab 1.B.</p>
+  <p>Melengkapi analisis kesiapan teknologi pada Bab 1.B. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung dari simulasi komputer ke prototipe megawatt di laut lepas tanpa uji tangki bertahap.</p>
 </details>
@@ -2149,7 +2176,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan optimasi rasio kapasitas gabungan angin–gelombang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani pembahasan menuju masa depan energi laut di Bab 18.</p>
+  <p>Menjembatani pembahasan menuju masa depan energi laut di Bab 18. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun setiap jenis infrastruktur energi laut secara terpisah dengan kabel dan gardu sendiri-sendiri di lokasi yang berdekatan.</p>
 </details>
@@ -2179,7 +2206,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas tinjauan geografis dan potensi literatur umum; bukan laporan survei kelayakan lokasi tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan prinsip <em>tidal stream</em> Bab 4–5 pada geografi nasional.</p>
+  <p>Mengaplikasikan prinsip <em>tidal stream</em> Bab 4–5 pada geografi nasional. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengutip angka kecepatan arus puncak musiman sebagai kecepatan rata-rata tahunan dalam perhitungan kapasitas terpasang.</p>
 </details>
@@ -2205,7 +2232,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan peta spasio-temporal resmi energi gelombang nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan fisika gelombang Bab 6 dan pemilihan WEC Bab 7–8.</p>
+  <p>Mengaplikasikan fisika gelombang Bab 6 dan pemilihan WEC Bab 7–8. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba membangun pembangkit gelombang samudra di perairan terlindung dangkal Laut Jawa bagian utara yang gelombang rata-ratanya kecil.</p>
 </details>
@@ -2231,7 +2258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menutup kemungkinan kajian mikro di teluk khusus tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah pilih teknologi sebagaimana diingatkan pada Bab 1.C dan Bab 3.A.</p>
+  <p>Mencegah salah pilih teknologi sebagaimana diingatkan pada Bab 1.C dan Bab 3.A. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalin rencana konstruksi bendungan pasang surut raksasa dari negara ber-tunggang tinggi tanpa mengevaluasi data pasang lokal.</p>
 </details>
@@ -2257,7 +2284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menampilkan analisis finansial situs tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan prinsip OTEC Bab 10 ke lanskap nusantara.</p>
+  <p>Mengaplikasikan prinsip OTEC Bab 10 ke lanskap nusantara. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan dampak arus laut dalam kencang dan gempa bumi bawah laut dalam perencanaan pipa air dingin.</p>
 </details>
@@ -2283,7 +2310,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rancangan undang-undang atau tarif listrik resmi tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh buku menuju penutup pada Bab 18.</p>
+  <p>Menghubungkan seluruh buku menuju penutup pada Bab 18. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Berharap proyek energi laut langsung berjalan komersial skala besar tanpa dukungan fasilitas uji dan keterlibatan industri maritim lokal.</p>
 </details>
@@ -2313,7 +2340,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritme kecerdasan buatan spesifik untuk <em>digital twin</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjawab tantangan O&M dan jendela cuaca dari Bab 14 dan Bab 16.</p>
+  <p>Menjawab tantangan O&M dan jendela cuaca dari Bab 14 dan Bab 16. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang mesin laut kompak yang harus dibongkar total di laut terbuka hanya untuk mengganti satu bantalan atau sensor kecil.</p>
 </details>
@@ -2339,7 +2366,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan ramalan tahun pasti komersialisasi material baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tinjauan perbandingan TRL pada Bab 1 dan Bab 11.</p>
+  <p>Melengkapi tinjauan perbandingan TRL pada Bab 1 dan Bab 11. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan terobosan material baru otomatis menyelesaikan masalah tambatan, jendela cuaca, dan izin ruang laut.</p>
 </details>
@@ -2365,7 +2392,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain detail sel elektroliser PEM atau kompresor hidrogen.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas opsi pasar awal (<em>niche market</em>) dari Subbab 16.C.</p>
+  <p>Memperluas opsi pasar awal (<em>niche market</em>) dari Subbab 16.C. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan fluktuasi daya gelombang yang dapat mengurangi efisiensi dan umur elektroliser tanpa penyangga daya sesaat.</p>
 </details>
@@ -2391,7 +2418,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuat proyeksi bauran energi global tertentu per tahun.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup perspektif makro yang dibuka sejak Bab 1.</p>
+  <p>Menutup perspektif makro yang dibuka sejak Bab 1. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Memosisikan energi laut sebagai solusi tunggal untuk wilayah pedalaman daratan jauh dari pesisir.</p>
 </details>
@@ -2413,11 +2440,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rangkaian rumus kunci: $E = \frac{1}{2}\rho g A R^2$, $P = \frac{1}{2} C_p \rho A v^3$, $P_w \approx 0{,}49 H_s^2 T_e$, $\eta_{\text{Carnot}} = 1 - T_C/T_H$, dan $F = \frac{1}{2} C_D \rho D v |v| + C_M \rho (\pi D^2/4)\dot{v}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai latihan sintesis akhir, bandingkan estimasi daya rata-rata antara turbin arus ($D = 8\text{ m}, v = 2{,}2\text{ m/s}, C_p = 0{,}40$) dan konverter gelombang ($B = 15\text{ m}, H_s = 1{,}8\text{ m}, T_e = 9\text{ s}, \text{CWR} = 0{,}30$) di perairan laut Indonesia.</p>
+  <p>Sebagai latihan sintesis akhir, bandingkan estimasi daya rata-rata antara turbin arus ($D = 8\text{ m}, v = 2{,}2\text{ m/s}, C_p = 0{,}40$) dan konverter gelombang ($B = 15\text{ m}, H_s = 1{,}8\text{ m}, T_e = 9\text{ s}, \text{CWR} = 0{,}30$) di perairan laut Indonesia. Kunci ringkas: luas rotor arus $A = \pi (8)^2/4 \approx 50{,}27\text{ m}^2$, daya arus $P_{\text{arus}} = 0{,}5 \times 0{,}40 \times 1025 \times 50{,}27 \times 2{,}2^3 \approx 109{,}7\text{ kW}$; daya gelombang $P_w \approx 0{,}49 \times 1{,}8^2 \times 9 \approx 14{,}29\text{ kW/m}$, sehingga daya WEC $P_{\text{WEC}} = 0{,}30 \times 15 \times 14{,}29 \approx 64{,}3\text{ kW}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup pembahasan tingkat konsep dan rekayasa terapan; proyek nyata wajib melalui survei batimetri, ADCP, gelombang, dan AMDAL lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Buku 33 dalam seri Pembangkit Daya Termal dan Mesin Energi Terbarukan.</p>
+  <p>Menutup keseluruhan Buku 33 dalam seri Pembangkit Daya Termal dan Mesin Energi Terbarukan. [Rujukan: Peake (2018); Twidell (2021), Bab 11–13; IEC TS 62600]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeksekusi proyek energi laut tanpa survei data situs jangka panjang dan tanpa memperhitungkan korosi, <em>biofouling</em>, serta risiko badai.</p>
 </details>
