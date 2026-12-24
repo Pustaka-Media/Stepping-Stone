@@ -817,8 +817,7 @@
   <p><strong>Catatan:</strong> Menjelaskan fenomena pusaran heliks di dalam draft tube saat turbin Francis bekerja jauh dari titik efisiensi terbaik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenali gejala *vortex rope*, frekuensi getaran rendahnya, dan dampaknya terhadap stabilitas daya.</p>
-  <h4>Poin bahasan</h4><p>Komponen kecepatan tangensial sisa ($c_{u2} 
-eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); frekuensi Rheingans ($0{,}2$–$0{,}4$ kali frekuensi putaran); injeksi udara (*air admission*).</p>
+  <h4>Poin bahasan</h4><p>Komponen kecepatan tangensial sisa ($c_{u2} \neq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); frekuensi Rheingans ($0{,}2$–$0{,}4$ kali frekuensi putaran); injeksi udara (*air admission*).</p>
   <h4>Definisi &amp; notasi</h4><p>Frekuensi putaran $f_n = n/60$ ($\text{Hz}$); frekuensi vorteks $f_v \approx (0{,}2\text{–}0{,}4) f_n$ ($\text{Hz}$); amplitudo fluktuasi tekanan $\Delta p/(\rho g H)$ ($\%$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur mitigasi awal: (1) identifikasi rentang beban dengan $c_{u2}$ terbesar; (2) ukur spektrum tekanan draft tube pada $0{,}2$–$0{,}4 f_n$; (3) evaluasi penambahan sirip stabilisasi (*fins*) atau injeksi udara terukur melalui poros tengah.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada turbin Francis dengan $n = 375\ \text{rpm}$ ($f_n = 6{,}25\ \text{Hz}$), frekuensi *vortex rope* diperkirakan berada pada rentang $1{,}25$–$2{,}50\ \text{Hz}$. Jika frekuensi alami sistem pipa pesat–jaringan berada di dekat angka tersebut, terjadi resonansi daya. Latihan: hitung rentang frekuensi *vortex rope* untuk unit $n = 500\ \text{rpm}$. (Sumber: [S-3] IEC 60193:2019).</p>
@@ -1037,17 +1036,17 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Kesalahan umum</h4><p>Mengizinkan kontrol AGC otomatis menahan beban turbin di tengah *rough zone* berjam-jam demi memenuhi angka *setpoint* jaringan hingga memicu retak lelah pada lasan sudu *runner*.</p>
   </details>
   <details>
-  <summary><h3>D. Pengaruh variasi head waduk terhadap titik kerja</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis pergeseran titik kerja di *hill chart* akibat perubahan musiman elevasi waduk atau *tailrace*.</p>
+  <summary><h3>D. Operasi <em>speed-no-load</em> (SNL) dan transisi sinkronisasi jaringan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kondisi hidraulik kritis saat turbin berputar pada kecepatan sinkron tanpa beban listrik sebelum pemutus tenaga ditutup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung batas daya maksimum saat head turun (*low-head limitation*) dan risiko kavitasi saat head tinggi.</p>
-  <h4>Poin bahasan</h4><p>Head desain ($H_d$), head maksimum ($H_{\max}$), dan head minimum ($H_{\min}$); pergeseran nilai $n_{ED}$; pembatasan oleh arus generator pada $H_{\max}$ dan batas bukaan penuh pada $H_{\min}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio variasi head $H_{\max}/H_{\min}$; penurunan daya tersedia $P_{\max} \propto H^{3/2}$ pada bukaan tetap.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi variasi head: (1) hitung $n_{ED}$ pada $H_{\min}$, $H_d$, dan $H_{\max}$; (2) periksa penurunan efisiensi ekstrem; (3) verifikasi kapasitas termal generator tidak terlampaui pada $H_{\max}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika head bersih turun dari $100\ \text{m}$ ke $81\ \text{m}$ ($H/H_d = 0{,}81$), pada bukaan yang sama debit turun sebanding $\sqrt{0{,}81} = 0{,}90$, sehingga daya turun sebanding $0{,}81^{1{,}5} = 0{,}729$ (turun $27{,}1\%$). Latihan: hitung penurunan daya bila $H$ turun $10\%$ tanpa perubahan efisiensi. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
-  <h4>Batas Cakupan</h4><p>Strategi optimasi operasi waduk jangka panjang (*reservoir rule curve*) berada pada ranah Hidrologi/Teknik Sipil.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan variasi head ekstrem dengan pemilihan Francis vs Kaplan pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Merancang PLTA hanya untuk satu angka head rata-rata ketika waduk musiman memiliki rasio $H_{\max}/H_{\min} > 1{,}4$.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan bukaan <em>wicket gate</em> SNL, menjelaskan lonjakan pulsasi tekanan dan risiko kavitasi resirkulasi pada SNL, serta menyusun batas durasi operasi sebelum sinkronisasi.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik debit tanpa beban ($Q_{\text{SNL}} \approx 8$–$15\%$ dari $Q_d$ pada Francis); ketiadaan ekstraksi energi efektif menyebabkan rugi pusaran dan getaran rendah-frekuensi di *draft tube*; pemanasan lokal air dalam rumah spiral saat durasi SNL terlalu lama; prosedur pelepasan *governor* menuju beban minimum stabil setelah sinkronisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>$Q_{\text{SNL}}$ ($\text{m}^3/\text{s}$): debit pada kecepatan sinkron tanpa beban; $n_{\text{sync}}$ (rpm): kecepatan putar sinkron; $P_{\text{loss,NL}}$ (MW): daya hidraulik untuk mengatasi rugi gesekan cakram, bantalan, dan ventilasi generator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Estimasi daya rugi tanpa beban $P_{\text{loss,NL}} = \rho g H Q_{\text{SNL}}$; prosedur sinkronisasi: (1) buka *guide vane* perlahan hingga $n = n_{\text{sync}}$; (2) samakan tegangan dan fasa generator dengan jaringan; (3) tutup pemutus tenaga dan segera naikkan bukaan ke zona beban minimum kontinu ($\ge 25$–$35\%$ $Q_d$) untuk keluar dari rezim pusaran SNL.</p>
+  <h4>Contoh &amp; latihan</h4><p>Turbin Francis $H = 120\ \text{m}$, $Q_d = 40\ \text{m}^3/\text{s}$ ($P_d \approx 42\ \text{MW}$) memerlukan $Q_{\text{SNL}} = 3{,}8\ \text{m}^3/\text{s}$ ($9{,}5\%$ debit desain), sehingga daya hidraulik yang terdisipasi menjadi pusaran dan panas adalah $P_{\text{loss,NL}} = 998 \times 9{,}81 \times 120 \times 3{,}8 = 4{,}46\ \text{MW}$. Latihan: hitung perubahan $Q_{\text{SNL}}$ relatif bila head waduk naik $15\%$ dan jelaskan mengapa operasi SNL sebaiknya dibatasi beberapa menit saja. (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-3] IEC 60193:2019).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem eksitasi elektrik generator, relai sinkronoskop, atau proteksi daya balik (*reverse power*) pada gardu induk.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi amplop operasi musiman (Bab 14A), fenomena pusaran *draft tube* (Bab 14B), serta prosedur komisioning dan uji beban (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan turbin bertahan dalam mode SNL puluhan menit saat menunggu izin jaringan tanpa memantau getaran bantalan dan kenaikan suhu air resirkulasi.</p>
   </details>
   <details>
   <summary><h3>E. Strategi dispatch multi-unit dan alokasi spinning reserve</h3></summary>
@@ -1291,17 +1290,17 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
 <summary><h2>Bab 18: Studi Kasus Terpadu Pemilihan Head dan Jenis Turbin</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh konsep dari Bab 1–17 ke dalam empat studi kasus pemilihan head, debit, jenis turbin, jumlah unit, dan batas kavitasi secara kuantitatif.</p>
   <details>
-  <summary><h3>A. Kasus 1: Head tinggi (450 m) — seleksi Pelton multi-nosel</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan alur pemilihan penuh untuk proyek head tinggi dengan debit sedang dan variasi musiman lebar.</p>
+  <summary><h3>A. Kasus 1: Head tinggi (520 m) — seleksi Pelton empat nosel</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan alur pemilihan penuh untuk proyek head sangat tinggi yang berbeda dari data contoh Bab 5–6.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun spesifikasi teknis awal turbin Pelton lengkap dengan jumlah nosel, diameter pancaran, diameter pitch, dan kecepatan sinkron.</p>
-  <h4>Poin bahasan</h4><p>Data masukan ($H = 450\ \text{m}, Q = 3{,}2\ \text{m}^3/\text{s}$); perhitungan daya tersedia; verifikasi $n_s$ per nosel; pemilihan konfigurasi 2 nosel untuk efisiensi beban parsial.</p>
-  <h4>Definisi &amp; notasi</h4><p>$H = 450\ \text{m}$; $Q = 3{,}2\ \text{m}^3/\text{s}$; $C_v = 0{,}98$; $\phi = 0{,}46$; $k_b = 0{,}92$; $\beta_2 = 165^\circ$; $n = 500\ \text{rpm}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) hitung $c_1 = C_v\sqrt{2gH}$; (2) hitung $u = \phi c_1$ dan $\eta_h$; (3) hitung diameter tiap pancaran $d_j$ untuk 2 nosel; (4) hitung $D = 60u/(\pi n)$ dan cek rasio $D/d_j$; (5) hitung $n_s$ per nosel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil perhitungan: $c_1 = 92{,}08\ \text{m/s}$, $u = 43{,}22\ \text{m/s}$, $w_1 = 48{,}86\ \text{m/s}$, $\eta_h = 90{,}4\%$, daya hidraulik $12{,}74\ \text{MW}$ (dari $14{,}10\ \text{MW}$ tersedia), $d_j = 148{,}7\ \text{mm}$, $D = 1{,}65\ \text{m}$, $D/d_j = 11{,}1$, dan $n_s$ (1 nosel, kW) $= 19{,}3$. Latihan: ulangi seluruh langkah untuk konfigurasi 4 nosel pada $n = 750\ \text{rpm}$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun spesifikasi teknis awal turbin Pelton empat nosel lengkap dengan diameter pancaran, diameter pitch, efisiensi hidraulik, dan kecepatan spesifik per nosel.</p>
+  <h4>Poin bahasan</h4><p>Data masukan baru ($H = 520\ \text{m}, Q = 2{,}8\ \text{m}^3/\text{s}$); perhitungan daya tersedia; verifikasi $n_s$ per nosel; pemilihan konfigurasi 4 nosel vertikal guna menjaga rasio $D/d_j$ ideal dan fleksibilitas beban parsial.</p>
+  <h4>Definisi &amp; notasi</h4><p>$H = 520\ \text{m}$; $Q = 2{,}8\ \text{m}^3/\text{s}$; $z = 4$ nosel; $C_v = 0{,}98$; $\phi = 0{,}46$; $k_b = 0{,}92$; $\beta_2 = 165^\circ$; $n = 600\ \text{rpm}$ (50 Hz, 10 kutub).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) hitung $c_1 = C_v\sqrt{2gH}$; (2) hitung $u = \phi c_1$ dan $\eta_h$; (3) hitung debit per pancaran $Q_j = Q/z$ dan diameter pancaran $d_j$; (4) hitung $D = 60u/(\pi n)$ dan cek rasio $D/d_j$; (5) hitung $n_s$ per nosel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil perhitungan: $c_1 = 98,99\ \text{m/s}$, $u = 45,53\ \text{m/s}$, $w_1 = 53,45\ \text{m/s}$, $\eta_h = 93,8\%$, daya hidraulik $13,38\ \text{MW}$ (dari $14,25\ \text{MW}$ tersedia), $d_j = 94,9\ \text{mm}$, $D = 1,45\ \text{m}$, $D/d_j = 15,3$, dan $n_s$ (1 nosel, kW) $= 14,0$. Latihan: ulangi perhitungan untuk konfigurasi 6 nosel pada $n = 750\ \text{rpm}$ dan bandingkan perubahan $D/d_j$. (Sumber: [S-1] Dixon &amp; Hall, 2013).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan rugi pipa pesat detail dan analisis geoteknik lereng disederhanakan pada studi kasus konseptual ini.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan seluruh materi Pelton pada Bab 5–6 dan kecepatan sinkron Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan satu nosel besar sehingga rasio $D/d_j$ menjadi terlalu kecil dan efisiensi jatuh akibat ruang mangkuk sempit.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan metode perancangan Pelton Bab 5–6 dan pemilihan kecepatan sinkron Bab 13 pada set data proyek mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Memakai hanya 1–2 nosel besar untuk proyek $H = 520\ \text{m}$ sehingga diameter pancaran membesar, rasio $D/d_j$ menyusut, dan ruang mangkuk tidak optimal.</p>
   </details>
   <details>
   <summary><h3>B. Kasus 2: Head sedang di dataran tinggi (145 m, 1500 m dpl) — Francis</h3></summary>
@@ -1324,13 +1323,13 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <h4>Poin bahasan</h4><p>Data masukan ($H = 14\ \text{m}$, $Q_{\text{tot}} = 160\ \text{m}^3/\text{s}$ dibagi $2 \times 80\ \text{m}^3/\text{s}$, suhu air $28^\circ\text{C}$); seleksi *double-regulated* Kaplan; perhitungan daya dan *submergence*.</p>
   <h4>Definisi &amp; notasi</h4><p>Head atmosfer permukaan laut $H_{\text{atm}} - H_v = 9{,}95\ \text{m}$ (air $28^\circ\text{C}$, $p_v = 3{,}78\ \text{kPa}$ abs); koefisien kavitasi kritis $\sigma_c = 0{,}56$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung daya per unit dan total stasiun; (2) tentukan $H_{s,\max} = 9{,}95 - \sigma_c H$; (3) evaluasi tambahan kedalaman galian untuk margin aman $1{,}0\ \text{m}$ dan bandingkan kontribusi pemulihan *draft tube* (rujuk Bab 11).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk satu unit ($Q = 80\ \text{m}^3/\text{s}$, $H = 14\ \text{m}$, $\eta_t = 0{,}90$, $\rho = 996\ \text{kg/m}^3$), daya poros $P = 9{,}83\ \text{MW}$ (total 2 unit $19{,}67\ \text{MW}$). Submergensi maksimum $H_{s,\max} = 9{,}95 - 0{,}56 \times 14 = 2{,}11\ \text{m}$ di atas *tailwater* (atau desain aman di $\le 1{,}11\ \text{m}$ dengan margin $1{,}0\ \text{m}$). Latihan: hitung penurunan daya bila efisiensi pemulihan *draft tube* merosot $25\%$ akibat sedimentasi saluran keluar. (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-3] IEC 60193:2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk satu unit ($Q = 80\ \text{m}^3/\text{s}$, $H = 14\ \text{m}$, $\eta_t = 0{,}90$, $\rho = 996\ \text{kg/m}^3$), daya poros $P = 9{,}85\ \text{MW}$ (total 2 unit $19{,}70\ \text{MW}$). Submergensi maksimum $H_{s,\max} = 9{,}95 - 0{,}56 \times 14 = 2{,}11\ \text{m}$ di atas *tailwater* (atau desain aman di $\le 1{,}11\ \text{m}$ dengan margin $1{,}0\ \text{m}$). Latihan: hitung penurunan daya bila efisiensi pemulihan *draft tube* merosot $25\%$ akibat sedimentasi saluran keluar. (Sumber: [S-1] Dixon &amp; Hall, 2013; [S-3] IEC 60193:2019).</p>
   <h4>Batas Cakupan</h4><p>Menggunakan skenario debit sungai dan suhu air tropis baru yang berbeda dari contoh tunggal Bab 9E.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 9, 10, 11, 12, dan 14E dalam satu kajian kelayakan PLTA dataran rendah.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan suhu air tropis ($28$–$32^\circ\text{C}$) saat menghitung $H_v$ sehingga melebih-lebihkan margin anti-kavitasi turbin Kaplan.</p>
   </details>
   <details>
-  <summary><h3>D. Kasus 4: Zona abu-abu (tumpang tindih Pelton–Francis & Francis–Kaplan)</h3></summary>
+  <summary><h3>D. Kasus 4: Zona abu-abu (tumpang tindih Pelton–Francis &amp; Francis–Kaplan)</h3></summary>
   <p><strong>Catatan:</strong> Menyelesaikan dilema pemilihan di wilayah batas tumpang tindih dengan menggunakan kriteria multi-faktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuat matriks keputusan berbobot saat dua jenis turbin sama-sama masuk rentang head secara teknis.</p>
@@ -1347,7 +1346,7 @@ eq 0$) pada beban parsial dan beban lebih; *precessing vortex rope* (PVR); freku
   <p><strong>Catatan:</strong> Menyediakan prosedur sistematis akhir dari data mentah hidrologi hingga spesifikasi awal turbin air.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengikuti daftar periksa berurutan untuk meninjau atau menyusun kajian pemilihan turbin air baru.</p>
-  <h4>Poin bahasan</h4><p>Langkah berurutan: data head bersih & FDC $\to$ pemilihan jumlah unit $\to$ seleksi tipe berdasarkan $H, Q, n_q$ $\to$ kecepatan sinkron & *submergence* $\to$ evaluasi transien & standar uji IEC.</p>
+  <h4>Poin bahasan</h4><p>Langkah berurutan: data head bersih &amp; FDC $\to$ pemilihan jumlah unit $\to$ seleksi tipe berdasarkan $H, Q, n_q$ $\to$ kecepatan sinkron & *submergence* $\to$ evaluasi transien & standar uji IEC.</p>
   <h4>Definisi &amp; notasi</h4><p>Indikator kelulusan gerbang: $H_n$, $Q_d$, $n_q$, $k_u$, $\sigma_{\text{inst}} > \sigma_c$, $T_w$, dan standar IEC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit cepat: periksa tujuh gerbang wajib sebelum menerbitkan *request for proposal* (RFP) kepada pabrikan turbin air.</p>
   <h4>Contoh &amp; latihan</h4><p>Checklist ini mencegah tiga kesalahan paling mahal pada proyek PLTA: kapasitas terpasang terlalu besar, *submergence* kurang dalam, dan ketiadaan pengaman *water hammer*. Latihan: terapkan checklist ini untuk meninjau satu proyek PLTMH di sekitar wilayah Indonesia. (Sumber: [S-5] IEC 62006:2010).</p>
