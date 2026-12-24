@@ -77,7 +77,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan pada kondisi beban desain tunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Dipakai ulang untuk penentuan kapasitas TXV/EEV (Bab 8–9) dan ukuran pipa (Bab 13–14).</p>
+  <p>Dipakai ulang untuk penentuan kapasitas TXV/EEV (Bab 7, 8, dan 10) dan ukuran pipa (Bab 12–13).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai kapasitas pendinginan evaporator ($Q_L$) langsung sebagai kapasitas buang kalor kondensor ($Q_H$).</p>
   </details>
@@ -99,7 +99,7 @@
   <h4>Batas Cakupan</h4>
   <p>Untuk kompresor tipe terbuka (*open-drive*), panas motor tidak ikut dibuang oleh refrigeran.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemilihan ukuran kondensor pada Bab 5–7.</p>
+  <p>Menjadi dasar pemilihan ukuran kondensor pada Bab 4–5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan ukuran kondensor sama dengan evaporator sehingga terjadi *head pressure* terlalu tinggi.</p>
   </details>
@@ -121,7 +121,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas ideal Carnot dipakai untuk perbandingan sensitivitas relatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan keuntungan *water-cooled* dan *evaporative condenser* di Bab 6–7.</p>
+  <p>Menjelaskan keuntungan *water-cooled* dan *evaporative condenser* di Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung $\text{COP}_{\text{Carnot}}$ menggunakan derajat Celcius tanpa mengonversi ke kelvin.</p>
   </details>
@@ -279,9 +279,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Evaporator $30\,\text{kW}$ memakai 1 sirkuit tunggal menghasilkan rugi tekan setara $5{,}5\,\text{K}$; setelah dibagi ke $N = 6$ sirkuit paralel → hasil: rugi tekan turun drastis hingga setara $\approx 1{,}2\,\text{K}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi aliran antar-sirkuit terbagi merata melalui distributor (dibahas di Bab 13.A).</p>
+  <p>Asumsi aliran antar-sirkuit terbagi merata melalui distributor (dibahas di Bab 11.A).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan distributor refrigeran di Bab 13.</p>
+  <p>Menyiapkan pembahasan distributor refrigeran di Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi terlalu banyak sirkuit sehingga kecepatan uap turun terlalu rendah dan oli tertahan di dalam koil.</p>
   </details>
@@ -309,7 +309,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mekanisme pengembalian oli pada sistem *flooded* dibahas secara ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan langsung dengan *float valve* di Bab 10.C.</p>
+  <p>Berpasangan langsung dengan *float valve* di Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mendesain evaporator *flooded* di lokasi sempit tanpa ruang *surge drum* pemisah tetesan cair.</p>
   </details>
@@ -353,7 +353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Metode LMTD, *overall $U$*, dan *fouling factor* penuh dibahas di Buku 42.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pasangan sisi dingin dari kondensor *shell-and-tube* di Bab 6.A.</p>
+  <p>Menjadi pasangan sisi dingin dari kondensor *shell-and-tube* di Bab 5.A.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan air mengalir terlalu pelan ($\lt 0{,}5\,\text{m/s}$) sehingga kotoran mengendap dan berisiko beku lokal.</p>
   </details>
@@ -375,7 +375,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya aspek konstruksi dan pemilihan aplikasi, bukan korelasi perpindahan panas pelat.</p>
   <h4>Keterkaitan</h4>
-  <p>Juga dipakai sebagai kondensor *water-cooled* di Bab 6.B.</p>
+  <p>Juga dipakai sebagai kondensor *water-cooled* di Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan BPHE pada air menara pendingin terbuka tanpa filter atau bahan kimia pengolah air.</p>
   </details>
@@ -513,7 +513,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya pedoman pemasangan fisik & kontrol kipas dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Berhubungan dengan syarat selisih tekanan katup ekspansi di Bab 8.D.</p>
+  <p>Berhubungan dengan syarat selisih tekanan katup ekspansi di Bab 10.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan tekanan kondensasi jatuh bebas di malam dingin tanpa pengatur kipas sehingga evaporator kekurangan refrigeran.</p>
   </details>
@@ -859,7 +859,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Koil $10\,\text{kW}$ memakai TXV $25\,\text{kW}$: pada beban parsial $5\,\text{kW}$ ($20\%$ rating katup) → hasil: katup berosilasi hebat (*hunting*) yang membahayakan kompresor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip seleksi; detail koreksi *subcooling* ada di Bab 9.A.</p>
+  <p>Fokus pada prinsip seleksi; detail koreksi *subcooling* ada di Bab 10.A.</p>
   <h4>Keterkaitan</h4>
   <p>Menunjukkan alasan industri beralih ke EEV pada sistem berbeban variabel (Bab 8).</p>
   <h4>Kesalahan umum</h4>
@@ -1231,7 +1231,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian *oil return* di ruang mesin (Buku 58).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis isolasi *suction line* di Bab 13.C.</p>
+  <p>Menyiapkan analisis isolasi *suction line* di Bab 12.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira isolasi *suction line* tipis tidak masalah selama katup ekspansi sudah menyetel *superheat* evaporator dengan benar.</p>
   </details>
@@ -1597,7 +1597,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung kapasitas kondensor, laju massa, pemilihan FPI koil, dan ukuran TXV.</p>
   <h4>Poin bahasan</h4>
-  <p>Data: $Q_L = 15\,\text{kW}$, $T_{\text{evap}} = -4^\circ\text{C}$, $T_{\text{kond}} = 45^\circ\text{C}$, R448A/R134a setara $\text{COP} = 3{,}0$, $\Delta T_{\text{amb}} = 35^\circ\text{C}$, *subcooling* $6\,\text{K}$. Rujukan inti: [S1] (Bab 39), [S2] (Bab 2).</p>
+  <p>Data: $Q_L = 15\,\text{kW}$, $T_{\text{evap}} = -4^\circ\text{C}$, $T_{\text{kond}} = 45^\circ\text{C}$, R448A/R134a setara $\text{COP} = 3{,}0$, $T_{\text{amb}} = 35^\circ\text{C}$, *subcooling* $6\,\text{K}$. Rujukan inti: [S1] (Bab 39), [S2] (Bab 2).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Parameter hasil: $Q_H$, $Q_a$, FPI koil, tipe TXV.</p>
   <h4>Rumus &amp; prosedur</h4>
