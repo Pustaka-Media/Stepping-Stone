@@ -9,7 +9,7 @@
 <p><strong>Catatan:</strong> Menempatkan komponen ekstrem sebagai integrasi lintas sifat mekanik, termal, kimia, dan biaya menggunakan metode Ashby.</p>
   <details>
   <summary><h3>A. Paradigma desain berbasis lingkungan ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Paradigma desain berbasis lingkungan ekstrem.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Paradigma desain berbasis lingkungan ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi beban gabungan (mekanik, suhu, korosi, keausan, dan biokompatibilitas) pada komponen kritis.</p>
   <h4>Poin bahasan</h4><p>Aplikasi material maju jarang ditentukan oleh satu sifat saja, melainkan kombinasi kendala keras dan optimasi indeks kinerja. (Ashby, 2016)</p>
@@ -22,7 +22,7 @@
   </details>
   <details>
   <summary><h3>B. Indeks kinerja material Ashby</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Indeks kinerja material Ashby.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Indeks kinerja material Ashby.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan indeks kekakuan spesifik dan kekuatan spesifik untuk perancangan komponen ringan dan kuat.</p>
   <h4>Poin bahasan</h4><p>Indeks material M = sigma_f / rho (kekuatan) atau M = E^(1/2) / rho (lentur batang) membantu membandingkan kelas material secara objektif. (Ashby, 2016)</p>
@@ -35,7 +35,7 @@
   </details>
   <details>
   <summary><h3>C. Empat kasus utama dalam buku ini</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Empat kasus utama dalam buku ini.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Empat kasus utama dalam buku ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan karakteristik unik implan pinggul, bilah turbin, bantalan rel kereta, dan foil elektronik.</p>
   <h4>Poin bahasan</h4><p>Keempat kasus mewakili empat ekosistem berbeda: tubuh manusia (korosi + kelelahan), mesin jet (suhu ekstrem + rangkak), rel kereta (kontak gelinding + aus), dan elektronik (konduktivitas + presisi). (Callister &amp; Rethwisch, 2018)</p>
@@ -48,7 +48,7 @@
   </details>
   <details>
   <summary><h3>D. Hubungan antara material maju dan pengujian standar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Hubungan antara material maju dan pengujian standar.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Hubungan antara material maju dan pengujian standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan peran standar internasional (ASTM, ISO) dalam kualifikasi komponen bernilai keselamatan tinggi.</p>
   <h4>Poin bahasan</h4><p>Material untuk implan dan pesawat wajib memenuhi batas kimia, struktur mikro, dan uji mekanik terdokumentasi sesuai edisi standar berlaku. (Wagner et al., 2020; ASTM F136; ISO 5832-3)</p>
@@ -61,7 +61,7 @@
   </details>
   <details>
   <summary><h3>E. Batas cakupan terhadap Buku 46 dan Buku 82</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Batas cakupan terhadap Buku 46 dan Buku 82.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Batas cakupan terhadap Buku 46 dan Buku 82.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan posisi Buku 47 pada integrasi empat kasus aplikasi material maju dan metodologi uji.</p>
   <h4>Poin bahasan</h4><p>Fenomena dasar skala nano dibahas pada Buku 46, sedangkan studi kasus material modern lain berada di cabang terkait tanpa mengulang dasar fisika kristal. (Callister &amp; Rethwisch, 2018)</p>
@@ -74,7 +74,7 @@
   </details>
   <details>
   <summary><h3>F. Trade-off biaya, ketersediaan, dan risiko kegagalan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Trade-off biaya, ketersediaan, dan risiko kegagalan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Trade-off biaya, ketersediaan, dan risiko kegagalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi biaya siklus hidup (LCC) dibanding harga beli bahan baku awal.</p>
   <h4>Poin bahasan</h4><p>Untuk komponen kritis seperti bilah turbin atau implan, biaya kegagalan dan penggantian jauh melampaui harga paduan awal. (Ashby, 2016)</p>
@@ -92,7 +92,7 @@
 <p><strong>Catatan:</strong> Menganalisis lingkungan fisiologis tubuh manusia, beban siklik sendi, dan fenomena stress shielding.</p>
   <details>
   <summary><h3>A. Lingkungan kimia dan beban siklik sendi pinggul</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Lingkungan kimia dan beban siklik sendi pinggul.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Lingkungan kimia dan beban siklik sendi pinggul.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung frekuensi beban berjalan tahunan dan memahami sifat korosif cairan tubuh.</p>
   <h4>Poin bahasan</h4><p>Cairan fisiologis mengandung ion klorida (Cl-) pada 37 °C dan pH ~7,4, sementara sendi pinggul menerima sekitar 1 hingga 2 juta siklus beban per tahun. (Wagner et al., 2020)</p>
@@ -105,7 +105,7 @@
   </details>
   <details>
   <summary><h3>B. Definisi biokompatibilitas dan respons jaringan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Definisi biokompatibilitas dan respons jaringan.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Definisi biokompatibilitas dan respons jaringan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan material bioinert, bioaktif, dan biotoleran beserta respons seluler tubuh terhadap implan.</p>
   <h4>Poin bahasan</h4><p>Biokompatibilitas adalah kemampuan material bekerja sesuai fungsi tanpa memicu respons toksik, alergi, atau inflamasi kronis yang merusak. (Wagner et al., 2020)</p>
@@ -118,7 +118,7 @@
   </details>
   <details>
   <summary><h3>C. Modulus elastisitas dan fenomena stress shielding</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Modulus elastisitas dan fenomena stress shielding.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Modulus elastisitas dan fenomena stress shielding.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan risiko resorpsi tulang ketika kekakuan batang implan jauh melampaui tulang kortikal.</p>
   <h4>Poin bahasan</h4><p>Sesuai hukum Wolff, jika batang implan terlalu kaku maka sebagian besar beban dialirkan melalui logam sehingga tulang sekitar melemah dan menipis. (Wagner et al., 2020)</p>
@@ -131,7 +131,7 @@
   </details>
   <details>
   <summary><h3>D. Korosi kelelahan dan fretting di sambungan modular</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Korosi kelelahan dan fretting di sambungan modular.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Korosi kelelahan dan fretting di sambungan modular.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis kerusakan pada leher modular kepala-batang implan akibat kombinasi gesekan mikro dan ion Cl-.</p>
   <h4>Poin bahasan</h4><p>Gerak mikro di sambungan kerucut (taper junction) merusak lapisan oksida pasif dan memicu pelepasan partikel keausan serta retak lelah. (Wagner et al., 2020)</p>
@@ -144,7 +144,7 @@
   </details>
   <details>
   <summary><h3>E. Keausan artikulasi pasangan bola dan mangkuk sendi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Keausan artikulasi pasangan bola dan mangkuk sendi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Keausan artikulasi pasangan bola dan mangkuk sendi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan laju keausan pasangan Co-Cr/UHMWPE, keramik/UHMWPE, dan keramik/keramik.</p>
   <h4>Poin bahasan</h4><p>Partikel aus sub-mikron dari polietilena konvensional dapat memicu osteolisis (pelarutan tulang) yang melonggarkan implan dalam jangka panjang. (Wagner et al., 2020)</p>
@@ -162,7 +162,7 @@
 <p><strong>Catatan:</strong> Membahas metalurgi, standar ASTM/ISO, dan proses pelapisan permukaan pada implan ortopedi modern.</p>
   <details>
   <summary><h3>A. Paduan Ti-6Al-4V ELI dan standar ASTM F136</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Paduan Ti-6Al-4V ELI dan standar ASTM F136.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Paduan Ti-6Al-4V ELI dan standar ASTM F136.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa komposisi kimia, struktur alfa-beta, dan alasan pembatasan ketat atom interstisial oksigen.</p>
   <h4>Poin bahasan</h4><p>Grade ELI (Extra Low Interstitial) membatasi kadar oksigen maksimum 0,13% untuk mempertahankan keuletan dan ketangguhan retak pada beban siklik. (Wagner et al., 2020; ASTM F136; ISO 5832-3)</p>
@@ -175,7 +175,7 @@
   </details>
   <details>
   <summary><h3>B. Paduan kobalt-kromium (Co-Cr-Mo) untuk permukaan aus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Paduan kobalt-kromium (Co-Cr-Mo) untuk permukaan aus.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Paduan kobalt-kromium (Co-Cr-Mo) untuk permukaan aus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan kekerasan dan ketahanan aus paduan Co-Cr-Mo cor maupun tempa.</p>
   <h4>Poin bahasan</h4><p>Karbida kromium halus dalam matriks Co-Cr memberi ketahanan aus dan kekuatan tinggi untuk kepala bola sendi dan komponen lutut. (Wagner et al., 2020)</p>
@@ -188,7 +188,7 @@
   </details>
   <details>
   <summary><h3>C. Pelapis bioaktif hidroksiapatit (HA)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pelapis bioaktif hidroksiapatit (HA).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pelapis bioaktif hidroksiapatit (HA).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan proses penyemprotan plasma termal HA untuk mempercepat pengikatan tulang tanpa semen.</p>
   <h4>Poin bahasan</h4><p>Hidroksiapatit Ca10(PO4)6(OH)2 menyerupai mineral tulang alami sehingga mempercepat osteointegrasi pada minggu-minggu awal pasca-operasi. (Wagner et al., 2020)</p>
@@ -201,7 +201,7 @@
   </details>
   <details>
   <summary><h3>D. Keramik oksida Al2O3 dan ZTA pada kepala sendi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Keramik oksida Al2O3 dan ZTA pada kepala sendi.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Keramik oksida Al2O3 dan ZTA pada kepala sendi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau sifat sangat keras, tahan korosi, dan risiko patah getas keramik medis.</p>
   <h4>Poin bahasan</h4><p>Komposit alumina diperkuat zirkonia (ZTA) meningkatkan ketangguhan retak K_Ic dibanding alumina murni tanpa kehilangan ketahanan ausnya. (Wagner et al., 2020)</p>
@@ -214,7 +214,7 @@
   </details>
   <details>
   <summary><h3>E. Manufaktur aditif (EBM/LPBF) untuk implan berpori</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Manufaktur aditif (EBM/LPBF) untuk implan berpori.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Manufaktur aditif (EBM/LPBF) untuk implan berpori.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pencetakan 3D struktur kisi berpori Ti-6Al-4V untuk menyesuaikan modulus dan merangsang pertumbuhan tulang.</p>
   <h4>Poin bahasan</h4><p>Pori saling terhubung berukuran 300 hingga 600 mikrometer memudahkan vaskularisasi sekaligus menurunkan modulus efektif mendekati tulang trabekular. (Wagner et al., 2020)</p>
@@ -232,7 +232,7 @@
 <p><strong>Catatan:</strong> Membahas kondisi operasi mesin jet/pembangkit listrik, mekanisme rangkak, dan parameter Larson-Miller.</p>
   <details>
   <summary><h3>A. Profil suhu dan tegangan sentrifugal pada bilah turbin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Profil suhu dan tegangan sentrifugal pada bilah turbin.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Profil suhu dan tegangan sentrifugal pada bilah turbin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung tegangan tarik sentrifugal dasar pada akar bilah turbin berputar cepat.</p>
   <h4>Poin bahasan</h4><p>Bilah turbin tahap pertama berputar ribuan rpm di aliran gas 1400 hingga 1600 °C sambil menahan gaya sentrifugal besar di akar bilah. (Reed, 2006)</p>
@@ -245,7 +245,7 @@
   </details>
   <details>
   <summary><h3>B. Deformasi rangkak (creep) di atas 0,4 T_m</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Deformasi rangkak (creep) di atas 0,4 T_m.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Deformasi rangkak (creep) di atas 0,4 T_m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tiga tahap kurva rangkak (primer, sekunder, tersier) dan batas regangan desain.</p>
   <h4>Poin bahasan</h4><p>Pada suhu di atas 0,4 kali titik lebur mutlak (Kelvin), logam melar perlahan secara permanen di bawah beban tetap hingga patah. (Reed, 2006)</p>
@@ -258,7 +258,7 @@
   </details>
   <details>
   <summary><h3>C. Parameter Larson-Miller (LMP) untuk prediksi umur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Parameter Larson-Miller (LMP) untuk prediksi umur.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Parameter Larson-Miller (LMP) untuk prediksi umur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan LMP untuk menukar waktu uji panjang dengan kenaikan suhu uji laboratorium yang lebih singkat.</p>
   <h4>Poin bahasan</h4><p>Hubungan LMP = T × (C + log t_r) memungkinkan estimasi umur pecah ribuan jam dari pengujian laboratorium ratusan jam. (Reed, 2006)</p>
@@ -271,7 +271,7 @@
   </details>
   <details>
   <summary><h3>D. Oksidasi panas dan korosi panas (hot corrosion)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Oksidasi panas dan korosi panas (hot corrosion).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Oksidasi panas dan korosi panas (hot corrosion).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan serangan oksigen serta endapan garam sulfat dari bahan bakar pada suhu tinggi.</p>
   <h4>Poin bahasan</h4><p>Oksidasi membentuk kerak oksida pelindung tipis (Al2O3 atau Cr2O3), sedangkan garam Na2SO4 dapat melarutkan kerak pelindung tersebut. (Reed, 2006)</p>
@@ -284,7 +284,7 @@
   </details>
   <details>
   <summary><h3>E. Kelelahan termomekanis (TMF) saat start-stop</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kelelahan termomekanis (TMF) saat start-stop.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Kelelahan termomekanis (TMF) saat start-stop.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan siklus beban mekanis dan suhu sefasa (in-phase) versus berlawanan fasa (out-of-phase).</p>
   <h4>Poin bahasan</h4><p>Setiap kali mesin dinyalakan dan dimatikan, perbedaan suhu antara tepi tipis dan inti tebal bilah memicu tegangan termal siklik. (Reed, 2006)</p>
@@ -302,7 +302,7 @@
 <p><strong>Catatan:</strong> Membahas mikrostruktur gamma/gamma-prime, pengecoran terarah, dan menghilangkan batas butir.</p>
   <details>
   <summary><h3>A. Struktur dua fasa gamma dan gamma-prime</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Struktur dua fasa gamma dan gamma-prime.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Struktur dua fasa gamma dan gamma-prime.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan alasan anomalinya kekuatan superalloy Ni yang justru naik atau bertahan hingga ~800 °C.</p>
   <h4>Poin bahasan</h4><p>Presipitat teratur gamma-prime (Ni3Al, struktur L1_2) dalam matriks gamma FCC memaksa dislokasi bergerak berpasangan sehingga tahan geser pada suhu tinggi. (Reed, 2006)</p>
@@ -315,7 +315,7 @@
   </details>
   <details>
   <summary><h3>B. Peran unsur paduan berat (Re, W, Ta, Co)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peran unsur paduan berat (Re, W, Ta, Co).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Peran unsur paduan berat (Re, W, Ta, Co).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi fungsi penambahan renium dan wolfram dalam memperlambat difusi rangkak.</p>
   <h4>Poin bahasan</h4><p>Unsur refraktori berat seperti Re dan W memperlambat difusi atom dan menstabilkan jaringan gamma-prime terhadap penggumpalan (rafting). (Reed, 2006)</p>
@@ -328,7 +328,7 @@
   </details>
   <details>
   <summary><h3>C. Evolusi coran: equiaxed, columnar, hingga kristal tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evolusi coran: equiaxed, columnar, hingga kristal tunggal.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Evolusi coran: equiaxed, columnar, hingga kristal tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan alasan penghapusan batas butir transversal untuk memperpanjang umur rangkak.</p>
   <h4>Poin bahasan</h4><p>Batas butir yang tegak lurus sumbu tegangan menjadi jalur utama kavitasi rangkak dan geser batas butir pada suhu tinggi. (Reed, 2006)</p>
@@ -341,7 +341,7 @@
   </details>
   <details>
   <summary><h3>D. Cacat pengecoran dan pengujian integritas SX</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Cacat pengecoran dan pengujian integritas SX.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Cacat pengecoran dan pengujian integritas SX.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali cacat freckle, sliver, dan porositas mikro serta cara mendeteksinya sebelum dirakit.</p>
   <h4>Poin bahasan</h4><p>Cacat orientasi kristal di atas batas toleransi (umumnya ~10° hingga 15°) atau inklusi keramik inti dapat memicu retak dini. (Reed, 2006)</p>
@@ -354,7 +354,7 @@
   </details>
   <details>
   <summary><h3>E. Pendinginan internal film dan batas kemampuan logam</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pendinginan internal film dan batas kemampuan logam.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Pendinginan internal film dan batas kemampuan logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana udara kompresor dialirkan melalui saluran rumit di dalam bilah untuk menurunkan suhu logam.</p>
   <h4>Poin bahasan</h4><p>Saluran pendingin serpentin dan lubang film cooling di permukaan menjaga suhu logam tetap di bawah suhu gas pembakaran. (Reed, 2006)</p>
@@ -372,7 +372,7 @@
 <p><strong>Catatan:</strong> Membahas sistem pelapis multilapis keramik-logam yang melindungi bilah turbin dari panas gas ekstrem.</p>
   <details>
   <summary><h3>A. Arsitektur empat lapis sistem TBC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Arsitektur empat lapis sistem TBC.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Arsitektur empat lapis sistem TBC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan fungsi substrat superalloy, bond coat, lapisan oksida TGO, dan top coat keramik YSZ.</p>
   <h4>Poin bahasan</h4><p>Top coat keramik menurunkan gradien suhu, bond coat menyamakan ekspansi dan menyediakan aluminium, sedangkan TGO menjadi perekat alami sekaligus titik rawan lepas. (Reed, 2006)</p>
@@ -385,7 +385,7 @@
   </details>
   <details>
   <summary><h3>B. Mengapa YSZ (7 hingga 8% Y2O3) menjadi standar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Mengapa YSZ (7 hingga 8% Y2O3) menjadi standar.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Mengapa YSZ (7 hingga 8% Y2O3) menjadi standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan rendahnya konduktivitas termal, ketangguhan stabilisasi fasa t', dan koefisien ekspansi termal tinggi YSZ.</p>
   <h4>Poin bahasan</h4><p>Penambahan 7 hingga 8% berat Y2O3 menstabilkan fasa tetragonal (t') tahan transformasi martensitik merusak saat siklus pemanasan-pendinginan. (Reed, 2006)</p>
@@ -398,7 +398,7 @@
   </details>
   <details>
   <summary><h3>C. Proses deposisi APS versus EB-PVD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Proses deposisi APS versus EB-PVD.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Proses deposisi APS versus EB-PVD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan struktur pipih berpori (APS) dan struktur kolom (EB-PVD) beserta aplikasinya.</p>
   <h4>Poin bahasan</h4><p>EB-PVD menumbuhkan kolom vertikal tahan regangan termal tinggi untuk bilah berputar, sedangkan APS lebih murah untuk dinding ruang bakar. (Reed, 2006)</p>
@@ -411,7 +411,7 @@
   </details>
   <details>
   <summary><h3>D. Peran bond coat (MCrAlY atau Pt-Al) dan pertumbuhan TGO</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peran bond coat (MCrAlY atau Pt-Al) dan pertumbuhan TGO.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Peran bond coat (MCrAlY atau Pt-Al) dan pertumbuhan TGO.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis bagaimana ketebalan oksida Al2O3 yang terus tumbuh memicu tegangan tekan dan retak delaminasi.</p>
   <h4>Poin bahasan</h4><p>Bond coat memasok ion Al untuk menumbuhkan TGO tipis yang melindungi substrat, namun bila tebal TGO melampaui batas kritis (sekitar 5 hingga 10 mikrometer) risiko lepas melonjak. (Reed, 2006)</p>
@@ -424,7 +424,7 @@
   </details>
   <details>
   <summary><h3>E. Serangan CMAS dan tren pelapis suhu lebih tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Serangan CMAS dan tren pelapis suhu lebih tinggi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Serangan CMAS dan tren pelapis suhu lebih tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal ancaman debu silikat cair (CMAS) yang menempel di bilah pesawat dan alternatif selain YSZ.</p>
   <h4>Poin bahasan</h4><p>Debu pasir gurun dan abu vulkanik melebur sekitar 1200 °C, meresap ke pori TBC, lalu membuatnya kaku dan retak saat mesin mendingin. (Reed, 2006)</p>
@@ -442,7 +442,7 @@
 <p><strong>Catatan:</strong> Membahas tegangan kontak Hertzian, kelelahan kontak gelinding (RCF), dan alasan keunggulan baja bainit modern.</p>
   <details>
   <summary><h3>A. Tegangan kontak Hertzian roda-rel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tegangan kontak Hertzian roda-rel.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Tegangan kontak Hertzian roda-rel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsentrasi tegangan tekan sangat tinggi pada area kontak kecil antara roda baja dan kepala rel.</p>
   <h4>Poin bahasan</h4><p>Area kontak sebesar koin menanggung beban gandar puluhan ton sehingga menghasilkan tegangan kontak di atas 1 GPa tepat di bawah permukaan. (Callister &amp; Rethwisch, 2018)</p>
@@ -455,7 +455,7 @@
   </details>
   <details>
   <summary><h3>B. Kelelahan kontak gelinding (RCF) dan head checking</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kelelahan kontak gelinding (RCF) dan head checking.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Kelelahan kontak gelinding (RCF) dan head checking.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali fenomena retak mikro dangkal akibat gesekan gelinding-selip berulang di tikungan.</p>
   <h4>Poin bahasan</h4><p>Kombinasi beban normal besar dan traksi tangensial memicu deformasi plastis berulang (ratcheting) hingga lahir retak miring head checking dan spalling. (Callister &amp; Rethwisch, 2018)</p>
@@ -468,7 +468,7 @@
   </details>
   <details>
   <summary><h3>C. Baja perlit versus baja bainit tanpa karbida</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Baja perlit versus baja bainit tanpa karbida.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Baja perlit versus baja bainit tanpa karbida.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan ketangguhan retak, kekerasan, dan ketahanan RCF antara baja perlit konvensional dan bainit modern.</p>
   <h4>Poin bahasan</h4><p>Baja bainit tanpa karbida (carbide-free bainite) memadukan bilah ferit halus dengan austenit sisa stabil yang bertransformasi menjadi martensit saat tertekan (efek TRIP). (Callister &amp; Rethwisch, 2018)</p>
@@ -481,7 +481,7 @@
   </details>
   <details>
   <summary><h3>D. Kebersihan baja dan bahaya inklusi non-logam</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kebersihan baja dan bahaya inklusi non-logam.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Kebersihan baja dan bahaya inklusi non-logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran inklusi oksida/sulfida keras sebagai titik awal retak lelah di bawah permukaan.</p>
   <h4>Poin bahasan</h4><p>Inklusi Al2O3 kaku bertindak sebagai pemusat tegangan internal yang memicu retak lelah bawah permukaan pada tekanan kontak tinggi. (Callister &amp; Rethwisch, 2018)</p>
@@ -494,13 +494,13 @@
   </details>
   <details>
   <summary><h3>E. Bantalan gelinding (bearing) kereta dan baja 52100/bainit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Bantalan gelinding (bearing) kereta dan baja 52100/bainit.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Bantalan gelinding (bearing) kereta dan baja 52100/bainit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau spesifikasi baja bantalan as roda kereta (baja krom karbon tinggi AISI 52100 dan bainit).</p>
   <h4>Poin bahasan</h4><p>Bantalan as roda membutuhkan kekerasan tinggi (~58 hingga 62 HRC) untuk menahan beban kontak sekaligus ketangguhan agar tidak pecah saat benturan sambungan rel. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>AISI 52100 (1% C, 1,5% Cr); L_10 = umur lelah (90% bertahan).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih austempering bainit bila diperlukan ketangguhan retak dan toleransi kontaminasi lebih tinggi. 2. Jaga pelumasan bebas air.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jalur kereta berkecepatan tinggi, kegagalan satu bantalan as roda akibat kelelahan atau pelumas kering dapat memicu panas berlebih dan anjloknya gerbong. Hitung peningkatan umur teoritis L_10 jika beban dinamis ekuivalen P diturunkan separuh (untuk bantalan rol p=10/3, rasio (2)^(10/3)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jalur kereta berkecepatan tinggi, kegagalan satu bantalan as roda akibat kelelahan atau pelumas kering dapat memicu panas berlebih dan anjloknya gerbong. Contoh terhitung: jika beban dinamis ekuivalen P diturunkan separuh (faktor 0,5) pada bantalan rol (p = 10/3), maka umur teoritis L_10 meningkat sebesar (2)^(10/3) ≈ 10,08 kali lipat. Hitung rasio peningkatan L_10 jika P diturunkan menjadi 0,8 kali semula.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada sisi material bantalan kereta.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 7 dan membuka strategi manufaktur Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pelumasan hanya soal mengurangi panas tanpa pengaruh pada ketahanan lelah kontak.</p>
@@ -512,7 +512,7 @@
 <p><strong>Catatan:</strong> Membahas austempering, pendinginan terarah kepala rel, dan pengaruh tegangan sisa tekan.</p>
   <details>
   <summary><h3>A. Pendinginan terarah kepala rel (head-hardening)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pendinginan terarah kepala rel (head-hardening).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Pendinginan terarah kepala rel (head-hardening).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan proses pendinginan udara bertekanan pada kepala rel panas untuk memperoleh perlit sangat halus.</p>
   <h4>Poin bahasan</h4><p>Kepala rel yang keras tahan aus dipadukan dengan badan dan kaki rel yang lebih lunak namun tangguh menahan beban lentur dan getaran. (Callister &amp; Rethwisch, 2018)</p>
@@ -525,7 +525,7 @@
   </details>
   <details>
   <summary><h3>B. Austempering untuk memperoleh struktur bainit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Austempering untuk memperoleh struktur bainit.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Austempering untuk memperoleh struktur bainit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan profil suhu penahanan isotermal di atas suhu M_s untuk menghasilkan bainit ulet.</p>
   <h4>Poin bahasan</h4><p>Pendinginan cepat ke bak garam atau penahanan terprogram (sekitar 220 hingga 350 °C) mencegah pembentukan perlit maupun martensit getas. (Callister &amp; Rethwisch, 2018)</p>
@@ -538,7 +538,7 @@
   </details>
   <details>
   <summary><h3>C. Tegangan sisa tekan dan shot peening</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tegangan sisa tekan dan shot peening.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Tegangan sisa tekan dan shot peening.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran tegangan sisa tekan permukaan dalam menghambat pembukaan dan perambatan retak lelah.</p>
   <h4>Poin bahasan</h4><p>Lapisan permukaan bertegangan tekan memaksa beban tarik luar bekerja lebih keras sebelum menghasilkan tegangan tarik netto. (Callister &amp; Rethwisch, 2018)</p>
@@ -551,7 +551,7 @@
   </details>
   <details>
   <summary><h3>D. Pengelasan sambungan rel dan risiko zona HAZ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengelasan sambungan rel dan risiko zona HAZ.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pengelasan sambungan rel dan risiko zona HAZ.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perubahan mikrostruktur pada las termit dan las flash-butt di sepanjang jalur kereta.</p>
   <h4>Poin bahasan</h4><p>Zona pengaruh panas (HAZ) yang terlalu lunak akan cepat cekung (battered weld), sedangkan zona terlalu keras rawan retak getas. (Callister &amp; Rethwisch, 2018)</p>
@@ -564,7 +564,7 @@
   </details>
   <details>
   <summary><h3>E. Pelapisan keras dan manajemen gesekan jalan rel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pelapisan keras dan manajemen gesekan jalan rel.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Pelapisan keras dan manajemen gesekan jalan rel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi penggunaan pelumas modifikasi gesekan (friction modifier) untuk menekan keausan roda-rel.</p>
   <h4>Poin bahasan</h4><p>Mengontrol koefisien gesekan di rentang optimal menjaga traksi pengereman tetap aman sekaligus memangkas keausan dan kebisingan di tikungan. (Callister &amp; Rethwisch, 2018)</p>
@@ -582,20 +582,20 @@
 <p><strong>Catatan:</strong> Membahas kebutuhan konduktivitas, kelenturan tekuk, dan proses elektrodeposisi foil tembaga ultra-tipis.</p>
   <details>
   <summary><h3>A. Peran foil tembaga pada PCB dan kolektor arus baterai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peran foil tembaga pada PCB dan kolektor arus baterai.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Peran foil tembaga pada PCB dan kolektor arus baterai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kebutuhan foil tembaga pada papan sirkuit cetak (PCB) versus kolektor arus anoda baterai litium-ion.</p>
   <h4>Poin bahasan</h4><p>PCB memerlukan daya rekat tinggi ke substrat resin dan ketahanan etsa halus, sedangkan baterai memerlukan ketipisan ekstrem (6 hingga 10 mikrometer) dan keseragaman ketebalan. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>IACS = International Annealed Copper Standard (100% IACS = 5,8×10^7 S/m).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan ketebalan target (oz/ft^2 untuk PCB atau mikrometer untuk baterai). 2. Periksa syarat konduktivitas dan kuat tarik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada baterai kendaraan listrik, memangkas tebal foil tembaga dari 10 mikrometer menjadi 6 mikrometer mengurangi massa tembaga mati sebesar 40% dan menaikkan rapat energi sel. Hitung massa 1 m^2 foil Cu (rho = 8960 kg/m^3) setebal 6 mikrometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada baterai kendaraan listrik, memangkas tebal foil tembaga dari 10 mikrometer menjadi 6 mikrometer mengurangi massa tembaga mati sebesar 40% dan menaikkan rapat energi sel. Contoh terhitung: massa 1 m^2 foil Cu (rho = 8960 kg/m^3) setebal 6 mikrometer (6×10^-6 m) adalah 8960 × 6×10^-6 = 0,0538 kg (53,8 g/m^2). Bandingkan dengan massa 1 m^2 foil setebal 10 mikrometer.</p>
   <h4>Batas Cakupan</h4><p>Pengantar aplikasi elektronik dalam Buku 47.</p>
   <h4>Keterkaitan</h4><p>Membuka studi kasus keempat (Bab 9-10).</p>
   <h4>Kesalahan umum</h4><p>Menyamakan spesifikasi foil tembaga atap bangunan dengan foil elektronik presisi.</p>
   </details>
   <details>
   <summary><h3>B. Tembaga murni tinggi (OFHC dan electrolytic tough pitch)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tembaga murni tinggi (OFHC dan electrolytic tough pitch).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Tembaga murni tinggi (OFHC dan electrolytic tough pitch).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengaruh pengotor terlarut (P, Fe, As, O) terhadap lonjakan resistivitas listrik tembaga.</p>
   <h4>Poin bahasan</h4><p>Atom pengotor yang larut dalam kisi tembaga menghamburkan elektron konduksi sehingga menurunkan %IACS secara drastis sesuai aturan Matthiessen. (Callister &amp; Rethwisch, 2018)</p>
@@ -608,7 +608,7 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan foil ED (Electrodeposited) dan RA (Rolled Annealed)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Perbedaan foil ED (Electrodeposited) dan RA (Rolled Annealed).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Perbedaan foil ED (Electrodeposited) dan RA (Rolled Annealed).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan mikrostruktur butir kolom (ED) versus butir equiaxed/pipih (RA) pada ketahanan tekuk.</p>
   <h4>Poin bahasan</h4><p>Foil ED dibuat dengan pelapisan listrik kontinu pada drum titanium sehingga ekonomis dan tipis, sedangkan foil RA unggul pada kelelahan lentur sirkuit fleksibel. (Callister &amp; Rethwisch, 2018)</p>
@@ -621,7 +621,7 @@
   </details>
   <details>
   <summary><h3>D. Pengendalian kekasaran permukaan dan efek kulit (skin effect)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengendalian kekasaran permukaan dan efek kulit (skin effect).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pengendalian kekasaran permukaan dan efek kulit (skin effect).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa sinyal frekuensi tinggi (5G/radar) menuntut foil tembaga ultra-halus.</p>
   <h4>Poin bahasan</h4><p>Pada frekuensi GHz, arus listrik hanya mengalir di kulit luar konduktor sehingga kekasaran permukaan foil memperpanjang jalur arus dan menaikkan rugi sinyal. (Callister &amp; Rethwisch, 2018)</p>
@@ -634,7 +634,7 @@
   </details>
   <details>
   <summary><h3>E. Perlakuan permukaan anti-oksidasi dan promosi adhesi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Perlakuan permukaan anti-oksidasi dan promosi adhesi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Perlakuan permukaan anti-oksidasi dan promosi adhesi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau pelapisan penghalang tipis (seng, nikel, kromat/silan) agar tembaga tidak teroksidasi dan menempel kuat pada resin.</p>
   <h4>Poin bahasan</h4><p>Oksida tembaga rapuh dapat menyebabkan delaminasi papan PCB saat proses penyolderan suhu tinggi (~260 °C). (Callister &amp; Rethwisch, 2018)</p>
@@ -652,7 +652,7 @@
 <p><strong>Catatan:</strong> Membahas kerutan, robekan, kelelahan lentur, dan ketahanan elektrokimia foil tembaga ultra-tipis.</p>
   <details>
   <summary><h3>A. Pengaruh kekasaran dan lubang jarum (pinhole)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengaruh kekasaran dan lubang jarum (pinhole).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Pengaruh kekasaran dan lubang jarum (pinhole).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis cacat pinhole pada foil 6 mikrometer yang memicu kebocoran pelarut atau hubungan singkat baterai.</p>
   <h4>Poin bahasan</h4><p>Satu lubang mikro berdiameter beberapa mikrometer dapat menggagalkan satu gulungan panjang foil kolektor arus. (Callister &amp; Rethwisch, 2018)</p>
@@ -665,7 +665,7 @@
   </details>
   <details>
   <summary><h3>B. Kelelahan lentur dan struktur tekstur kristal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kelelahan lentur dan struktur tekstur kristal.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Kelelahan lentur dan struktur tekstur kristal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana orientasi butir (tekstur kubus) memperpanjang umur tekuk sirkuit fleksibel.</p>
   <h4>Poin bahasan</h4><p>Retak lelah pada foil tipis merambat sangat cepat mengikuti batas butir bila tegangan tarik lokal terlalu tinggi. (Callister &amp; Rethwisch, 2018)</p>
@@ -678,7 +678,7 @@
   </details>
   <details>
   <summary><h3>C. Korosi galvanik dan migrasi ion tembaga</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Korosi galvanik dan migrasi ion tembaga.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Korosi galvanik dan migrasi ion tembaga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis risiko pertumbuhan dendrit tembaga (CAF) pada papan PCB lembap bertegangan tinggi.</p>
   <h4>Poin bahasan</h4><p>Di bawah kelembapan tinggi dan medan listrik searah, ion Cu dapat bermigrasi antar-jalur dan membentuk filamen penyebab korsleting. (Callister &amp; Rethwisch, 2018)</p>
@@ -691,7 +691,7 @@
   </details>
   <details>
   <summary><h3>D. Ekspansi termal dan delaminasi PCB berlapis banyak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Ekspansi termal dan delaminasi PCB berlapis banyak.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Ekspansi termal dan delaminasi PCB berlapis banyak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan koefisien ekspansi termal (CTE) tembaga terhadap resin FR-4 arah sumbu Z.</p>
   <h4>Poin bahasan</h4><p>Perbedaan CTE memicu tegangan geser di lubang berlapis (via) setiap kali perangkat mengalami siklus panas-dingin. (Callister &amp; Rethwisch, 2018)</p>
@@ -704,7 +704,7 @@
   </details>
   <details>
   <summary><h3>E. Rekayasa daur ulang tembaga elektronik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Rekayasa daur ulang tembaga elektronik.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Rekayasa daur ulang tembaga elektronik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kemudahan pemulihan dan pemurnian ulang tembaga murni tinggi dari limbah PCB dan baterai.</p>
   <h4>Poin bahasan</h4><p>Tembaga dari foil dapat didaur ulang dengan pemurnian elektrolitik hingga kembali mencapai standar 99,99% tanpa kehilangan sifat konduktivitas. (Ashby, 2016)</p>
@@ -722,7 +722,7 @@
 <p><strong>Catatan:</strong> Menyandingkan mekanisme penguatan, mode gagal, suhu kerja, dan biaya dari keempat komponen Buku 47.</p>
   <details>
   <summary><h3>A. Matriks perbandingan sifat dan lingkungan kerja</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Matriks perbandingan sifat dan lingkungan kerja.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Matriks perbandingan sifat dan lingkungan kerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel perbandingan kuantitatif antara implan, bilah turbin, bantalan rel, dan foil elektronik.</p>
   <h4>Poin bahasan</h4><p>Keempat komponen beroperasi pada rentang suhu (-40 °C hingga 1500 °C), tegangan, dan prioritas keandalan yang kontras. (Ashby, 2016)</p>
@@ -735,7 +735,7 @@
   </details>
   <details>
   <summary><h3>B. Kesamaan strategi rekayasa permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kesamaan strategi rekayasa permukaan.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Kesamaan strategi rekayasa permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan pola umum bahwa permukaan sering menanggung beban berbeda dari inti komponen.</p>
   <h4>Poin bahasan</h4><p>Memisahkan tugas inti (menahan beban/aliran arus) dari tugas permukaan (biokompatibel/tahan panas/tahan aus/tahan oksidasi) memberi solusi paling efisien. (Callister &amp; Rethwisch, 2018)</p>
@@ -748,7 +748,7 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan filosofi desain aman (fail-safe vs safe-life)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Perbedaan filosofi desain aman (fail-safe vs safe-life).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Perbedaan filosofi desain aman (fail-safe vs safe-life).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan komponen yang tidak boleh gagal sama sekali dari komponen yang diinspeksi berkala.</p>
   <h4>Poin bahasan</h4><p>Bilah turbin dan implan mengutamakan desain safe-life dengan faktor keselamatan ketat, sedangkan rel kereta menggabungkan inspeksi NDT berkala (damage-tolerant). (Ashby, 2016)</p>
@@ -761,7 +761,7 @@
   </details>
   <details>
   <summary><h3>D. Dampak kemurnian bahan baku pada kinerja ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Dampak kemurnian bahan baku pada kinerja ekstrem.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Dampak kemurnian bahan baku pada kinerja ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi mengapa pengotor tingkat ppm sangat menentukan pada implan, superalloy, baja bantalan, dan foil Cu.</p>
   <h4>Poin bahasan</h4><p>Oksigen berlebih merapuhkan titanium, belerang merusak adhesi TBC, oksida kasar memicu retak bantalan, dan fosfor menurunkan konduktivitas tembaga. (Callister &amp; Rethwisch, 2018)</p>
@@ -774,7 +774,7 @@
   </details>
   <details>
   <summary><h3>E. Strategi manufaktur presisi dan penghematan limbah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Strategi manufaktur presisi dan penghematan limbah.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Strategi manufaktur presisi dan penghematan limbah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan proses dekat bentuk akhir (near-net-shape) terhadap pemesinan subtraktif tradisional.</p>
   <h4>Poin bahasan</h4><p>Untuk paduan mahal seperti titanium dan superalloy, pemotongan balok besar menghasilkan rasio buy-to-fly tinggi dan limbah mahal. (Ashby, 2016)</p>
@@ -792,7 +792,7 @@
 <p><strong>Catatan:</strong> Menyusun alur kerja terstruktur dari spesifikasi fungsi hingga prototipe siap uji.</p>
   <details>
   <summary><h3>A. Tahap 1: Menerjemahkan kebutuhan sistem ke spesifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahap 1: Menerjemahkan kebutuhan sistem ke spesifikasi.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Tahap 1: Menerjemahkan kebutuhan sistem ke spesifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah pernyataan kebutuhan kabur menjadi batas numerik yang dapat diuji.</p>
   <h4>Poin bahasan</h4><p>Ganti istilah kualitatif seperti 'tahan lama' menjadi target terukur seperti 'tahan 20 juta siklus pada 3 kN di larutan NaCl 0,9%'. (Ashby, 2016)</p>
@@ -805,7 +805,7 @@
   </details>
   <details>
   <summary><h3>B. Tahap 2: Penyaringan kandidat dan matriks keputusan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahap 2: Penyaringan kandidat dan matriks keputusan.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Tahap 2: Penyaringan kandidat dan matriks keputusan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan pembobotan kriteria (weighted matrix) untuk memilih 2 hingga 3 kandidat final.</p>
   <h4>Poin bahasan</h4><p>Setelah menyaring bahan yang gagal memenuhi kendala wajib, gunakan bobot objektif untuk menimbang indeks kinerja, biaya, dan kemudahan pasokan. (Ashby, 2016)</p>
@@ -818,7 +818,7 @@
   </details>
   <details>
   <summary><h3>C. Tahap 3: Memeriksa kompatibilitas proses manufaktur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahap 3: Memeriksa kompatibilitas proses manufaktur.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Tahap 3: Memeriksa kompatibilitas proses manufaktur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan kandidat terpilih benar-benar dapat dibentuk menjadi geometri yang dirancang secara ekonomis.</p>
   <h4>Poin bahasan</h4><p>Paduan super kuat yang tidak bisa dicor, ditempa, atau dimesin pada toleransi gambar kerja bukan kandidat layak. (Ashby, 2016)</p>
@@ -831,7 +831,7 @@
   </details>
   <details>
   <summary><h3>D. Tahap 4: Validasi pemasok dan rantai pasok</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahap 4: Validasi pemasok dan rantai pasok.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Tahap 4: Validasi pemasok dan rantai pasok.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan bahan baku memenuhi spesifikasi konsisten dari pemasok tepercaya yang tersertifikasi.</p>
   <h4>Poin bahasan</h4><p>Material maju sering memiliki pemasok terbatas di seluruh dunia sehingga risiko kelangkaan (single source) harus dimitigasi sejak awal. (Ashby, 2016)</p>
@@ -844,7 +844,7 @@
   </details>
   <details>
   <summary><h3>E. Tahap 5: Prototipe, iterasi, dan dokumentasi desain</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahap 5: Prototipe, iterasi, dan dokumentasi desain.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tahap 5: Prototipe, iterasi, dan dokumentasi desain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum proses uji coba prototipe bertahap sebelum pelepasan produksi massal.</p>
   <h4>Poin bahasan</h4><p>Catatan seluruh keputusan pemilihan, pengecualian standar, dan hasil uji menjadi basis pertanggungjawaban jika terjadi kegagalan di lapangan. (Ashby, 2016)</p>
@@ -862,20 +862,20 @@
 <p><strong>Catatan:</strong> Membahas pengujian mekanik, kelelahan, rangkak, dan biokompatibilitas yang memvalidasi desain.</p>
   <details>
   <summary><h3>A. Uji tarik, impak, dan ketangguhan retak (K_Ic)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji tarik, impak, dan ketangguhan retak (K_Ic).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Uji tarik, impak, dan ketangguhan retak (K_Ic).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sifat deformasi kuasistatik dari ketahanan terhadap perambatan retak cepat.</p>
   <h4>Poin bahasan</h4><p>Untuk komponen kritis seperti rel dan implan, nilai kekuatan tarik tinggi harus didampingi ketangguhan retak memadai agar tidak patah mendadak. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>ASTM E8 (tarik); ASTM E23 (Charpy); ASTM E399 (K_Ic).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih geometri spesimen standar sesuai tebal produk. 2. Laporkan suhu uji dan arah orientasi spesimen (L/T).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengukuran K_Ic memastikan ukuran retak kritis a_c = (K_Ic / [Y×sigma])^2 / pi masih cukup besar agar dapat dideteksi saat inspeksi berkala. Hitung a_c (asumsi Y=1,12) bila K_Ic = 50 MPa·m^1/2 dan sigma = 400 MPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengukuran K_Ic memastikan ukuran retak kritis a_c = (K_Ic / [Y×sigma])^2 / pi masih cukup besar agar dapat dideteksi saat inspeksi berkala. Contoh terhitung: untuk K_Ic = 50 MPa·m^1/2, sigma = 400 MPa, dan Y = 1,12, diperoleh a_c = (50 / [1,12 × 400])^2 / pi = (0,1116)^2 / 3,1416 ≈ 0,00397 m (3,97 mm). Hitung a_c apabila tegangan kerja dinaikkan menjadi 500 MPa.</p>
   <h4>Batas Cakupan</h4><p>Pengantar parameter uji standar; kalibrasi alat dibahas di Buku 48.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 11C secara kuantitatif.</p>
   <h4>Kesalahan umum</h4><p>Mengira ketangguhan Charpy selalu berbanding lurus dengan elongasi tarik.</p>
   </details>
   <details>
   <summary><h3>B. Uji kelelahan siklus tinggi dan rendah (S-N &amp; epsilon-N)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji kelelahan siklus tinggi dan rendah (S-N &amp; epsilon-N).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Uji kelelahan siklus tinggi dan rendah (S-N &amp; epsilon-N).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kurva S-N untuk komponen berbeban tinggi berfrekuensi cepat serta uji korosi-lelah.</p>
   <h4>Poin bahasan</h4><p>Batas lelah logam dapat turun drastis ketika diuji di dalam larutan garam fisiologis atau pada suhu tinggi dibanding udara kering ruang. (Callister &amp; Rethwisch, 2018)</p>
@@ -888,7 +888,7 @@
   </details>
   <details>
   <summary><h3>C. Uji rangkak dan simulasi siklus termal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji rangkak dan simulasi siklus termal.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Uji rangkak dan simulasi siklus termal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan pengaturan tungku uji rangkak suhu tinggi serta uji ketahanan pengelupasan TBC (thermal shock).</p>
   <h4>Poin bahasan</h4><p>Pengujian siklus pemanasan-pendinginan berulang mengevaluasi umur lelah TGO dan ketahanan spallation sistem pelapis turbin. (Reed, 2006)</p>
@@ -901,7 +901,7 @@
   </details>
   <details>
   <summary><h3>D. Pengujian biokompatibilitas (seri ISO 10993)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengujian biokompatibilitas (seri ISO 10993).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pengujian biokompatibilitas (seri ISO 10993).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali tahapan evaluasi keselamatan biologis material implan sebelum uji klinis.</p>
   <h4>Poin bahasan</h4><p>Evaluasi meliputi sitotoksisitas, sensitisasi, iritasi, hemokompatibilitas, dan respons implantasi jaringan sesuai kontak serta durasi pakai. (Wagner et al., 2020)</p>
@@ -914,13 +914,13 @@
   </details>
   <details>
   <summary><h3>E. Validasi keausan dan tribologi (pin-on-disk / simulator)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Validasi keausan dan tribologi (pin-on-disk / simulator).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Validasi keausan dan tribologi (pin-on-disk / simulator).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan uji skrining sederhana dengan simulator sendi atau roda-rel skala penuh.</p>
   <h4>Poin bahasan</h4><p>Laju keausan sangat sensitif terhadap kekasaran, pelumas, beban, dan kecepatan sehingga uji skrining awal harus diikuti uji simulator representatif. (Wagner et al., 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Laju keausan spesifik k = V_aus / (F × s) (mm^3/N·m).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur kehilangan volume/massa secara presisi. 2. Identifikasi mekanisme aus (abrasif, adhesif, lelah, korosif) melalui SEM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulator sendi pinggul bergerak dalam tiga dimensi dengan pelumas serum sapi untuk mendekati kondisi tubuh nyata. Hitung laju keausan spesifik jika volume aus 0,5 mm^3 terjadi pada gaya 100 N sepanjang jarak geser 1000 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulator sendi pinggul bergerak dalam tiga dimensi dengan pelumas serum sapi untuk mendekati kondisi tubuh nyata. Contoh terhitung: jika volume aus V = 0,5 mm^3 pada gaya normal F = 100 N sepanjang jarak geser s = 1000 m, maka k = 0,5 / (100 × 1000) = 5,0×10^-6 mm^3/(N·m). Hitung k bila jarak geser diperpanjang menjadi 2500 m dengan volume aus 1,0 mm^3.</p>
   <h4>Batas Cakupan</h4><p>Prinsip uji tribologi tingkat aplikasi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 2E dan Bab 7B.</p>
   <h4>Kesalahan umum</h4><p>Mengekstrapolasi koefisien gesek uji kering ke kondisi terlumasi.</p>
@@ -932,7 +932,7 @@
 <p><strong>Catatan:</strong> Membahas metode inspeksi lapangan tanpa merusak komponen pada pesawat, rel kereta, dan perangkat produksi.</p>
   <details>
   <summary><h3>A. Pengujian ultrasonik (UT) untuk cacat internal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengujian ultrasonik (UT) untuk cacat internal.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Pengujian ultrasonik (UT) untuk cacat internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara gelombang suara frekuensi tinggi memantul dari retak bawah permukaan rel atau porositas bilah.</p>
   <h4>Poin bahasan</h4><p>UT memungkinkan pemeriksaan cepat rel kereta terpasang memakai kereta inspeksi khusus maupun pengecekan sambungan las. (Callister &amp; Rethwisch, 2018)</p>
@@ -945,7 +945,7 @@
   </details>
   <details>
   <summary><h3>B. Radiografi sinar-X dan CT industri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Radiografi sinar-X dan CT industri.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Radiografi sinar-X dan CT industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan rongga internal, inklusi padat, dan ketebalan dinding saluran pendingin bilah turbin.</p>
   <h4>Poin bahasan</h4><p>CT scan industri merekonstruksi citra 3D bagian dalam komponen cetak 3D atau coran rumit tanpa memotongnya. (Reed, 2006)</p>
@@ -958,7 +958,7 @@
   </details>
   <details>
   <summary><h3>C. Uji penetrant cair (FPI) dan partikel magnetik (MPI)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji penetrant cair (FPI) dan partikel magnetik (MPI).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Uji penetrant cair (FPI) dan partikel magnetik (MPI).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan pemeriksaan cacat terbuka permukaan pada logam non-magnetik vs feromagnetik.</p>
   <h4>Poin bahasan</h4><p>FPI efektif mendeteksi retak permukaan pada titanium dan superalloy nikel, sedangkan MPI sangat cepat untuk rel dan poros baja feromagnetik. (Callister &amp; Rethwisch, 2018)</p>
@@ -971,7 +971,7 @@
   </details>
   <details>
   <summary><h3>D. Uji arus eddy (ECT) untuk permukaan dan pelapis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji arus eddy (ECT) untuk permukaan dan pelapis.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Uji arus eddy (ECT) untuk permukaan dan pelapis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan induksi elektromagnetik untuk mendeteksi retak dangkal dan mengukur tebal pelapis tipis.</p>
   <h4>Poin bahasan</h4><p>ECT bekerja cepat tanpa kuplan cair dan mampu memeriksa lapisan TBC tipis serta retak tepi roda/rel dari dekat. (Callister &amp; Rethwisch, 2018)</p>
@@ -984,7 +984,7 @@
   </details>
   <details>
   <summary><h3>E. Pemantauan kondisi kontinu (SHM)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pemantauan kondisi kontinu (SHM).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Pemantauan kondisi kontinu (SHM).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pergeseran dari inspeksi terjadwal menuju pemantauan sensor langsung saat operasi.</p>
   <h4>Poin bahasan</h4><p>Sensor suhu inframerah, getaran, dan pendeteksi panas bantalan rel (hot box detector) memberi peringatan dini sebelum terjadi kegagalan. (Ashby, 2016)</p>
@@ -1002,7 +1002,7 @@
 <p><strong>Catatan:</strong> Mempelajari pola kegagalan implan, bilah turbin, dan rel kereta untuk mencegah pengulangan kesalahan.</p>
   <details>
   <summary><h3>A. Metodologi analisis kegagalan (root cause analysis)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Metodologi analisis kegagalan (root cause analysis).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Metodologi analisis kegagalan (root cause analysis).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun langkah sistematis dari pelestarian bukti patah hingga identifikasi akar masalah.</p>
   <h4>Poin bahasan</h4><p>Pemeriksaan dimulai dari dokumentasi lapangan, makro-fraktografi, mikro-fraktografi SEM, uji kimia/kekerasan, hingga simulasi ulang kondisi operasi. (Callister &amp; Rethwisch, 2018)</p>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>B. Pelajaran kegagalan implan: korosi fretting dan osteolisis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pelajaran kegagalan implan: korosi fretting dan osteolisis.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Pelajaran kegagalan implan: korosi fretting dan osteolisis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kasus pelonggaran implan akibat partikel aus polietilena dan korosi celah taper.</p>
   <h4>Poin bahasan</h4><p>Temuan kegagalan historis mendorong peralihan dari PE konvensional ke XLPE serta peningkatan toleransi sambungan kerucut modular. (Wagner et al., 2020)</p>
@@ -1028,7 +1028,7 @@
   </details>
   <details>
   <summary><h3>C. Pelajaran kegagalan bilah turbin: TGO, CMAS, dan resonansi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pelajaran kegagalan bilah turbin: TGO, CMAS, dan resonansi.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pelajaran kegagalan bilah turbin: TGO, CMAS, dan resonansi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis faktor pemicu spallation TBC, panas berlebih lokal, dan getaran resonansi bilah.</p>
   <h4>Poin bahasan</h4><p>Penyumbatan lubang pendingin kecil oleh debu dapat menaikkan suhu logam lokal ratusan derajat dan memicu rangkak serta lepasnya bilah dalam waktu singkat. (Reed, 2006)</p>
@@ -1041,7 +1041,7 @@
   </details>
   <details>
   <summary><h3>D. Pelajaran kegagalan rel: patah getas dan inklusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pelajaran kegagalan rel: patah getas dan inklusi.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pelajaran kegagalan rel: patah getas dan inklusi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau pelajaran insiden rel patah akibat retak kelelahan kontak (gauge corner cracking) yang tak terdeteksi.</p>
   <h4>Poin bahasan</h4><p>Kasus patah rel serius menegaskan pentingnya batas interval penggerindaan preventif, kebersihan baja, dan pengawasan ultrasonik sambungan las. (Callister &amp; Rethwisch, 2018)</p>
@@ -1054,7 +1054,7 @@
   </details>
   <details>
   <summary><h3>E. Budaya belajar dari kegagalan dan standar keselamatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Budaya belajar dari kegagalan dan standar keselamatan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Budaya belajar dari kegagalan dan standar keselamatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan dokumentasi transparan dan pembaruan standar industri setelah investigasi kegagalan.</p>
   <h4>Poin bahasan</h4><p>Banyak standar ASTM, ISO, dan pedoman penerbangan lahir langsung dari pelajaran penyelidikan kegagalan masa lalu. (Ashby, 2016)</p>
@@ -1072,7 +1072,7 @@
 <p><strong>Catatan:</strong> Mengevaluasi jejak karbon, ketersediaan unsur kritis, dan tantangan ekonomi sirkular paduan tinggi.</p>
   <details>
   <summary><h3>A. Unsur kritis (critical raw materials) pada material maju</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Unsur kritis (critical raw materials) pada material maju.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Unsur kritis (critical raw materials) pada material maju.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi risiko pasokan unsur seperti kobalt, renium, niobium, dan yttrium.</p>
   <h4>Poin bahasan</h4><p>Konsentrasi penambangan unsur langka di sedikit negara menciptakan kerentanan harga dan pasokan bagi turbin serta alat kesehatan. (Ashby, 2016)</p>
@@ -1085,7 +1085,7 @@
   </details>
   <details>
   <summary><h3>B. Jejak energi primer (embodied energy) titanium dan superalloy</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Jejak energi primer (embodied energy) titanium dan superalloy.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Jejak energi primer (embodied energy) titanium dan superalloy.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan energi produksi titanium (proses Kroll) terhadap baja dan aluminium.</p>
   <h4>Poin bahasan</h4><p>Pembuatan spons titanium memerlukan energi jauh lebih tinggi dibanding baja, namun penghematan berat pesawat sepanjang puluhan tahun dapat mengimbanginya. (Ashby, 2016)</p>
@@ -1098,7 +1098,7 @@
   </details>
   <details>
   <summary><h3>C. Daur ulang superalloy dan pemisahan pelapis TBC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Daur ulang superalloy dan pemisahan pelapis TBC.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Daur ulang superalloy dan pemisahan pelapis TBC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan tantangan pemisahan lapisan keramik dan bond coat sebelum peleburan ulang bilah turbin.</p>
   <h4>Poin bahasan</h4><p>Pencampuran kontaminan keramik atau oksida pada lelehan superalloy baru dapat merusak sifat rangkak secara fatal. (Reed, 2006)</p>
@@ -1111,7 +1111,7 @@
   </details>
   <details>
   <summary><h3>D. Sterilisasi, keamanan, dan akhir pakai implan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Sterilisasi, keamanan, dan akhir pakai implan.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Sterilisasi, keamanan, dan akhir pakai implan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau regulasi ketat bahwa implan bekas eksplantasi tidak dipakai ulang secara langsung dan cara pengelolaan limbah medisnya.</p>
   <h4>Poin bahasan</h4><p>Implan bekas yang telah mengalami jutaan siklus lelah dan terpapar jaringan biologis wajib ditangani sebagai limbah medis sesuai regulasi sebelum potensi daur ulang logam. (Wagner et al., 2020)</p>
@@ -1124,7 +1124,7 @@
   </details>
   <details>
   <summary><h3>E. Standar lingkungan dan kepatuhan produk masa depan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Standar lingkungan dan kepatuhan produk masa depan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Standar lingkungan dan kepatuhan produk masa depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali arah pembatasan zat berbahaya (RoHS, REACH) dan kewajiban paspor produk digital.</p>
   <h4>Poin bahasan</h4><p>Industri elektronik dan manufaktur berat semakin diwajibkan melacak asal material, kandungan zat terlarang, serta instruksi daur ulang. (Ashby, 2016)</p>
@@ -1142,7 +1142,7 @@
 <p><strong>Catatan:</strong> Meninjau inovasi generasi berikut untuk implan, turbin hidrogen/CMC, perkeretaapian, dan elektronik.</p>
   <details>
   <summary><h3>A. Biomaterial masa depan: beta-Ti modulus rendah dan logam terdegradasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Biomaterial masa depan: beta-Ti modulus rendah dan logam terdegradasi.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Biomaterial masa depan: beta-Ti modulus rendah dan logam terdegradasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal paduan beta-titanium tanpa V/Al dan paduan magnesium yang larut bertahap di tubuh.</p>
   <h4>Poin bahasan</h4><p>Paduan beta-Ti (misal Ti-Nb-Ta-Zr) menekan modulus mendekati ~60 GPa, sementara implan Mg dirancang mendukung patah tulang lalu larut setelah tulang sembuh. (Wagner et al., 2020)</p>
@@ -1155,7 +1155,7 @@
   </details>
   <details>
   <summary><h3>B. Turbin generasi berikut: CMC SiC/SiC dan bahan bakar hidrogen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Turbin generasi berikut: CMC SiC/SiC dan bahan bakar hidrogen.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Turbin generasi berikut: CMC SiC/SiC dan bahan bakar hidrogen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan bobot ringan dan tahan suhu tinggi komposit matriks keramik di atas 1200 °C.</p>
   <h4>Poin bahasan</h4><p>CMC SiC/SiC menurunkan bobot hingga dua pertiga dibanding superalloy Ni sekaligus memangkas kebutuhan udara pendingin secara besar-besaran. (Reed, 2006)</p>
@@ -1168,7 +1168,7 @@
   </details>
   <details>
   <summary><h3>C. Kereta api masa depan dan pemeliharaan prediktif AI</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kereta api masa depan dan pemeliharaan prediktif AI.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Kereta api masa depan dan pemeliharaan prediktif AI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pemanfaatan baja bainit generasi baru, rel tahan korosi pesisir, dan prediksi umur berbasis data sensor.</p>
   <h4>Poin bahasan</h4><p>Kombinasi sensor getaran/suara dan model pembelajaran mesin memungkinkan penggantian rel tepat sebelum memasuki fase kritis retak. (Ashby, 2016)</p>
@@ -1181,7 +1181,7 @@
   </details>
   <details>
   <summary><h3>D. Foil ultra-tipis dan elektronik berdaya tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Foil ultra-tipis dan elektronik berdaya tinggi.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Foil ultra-tipis dan elektronik berdaya tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan transisi menuju foil Cu di bawah 5 mikrometer dan substrat konduktif termal tinggi untuk kendaraan listrik.</p>
   <h4>Poin bahasan</h4><p>Semakin rapatnya daya elektronik menuntut keseimbangan antara ketipisan foil, kuat tarik agar tidak sobek di mesin gulung, serta pembuangan panas efisien. (Callister &amp; Rethwisch, 2018)</p>
@@ -1194,7 +1194,7 @@
   </details>
   <details>
   <summary><h3>E. Sinergi manufaktur aditif dan desain berbasis data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Sinergi manufaktur aditif dan desain berbasis data.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Sinergi manufaktur aditif dan desain berbasis data.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat bagaimana cetak 3D logam dan simulasi mempercepat kustomisasi implan pasien serta saluran pendingin turbin.</p>
   <h4>Poin bahasan</h4><p>Bentuk organik internal yang mustahil dibuat lewat pengecoran atau pemesinan kini dapat dioptimalkan secara komputasi untuk memaksimalkan kinerja. (Ashby, 2016)</p>
@@ -1212,7 +1212,7 @@
 <p><strong>Catatan:</strong> Menyintesis pembelajaran seluruh rumpun Metalurgi Serbuk dan Material Maju serta menjembatani ke pengujian terakreditasi Buku 48.</p>
   <details>
   <summary><h3>A. Sintesis empat studi kasus material maju</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Sintesis empat studi kasus material maju.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Sintesis empat studi kasus material maju.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum hubungan antara beban kerja, pemilihan paduan, rekayasa permukaan, dan standar uji dari keempat kasus.</p>
   <h4>Poin bahasan</h4><p>Keberhasilan komponen kritis menuntut keselarasan penuh antara mikrostruktur inti, perlindungan permukaan, ketertelusuran standar, dan strategi inspeksi. (Callister &amp; Rethwisch, 2018)</p>
@@ -1225,7 +1225,7 @@
   </details>
   <details>
   <summary><h3>B. Daftar periksa penentuan material sebelum produksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Daftar periksa penentuan material sebelum produksi.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Daftar periksa penentuan material sebelum produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan sepuluh pertanyaan wajib yang harus dijawab insinyur sebelum menyetujui gambar kerja.</p>
   <h4>Poin bahasan</h4><p>Pertanyaan mencakup kejelasan standar edisi terbaru, batas pengotor, kompatibilitas manufaktur, metode NDT, bukti uji lingkungan asli, dan rencana akhir pakai. (Ashby, 2016)</p>
@@ -1238,7 +1238,7 @@
   </details>
   <details>
   <summary><h3>C. Menutup rumpun Metalurgi Serbuk dan Material Maju</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Menutup rumpun Metalurgi Serbuk dan Material Maju.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Menutup rumpun Metalurgi Serbuk dan Material Maju.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan seluruh buku rumpun dari prinsip serbuk, kompaksi, sintering, material nano (Buku 46), hingga aplikasi makro (Buku 47).</p>
   <h4>Poin bahasan</h4><p>Dari serbuk mikro-nano hingga komponen bernilai keselamatan tinggi, mutu akhir selalu dikendalikan oleh komposisi, struktur mikro, cacat, dan proses termal. (Callister &amp; Rethwisch, 2018)</p>
@@ -1251,7 +1251,7 @@
   </details>
   <details>
   <summary><h3>D. Jembatan ke Buku 48: pentingnya akreditasi laboratorium</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Jembatan ke Buku 48: pentingnya akreditasi laboratorium.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Jembatan ke Buku 48: pentingnya akreditasi laboratorium.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa seluruh angka sifat material, sertifikat MTC, dan hasil NDT harus berasal dari laboratorium tepercaya.</p>
   <h4>Poin bahasan</h4><p>Keputusan penerimaan implan, bilah turbin, atau rel tidak bernilai hukum dan teknis apabila data ujinya tidak memiliki ketertelusuran standar dan estimasi ketidakpastian. (ISO/IEC 17025:2017)</p>
@@ -1264,13 +1264,13 @@
   </details>
   <details>
   <summary><h3>E. Evaluasi integratif akhir Buku 47</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evaluasi integratif akhir Buku 47.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Evaluasi integratif akhir Buku 47.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan tugas ringkas merancang rekomendasi material, pelapis, proses, dan pengujian untuk satu skenario baru.</p>
   <h4>Poin bahasan</h4><p>Pembaca diminta memadukan metode seleksi Ashby, pemilihan material ruah/permukaan, identifikasi mode gagal, dan daftar uji kualifikasi standar. (Ashby, 2016)</p>
   <h4>Definisi &amp; notasi</h4><p>Studi kasus evaluasi mandiri menyeluruh.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih satu komponen kritis (misal cakram rem kereta cepat atau katup turbin uap). 2. Tetapkan dua kendala wajib, satu indeks kinerja, satu kandidat utama + pelapis, mode gagal utama, dan dua metode NDT/uji verifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi apakah pasangan bilah superalloy dengan pelapis YSZ 250 mikrometer pada fluks 1,2 MW/m^2 (k = 1,5 W/m·K) mampu menurunkan suhu permukaan logam sebesar 200 °C, lalu usulkan penyesuaian tebal lapisan jika diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada fluks panas q = 1,2 MW/m^2, tebal t = 250 mikrometer (2,5×10^-4 m), dan k = 1,5 W/(m·K), diperoleh Delta T = (1,2×10^6 × 2,5×10^-4) / 1,5 = 200 °C (memenuhi target tepat di batas desain). Hitung tebal minimum apabila target penurunan suhu dinaikkan menjadi 240 °C.</p>
   <h4>Batas Cakupan</h4><p>Penutup keseluruhan Buku 47.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 47.</p>
   <h4>Kesalahan umum</h4><p>Memberi rekomendasi material tunggal tanpa memikirkan risiko kegagalan dan metode verifikasinya.</p>
@@ -1285,4 +1285,8 @@
 <li>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). Materials Science and Engineering: An Introduction (10th ed.). Wiley. ISBN 978-1-119-40549-8.</li>
 <li>ASTM F136 / ISO 5832-3. Wrought Titanium-6Aluminum-4Vanadium ELI (Extra Low Interstitial) Alloy for Surgical Implant Applications.</li>
 <li>ISO/IEC 17025:2017. General requirements for the competence of testing and calibration laboratories. ISO/IEC.</li>
+<li>ASTM F75, F1537, &amp; F3001. Standar Paduan Co-Cr-Mo Cor/Tempa dan Ti-6Al-4V ELI untuk Manufaktur Aditif Implan Bedah.</li>
+<li>ASTM E8/E8M, E23, E399, E139, &amp; E45. Standar Uji Tarik, Impak Charpy, Ketangguhan Retak K_Ic, Rangkak, dan Kebersihan Inklusi Baja.</li>
+<li>ISO 7206 &amp; ISO 10993-1. Standar Uji Kelelahan Implan Sendi Pinggul dan Evaluasi Biologis Alat Kesehatan.</li>
+<li>EN 10204:2004. Metallic products: Types of inspection documents (2.2, 3.1, 3.2).</li>
 </ul>
