@@ -1068,7 +1068,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung jeda sebagai t<sub>jeda</sub> = waktu mulai aging − waktu akhir quench, dengan kedua waktu dicatat pada acuan jam yang sama. Bandingkan sifat hasil uji terhadap spesifikasi dan batas kendali internal yang disetujui. Bila jeda melampaui batas, tahan produk dan ikuti disposisi teknis resmi; jangan mengoreksi hasil dengan persentase penurunan yang tidak divalidasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Quench selesai pukul 08.15 dan pemanasan aging dimulai pukul 12.45 pada hari yang sama. Jeda adalah 4 jam 30 menit atau 225 menit. <strong>Latihan:</strong> Quench selesai pukul 07.40 dan aging dimulai pukul 10.10. Hitung jedanya. <em>(Petunjuk/kunci: 2 jam 30 menit atau 150 menit.)</em></p>
+<p><strong>Contoh:</strong> Quench selesai pukul 08.15 dan pemanasan aging dimulai pukul 12.45 pada hari yang sama. Jeda adalah 4 jam 30 menit atau 270 menit. <strong>Latihan:</strong> Quench selesai pukul 07.40 dan aging dimulai pukul 10.10. Hitung jedanya. <em>(Petunjuk/kunci: 2 jam 30 menit atau 150 menit.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas jeda proses dan respons 6061-T6, bukan penetapan batas waktu universal atau metode pemulihan produk yang melampaui batas. Persetujuan harus merujuk spesifikasi dan prosedur terkualifikasi; teori penuaan umum pada Buku 29/41 tidak diulang.</p>
 <h4>Keterkaitan</h4>
@@ -1120,7 +1120,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika alat konduktivitas menampilkan nilai dalam MS/m dan faktor konversi yang digunakan adalah 0,5800 MS/m per %IACS, maka %IACS = konduktivitas terukur dalam MS/m ÷ 0,5800. Gunakan faktor dan metode yang dinyatakan alat atau prosedur terkendali. Untuk lini, tetapkan titik ukur, lakukan pengulangan sesuai prosedur, telaah sebaran dan tren, lalu tahan produk bila batas penerimaan terlampaui. Konversi kekerasan antar-skala hanya boleh dilakukan dengan tabel yang sesuai material dan metode, bukan dengan asumsi kesetaraan langsung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Pembacaan 23,2 MS/m menghasilkan 23,2 ÷ 0,5800 = 40,0 %IACS, yang wajar untuk aluminium 6061 untuk aluminium dan menandakan bahwa asumsi satuan, faktor, atau pembacaan alat harus diperiksa sebelum keputusan mutu dibuat. <strong>Latihan:</strong> Dengan faktor yang sama, pembacaan 24,94 MS/m setara dengan berapa %IACS? <em>(Petunjuk/kunci: 0,232 ÷ 0,5800 = 43,0 %IACS.)</em></p>
+<p><strong>Contoh:</strong> Pembacaan 23,2 MS/m menghasilkan 23,2 ÷ 0,5800 = 40,0 %IACS, yang wajar untuk paduan aluminium 6061 dan dapat digunakan sebagai bagian pemantauan mutu sesuai prosedur yang berlaku. <strong>Latihan:</strong> Dengan faktor yang sama, pembacaan 24,94 MS/m setara dengan berapa %IACS? <em>(Petunjuk/kunci: 24,94 ÷ 0,5800 = 43,0 %IACS.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pemantauan kualitas dan penanganan data pada lini produksi, bukan penetapan batas penerimaan universal. Nilai batas harus berasal dari spesifikasi material, gambar, atau prosedur yang disetujui. Kalibrasi laboratorium dan pengujian mekanis formal berada di luar pembahasan rinci ini.</p>
 <h4>Keterkaitan</h4>
@@ -1826,7 +1826,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk pendekatan geometri sederhana dengan sumbu netral di tengah tebal, regangan tarik permukaan nominal dapat diperkirakan sebagai ε ≈ t/(2R + t). Persamaan ini merupakan pendekatan, bukan kriteria penerimaan uji. Siapkan kupon dengan arah yang ditetapkan, haluskan tepi tanpa mengubah kondisi material, tekuk pada mandrel yang ditentukan, lalu periksa permukaan tarik dengan metode inspeksi yang disyaratkan. Untuk ukuran butir, siapkan penampang representatif, etsa sesuai prosedur metalografi, dan laporkan metode serta lokasi pengukuran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Kupon setebal 2,0 mm dibengkokkan pada radius dalam 6,0 mm. Regangan tarik permukaan nominalnya diperkirakan sebagai 1,2/(2 × 4,8 + 1,2) = 1,2/10,8 = 0,1429, atau 14,29%. <strong>Latihan:</strong> Kupon setebal 2,0 mm dibengkokkan pada radius dalam 9,0 mm. Hitung regangan nominal dengan pendekatan yang sama. <em>(Petunjuk/kunci: 2,0/(18,0 + 2,0) = 0,10, atau 10%.)</em></p>
+<p><strong>Contoh:</strong> Kupon setebal 2,0 mm dibengkokkan pada radius dalam 6,0 mm. Regangan tarik permukaan nominalnya diperkirakan sebagai 2,0/(2 × 6,0 + 2,0) = 2,0/14,0 = 0,1429, atau 14,29%. <strong>Latihan:</strong> Kupon setebal 2,0 mm dibengkokkan pada radius dalam 9,0 mm. Hitung regangan nominal dengan pendekatan yang sama. <em>(Petunjuk/kunci: 2,0/(18,0 + 2,0) = 0,10, atau 10%.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menjelaskan prinsip evaluasi, bukan kriteria penerimaan universal untuk semua paduan, produk, atau aplikasi dirgantara. Metode dan batas lulus-gagal harus mengikuti spesifikasi produk, dokumen proses, dan standar uji yang berlaku; aspek persyaratan aplikasi dapat ditautkan dengan Buku 29 dan Buku 41.</p>
 <h4>Keterkaitan</h4>
@@ -2213,7 +2213,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk perbandingan sederhana, laju pendinginan rata-rata dapat dihitung sebagai R = (T<sub>awal</sub> − T<sub>akhir</sub>)/t. Nilai ini tidak mewakili kurva suhu-waktu lengkap dan tidak cukup untuk menetapkan kesetaraan metalurgi. Prosedur yang benar mengidentifikasi paduan dan kondisi awal, menetapkan media serta batas waktu transfer menurut spesifikasi, mengendalikan beban dan agitasi bila disyaratkan, lalu memeriksa distorsi dan sifat yang relevan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Dalam pengukuran ilustratif, benda turun dari 540 °C ke 120 °C dalam 14 s. Laju pendinginan rata-ratanya adalah (500 − 100)/20 = 30,0 °C/s. Angka tersebut tidak membuktikan bahwa media atau siklus itu sesuai untuk paduan tertentu. <strong>Latihan:</strong> Suhu turun dari 450 °C ke 150 °C dalam 30 s. Berapa laju pendinginan rata-ratanya? <em>(Petunjuk/kunci: 10 °C/s.)</em></p>
+<p><strong>Contoh:</strong> Dalam pengukuran ilustratif, benda turun dari 540 °C ke 120 °C dalam 14 s. Laju pendinginan rata-ratanya adalah (540 − 120)/14 = 30,0 °C/s. Angka tersebut tidak membuktikan bahwa media atau siklus itu sesuai untuk paduan tertentu. <strong>Latihan:</strong> Suhu turun dari 450 °C ke 150 °C dalam 30 s. Berapa laju pendinginan rata-ratanya? <em>(Petunjuk/kunci: 10 °C/s.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak memberikan tabel media atau laju quench produksi untuk tiap paduan. Siklus aluminium harus mengikuti spesifikasi yang berlaku, termasuk AMS 2770R untuk bagian tempa dan AMS 2771 untuk bagian cor bila sesuai; perlakuan Cu-Be dan titanium memerlukan rujukan material tersendiri. Ketentuan NASA PRC-2002 hanya berlaku bila ditetapkan oleh persyaratan pekerjaan terkait.</p>
 <h4>Keterkaitan</h4>
