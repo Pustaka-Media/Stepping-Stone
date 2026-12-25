@@ -230,7 +230,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur luas setiap titik cacat dan jumlahkan persentasenya terhadap luas total. 2. Jika melebihi 0,5% atau 10 cm²/titik, komponen wajib di-strip dan dicelup ulang. 3. Pastikan tebal perbaikan mencapai ≥ 100 μm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah balok baja berluas total 4 m² (40.000 cm²) memiliki batas maksimum total area perbaikan 0,5% × 40.000 = 200 cm² dengan ukuran tiap titik tidak boleh lebih dari 10 cm². Latihan: Sebutkan metode perbaikan yang diizinkan ISO 1461:2022 pada area bekas pengelasan di lapangan.</p>
   <h4>Batas Cakupan</h4><p>Subbab 3E fokus pada kriteria penerimaan inspeksi pabrik (≤ 0,5% &amp; ≤ 10 cm²/titik); prosedur perbaikan kerusakan mekanis di lapangan dibahas pada Bab 15C, sedangkan formula cat di Buku 21.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan cacat pelapisan Bab 12 dengan standar inspeksi penerimaan.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan cacat pelapisan Bab 11 dengan standar inspeksi penerimaan.</p>
   <h4>Kesalahan umum</h4><p>Menambal area telanjang selebar 300 cm² memakai semprotan cat seng kaleng tipis 20 μm lalu meloloskan inspeksi.</p>
   </details>
 </details>
@@ -326,7 +326,7 @@
   <p><strong>Catatan:</strong> Rumus kuantitatif utama untuk memprediksi berapa lama benda kerja harus direndam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung massa logam terendapkan m = (I · t · M) / (n · F) dan ketebalan rata-rata lapisan dengan efisiensi arus η.</p>
-  <h4>Poin bahasan</h4><p>Hukum Faraday menyatakan massa logam yang mengendap berbanding lurus dengan total muatan listrik (I × t): m = η · (I · t · M) / (n · F), dengan F = 96.485 C/mol konstanta Faraday, M massa molar logam (g/mol), n valensi ion, dan η efisiensi arus katoda (hampir 95–99% pada nikel/seng tertentu, namun hanya ~15–25% pada krom heksavalen) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Hukum Faraday menyatakan massa logam yang mengendap berbanding lurus dengan total muatan listrik (I × t): m = η · (I · t · M) / (n · F), dengan F = 96.485 C/mol konstanta Faraday, M massa molar logam (g/mol), n valensi ion, dan η efisiensi arus katoda (hampir 95–99% pada nikel/seng tertentu, namun hanya ~15–25% pada krom heksavalen) (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>I arus (A); t waktu (s); M massa molar (g/mol); n valensi; F = 96.485 C/mol; efisiensi arus η.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung massa endapan teoretis m = (I · t · M) / (n · F). 2. Kalikan efisiensi arus η. 3. Bagi dengan (kerapatan ρ × luas permukaan A) untuk memperoleh ketebalan rata-rata.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengendapan nikel (M = 58,69 g/mol, n = 2) dengan arus I = 10 A selama t = 1 jam (3.600 s) pada efisiensi 100% menghasilkan massa m = 10,95 g. Latihan: Jika efisiensi arus nikel aktual adalah 95% dan luas permukaan benda kerja 0,05 m² (500 cm², ρ_Ni = 8,91 g/cm³), hitung ketebalan rata-rata lapisan dalam μm.</p>
@@ -339,7 +339,7 @@
   <p><strong>Catatan:</strong> Mengapa tepi benda selalu lebih tebal dan bagian dalam lubang pipa hampir tidak terlapisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fenomena penumpukan arus di tepi tajam (dog-boning) dan arti throwing power larutan plating.</p>
-  <h4>Poin bahasan</h4><p>Garis arus listrik cenderung berkumpul di sudut luar tajam dan menjauhi bagian dalam ceruk/lubang (efek sangkar Faraday). Akibatnya, lapisan di tepi menjadi sangat tebal sementara dasar lubang tetap tipis atau telanjang. Kemampuan larutan menghasilkan tebal yang merata di geometri rumit disebut throwing power (krom terkenal sangat buruk; nikel dan seng alkalin lebih baik) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Garis arus listrik cenderung berkumpul di sudut luar tajam dan menjauhi bagian dalam ceruk/lubang (efek sangkar Faraday). Akibatnya, lapisan di tepi menjadi sangat tebal sementara dasar lubang tetap tipis atau telanjang. Kemampuan larutan menghasilkan tebal yang merata di geometri rumit disebut throwing power (krom terkenal sangat buruk; nikel dan seng alkalin lebih baik) (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Throwing power; efek dog-boning; anoda bantu (auxiliary anode).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bulatkan seluruh sudut luar tajam dan hindari lubang buntu terlalu dalam. 2. Gunakan anoda bantu atau perisai arus (robber/thief) untuk meratakan ketebalan pada komponen rumit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pelapisan silinder hidrolik bagian dalam, anoda panjang khusus dimasukkan tepat ke tengah sumbu lubang agar lapisan krom merata di sepanjang dinding dalam. Latihan: Mengapa pelapisan krom keras menuntut jarak anoda dan desain rak (jig) yang jauh lebih presisi dibanding pelapisan seng barrel?</p>
@@ -352,7 +352,7 @@
   <p><strong>Catatan:</strong> Dua cara produksi massal: menggantung komponen besar satu per satu atau memutar ribuan baut sekaligus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keuntungan, keterbatasan, dan aplikasi tipikal rack plating terhadap barrel plating.</p>
-  <h4>Poin bahasan</h4><p>Barrel plating memutar ribuan komponen kecil (baut, mur, ring) di dalam drum berlubang sehingga biaya per unit sangat murah dan hasil seragam merata tanpa bekas jepitan rak. Rack plating menggantung komponen besar, rapuh, atau berpermukaan estetika tinggi (trim otomotif, rangka) pada rak khusus agar tidak saling tergores dan rapat arus mudah dikendalikan (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Barrel plating memutar ribuan komponen kecil (baut, mur, ring) di dalam drum berlubang sehingga biaya per unit sangat murah dan hasil seragam merata tanpa bekas jepitan rak. Rack plating menggantung komponen besar, rapuh, atau berpermukaan estetika tinggi (trim otomotif, rangka) pada rak khusus agar tidak saling tergores dan rapat arus mudah dikendalikan (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Rack plating; barrel plating; kontak listrik dan bekas rak.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan barrel untuk komponen kecil kokoh yang toleran benturan ringan. 2. Gunakan rack untuk komponen besar, panjang, tipis, atau berpermukaan cermin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelapisan seng untuk 50.000 baut M8 dikerjakan efisien di barrel plating, sedangkan pelapisan krom dekoratif pada gagang pintu mobil wajib menggunakan rack plating. Latihan: Sebutkan satu risiko teknis bila komponen pegas tipis dimasukkan ke dalam drum barrel plating yang penuh baut berat.</p>
@@ -365,7 +365,7 @@
   <p><strong>Catatan:</strong> Mengapa baut kelas 10.9 dan 12.9 bisa putus tiba-tiba beberapa jam setelah dipasang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan sumber masuknya hidrogen atomik selama electroplating dan keharusan baking pelepas hidrogen.</p>
-  <h4>Poin bahasan</h4><p>Selama pembersihan asam dan electroplating (ketika efisiensi katoda di bawah 100%), sebagian energi arus mengurai air membentuk gas hidrogen yang masuk sebagai atom H ke dalam kisi baja berkekuatan tinggi (di atas ~1.000 MPa / ~32 HRC). Atom H menumpuk di area tegangan puncak dan memicu patah getas tertunda. Pemanggangan segera (baking ~190–220 °C selama beberapa jam pasca-plating) mengeluarkan hidrogen tersebut (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Selama pembersihan asam dan electroplating (ketika efisiensi katoda di bawah 100%), sebagian energi arus mengurai air membentuk gas hidrogen yang masuk sebagai atom H ke dalam kisi baja berkekuatan tinggi (di atas ~1.000 MPa / ~32 HRC). Atom H menumpuk di area tegangan puncak dan memicu patah getas tertunda. Pemanggangan segera (baking ~190–220 °C selama beberapa jam pasca-plating) mengeluarkan hidrogen tersebut (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Penggetasan hidrogen (hydrogen embrittlement); baking pasca-plating; batas kekerasan kritis ~32–35 HRC.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi baut/pegas berkekuatan tinggi (kelas 10.9/12.9). 2. Wajibkan baking segera (biasanya dalam 1–4 jam setelah plating selesai) atau ganti ke pelapisan mekanis/zinc-flake bebas hidrogen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Banyak spesifikasi otomotif melarang electroplating seng tradisional pada baut suspensi kelas 12.9 dan mewajibkan pelapisan zinc flake (dip-spin) yang tidak melibatkan arus elektrolisis berhidrogen. Latihan: Mengapa penundaan pemanggangan baking terlalu lama setelah plating menurunkan efektivitas pencegahan retak hidrogen?</p>
@@ -383,7 +383,7 @@
   <p><strong>Catatan:</strong> Rahasia di balik kilap bumper dan keran air: bukan krom tebal, melainkan nikel di bawahnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran masing-masing lapisan pada sistem Cu–Ni–Cr (dekoratif) di mana krom sangat tipis (~0,25–0,5 μm).</p>
-  <h4>Poin bahasan</h4><p>Pada produk yang disebut awam &#x27;dilapis krom&#x27; (seperti keran kamar mandi, knalpot motor, dan emblem mobil), pelindung korosi utama sebenarnya adalah lapisan nikel (10–35 μm, sering lapis ganda semi-bright + bright nickel). Lapisan krom paling atas sangat tipis (0,25–0,5 μm) berfungsi memberi kilap kebiruan khas, mencegah noda pudar (tarnish) nikel, dan menambah tahan gores ringan (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Pada produk yang disebut awam &#x27;dilapis krom&#x27; (seperti keran kamar mandi, knalpot motor, dan emblem mobil), pelindung korosi utama sebenarnya adalah lapisan nikel (10–35 μm, sering lapis ganda semi-bright + bright nickel). Lapisan krom paling atas sangat tipis (0,25–0,5 μm) berfungsi memberi kilap kebiruan khas, mencegah noda pudar (tarnish) nikel, dan menambah tahan gores ringan (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Lapisan multi-layer Ni–Cr; semi-bright nickel vs bright nickel; tebal krom dekoratif (0,25–0,5 μm).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan total ketebalan nikel mencukupi lingkungan (interior kering vs eksterior hujan). 2. Jaga kualitas nikel semi-bright di bawah agar potensi korosi menyebar mendatar bukan menembus ke baja.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Keran air kuningan yang hanya dilapisi krom langsung tanpa lapisan nikel bawah akan cepat bernoda dan terkelupas dalam hitungan bulan. Latihan: Sebutkan dua fungsi lapisan krom ultra-tipis di atas lapisan nikel dekoratif.</p>
@@ -409,7 +409,7 @@
   <p><strong>Catatan:</strong> Solusi ketika geometri rumit berlubang dalam tidak sanggup dijangkau arus listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan pelapisan nikel–fosfor tanpa arus listrik (autocatalytic) dibandingkan electroplating nikel biasa.</p>
-  <h4>Poin bahasan</h4><p>Electroless nickel plating (ENP, paduan Ni–P) memanfaatkan reduksi kimia otomatis (natrium hipofosfit) tanpa listrik eksternal. Keunggulan luar biasanya adalah ketebalan 100% seragam di semua permukaan — baik tepi tajam maupun dinding dalam lubang pipa panjang — serta ketahanan korosi tinggi (kadar fosfor tinggi 10–12% P) dan kekerasan meningkat tajam pasca-baking (~900–1.000 HV) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Electroless nickel plating (ENP, paduan Ni–P) memanfaatkan reduksi kimia otomatis (natrium hipofosfit) tanpa listrik eksternal. Keunggulan luar biasanya adalah ketebalan 100% seragam di semua permukaan — baik tepi tajam maupun dinding dalam lubang pipa panjang — serta ketahanan korosi tinggi (kadar fosfor tinggi 10–12% P) dan kekerasan meningkat tajam pasca-baking (~900–1.000 HV) (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Electroless nickel–phosphorus (Ni–P); low/medium/high-phosphorus; seragam tanpa efek tepi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih ENP high-P (10–12% P) untuk ketahanan korosi asam/kimia maksimum. 2. Pilih ENP untuk katup bola, cetakan plastik kompleks, dan lubang presisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bola katup (ball valve) pada industri migas dilapisi ENP setebal 25–50 μm agar celah bola dan dudukannya merata sempurna tanpa efek penebalan tepi seperti electroplating biasa. Latihan: Mengapa electroless nickel tidak mengalami masalah throwing power buruk seperti electroplating krom?</p>
@@ -435,7 +435,7 @@
   <p><strong>Catatan:</strong> Mengapa muncul bintik melepuh atau bercak hijau–cokelat pada komponen berlapis krom.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pola kerusakan lapisan Ni–Cr akibat porositas, korosi bawah lapisan, dan kesalahan pembersihan.</p>
-  <h4>Poin bahasan</h4><p>Karena nikel dan krom sama-sama bersifat katodik terhadap baja, satu pori atau retak mikro yang menembus ke baja langsung menimbulkan karat merah menyembul keluar (bleeding rust) dan memicu pengelupasan/lepuh. Di lingkungan laut, lapisan tipis dekoratif cepat gagal jika tidak dirawat atau dilapisi waxing pelindung (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Karena nikel dan krom sama-sama bersifat katodik terhadap baja, satu pori atau retak mikro yang menembus ke baja langsung menimbulkan karat merah menyembul keluar (bleeding rust) dan memicu pengelupasan/lepuh. Di lingkungan laut, lapisan tipis dekoratif cepat gagal jika tidak dirawat atau dilapisi waxing pelindung (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Bleeding rust; kegagalan lapisan katodik; porositas mikro.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa ketebalan minimum nikel bawah sesuai kategori layanan. 2. Jangan memakai ampas/amplas kasar yang menggores menembus lapisan krom 0,3 μm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelek sepeda motor berlapis krom tipis yang terkena cipratan air garam pesisir mulai berbintik karat dari celah retak mikro dalam satu musim hujan. Latihan: Mengapa satu lubang jarum di lapisan nikel–krom jauh lebih merusak daripada satu lubang jarum di lapisan seng?</p>
@@ -471,7 +471,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cantumkan spesifikasi jelas: jenis pasivasi (Cr³⁺ bening/kuning/hitam) dan apakah perlu topcoat sealer tambahan. 2. Pastikan kepatuhan bebas Cr⁶⁺ untuk produk ekspor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penambahan pasivasi trivalen tebal (thick-film Cr³⁺) ditambah sealer silika mampu meningkatkan ketahanan uji semprot garam baut seng dari ~24 jam menjadi di atas 240 jam hingga karat merah muncul. Latihan: Apa fungsi utama lapisan pasivasi tipis di atas lapisan seng electroplating?</p>
   <h4>Batas Cakupan</h4><p>Detail uji semprot garam ASTM B117 tidak diuraikan penuh.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 6D (transisi Cr³⁺) dan Bab 10 (konversi kimia).</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 6D (transisi Cr³⁺) dan Bab 9 (konversi kimia).</p>
   <h4>Kesalahan umum</h4><p>Menganggap warna kuning pada baut menandakan lapisan itu terbuat dari kuningan padat.</p>
   </details>
   <details>
@@ -479,7 +479,7 @@
   <p><strong>Catatan:</strong> Mengapa kaleng minuman/makanan baja tetap aman dikonsumsi dan kabel tembaga mudah disolder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan sifat non-toksik, kemampuan solder, dan peran proteksi pelapisan timah (Sn) pada kaleng baja (tinplate) dan konektor listrik.</p>
-  <h4>Poin bahasan</h4><p>Timah (Sn) bersifat lunak, sangat mudah disolder, tahan korosi atmosfer, dan tidak beracun sehingga menjadi pilihan utama pelapisan konektor listrik tembaga/kuningan serta kaleng kemasan makanan (tinplate). Di dalam bagian dalam kaleng makanan asam bebas oksigen, polaritas timah–baja bahkan sedikit bergeser sehingga timah melindungi baja secara lembut (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Timah (Sn) bersifat lunak, sangat mudah disolder, tahan korosi atmosfer, dan tidak beracun sehingga menjadi pilihan utama pelapisan konektor listrik tembaga/kuningan serta kaleng kemasan makanan (tinplate). Di dalam bagian dalam kaleng makanan asam bebas oksigen, polaritas timah–baja bahkan sedikit bergeser sehingga timah melindungi baja secara lembut (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Tinplate (baja lapis timah); solderabilitas; lapisan matte vs bright tin.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih bright tin untuk penampilan mengilap elektronik konsumen atau matte tin untuk terminal solder berkeandalan tinggi. 2. Periksa adanya penghalang nikel bawah pada kuningan agar seng tidak berdifusi keluar merusak solderabilitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Terminal busbar tembaga sering dilapisi timah tipis (5–10 μm) agar tidak membentuk oksida tembaga gelap dan tetap memiliki hambatan kontak rendah saat disambung baut. Latihan: Sebutkan dua alasan mengapa timah dipilih untuk bagian dalam kaleng makanan ketimbang seng.</p>
@@ -492,7 +492,7 @@
   <p><strong>Catatan:</strong> Jarum kristal mikro yang tumbuh spontan dan sanggup memicu hubung singkat papan sirkuit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali fenomena pertumbuhan tin whiskers pada lapisan timah murni dan langkah mitigasinya.</p>
-  <h4>Poin bahasan</h4><p>Lapisan timah murni mengilap (bright tin) yang mengalami tegangan sisa tekan dapat menumbuhkan filamen kristal sangat tipis (tin whiskers) sepanjang ratusan mikrometer hingga beberapa milimeter dalam jangka waktu tahunan. Di dalam sirkuit elektronik berjarak kaki rapat, filamen ini dapat menjembatani jalur dan menyebabkan kegagalan hubung singkat (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Lapisan timah murni mengilap (bright tin) yang mengalami tegangan sisa tekan dapat menumbuhkan filamen kristal sangat tipis (tin whiskers) sepanjang ratusan mikrometer hingga beberapa milimeter dalam jangka waktu tahunan. Di dalam sirkuit elektronik berjarak kaki rapat, filamen ini dapat menjembatani jalur dan menyebabkan kegagalan hubung singkat (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Tin whiskers; tegangan sisa tekan; underlayer nikel.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pada aplikasi elektronik keandalan tinggi (dirgantara/medis), hindari bright tin murni tanpa perlakuan. 2. Gunakan matte tin, reflow panas, atau lapisan penghalang nikel (nickel underplate).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah aturan RoHS melarang timbal pada solder, kasus hubung singkat akibat tin whiskers mendorong produsen semikonduktor menambahkan annealing pasca-plating atau lapisan bawah nikel. Latihan: Mengapa lapisan bright tin cenderung lebih rawan menumbuhkan whiskers dibanding matte tin teranil?</p>
@@ -510,7 +510,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan fungsi dominan komponen. 2. Periksa sifat anodik/katodik terhadap substrat. 3. Pastikan kompatibilitas lingkungan dan ketebalan target.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada satu rakitan panel listrik mobil, rangka baut memakai Zn, batang aktuator memakai Cr keras, kontak konektor memakai Sn, dan penutup katup bahan bakar memakai Ni. Latihan: Tentukan logam plating terbaik untuk (a) mur rangka kursi kantor, (b) batang piston hidrolik, dan (c) kaki terminal komponen PCB.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas plating logam mulia seperti emas dan perak untuk kontak sinyal nano-ampere.</p>
-  <h4>Keterkaitan</h4><p>Menutup klaster electroplating (Bab 5–8) dan membuka pembahasan anodizing aluminium (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menutup klaster electroplating (Bab 5–7) dan membuka pembahasan anodizing aluminium (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Memilih satu jenis plating yang sama untuk semua fungsi tanpa membedakan proteksi korban, keausan, dan kontak listrik.</p>
   </details>
 </details>
@@ -523,7 +523,7 @@
   <p><strong>Catatan:</strong> Aluminium tidak ditempel logam baru; ia dijadikan anoda agar oksidanya tumbuh dua arah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa pada anodizing aluminium menjadi anoda sehingga lapisan Al₂O₃ tumbuh menyatu sebagai bagian utuh dari substrat.</p>
-  <h4>Poin bahasan</h4><p>Berbeda dari electroplating (benda kerja adalah katoda yang dilapisi logam dari larutan), pada anodizing aluminium dihubungkan sebagai anoda (kutub positif) di dalam bak asam (umumnya asam sulfat). Arus listrik menumbuhkan lapisan oksida aluminium (Al₂O₃) secara terintegrasi: sekitar separuh ketebalan tumbuh masuk ke dalam logam dasar dan separuhnya tumbuh keluar sehingga mustahil mengelupas seperti cat (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Berbeda dari electroplating (benda kerja adalah katoda yang dilapisi logam dari larutan), pada anodizing aluminium dihubungkan sebagai anoda (kutub positif) di dalam bak asam (umumnya asam sulfat). Arus listrik menumbuhkan lapisan oksida aluminium (Al₂O₃) secara terintegrasi: sekitar separuh ketebalan tumbuh masuk ke dalam logam dasar dan separuhnya tumbuh keluar sehingga mustahil mengelupas seperti cat (MIL-PRF-8625F; Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Anoda aluminium; lapisan penghalang dalam (barrier layer) + lapisan berpori luar (porous layer); pertumbuhan ~50% masuk / ~50% keluar.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ingat bahwa anodizing memperbesar dimensi luar hanya sekitar setengah dari total ketebalan oksida (mis. anodizing 20 μm menaikkan diameter ~20 μm total atau +10 μm per sisi). 2. Lindungi area lubang baut presisi dengan masking.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bingkai aluminium ponsel dan kusen jendela modern memiliki lapisan oksida keras terintegrasi yang tidak terkelupas walaupun tergores ringan oleh kunci atau pasir. Latihan: Jelaskan perbedaan posisi kutub listrik benda kerja antara electroplating seng dan anodizing aluminium.</p>
@@ -549,7 +549,7 @@
   <p><strong>Catatan:</strong> Mengapa pori-pori mikroskopis Al₂O₃ mampu menyerap tinta warna seperti spons lalu menguncinya permanen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana struktur pori heksagonal Al₂O₃ memungkinkan pewarnaan (clear/natural, dye, atau elektrolitik) dan peran paduan terhadap warna alami.</p>
-  <h4>Poin bahasan</h4><p>Sebelum disegel, lapisan oksida anodizing memiliki jutaan pori nano tegak lurus permukaan. Pada kondisi alami (clear/natural anodizing), paduan murni dan 6061/6063 tampil perak satin bersih, sedangkan paduan tinggi silikon (seperti coran ADC12) tampil abu-abu gelap kusam. Untuk warna merah/biru/hitam, pigmen zat warna dimasukkan ke pori sebelum tahap penutupan (sealing) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Sebelum disegel, lapisan oksida anodizing memiliki jutaan pori nano tegak lurus permukaan. Pada kondisi alami (clear/natural anodizing), paduan murni dan 6061/6063 tampil perak satin bersih, sedangkan paduan tinggi silikon (seperti coran ADC12) tampil abu-abu gelap kusam. Untuk warna merah/biru/hitam, pigmen zat warna dimasukkan ke pori sebelum tahap penutupan (sealing) (MIL-PRF-8625F; Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Clear/natural anodizing; pewarnaan celup organik (organic dyeing); warna elektrolitik perunggu/hitam.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih paduan seri 6061/6063/5052 untuk hasil warna anodizing paling bersih dan seragam. 2. Hindari mencampur dua seri paduan berbeda dalam satu rakitan yang ingin berwarna identik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kusen jendela aluminium diekstrusi seri 6063 menghasilkan warna perak alami (clear anodize) sangat merata, sedangkan coran tutupan mesin tinggi silikon akan tampak belang abu-abu tua. Latihan: Mengapa pelat aluminium seri 6061 dan seri 7075 yang dianodizing bersamaan dapat menghasilkan nuansa warna alami yang berbeda?</p>
@@ -562,7 +562,7 @@
   <p><strong>Catatan:</strong> Tanpa sealing, permukaan anodizing menyerap kotoran, minyak, dan air garam seperti kertas isap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme hidrasi penutupan pori dalam air deionisasi panas (~96–100 °C) atau larutan nikel asetat.</p>
-  <h4>Poin bahasan</h4><p>Tahap paling menentukan umur korosi anodizing adalah sealing. Dengan merendam benda kerja dalam air deionisasi mendidih (hot water sealing ~96–100 °C), Al₂O₃ kering berubah menjadi boehmite terhidrasi (AlO(OH)) yang mengembang menutup rapat mulut pori nano secara permanen. Tanpa sealing yang baik, zat pewarna mudah pudar dan korosi mudah menembus dasar pori (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Tahap paling menentukan umur korosi anodizing adalah sealing. Dengan merendam benda kerja dalam air deionisasi mendidih (hot water sealing ~96–100 °C), Al₂O₃ kering berubah menjadi boehmite terhidrasi (AlO(OH)) yang mengembang menutup rapat mulut pori nano secara permanen. Tanpa sealing yang baik, zat pewarna mudah pudar dan korosi mudah menembus dasar pori (MIL-PRF-8625F; Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Hot water sealing; cold nickel-fluoride sealing; hidrasi boehmite AlO(OH).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan kualitas air sealing bebas silika, fosfat, dan klorida tinggi. 2. Uji kualitas sealing dengan tes penyerapan pewarna (dye stain test) atau uji impedansi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gelas tumbler aluminium berwarna merah yang belum di-seal baik akan meninggalkan bekas sidik jari berminyak dan cepat luntur saat dicuci sabun. Latihan: Apa akibatnya terhadap ketahanan korosi jika tahap sealing terlewatkan pada kusen jendela anodizing?</p>
@@ -575,7 +575,7 @@
   <p><strong>Catatan:</strong> Mengapa casing aluminium anodized tidak menghantarkan listrik dan hancur jika dicuci soda api.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali sifat isolator listrik lapisan Al₂O₃ serta kerentanannya terhadap larutan basa kuat (pH tinggi).</p>
-  <h4>Poin bahasan</h4><p>Karena tersusun dari keramik oksida aluminium (Al₂O₃), lapisan anodizing adalah isolator listrik yang baik (sehingga bagian grounding elektronik wajib ditutup masking sebelum proses). Secara kimia, Al₂O₃ sangat stabil pada pH netral hingga asam ringan (~pH 4,5–8,5), tetapi cepat larut bila terkena larutan basa kuat seperti soda kaustik (NaOH) atau adukan semen basah (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Karena tersusun dari keramik oksida aluminium (Al₂O₃), lapisan anodizing adalah isolator listrik yang baik (sehingga bagian grounding elektronik wajib ditutup masking sebelum proses). Secara kimia, Al₂O₃ sangat stabil pada pH netral hingga asam ringan (~pH 4,5–8,5), tetapi cepat larut bila terkena larutan basa kuat seperti soda kaustik (NaOH) atau adukan semen basah (MIL-PRF-8625F; Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Isolator dielektrik Al₂O₃; batas aman pH (~4,5–8,5); masking area grounding.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tutup lubang grounding elektrik atau baut kontak sebelum anodizing. 2. Larang penggunaan pembersih basa kuat atau kontak langsung dengan beton basah tanpa pelapis pelindung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bingkai kusen aluminium anodized yang terkena percikan adukan semen saat pemasangan dinding tanpa segera dibersihkan akan muncul bercak putih berlubang permanen. Latihan: Mengapa baut ground pada casing audio aluminium anodized sering gagal menyalurkan listrik jika lubang dratnya ikut teranodizing?</p>
@@ -593,7 +593,7 @@
   <p><strong>Catatan:</strong> Mengapa bodi mobil sebelum dicat selalu dicelup ke bak fosfat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan reaksi pembentukan kristal seng fosfat atau besi fosfat serta fungsinya sebagai jangkar adhesi cat.</p>
-  <h4>Poin bahasan</h4><p>Fosfatasi (phosphating) mengubah permukaan baja menjadi lapisan kristal garam fosfat yang tidak larut dan agak berpori. Lapisan tipis ini (0,5–10 μm) meningkatkan adhesi cat organik secara dramatis, menekan rambatan karat di bawah goresan cat, dan bila direndam minyak juga menahan karat sementara pada komponen mesin (Callister &amp; Rethwisch, 2018, §17.9; Ashby, 2016, Bab 6).</p>
+  <h4>Poin bahasan</h4><p>Fosfatasi (phosphating) mengubah permukaan baja menjadi lapisan kristal garam fosfat yang tidak larut dan agak berpori. Lapisan tipis ini (0,5–10 μm) meningkatkan adhesi cat organik secara dramatis, menekan rambatan karat di bawah goresan cat, dan bila direndam minyak juga menahan karat sementara pada komponen mesin (Schlesinger &amp; Paunovic, 2011; Ashby, 2016, Bab 6).</p>
   <h4>Definisi &amp; notasi</h4><p>Besi fosfat (ringan, ekonomis); seng fosfat (kristal padat, otomotif); mangan fosfat (tahan aus gesek &amp; penahan oli).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih besi fosfat untuk produk interior ekonomis. 2. Pilih seng fosfat untuk bodi otomotif luar ruang. 3. Pilih mangan fosfat untuk komponen gesek seperti roda gigi dan camshaft.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Permukaan hitam kusam pada baut baja atau blok roda gigi yang berminyak sering kali adalah lapisan mangan fosfat atau seng fosfat yang mengikat lapisan oli anti-karat. Latihan: Mengapa lapisan fosfat sangat jarang dibiarkan kering telanjang di luar ruang tanpa cat atau minyak?</p>
@@ -619,7 +619,7 @@
   <p><strong>Catatan:</strong> Mengubah tampilan mata bor dan kunci pas menjadi hitam mengilap tipis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan proses oksidasi panas alkali (~140 °C) pembentuk magnetit Fe₃O₄ tipis dan ketergantungannya pada lapisan minyak.</p>
-  <h4>Poin bahasan</h4><p>Black oxide (pengoksidasian hitam) membentuk lapisan magnetit (Fe₃O₄) ultra-tipis (~0,5–2 μm) yang tidak mengubah dimensi presisi ulir atau mata bor. Lapisan ini nyaris tidak melindungi korosi bila dibiarkan kering, tetapi pori mikronya mengunci minyak/lilin penolak air sehingga tahan karat selama penyimpanan dalam ruang (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Black oxide (pengoksidasian hitam) membentuk lapisan magnetit (Fe₃O₄) ultra-tipis (~0,5–2 μm) yang tidak mengubah dimensi presisi ulir atau mata bor. Lapisan ini nyaris tidak melindungi korosi bila dibiarkan kering, tetapi pori mikronya mengunci minyak/lilin penolak air sehingga tahan karat selama penyimpanan dalam ruang (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Magnetit Fe₃O₄; black oxide panas vs dingin; sealer minyak/lilin.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Selalu aplikasikan oli atau wax pelindung segera setelah komponen black oxide dikeringkan. 2. Hindari penggunaan black oxide di luar ruang basah atau pesisir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kunci L (hex key) dan collet mesin bubut diberi finishing black oxide karena dimensi mikronya tetap presisi dan tidak memantulkan silau lampu bengkel. Latihan: Mengapa baut black oxide langsung berkarat cepat bila dipakai di pagar taman luar ruang?</p>
@@ -632,7 +632,7 @@
   <p><strong>Catatan:</strong> Mengurangi konsumsi air, energi panas, dan lumpur limbah di pabrik otomotif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan operasional lapisan nano-keramik berbasis zirkonium oksida (ZrO₂) dibanding bak fosfat tradisional.</p>
-  <h4>Poin bahasan</h4><p>Generasi terbaru pretreatment logam sebelum cat beralih ke lapisan nano zirkonium (tebal hanya ~50–100 nm). Keunggulannya adalah bekerja pada suhu ruang (hemat energi pemanasan bak), tidak menghasilkan lumpur fosfat berat (sludge), dan bebas logam berat berbahaya sekaligus mampu bekerja untuk multi-metal (baja, galvanis, aluminium dalam satu lini) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Generasi terbaru pretreatment logam sebelum cat beralih ke lapisan nano zirkonium (tebal hanya ~50–100 nm). Keunggulannya adalah bekerja pada suhu ruang (hemat energi pemanasan bak), tidak menghasilkan lumpur fosfat berat (sludge), dan bebas logam berat berbahaya sekaligus mampu bekerja untuk multi-metal (baja, galvanis, aluminium dalam satu lini) (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Lapisan nano-keramik Zr; bebas sludge; kompatibilitas multi-metal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan pengendalian kebersihan degreasing sebelumnya sangat ketat karena lapisan nano tidak menyamarkan sisa oli. 2. Cocokkan kompatibilitas primer cat (Buku 21).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Lini pengecatan peralatan rumah tangga modern mengadopsi konversi Zr untuk memangkas biaya pembuangan limbah lumpur fosfat sekaligus energi pemanas. Latihan: Sebutkan dua keunggulan lingkungan teknologi konversi zirkonium dibandingkan seng fosfat tradisional.</p>
@@ -676,7 +676,7 @@
   <p><strong>Catatan:</strong> Mengapa kerak giling hitam (mill scale) yang tampak kuat justru menjatuhkan daya rekat pelapis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahaya kerak oksida panas dan bagaimana kekasaran optimal meningkatkan jangkar mekanis maupun tampilan.</p>
-  <h4>Poin bahasan</h4><p>Kerak giling (mill scale) bersifat getas dan mudah pecah di bawah perubahan suhu atau beban lentur; pelapisan yang menempel di atas kerak akan rontok bersamaan. Sebaliknya, kekasaran mikro terkendali memberi area kontak lebih luas untuk ikatan, walaupun untuk plating cermin dekoratif kekasaran awal harus dipoles halus terlebih dahulu (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Kerak giling (mill scale) bersifat getas dan mudah pecah di bawah perubahan suhu atau beban lentur; pelapisan yang menempel di atas kerak akan rontok bersamaan. Sebaliknya, kekasaran mikro terkendali memberi area kontak lebih luas untuk ikatan, walaupun untuk plating cermin dekoratif kekasaran awal harus dipoles halus terlebih dahulu (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Mill scale (kerak giling FeO/Fe₃O₄/Fe₂O₃); kekasaran rata-rata R_a.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hilangkan 100% kerak giling dengan pickling asam (untuk HDG/plating) atau blast cleaning (untuk cat). 2. Sesuaikan tingkat R_a awal dengan target tampilan akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pipa baja canai panas untuk HDG, waktu pickling asam harus cukup untuk merontokkan kerak hitam tanpa memicu over-pickling yang membuat permukaan bopeng kasar. Latihan: Mengapa permukaan substrat yang sangat halus diperlukan sebelum pelapisan krom dekoratif, tetapi tidak untuk pengecatan struktural?</p>
@@ -689,7 +689,7 @@
   <p><strong>Catatan:</strong> Mengapa logam beroksida pasif menolak ditempeli electroplating biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perlunya lapisan antara khusus (zincate untuk aluminium, Wood&#x27;s nickel strike untuk baja tahan karat) sebelum plating utama.</p>
-  <h4>Poin bahasan</h4><p>Logam seperti aluminium (berlapis Al₂O₃) dan baja tahan karat (berlapis Cr₂O₃) membentuk kembali lapisan oksida pelindung dalam hitungan detik di udara sehingga plating normal langsung mengelupas. Aluminium diperlakukan dengan pencelupan zincate (lapisan seng nano pengganti oksida), sedangkan baja tahan karat menggunakan lapisan tipis Wood&#x27;s nickel strike yang sangat asam untuk menembus film pasif (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Logam seperti aluminium (berlapis Al₂O₃) dan baja tahan karat (berlapis Cr₂O₃) membentuk kembali lapisan oksida pelindung dalam hitungan detik di udara sehingga plating normal langsung mengelupas. Aluminium diperlakukan dengan pencelupan zincate (lapisan seng nano pengganti oksida), sedangkan baja tahan karat menggunakan lapisan tipis Wood&#x27;s nickel strike yang sangat asam untuk menembus film pasif (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Proses zincate (aluminium); Wood&#x27;s nickel strike (baja tahan karat).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi apakah substrat termasuk logam aktif (baja karbon) atau pasif (Al, stainless steel, Ti). 2. Sisipkan tahap aktivasi/strike khusus sebelum pelapisan utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelapisan nikel atau timah pada busbar aluminium membutuhkan tahap double zincate agar sambungan tidak mengelupas saat dipanaskan oleh arus listrik. Latihan: Mengapa tembaga lebih mudah di-electroplating secara langsung dibandingkan aluminium atau baja tahan karat?</p>
@@ -702,7 +702,7 @@
   <p><strong>Catatan:</strong> Kualitas air bilas sering kali menjadi penyebab diam-diam rusaknya seluruh bak produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pentingnya pembilasan bertingkat (counter-current rinsing) dalam mencegah pencampuran bahan kimia antar-bak.</p>
-  <h4>Poin bahasan</h4><p>Ketika benda kerja diangkat dari satu bak ke bak berikutnya, cairan tipis terbawa menempel (drag-out). Tanpa pembilasan yang memadai dengan air bersih/deionisasi, sisa asam atau ion asing meracuni bak plating berikutnya dan menyebabkan deposit buram, rapuh, atau gagal menempel (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Ketika benda kerja diangkat dari satu bak ke bak berikutnya, cairan tipis terbawa menempel (drag-out). Tanpa pembilasan yang memadai dengan air bersih/deionisasi, sisa asam atau ion asing meracuni bak plating berikutnya dan menyebabkan deposit buram, rapuh, atau gagal menempel (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Drag-out; pembilasan berlawanan arah (counter-current rinsing); air deionisasi (DI).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan minimal dua tahap bilas sebelum masuk bak plating presisi. 2. Pantau konduktivitas air bilas akhir secara rutin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sisa larutan pembersih alkalin yang terbawa masuk ke bak asam sulfat anodizing menurunkan keasaman lokal dan membuat warna anodizing belang. Latihan: Sebutkan satu keuntungan lingkungan dari sistem pembilasan bertingkat berlawanan arah (counter-current).</p>
@@ -715,7 +715,7 @@
   <p><strong>Catatan:</strong> Memastikan lapisan benar-benar menyatu kuat sebelum barang dikirim ke pelanggan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip uji adhesi praktis seperti bend test, thermal shock test, dan pivoted hammer test (HDG).</p>
-  <h4>Poin bahasan</h4><p>Berbeda dari cat yang diuji pull-off atau cross-cut, adhesi pelapisan logam keras umumnya diperiksa secara kualitatif melalui uji tekuk (bend test — tidak boleh mengelupas di sisi tekuk), uji kejut termal (dipanaskan lalu dicelup air — tidak boleh melepuh), atau uji gores/kikir ringan pada tepi (ASTM B571) (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Poin bahasan</h4><p>Berbeda dari cat yang diuji pull-off atau cross-cut, adhesi pelapisan logam keras umumnya diperiksa secara kualitatif melalui uji tekuk (bend test — tidak boleh mengelupas di sisi tekuk), uji kejut termal (dipanaskan lalu dicelup air — tidak boleh melepuh), atau uji gores/kikir ringan pada tepi (ASTM B571) (Schlesinger &amp; Paunovic, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Bend test; thermal shock/bake test; uji kikir (file test).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan uji pada kupon uji perwakilan (witness panel) atau sampel produksi yang disepakati. 2. Pastikan tidak ada pemisahan lapisan dari logam dasar di area tekuk atau tepi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelapisan nikel pada komponen elektronik melewati bake test pada 200 °C selama 30 menit; munculnya gelembung kecil (blister) membuktikan ada sisa kontaminasi atau hidrogen di antarmuka. Latihan: Mengapa uji pita perekat (tape test) biasa sering tidak cukup sensitif untuk membuktikan adhesi lapisan krom keras?</p>
