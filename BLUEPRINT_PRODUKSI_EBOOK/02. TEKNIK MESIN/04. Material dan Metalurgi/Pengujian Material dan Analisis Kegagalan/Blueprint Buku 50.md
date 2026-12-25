@@ -46,7 +46,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Deformasi permukaan (<em>cold work layer</em>); kontaminasi silang (<em>carry-over</em>); ASTM E3.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ikuti alur disiplin: bersihkan spesimen dengan air mengalir dan ultrasonik setiap berpindah tahap grit atau kain poles agar satu butir pasir kasar tidak merusak hasil akhir kilap cermin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja karbon rutin yang dikerjakan dengan mesin semi-otomatis umumnya menempuh urutan <em>sectioning → mounting → grinding → diamond polishing → final oxide polishing → etching</em> dalam 30–60 menit. Latihan: jelaskan risiko utama apabila tahap pembersihan di antara pengampelasan kasar P240 dan halus P1200 dilewati. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja karbon rutin yang dikerjakan dengan mesin semi-otomatis umumnya menempuh urutan <em>sectioning → mounting → grinding → diamond polishing → final oxide polishing → etching</em> dalam 30–60 menit. Latihan: jelaskan risiko utama apabila tahap pembersihan di antara pengampelasan kasar P240 dan halus P1200 dilewati. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur analisis kegagalan terstruktur lengkap (milik Buku 56).</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka kerja berurutan untuk Bab 2 sampai Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memoles sampel langsung setelah dipotong gergaji kasar untuk menghemat waktu hingga lapisan terbakar tetap tertinggal.</p>
@@ -82,7 +82,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Fume hood</em>; Lembar Data Keselamatan (SDS); asam pikrat basah vs kering.</p>
   <h4>Rumus &amp; prosedur</h4><p>Siapkan botol reagen etsa hanya dalam jumlah kecil berlabel tanggal dan bahan lengkap; selalu periksa tutupan botol asam pikrat agar tidak ada kristal kering terbentuk di ulir tutupnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: asam pikrat kering bersifat peka kejut dan merupakan bahaya ledakan (<em>detonation hazard</em>), sehingga penyimpanan di laboratorium wajib dijaga dalam kondisi basah atau larutan etanol tertutup rapat. Latihan: sebutkan tiga perlindungan wajib saat menyiapkan larutan Nital 2% di lemari asam. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: asam pikrat kering bersifat peka kejut dan merupakan bahaya ledakan (<em>detonation hazard</em>), sehingga penyimpanan di laboratorium wajib dijaga dalam kondisi basah atau larutan etanol tertutup rapat. Latihan: sebutkan tiga perlindungan wajib saat menyiapkan larutan Nital 2% di lemari asam. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mendalam protokol limbah B3 mengikuti peraturan lingkungan setempat.</p>
   <h4>Keterkaitan</h4><p>Menjadi peringatan keselamatan lintas bab sebelum masuk ke teknik etsa Bab 9–11.</p>
   <h4>Kesalahan umum</h4><p>Mencampur etanol dan asam nitrat pekat (Nital) di luar lemari asam atau menuangkan pelarut ke dalam asam pekat.</p>
@@ -123,7 +123,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Cakram Al2O3; cakram SiC; ikatan <em>hard/soft bond</em>; <em>coolant</em> pendingin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan aturan praktis: logam keras → roda ikatan lunak; logam lunak ulet → roda ikatan keras. Selalu alirkan cairan pendingin (<em>coolant</em>) tepat ke titik potong dengan debit cukup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memotong baja perkakas dikeraskan 62 HRC memakai cakram ikatan terlalu keras menyebabkan gesekan panas ekstrem sehingga permukaan potong membiru dan membentuk lapisan martensit ulang palsu. Latihan: pilih jenis butir abrasif (Al2O3 atau SiC) yang lebih sesuai untuk memotong batang paduan aluminium dan baja paduan 4340. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memotong baja perkakas dikeraskan 62 HRC memakai cakram ikatan terlalu keras menyebabkan gesekan panas ekstrem sehingga permukaan potong membiru dan membentuk lapisan martensit ulang palsu. Latihan: pilih jenis butir abrasif (Al2O3 atau SiC) yang lebih sesuai untuk memotong batang paduan aluminium dan baja paduan 4340. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pemotongan industri laser atau plasma skala besar.</p>
   <h4>Keterkaitan</h4><p>Menjadi tahap eksekusi pertama dari alur ASTM E3 Bab 1B.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan gerinda tangan potong kering bangunan untuk mengambil sampel metalografi baja keras.</p>
@@ -159,7 +159,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lapisan terbakar (<em>burn layer</em>); <em>white layer</em>; laju umpan (<em>feed rate</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika potongan terasa sangat panas atau terlihat warna biru saat dikeluarkan dari penjepit, wajib buang ketebalan ekstra lebih dalam saat pengampelasan kasar (bahkan hingga beberapa milimeter bila parah).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pemotongan kering atau kurang <em>coolant</em> pada baja pegas dapat menciptakan lapisan tipis berstruktur martensit baru di tepi yang tampak seolah-olah cacat perlakuan panas pabrik. Latihan: sebutkan dua langkah operasional untuk mencegah munculnya warna <em>burn</em> biru pada permukaan potong baja. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemotongan kering atau kurang <em>coolant</em> pada baja pegas dapat menciptakan lapisan tipis berstruktur martensit baru di tepi yang tampak seolah-olah cacat perlakuan panas pabrik. Latihan: sebutkan dua langkah operasional untuk mencegah munculnya warna <em>burn</em> biru pada permukaan potong baja. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis distribusi suhu elemen hingga pada mata pisau.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kualitas pemotongan langsung ke beban pengampelasan di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan potongan sampel panas berujung biru ke dalam cetakan <em>mounting</em> tanpa membuang lapisan terbakarnya saat <em>grinding</em>.</p>
@@ -236,7 +236,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tekanan fenolik ~3000–4000 psi; epoksi ~2000–3000 psi; suhu ~150–180 °C; waktu tahan 5–8 menit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih fenolik untuk sampel baja harian biasa; beralih ke epoksi pengisi keras (<em>edge-retention resin</em>) bila mengukur pelapisan tipis atau dekarburisasi tepi. Dinginkan selalu cetakan di bawah tekanan hingga suhu ruang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: membuka mesin <em>hot mounting</em> terlalu cepat sebelum dingin di bawah tekanan dapat menyebabkan retak mikro atau celah pemisahan (<em>shrinkage gap</em>) di antara resin dan permukaan baja. Latihan: bandingkan keunggulan resin fenolik dibanding resin epoksi pengisi keras untuk pengukuran ketebalan <em>coating</em> krom. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membuka mesin <em>hot mounting</em> terlalu cepat sebelum dingin di bawah tekanan dapat menyebabkan retak mikro atau celah pemisahan (<em>shrinkage gap</em>) di antara resin dan permukaan baja. Latihan: bandingkan keunggulan resin fenolik dibanding resin epoksi pengisi keras untuk pengukuran ketebalan <em>coating</em> krom. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas resin konduktif khusus persiapan sampel SEM (cakupan Buku 51).</p>
   <h4>Keterkaitan</h4><p>Membandingkan metode panas cepat terhadap metode dingin lembut di subbab C.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan <em>hot mounting</em> bersuhu 180 °C pada sampel plastik, solder bertitik lebur rendah, atau paduan aluminium peka presipitasi.</p>
@@ -272,7 +272,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Klip penyangga (<em>mounting clip</em>); <em>shrinkage gap</em>; <em>chamfer</em> tepi resin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan menempatkan dua sampel logam berbeda potensial terlalu rapat bila akan di-etsa kimia (risiko korosi galvanik), dan selalu posisikan sampel beberapa milimeter dari dinding luar cetakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menanam pelat tipis tanpa klip penyangga membuatnya roboh miring di dasar cetakan sehingga pengukuran ketebalan lapisan di bawah mikroskop membesar palsu akibat sudut potong miring. Latihan: sebutkan dua tindakan praktis mencegah munculnya rembesan asam (<em>bleed-out</em>) dari celah tepi sampel. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menanam pelat tipis tanpa klip penyangga membuatnya roboh miring di dasar cetakan sehingga pengukuran ketebalan lapisan di bawah mikroskop membesar palsu akibat sudut potong miring. Latihan: sebutkan dua tindakan praktis mencegah munculnya rembesan asam (<em>bleed-out</em>) dari celah tepi sampel. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi teknik fisik <em>mounting</em> sebelum melangkah ke pengampelasan di Bab 4.</p>
   <h4>Keterkaitan</h4><p>Menjamin kualitas tepi sampel sebelum mulai proses <em>grinding</em> dan <em>polishing</em>.</p>
   <h4>Kesalahan umum</h4><p>Menempelkan bagian tepi sampel menempel langsung ke dinding logam cetakan sehingga tidak terbungkus resin sama sekali.</p>
@@ -313,7 +313,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Grit awal P180–P320 (standar FEPA P-grade); <em>planar grinding</em>; laju pendinginan air.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan mulai dengan grit terlalu kasar (mis. P60) pada sampel lunak seperti aluminium karena justru menanamkan goresan dan deformasi baru sangat dalam yang sulit dihapus di tahap berikutnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja karbon hasil <em>abrasive cutting</em> halus sering cukup dimulai pada P240 atau P320, sementara sampel baja tempa kasar bekas gergaji tangan mungkin memerlukan P180. Latihan: jelaskan mengapa air mengalir harus selalu aktif saat pengampelasan kertas SiC. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja karbon hasil <em>abrasive cutting</em> halus sering cukup dimulai pada P240 atau P320, sementara sampel baja tempa kasar bekas gergaji tangan mungkin memerlukan P180. Latihan: jelaskan mengapa air mengalir harus selalu aktif saat pengampelasan kertas SiC. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas spesifikasi manufaktur cakram gerinda intan terikat (<em>diamond grinding discs</em>).</p>
   <h4>Keterkaitan</h4><p>Meneruskan hasil blok <em>mount</em> dari Bab 3 ke permukaan datar awal.</p>
   <h4>Kesalahan umum</h4><p>Menekan terlalu kuat saat pengampelasan kasar hingga bagian belakang sampel melengkung miring atau panas.</p>
@@ -331,7 +331,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Standar FEPA P500, P800, P1200; aturan rotasi 90°; waktu tipikal 30–60 detik per langkah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Amati permukaan di bawah cahaya miring setelah tiap 30 detik; bila masih ada satu garis melintang arah lama, lanjutkan mengampelas pada grit aktif sebelum naik nomor lebih halus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: melanjutkan dari P500 ke P1200 tanpa melewati P800 meninggalkan goresan dalam paralel yang membutuhkan waktu pemolesan intan berlipat ganda untuk hilang. Latihan: jelaskan manfaat praktis memutar spesimen 90° setiap kali mengganti nomor grit kertas ampelas. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: melanjutkan dari P500 ke P1200 tanpa melewati P800 meninggalkan goresan dalam paralel yang membutuhkan waktu pemolesan intan berlipat ganda untuk hilang. Latihan: jelaskan manfaat praktis memutar spesimen 90° setiap kali mengganti nomor grit kertas ampelas. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Konversi tabel FEPA P-grade vs ANSI grit dijelaskan singkat sebagai rujukan praktis.</p>
   <h4>Keterkaitan</h4><p>Menjadi syarat mutlak keberhasilan pemolesan kilap cermin pada Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan grit ampelas berdasarkan hitungan waktu jam saja tanpa memeriksa hilangnya goresan arah sebelumnya.</p>
@@ -367,7 +367,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Pembersihan ultrasonik; <em>carry-over</em> partikel kasar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan botol air/etanol bilasan untuk area pengampelasan kotor dari area pemolesan bersih agar partikel SiC tidak melompat ke kain poles akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu butir grit P240 yang terselip di bawah kuku operator lalu jatuh ke kain poles intan 1 μm mampu menggores kembali belasan sampel sekaligus dalam hitungan detik. Latihan: tuliskan tiga langkah kebersihan wajib saat berpindah dari kertas P1200 menuju pemolesan intan 6 μm. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu butir grit P240 yang terselip di bawah kuku operator lalu jatuh ke kain poles intan 1 μm mampu menggores kembali belasan sampel sekaligus dalam hitungan detik. Latihan: tuliskan tiga langkah kebersihan wajib saat berpindah dari kertas P1200 menuju pemolesan intan 6 μm. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi disiplin pengampelasan sebelum beralih ke pemolesan di Bab 5.</p>
   <h4>Keterkaitan</h4><p>Melindungi umur pakai kain poles dan suspensi intan mahal di Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengelap sampel hasil ampelas dengan kain lab yang sama terus-menerus lalu langsung meletakkannya di kain poles akhir.</p>
@@ -408,7 +408,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Suspensi intan (polikristalin vs monokristalin); pelumas alkohol/air; <em>woven vs napped cloth</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jaga kelembapan kain poles secukupnya: kain terlalu kering menimbulkan panas gesek dan goresan tarik; kain terlalu basah membuat sampel melayang (<em>hydroplaning</em>) sehingga tidak terpoles rata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penggunaan kain <em>hard woven</em> pada tahap 6 μm dan 3 μm menjaga ketajaman batas antara baja keras dan inklusi oksida dibanding kain berbulu tebal (<em>napped</em>) yang cepat menimbulkan <em>relief</em>. Latihan: sebutkan satu risiko utama menggunakan kain poles terlalu lunak dalam waktu terlalu lama pada sampel baja penuh inklusi. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penggunaan kain <em>hard woven</em> pada tahap 6 μm dan 3 μm menjaga ketajaman batas antara baja keras dan inklusi oksida dibanding kain berbulu tebal (<em>napped</em>) yang cepat menimbulkan <em>relief</em>. Latihan: sebutkan satu risiko utama menggunakan kain poles terlalu lunak dalam waktu terlalu lama pada sampel baja penuh inklusi. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik <em>electropolishing</em> asam perklorat penuh.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan langsung hasil pengampelasan halus Bab 4B.</p>
   <h4>Kesalahan umum</h4><p>Menyemprotkan suspensi intan berlebihan hingga menggenang di atas kain atau memoles kering tanpa pelumas.</p>
@@ -426,7 +426,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Ukuran 0,05 μm; pemolesan kimia-mekanik (CMP); waktu tipikal 1–3 menit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada 15–30 detik terakhir pemolesan silika koloidal, alirkan air murni perlahan ke piringan sambil menurunkan tekanan untuk membilas bersih sisa silika dari permukaan sampel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memoles paduan titanium atau baja tahan karat austenitik dengan silika koloidal 0,05 μm memberikan permukaan yang jauh lebih bebas garis deformasi (<em>smearing</em>) dibandingkan alumina biasa. Latihan: mengapa kain poles silika koloidal wajib langsung dicuci basah segera setelah selesai digunakan? (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memoles paduan titanium atau baja tahan karat austenitik dengan silika koloidal 0,05 μm memberikan permukaan yang jauh lebih bebas garis deformasi (<em>smearing</em>) dibandingkan alumina biasa. Latihan: mengapa kain poles silika koloidal wajib langsung dicuci basah segera setelah selesai digunakan? (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas persiapan ultra-halus EBSD (cakupan Buku 51).</p>
   <h4>Keterkaitan</h4><p>Menuntaskan tahap pemolesan sebelum pengamatan kondisi <em>as-polished</em> di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan pasta silika koloidal mengering semalaman di permukaan sampel maupun di atas kain poles.</p>
@@ -480,7 +480,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Bilasan etanol 96%/99%; noda air (<em>water stain</em>); desikator.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan udara pengering bebas dari tetesan oli kompresor atau embun air (pakai <em>hair dryer</em> udara hangat atau blower nitrogen bersih).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: membiarkan tetesan air mengering sendiri di atas baja karbon dipoles menghasilkan cincin noda karat kuning (<em>water stain</em>) yang menyaru sebagai bercak oksidasi di mikroskop. Latihan: urutkan tiga langkah pengeringan terbaik setelah sampel selesai dibilas pada tahap pemolesan akhir. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membiarkan tetesan air mengering sendiri di atas baja karbon dipoles menghasilkan cincin noda karat kuning (<em>water stain</em>) yang menyaru sebagai bercak oksidasi di mikroskop. Latihan: urutkan tiga langkah pengeringan terbaik setelah sampel selesai dibilas pada tahap pemolesan akhir. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup blok preparasi mekanis (Bab 2–5) dan membuka blok Etsa Kimia &amp; Mikroskop Optik (Bab 6–10).</p>
   <h4>Keterkaitan</h4><p>Menyediakan permukaan sempurna untuk etsa kimia pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mengeringkan permukaan baja dipoles cermin dengan mengusap langsung menggunakan tisu kasar kering yang menggores permukaan.</p>
@@ -539,7 +539,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Under-etching</em>; <em>over-etching</em>; etsa bertahap; masa simpan reagen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk sampel baru yang belum pernah diuji, lakukan etsa pertama hanya 3–5 detik, amati di mikroskop optik, lalu tambah 5 detik lagi hanya jika batas butir masih terlalu samar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja karbon dengan Nital 2%, waktu etsa optimal umumnya 5–15 detik; bila lewat 15 detik masih pucat, lebih baik naikkan konsentrasi menjadi 3–5% daripada merendam terlalu lama hingga permukaan berlubang. Latihan: jelaskan mengapa <em>under-etching</em> lebih mudah diperbaiki daripada <em>over-etching</em>. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja karbon dengan Nital 2%, waktu etsa optimal umumnya 5–15 detik; bila lewat 15 detik masih pucat, lebih baik naikkan konsentrasi menjadi 3–5% daripada merendam terlalu lama hingga permukaan berlubang. Latihan: jelaskan mengapa <em>under-etching</em> lebih mudah diperbaiki daripada <em>over-etching</em>. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas titrasi kimia analisis konsentrasi asam laboratorium.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan efisiensi agar tidak perlu mengulang tahap pemolesan.</p>
   <h4>Kesalahan umum</h4><p>Langsung merendam sampel baja baru selama 2 menit di dalam Nital 5% tanpa uji waktu singkat terlebih dahulu.</p>
@@ -557,7 +557,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Tint etching</em>; ketebalan film interferensi [nm]; reagen Klemm/Beraha/SMB 10%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih larutan berbasis <em>sodium metabisulfite</em> (SMB 10% berair) sebagai alternatif lebih aman dibanding asam pikrat ketika ingin membedakan warna butir ferit, perlit, bainit, dan martensit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: larutan 10% SMB (Na2S2O5) dalam air mewarnai butir ferit dengan kontras jelas sekaligus memisahkan fasa martensit temper tanpa risiko bahaya ledakan asam pikrat kering. Latihan: sebutkan satu keunggulan <em>tint etching</em> dibandingkan Nital 2% pada pengamatan baja multifasa. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: larutan 10% SMB (Na2S2O5) dalam air mewarnai butir ferit dengan kontras jelas sekaligus memisahkan fasa martensit temper tanpa risiko bahaya asam pikrat kering (lihat prosedur K3 pada Bab 1D). Latihan: sebutkan satu keunggulan <em>tint etching</em> dibandingkan Nital 2% pada pengamatan baja multifasa. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan perhitungan optik interferensi lapisan tipis gelombang cahaya.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung ke teknik pencahayaan polarisasi di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengeringkan permukaan hasil <em>tint etching</em> dengan menggosok tisu hingga film tipis warnanya terkelupas.</p>
@@ -575,7 +575,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Re-polishing</em>; <em>staining</em>; <em>bleed-out</em> celah tepi resin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan menimpa sampel yang sudah gosong <em>over-etched</em> dengan etsa kedua; bersihkan dengan <em>re-polishing</em> singkat sampai permukaan kembali cermin bersih lalu ulangi etsa dengan waktu lebih pendek.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>stain</em> cokelat tipis akibat pengeringan lambat setelah etsa Nital dapat dihapus cepat dengan memoles ulang 30 detik memakai alumina 0,05 μm sebelum di-etsa ulang dengan hati-hati. Latihan: tentukan tahap mundur yang tepat untuk (a) etsa sedikit terlalu gelap dan (b) permukaan penuh lubang <em>pitting</em> asam. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>stain</em> cokelat tipis akibat pengeringan lambat setelah etsa Nital dapat dihapus cepat dengan memoles ulang 30 detik memakai alumina 0,05 μm sebelum di-etsa ulang dengan hati-hati. Latihan: tentukan tahap mundur yang tepat untuk (a) etsa sedikit terlalu gelap dan (b) permukaan penuh lubang <em>pitting</em> asam. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup prinsip umum etsa Bab 6 sebelum masuk ke reagen spesifik per logam di Bab 7.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan prosedur pemulihan cepat untuk praktikum laboratorium.</p>
   <h4>Kesalahan umum</h4><p>Mengulang etsa kimia langsung di atas permukaan sampel yang sudah <em>over-etched</em> dengan harapan warnanya membaik.</p>
@@ -593,7 +593,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Substitusi reagen aman; 10% Na2S2O5 (SMB); <em>green metallography</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil kontras foto mikro dari reagen alternatif yang lebih aman pada satu sampel kontrol baja yang sama sebelum memutuskan mengganti SOP lama secara permanen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak laboratorium pendidikan beralih dari Picral berbasis etanol ke larutan berair 10% SMB guna menghilangkan risiko bahan kimia eksplosif kering sambil tetap menampilkan ferit, perlit, dan martensit secara jelas. Latihan: sebutkan dua keuntungan teknis beralih dari <em>Glyceregia</em> ke elektro-etsa asam oksalat untuk baja tahan karat 316L. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak laboratorium pendidikan beralih dari Picral berbasis etanol ke larutan berair 10% SMB guna menghilangkan risiko bahan kimia eksplosif kering sambil tetap menampilkan ferit, perlit, dan martensit secara jelas. Latihan: sebutkan dua keuntungan teknis beralih dari <em>Glyceregia</em> ke elektro-etsa asam oksalat untuk baja tahan karat 316L. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak semua paduan eksotis memiliki pengganti non-asam kuat yang setara.</p>
   <h4>Keterkaitan</h4><p>Melengkapi strategi pemilihan reagen etsa Bab 6 sebelum masuk ke Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengganti reagen kimia utama secara sepihak di laboratorium terakreditasi tanpa verifikasi perbandingan gambar terhadap metode standar sebelumnya.</p>
@@ -616,7 +616,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Nital 2%–5% (HNO3 dalam etanol); waktu etsa 5–15 detik; aturan keamanan: selalu tuang asam ke etanol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Siapkan Nital dengan menuangkan asam nitrat pekat perlahan ke dalam etanol di lemari asam sambil didinginkan (bukan sebaliknya); mulai etsa selama 5 detik dan periksa di mikroskop.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon 1045 kondisi anil yang di-etsa Nital 2% selama 8–10 detik langsung menampilkan pulau-pulau gelap perlit yang dikelilingi batas butir putih ferit dengan tegas. Latihan: sebutkan alasan mengapa tidak disarankan memakai Nital 10% untuk mempercepat pekerjaan laboratorium. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon 1045 kondisi anil yang di-etsa Nital 2% selama 8–10 detik langsung menampilkan pulau-pulau gelap perlit yang dikelilingi batas butir putih ferit dengan tegas. Latihan: sebutkan alasan mengapa tidak disarankan memakai Nital 10% untuk mempercepat pekerjaan laboratorium. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian kekerasan mikro setelah etsa.</p>
   <h4>Keterkaitan</h4><p>Menjadi reagen pertama yang dibandingkan langsung terhadap Picral di subbab B.</p>
   <h4>Kesalahan umum</h4><p>Mencampur asam nitrat pekat dan metanol/etanol dalam botol tertutup rapat tanpa ventilasi pelepas gas.</p>
@@ -634,7 +634,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Picral 4%; jarak lamela perlit; bahaya ledakan asam pikrat kering.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Picral bila ingin melihat ketajaman garis hitam-putih lamela perlit di pembesaran tinggi (500×–1000×) tanpa gangguan garis tebal batas butir ferit; bila batas butir ferit juga diperlukan, gunakan <em>dual etch</em> (Picral dulu lalu Nital singkat).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja bantalan 52100 yang telah di-sferoidisasi, Picral 4% menunjukkan partikel karbida sferis jauh lebih tajam dan bersih dibanding Nital yang cenderung menggelapkan matriks sekitarnya. Latihan: sebutkan satu keunggulan struktur mikro Picral dibanding Nital serta satu bahaya keselamatan utama bahan baku asam pikrat. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja bantalan 52100 yang telah di-sferoidisasi, Picral 4% menunjukkan partikel karbida sferis jauh lebih tajam dan bersih dibanding Nital yang cenderung menggelapkan matriks sekitarnya. Latihan: sebutkan satu keunggulan struktur mikro Picral dibanding Nital serta satu bahaya keselamatan utama bahan baku asam pikrat. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Kewajiban menjaga asam pikrat selalu basah mengikuti panduan K3 bahan eksplosif laboratorium.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pilihan etsa baja karbon Bab 7A.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan larutan Picral mengering membentuk kerak kristal kuning di bibir botol kaca.</p>
@@ -652,7 +652,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Vilella's reagent; <em>prior-austenite grain size</em> (PAGS).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk mengungkapkan batas butir austenit awal secara optimal pada baja temper, lakukan pemolesan ulang singkat di antara dua siklus etsa Vilella guna mempertajam batas tanpa merusak matriks.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila baja paduan 4340 mengalami pertumbuhan butir berlebih saat austenisasi terlalu panas, etsa Vilella membuktikan ukuran butir austenit awalnya membesar dan menurunkan ketangguhan impak. Latihan: sebutkan perbedaan sasaran utama pengamatan antara Nital 2% dan Vilella's reagent. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila baja paduan 4340 mengalami pertumbuhan butir berlebih saat austenisasi terlalu panas, etsa Vilella membuktikan ukuran butir austenit awalnya membesar dan menurunkan ketangguhan impak. Latihan: sebutkan perbedaan sasaran utama pengamatan antara Nital 2% dan Vilella's reagent. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian <em>Jominy end-quench</em> penuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi seri etsa baja karbon dan paduan rendah.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan Nital 2% tunggal lalu mengeluh tidak dapat melihat garis batas butir austenit awal pada martensit segar.</p>
@@ -729,7 +729,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Ferric chloride</em> (FeCl3); <em>annealing twins</em>; paduan Cu–Zn / Cu–Sn.</p>
   <h4>Rumus &amp; prosedur</h4><p>Encerkan <em>ferric chloride</em> bila reaksi berlangsung terlalu agresif hingga permukaan kuningan langsung menghitam; bilas cepat memakai air mengalir dan etanol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: perunggu timah cor yang di-etsa <em>ferric chloride</em> selama beberapa detik langsung menampilkan cabang dendrit warna kontras beserta segregasi timah antar-dendrit. Latihan: sebutkan satu keunggulan <em>ferric chloride</em> dibanding larutan berbasis kalium dikromat dari sisi keselamatan kesehatan kerja. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perunggu timah cor yang di-etsa <em>ferric chloride</em> selama beberapa detik langsung menampilkan cabang dendrit warna kontras beserta segregasi timah antar-dendrit. Latihan: sebutkan satu keunggulan <em>ferric chloride</em> dibanding larutan berbasis kalium dikromat dari sisi keselamatan kesehatan kerja. (Sumber: PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur analisis korosi <em>dezincification</em> kuningan penuh.</p>
   <h4>Keterkaitan</h4><p>Melengkapi reagen non-ferrous setelah aluminium subbab A.</p>
   <h4>Kesalahan umum</h4><p>Merendam sampel kuningan berlama-lama di <em>ferric chloride</em> pekat hingga permukaan terlapisi kerak gelap buram.</p>
@@ -842,7 +842,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Iluminasi Köhler; <em>field diaphragm</em>; <em>aperture diaphragm</em>; <em>depth of field</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Mulai pengamatan selalu dari objektif terkecil (5×) untuk menemukan area menarik dan memfokuskan kasar, baru putar ke objektif lebih tinggi sambil sedikit menyesuaikan fokus halus (<em>fine focus</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menutup <em>aperture diaphragm</em> terlalu ekstrem menghasilkan bayangan gelap tebal dan cincin difraksi palsu di sekitar inklusi kecil, menurunkan resolusi asli lensa. Latihan: jelaskan perbedaan fungsi antara <em>field diaphragm</em> dan <em>aperture diaphragm</em> dalam mikroskop metalurgi. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menutup <em>aperture diaphragm</em> terlalu ekstrem menghasilkan bayangan gelap tebal dan cincin difraksi palsu di sekitar inklusi kecil, menurunkan resolusi asli lensa. Latihan: jelaskan perbedaan fungsi antara <em>field diaphragm</em> dan <em>aperture diaphragm</em> dalam mikroskop metalurgi. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci prosedur pembersihan prisma optik internal.</p>
   <h4>Keterkaitan</h4><p>Menjamin kualitas foto mikro pada dokumentasi Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Langsung memutar ke lensa objektif 100× dari posisi jauh hingga ujung lensa menabrak dan menggores permukaan baja.</p>
@@ -1069,7 +1069,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Daftar periksa kendali mutu foto mikro.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan audit diri 10 detik sebelum menekan tombol simpan foto laporan: jika masih ada satu goresan tebal melintang di tengah area fokus, jangan membenarkannya—kembali poles singkat 1 menit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: foto mikro dengan <em>scale bar</em> akurat dan bebas goresan memungkinkan insinyur lain mengulang pengukuran ukuran butir secara independen. Latihan: sebutkan tiga ciri visual foto mikro buruk yang menandakan sampel harus diulang dari tahap <em>polishing</em> atau <em>etching</em>. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: foto mikro dengan <em>scale bar</em> akurat dan bebas goresan memungkinkan insinyur lain mengulang pengukuran ukuran butir secara independen. Latihan: sebutkan tiga ciri visual foto mikro buruk yang menandakan sampel harus diulang dari tahap <em>polishing</em> atau <em>etching</em>. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 11 dan membuka penyusunan laporan resmi sesuai ASTM E3 &amp; E883 di Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kualitas visual terbaik untuk dokumentasi Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan dan melampirkan foto buram penuh goresan ampelas hanya karena tidak ingin mengulang tahap <em>polishing</em> 5 menit.</p>
@@ -1127,7 +1127,7 @@
     <li>Mode pencahayaan (BF, DF, Polarisasi, DIC) dan <em>scale bar</em> fisik yang jelas.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Keterangan gambar (<em>caption</em>); <em>etchant</em>; mode optik; <em>scale bar</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan pola penulisan baku satu baris untuk setiap gambar: `[ID Sampel] — [Orientasi/Lokasi] — [Etsa &amp; Waktu] — [Mode Optik] — [Ringkasan Fitur] (scale bar pada gambar)`.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pola penulisan baku satu baris untuk setiap gambar: <code>[ID Sampel] — [Orientasi/Lokasi] — [Etsa &amp; Waktu] — [Mode Optik] — [Ringkasan Fitur] (scale bar pada gambar)</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: keterangan yang benar berbunyi "Sampel B12 — Melintang tepi 0,2 mm — Nital 2%, 8 dtk — BF — Ferit putih dan koloni perlit gelap, skala 50 μm". Latihan: tulis ulang keterangan buruk "Foto baja 500×" menjadi keterangan lengkap berstandar laboratorium. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi kejelasan bukti gambar pada laporan resmi subbab C.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan keterlacakan teknis antar-laboratorium.</p>
@@ -1164,7 +1164,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Desikator; silika gel; masa simpan arsip fisik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila suatu spesimen penting harus difoto ulang berminggu-minggu kemudian, simpan dalam desikator tertutup rapat agar tidak muncul karat permukaan yang menutupi detail batas butir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: blok baja karbon hasil etsa Nital yang diletakkan terbuka di ruang lembap akan tertutup bercak karat cokelat dalam beberapa hari sehingga harus dipoles dan di-etsa ulang dari awal. Latihan: sebutkan dua langkah wajib sebelum menyimpan blok sampel baja ke dalam kotak arsip jangka panjang. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: blok baja karbon hasil etsa Nital yang diletakkan terbuka di ruang lembap akan tertutup bercak karat cokelat dalam beberapa hari sehingga harus dipoles dan di-etsa ulang dari awal. Latihan: sebutkan dua langkah wajib sebelum menyimpan blok sampel baja ke dalam kotak arsip jangka panjang. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pemusnahan akhir sampel logam.</p>
   <h4>Keterkaitan</h4><p>Melengkapi tata kelola mutu laboratorium sebelum masuk ke studi kasus pemecahan masalah Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menumpuk permukaan dipoles dua blok resin saling bersentuhan tanpa kertas pelindung lunak hingga keduanya tergores.</p>
@@ -1205,7 +1205,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Pola goresan paralel vs <em>swirl</em>; kontaminasi kain poles.</p>
   <h4>Rumus &amp; prosedur</h4><p>Putar sampel di bawah cahaya miring atau DF: jika seluruh goresan sejajar satu arah, kembali ke grit pengampelasan terakhir; jika arah acak melingkar, curigai kain poles yang kotor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti kain poles 1 μm yang sudah kemasukan satu butir pasir kasar jauh lebih cepat daripada terus memoles sampel selama 20 menit tanpa hasil. Latihan: jelaskan arti teknis perbedaan antara goresan lurus paralel dan goresan melingkar acak pada hasil pemolesan akhir. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti kain poles 1 μm yang sudah kemasukan satu butir pasir kasar jauh lebih cepat daripada terus memoles sampel selama 20 menit tanpa hasil. Latihan: jelaskan arti teknis perbedaan antara goresan lurus paralel dan goresan melingkar acak pada hasil pemolesan akhir. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menindaklanjuti disiplin kebersihan Bab 4D dan pemolesan Bab 5.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan prosedur diagnosis cepat sebelum masalah <em>bleed-out</em> di subbab B.</p>
   <h4>Kesalahan umum</h4><p>Terus menambah waktu pemolesan 0,05 μm sambil menekan makin kuat untuk mencoba menghapus goresan dalam sisa P320.</p>
@@ -1223,7 +1223,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Bleed-out</em>; <em>shrinkage gap</em>; <em>cold mount</em> epoksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila muncul rembesan asam tepat di pinggir tepi foto lapisan, tiup udara hangat ke arah menjauh dari tengah permukaan sampel atau poles ulang tipis lalu lakukan <em>vacuum cold mount</em> jika sangat kritis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja yang di-<em>mount</em> dalam resin akrilik cepat kering sering meninggalkan celah tepi sempit yang menampung sisa Nital dan menodai foto pelapisan krom. Latihan: sebutkan dua cara mencegah munculnya <em>bleed-out</em> saat mengukur tepi komponen terdekarburisasi. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel baja yang di-<em>mount</em> dalam resin akrilik cepat kering sering meninggalkan celah tepi sempit yang menampung sisa Nital dan menodai foto pelapisan krom. Latihan: sebutkan dua cara mencegah munculnya <em>bleed-out</em> saat mengukur tepi komponen terdekarburisasi. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi teknik retensi tepi dari Bab 3D.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan kejernihan foto tepi pada pengukuran ketebalan Bab 11D.</p>
   <h4>Kesalahan umum</h4><p>Mengulang etsa langsung di atas tepi sampel yang sedang mengalami <em>bleed-out</em> aktif.</p>
@@ -1259,7 +1259,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Edge rounding</em>; perbedaan laju keausan resin vs logam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu periksa fokus kedua ujung tepi dan tengah sampel di pembesaran 200×: bila lensa harus diputar jauh agar tepi fokus, tandanya terjadi <em>edge rounding</em> yang harus diperbaiki.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sampel baja dikeraskan dengan lapisan nitrida 15 μm, penggunaan kain berbulu tebal selama 5 menit membulatkan tepi sehingga ketebalan lapisan tidak dapat diukur jelas. Latihan: sebutkan dua tindakan preparasi paling efektif untuk memperbaiki masalah <em>edge rounding</em>. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sampel baja dikeraskan dengan lapisan nitrida 15 μm, penggunaan kain berbulu tebal selama 5 menit membulatkan tepi sehingga ketebalan lapisan tidak dapat diukur jelas. Latihan: sebutkan dua tindakan preparasi paling efektif untuk memperbaiki masalah <em>edge rounding</em>. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pelapisan pelindung <em>electroless nickel plating</em> industri khusus.</p>
   <h4>Keterkaitan</h4><p>Menjaga ketelitian pengukuran lapisan Bab 11D.</p>
   <h4>Kesalahan umum</h4><p>Menilai ketebalan lapisan terluar dari foto tepi yang jelas-jelas melengkung buram akibat <em>edge rounding</em>.</p>
@@ -1279,7 +1279,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tabel troubleshooting preparasi ASTM E3/E407.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tempelkan log perbaikan ini di dekat meja kerja: selalu ubah <em>satu</em> variabel pada satu waktu saat mengatasi artefak agar penyebab sebenarnya segera teridentifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila <em>under-etching</em> terjadi pada sampel baja yang ternyata paduan tahan karat 304, solusi bukan merendam 5 menit di Nital melainkan mengganti reagen ke asam oksalat elektro-etsa atau <em>Glyceregia</em>. Latihan: berikan akar penyebab dan solusi cepat untuk (a) <em>bleed-out</em> asam di tepi sampel dan (b) ekor komet di belakang inklusi baja. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila <em>under-etching</em> terjadi pada sampel baja yang ternyata paduan tahan karat 304, solusi bukan merendam 5 menit di Nital melainkan mengganti reagen ke asam oksalat elektro-etsa atau <em>Glyceregia</em>. Latihan: berikan akar penyebab dan solusi cepat untuk (a) <em>bleed-out</em> asam di tepi sampel dan (b) ekor komet di belakang inklusi baja. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 13 dan membuka blok studi kasus terpadu lintas logam di Bab 14–18.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung praktis menuju studi kasus di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengganti empat parameter sekaligus (resin, kain, grit, dan reagen) saat satu masalah sederhana muncul.</p>
@@ -1302,7 +1302,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Baja 1045; Nital 2%; Picral 4%; <em>bright field</em> 200×–500×.</p>
   <h4>Rumus &amp; prosedur</h4><p>Siapkan dua perbandingan foto pada pembesaran identik (mis. 200× dan 500×) lengkap <em>scale bar</em>: kondisi <em>as-polished</em> untuk memastikan bersih goresan, lalu kondisi ter-etsa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel 1045 yang dinormalisasi menampilkan pulau perlit gelap dan jaringan ferit terang merata, sedangkan sampel hasil <em>quenching</em> air penuh jarum halus martensit. Latihan: sebutkan dua alasan mengapa pisau <em>SiC</em> bukan pilihan pertama untuk memotong baja paduan keras. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sampel 1045 yang dinormalisasi menampilkan pulau perlit gelap dan jaringan ferit terang merata, sedangkan sampel hasil <em>quenching</em> air penuh jarum halus martensit. Latihan: sebutkan dua alasan mengapa pisau <em>SiC</em> bukan pilihan pertama untuk memotong baja paduan keras. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian kekerasan Jominy.</p>
   <h4>Keterkaitan</h4><p>Menerapkan alur Bab 2–7 dalam satu kasus harian paling populer.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan foto 1045 normalisasi pada 100× dengan foto <em>quenched</em> pada 500× tanpa memperhatikan perbedaan skalanya.</p>
@@ -1320,7 +1320,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Baja 316L; silika koloidal 0,05 μm; elektro-etsa asam oksalat 10%; <em>annealing twins</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah terdapat jaringan karbida gelap kontinu (<em>ditches</em>) di sepanjang batas butir yang menandakan potensi kerentanan korosi antar-butir (<em>sensitization</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: batas butir halus tipis terputus-putus (<em>step structure</em>) menandakan 316L dalam kondisi anil sehat, sedangkan parit hitam tebal kontinu menandakan pengendapan karbida krom berlebih. Latihan: jelaskan mengapa <em>final polish</em> silika koloidal jauh lebih disukai daripada alumina biasa untuk baja 316L. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: evaluasi <em>sensitization</em> (ASTM A262/E407) membedakan <em>step structure</em> (anil sehat) dari <em>dual structure</em> dan <em>ditch structure</em> (pengendapan karbida krom kontinu di batas butir); alasan teknis Nital tidak digunakan pada 316L telah dijelaskan di Bab 7D. Latihan: jelaskan mengapa <em>final polish</em> silika koloidal jauh lebih disukai daripada alumina biasa untuk baja 316L. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan uji korosi kimia penuh ASTM A262.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung teknik elektro-etsa Bab 8D.</p>
   <h4>Kesalahan umum</h4><p>Mencoba meng-etsa sampel baja 316L menggunakan Nital 2% lalu menyimpulkan baja tidak memiliki batas butir.</p>
@@ -1337,7 +1337,7 @@
     <li>Foto kondisi <em>as-polished</em> 100× untuk mengukur <em>nodularity</em>, lalu etsa Nital 2% selama 5 detik untuk matriks ferit/perlit.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Besi cor nodular; <em>pull-out</em>; <em>bull's-eye structure</em>; <em>nodularity</em> [%].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika lubang grafit tampak kosong, gelap, dan tajam tanpa warna abu-abu grafit di dalamnya, kurangi tekanan dan waktu pemolesan kain lunak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan morfologi <em>bull's-eye</em> sesuai Bab 11B; fokus pemolesan besi cor nodular adalah mencegah <em>pull-out</em> (lubang kosong gelap tajam) dengan membatasi waktu kain lunak akhir ≤ 2 menit dan memakai kain keras untuk tahap 3–1 μm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada besi cor nodular bermutu baik, grafit bulat abu-abu gelap tertanam utuh dikelilingi cincin terang ferit (<em>bull's-eye</em>) dan matriks luar perlit. Latihan: sebutkan mengapa pengukuran persentase <em>nodularity</em> besi cor wajib dilakukan pada foto <em>as-polished</em>. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyalin grafik standar pembanding ASTM A247.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan langsung pencegahan <em>pull-out</em> Bab 5C dengan struktur Bab 11B.</p>
@@ -1397,7 +1397,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Aluminium 6061; <em>embedded SiC</em>; silika koloidal; <em>Keller's reagent</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kondisi <em>as-polished</em> di 200×: bila tampak bintik hitam tajam merata seperti butiran pasir, ulangi <em>grinding</em> halus dengan tekanan lebih ringan dan pelumas tambahan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: silika koloidal 0,05 μm yang sedikit bersifat basa menghasilkan permukaan aluminium berkilap bebas garis deformasi tipis jauh lebih baik daripada alumina standar. Latihan: sebutkan dua tindakan keselamatan wajib sebelum membuka botol <em>Keller's reagent</em>. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: silika koloidal 0,05 μm yang sedikit bersifat basa menghasilkan permukaan aluminium berkilap bebas garis deformasi tipis jauh lebih baik daripada alumina standar. Latihan: sebutkan dua tindakan keselamatan wajib sebelum membuka botol <em>Keller's reagent</em>. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas identifikasi presipitat nano Mg2Si (memerlukan TEM, Buku 51).</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung panduan logam lunak Bab 4C dan aluminium Bab 8A.</p>
   <h4>Kesalahan umum</h4><p>Menekan aluminium lunak sekuat tenaga pada kertas ampelas SiC kering hingga butiran hitam menancap di seluruh permukaan.</p>
@@ -1469,7 +1469,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lapisan galvanis/krom/nikel; arah potong masuk; <em>edge retention</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah lapisan pelindung sudah tampak jelas perbedaannya dari baja induk pada kondisi <em>as-polished</em>—sering kali etsa tidak diperlukan untuk mengukur tebal lapisan logam berbeda warna.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan pelapisan tembaga atau nikel di atas baja karbon dapat diukur ketebalannya secara sangat tajam pada kondisi <em>as-polished</em> menggunakan mikroskop <em>bright field</em> tanpa risiko etsa merusak batas lapisan. Latihan: jelaskan ke arah mana pisau gergaji harus masuk saat memotong pelat baja berlapis krom keras. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan pelapisan tembaga atau nikel di atas baja karbon dapat diukur ketebalannya secara sangat tajam pada kondisi <em>as-polished</em> menggunakan mikroskop <em>bright field</em> tanpa risiko etsa merusak batas lapisan. Latihan: jelaskan ke arah mana pisau gergaji harus masuk saat memotong pelat baja berlapis krom keras. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pengujian ketebalan pelapisan non-destruktif arus pusar.</p>
   <h4>Keterkaitan</h4><p>Menyatukan teknik potong Bab 2D, <em>mounting</em> Bab 3D, dan <em>edge rounding</em> Bab 13D.</p>
   <h4>Kesalahan umum</h4><p>Meng-etsa keras baja substrat hingga merusak dan mengaburkan antarmuka lapisan seng galvanis tipis di tepinya.</p>
@@ -1492,7 +1492,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Gaya per sampel [N]; rotasi <em>complementary</em> vs <em>contra</em>; kecepatan piringan [rpm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan arah rotasi <em>complementary</em> (kepala dan piringan searah) untuk meratakan sampel lembut dan menurunkan deformasi permukaan; pastikan beban dibagi merata pada semua slot pemegang sampel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laboratorium industri yang memproses 30 sampel baja per hari memakai pemegang 6 slot <em>auto-polisher</em> dengan program waktu dan gaya tetap sehingga hasil etsa antar-operator selalu seragam. Latihan: sebutkan dua keuntungan teknis mesin <em>auto-polisher</em> dibandingkan pemolesan tangan murni. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laboratorium industri yang memproses 30 sampel baja per hari memakai pemegang 6 slot <em>auto-polisher</em> dengan program waktu dan gaya tetap sehingga hasil etsa antar-operator selalu seragam. Latihan: sebutkan dua keuntungan teknis mesin <em>auto-polisher</em> dibandingkan pemolesan tangan murni. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas robotik otomasi preparasi penuh skala pabrik baja raksasa.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan konsistensi resep Bab 14–15.</p>
   <h4>Kesalahan umum</h4><p>Memasang hanya satu sampel di sisi tepi pemegang <em>auto-polisher</em> tanpa penyeimbang kosong (<em>dummy mount</em>) sehingga pelat miring.</p>
@@ -1510,7 +1510,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kertas SiC; kain poles <em>disposable</em>; botol dispenser suspensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan kain poles yang tidak dipakai di dalam kotak plastik tertutup rapat (<em>storage cabinet</em>) agar terhindar dari debu pasir udara yang beterbangan di ruang laboratorium.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menumpuk cakram kain poles intan 1 μm terbuka di dekat mesin ampelas P180 langsung merusak kain tersebut oleh debu kasar SiC yang melayang di udara. Latihan: sebutkan dua cara sederhana memperpanjang umur pakai kain poles silika koloidal. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menumpuk cakram kain poles intan 1 μm terbuka di dekat mesin ampelas P180 langsung merusak kain tersebut oleh debu kasar SiC yang melayang di udara. Latihan: sebutkan dua cara sederhana memperpanjang umur pakai kain poles silika koloidal. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas negosiasi anggaran pengadaan tahunan laboratorium.</p>
   <h4>Keterkaitan</h4><p>Menjaga stabilitas mutu di laboratorium pendidikan maupun industri.</p>
   <h4>Kesalahan umum</h4><p>Memakai satu lembar kertas ampelas SiC P1200 hingga benar-benar licin mengilap seperti kertas biasa pada puluhan sampel baja.</p>
@@ -1564,7 +1564,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Cek kesiapan harian (<em>daily readiness check</em>); log perawatan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat setiap pengecekan pada lembar log singkat di dinding ruang lab agar bila terjadi penyimpangan kualitas foto, penyebab lingkungan langsung terdeteksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengetahui lemari asam sedang mati saat cek pagi mencegah teknisi membuka botol asam nitrat di ruang kerja tanpa hisapan udara. Latihan: sebutkan tiga hal utama yang wajib dicek pada lemari asam dan mikroskop setiap pagi sebelum praktikum. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengetahui lemari asam sedang mati saat cek pagi mencegah teknisi membuka botol asam nitrat di ruang kerja tanpa hisapan udara. Latihan: sebutkan tiga hal utama yang wajib dicek pada lemari asam dan mikroskop setiap pagi sebelum praktikum. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 16 dan membuka proyek praktik terintegrasi di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung menuju evaluasi mandiri Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji fungsi <em>fume hood</em> dan keberadaan cairan <em>eyewash</em> sebelum memulai sesi etsa asam.</p>
@@ -1605,7 +1605,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lembar catatan preparasi (<em>prep log</em>); bukti foto <em>as-polished</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat secara nyata grit dan kain yang benar-benar Anda pakai—jangan menyalin dari buku bila Anda mengubah langkahnya karena sifat unik sampel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sampel ternyata baja sangat lunak dan mulai terjadi <em>embedded grit</em> di P500, catat tindakan koreksi penggunaan pelumas sabun pada <em>prep log</em> agar dapat direproduksi tim lain. Latihan: sebutkan empat parameter yang wajib tercatat selama tahap <em>polishing</em>. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sampel ternyata baja sangat lunak dan mulai terjadi <em>embedded grit</em> di P500, catat tindakan koreksi penggunaan pelumas sabun pada <em>prep log</em> agar dapat direproduksi tim lain. Latihan: sebutkan empat parameter yang wajib tercatat selama tahap <em>polishing</em>. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide).</p>
   <h4>Batas Cakupan</h4><p>Menerapkan secara terpadu Bab 3, 4, dan 5.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan spesimen sempurna untuk tahap etsa di subbab C.</p>
   <h4>Kesalahan umum</h4><p>Melanjutkan ke tahap etsa ketika foto <em>as-polished</em> masih menampilkan banyak goresan paralel.</p>
@@ -1738,7 +1738,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lembar referensi saku lintas paduan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jadikan lima baris referensi ini sebagai titik awal percobaan, lalu sesuaikan sedikit waktu etsa berdasarkan kondisi kekerasan dan perlakuan panas sampel aktual.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: melihat daftar ringkas langsung mengingatkan operator agar segera menyiapkan protokol keselamatan HF bila berhadapan dengan paduan aluminium (<em>Keller's</em>) atau titanium (<em>Kroll's</em>). Latihan: pasangkan masing-masing dari lima logam tersebut dengan reagen etsa awalnya tanpa melihat bab sebelumnya. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides; ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: melihat daftar ringkas langsung mengingatkan operator agar segera menyiapkan protokol keselamatan HF bila berhadapan dengan paduan aluminium (<em>Keller's</em>) atau titanium (<em>Kroll's</em>). Latihan: pasangkan masing-masing dari lima logam tersebut dengan reagen etsa awalnya tanpa melihat bab sebelumnya. (Sumber: Metkon Instruments, Metallographic Sample Preparation Guide; PACE Technologies, Introduction to Metallography &amp; Etchants Guide; ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Hanya ringkasan praktis pengantar; resep lengkap ratusan paduan terdapat di ASTM E407.</p>
   <h4>Keterkaitan</h4><p>Merangkum seluruh resep Bab 7, 8, 14, dan 15.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu resep preparasi baja karbon identik untuk semua jenis logam lunak dan reaktif.</p>
@@ -1752,11 +1752,11 @@
   <ul>
     <li>Buku pegangan induk: <em>ASM Handbook, Volume 9: Metallography and Microstructures</em> (Vander Voort, 2004).</li>
     <li>Standar inti: ASTM E3 (preparasi), E407 (mikroetsa), E340 (makroetsa), E112 (ukuran butir), E883 (fotomikrografi), E1245 (inklusi).</li>
-    <li>Panduan praktis industri: Metkon / PACE Technologies (2024) untuk resep grit, kain, dan keselamatan etsa.</li>
+    <li>Panduan praktis industri: Metkon Instruments dan PACE Technologies untuk resep grit, kain, dan keselamatan etsa.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Referensi primer akademik; standar ASTM E-4; panduan laboratorium.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujuk selalu edisi terbaru standar ASTM E3 dan E407 setiap kali menyusun prosedur operasi standar (SOP) laboratorium terakreditasi atau menangani paduan eksotis baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa struktur mikro paduan super berbasis nikel atau keramik teknik yang belum dibahas di buku pengantar ini, <em>ASM Handbook Vol. 9</em> dan <em>ASTM E407</em> menyediakan resep lengkap serta foto acuan tervalidasi. Latihan: sebutkan dua standar ASTM utama yang wajib tersedia di rak laboratorium metalografi mana pun. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004); ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys; Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa struktur mikro paduan super berbasis nikel atau keramik teknik yang belum dibahas di buku pengantar ini, <em>ASM Handbook Vol. 9</em> dan <em>ASTM E407</em> menyediakan resep lengkap serta foto acuan tervalidasi. Latihan: sebutkan dua standar ASTM utama yang wajib tersedia di rak laboratorium metalografi mana pun. (Sumber: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004); ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys; Metkon Instruments, Metallographic Sample Preparation Guide; PACE Technologies, Introduction to Metallography &amp; Etchants Guide).</p>
   <h4>Batas Cakupan</h4><p>Menutup keseluruhan struktur 18 bab Blueprint Buku 50 dengan utuh dan siap produksi.</p>
   <h4>Keterkaitan</h4><p>Menjadi penutup tuntas seluruh isi Blueprint Buku 50.</p>
   <h4>Kesalahan umum</h4><p>Menyalin resep reagen kimia berbahaya dari forum daring tak terverifikasi tanpa memeriksa ASTM E407 atau SDS resminya.</p>
