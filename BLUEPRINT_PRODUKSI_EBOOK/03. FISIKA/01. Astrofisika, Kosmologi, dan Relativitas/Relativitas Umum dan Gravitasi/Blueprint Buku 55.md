@@ -67,7 +67,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung ε = r_g/r (dengan r_g = GM/c²) untuk setiap eksperimen agar dapat menempatkannya pada spektrum medan lemah (ε ~ 10⁻⁹–10⁻⁶) hingga medan kuat (ε ~ 10⁻¹).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pada permukaan Bumi (r = 6,371×10⁶ m, r_g,⊕ = 4,435×10⁻³ m), ε = 6,96×10⁻¹⁰. Pada orbit Merkurius (r ≈ 5,79×10¹⁰ m, r_g,☉ = 1477 m), ε = 2,55×10⁻⁸. Pada periastron S2 (r_p = 2885 r_g), ε = 3,47×10⁻⁴ — lima orde magnitudo lebih dalam daripada Tata Surya. <strong>Latihan:</strong> Hitung potensial tak berdimensi ε pada orbit satelit GPS (r = 2,656×10⁷ m) dan bandingkan terhadap permukaan Bumi.</p>
+  <p><strong>Contoh terhitung:</strong> Pada permukaan Bumi (r = 6,371×10⁶ m, r_g,⊕ = 4,435×10⁻³ m), ε = 6,96×10⁻¹⁰. Pada orbit Merkurius (r ≈ 5,79×10¹⁰ m, r_g,☉ = 1477 m), ε = 2,55×10⁻⁸. Pada periastron S2 (r_p = 2885 r_g), ε = 3,47×10⁻⁴ — lebih dari empat orde magnitudo lebih dalam daripada Merkurius (dan hampir enam orde dari permukaan Bumi). <strong>Latihan:</strong> Hitung potensial tak berdimensi ε pada orbit satelit GPS (r = 2,656×10⁷ m) dan bandingkan terhadap permukaan Bumi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fisika kuantum gravitasi maupun teori dawai.</p>
   <h4>Keterkaitan</h4>
@@ -426,8 +426,8 @@
 </details>
 
 <details>
-<summary><h2>Bab 4: Uji Defleksi Modern: VLBI, Hipparcos, dan Gaia (6 Subbab)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan loncatan presisi pengujian pembelokan cahaya gravitasi dari ~10% pada era gerhana menjadi ~0,01% melalui interferometri radio VLBI dan astrometri ruang angkasa penuh langit (6 subbab).</p>
+<summary><h2>Bab 4: Uji Defleksi Modern: VLBI, Hipparcos, dan Gaia</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan loncatan presisi pengujian pembelokan cahaya gravitasi dari ~10% pada era gerhana menjadi ~0,01% melalui interferometri radio VLBI dan astrometri ruang angkasa penuh langit.</p>
   <details>
   <summary><h3>A. Mengapa Gelombang Radio Membebaskan Uji Defleksi dari Gerhana</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan keuntungan fundamental mengamati sumber quasar di sekitar Matahari tanpa menunggu totalitas.</p>
@@ -541,7 +541,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aberasi tahunan klasik: v_Bumi/c ≈ 20,5″</li>
-    <li>Aberasi orde kedua (relativitas khusus): (v/c)²/2 ≈ 1,03 mas</li>
+    <li>Aberasi orde kedua (relativitas khusus): amplitudo β²/4 ≈ 0,51 mas (puncak-ke-puncak β²/2 ≈ 1,02 mas)</li>
     <li>Perbedaan arah: aberasi menuju apeks gerak, defleksi menjauhi Matahari</li>
     <li>Keharusan model astrometri terpadu untuk menghindari bias γ</li>
   </ul>
@@ -685,7 +685,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambil data berjarak rapat di kedua sisi konjungsi superior untuk memanfaatkan perubahan tajam tanda db/dt, sekaligus mengkalibrasi offset jarak konstan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Ketika parameter impak mengecil mendekati b = 2 R_⊙ dengan laju gerak sudut relatif Matahari db/dt ≈ −1,7×10⁴ m/s (≈ 1,5 R_⊙/hari), laju perubahan waktu tunda mencapai ~39 μs/hari × (1,7×10⁴ / 1,39×10⁹) ≈ besar teramati yang langsung terpisah dari variasi orbit halus. <strong>Latihan:</strong> Mengapa pengukuran Doppler (laju perubahan waktu tunda) justru jauh lebih kebal terhadap bias offset jam konstan dibandingkan pengukuran jarak absolut?</p>
+  <p><strong>Contoh terhitung:</strong> Ketika parameter impak mengecil mendekati b = 2 R_⊙ dengan laju gerak sudut relatif Matahari db/dt ≈ −1,7×10⁴ m/s (≈ 1,5 R_⊙/hari), laju perubahan waktu tunda tak berdimensi adalah |d(Δt_rt)/dt| = 4 × 9,851×10⁻⁶ s × (1,7×10⁴ / 1,391×10⁹) s⁻¹ = 4,82×10⁻¹⁰, yang setara dengan 41,6 μs/hari — langsung terpisah dari variasi orbit halus. <strong>Latihan:</strong> Mengapa pengukuran Doppler (laju perubahan waktu tunda) justru jauh lebih kebal terhadap bias offset jam konstan dibandingkan pengukuran jarak absolut?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalkulasi gangguan gravitasi asteroid sabuk utama pada orbit Mars.</p>
   <h4>Keterkaitan</h4>
@@ -768,7 +768,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi laju perubahan parameter impak |db/dt| ≈ 1,7×10⁴ m/s (gerak orbit relatif Bumi–Saturnus) pada b = 1,6 R_⊙ untuk memperoleh puncak fraksional y(t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pada b_min = 1,6 R_⊙ = 1,113×10⁹ m dengan GM_⊙/c³ = 4,9255 μs dan db/dt ≈ 1,7×10⁴ m/s, skala laju pergeseran frekuensi mencapai (4 × 4,9255×10⁻⁶ / 1,113×10⁹) × 1,7×10⁴ ≈ 3,0×10⁻¹⁰ — empat orde magnitudo di atas kestabilan jam hidrogen maser DSS 25. <strong>Latihan:</strong> Hitung waktu tunda Shapiro total (bolak-balik) Cassini pada b = 1,6 R_⊙, r_E = 1,0 AU, dan r_C = 8,43 AU.</p>
+  <p><strong>Contoh terhitung:</strong> Pada b_min = 1,6 R_⊙ = 1,113×10⁹ m dengan GM_⊙/c³ = 4,9255 μs dan db/dt ≈ 1,7×10⁴ m/s, dengan faktor (1 + γ) = 2 skala laju pergeseran frekuensi mencapai (8 × 4,9255×10⁻⁶ / 1,113×10⁹) × 1,7×10⁴ ≈ 6,0×10⁻¹⁰ — empat orde magnitudo di atas kestabilan jam hidrogen maser DSS 25. <strong>Latihan:</strong> Hitung waktu tunda Shapiro total (bolak-balik) Cassini pada b = 1,6 R_⊙, r_E = 1,0 AU, dan r_C = 8,43 AU.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus lintasan radio pasca-Newtonian orde dua (1/b²).</p>
   <h4>Keterkaitan</h4>
@@ -1397,7 +1397,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 11: Sintesis Ringkas Orbit S2 dan Sgr A* (Rujuk Buku 45 & 47) (6 Subbab)</h2></summary>
+<summary><h2>Bab 11: Sintesis Ringkas Orbit S2 dan Sgr A* (Rujuk Buku 45 & 47)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini merangkum temuan kunci dari bintang S2 dan citra bayangan Sgr A* sebagai salah satu simpul uji medan menengah–kuat dalam peta besar Buku 55; rincian instrumen Keck/GRAVITY dan rekonstruksi EHT dirujuk penuh ke Buku 45 dan 47.</p>
   <details>
   <summary><h3>A. Mengapa Sgr A* Menutup Celah antara Tata Surya dan Horizon</h3></summary>
@@ -1435,7 +1435,7 @@
   <ul>
     <li>Total sinyal pergeseran merah relativistik saat periastron: ~200 km/s</li>
     <li>Kontribusi setara dari redshift gravitasi (~104 km/s) dan Doppler transversal (~98 km/s)</li>
-    <li>Parameter skala f_z (0 = Newtonian, 1 = GR): f_z = 0,90 ± 0,09 (GRAVITY 2018) dan 0,88 ± 0,17 (Keck 2019)</li>
+    <li>Parameter skala f_z (0 = Newtonian, 1 = GR): f_z = 0,90 ± 0,09 (GRAVITY 2018) dan 0,88 ± 0,17 (Keck 2019, dirangkum dalam GRAVITY2020/Buku 47)</li>
     <li>Rincian analisis spektroskopi dirujuk ke Buku 47 Bab 6</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1571,7 +1571,7 @@
     <li>Sumber sinar gamma 14,4 keV dari inti ⁵⁷Fe dengan efek Mössbauer tanpa pentalan</li>
     <li>Beda tinggi menara Jefferson (Harvard): h = 22,5 m</li>
     <li>Modulasi kecepatan pemancar (Doppler kompensasi) untuk memindai puncak resonansi</li>
-    <li>Hasil akhir (Pound & Snider 1965): ketelitian ~1% dari prediksi GR</li>
+    <li>Hasil akhir (Pound & Snider 1965, dirangkum dalam Will2014): ketelitian ~1% dari prediksi GR</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Δν/ν = g h / c² ≈ 1,09×10⁻¹⁶ per meter ketinggian di permukaan Bumi.</p>
@@ -2196,7 +2196,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai ε dan √K di antara Bumi, Matahari, Sgr A*, dan GW150914 untuk melihat wilayah mana yang menguji fenomena gravitasi berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pada permukaan Bumi, ε ≈ 6,96×10⁻¹⁰ dan √K ≈ 4√3 r_g/R_E³ ≈ 1,2×10⁻²² m⁻². Sementara itu pada merger lubang hitam 62 M_⊙ (r ≈ 3 r_g ≈ 275 km), √K ≈ 3,4×10⁻¹² m⁻² — sepuluh orde magnitudo lebih melengkung dibandingkan Bumi! <strong>Latihan:</strong> Jelaskan mengapa ruang parameter antara orbit S2 (ε ~ 10⁻⁴) dan lubang hitam kecil masih sangat menarik bagi eksperimen di masa depan (seperti misi LISA).</p>
+  <p><strong>Contoh terhitung:</strong> Pada permukaan Bumi, ε ≈ 6,96×10⁻¹⁰ dan √K ≈ 4√3 r_g/R_E³ ≈ 1,2×10⁻²² m⁻². Sementara itu pada merger lubang hitam 62 M_⊙ (r_g = 91,6 km, r = 3 r_g ≈ 275 km), √K ≈ 3,1×10⁻¹¹ m⁻² — sekitar sebelas orde magnitudo lebih melengkung dibandingkan Bumi! <strong>Latihan:</strong> Jelaskan mengapa ruang parameter antara orbit S2 (ε ~ 10⁻⁴) dan lubang hitam kecil masih sangat menarik bagi eksperimen di masa depan (seperti misi LISA).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagram penuh teori gravitasi kuantum skala Planck (10³⁵ m⁻¹).</p>
   <h4>Keterkaitan</h4>
