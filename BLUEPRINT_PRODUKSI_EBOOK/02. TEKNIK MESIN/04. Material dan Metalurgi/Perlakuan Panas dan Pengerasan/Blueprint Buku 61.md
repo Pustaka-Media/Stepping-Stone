@@ -760,7 +760,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kerapatan (<em>specific gravity</em>) larutan menggunakan hidrometer secara rutin, jaga suhu <code>15-30 °C</code>, dan bilas komponen segera setelah <em>quench</em> untuk mencegah karat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menyiapkan <code>1.000 L</code> larutan brine <code>10%</code> berat, dibutuhkan sekitar <code>100 kg</code> garam NaCl dilarutkan merata. Latihan: Mengapa komponen hasil <em>brine quench</em> wajib segera dibilas air bersih hangat sebelum masuk temper? Jawaban: Residu garam mempercepat korosi pitting parah bila tertinggal di permukaan baja.</p>
+  <p>Untuk menyiapkan <code>1.000 kg</code> larutan brine <code>10%</code> berat, larutkan <code>100 kg</code> garam NaCl ke dalam <code>900 L</code> air bersih secara merata (melarutkan <code>100 kg</code> NaCl ke <code>1.000 L</code> air menghasilkan kadar praktis <code>~9,1%</code> berat). Latihan: Mengapa komponen hasil <em>brine quench</em> wajib segera dibilas air bersih hangat sebelum masuk temper? Jawaban: Residu garam mempercepat korosi pitting parah bila tertinggal di permukaan baja.</p>
   <h4>Batas Cakupan</h4>
   <p>Bahaya korosi peralatan tangki memerlukan bahan tahan karat atau pelapis pelindung.</p>
   <h4>Keterkaitan</h4>
@@ -2083,7 +2083,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus Andrews: $Ac_3 \approx 910 - 203\sqrt{C} + 44{,}7\,Si - 30\,Mn + 31{,}5\,Mo$; $M_s \approx 539 - 423\,C - 30{,}4\,Mn - 17{,}7\,Ni - 12{,}1\,Cr - 7{,}5\,Mo$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
+  <p>Langkah prosedur: (1) konversi komposisi sertifikat ke <code>% berat</code>, (2) hitung $Ac_3$ dan $M_s$ menggunakan persamaan empiris Andrews, lalu (3) tetapkan suhu <em>austenitizing</em> ($Ac_3 + 30\text{--}50\,^\circ\text{C}$) serta batas jendela aman menuju <em>tempering</em>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung: Baja <code>AISI 4140</code> memiliki komposisi <code>0,40% C</code>, <code>0,85% Mn</code>, <code>0,25% Si</code>, <code>0,95% Cr</code>, <code>0,20% Mo</code> (<code>Ni ≈ 0</code>). Hitung perkiraan $Ac_3$ dan $M_s$! <strong>Jawaban:</strong> $Ac_3 \approx 910 - 203(0{,}632) + 44{,}7(0{,}25) - 30(0{,}85) + 31{,}5(0{,}20) \approx 910 - 128{,}3 + 11{,}2 - 25{,}5 + 6{,}3 \approx 774\,^\circ\text{C}$ (suhu produksi tipikal <code>845 °C</code>); $M_s \approx 539 - 423(0{,}40) - 30{,}4(0{,}85) - 12{,}1(0{,}95) - 7{,}5(0{,}20) \approx 539 - 169{,}2 - 25{,}8 - 11{,}5 - 1{,}5 \approx 331\,^\circ\text{C}$. Latihan mandiri: Hitung $M_s$ untuk baja karbon polos <code>0,80% C</code>, <code>0,40% Mn</code>! Jawaban: $539 - 423(0{,}80) - 30{,}4(0{,}40) = 539 - 338{,}4 - 12{,}2 \approx 188\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
@@ -2108,7 +2108,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $R_{8/5} = (800 - 500) / t_{8/5} = 300 / t_{8/5}$ (<code>°C/s</code>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
+  <p>Langkah prosedur: (1) baca waktu saat kurva pendinginan menyentuh <code>800 °C</code> ($t_1$) dan <code>500 °C</code> ($t_2$), (2) hitung selang waktu $t_{8/5} = t_2 - t_1$, lalu (3) hitung $R_{8/5} = 300 / t_{8/5}$ untuk dibandingkan dengan laju kritis baja ($R_c$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung: Media A mendinginkan komponen uji dari <code>800 °C</code> ke <code>500 °C</code> dalam <code>3,0 s</code>, sedangkan Media B membutuhkan <code>7,5 s</code>. Jika baja membutuhkan minimal <code>60 °C/s</code>, media mana yang lolos? <strong>Jawaban:</strong> $R_A = 300/3{,}0 = 100\,^\circ\text{C/s}$ (<strong>LOLOS</strong>); $R_B = 300/7{,}5 = 40\,^\circ\text{C/s}$ (<strong>GAGAL</strong>). Latihan mandiri: Berapa batas waktu maksimum $t_{8/5}$ agar laju rata-rata minimal <code>60 °C/s</code> tercapai? Jawaban: $t_{8/5} \le 300/60 = 5{,}0\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
@@ -2133,9 +2133,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus pengenceran: $V_{\text{air}} = V_1 \times (C_1 / C_2 - 1)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
+  <p>Langkah prosedur: (1) homogenkan larutan tangki selama <code>10 menit</code>, (2) baca nilai <code>°Brix</code> menggunakan refraktometer dan kalikan faktor produk $F_R$ untuk mendapat $C_1$, lalu (3) hitung volume pengenceran $V_{\text{air}} = V_1(C_1/C_2 - 1)$ bila $C_1 &gt; C_2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Tangki polimer <code>PAG</code> bervolume <code>1.000 L</code> (<code>F_R = 2,5</code>) terbaca <code>6,0 Brix</code>. Target konsentrasi adalah <code>12%</code>. Hitung konsentrasi aktual dan volume air yang perlu ditambahkan! <strong>Jawaban:</strong> $C_1 = 6{,}0 \times 2{,}5 = 15\%$; $V_{\text{air}} = 1.000 \times (15/12 - 1) = 1.000 \times 0{,}25 = 250\text{ L}$. Latihan mandiri: Jika tangki <code>800 L</code> terbaca <code>16%</code> dan target <code>10%</code>, berapa liter air yang diperlukan (asumsi tangki muat)? Jawaban: $800 \times (16/10 - 1) = 480\text{ L}$.</p>
+  <p>Hitung: Tangki polimer <code>PAG</code> bervolume <code>1.200 L</code> (<code>F_R = 2,0</code>) terbaca <code>9,0 Brix</code>. Target konsentrasi adalah <code>15%</code>. Hitung konsentrasi aktual dan volume air yang perlu ditambahkan! <strong>Jawaban:</strong> $C_1 = 9{,}0 \times 2{,}0 = 18\%$; $V_{\text{air}} = 1.200 \times (18/15 - 1) = 1.200 \times 0{,}20 = 240\text{ L}$. Latihan mandiri: Jika tangki <code>800 L</code> terbaca <code>16%</code> dan target <code>10%</code>, berapa liter air yang diperlukan (asumsi tangki muat)? Jawaban: $800 \times (16/10 - 1) = 480\text{ L}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pastikan larutan diaduk merata dan dicek ulang dengan refraktometer sesudah pengenceran.</p>
   <h4>Keterkaitan</h4>
@@ -2158,7 +2158,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus neraca panas adiabatik: $\Delta T_m = m_s c_{p,s} (T_a - T_m) / (m_m c_{p,m})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
+  <p>Langkah prosedur: (1) hitung kalor yang dilepas beban $Q = m_s c_{p,s}(T_a - T_m)$, (2) bagi dengan kapasitas termal media tangki ($m_m c_{p,m}$), lalu (3) verifikasi $\Delta T_m \le 15\text{--}20\,^\circ\text{C}$ dan $T_m + \Delta T_m \le T_{\text{flash}} - 50\,^\circ\text{C}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung: Beban <code>150 kg</code> baja ($c_{p,s} = 0{,}50\text{ kJ/kgK}$) pada <code>850 °C</code> dicelup ke <code>2.000 kg</code> oli quench ($c_{p,m} = 2{,}0\text{ kJ/kgK}$) bersuhu awal <code>50 °C</code>. Hitung perkiraan kenaikan suhu oli! <strong>Jawaban:</strong> $Q = 150 \times 0{,}50 \times (850 - 50) = 60.000\text{ kJ}$; $\Delta T_m = 60.000 / (2.000 \times 2{,}0) = 15\,^\circ\text{C}$ (suhu akhir sekitar <code>65 °C</code>, aman). Latihan mandiri: Berapa kenaikan suhu jika massa oli hanya <code>1.000 kg</code>? Jawaban: <code>30 °C</code> (suhu akhir sekitar <code>80 °C</code>, terlalu besar per batch).</p>
   <h4>Batas Cakupan</h4>
@@ -2182,7 +2182,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus estimasi gas sama (N2) dan kecepatan kipas tetap: $h_2 / h_1 = (p_2 / p_1)^{0{,}75}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
+  <p>Langkah prosedur: (1) hitung rasio tekanan operasi baru terhadap acuan ($p_2/p_1$) dengan jenis gas yang sama, (2) pangkatkan <code>0,75</code> untuk memperoleh faktor pengali koefisien perpindahan panas $h_2/h_1$, lalu (3) pastikan tekanan baru berada dalam batas sertifikasi bejana tekan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung: Jika tungku vakum dinaikkan tekanannya dari <code>2 bar</code> ke <code>8 bar</code> (faktor <code>4×</code>), berapa kali lipat peningkatan koefisien perpindahan panas $h$-nya? <strong>Jawaban:</strong> $h_2/h_1 = 4^{0{,}75} = (2^2)^{0{,}75} = 2^{1{,}5} \approx 2{,}83\times$. Latihan mandiri: Berapa peningkatan jika tekanan naik dari <code>2 bar</code> ke <code>16 bar</code> (<code>8×</code>)? Jawaban: $8^{0{,}75} = 2^{2{,}25} \approx 4{,}76\times$.</p>
   <h4>Batas Cakupan</h4>
@@ -2257,9 +2257,9 @@
   <p>Memecahkan masalah kekerasan rendah hanya di bagian dasar rongga dalam cetakan yang dicelup dalam oli.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gejala: sisi luar mencapai <code>58 HRC</code>, dasar rongga buntu hanya <code>36-40 HRC</code>.</li>
-    <li>Diagnosis: kantong uap (<em>vapor pocket</em>) terjebak di dalam rongga karena cetakan masuk terbalik.</li>
-    <li>Solusi: ubah posisi pencelupan agar rongga menghadap ke atas/miring dan arahkan <em>nozzle</em> agitasi ke mulut rongga.</li>
+    <li>Gejala: pada <em>hub</em> roda gigi bertingkat, sisi luar dan tepi atas mencapai <code>57-59 HRC</code>, tetapi permukaan lubang oli bagian dalam hanya <code>38-41 HRC</code> pada 6 dari 20 unit di posisi belakang keranjang.</li>
+    <li>Diagnosis: pancaran <em>nozzle</em> agitasi tersumbat kerak dan posisi <em>fixture</em> miring ke bawah sehingga uap terperangkap di sepanjang saluran lubang oli <em>hub</em>.</li>
+    <li>Solusi: bersihkan <em>strainer</em> dan <em>nozzle</em>, ubah <em>fixture</em> agar sumbu lubang vertikal menghadap ke atas, dan atur jarak antar <em>hub</em> minimal <code>30 mm</code>.</li>
     <li>Hasil: kekerasan dasar rongga naik merata menjadi <code>56-58 HRC</code>.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
