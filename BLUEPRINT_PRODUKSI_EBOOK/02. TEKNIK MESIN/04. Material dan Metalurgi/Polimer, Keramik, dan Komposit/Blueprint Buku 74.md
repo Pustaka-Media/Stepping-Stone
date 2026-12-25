@@ -7,10 +7,12 @@
 
 <p><strong>Pustaka Acuan Utama:</strong></p>
 <ul>
-  <li><strong>[S1]</strong> Gilbert, M. (Ed.). (2017). <em>Brydson's Plastics Materials</em> (8th ed.). Oxford: Butterworth-Heinemann / Elsevier. ISBN <code>978-0-323-35824-8</code> (eBook <code>978-0-323-37022-6</code>).</li>
+  <li><strong>[S1]</strong> Gilbert, M. (Ed.). (2017). <em>Brydson's Plastics Materials</em> (8th ed.). Oxford: Butterworth-Heinemann / Elsevier. ISBN <code>978-0-323-35824-8</code> (eBook <code>978-0-323-37022-6</code>). Rujukan bab utama: Bab 18 (Poliamida/PA), Bab 19 (Poliasetal/POM), Bab 20 (Polikarbonat/PC), Bab 16 (ABS), Bab 21–22 (Polimida dan Plastik Rekayasa Suhu Tinggi/PEEK).</li>
   <li><strong>[S2]</strong> Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). <em>Materials Science and Engineering: An Introduction</em> (10th ed.). Hoboken, NJ: Wiley. ISBN <code>978-1-119-40549-8</code>.</li>
   <li><strong>[S3]</strong> ASTM International. (2022). <em>ASTM D638-22: Standard Test Method for Tensile Properties of Plastics</em>. West Conshohocken, PA: ASTM.</li>
-  <li><strong>[S4]</strong> ASTM International. <em>ASTM D570: Standard Test Method for Water Absorption of Plastics</em> serta <em>ASTM D790 / ISO 178: Flexural Properties of Unreinforced and Reinforced Plastics</em>.</li>
+  <li><strong>[S4]</strong> ASTM International. (2018). <em>ASTM D570-98(2018): Standard Test Method for Water Absorption of Plastics</em>. West Conshohocken, PA: ASTM.</li>
+  <li><strong>[S5]</strong> ASTM International. (2017). <em>ASTM D790-17: Standard Test Methods for Flexural Properties of Unreinforced and Reinforced Plastics and Electrical Insulating Materials</em>. West Conshohocken, PA: ASTM.</li>
+  <li><strong>[S6]</strong> ISO. (2019). <em>ISO 178:2019: Plastics — Determination of Flexural Properties</em>. Geneva: International Organization for Standardization.</li>
 </ul>
 
 <details>
@@ -128,7 +130,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memasangkan satu produk nyata ke masing-masing keluarga PA, POM, PC, ABS, PEEK, dan PI.</p>
   <h4>Poin bahasan</h4>
-  <p>Sebelum menyelami tiap bab secara rinci, pemetaan cepat memudahkan orientasi: <strong>PA66-GF30</strong> (manifold &amp;amp; braket mesin), <strong>POM-C</strong> (roda gigi presisi &amp;amp; komponen air), <strong>PC</strong> (jendela pelindung mesin bening tahan bentur), <strong>ABS</strong> (casing instrumen dalam ruang ekonomis), <strong>PEEK</strong> (seal &amp;amp; konektor kimia panas 250 °C), dan <strong>PI</strong> (film FPCB &amp;amp; bushing kering suhu ekstrem) [S1] [S2].</p>
+  <p>Sebelum menyelami tiap bab secara rinci, pemetaan cepat memudahkan orientasi: <strong>PA66-GF30</strong> (manifold &amp; braket mesin), <strong>POM-C</strong> (roda gigi presisi &amp; komponen air), <strong>PC</strong> (jendela pelindung mesin bening tahan bentur), <strong>ABS</strong> (casing instrumen dalam ruang ekonomis), <strong>PEEK</strong> (seal &amp; konektor kimia panas 250 °C), dan <strong>PI</strong> (film FPCB &amp; bushing kering suhu ekstrem) [S1] [S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Orientasi cepat aplikasi; enam keluarga resin utama Buku 74.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -244,7 +246,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek selalu tabel kompatibilitas kimia resin pada suhu kerja, turunkan tegangan tarik permukaan (misal anil pelepas tegangan atau hindari sekrup terlalu kencang pada bos PC), dan pilih semikristalin (POM/PEEK) bila kontak bahan kimia tak terhindarkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penutup lampu polikarbonat transparan yang dipasang dengan baut terlalu kencang lalu dilap cairan pembersih kaca beralkohol/ester sering mengalami retak seribu (crazing/cracking) di sekeliling lubang baut dalam hitungan hari [S1]. Latihan: sebutkan satu alasan mengapa POM jauh lebih aman daripada PC untuk komponen katup bahan bakar otomotif (struktur semikristalin POM tahan hidrokarbon dan jauh lebih kebal terhadap ESC).</p>
+  <p>Jendela pelindung panel mesin CNC berbahan polikarbonat yang dipasang dengan tegangan sisa baut tinggi lalu terpapar kabut minyak pemotong (cutting oil) berbasis ester sering mengalami retak seribu (crazing) dari tepi lubang baut [S1, Bab 20]. Latihan: sebutkan satu alasan mengapa POM jauh lebih aman daripada PC untuk komponen katup bahan bakar otomotif (struktur semikristalin POM tahan hidrokarbon dan jauh lebih kebal terhadap ESC).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kimia oksidasi degradasi UV jangka panjang secara rinci.</p>
   <h4>Keterkaitan</h4>
@@ -312,7 +314,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada perhitungan struktur PA66-GF30 di area lembap, tetap gunakan nilai datasheet <em>conditioned</em> (50% RH) bukan nilai kering (DAM).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada PA66-GF30, kadar air kesetimbangan pada 50% RH turun menjadi ~1,7–1,9% dibanding ~2,5–2,8% pada PA66 murni, sementara kekuatan tarik terkondisi tetap tinggi ~120–130 MPa (vs ~55–60 MPa murni terkondisi) [S1]. Latihan: sebutkan mengapa komponen rumah radiator mobil wajib memakai PA66 tahan hidrolisis khusus (mencegah degradasi rantai oleh campuran glikol-air panas &gt; 100 °C).</p>
+  <p>Pada PA66-GF30, kadar air kesetimbangan pada 50% RH turun menjadi ~1,7–1,9% dibanding ~2,5–2,8% pada PA66 murni, sementara kekuatan tarik terkondisi tetap tinggi ~120–130 MPa (vs ~55–60 MPa murni terkondisi) [S1]. Latihan: sebutkan mengapa rumah pompa air panas industri atau braket mesin cuci bersuhu tinggi wajib memakai PA66 tahan hidrolisis khusus (mencegah pemutusan rantai polimer oleh paparan air panas kontinu di atas 90–100 °C).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengolahan daur ulang serpihan serat kaca.</p>
   <h4>Keterkaitan</h4>
@@ -331,7 +333,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hidrolisis gugus amida; kompatibilitas hidrokarbon vs asam kuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan daftar cek kimia sebelum memilih PA: bila cairan ber-pH sangat rendah (&amp;lt; 3) atau mengandung klorin bebas kuat, alihkan ke PVDF, PP, atau PEEK.</p>
+  <p>Gunakan daftar cek kimia sebelum memilih PA: bila cairan ber-pH sangat rendah (&lt; 3) atau mengandung klorin bebas kuat, alihkan ke PVDF, PP, atau PEEK.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tali pengikat kabel (cable tie) nylon di dekat aki timbal-asam mobil sering putus mendadak jika terkena tetesan cairan asam sulfat baterai; sementara saluran bahan bakar bensin bertahan belasan tahun [S1]. Latihan: sebutkan satu bahan kimia otomotif musim dingin yang dapat memicu ESC pada komponen nylon (garam jalan raya CaCl_2/ZnCl_2 pekat pada suhu tinggi).</p>
   <h4>Batas Cakupan</h4>
@@ -397,7 +399,7 @@
   <h4>Poin bahasan</h4>
   <p>Tidak seperti PA yang bersifat hidrofilik, POM sangat rendah menyerap air (lazim hanya ~0,2–0,3% pada udara 50% RH dan ~0,8% saat direndam jenuh) [S1]. Hal ini memungkinkan komponen POM seperti katup pompa air atau roda gigi meteran air menjaga toleransi ketat tanpa risiko memuai atau melunak [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kadar air 50% RH (~0,25%); ekspansi dimensi lembap (&amp;lt; 0,1%).</p>
+  <p>Kadar air 50% RH (~0,25%); ekspansi dimensi lembap (&lt; 0,1%).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan angka ekspansi linier PA66 vs POM pada diameter yang sama untuk memverifikasi kelayakan celah operasi.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -532,7 +534,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan hanya sabun lembut/air hangat untuk membersihkan PC; pada luar ruang gunakan lembaran PC grade UV-protected.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelindung kepala wajah (face shield) PC yang terkena percikan pelarut pembersih pabrik berbahan keton cepat berkabut dan retak halus di sekitar pin pengait [S1]. Latihan: sebutkan dua bahaya paparan sinar UV matahari lama pada penutup lampu jalan PC tanpa aditif pelindung (menguning/kehilangan transmisi cahaya dan turun drastis ketahanan benturnya).</p>
+  <p>Tutup modul sensor optik PC yang direkatkan berdekatan dengan lem cyanoacrylate sering berkabut putih dan mengalami retak halus akibat paparan uap monomer lem di area bertegangan sisa [S1, Bab 20]. Latihan: sebutkan dua bahaya paparan sinar UV matahari lama pada penutup lampu jalan PC tanpa aditif pelindung (menguning/kehilangan transmisi cahaya dan turun drastis ketahanan benturnya).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kinetika fotooksidasi UV molekuler.</p>
   <h4>Keterkaitan</h4>
@@ -684,7 +686,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan analisis nilai: pilih ABS bila beban ringan/dalam ruang (≤ 70 °C); naik ke PC/ABS bila butuh tahan panas 90–105 °C atau V-0 tangguh; naik ke PC murni hanya bila butuh transparansi optik atau impak/panas maksimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengganti casing dispenser air dalam ruang dari ABS ke PC murni menambah biaya resin hampir dua kali lipat tanpa manfaat fungsional berarti; sebaliknya memaksakan ABS pada pengisi daya cepat 100 °C berisiko gagal uji keselamatan [S1]. Latihan: tentukan pilihan paling ekonomis yang aman untuk kotak monitor komputer kerja dalam ruang (ABS atau PC/ABS FR sesuai standar keselamatan listrik).</p>
+  <p>Hitung biaya volume relatif untuk volume komponen 100 cm^3: jika indeks harga massa ABS = 1,00/kg (densitas 1,04 g/cm^3 -&gt; biaya volume relatif = 100 × 1,04 × 1,00 = 104 satuan), maka PC murni pada indeks harga 1,70/kg (densitas 1,20 g/cm^3 -&gt; biaya volume relatif = 100 × 1,20 × 1,70 = 204 satuan, hampir 1,96× lipat ABS). Mengganti casing dispenser air dalam ruang dari ABS ke PC murni nyaris menggandakan biaya bahan tanpa manfaat fungsional; sebaliknya memaksakan ABS pada pengisi daya cepat 100 °C berisiko gagal uji keselamatan [S1, Bab 16 &amp; 20]. Latihan: tentukan pilihan paling ekonomis yang aman untuk kotak monitor komputer kerja dalam ruang (ABS atau PC/ABS FR sesuai standar keselamatan listrik).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan harga pasar resin harian fluktuatif.</p>
   <h4>Keterkaitan</h4>
@@ -1150,7 +1152,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan populer: gunakan <strong>pinion baja (keras) menggerakkan roda gigi plastik</strong> untuk menyalurkan panas gesekan keluar jauh lebih cepat dan memperpanjang umur gigi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Roda gigi penggerak wiper kaca depan mobil memakai PA66 atau POM yang dipasangkan dengan ulir baja halus (worm steel) agar berjalan senyap, bebas karat, dan mampu bekerja tanpa perawatan bertahun-tahun [S1]. Latihan: sebutkan alasan utama memakai POM ketimbang PA6 pada roda gigi jam/meteran air presisi (PA6 menyerap air hingga memuai dan berisiko macet).</p>
+  <p>Roda gigi penggerak wiper kaca depan mobil memakai PA66 atau POM yang dipasangkan dengan ulir baja halus (worm steel) agar berjalan senyap, bebas karat, dan mampu bekerja tanpa perawatan bertahun-tahun [S1]. Latihan: bandingkan pasangan pinion baja–POM terhadap pinion baja–PA66 pada aktuator wiper di lingkungan lembap (POM menjaga jarak pusat gigi lebih stabil karena serapan airnya sangat rendah, sedangkan PA66 lebih baik meredam benturan kejut saat start-stop).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus kekuatan roda gigi VDI 2736 secara penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1632,7 +1634,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan sekrup <em>thread-forming</em> untuk plastik ulet (PA/POM/ABS); gunakan <em>thread-cutting</em> (dengan alur buang serpihan) untuk plastik getas/keras (PC/GF tinggi) agar tidak membelah boss.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penutup instrumen servis lapangan yang dibuka setiap bulan memakai insert kuningan <em>heat-stake</em> atau <em>molded-in</em> agar ulir tidak aus/dol setelah puluhan siklus pembongkaran [S1]. Latihan: sebutkan satu risiko utama memakai baut metrik standar berpelumas atau ulir terlalu besar di dalam boss PC tanpa insert (tegangan lingkar tinggi memicu retak ESC dan pecah).</p>
+  <p>Untuk sekrup metrik M3 (diameter luar OD = 3,0 mm) pada dinding plastik setebal t = 2,5 mm, gunakan diameter luar boss OD_boss ≈ 2,0 × 3,0 = 6,0 mm (rentang aman 6,0–7,5 mm) dengan ketebalan dinding boss ≈ 0,6 × 2,5 = 1,5 mm; pada penutup instrumen servis lapangan yang dibuka rutin, tambahkan insert kuningan heat-stake atau molded-in agar ulir tidak aus setelah puluhan siklus pembongkaran [S1]. Latihan: sebutkan satu risiko utama memakai baut metrik standar berpelumas atau ulir terlalu besar di dalam boss PC tanpa insert (tegangan lingkar tinggi memicu retak ESC dan pecah).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merinci torsi pemasangan baut per merek sekrup.</p>
   <h4>Keterkaitan</h4>
@@ -1653,7 +1655,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Beri penandaan toleransi ketat (CTQ - Critical to Quality) hanya pada 2–3 fitur fungsional utama (misal lubang poros/dudukan seal), dan biarkan fitur luar memakai toleransi plastik standar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dinding samping kotak ABS setinggi 40 mm dengan tekstur matte kasar membutuhkan sudut draft minimal 2°–3° per sisi; bila digambar 0° tegak lurus, sisi dinding pasti tergores putih memanjang saat ejeksi [S1]. Latihan: sebutkan alasan mengapa tekstur permukaan yang lebih kasar memerlukan sudut draft lebih besar (plastik mengunci mikro di dalam alur tekstur).</p>
+  <p>Dinding samping kotak ABS setinggi 40 mm dengan tekstur matte berkedalaman 0,05 mm memerlukan sudut draft dasar 1° ditambah tambahan 0,05 / 0,025 = 2°, sehingga total minimal 3° per sisi; bila digambar 0° tegak lurus, sisi dinding pasti tergores putih memanjang saat ejeksi [S1]. Latihan: sebutkan alasan mengapa tekstur permukaan yang lebih kasar memerlukan sudut draft lebih besar (plastik mengunci mikro di dalam alur tekstur).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi mekanisme slider/lifter cetakan (Buku 81).</p>
   <h4>Keterkaitan</h4>
@@ -1700,7 +1702,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tanyakan 3 hal saat menginvestigasi retak PC/ABS: (1) cairan/uap apa yang pernah menyentuh? (2) adakah tegangan baut/press-fit berlebih? (3) kapan retak muncul (sering tertunda berhari-hari)?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika empat rumah meteran PC baru retak seragam tepat di bawah kepala baut logam seminggu setelah pabrik membersihkan meja memakai cairan berester, akar masalahnya hampir pasti ESC — bukan cacat bahan mentah [S1]. Latihan: sebutkan dua tindakan korektif langsung (hilangkan cairan agresif / ganti ke grade tahan kimia seperti POM/PBT dan turunkan torsi baut).</p>
+  <p>Dalam investigasi kegagalan lapangan, bila empat lensa instrumen PC retak seragam di sekitar lubang pengencang dengan pola garis paralel buram (crazing) tanpa tanda peregangan plastis, langkah diagnosis pertama ialah memverifikasi torsi pengencangan baut dan mengaudit seluruh bahan kimia pembersih/pelumas di sekitar unit — bukan langsung menyalahkan batch resin [S1, Bab 20]. Latihan: sebutkan dua tindakan korektif langsung (hilangkan cairan agresif / ganti ke grade tahan kimia seperti POM/PBT dan turunkan torsi baut).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik fraktografi mikroskopi elektron penuh (Buku 51–52).</p>
   <h4>Keterkaitan</h4>
@@ -1846,7 +1848,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan aturan mono-material dan penandaan kode resin ISO 11469 pada komponen.</p>
   <h4>Poin bahasan</h4>
-  <p>Produk plastik modern dirancang memudahkan daur ulang akhir masa pakai melalui: (1) mengurangi jumlah jenis polimer berbeda (mono-material), (2) menghindari perekatan permanen plastik berbeda yang tak dapat dipisahkan, dan (3) mencetak simbol identitas bahan (seperti <strong>&amp;gt;PA66-GF30&amp;lt;</strong> atau <strong>&amp;gt;POM-C&amp;lt;</strong>) langsung pada bagian dalam komponen sesuai ISO 11469 [S1].</p>
+  <p>Produk plastik modern dirancang memudahkan daur ulang akhir masa pakai melalui: (1) mengurangi jumlah jenis polimer berbeda (mono-material), (2) menghindari perekatan permanen plastik berbeda yang tak dapat dipisahkan, dan (3) mencetak simbol identitas bahan (seperti <strong>&gt;PA66-GF30&lt;</strong> atau <strong>&gt;POM-C&lt;</strong>) langsung pada bagian dalam komponen sesuai ISO 11469 [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Desain mono-material; ISO 11469 marking; disassembly snap-fit.</p>
   <h4>Rumus &amp; prosedur</h4>
