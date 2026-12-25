@@ -64,7 +64,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>ceramic matrix composite</em> (CMC) secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum suhu ekstrem dari Buku 34 Bab 12. [Rujukan: Reed (2006), Bab 1; Callister & Rethwisch (2018), Bab 11]</p>
+  <p>Melengkapi spektrum suhu ekstrem dari Buku 34 (Teori Baja, Bab 12). [Rujukan: Reed (2006), Bab 1; Callister & Rethwisch (2018), Bab 11]</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menghemat berat bilah turbin panas menggunakan paduan titanium.</p>
 </details>
@@ -96,7 +96,7 @@
 </details>
 <details>
 <summary><h3>D. Perbedaan Bilah Turbin (Blade) vs Cakram Turbin (Disk)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Memahami mengapa bilah luar dan cakram tengah di dalam turbin yang sama memakai jenis <em>superalloy</em> dan rute manufaktur yang sangat berbeda. Batas: Detail PM <em>disk</em> dibahas pada Bab 8.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Memahami mengapa bilah luar dan cakram tengah di dalam turbin yang sama memakai jenis <em>superalloy</em> dan rute manufaktur yang sangat berbeda. Batas: Detail PM <em>disk</em> dibahas pada Bab 7.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami mengapa bilah luar dan cakram tengah di dalam turbin yang sama memakai jenis <em>superalloy</em> dan rute manufaktur yang sangat berbeda.</p>
@@ -113,7 +113,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika cakram turbin dibuat dari satu kristal tunggal, kekuatan tariknya saat pesawat <em>take-off</em> akan terlalu rendah; sebaliknya jika bilah panas dibuat berbutir halus, batas butirnya akan cepat meluncur (<em>creep</em>) di suhu 1.000 °C. Latihan: rute manufaktur mana yang dominan untuk membuat <em>turbine disk</em> modern bebas segregasi? Jawaban: metalurgi serbuk (atomisasi gas + HIP + tempa isotermal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail PM <em>disk</em> dibahas pada Bab 8.</p>
+  <p>Detail PM <em>disk</em> dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Buku 41 langsung ke teknologi PM/HIP Buku 40. [Rujukan: Reed (2006), Bab 1 & 4; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
@@ -121,7 +121,7 @@
 </details>
 <details>
 <summary><h3>E. Contoh Ikonik Superalloy: Inconel 718 vs CMSX-4</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Mengenal dua nama paling terkenal di dunia <em>superalloy</em> nikel yang mewakili dua kutub aplikasi berbeda. Batas: Profil lengkap paduan dirangkum di Bab 11.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Mengenal dua nama paling terkenal di dunia <em>superalloy</em> nikel yang mewakili dua kutub aplikasi berbeda. Batas: Profil lengkap paduan dirangkum di Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenal dua nama paling terkenal di dunia <em>superalloy</em> nikel yang mewakili dua kutub aplikasi berbeda.</p>
@@ -139,7 +139,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Cincin penahan <em>casing</em> dan baut panas di mesin jet hampir seluruhnya memakai <code>Inconel 718</code> karena dapat dilas dengan aman tanpa langsung retak <em>strain-age</em>. Latihan: presipitat penguat utama apa yang membedakan <code>Inconel 718</code> dari bilah turbin <code>CMSX-4</code>? Jawaban: <code>Inconel 718</code> diperkuat $\gamma''$ ($\text{Ni}_3\text{Nb}$), sedangkan <code>CMSX-4</code> diperkuat $\gamma'$ ($\text{Ni}_3(\text{Al,Ti})$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Profil lengkap paduan dirangkum di Bab 11.</p>
+  <p>Profil lengkap paduan dirangkum di Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi titik jangkar sebelum menyelami mikrostruktur $\gamma/\gamma'$ di Bab 2. [Rujukan: Reed (2006), Bab 1 & 2; Donachie & Donachie (2002), Bab 2]</p>
   <h4>Kesalahan umum</h4>
@@ -153,17 +153,17 @@
   <p>Memetakan struktur lengkap Buku 41 mulai dari fasa $\gamma/\gamma'$, unsur paduan, evolusi pengecoran DS/SX, PM <em>disk</em>, TBC, hingga latihan hitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bab 1-4: pengantar turbin, mikrostruktur $\gamma/\gamma'/\gamma''$, fasa TCP, dan peran setiap unsur paduan.</li>
-    <li>Bab 5-8: mekanisme <em>creep</em> & TMF, evolusi pengecoran (EQ -> DS -> SX), <em>heat treatment</em>, dan cakram PM/HIP.</li>
-    <li>Bab 9-12: oksidasi & <em>hot corrosion</em>, pelapisan penghalang termal (TBC), paduan ikonik, dan pengelasan/perbaikan bilah.</li>
-    <li>Bab 13-18: pengujian mutu & NDT, daur ulang renium/nikel, tantangan pemesinan, studi kasus, latihan hitung, dan glosarium.</li>
+    <li>Bab 1-3: pengantar turbin, mikrostruktur $\gamma/\gamma'/\gamma''$ dan fasa TCP, serta peran setiap unsur paduan.</li>
+    <li>Bab 4-7: mekanisme <em>creep</em> dan TMF, evolusi pengecoran (EQ -&gt; DS -&gt; SX), perlakuan panas, dan cakram PM/HIP.</li>
+    <li>Bab 8-11: oksidasi dan <em>hot corrosion</em>, pelapisan penghalang termal (TBC), paduan ikonik, dan pengelasan/perbaikan bilah.</li>
+    <li>Bab 12-18: pemesinan (Bab 12), pengujian dan NDT (Bab 13), daur ulang dan LPBF (Bab 14), studi kasus (Bab 15), latihan hitung (Bab 16), pembanding Co/Fe-Ni (Bab 17), dan peta keputusan akhir (Bab 18).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Buku ini menutup trilogi Material Maju (Buku 39 MIM, Buku 40 Paduan Keras, Buku 41 Superalloy Nikel) dengan fokus penuh pada pencapaian tertinggi metalurgi suhu ekstrem.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalur belajar: <code>Mikrostruktur (2-4)</code> -> <code>Mekanisme &amp; Proses (5-8)</code> -> <code>Proteksi &amp; Aplikasi (9-12)</code> -> <code>Mutu &amp; Hitung (13-18)</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah menguasai peta jalan ini, pembaca akan memahami setiap rahasia desain di balik sebuah bilah turbin kecil yang mampu bernilai ribuan dolar. Latihan: di bab mana dibahas evolusi dari kristal ekuiksal ke kristal tunggal (SX)? Jawaban: Bab 6.</p>
+  <p>Setelah menguasai peta jalan ini, pembaca akan memahami setiap rahasia desain di balik sebuah bilah turbin kecil yang mampu bernilai ribuan dolar. Latihan: di bab mana dibahas evolusi dari kristal ekuiksal ke kristal tunggal (SX)? Jawaban: Bab 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengantar struktur buku.</p>
   <h4>Keterkaitan</h4>
@@ -276,7 +276,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tinjauan morfologi karbida dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pengecoran SX Bab 6 dengan desain kimia paduan. [Rujukan: Sims et al. (1987), Bab 4; Reed (2006), Bab 2]</p>
+  <p>Menghubungkan pengecoran SX Bab 5 dengan desain kimia paduan. [Rujukan: Sims et al. (1987), Bab 4; Reed (2006), Bab 2]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira semakin banyak karbon dan karbida pasti membuat <em>superalloy</em> kristal tunggal makin kuat.</p>
 </details>
@@ -365,7 +365,7 @@
 </details>
 <details>
 <summary><h3>C. Pelindung Oksidasi dan Korosi Panas: Kromium (Cr) dan Kobalt (Co)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Memahami kompromi menurunkan Cr pada bilah kristal tunggal demi menekan fasa TCP vs mempertahankannya pada turbin pembangkit listrik. Batas: Detail <em>hot corrosion</em> dibahas pada Bab 9.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Memahami kompromi menurunkan Cr pada bilah kristal tunggal demi menekan fasa TCP vs mempertahankannya pada turbin pembangkit listrik. Batas: Detail <em>hot corrosion</em> dibahas pada Bab 8.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami kompromi menurunkan Cr pada bilah kristal tunggal demi menekan fasa TCP vs mempertahankannya pada turbin pembangkit listrik.</p>
@@ -383,9 +383,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Paduan bilah PLTG seperti <code>IN738LC</code> atau <code>Rene 80</code> sengaja mempertahankan 14-16% Cr karena turbin pembangkit beroperasi 25.000+ jam di lingkungan industri pesisir. Latihan: mengapa bilah kristal tunggal pesawat modern berani memakai Cr jauh lebih rendah (~5-7%) dibanding paduan turbin pembangkit lama? Jawaban: karena suhu kerjanya lebih tinggi (mengandalkan oksida $\text{Al}_2\text{O}_3$ dan lapisan pelindung) serta memberi ruang bagi unsur tahan mulur Re/W tanpa membentuk fasa TCP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail <em>hot corrosion</em> dibahas pada Bab 9.</p>
+  <p>Detail <em>hot corrosion</em> dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kimia paduan ke strategi pelapisan TBC di Bab 10. [Rujukan: Donachie & Donachie (2002), Bab 2; Reed (2006), Bab 2]</p>
+  <p>Menghubungkan kimia paduan ke strategi pelapisan TBC di Bab 9. [Rujukan: Donachie & Donachie (2002), Bab 2; Reed (2006), Bab 2]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bilah pesawat rendah-Cr secara telanjang pada turbin gas kapal laut berbahan bakar tinggi belerang.</p>
 </details>
@@ -411,7 +411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tinjauan kualitatif unsur mikro.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman pengecoran DS/SX di Bab 6. [Rujukan: Reed (2006), Bab 2; Sims et al. (1987), Bab 4]</p>
+  <p>Melengkapi pemahaman pengecoran DS/SX di Bab 5. [Rujukan: Reed (2006), Bab 2; Sims et al. (1987), Bab 4]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan kadar karbon dan boron tinggi milik paduan EQ di dalam cetakan SX.</p>
 </details>
@@ -516,11 +516,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan: $LMP = T\,[20 + \log_{10}(t_r)]$ (konstanta $C = 20$ umum dipakai untuk <em>superalloy</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>superalloy</em> yang diuji pada $T = 1.000\,^\circ\text{C}$ ($1.273\text{ K}$) patah dalam $100\text{ jam}$ menghasilkan $LMP = 1.273 \times (20 + 2) = 28.006$. Latihan: hitung nilai $LMP$ jika sampel diuji pada $1.200\text{ K}$ dan patah dalam $1.000\text{ jam}$ ($C = 20$). Jawaban: $1.200 \times (20 + 3) = 27.600$.</p>
+  <p>Sebuah <em>superalloy</em> yang diuji pada $T = 950\,^\circ\text{C}$ ($1.223\text{ K}$) patah dalam $500\text{ jam}$ menghasilkan $LMP = 1.223 \times (20 + 2{,}699) \approx 27.761$. Latihan: hitung nilai $LMP$ jika sampel diuji pada $1.200\text{ K}$ dan patah dalam $1.000\text{ jam}$ ($C = 20$). Jawaban: $1.200 \times (20 + 3) = 27.600$.</p>
   <h4>Batas Cakupan</h4>
   <p>Catatan: satuan $T$ wajib absolut (Kelvin atau Rankine sesuai grafik acuan).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rumus hitungan inti di Bab 17. [Rujukan: Callister & Rethwisch (2018), Bab 8; Reed (2006), Bab 3]</p>
+  <p>Menjadi rumus hitungan inti di Bab 16. [Rujukan: Callister & Rethwisch (2018), Bab 8; Reed (2006), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan suhu derajat Celsius (°C) langsung ke dalam rumus Larson-Miller tanpa mengubahnya ke Kelvin.</p>
 </details>
@@ -1573,7 +1573,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail <em>WC-Co</em> dan pelapisan PVD dirujuk ke Buku 40 Bab 6 & 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 40 langsung ke aplikasi pemotongan Buku 41. [Rujukan: Donachie & Donachie (2002), Bab 5; Upadhyaya (1998), Bab 6]</p>
+  <p>Menghubungkan Buku 40 langsung ke aplikasi pemotongan Buku 41. [Rujukan: Donachie & Donachie (2002), Bab 5; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan <em>feed rate</em> terlalu tipis pada <code>Inconel 718</code> sehingga pahat menggosok dan memicu <em>work hardening</em>.</p>
 </details>
@@ -2080,9 +2080,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Satu rumus sederhana ini langsung menjelaskan apakah sebuah <em>superalloy</em> kristal tunggal akan membentuk pelat pelindung <em>rafting</em> horizontal atau tidak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: $\delta = 2(0{,}3580 - 0{,}3592) / (0{,}3580 + 0{,}3592) = -0{,}0024 / 0{,}7172 = -0{,}00335 = -0{,}335\\%$.</p>
+  <p>Hitung: $\delta = 2(0{,}3580 - 0{,}3592) / (0{,}3580 + 0{,}3592) = -0{,}0024 / 0{,}7172 = -0{,}00335 = -0{,}335\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena nilainya negatif kecil (<code>-0,34%</code>), presipitat tetap koheren baik dan membentuk pelat <em>raft</em> <strong>tegak lurus</strong> arah tarikan sentrifugal (menguntungkan!). Latihan: hitung $\delta$ jika $a_{\gamma} = 0{,}3590\text{ nm}$ dan $a_{\gamma'} = 0{,}3598\text{ nm}$. Jawaban: $+0{,}0016 / 0{,}7188 \approx +0{,}22\\%$ (tanda positif).</p>
+  <p>Karena nilainya negatif kecil (<code>-0,34%</code>), presipitat tetap koheren baik dan membentuk pelat <em>raft</em> <strong>tegak lurus</strong> arah tarikan sentrifugal (menguntungkan!). Latihan: hitung $\delta$ jika $a_{\gamma} = 0{,}3590\text{ nm}$ dan $a_{\gamma'} = 0{,}3598\text{ nm}$. Jawaban: $+0{,}0016 / 0{,}7188 \approx +0{,}22\%$ (tanda positif).</p>
   <h4>Batas Cakupan</h4>
   <p>Abaikan perubahan suhu diferensial untuk latihan dasar.</p>
   <h4>Keterkaitan</h4>
@@ -2099,9 +2099,9 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus: $LMP = T (20 + \log_{10} t_r)$ (dengan $T$ dalam Kelvin, $t_r$ dalam jam).</li>
-    <li>Data uji lab: paduan patah dalam $t_1 = 100\text{ jam}$ pada $T_1 = 1.000\\,^\circ\text{C}$ ($1.273\text{ K}$).</li>
+    <li>Data uji lab: paduan patah dalam $t_1 = 100\text{ jam}$ pada $T_1 = 1.000\,^\circ\text{C}$ ($1.273\text{ K}$).</li>
     <li>Hitung nilai $LMP$ pada tegangan tersebut.</li>
-    <li>Perkirakan umur patah $t_2$ bila suhu operasi turun ke $T_2 = 900\\,^\circ\text{C}$ ($1.173\text{ K}$) pada tegangan sama.</li>
+    <li>Perkirakan umur patah $t_2$ bila suhu operasi turun ke $T_2 = 900\,^\circ\text{C}$ ($1.173\text{ K}$) pada tegangan sama.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan ini membuktikan secara dramatis betapa sensitifnya umur mulur <em>superalloy</em> terhadap penurunan suhu operasi sebesar 100 °C saja.</p>
@@ -2124,8 +2124,8 @@
   <p>Melatih perhitungan kuantitatif mengapa kristal tunggal diarahkan pada sumbu <code>[001]</code> yang modulus Young-nya paling rendah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus tegangan termal elastis terkekang: $\sigma_{\text{th}} = E \cdot \alpha \cdot \\Delta T$.</li>
-    <li>Diketahui $\alpha = 14 \times 10^{-6}\text{ K}^{-1}$ dan $\\Delta T = 500\text{ K}$.</li>
+    <li>Rumus tegangan termal elastis terkekang: $\sigma_{\text{th}} = E \cdot \alpha \cdot \Delta T$.</li>
+    <li>Diketahui $\alpha = 14 \times 10^{-6}\text{ K}^{-1}$ dan $\Delta T = 500\text{ K}$.</li>
     <li>Bandingkan tegangan termal pada arah <code>[001]</code> ($E \approx 125\text{ GPa}$) vs arah <code>[111]</code> ($E \approx 300\text{ GPa}$).</li>
     <li>Tafsirkan keuntungan umur TMF arah <code>[001]</code>.</li>
   </ul>
@@ -2150,15 +2150,15 @@
   <p>Melatih penggunaan hukum pertumbuhan oksida parabolik $x^2 = k_p t$ untuk memperkirakan batas waktu <em>overhaul</em> TBC.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Diketahui ketebalan TGO kritis pemicu <em>spallation</em> adalah $x_{\text{kritis}} = 8\\,\mu\text{m}$.</li>
-    <li>Setelah $t_1 = 5.000\text{ jam}$ operasi, ketebalan terukur $x_1 = 4\\,\mu\text{m}$.</li>
+    <li>Diketahui ketebalan TGO kritis pemicu <em>spallation</em> adalah $x_{\text{kritis}} = 8\,\mu\text{m}$.</li>
+    <li>Setelah $t_1 = 5.000\text{ jam}$ operasi, ketebalan terukur $x_1 = 4\,\mu\text{m}$.</li>
     <li>Hitung konstanta parabolik $k_p = x_1^2 / t_1$.</li>
-    <li>Perkirakan total jam operasi hingga TGO mencapai $8\\,\mu\text{m}$.</li>
+    <li>Perkirakan total jam operasi hingga TGO mencapai $8\,\mu\text{m}$.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hukum parabolik menunjukkan waktu untuk menggandakan ketebalan skala bukan dua kali lipat, melainkan empat kali lipat!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: $k_p = 4^2 / 5.000 = 16 / 5.000 = 0{,}0032\\,\mu\text{m}^2/\text{jam}$; maka $t_{\text{kritis}} = 8^2 / 0{,}0032 = 64 / 0{,}0032 = 20.000\text{ jam}$.</p>
+  <p>Hitung: $k_p = 4^2 / 5.000 = 16 / 5.000 = 0{,}0032\,\mu\text{m}^2/\text{jam}$; maka $t_{\text{kritis}} = 8^2 / 0{,}0032 = 64 / 0{,}0032 = 20.000\text{ jam}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jadi bilah masih memiliki sisa sekitar 15.000 jam sebelum TGO mencapai batas kritis <code>8 μm</code> pada suhu konstan tersebut. Latihan: jika ketebalan terukur baru <code>2 μm</code> pada <code>1.000 jam</code>, kira-kira berapa total jam hingga mencapai <code>4 μm</code>? Jawaban: $4 \times 1.000 = 4.000\text{ jam}$.</p>
   <h4>Batas Cakupan</h4>
