@@ -6,7 +6,7 @@
 <ol>
   <li>Upadhyaya, G. S. (1998). <em>Cemented Tungsten Carbides: Production, Properties, and Testing</em>. Noyes Publications. ISBN 978-0-8155-1417-6.</li>
   <li>ASM International. (2015). <em>ASM Handbook, Volume 7: Powder Metallurgy</em>. ASM International. ISBN 978-1-62708-087-3.</li>
-  <li>German, R. M. (2016). <em>Sintering: From Empirical Observations to Scientific Principles</em>. Butterworth-Heinemann. ISBN 978-0-12-401682-8.</li>
+  <li>German, R. M. (2014). <em>Sintering: From Empirical Observations to Scientific Principles</em>. Butterworth-Heinemann. ISBN 978-0-12-401682-8.</li>
   <li>Krauss, G. (2015). <em>Steels: Processing, Structure, and Performance</em> (ed. ke-2). ASM International. ISBN 978-1-62708-083-5.</li>
   <li>Callister, W. D., &amp; Rethwisch, D. G. (2018). <em>Materials Science and Engineering: An Introduction</em> (ed. ke-10). John Wiley &amp; Sons. ISBN 978-1-119-40549-8.</li>
 </ol>
@@ -32,19 +32,19 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Cemented carbide</em> (<code>WC-Co</code>) adalah material komposit matriks logam (<em>cermet</em>) yang dibuat melalui metalurgi serbuk <em>liquid-phase sintering</em>, sehingga memadukan ketahanan aus keramik dan ketangguhan patah logam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan dua fasa: <code>makin tinggi WC</code> -> lebih keras & tahan aus; <code>makin tinggi Co</code> -> lebih tangguh & tahan kejut.</p>
+  <p>Aturan dua fasa: <code>makin tinggi WC</code> -> lebih keras &amp; tahan aus; <code>makin tinggi Co</code> -> lebih tangguh &amp; tahan kejut.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mata pahat bubut insert standar yang memotong baja keras berkecepatan tinggi memanfaatkan WC-Co karena ujungnya tetap tajam di atas 800 °C. Latihan: dua bahan utama apa yang menyusun <em>cemented carbide</em> klasik dan apa peran masing-masing? Jawaban: tungsten karbida (WC) sebagai fasa keras tahan aus, dan kobalt (Co) sebagai pengikat ulet.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>polycrystalline diamond</em> (PCD) atau <em>cubic boron nitride</em> (cBN).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi utama seluruh pembahasan Buku 40. [Rujukan: Upadhyaya (1998), Bab 1; Callister & Rethwisch (2018), Bab 16]</p>
+  <p>Menjadi fondasi utama seluruh pembahasan Buku 40. [Rujukan: Upadhyaya (1998), Bab 1; Callister &amp; Rethwisch (2018), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap mata pahat <em>carbide</em> adalah baja paduan tinggi biasa yang bisa ditempa dan disepuh ulang.</p>
 </details>
 <details>
 <summary><h3>B. Mengenal Tool Steel PM: Menghapus Segregasi Karbida</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Menjelaskan keterbatasan baja perkakas cor/tempa konvensional dan bagaimana rute <em>powder metallurgy</em> (PM) menciptakan karbida super-halus seragam. Batas: Pembahasan proses HIP baja PM dirinci di Bab 11.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Menjelaskan keterbatasan baja perkakas cor/tempa konvensional dan bagaimana rute <em>powder metallurgy</em> (PM) menciptakan karbida super-halus seragam. Batas: Pembahasan proses HIP baja PM dirinci di Bab 9.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan keterbatasan baja perkakas cor/tempa konvensional dan bagaimana rute <em>powder metallurgy</em> (PM) menciptakan karbida super-halus seragam.</p>
@@ -62,7 +62,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pisau lipat premium atau <em>punch</em> pemotong pelat tebal berbahan <code>CPM S30V</code>/<code>CPM M4</code> bertahan tajam jauh lebih lama tanpa mudah gompal dibanding baja konvensional <code>D2</code>. Latihan: masalah mikrostruktur utama apa pada baja perkakas cor yang dihilangkan oleh proses PM? Jawaban: segregasi dan pengkasaran gugus karbida (<em>carbide banding/segregation</em>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan proses HIP baja PM dirinci di Bab 11.</p>
+  <p>Pembahasan proses HIP baja PM dirinci di Bab 9.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan kedua keluarga besar di judul Buku 40. [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
   <h4>Kesalahan umum</h4>
@@ -84,7 +84,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak ada satu material perkakas yang paling baik di segala kondisi; mesin tua yang bergetar (<em>chatter</em>) sering justru lebih cocok memakai HSS/PM daripada insert <code>WC-Co</code> yang mudah gompal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan ketahanan aus & kecepatan potong: <code>HSS &lt; Tool Steel PM &lt; Cemented Carbide (WC-Co)</code>. Urutan ketangguhan patah: berkebalikan.</p>
+  <p>Urutan ketahanan aus &amp; kecepatan potong: <code>HSS &lt; Tool Steel PM &lt; Cemented Carbide (WC-Co)</code>. Urutan ketangguhan patah: berkebalikan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bor tangan pekerja konstruksi tetap memakai HSS karena getaran dan sudut miring akan langsung mematahkan mata bor karbida pejal yang mahal. Latihan: mengapa insert <code>WC-Co</code> unggul jauh atas HSS pada mesin bubut CNC kaku? Jawaban: karena <code>WC-Co</code> mempertahankan kekerasan tinggi hingga ~800-1.000 °C sehingga kecepatan potong bisa berkali-kali lebih tinggi.</p>
   <h4>Batas Cakupan</h4>
@@ -154,10 +154,10 @@
   <p>Memetakan struktur lengkap Buku 40 dari pembuatan <code>WC-Co</code> hingga baja perkakas PM, pengujian, aplikasi, dan latihan hitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bab 1-5: fondasi, serbuk WC/Co, <em>milling & pressing</em>, <em>liquid-phase sintering</em>, dan kontrol karbon (<em>eta phase</em>).</li>
-    <li>Bab 6-9: pengaruh kadar Co & ukuran butir, sifat mekanis, <em>cermet</em> TiC/TiCN, dan pelapisan PVD/CVD.</li>
-    <li>Bab 10-13: <em>tool steel</em> PM (atomisasi & HIP), kelas unggulan PM, perbandingan <code>WC-Co</code> vs PM, dan cacat khas.</li>
-    <li>Bab 14-18: daur ulang/K3, aplikasi industri, seleksi terpadu, latihan hitung, dan glosarium.</li>
+    <li>Bab 1-5: fondasi, serbuk WC/Co, <em>milling &amp; pressing</em>, <em>liquid-phase sintering</em>, dan kontrol karbon (<em>eta phase</em>).</li>
+    <li>Bab 6-8: pengaruh kadar Co dan ukuran butir, sifat mekanis, <em>cermet</em> TiC/TiCN, dan pelapisan PVD/CVD.</li>
+    <li>Bab 9-12: <em>tool steel</em> PM (atomisasi dan HIP), kelas unggulan PM, perbandingan <code>WC-Co</code> vs PM, dan cacat khas.</li>
+    <li>Bab 13-18: daur ulang/K3 dan aplikasi (Bab 13), latihan hitung (Bab 14), suhu tinggi/oksidasi (Bab 15), perlakuan panas/kriogenik (Bab 16), geometri pahat (Bab 17), dan glosarium (Bab 18).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Struktur buku ini memberi dua kompetensi paralel yang sering dibutuhkan di bengkel pemesinan dan cetakan modern: memahami paduan keras <code>WC-Co</code> dan memilih baja perkakas PM.</p>
@@ -219,13 +219,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kobalt cair di sekitar 1.320 °C melarutkan sebagian WC dan membasahi seluruh sudut partikel sehingga menarik struktur padat tanpa sisa rongga udara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan memilih pengikat: standar tahan aus & tangguh -> <code>Co</code>; tahan korosi/non-magnetik -> <code>Ni</code> (atau <code>Ni-Cr</code>).</p>
+  <p>Panduan memilih pengikat: standar tahan aus &amp; tangguh -> <code>Co</code>; tahan korosi/non-magnetik -> <code>Ni</code> (atau <code>Ni-Cr</code>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Nozel semprot kimia asam kuat dan cincin segel pompa laut memakai <code>WC-Ni</code> karena pengikat kobalt biasa cepat larut terserang korosi. Latihan: sifat fisik krusial apa yang membuat kobalt cair unggul sebagai pengikat serbuk WC? Jawaban: daya pembasahan (<em>wetting</em>) sangat baik terhadap permukaan WC (sudut kontak mendekati 0°) dan kelarutan WC tinggi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi etika rantai pasok kobalt global.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pemahaman mekanisme LPS di Bab 4. [Rujukan: Upadhyaya (1998), Bab 2; German (2016), Bab 7]</p>
+  <p>Menyiapkan pemahaman mekanisme LPS di Bab 4. [Rujukan: Upadhyaya (1998), Bab 2; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti Co dengan Ni secara langsung tanpa menyesuaikan jendela suhu dan keseimbangan karbon <em>sintering</em>.</p>
 </details>
@@ -251,7 +251,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme segregasi antarmuka skala atom.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan ukuran butir akhir di Bab 6 dengan kimia awal serbuk. [Rujukan: Upadhyaya (1998), Bab 4; German (2016), Bab 7]</p>
+  <p>Menghubungkan ukuran butir akhir di Bab 6 dengan kimia awal serbuk. [Rujukan: Upadhyaya (1998), Bab 4; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan VC terlalu banyak (>1%) hingga mengendap membentuk fasa getas yang menurunkan ketangguhan patah.</p>
 </details>
@@ -270,7 +270,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran butir WC sama pentingnya dengan persentase kobalt: pada kadar Co yang sama, memperhalus butir WC langsung menaikkan kekerasan secara tajam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hukum tren: <code>butir WC makin halus</code> -> kekerasan naik, tahan aus naik; <code>butir WC makin kasar</code> -> ketangguhan impak & tahan retak termal naik.</p>
+  <p>Hukum tren: <code>butir WC makin halus</code> -> kekerasan naik, tahan aus naik; <code>butir WC makin kasar</code> -> ketangguhan impak &amp; tahan retak termal naik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mata bor terowongan dan pengeboran minyak memakai <code>WC-Co</code> berbutir kasar (3-6 $\mu$m) dengan Co tinggi (~10-15%) agar tidak pecah menghantam batuan granit keras. Latihan: kelas ukuran butir WC mana yang paling cocok untuk mata bor PCB mikro ultra-tajam? Jawaban: <em>ultrafine</em> / <em>submicron</em> (&lt;0,5-0,8 $\mu$m).</p>
   <h4>Batas Cakupan</h4>
@@ -437,7 +437,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju proses <em>liquid-phase sintering</em> di Bab 4. [Rujukan: German (2016), Bab 7; Upadhyaya (1998), Bab 4]</p>
+  <p>Menuju proses <em>liquid-phase sintering</em> di Bab 4. [Rujukan: German (2014), Bab 7; Upadhyaya (1998), Bab 4]</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan suhu cepat melewati 300 °C saat lilin masih belum tuntas keluar sehingga memicu retak.</p>
 </details>
@@ -468,7 +468,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan tekanan kapiler Laplace-Young.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan prinsip LPS dari Buku 39 langsung ke <em>cemented carbide</em>. [Rujukan: German (2016), Bab 7; Upadhyaya (1998), Bab 4]</p>
+  <p>Menghubungkan prinsip LPS dari Buku 39 langsung ke <em>cemented carbide</em>. [Rujukan: German (2014), Bab 7; Upadhyaya (1998), Bab 4]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>tungsten karbida</em> WC sendiri ikut meleleh pada suhu <em>sintering</em> 1.400 °C (padahal titik leleh WC mendekati 2.870 °C).</p>
 </details>
@@ -520,7 +520,7 @@
   <h4>Batas Cakupan</h4>
   <p>Angka suhu bersifat panduan industri umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan desain komposisi Bab 6 dengan parameter proses tungku. [Rujukan: Upadhyaya (1998), Bab 4; German (2016), Bab 7]</p>
+  <p>Menghubungkan desain komposisi Bab 6 dengan parameter proses tungku. [Rujukan: Upadhyaya (1998), Bab 4; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan komponen <code>WC-6Co</code> dan <code>WC-20Co</code> dalam satu siklus suhu <em>sintering</em> ekstrem.</p>
 </details>
@@ -546,7 +546,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>gradient-cobalt sintering</em> khusus insert berlapis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan cacat lengkap di Bab 13. [Rujukan: Upadhyaya (1998), Bab 4; German (2016), Bab 7]</p>
+  <p>Menyiapkan pembahasan cacat lengkap di Bab 13. [Rujukan: Upadhyaya (1998), Bab 4; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>cobalt pooling</em> dapat disembuhkan hanya dengan menambah tekanan <em>sinter-HIP</em>.</p>
 </details>
@@ -629,7 +629,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penggunaan sengaja lapisan tipis <em>eta</em> pada kasus tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa kontrol oksigen di Bab 2 sangat menentukan mutu akhir. [Rujukan: Upadhyaya (1998), Bab 5; German (2016), Bab 7]</p>
+  <p>Menjelaskan mengapa kontrol oksigen di Bab 2 sangat menentukan mutu akhir. [Rujukan: Upadhyaya (1998), Bab 5; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kadar oksigen awal serbuk saat menghitung koreksi karbon campuran.</p>
 </details>
@@ -695,7 +695,7 @@
   <ul>
     <li>Kobalt berada di celah sempit antar-butir WC; makin halus butir WC, makin sempit lapisan kobalt.</li>
     <li>Lapisan kobalt tipis mengunci dinding domain magnet sehingga menaikkan <strong>koersivitas ($H_c$, kA/m atau Oe)</strong>.</li>
-    <li>Korelasi langsung: <code>$H_c$ naik</code> -> butir WC makin halus -> kekerasan makin tinggi.</li>
+    <li>Korelasi langsung: $H_c$ naik -> butir WC makin halus -> kekerasan makin tinggi.</li>
     <li>Kombinasi <code>(Saturasi Magnetik + Hc + Densitas)</code> menjadi trio QC wajib pabrik karbida.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -738,7 +738,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rentang angka tipikal literatur.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemilihan <em>grade</em> <code>WC-Co</code> di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6; Callister & Rethwisch (2018), Bab 16]</p>
+  <p>Menjadi dasar pemilihan <em>grade</em> <code>WC-Co</code> di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6; Callister &amp; Rethwisch (2018), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih <code>WC-Co</code> ber-Co rendah (6%) dan butir halus untuk aplikasi <em>rock drilling</em> penuh benturan keras.</p>
 </details>
@@ -790,7 +790,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan <em>shrink-fit</em> Lame secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan prinsip desain mekanis komponen karbida di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6 & 7; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menjelaskan prinsip desain mekanis komponen karbida di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6 &amp; 7; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang balok kantilever <code>WC-Co</code> tipis untuk menahan beban tarik-lentur besar tanpa penyangga baja.</p>
 </details>
@@ -810,7 +810,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada operasi <em>milling</em> basah terputus, panas naik-turun ratusan kali per menit dan memicu retak sisir; memilih <em>grade</em> sedikit lebih tinggi Co dan konduktivitas baik mencegah patah dini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan keausan: abrasi murni -> kecilkan Co & WC; <em>milling</em> terputus -> naikkan ketangguhan Co & kurangi semprotan cairan setengah-basah.</p>
+  <p>Panduan keausan: abrasi murni -> kecilkan Co &amp; WC; <em>milling</em> terputus -> naikkan ketangguhan Co &amp; kurangi semprotan cairan setengah-basah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sering kali menyemprotkan cairan pendingin yang tidak konsisten pada <em>milling</em> karbida justru mempercepat retak termal dibandingkan pemotongan kering (<em>dry milling</em>) dengan udara tekan. Latihan: apa nama pola retak sejajar yang muncul pada insert <em>milling</em> akibat siklus panas–dingin berulang? Jawaban: retak sisir (<em>comb cracks</em> / <em>thermal fatigue cracks</em>).</p>
   <h4>Batas Cakupan</h4>
@@ -885,7 +885,7 @@
   <p>Menjelaskan bagaimana penambahan $\text{Mo}_2\text{C}$ memperbaiki pembasahan nikel cair terhadap partikel TiC/TiCN.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Nikkel cair tidak membasahi TiC murni dengan baik seperti kobalt membasahi WC.</li>
+    <li>Nikel cair tidak membasahi TiC murni dengan baik seperti kobalt membasahi WC.</li>
     <li>Penambahan $\text{Mo}_2\text{C}$ membentuk lapisan kulit luar (<em>rim</em>, kaya Mo/W/Ti) yang langsung dibasahi nikel.</li>
     <li>Inti (<em>core</em>) tetap berupa Ti(C,N) keras yang ditopang kulit <em>rim</em> pengikat kuat.</li>
     <li>Pengaruh nitrogen dalam menekan pertumbuhan butir.</li>
@@ -893,22 +893,22 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Struktur <em>core-rim</em> memastikan ikatan antarmuka kuat sehingga partikel keras TiCN tidak lepas tercabut dari matriks nikel saat memotong.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Peran berpasangan: <code>Core</code> = kekerasan & tahan difusi; <code>Rim</code> = jembatan pembasahan ke pengikat Ni.</p>
+  <p>Peran berpasangan: <code>Core</code> = kekerasan &amp; tahan difusi; <code>Rim</code> = jembatan pembasahan ke pengikat Ni.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tanpa penambahan molibdenum karbida ($\text{Mo}_2\text{C}$), <em>cermet</em> TiC-Ni sangat berpori dan mudah retak saat disinter. Latihan: unsur tambahan apa yang krusial memperbaiki daya pembasahan pengikat nikel pada <em>cermet</em> TiC/TiCN? Jawaban: molibdenum (dalam bentuk $\text{Mo}_2\text{C}$ atau Mo).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya penjelasan mikrostruktur konseptual.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan prinsip pembasahan LPS Bab 4 ke sistem non-WC. [Rujukan: German (2016), Bab 7; Upadhyaya (1998), Bab 1]</p>
+  <p>Menghubungkan prinsip pembasahan LPS Bab 4 ke sistem non-WC. [Rujukan: German (2014), Bab 7; Upadhyaya (1998), Bab 1]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>cermet</em> TiCN bisa disinter rapat hanya dengan mencampur TiC dan Ni murni.</p>
 </details>
 <details>
 <summary><h3>C. Paduan Keras Tahan Korosi WC-Ni dan WC-Cr3C2-Ni</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Mempelajari varian karbida tanpa kobalt untuk industri kimia, minyak & gas, serta pemrosesan makanan. Batas: Hanya perbandingan praktis.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Mempelajari varian karbida tanpa kobalt untuk industri kimia, minyak &amp; gas, serta pemrosesan makanan. Batas: Hanya perbandingan praktis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari varian karbida tanpa kobalt untuk industri kimia, minyak & gas, serta pemrosesan makanan.</p>
+  <p>Mempelajari varian karbida tanpa kobalt untuk industri kimia, minyak &amp; gas, serta pemrosesan makanan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kobalt cepat terlarut (<em>leaching</em>) di cairan asam kuat atau air laut yang agresif.</li>
@@ -977,7 +977,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju pembahasan pelapisan keras PVD/CVD di Bab 8. [Rujukan: Upadhyaya (1998), Bab 1 & 6; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menuju pembahasan pelapisan keras PVD/CVD di Bab 8. [Rujukan: Upadhyaya (1998), Bab 1 &amp; 6; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih <code>cermet</code> ringan untuk menahan pukulan batu di industri pertambangan.</p>
 </details>
@@ -1021,7 +1021,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li><strong>PVD</strong> (<em>Physical Vapor Deposition</em>): suhu rendah (~400-500 °C), lapisan tipis (2-5 $\mu$m), tegangan sisa <strong>tekan</strong> -> tepi tetap super-tajam, ideal untuk <em>end mill</em>, <em>milling</em>, dan baja tahan karat.</li>
-    <li><strong>CVD</strong> (<em>Chemical Vapor Deposition</em>): suhu tinggi (~900-1.050 °C), lapisan tebal (5-15 $\mu$m), tegangan sisa tarik (risiko retak mikro) -> perisai panas unggul untuk bubut baja & besi tuang kecepatan tinggi.</li>
+    <li><strong>CVD</strong> (<em>Chemical Vapor Deposition</em>): suhu tinggi (~900-1.050 °C), lapisan tebal (5-15 $\mu$m), tegangan sisa tarik (risiko retak mikro) -> perisai panas unggul untuk bubut baja &amp; besi tuang kecepatan tinggi.</li>
     <li>Penggunaan <em>edge honing</em> (pembulatan tepi mikro) sebelum pelapisan CVD.</li>
     <li>Pengaruh warna: TiN emas, TiCN biru-abu, TiAlN ungu-hitam.</li>
   </ul>
@@ -1052,9 +1052,9 @@
     <li><strong>$\text{Al}_2\text{O}_3$</strong> (alumina, lazim CVD): isolator termal sempurna untuk menahan panas tinggi ke dalam insert.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Insert modern jarang memakai satu lapisan tunggal; kombinasi bertumpuk seperti <code>TiCN</code> (tahan abrasi) + <code>$\text{Al}_2\text{O}_3$</code> (penahan panas) + <code>TiN</code> (indikator aus emas) bekerja bersama secara sinergis.</p>
+  <p>Insert modern jarang memakai satu lapisan tunggal; kombinasi bertumpuk seperti <code>TiCN</code> (tahan abrasi) + $\text{Al}_2\text{O}_3$ (penahan panas) + <code>TiN</code> (indikator aus emas) bekerja bersama secara sinergis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Keajaiban TiAlN: saat ujung pahat berpijar panas, Al di lapisan membentuk film mikro <code>$\text{Al}_2\text{O}_3$</code> yang justru memperlambat oksidasi lebih lanjut.</p>
+  <p>Keajaiban TiAlN: saat ujung pahat berpijar panas, Al di lapisan membentuk film mikro $\text{Al}_2\text{O}_3$ yang justru memperlambat oksidasi lebih lanjut.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila insinyur menggunakan lapisan TiN emas tipis di atas lapisan hitam $\text{Al}_2\text{O}_3$, operator langsung bisa melihat sisi mana yang sudah terpakai karena warna emasnya memudar. Latihan: senyawa pelapis PVD mana yang paling terkenal untuk pemotongan kering kecepatan tinggi berkat kemampuannya membentuk oksida pelindung? Jawaban: TiAlN (atau AlTiN).</p>
   <h4>Batas Cakupan</h4>
@@ -1065,8 +1065,8 @@
   <p>Menggunakan lapisan mengandung Ti atau Al tinggi untuk memotong paduan titanium pada kecepatan tinggi (mudah bereaksi lengket).</p>
 </details>
 <details>
-<summary><h3>D. Pelapisan PVD pada Baja Perkakas PM (Punch & Die)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Menjelaskan mengapa pelapisan PVD suhu rendah (~450 °C) aman diterapkan pada baja perkakas PM yang sudah di-<em>temper</em> keras. Batas: Menjembatani pembahasan <code>WC-Co</code> ke baja perkakas PM di Bab 10.</p>
+<summary><h3>D. Pelapisan PVD pada Baja Perkakas PM (Punch &amp; Die)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Menjelaskan mengapa pelapisan PVD suhu rendah (~450 °C) aman diterapkan pada baja perkakas PM yang sudah di-<em>temper</em> keras. Batas: Menjembatani pembahasan <code>WC-Co</code> ke baja perkakas PM di Bab 9-10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa pelapisan PVD suhu rendah (~450 °C) aman diterapkan pada baja perkakas PM yang sudah di-<em>temper</em> keras.</p>
@@ -1084,7 +1084,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah <em>punch</em> baja <code>CPM M4</code> yang di-<em>temper</em> pada 550 °C aman dilapisi TiCN pada 450 °C sehingga umur potongnya naik dari 50.000 menjadi &gt;250.000 pukulan. Latihan: mengapa proses CVD suhu tinggi (~1.000 °C) jarang dipakai langsung pada baja perkakas jadi tanpa perlakuan panas ulang? Jawaban: karena suhu 1.000 °C mengaustenitisasi ulang baja sehingga merusak kekerasan dan mendistorsi dimensi presisi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Menjembatani pembahasan <code>WC-Co</code> ke baja perkakas PM di Bab 10.</p>
+  <p>Menjembatani pembahasan <code>WC-Co</code> ke baja perkakas PM di Bab 9-10.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 8 ke aplikasi <em>tool steel</em> PM di Bab 10-12. [Rujukan: Krauss (2015), Bab 1; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
@@ -1169,7 +1169,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan tebal dinding kapsul baja.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan proses pemadatan penuh HIP di Subbab 9.C. [Rujukan: ASM Handbook Vol. 7 (2015); German (2016), Bab 10]</p>
+  <p>Menyiapkan proses pemadatan penuh HIP di Subbab 9.C. [Rujukan: ASM Handbook Vol. 7 (2015); German (2014), Bab 10]</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan tahap <em>degassing</em> sehingga oksida dan gelembung gas tertahan di batas butir serbuk baja PM.</p>
 </details>
@@ -1195,7 +1195,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas spesifikasi bejana tekan HIP.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan proses HIP dengan keunggulan <em>tool steel</em> PM di Bab 10. [Rujukan: ASM Handbook Vol. 7 (2015); German (2016), Bab 10]</p>
+  <p>Menghubungkan proses HIP dengan keunggulan <em>tool steel</em> PM di Bab 10. [Rujukan: ASM Handbook Vol. 7 (2015); German (2014), Bab 10]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan densitas baja perkakas PM pasca-HIP (100%) dengan PM <em>press-and-sinter</em> konvensional (~88%).</p>
 </details>
@@ -1243,11 +1243,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus nilai sederhana: <code>Total Biaya = Harga Bahan + Biaya CNC/EDM + Biaya Downtime Penggantian</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila cetakan <em>stamping</em> membutuhkan biaya CNC & EDM <code>USD 5.000</code>, selisih harga bahan baja PM sebesar <code>USD 200</code> menjadi sangat kecil dibandingkan lonjakan umur pakai dua hingga empat kali lipat. Latihan: pada kondisi produksi apa baja perkakas PM paling masuk akal secara ekonomi? Jawaban: pada produksi volume tinggi di mana baja konvensional sering gompal atau menuntut <em>downtime</em> pengasahan ulang yang mahal.</p>
+  <p>Bila cetakan <em>stamping</em> membutuhkan biaya CNC &amp; EDM <code>USD 5.000</code>, selisih harga bahan baja PM sebesar <code>USD 200</code> menjadi sangat kecil dibandingkan lonjakan umur pakai dua hingga empat kali lipat. Latihan: pada kondisi produksi apa baja perkakas PM paling masuk akal secara ekonomi? Jawaban: pada produksi volume tinggi di mana baja konvensional sering gompal atau menuntut <em>downtime</em> pengasahan ulang yang mahal.</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju pembahasan kelas-kelas unggulan baja perkakas PM di Bab 10. [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
+  <p>Menuju pembahasan kelas-kelas unggulan baja perkakas PM di Bab 9-10. [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih baja PM paling mahal untuk proyek cetakan percobaan 100 unit.</p>
 </details>
@@ -1714,7 +1714,7 @@
   <p>Mengasah insert <code>WC-Co</code> kering berulang kali di mesin gerinda bangku terbuka tanpa penyedot debu.</p>
 </details>
 <details>
-<summary><h3>C. Aplikasi Pemesinan, Pengeboran Tambang, dan Minyak & Gas</h3></summary>
+<summary><h3>C. Aplikasi Pemesinan, Pengeboran Tambang, dan Minyak &amp; Gas</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 13.C: Merangkum contoh nyata pemakaian masif <code>WC-Co</code> di sektor manufaktur, konstruksi terowongan, dan energi. Batas: Tinjauan aplikasi industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1722,8 +1722,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemesinan CNC: <em>indexable insert</em>, <em>solid carbide end mill</em>, <em>drill</em>, dan <em>reamer</em>.</li>
-    <li>Tambang & konstruksi: <em>button bit</em>, mata bor batuan (<em>PDC substrate</em>), mata potong aspal (<em>road milling</em>).</li>
-    <li>Minyak & gas: <em>choke valve trim</em>, <em>nozzle</em> lumpur bor tahan erosi pasir.</li>
+    <li>Tambang &amp; konstruksi: <em>button bit</em>, mata bor batuan (<em>PDC substrate</em>), mata potong aspal (<em>road milling</em>).</li>
+    <li>Minyak &amp; gas: <em>choke valve trim</em>, <em>nozzle</em> lumpur bor tahan erosi pasir.</li>
     <li>Pemilihan <em>grade</em> disesuaikan antara abrasi pasir (<em>fine</em> WC) vs impak batu (<em>coarse</em> WC + Co tinggi).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1804,7 +1804,7 @@
   <p>Melatih perhitungan cepat persen karbon ideal pada tiga komposisi <code>WC-Co</code> berbeda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus dasar: <code>\%C_ideal = (1 - f_Co) \times 6,13\%</code>.</li>
+    <li>Rumus dasar: $\%\text{C}_{\text{ideal}} = (1 - f_{\text{Co}}) \times 6{,}13\%$.</li>
     <li>Hitung target karbon ideal untuk <code>WC-6Co</code>, <code>WC-10Co</code>, dan <code>WC-15Co</code>.</li>
     <li>Bandingkan dengan jendela toleransi sempit <code>±0,10%</code>.</li>
     <li>Tentukan cacat yang muncul bila nilai karbon aktual turun <code>0,30%</code> di bawah target.</li>
@@ -1870,7 +1870,7 @@
   <h4>Batas Cakupan</h4>
   <p>Abaikan massa sendiri batang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 6.A dan Bab 11.A. [Rujukan: Callister & Rethwisch (2018), Bab 6 & 16; Upadhyaya (1998), Bab 6]</p>
+  <p>Menguji penguasaan Bab 6.A dan Bab 11.A. [Rujukan: Callister &amp; Rethwisch (2018), Bab 6 &amp; 16; Upadhyaya (1998), Bab 6]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira mengganti baja biasa ke baja paduan keras <code>4340</code> akan meningkatkan kekakuan ($E$) seperti <code>WC-Co</code>.</p>
 </details>
@@ -1884,7 +1884,7 @@
   <ul>
     <li><em>Punch</em> <code>D2</code>: bahan <code>USD 50</code>, permesinan/EDM <code>USD 450</code>, umur <code>40.000</code> pukulan.</li>
     <li><em>Punch</em> PM: bahan <code>USD 150</code>, permesinan/EDM <code>USD 450</code>, umur <code>160.000</code> pukulan.</li>
-    <li>Hitung biaya <em>punch</em> per 100.000 pukulan (abaikan <em>downtime</em> dulu).</li>
+    <li>Hitung biaya <em>punch</em> per 160.000 pukulan (abaikan <em>downtime</em> dulu).</li>
     <li>Tambahkan efek nyata penghematan <em>downtime</em> penggantian.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2057,7 +2057,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup bab.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju perlakuan panas khusus <em>tool steel</em> PM. [Rujukan: Upadhyaya (1998), Bab 3 & 6; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menuju perlakuan panas khusus <em>tool steel</em> PM. [Rujukan: Upadhyaya (1998), Bab 3 &amp; 6; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kerentanan oksidasi <code>WC-Co</code> saat bekerja pada suhu merah tanpa pelapisan.</p>
 </details>
@@ -2102,7 +2102,7 @@
   <ul>
     <li>Setelah <em>quenching</em>, sebagian besar baja PM menyisakan 10-25% <em>retained austenite</em>.</li>
     <li><em>Tempering</em> ke-1: mengendapkan karbida sekunder dan membuat <em>retained austenite</em> tidak stabil sehingga berubah menjadi martensit baru saat dingin.</li>
-    <li><em>Tempering</em> ke-2 & ke-3: men-<em>temper</em> martensit baru tersebut agar tangguh dan stabil.</li>
+    <li><em>Tempering</em> ke-2 &amp; ke-3: men-<em>temper</em> martensit baru tersebut agar tangguh dan stabil.</li>
     <li>Selalu dinginkan hingga suhu ruang di antara setiap siklus <em>tempering</em>.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2313,9 +2313,9 @@
   <p>Merangkum alur cepat mencocokkan <em>grade</em> karbida, lapisan, geometri, dan parameter CNC untuk efisiensi terbaik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pilih <code>substrat WC-Co/PM</code> sesuai ketangguhan & mesin.</li>
-    <li>Pilih <code>lapisan PVD/CVD</code> sesuai panas potong & jenis operasi.</li>
-    <li>Pilih <code>geometri &amp; chipbreaker</code> sesuai bahan kerja & kedalaman potong.</li>
+    <li>Pilih <code>substrat WC-Co/PM</code> sesuai ketangguhan &amp; mesin.</li>
+    <li>Pilih <code>lapisan PVD/CVD</code> sesuai panas potong &amp; jenis operasi.</li>
+    <li>Pilih <code>geometri &amp; chipbreaker</code> sesuai bahan kerja &amp; kedalaman potong.</li>
     <li>Setel <code>Vc, f, ap</code> dari nilai awal katalog lalu pantau pola aus (<em>flank/crater/chipping</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2327,7 +2327,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup bab.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju glosarium akhir Buku 40. [Rujukan: Upadhyaya (1998), Bab 6 & 8; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menuju glosarium akhir Buku 40. [Rujukan: Upadhyaya (1998), Bab 6 &amp; 8; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mengubah kecepatan potong tanpa pernah mengevaluasi kesesuaian geometri <em>chipbreaker</em> dan lapisan.</p>
 </details>
@@ -2335,7 +2335,7 @@
 
 <details>
 <summary><h2>Bab 18: Glosarium Cepat dan Penutup Buku 40</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Glosarium Cepat dan Penutup Buku 40: Merangkum istilah dasar struktur paduan keras dan komposit karbida hingga Menutup Blueprint Buku 40 dan membuka wawasan ke material suhu ultra-tinggi pada Buku 41.</p>
+<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Glosarium Cepat dan Penutup Buku 40: Merangkum istilah dasar struktur paduan keras dan komposit karbida hingga Menutup Blueprint Buku 40 dan menghubungkan prinsip atomisasi gas dan HIP pada Buku 40 menuju material superalloy nikel tahan mulur di atas 900 °C pada Buku 41.</p>
 <details>
 <summary><h3>A. Glosarium Dasar: WC-Co, Cermet, Inhibitor, Mean Free Path</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 18.A: Merangkum istilah dasar struktur paduan keras dan komposit karbida. Batas: Glosarium pengingat.</p>
@@ -2352,18 +2352,18 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Definisi ringkas ini menjaga ketepatan komunikasi saat berdiskusi dengan pemasok alat potong dan cetakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek cepat: <code>WC</code> memberi kekerasan & kekakuan; <code>Co</code> memberi ketangguhan.</p>
+  <p>Cek cepat: <code>WC</code> memberi kekerasan &amp; kekakuan; <code>Co</code> memberi ketangguhan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Membedakan <code>WC-Co</code> dari baja perkakas PM mencegah kesalahan fatal dalam pengasahan maupun pemilihan <em>heat treatment</em>. Latihan: apa peran <code>VC</code> di dalam <code>WC-Co</code> <em>submicron</em>? Jawaban: sebagai penghambat pertumbuhan butir (<em>grain growth inhibitor</em>) saat <em>sintering</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Glosarium pengingat.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 1-2 dan Bab 6. [Rujukan: Upadhyaya (1998), Bab 1 & 6; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Merangkum Bab 1-2 dan Bab 6. [Rujukan: Upadhyaya (1998), Bab 1 &amp; 6; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut semua alat potong karbida sebagai 'baja karbida'.</p>
 </details>
 <details>
-<summary><h3>B. Glosarium Sintering & Mutu: LPS, Sinter-HIP, Eta Phase, Hc</h3></summary>
+<summary><h3>B. Glosarium Sintering &amp; Mutu: LPS, Sinter-HIP, Eta Phase, Hc</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 18.B: Merangkum istilah proses tungku dan kendali mutu magnetik utama pada <code>WC-Co</code>. Batas: Glosarium pengingat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2384,12 +2384,12 @@
   <h4>Batas Cakupan</h4>
   <p>Glosarium pengingat.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 4-5 dan Bab 12. [Rujukan: Upadhyaya (1998), Bab 4-7; German (2016), Bab 7]</p>
+  <p>Merangkum Bab 4-5 dan Bab 12. [Rujukan: Upadhyaya (1998), Bab 4-7; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>eta phase</em> adalah fasa penguat yang menguntungkan bagi ketangguhan pahat.</p>
 </details>
 <details>
-<summary><h3>C. Glosarium Lapisan & Keausan: PVD, CVD, Flank Wear, Crater Wear</h3></summary>
+<summary><h3>C. Glosarium Lapisan &amp; Keausan: PVD, CVD, Flank Wear, Crater Wear</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 18.C: Merangkum istilah utama pelapisan tipis insert dan pola keausan pemotongan. Batas: Glosarium pengingat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2442,13 +2442,13 @@
 </details>
 <details>
 <summary><h3>E. Jembatan ke Buku 41: Superalloy Nikel untuk Bilah Turbin</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Menutup Blueprint Buku 40 dan membuka wawasan ke material suhu ultra-tinggi pada Buku 41. Batas: Menutup keseluruhan Blueprint Buku 40.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Menutup Blueprint Buku 40 dan menghubungkan prinsip atomisasi gas dan HIP pada Buku 40 menuju material superalloy nikel tahan mulur di atas 900 °C pada Buku 41. Batas: Menutup keseluruhan Blueprint Buku 40.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menutup Blueprint Buku 40 dan membuka wawasan ke material suhu ultra-tinggi pada Buku 41.</p>
+  <p>Menutup Blueprint Buku 40 dan menghubungkan prinsip atomisasi gas dan HIP pada Buku 40 menuju material superalloy nikel tahan mulur di atas 900 °C pada Buku 41.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kaitan seri: MIM & serbuk polimer (Buku 39) -> Paduan keras WC-Co & Tool Steel PM (Buku 40) -> Superalloy nikel turbin (Buku 41).</li>
+    <li>Kaitan seri: MIM &amp; serbuk polimer (Buku 39) -> Paduan keras WC-Co &amp; Tool Steel PM (Buku 40) -> Superalloy nikel turbin (Buku 41).</li>
     <li>Kesamaan teknologi: atomisasi gas serbuk bersih, kapsul HIP, dan kontrol ketat inklusi mikro.</li>
     <li>Perbedaan utama: fokus beralih dari ketahanan aus/potong ekstrem (<code>WC-Co</code>/PM) ke ketahanan mulur (<em>creep</em>) dan oksidasi di atas 900-1.100 °C (<em>superalloy</em>).</li>
     <li>Saran bacaan lanjutan ASM dan TMS.</li>
@@ -2462,7 +2462,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup keseluruhan Blueprint Buku 40.</p>
   <h4>Keterkaitan</h4>
-  <p>Jembatan resmi menuju Blueprint Buku 41 (Superalloy Nikel). [Rujukan: ASM Handbook Vol. 7 (2015); German (2016), Bab 10]</p>
+  <p>Jembatan resmi menuju Blueprint Buku 41 (Superalloy Nikel). [Rujukan: ASM Handbook Vol. 7 (2015); German (2014), Bab 10]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih <code>WC-Co</code> atau baja perkakas untuk bilah turbin gas yang berputar di suhu ekstrem penuh oksidasi.</p>
 </details>
