@@ -248,7 +248,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kimia penuaan anaerobik mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pematangan ke uji penuaan panas Bab 15.</p>
+  <p>Menghubungkan pematangan ke uji penuaan panas Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan suhu cetakan karet alam setinggi mungkin demi mempercepat waktu siklus tanpa mengecek risiko <em>reversion</em>.</p>
   </details>
@@ -274,7 +274,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan hiperelastis Mooney-Rivlin/Ogden.</p>
   <h4>Keterkaitan</h4>
-  <p>Penting untuk memahami desain peredam getaran di Bab 14.</p>
+  <p>Penting untuk memahami desain peredam getaran di Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rasio Poisson logam (0,30) saat menganalisis deformasi bantalan karet tekan.</p>
   </details>
@@ -295,7 +295,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian Dynamic Mechanical Analysis (DMA) penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan Bab 13 (ban) dan Bab 14 (peredam).</p>
+  <p>Terhubung langsung dengan Bab 12 (ban) dan Bab 13 (peredam).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai karet peredam ber-tan δ sangat tinggi sebagai bantalan pegas mesin putaran cepat yang berjalan kontinu 24 jam.</p>
   </details>
@@ -337,7 +337,7 @@
   <h4>Batas Cakupan</h4>
   <p>ASTM D395 Metode B tidak dianjurkan untuk karet sangat keras di atas 90 IRHD [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Parameter paling penting dalam uji penuaan Bab 15.</p>
+  <p>Parameter paling penting dalam uji penuaan Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih karet seal hanya berdasarkan kuat tarik awal tanpa pernah mengecek nilai Compression Set pada suhu kerja.</p>
   </details>
@@ -358,7 +358,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan kerusakan ikatan karet-pengisi secara mikroskopis.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi sifat dinamis Bab 14.</p>
+  <p>Melengkapi sifat dinamis Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil satu kali tarikan pertama sampel baru untuk kalibrasi kekakuan sistem peredam.</p>
   </details>
@@ -405,7 +405,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses polimerisasi emulsi vs larutan E-SBR/S-SBR.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 4 dengan aplikasi ban Bab 13.</p>
+  <p>Menghubungkan Bab 4 dengan aplikasi ban Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap karet ban bekas otomatis tahan direndam dalam minyak tanah atau solar.</p>
   </details>
@@ -447,7 +447,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain engine mount hidraulik (hydro-mount).</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan pengetahuan ke Bab 14 tentang peredam getaran.</p>
+  <p>Menerapkan pengetahuan ke Bab 13 tentang peredam getaran.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan potensi tumpahan pelumas saat memilih NR untuk dudukan mesin industri.</p>
   </details>
@@ -494,7 +494,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sintesis emulsi NBR.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi landasan utama aplikasi seal dan O-ring oli pada Bab 12.</p>
+  <p>Menjadi landasan utama aplikasi seal dan O-ring oli pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih grade NBR acak tanpa memeriksa apakah sistem bekerja di suhu beku atau memakai bensin ber-aromatik tinggi.</p>
   </details>
@@ -557,7 +557,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain dimensi alur O-ring (Elemen Mesin).</p>
   <h4>Keterkaitan</h4>
-  <p>Diperluas dalam gambaran aplikasi Bab 12.</p>
+  <p>Diperluas dalam gambaran aplikasi Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menekuk dan menggunakan ulang O-ring NBR bekas keras saat membongkar ulang pompa hidraulik.</p>
   </details>
@@ -667,7 +667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas formulasi sel terbuka vs tertutup secara kimia busa.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi aplikasi Bab 12–14.</p>
+  <p>Melengkapi aplikasi Bab 11–13.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang busa karet poliuretan sel terbuka sebagai seal pintu panel luar ruang.</p>
   </details>
@@ -735,7 +735,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas silikon cairan LSR secara proses cetak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi saringan kritis pada aplikasi seal Bab 12.</p>
+  <p>Menjadi saringan kritis pada aplikasi seal Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang gasket silikon tipis pada flens berujung tajam yang sering dibongkar-pasang.</p>
   </details>
@@ -777,7 +777,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian ekstraksi kimia medis penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Relevan bagi aplikasi bersih di Bab 12.</p>
+  <p>Relevan bagi aplikasi bersih di Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua silikon konstruksi toko bangunan aman dipakai langsung untuk kontak makanan/minuman.</p>
   </details>
@@ -934,7 +934,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas busa poliuretan kaku/lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pilihan bahan ban/roda Bab 13.</p>
+  <p>Melengkapi pilihan bahan ban/roda Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bantalan PU poliester di dalam air panas berlama-lama (cepat hancur lembek akibat hidrolisis).</p>
   </details>
@@ -1018,7 +1018,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencantumkan tabel lengkap tahun simpan ISO 2230 per kelas karet.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar uji penuaan Bab 15.</p>
+  <p>Menyiapkan dasar uji penuaan Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menumpuk dus berisi seal karet tepat di atas ruang kompresor udara yang panas dan penuh getaran.</p>
   </details>
@@ -1097,7 +1097,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membenarkan pemakaian HNBR/FKM saat biaya bongkar-pasang melebihi selisih harga seal.</p>
   <h4>Poin bahasan</h4>
-  <p>Sebuah O-ring FKM mungkin berharga \$5 lebih mahal daripada NBR (\$0,50); namun bila kegagalan O-ring tersebut menuntut pembongkaran mesin selama 8 jam dengan biaya henti produksi ribuan dolar, selisih harga \$4,50 itu sangat kecil [S1]. Sebaliknya, pada komponen mudah diganti dan bekerja ringan, NBR tetap paling masuk akal.</p>
+  <p>Sebuah O-ring FKM mungkin berharga USD 5 lebih mahal daripada NBR (USD 0,50); namun bila kegagalan O-ring tersebut menuntut pembongkaran mesin selama 8 jam dengan biaya henti produksi ribuan dolar, selisih harga USD 4,50 itu sangat kecil [S1]. Sebaliknya, pada komponen mudah diganti dan bekerja ringan, NBR tetap paling masuk akal.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya komponen vs biaya downtime; umur pakai sasaran.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1109,7 +1109,7 @@
   <h4>Keterkaitan</h4>
   <p>Menyelaraskan keputusan ekonomi dengan Bab 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menekan anggaran produksi \$1 per unit dengan menurunkan grade seal panas yang memicu klaim garansi masal.</p>
+  <p>Menekan anggaran produksi USD 1 per unit dengan menurunkan grade seal panas yang memicu klaim garansi masal.</p>
   </details>
   <details>
   <summary><h3>E. Studi Cepat Seleksi 4 Kasus Lapangan</h3></summary>
@@ -1128,7 +1128,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rencana akhir tetap wajib divalidasi dengan uji spesimen aktual bila fluida kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar aplikasi Bab 11–14.</p>
+  <p>Menyiapkan dasar aplikasi Bab 11–13.</p>
   <h4>Kesalahan umum</h4>
   <p>Menebak jenis elastomer hanya dari kebiasaan bengkel tanpa menjalankan tiga filter dasar.</p>
   </details>
@@ -1196,7 +1196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus pengujian ASTM D471 terperinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 5.E dan uji penuaan Bab 15.</p>
+  <p>Terhubung dengan Bab 5.E dan uji penuaan Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira perubahan volume nol/negatif selalu tanda elastomer semakin bagus.</p>
   </details>
@@ -1458,7 +1458,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian bentur struktural kendaraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bagian aplikasi sebelum uji penuaan Bab 14–15.</p>
+  <p>Menutup bagian aplikasi sebelum uji penuaan Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggantung mesin berat di plafon hanya mengandalkan lem karet ke pelat baja tanpa baut atau kait pengaman.</p>
   </details>
