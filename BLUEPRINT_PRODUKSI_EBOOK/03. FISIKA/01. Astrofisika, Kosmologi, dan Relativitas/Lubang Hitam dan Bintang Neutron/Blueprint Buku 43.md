@@ -888,7 +888,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung jumlah massa minimum ΔM yang harus diakresi dari radius Alfvén untuk memutar bintang neutron hingga mencapai P = 2–3 ms.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk memutar bintang neutron (I = 10<sup>38</sup> kg m²) ke periode P = 3 ms (ω = 2.094 rad s<sup>−1</sup>), diperlukan momentum sudut ΔJ = I ω ≈ 2,09 × 10<sup>41</sup> kg m² s<sup>−1</sup>. Jika materi diakresi dari piringan di r_m = 20 km dengan momentum sudut spesifik √(G M r_m) ≈ √(6,674×10<sup>−11</sup> × 2,784×10<sup>30</sup> × 2×10<sup>4</sup>) ≈ 6,10 × 10<sup>12</sup> m² s<sup>−1</sup>, massa yang dibutuhkan hanya ΔM = ΔJ / √(G M r_m) ≈ 3,4 × 10<sup>28</sup> kg ≈ 0,017 M<sub>☉</sub>! Latihan: Mengapa lebih dari 80% MSP berada dalam sistem biner, berbanding terbalik dengan pulsar normal?</p>
+  <p>Contoh: Untuk memutar bintang neutron (I = 10<sup>38</sup> kg m²) ke periode P = 3 ms (ω = 2.094 rad s<sup>−1</sup>), diperlukan momentum sudut ΔJ = I ω ≈ 2,09 × 10<sup>41</sup> kg m² s<sup>−1</sup>. Jika materi diakresi dari piringan di r_m = 20 km dengan momentum sudut spesifik √(G M r_m) ≈ √(6,674×10<sup>−11</sup> × 2,784×10<sup>30</sup> × 2×10<sup>4</sup>) ≈ 1,93 × 10<sup>12</sup> m² s<sup>−1</sup>, massa yang dibutuhkan hanya ΔM = ΔJ / √(G M r_m) ≈ 1,08 × 10<sup>29</sup> kg ≈ 0,055 M<sub>☉</sub>! Latihan: Mengapa lebih dari 80% MSP berada dalam sistem biner, berbanding terbalik dengan pulsar normal?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada neraca momentum sudut <em>spin-up</em>; detail emisi sinar-X akresi disajikan pada Bab 9.A–C.</p>
   <h4>Keterkaitan</h4>
@@ -1174,7 +1174,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung radius kejutan terminasi r_ts = √[Ė / (4π c P_PWN)] untuk membandingkan skala PWN terhadap citra sinar-X resolusi tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pulsar Crab (Ė = 4,5 × 10<sup>31</sup> W) yang tertanam dalam tekanan nebula khas P_PWN ≈ 10<sup>−10</sup> Pa (10<sup>−9</sup> dyn cm<sup>−2</sup>), diperoleh r_ts = √[4,5×10<sup>31</sup> / (4π × 3×10<sup>8</sup> × 10<sup>−10</sup>)] ≈ 3,5 × 10<sup>15</sup> m ≈ 0,11 pc — sangat cocok dengan ukuran cincin dalam Nebula Kepiting di citra <em>Chandra</em>! Latihan: Mengapa ukuran nebula Kepiting dalam sinar-X lebih kecil daripada di gelombang radio?</p>
+  <p>Contoh: Untuk pulsar Crab (Ė = 4,5 × 10<sup>31</sup> W) yang tertanam dalam tekanan nebula khas P_PWN ≈ 10<sup>−10</sup> Pa (10<sup>−9</sup> dyn cm<sup>−2</sup>), diperoleh r_ts = √[4,5×10<sup>31</sup> / (4π × 3×10<sup>8</sup> × 10<sup>−10</sup>)] ≈ 1,09 × 10<sup>16</sup> m ≈ 0,35 pc (sebagai pembanding orde besar dengan cincin kejutan terminasi Nebula Kepiting di citra <em>Chandra</em>; untuk tekanan P_PWN ≈ 10<sup>−9</sup> Pa diperoleh r_ts ≈ 0,11 pc)! Latihan: Mengapa ukuran nebula Kepiting dalam sinar-X lebih kecil daripada di gelombang radio?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada fisika interaksi angin pulsar; sisa supernova non-pulsar dibahas pada Buku 27 dan Buku 41.</p>
   <h4>Keterkaitan</h4>
@@ -1728,7 +1728,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih waktu t_E − t_P untuk sebuah pulsar berjarak 1 kpc dan sudut arah gelombang 90° terhadap garis pandang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika gelombang gravitasi merambat tegak lurus garis pandang pulsar (Ω̂ · p̂ = 0) dan jarak pulsar L = 1 kpc (3,260 tahun cahaya), maka <em>pulsar term</em> berasal dari keadaan ruang-waktu 3.260 tahun lebih lampau dibandingkan <em>Earth term</em> di Bumi! Latihan: Mengapa <em>Earth term</em> berkorelasi kuat di antara seluruh pulsar sedangkan <em>pulsar term</em> saling acak untuk GWB?</p>
+  <p>Contoh: Jika gelombang gravitasi merambat tegak lurus garis pandang pulsar (Ω̂ · p̂ = 0) dan jarak pulsar L = 1 kpc (3.260 tahun cahaya), maka <em>pulsar term</em> berasal dari keadaan ruang-waktu 3.260 tahun lebih lampau dibandingkan <em>Earth term</em> di Bumi! Latihan: Mengapa <em>Earth term</em> berkorelasi kuat di antara seluruh pulsar sedangkan <em>pulsar term</em> saling acak untuk GWB?</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk sumber tunggal kontinu (<em>continuous wave</em>), <em>pulsar term</em> dapat dimanfaatkan untuk mengukur evolusi frekuensi sumber ribuan tahun sebelumnya.</p>
   <h4>Keterkaitan</h4>
@@ -1825,7 +1825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung frekuensi gelombang gravitasi f_GW dan skala separasi orbit a untuk biner dua lubang hitam bermassa masing-masing 10<sup>9</sup> M<sub>☉</sub> dengan periode orbit 2 tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Biner SMBH bermassa total M = 2 × 10<sup>9</sup> M<sub>☉</sub> berperiode orbit P_orb = 2 tahun (6,31 × 10<sup>7</sup> s) memancarkan GW pada frekuensi f_GW = 2 / P_orb ≈ 31,7 nHz (1 yr<sup>−1</sup>) dengan separasi orbit Keplerian a = [G M P_orb² / (4π²)]<sup>1/3</sup> ≈ 1,4 × 10<sup>15</sup> m ≈ 0,045 pc (~9.300 AU)! Latihan: Mengapa sumber SMBHB tetap berada di pita frekuensi PTA selama jutaan tahun tanpa cepat mengalami <em>merger</em>?</p>
+  <p>Contoh: Biner SMBH bermassa total M = 2 × 10<sup>9</sup> M<sub>☉</sub> berperiode orbit P_orb = 2 tahun (6,31 × 10<sup>7</sup> s) memancarkan GW pada frekuensi f_GW = 2 / P_orb ≈ 31,7 nHz (1 yr<sup>−1</sup>) dengan separasi orbit Keplerian a = [G M P_orb² / (4π²)]<sup>1/3</sup> ≈ 2,99 × 10<sup>14</sup> m ≈ 0,0097 pc (~2.000 AU)! Latihan: Mengapa sumber SMBHB tetap berada di pita frekuensi PTA selama jutaan tahun tanpa cepat mengalami <em>merger</em>?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada fisika sumber gelombang gravitasi; dinamika pembentukan dan evolusi galaksi induk dibahas pada Buku 29–31.</p>
   <h4>Keterkaitan</h4>
