@@ -2,5915 +2,2058 @@
 
 <h2>Daftar Bab Buku 57</h2>
 
-<p><strong>Batas Cakupan:</strong> Kasus nyata: baut utama putus (preload kurang, fatigue); bantalan terkelupas (flaking akibat kontaminasi); poros retak di fillet (konsentrasi tegangan); analisis langkah demi langkah; keputusan perbaikan (desain, material, proses, inspeksi); pelajaran pencegahan untuk tim pemeliharaan. TIDAK membahas desain ulang geometri detail (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal), dan tidak membahas implementasi corrective action tim pemeliharaan (milik rumpun Manajemen Perawatan dan RCM di Rekayasa Terapan dan Keandalan)</p>
+<p><strong>Identitas Buku:</strong> Bidang 02 Teknik Mesin | Cabang 04 Material dan Metalurgi | Rumpun Pengujian Material dan Analisis Kegagalan | Nomor Buku 57 | Edisi Blueprint v1 (Terverifikasi Python &amp; Standar Resmi ISO/ASM 2013–2021).</p>
+
+<p><strong>Batas Cakupan:</strong> Kasus nyata: baut utama putus (<em>preload</em> kurang, <em>fatigue</em>, hamburan faktor <em>K</em>, verifikasi ISO 898-1:2013); bantalan terkelupas (<em>flaking</em> akibat kontaminasi partikel keras, klasifikasi ISO 15243:2017, kebersihan oli ISO 4406, rasio filter &beta;<sub>x</sub>, dan pembanding erosi listrik/<em>fretting</em>); poros retak di <em>fillet</em> (konsentrasi tegangan <em>K<sub>t</sub></em> dan <em>K<sub>f</sub></em>, faktor Marin, pembacaan <em>ratchet marks</em> dan <em>beach marks</em>, serta deteksi las perbaikan); analisis langkah demi langkah dan kegagalan berantai antar-komponen; keputusan perbaikan empat dimensi (desain lokal, material, proses, inspeksi); penyusunan laporan forensik yang dapat diaudit; serta pelajaran pencegahan untuk tim pemeliharaan dan pengawas. TIDAK membahas desain ulang geometri detail (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal), TIDAK membahas implementasi <em>corrective action</em> atau sistem RCM pabrik penuh (milik rumpun Manajemen Perawatan dan RCM di Rekayasa Terapan dan Keandalan), dan TIDAK mengulang metode investigasi umum Buku 56 maupun metalografi kuantitatif ASTM E112/E45 Buku 58.</p>
+
+<p><strong>Peta Sumber Primer &amp; Daftar Pustaka Utama:</strong></p>
+<ul>
+<li><strong>ASM International. (2021).</strong> <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em> (New Edition). Materials Park, OH: ASM International. ISBN 978-1-62708-293-8. (Rujukan utama metodologi kasus, fraktografi baut, bantalan, dan poros).</li>
+<li><strong>ISO. (2017).</strong> <em>ISO 15243:2017 — Rolling bearings — Damage and failures — Terms, characteristics and causes</em> (2nd ed., diterbitkan 10 April 2017; menggantikan ISO 15243:2004). (<a href="https://online.standard.no/en/iso-15243-2017">Standard Norge</a>).</li>
+<li><strong>ISO. (2013).</strong> <em>ISO 898-1:2013 — Mechanical properties of fasteners made of carbon steel and alloy steel — Part 1: Bolts, screws and studs with specified property classes</em>. (Rujukan kelas baut 8.8, 10.9, 12.9, <em>proof load</em>, dan batas kekerasan).</li>
+<li><strong>Budynas, R. G., &amp; Nisbett, J. K. (2020).</strong> <em>Shigley's Mechanical Engineering Design</em> (11th ed.). New York, NY: McGraw-Hill Education. ISBN 978-0-07-339821-1. (Rujukan Ch. 6–8 dan Ch. 11: kelelahan poros, faktor Marin, sambungan baut, dan umur bantalan L<sub>10</sub>).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Kerangka Pembacaan Studi Kasus Kegagalan Mekanikal</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan tiga studi kasus utama Buku 57 (baut utama, bantalan gelinding, dan poros ber-fillet) serta membatasi hubungan Buku 57 terhadap Buku 56 (metode investigasi lapangan-ke-lab) dan Buku 58 (metalografi kuantitatif).</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Posisi Buku 57 dalam Rumpun Pengujian Material dan Analisis Kegagalan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan fokus terapan tiga komponen berulang di industri tanpa mengulang teori investigasi umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membedakan keluaran analisis kasus spesifik pada baut, bantalan, dan poros dari prosedur investigasi umum.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Karakter kegagalan mekanis dominan pada sambungan ulir (*fatigue* akibat *preload* rendah), elemen gelinding (*flaking* akibat kontaminasi), dan elemen transmisi torsi (retak lelah *fillet*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Akar masalah fisik (*physical root cause*) versus akar masalah sistemik (*latent root cause*); mode kegagalan dominan menurut ASM Handbook Vol. 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur orientasi kasus: (1) identifikasi komponen dan kelas beban; (2) petakan jejak makroskopis awal; (3) pilih standar klasifikasi (ISO 898-1, ISO 15243, atau Shigley/ASM); (4) pisahkan gejala sekunder dari titik inisiasi primer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Baut M20 kelas 10.9 yang patah pada flens turbin dapat menghasilkan pecahan lanjutan pada cincin bantalan akibat getaran; analisis Buku 57 memulai dari identifikasi *beach marks* pada akar ulir pertama sebelum menilai kerusakan sekunder. Latihan: Klasifikasikan mana kerusakan primer dan sekunder pada kasus poros macet lalu bantalan pecah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang delapan tahap investigasi lapangan-ke-laboratorium milik Buku 56 maupun prosedur planimetri butir ASTM E112 milik Buku 58.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meneruskan metodologi Buku 56 ke penerapan nyata pada tiga komponen inti industri. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganalisis kerusakan sekunder yang paling mencolok dan mengabaikan komponen kecil yang menjadi pemicu awal kegagalan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Anatomi Tiga Komponen Kritis dan Beban Layanan Utamanya</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan profil tegangan kerja antara sambungan baut, kontak Hertz bantalan, dan poros putar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros.</p>
-
+  <p>Mampu menyusun peta lokasi kritis inisiasi retak pada baut, bantalan, dan poros.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tiga titik panas tegangan: akar ulir pertama yang terhubung mur pada baut; zona beban kontak gelinding bawah permukaan pada bantalan; transisi bahu-*fillet* berdiameter mengecil pada poros.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tegangan tarik nominal $\sigma = F/A_s$ (baut); tekanan kontak Hertz maksimum $p_0$ (bantalan); tegangan lentur bolak-balik $\sigma_a = M c / I$ dan torsi $\tau = T c / J$ (poros).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pemetaan: (1) gambarkan diagram benda bebas singkat; (2) hitung tegangan nominal di penampang kritis; (3) tandai lokasi perubahan geometri atau kontak paling tajam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem fraktografi membedakan getas, ulet, dan lelah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk baut M12×1,75 kelas 10.9 dengan luas tegangan tarik $A_s = 84{,}3\text{ mm}^2$ dan beban tarik aksial $F = 42{,}15\text{ kN}$, tegangan nominal di ulir $\sigma = 42150 / 84{,}3 = 500\text{ MPa}$. Latihan: Hitung tegangan nominal pada baut M20 ($A_s = 245\text{ mm}^2$) yang memikul beban aksial $98\text{ kN}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan elemen hingga (FEA) 3D rinci yang masuk ranah Perancangan Mekanikal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dengan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi landasan geometri beban untuk Bab 2–12. Sumber: Budynas & Nisbett (2020), Ch. 8 & Ch. 11; ISO 898-1 (2013).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung tegangan baut menggunakan diameter nominal $d=12\text{ mm}$ ($113{,}1\text{ mm}^2$) alih-alih luas tegangan tarik ulir $A_s=84{,}3\text{ mm}^2$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Skala Kerusakan dan Prioritas Pelestarian Bukti Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan aturan pelestarian permukaan patahan sebelum pembongkaran dan pembersihan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu merancang urutan dokumentasi cepat untuk baut patah, cincin bantalan terkelupas, dan poros retak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Foto sebelum dilepas; pengamanan orientasi posisi putar/jam (*clock position*); larangan menyatukan dua permukaan patahan logam; penyimpanan dalam desikator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Posisi jam (*clocking*): referensi sudut `0–360°` terhadap arah beban radial maksimum atau sumbu flens.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan kerja: (1) foto konteks mesin utuh; (2) tandai orientasi atas/depan dengan spidol tahan minyak; (3) cuci hanya dengan pelarut non-korosif bila perlu; (4) simpan terpisah dengan bantalan bebas asam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Cincin luar bantalan yang ditandai posisi beban pukul 6 membantu membuktikan apakah *flaking* terkonsentrasi di zona beban atau merata 360° akibat *overload* pemasangan. Latihan: Tentukan tiga informasi posisi wajib sebelum mencabut baut M20 patah dari flens kompresor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan protokol rantai bukti (*chain of custody*) hukum pada Buku 56.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menjamin data visual makroskopis yang akurat bagi Bab 3, Bab 6, dan Bab 9. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyikat permukaan patahan baja dengan sikat kawat baja sehingga menghapus *striation* dan *beach marks* penting.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Mengenali Tanda Awal Kegagalan dari Data Operasi dan Riwayat Rawat</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tren getaran, suhu, suara, dan kebocoran oli dengan progres tiga mode kegagalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros.</p>
-
+  <p>Mampu mengorelasikan satu anomali operasi dengan hipotesis kerusakan baut, bantalan, atau poros.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Getaran harmonik 1X/2X pada baut fondasi longgar; frekuensi cacat BPFO/BPFI pada *flaking* bantalan; kenaikan bertahap komponen 1X/2X dan pergeseran fasa pada retak poros.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>BPFO (*Ball Pass Frequency Outer race*) dan BPFI (*Ball Pass Frequency Inner race*): indikator getaran spesifik lintasan bantalan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah korelasi: (1) kumpulkan log `30–90` hari sebelum kejadian; (2) cocokkan lonjakan RMS getaran/suhu dengan waktu perawatan terakhir; (3) bentuk hipotesis awal sebelum inspeksi destruktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika lonjakan suhu bantalan terjadi `48` jam setelah penggantian oli tanpa pembilasan (*flushing*), kontaminasi partikel keras segera naik menjadi hipotesis utama dibanding kelelahan umur panjang. Latihan: Sebutkan perubahan perawatan rutin yang wajib dicurigai ketika seluruh baut kopling putus serentak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengajarkan pemrosesan sinyal FFT tingkat lanjut (milik rumpun *Condition Monitoring*).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: studi Kasus Kegagalan: Baut, Bantalan, dan Poros untuk dipakai pada bab berikutnya, "Mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membantu menyaring hipotesis sebelum memasuki uji lab di Bab 4, 7, dan 10. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan catatan penggantian pelumas atau pengencangan ulang torsi terakhir karena dianggap tidak berkaitan dengan patahan logam.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Matriks Perbandingan Gejala Cepat Tiga Studi Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan tabel pembanding visual awal antara putus lelah baut, *flaking* bantalan, dan retak *fillet* poros.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun daftar cek awal 3 komponen untuk memandu inspeksi cepat di lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan lokasi awal retak, bentuk permukaan patahan, penyebab tersering, dan indikator pencegahan kunci.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mode *beach marks* (jejak hentian retak lelah), *spalling/flaking* (pelepasan serpihan logam kontak), *ratchet marks* (tanda banyak titik inisiasi di permukaan).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur saring: cocokkan 3 ciri makroskopis temuan lapangan terhadap baris matriks untuk menetapkan jalur pengujian lanjutan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kehadiran *ratchet marks* melingkar sepanjang *fillet* poros menandakan banyak titik inisiasi akibat konsentrasi tegangan $K_t$ tinggi dan beban lentur putar, berbeda dari baut yang umumnya memiliki satu atau dua sisi inisiasi di akar ulir. Latihan: Bandingkan ciri permukaan *flaking* kontaminasi terhadap korosi listrik (*fluting*).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup detail analisis kegagalan roda gigi atau pegas (kasus pegas dibahas pada Buku 35).</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta navigasi menuju Bab 2–12. Sumber: ASM Handbook Vol. 11 (2021); ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan suatu komponen mengalami 'cacat material pabrik' hanya karena terlihat patahan mengilap tanpa memeriksa geometri dan kondisi operasi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue); Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue); Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata; Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Studi Kasus 1 (Baut Utama): Mekanika Preload dan Kegagalan Lelah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah secara kuantitatif mengapa kekurangan gaya pengencangan awal (preload) memperbesar amplitudo tegangan dinamis pada baut hingga memicu kegagalan lelah.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>A. Kronologi Kasus Baut Utama Flens Mesin yang Putus Berulang</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan skenario rekayasa nyata baut M12 kelas 10.9 yang patah pada flens penutup bertekanan siklik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengidentifikasi kronologi gejala dan data operasional inti dari kasus baut utama putus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok hubungan dasar kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Spesifikasi sambungan (`M12×1,75`, kelas `10.9` sesuai ISO 898-1), beban luar siklik berdenyut, riwayat pengencangan ulang memakai kunci torsi tak terkalibrasi, dan lokasi patah pada akar ulir pertama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelas `10.9`: kekuatan tarik minimum $R_{m,\min} = 1040\text{ MPa}$, *proof stress* $S_p = 830\text{ MPa}$, luas tegangan tarik $A_s = 84{,}3\text{ mm}^2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah rekonstruksi: (1) catat dimensi dan tanda kepala baut (`10.9` + kode pabrik); (2) hitung gaya *proof load* $F_p = S_p A_s$; (3) bandingkan torsi perakitan tercatat terhadap target desain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk baut M12×1,75 kelas 10.9, gaya *proof load* $F_p = 830 \times 84{,}3 = 69969\text{ N} \approx 70{,}0\text{ kN}$ dan gaya putus minimum $F_{m,\min} = 1040 \times 84{,}3 = 87672\text{ N} \approx 87{,}7\text{ kN}$. Latihan: Hitung $F_p$ dan $F_{m,\min}$ untuk baut M20 kelas 10.9 ($A_s = 245\text{ mm}^2$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang ulang jumlah baut atau ketebalan pelat flens.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem fraktografi membedakan getas, ulet, dan lelah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi data dasar perhitungan Bab 2B–2E dan forensik Bab 3. Sumber: ISO 898-1 (2013).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap baut kelas 10.9 memiliki kekuatan tarik nominal tepat 1000 MPa untuk uji penerimaan, padahal syarat minimum ISO 898-1 adalah 1040 MPa.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>B. Konstanta Kekakuan Sambungan (C) dan Berbagi Beban Dinamis</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bagaimana kekakuan baut ($k_b$) dan kekakuan jepitan ($k_m$) menentukan porsi beban luar yang dirasakan baut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menghitung faktor kekakuan sambungan $C$ dan kenaikan tegangan tarik baut akibat beban luar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Model pegas paralel baut-flens; arti praktis bahwa sambungan jepit yang kaku ($C$ kecil) melindungi baut dari fluktuasi beban siklik selama flens tidak terpisah (*joint separation*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Faktor kekakuan sambungan: $C = \frac{k_b}{k_b + k_m}$; beban total baut $F_b = C P + F_i$ selama $F_m > 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah hitung: (1) peroleh $k_b$ dan $k_m$; (2) hitung $C$; (3) periksa apakah gaya jepit sisa $F_m = F_i - (1-C)P$ tetap positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Apabila $k_b = 400\text{ MN/m}$ dan $k_m = 1600\text{ MN/m}$, maka $C = 400/(400+1600) = 0{,}20$. Saat beban luar berosilasi dari $0$ ke $P = 30\text{ kN}$, baut hanya memikul tambahan $C P = 0{,}20 \times 30 = 6{,}0\text{ kN}$ selama flens tetap rapat. Latihan: Hitung $C$ dan tambahan beban baut bila $k_m$ turun menjadi $800\text{ MN/m}$ akibat paking lunak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus integrasi kerucut Rotscher secara mendalam (milik Perancangan Mekanikal).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kasus nyata: baut utama putus (preload kurang dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem garis pantai (beach marks) pada patahan menandai kelelahan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan secara matematis mengapa *preload* cukup penting pada Bab 2C. Sumber: Budynas & Nisbett (2020), Ch. 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fraktografi membedakan getas, ulet, dan lelah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengasumsikan seluruh beban kerja $P$ langsung ditambahkan ke gaya *preload* $F_i$, padahal selama flens tidak terbuka hanya fraksi $C P$ yang masuk ke baut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>C. Mekanisme Mengapa Preload Kurang Memicu Patah Lelah</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara numerik lonjakan tegangan amplitudo ($\sigma_a$) saat gaya jepit flens habis dan terjadi separasi sambungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menghitung ambang beban pemisahan flens (*joint separation*) dan membandingkan amplitudo tegangan pada baut kencang vs kendor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok kegagalan model kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kondisi flens rapat ($F_i$ tinggi, $\sigma_a$ kecil) dibandingkan kondisi *preload* rendah ($F_i$ di bawah $(1-C)P$, flens membuka, baut memikul 100% beban luar $P$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Beban pemisahan: $P_0 = \frac{F_i}{1 - C}$. Amplitudo tegangan: $\sigma_a = \frac{F_{\max}-F_{\min}}{2 A_s}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah evaluasi: (1) hitung $P_0$; (2) bandingkan dengan beban puncak $P$; (3) jika $P > P_0$, hitung $F_{\max} = P$ dan $F_{\min} = F_i$, lalu hitung $\sigma_a$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan $C=0{,}20$ dan $P=30\text{ kN}$ siklik ($0\text{–}30\text{ kN}$), jika baut M12 10.9 ($A_s = 84{,}3\text{ mm}^2$) di-*preload* benar ke $F_i = 50\text{ kN}$ ($P_0 = 62{,}5\text{ kN} > 30\text{ kN}$), $\Delta F_b = 6{,}0\text{ kN}$ dan $\sigma_a = 35{,}6\text{ MPa}$ (aman). Jika *preload* merosot ke $F_i = 15\text{ kN}$ ($P_0 = 18{,}75\text{ kN} < 30\text{ kN}$), flens terbuka sehingga baut memikul $15\text{–}30\text{ kN}$ dan $\sigma_a$ melonjak ke $89{,}0\text{ MPa}$ (naik `2,5×`, bahkan lebih tinggi bila kendur total hingga `0–30 kN` yaitu $177{,}9\text{ MPa}$!). Latihan: Hitung $P_0$ bila $F_i = 40\text{ kN}$ dan $C = 0{,}25$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup efek kelonggaran getaran melintang (Junker test) yang dirangkum terpisah di Bab 2E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi inti bukti rekayasa untuk kasus baut utama Bab 3–4. Sumber: Budynas & Nisbett (2020), Ch. 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menurunkan torsi perakitan akan membuat baut 'lebih awet karena bebannya lebih ringan', padahal justru membuat sambungan membuka dan melipatgandakan tegangan bolak-balik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>D. Hamburan Torsi–Gaya Jepit (Faktor K) dan Gesekan Ulir</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa torsi yang terlihat 'sesuai spesifikasi' tetap bisa menghasilkan *preload* rendah akibat gesekan kering atau karat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menghitung gaya jepit aktual saat koefisien gesekan ulir dan permukaan bawah kepala baut berubah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rumus pendekatan $T = K F_i d$; rentang $K \approx 0{,}20$ (baut kering/kotor), $K \approx 0{,}15$ (berpelumas ringan), hingga $K \approx 0{,}30$ (berkarat atau rusak).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hubungan torsi–*preload*: $F_i = \frac{T}{K d}$, dengan $T$ (N·m), $d$ diameter nominal (m), dan $K$ koefisien torsi tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah cek: (1) hitung torsi rencana berdasarkan $K$ pelumas desain; (2) evaluasi deviasi $F_i$ bila teknisi memasang baut dalam kondisi kering/berkarat pada angka torsi yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem SEM-EDS membaca morfologi patahan dan komposisi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Baut M12 ($d=0{,}012\text{ m}$) ditargetkan $F_i = 50\text{ kN}$ dengan pelumas ($K=0{,}15$), sehingga $T = 0{,}15 \times 50000 \times 0{,}012 = 90\text{ N}\cdot\text{m}$. Jika di lapangan baut dipasang kering dan agak berkarat ($K=0{,}28$) dengan torsi yang sama `90 N·m`, maka $F_i$ jatuh menjadi $90 / (0{,}28 \times 0{,}012) = 26{,}8\text{ kN}$ (hilang `46,4%` gaya jepit!). Latihan: Hitung $F_i$ aktual bila baut M20 ditorsi `350 N·m` dengan $K=0{,}22$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas standar alat pengencang hidrolik otomatis secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan temuan karat di ulir (Bab 3) dengan penyebab *preload* kurang (Bab 2C). Sumber: Budynas & Nisbett (2020), Ch. 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu angka torsi tetap untuk baut kering maupun baut yang diolesi pelumas MoS$_2$ tanpa mengoreksi faktor $K$.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>E. Kelonggaran Sendiri (Self-Loosening) dan Penurunan Preload Waktu Layan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mekanisme hilangnya *preload* tambahan akibat relaksasi permukaan (*embedding*) dan beban geser melintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengidentifikasi tiga mekanisme penyusutan *preload* setelah baut selesai dipasang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Penanaman kekasaran mikro (*embedding/settling*), mulur paking lunak, dan geser melintang siklik (*transverse slip*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kehilangan gaya jepit akibat *embedding*: sebanding dengan kekakuan gabungan $k_{eq} = \frac{k_b k_m}{k_b + k_m}$ dikalikan total penanaman $\Delta\delta_{emb}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah audit perakitan: (1) periksa kekasaran bidang kontak; (2) cek apakah baut melewati banyak lapisan pelat/ring tipis; (3) tentukan kebutuhan *retorque* atau metode sudut putar (*torque-angle*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada baut pendek ber-kekakuan ekivalen $k_{eq} = 320\text{ MN/m}$, penanaman permukaan sebesar $\Delta\delta_{emb} = 0{,}025\text{ mm}$ ($25\,\mu\text{m}$) langsung menghilangkan gaya jepit sebesar $320 \times 10^6 \times 25 \times 10^{-6} = 8000\text{ N}$ (`8,0 kN`). Latihan: Mengapa baut dengan rasio panjang jepit terhadap diameter ($L/d$) sangat kecil lebih cepat kehilangan *preload* akibat *embedding*?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang mekanisme pengunci ulir baru (seperti Nord-Lock atau perekat anaerobik secara detail).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rantai sebab-akibat kasus baut menuju pemeriksaan fisik di Bab 3. Sumber: Budynas & Nisbett (2020), Ch. 8; ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengecatan tebal pada permukaan flens di bawah kepala baut hanya masalah estetika, padahal lapisan cat yang tertekan akan melumer dan menghilangkan *preload*.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik kasus nyata: baut utama putus (preload kurang, fatigue) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue); Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue); Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Studi Kasus 1 (Baut Utama): Pemeriksaan Fisik dan Bukti Fraktografi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memandu pembaca membaca jejak visual dan mikroskopis pada baut patah untuk membedakan patah lelah lentur/aksial akibat preload kurang dari patah tarik statis berlebih.</p>
   <details>
-  <summary><h3>A. Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemeriksaan Makroskopis Permukaan Patahan Baut</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi pembagian zona pertumbuhan retak lelah (*fatigue zone*) terhadap zona patah akhir (*fast fracture*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
+  <p>Mampu menafsirkan proporsi luas zona lelah terhadap besar tegangan nominal yang dialami baut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kasus nyata: baut utama putus (preload kurang dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Lokasi patah tersering (akar ulir pertama yang menumpu mur ~65% kasus); pola *beach marks* melengkung dari satu atau beberapa sisi; ukuran zona patah akhir yang lebar (beban nominal tinggi) vs sempit (beban nominal rendah).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio luas patahan akhir terhadap luas total ($A_f / A_s$) mengindikasikan tingkat tegangan puncak relatif sebelum patah total.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah baca: (1) potret tegak lurus dengan pencahayaan miring rendah; (2) gambar batas transisi zona halus (lelah) ke zona kasar (patah akhir); (3) tandai titik pusat asal lengkungan *beach marks*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada baut M12 yang mengalami *preload* sangat rendah sehingga membuka lebar, zona lelah halus menutupi sekitar `70%` penampang melintang dan zona patah ulet akhir hanya `30%`, menandakan beban siklik nominal rendah–sedang yang berlangsung lama. Latihan: Apa arti patahan lelah yang memiliki dua zona halus berhadapan di kedua sisi tepi baut?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik pencitraan EBSD atau pemodelan propagasi retak elemen batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem fraktografi membedakan getas, ulet, dan lelah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok hubungan dasar kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan teori Bab 2 dengan bukti material nyata sebelum verifikasi lab Bab 4. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung menyimpulkan baut 'getas' karena melihat permukaan halus rata pada zona lelah tanpa memeriksa adanya peregangan atau *shear lip* di zona patah akhir.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>B. Lokasi Patah Baut: Akar Ulir Pertama, Run-Out, dan Bawah Kepala</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan lokasi patah baut untuk mempersempit penyebab dominan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
+  <p>Mampu menggunakan lokasi patah baut sebagai petunjuk langsung penyebab akar masalah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Distribusi tegangan ulir (sekitar sepertiga beban total ditanggung oleh ulir pertama yang bersentuhan dengan mur); retak bawah kepala akibat *fillet* tajam atau *hydrogen embrittlement*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor konsentrasi tegangan ulir ($K_{tf}$ sekitar `3,0–3,8` untuk ulir metrik standar ISO yang dirol/dibubut).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah diagnosis lokasi: (1) ukur jarak patahan dari muka mur atau bawah kepala; (2) cocokkan dengan peta distribusi beban; (3) periksa *radius* bawah kepala dan *thread run-out*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Baut yang patah tepat pada ulir pertama di dalam mur mengarah ke kelelahan aksial/lentur normal akibat beban dinamis tinggi atau *preload* rendah; sebaliknya baut yang patah di tengah batang polos mengarah ke cacat lokal atau benturan geser. Latihan: Mengapa baut berulir yang dibentuk dengan *thread rolling* setelah perlakuan panas memiliki umur lelah lebih tinggi dibanding ulir yang dibubut?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merinci desain geometris ulir khusus dirgantara (seperti MJ thread).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi petunjuk kunci saat memeriksa baut patah pada kasus Bab 3C–3E. Sumber: Budynas & Nisbett (2020), Ch. 8; ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan perbedaan antara ulir rol (*rolled*) dan ulir bubut (*cut*) saat menyelidiki umur lelah baut kelas tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>C. Tanda Beban Lentur Sekunder (Flens Tidak Sejajar) pada Baut</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali bukti ketidaksejajaran muka flens atau ring yang menambah tegangan lentur pada baut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mendeteksi apakah kegagalan baut diperparah oleh ketidaksejajaran permukaan tumpu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pola lelah asimetris dari satu sisi; jejak kontak mengilap hanya pada sebagian busur di bawah kepala baut atau mur (*witness marks*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketidaksejajaran sudut $\theta$ (derajat) yang membangkitkan tegangan lentur tambahan pada batang baut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah periksa: (1) periksa keausan/goresan melingkar di bawah kepala baut; (2) ukur kerataan dan kesejajaran muka flens; (3) cek adanya *ratchet marks* hanya di satu kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika jejak tumpu bawah kepala baut hanya tampak pada busur `120°`, maka muka tumpu tidak tegak lurus terhadap sumbu lubang sehingga baut melengkung setiap kali dikencangkan dan menerima beban siklik. Latihan: Sebutkan dua tindakan korektif lapangan jika ditemukan ketidaksejajaran flens sebesar `2°`.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak melakukan simulasi kontak elastoplastis flens penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem fraktografi membedakan getas, ulet, dan lelah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menambahkan faktor lentur ke temuan *preload* kurang dari Bab 2. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya mengencangkan baut lebih kuat untuk 'menarik rapat' flens yang bengkok, padahal tindakan itu justru langsung melampaui tegangan luluh akibat lentur.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>D. Bukti Fraktografi SEM: Striation Lelah vs Dimple Ulet vs Belahan Getas</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan ketiga fitur mikroskopis penentu mekanisme patahan pada baut baja paduan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menginterpretasi fitur SEM standar untuk memvalidasi kesimpulan makroskopis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang dalam bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>*Fatigue striations* (garis sejajar kemajuan retak per siklus) pada zona halus; *dimples* (cekungan ulet) pada zona patah akhir; *cleavage* atau *intergranular facets* jika terdapat cacat getas/hidrogen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kerapatan *striation* ($da/dN$ mikrometer/siklus) meningkat seiring melebarnya panjang retak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah analisis: (1) periksa titik inisiasi pada perbesaran tinggi; (2) telusuri jalur perambatan untuk mencari *striations*; (3) periksa batas transisi menuju patah akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada baut M12 kelas 10.9, temuan *striations* halus sejauh `4 mm` dari akar ulir pertama diikuti area *dimple* ulet di `30%` penampang sisa membuktikan patah lelah progresif pada material yang sebenarnya cukup ulet. Latihan: Bagaimana perbedaan penampakan SEM jika baut kelas `12.9` mengalami penggetasan hidrogen akibat pelapisan seng?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan panduan operasional kalibrasi SEM (cakupan laboratorium karakterisasi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai kasus nyata: baut utama putus (preload kurang, fatigue) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi jembatan verifikasi mutu material di Bab 4. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh bagian baut yang tampak berpasir kasar pada mata telanjang pasti mengalami patah getas tanpa memeriksa ada tidaknya *dimples* di SEM.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Membedakan Baut Palsu/Salah Kelas dari Kegagalan Perakitan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun uji cepat kekerasan dan pemeriksaan kimia agar kasus tidak salah menyalahkan prosedur pengencangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memutuskan apakah material baut sesuai standar ISO 898-1 sebelum menyalahkan teknisi perakitan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji kekerasan inti penampang baut (`HV` / `HRC`); perbandingan nilai kekerasan terhadap rentang standar ISO 898-1 (kelas `8.8`: `250–320 HV`; kelas `10.9`: `320–380 HV`; kelas `12.9`: `385–435 HV`).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas atas kekerasan mencegah martensit kurang temper yang getas; batas bawah menjamin kekuatan tarik minimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah verifikasi: (1) potong melintang di area ulir sehat/batang; (2) uji kekerasan di inti dan dekat permukaan; (3) periksa adanya dekarburisasi ulir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila sebuah baut berstempel `10.9` ternyata hanya memiliki kekerasan `245 HV` (~`800 MPa`), maka baut tersebut gagal memenuhi spesifikasi material ISO 898-1 (`320–380 HV`) dan wajib diselidiki rantai pasoknya. Latihan: Apa bahaya jika sebuah baut kelas `10.9` terukur memiliki kekerasan `420 HV`?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengajarkan metode spektrometri OES atau pengujian dampak Charpy penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup fase investigasi kasus baut sebelum menetapkan tindakan perbaikan di Bab 4. Sumber: ISO 898-1 (2013).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa kekerasan hanya di permukaan ulir luar saja, sehingga tidak mendeteksi kesalahan perlakuan panas atau dekarburisasi permukaan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi); Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah; Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Studi Kasus 1 (Baut Utama): Diagnosis Akar Masalah dan Perbaikan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup studi kasus baut utama dengan menyintesis seluruh bukti ke diagram pohon sebab-akibat, lalu menetapkan keputusan perbaikan terukur di empat dimensi: desain, material, proses, dan inspeksi.</p>
   <details>
-  <summary><h3>A. Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Verifikasi Metalografi dan Uji Kekerasan Inti–Permukaan Baut</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa struktur mikro martensit temper dan kedalaman dekarburisasi pada akar ulir baut gagal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Pada akhir subbab, pembaca sanggup membedakan keputusan perbaikan (desain dari material dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi).</p>
-
+  <p>Mampu menafsirkan ada tidaknya dekarburisasi atau cacat *lap* pada akar ulir baut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keputusan perbaikan (desain dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mikrostruktur normal baut 10.9 (martensit temper seragam); cacat *decarburization* (lapisan ferit lunak tipis di akar ulir); cacat lipatan *thread rolling lap*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — keputusan perbaikan (desain; material; proses — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kadar karbon permukaan dibandingkan inti menentukan kekerasan efektif tepat di lokasi tegangan puncak akar ulir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah evaluasi: (1) buat penampang memanjang sejajar sumbu ulir; (2) etsa dengan Nital 2%; (3) ukur profil kekerasan mikro (*microhardness*) dari kedalaman `0,05 mm` hingga inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bila kekerasan di kedalaman `0,05 mm` akar ulir hanya `240 HV` sementara inti `345 HV`, dekarburisasi menurunkan ketahanan lelah lokal secara drastis meskipun sertifikat batang baja asli terlihat normal. Latihan: Jelaskan mengapa cacat *lap* yang sejajar dengan sisi tarik akar ulir jauh lebih berbahaya daripada lipatan dangkal di puncak ulir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan teknik metalografi kuantitatif ASTM E112/E45 (milik Buku 58).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan perbaikan (desain, material, proses, inspeksi) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan perbaikan (desain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok hubungan dasar keputusan perbaikan (desain pada subbab ini</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan perbaikan (desain, material, proses, inspeksi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan perbaikan (desain, material, proses, inspeksi) diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan perbaikan (desain, material, proses, inspeksi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan perbaikan (desain dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada keputusan perbaikan (desain, material, proses, inspeksi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan perbaikan (desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan perbaikan (desain, material, proses, inspeksi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan perbaikan (desain, material, proses, inspeksi) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi verifikasi standar ISO 898-1 dari Bab 3E. Sumber: ISO 898-1 (2013); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keputusan perbaikan (desain, material, proses, inspeksi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fraktografi membedakan getas, ulet, dan lelah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan pemeriksaan profil mikro-kekerasan di *akar* ulir dan hanya mengambil data kekerasan dari tengah batang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Menyusun Pohon Akar Masalah (5-Why / FTA Ringkas) Kasus Baut</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan bukti beban, gesekan, fraktografi, dan uji material ke satu kesimpulan berbukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan perbaikan (desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menyusun rantai 5-Why berbasis data fisik untuk kasus baut flens patah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keputusan perbaikan (desain dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Memisahkan penyebab langsung (*preload* kurang memicu pembukaan flens dan lelah ulir) dari penyebab mendasar (pemasangan kering + kunci torsi tak terkalibrasi + tidak ada verifikasi *torque-angle*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bukti pendukung wajib: tiap cabang `Why` harus didukung minimal satu bukti terukur (angka, foto, atau laporan uji).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur sintesis: (1) tulis kejadian puncak; (2) bangun cabang penyebab mekanis, material, dan perakitan; (3) coret cabang yang terbantahkan oleh data lab; (4) kunci akar masalah utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Hipotesis 'baut palsu' dicoret setelah uji kekerasan menunjukkan `348 HV` (sesuai 10.9); cabang '*preload* rendah akibat $K$ tinggi dan flens terbuka' dipertahankan karena didukung karat ulir + zona lelah `70%` + kalkulasi $P_0 < P$. Latihan: Tambahkan satu cabang pemeriksaan bila ditemukan ring pegas (*spring washer*) terpasang di bawah kepala baut kelas 10.9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik FTA probabilistik skala pabrik secara penuh (milik Buku 56).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi dasar pemilihan solusi terarah di Bab 4C–4E. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan perbaikan (desain, material, proses, inspeksi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Berhenti pada kesimpulan dangkal 'baut kurang kencang' tanpa mencari alasan mengapa gaya jepitnya hilang (gesekan $K$, kalibrasi, atau *embedding*).</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
+  <summary><h3>C. Keputusan Perbaikan: Desain, Material, dan Pelapisan</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi apakah cukup memperbaiki prosedur perakitan atau perlu menaikkan kelas/pelapisan baut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Pada akhir subbab, pembaca sanggup membedakan keputusan perbaikan (desain dari material dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi).</p>
-
+  <p>Mampu memilih paket perbaikan proporsional tanpa terjebak *over-engineering* berisiko.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok kegagalan model keputusan perbaikan (desain pada subbab ini</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pilihan menaikkan diameter/kelas vs menjaga kelas `10.9` namun memperbaiki kontrol *preload*; risiko pindah ke kelas `12.9` (lebih rentan terhadap penggetasan hidrogen dan sensitif takik).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan perbaikan (desain, material, proses, inspeksi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio kekuatan terhadap kerentanan: menaikkan kekuatan tarik di atas `1200 MPa` memperbesar sensitivitas cacat permukaan dan korosi tegangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan perbaikan (desain, material, proses, inspeksi) bertumpu pada pakem kelompok ini: garis pantai (beach marks) pada patahan menandai kelelahan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan perbaikan (desain, material, proses, inspeksi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah seleksi: (1) cek apakah baut `10.9` dengan *preload* benar ($70\text{–}75\%$ $F_p$) sudah memberi faktor aman cukup; (2) perbaiki *fillet* dan kualitas ulir; (3) hindari *electroplating* seng tanpa *baking*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) diambil kasus yang memuat keputusan perbaikan (desain, lalu keputusan perbaikan (desain, material, proses, inspeksi) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan perbaikan (desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan perbaikan (desain, material, proses, inspeksi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan memperbaiki pelumasan ($K=0{,}15$) sehingga $F_i$ pulih ke `50 kN`, baut M12 10.9 yang sama mengalami penurunan $\sigma_a$ dari `89,0 MPa` menjadi `35,6 MPa` tanpa biaya ganti ukuran flens atau risiko getas kelas `12.9`. Latihan: Kapan peningkatan ukuran dari M12 ke M16 lebih tepat dibanding naik kelas dari `10.9` ke `12.9`?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menghitung ulang dimensi penuh sambungan flens baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Pada akhir subbab, pembaca sanggup membedakan keputusan perbaikan (desain dari material dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait keputusan perbaikan (desain dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan perbaikan (desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keputusan perbaikan (desain dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup dimensi keputusan desain/material kasus baut. Sumber: ISO 898-1 (2013); Budynas & Nisbett (2020), Ch. 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan perbaikan (desain, material, proses, inspeksi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji impak Charpy mengukur ketangguhan dan suhu transisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung mengganti semua baut patah dengan kelas tertinggi (`12.9`) tanpa memperbaiki prosedur pengencangan dan kontrol karat.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
+  <summary><h3>D. Keputusan Perbaikan: Proses Pengencangan dan Inspeksi Perakitan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kontrol pengencangan berbasis bukti untuk menjamin *preload* aktual berada di jendela aman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan perbaikan (desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memilih antara metode torsi terkontrol, *torque-angle*, dan pengukuran perpanjangan ultrasonik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keputusan perbaikan (desain dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Keunggulan metode *torque-angle* dalam meminimalkan pengaruh hamburan gesekan $K$; penandaan garis cat saksi (*torque stripe*) sebagai inspeksi visual cepat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — keputusan perbaikan (desain; material; proses — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sebaran gaya jepit tipikal: torsi biasa `±25–30%`, *torque-angle* `±10–15%`, ultrasonik/tensioner langsung `±5–10%`.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah standar: (1) bersihkan dan lumasi ulir/muka tumpu dengan jenis pelumas seragam; (2) terapkan *snug torque* lalu putaran sudut terukur; (3) kalibrasi alat torsi berkala.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Mengganti kunci torsi kering (`±30%`) ke prosedur pelumasan standar + *torque-angle* (`±12%`) mempersempit batas bawah *preload* baut M12 target `50 kN` dari `35 kN` naik menjadi `44 kN`, menjaga flens jauh di atas ambang pemisahan. Latihan: Mengapa pemberian tanda cat lurus (*torque stripe*) hanya mendeteksi putaran relatif mur dan bukan hilangnya *preload* akibat *embedding*?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menulis SOP perawatan pabrik penuh (ranah Manajemen Perawatan/RCM).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang keputusan perbaikan (desain, material, proses, inspeksi) untuk dipakai pada bab berikutnya, "Teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan solusi kasus baut ke pelajaran pencegahan terpadu di Bab 11–12. Sumber: Budynas & Nisbett (2020), Ch. 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengencangkan ulang baut bekas yang sudah pernah mengalami deformasi plastis/retak mikro tanpa mengganti unit baru.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan Kartu Kasus Baut Utama dan Daftar Cek Pencegahan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh alur kasus baut ke satu kartu referensi teknis siap pakai untuk tim pemeliharaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun ringkasan 1 halaman kasus kegagalan baut lengkap dengan batas keberlakuan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Format kartu kasus: identitas komponen, data beban, temuan makro/SEM, verifikasi ISO 898-1, akar masalah utama, dan 4 kolom kontrol (desain, material, proses, inspeksi).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak memerlukan persamaan tambahan; fokus pada ketertelusuran data.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pengarsipan: simpan foto orientasi awal bersama nilai torsi kalibrasi dan sertifikat uji lot baut sebagai basis pembandingan jika muncul kasus serupa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kartu kasus mencantumkan spesifikasi baku: `M12×1,75 kelas 10.9 (ISO 898-1), pelumas MoS2 K=0,15, target Fi=50 kN (~71% proof load), larangan pemakaian ulang baut patah tetangga`. Latihan: Lengkapi satu baris kartu kasus bila baut yang putus terletak di lingkungan pesisir lembap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Studi Kasus 1 (Baut Utama) dan siap beralih ke Studi Kasus 2 (Bantalan Gelinding).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi templat kartu kasus bagi Bab 7 (bantalan) dan Bab 10 (poros). Sumber: ISO 898-1 (2013); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti hanya satu baut yang putus sementara baut tetangganya yang juga sudah terbebani lelah ekstrem dibiarkan tetap terpasang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan; Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan; Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan; Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Studi Kasus 2 (Bantalan Terkelupas): Klasifikasi ISO 15243 dan Kontaminasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memulai studi kasus kedua tentang bantalan gelinding yang mengalami pengelupasan permukaan (flaking/spalling) akibat kontaminasi partikel keras, dipetakan menurut standar resmi ISO 15243:2017.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>A. Kronologi Kasus Bantalan Terkelupas pada Gearbox Industri</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan skenario nyata bantalan bola/rol silinder yang bising dan terkelupas jauh sebelum umur desain $L_{10}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelajaran pencegahan untuk tim pemeliharaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu memetakan data operasi kasus bantalan terkelupas terhadap umur pakai katalog.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok hubungan dasar pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Parameter operasi (beban ekuivalen dinamis $P$, kapasitas beban dinamis $C$, putaran $n$ rpm); penghentian dini pada beberapa ribu jam jauh di bawah umur $L_{10h}$ teoretis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan umur lelah dasar ISO 281: $L_{10} = (C/P)^p$ (juta putaran), dengan $p=3$ (bola) dan $p=10/3$ (rol); $L_{10h} = \frac{10^6 L_{10}}{60 n}$ (jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah awal: (1) hitung $L_{10h}$ ideal; (2) bandingkan dengan jam operasi aktual saat gagal; (3) jika rasio gagal jauh di bawah 10%, prioritaskan investigasi kontaminasi, salah pasang, atau kegagalan pelumas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk bantalan bola dengan $C = 30\text{ kN}$, $P = 6\text{ kN}$, dan $n = 1500\text{ rpm}$, maka $L_{10} = (30/6)^3 = 125$ juta putaran dan $L_{10h} = 10^6 \times 125 / (60 \times 1500) = 1389\text{ jam}$. Bila bantalan rusak di `280 jam` (`~20%` dari $L_{10h}$), indikasi kuat adanya mekanisme percepatan kerusakan seperti kontaminasi. Latihan: Hitung $L_{10h}$ bila $P$ naik menjadi $7{,}5\text{ kN}$ pada putaran yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas faktor modifikasi umur $a_{ISO}$ terperinci untuk desain pabrik bantalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelajaran pencegahan untuk tim pemeliharaan meletakkan bekal bagi seluruh rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dengan pakem fraktografi membedakan getas, ulet, dan lelah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menetapkan patokan umur teoritis sebelum menganalisis bukti kontaminasi Bab 5B–5E. Sumber: ISO 15243 (2017); Budynas & Nisbett (2020), Ch. 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap umur $L_{10}$ adalah jaminan mutlak bahwa 100% bantalan tidak akan rusak sebelum jam tersebut, padahal itu adalah batas keandalan `90%` (10% secara statistik boleh gagal).</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>B. Enam Mode Kegagalan Utama Menurut ISO 15243:2017</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan taksonomi resmi kerusakan bantalan gelinding agar tim tidak salah melabeli istilah *flaking*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelajaran pencegahan untuk tim pemeliharaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengklasifikasikan gejala bantalan ke dalam enam kategori resmi ISO 15243:2017.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok kegagalan model pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Enam kategori: (1) *Rolling contact fatigue* (RCF — *subsurface* dan *surface-initiated*), (2) *Wear*, (3) *Corrosion*, (4) *Electrical erosion*, (5) *Plastic deformation*, (6) *Fracture and cracking*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Istilah baku: *flaking/spalling* adalah pelepasan serpihan logam dari lintasan akibat RCF; *denting/indentation* akibat kontaminasi masuk kategori deformasi plastis yang memicu *surface-initiated fatigue*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah klasifikasi: (1) amati ciri visual paling awal; (2) cocokkan dengan pohon istilah ISO 15243:2017; (3) pisahkan mode pemicu (misal *indentation*) dari mode akibat (*spalling*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bantalan dengan kawah-kawah kecil bertanda tepi mengilap (*raised shoulder*) lalu diikuti pengelupasan lokal diklasifikasikan sebagai *surface-initiated fatigue* yang dipicu oleh *indentation from solid contaminants* (deformasi plastis partikel padat). Latihan: Bedakan istilah *adhesive wear/smearing* terhadap *abrasive wear* menurut ISO 15243.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menampilkan katalog foto penuh seluruh submode ISO 15243.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dengan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelajaran pencegahan untuk tim pemeliharaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelajaran pencegahan untuk tim pemeliharaan, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelajaran pencegahan untuk tim pemeliharaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan yang memuat pelajaran pencegahan untuk tim pemeliharaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada pelajaran pencegahan untuk tim pemeliharaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelajaran pencegahan untuk tim pemeliharaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi bahasa resmi diagnosis sepanjang Bab 5–7. Sumber: ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelajaran pencegahan untuk tim pemeliharaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyebut setiap kerusakan lintasan bantalan yang kasar sebagai 'aus biasa', sehingga menutupi akar masalah kontaminasi atau arus listrik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>C. Mekanisme Kontaminasi Partikel Keras Memicu Flaking Prematur</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rantai peristiwa dari masuknya partikel pasir/geram ke celah pelumas hingga lepasnya serpihan baja.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu menguraikan tahap pembentukan *dent*, penumpukan tegangan lokal tepi *dent*, retak permukaan, dan pengelupasan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Partikel padat keras (`> ketebalan film oli h`) terjepit di antara elemen gelinding dan lintasan; membentuk cekungan (*dent*) dengan bibir menonjol; bibir tersebut memecah film pelumas lokal dan memicu retak lelah permukaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio viskositas $\kappa = \nu / \nu_1$ dan ketebalan film oli elastohidrodinamik (EHL, khas `0,1–1,0 µm`).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahapan fisik: (1) partikel keras masuk lewat *seal* rusak/oli kotor; (2) tergilas membentuk *dent* + *raised edges*; (3) kontak berulang memicu *micro-cracks* sudut dangkal; (4) pelumas bertekanan mendorong retak terbuka hingga *flaking*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Partikel serbuk silika (kuarsa, kekerasan ~`1000 HV`) berukuran `15 µm` jauh lebih tebal daripada film oli EHL `0,5 µm` dan lebih keras dari baja bantalan AISI 52100 (~`750 HV` / `62 HRC`), sehingga meninggalkan *dent* permanen yang memperpendek umur RCF hingga 10 kali lipat. Latihan: Mengapa partikel logam lunak (seperti serpihan kuningan tipis) kadang membentuk *dent* lebar yang lebih landai dibanding pasir silika?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan persamaan pelumasan EHL Dowson–Higginson penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: garis pantai (beach marks) pada patahan menandai kelelahan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem SEM-EDS membaca morfologi patahan dan komposisi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Sintesis sementara mengenai pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan ukuran partikel oli dengan bukti mikroskopis di Bab 6. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap saringan oli standar `25 µm` sudah menjamin lintasan bantalan bebas bahaya, padahal partikel `5–15 µm` masih jauh lebih besar dari ketebalan film EHL.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>D. Perbedaan Flaking Bawah Permukaan vs Permukaan (Kontaminasi)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara membedakan RCF umur panjang normal (*subsurface-initiated*) dari *flaking* akibat kontaminasi (*surface-initiated*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu mengidentifikasi lokasi asal retak dengan membandingkan bukti visual lintasan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pelajaran pencegahan untuk tim pemeliharaan dalam teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>RCF bawah permukaan: kawah dalam berbentuk seragam tanpa *dent* acak di area sehat, sesuai kedalaman tegangan geser maksimum Hertz; RCF akibat kontaminasi: banyak *dent* kecil tersebar + *spall* dangkal berbentuk kipas/ekor komet di hilir *dent*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kedalaman tegangan geser maksimum Hertz ($z_0$) di bawah permukaan kontak umumnya berada pada kisaran puluhan hingga ratusan mikrometer.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah banding: (1) periksa lintasan yang belum terkelupas; (2) jika penuh *dent* mengilap berbingkai halus, bukti kuat mengarah ke kontaminasi; (3) periksa potongan penampang melintang untuk melihat sudut asal retak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Penemuan puluhan *dent* berdiameter `50–150 µm` pada lintasan sehat di sekitar kawah *flaking* langsung mematahkan klaim 'bantalan cacat pabrik' dan membuktikan kontaminasi partikel dari lingkungan/pelumas. Latihan: Di sisi mana dari sebuah *dent* retak *flaking* biasanya mulai memanjang?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemodelan tegangan von Mises bawah permukaan berbasis numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pelajaran pencegahan untuk tim pemeliharaan dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengawal keakuratan interpretasi fraktografi pada Bab 6. Sumber: ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan mutu baja bantalan setiap kali melihat kawah pengelupasan di lintasan tanpa mengecek keberadaan *dent* pada sisi yang belum rusak.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Memeriksa Pola Zona Beban pada Cincin Dalam dan Luar</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan pola jejak lintasan mengilap (*load zone*) untuk memverifikasi kondisi pemasangan dan arah beban.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan jejak zona beban normal, *misalignment*, dan *preload* berlebih.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cincin dalam berputar (jejak 360° penuh) vs cincin luar diam (jejak busur `<180°` di zona beban radial); pola diagonal tanda poros miring; dua jalur berlawanan tanda beban aksial berlebih.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Busur zona beban radial standar pada kelonggaran internal normal umumnya `~120–150°`.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah baca: (1) periksa lebar jalur aus di sekeliling `360°` cincin luar dan dalam; (2) gambar sketsa posisi jam kerusakan; (3) periksa apakah jejak terputus atau menyilang miring.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila jejak pada cincin luar diam membentuk dua busur tajam saling berseberangan (`180°`), maka lubang rumah bantalan (*housing bore*) mengalami lonjong/oval sehingga menjepit bantalan dari dua sisi. Latihan: Gambarkan secara naratif pola jejak lintasan bila sebuah bantalan bola radial dipasang miring `1°` pada porosnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perhitungan toleransi *housing* penuh ISO 286.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu menyaring apakah *flaking* diperparah oleh salah pasang sebelum uji lab Bab 6–7. Sumber: ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa bagian yang terkelupas parah lalu membuang bagian cincin sehat yang sebenarnya menyimpan peta jejak zona beban.</p>
+  </details>
+  <details>
+  <summary><h3>F. Menilai Sumber Masuknya Kontaminasi di Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri seluruh titik rawan masuknya partikel keras ke dalam sistem pelumas dan ruang bantalan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun peta jalur masuk kontaminasi pada gearbox atau motor industri.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima pintu masuk utama: (1) *seal* bibir aus atau pemasangan salah, (2) *breather* tanpa filter udara, (3) prosedur isi ulang oli terbuka/kotor, (4) residu geram pembongkaran/pengelasan, (5) serpihan keausan roda gigi internal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kode kebersihan oli ISO 4406 (`a/b/c`) menyatakan skala jumlah partikel `≥4 µm`, `≥6 µm`, dan `≥14 µm` per mL.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah audit jalur: (1) ambil sampel oli saat beroperasi; (2) periksa kondisi fisik *seal* dan *breather*; (3) periksa apakah wadah tuang oli bersih dan tertutup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila analisis kimia partikel menemukan dominasi silika (`Si`) dan aluminium (`Al`) dari debu luar, jalur *breather* dan *seal* wajib diperiksa terlebih dahulu; bila dominan baja roda gigi berpaduan Cr–Mo, sumbernya adalah keausan internal *gearbox*. Latihan: Sebutkan dua prosedur sederhana yang sering dilupakan saat menyimpan bantalan cadangan baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan sistem filtrasi oli *offline kidney-loop* terperinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengarahkan jenis uji pelumas yang dibahas pada Bab 6–7. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka bungkus bantalan baru dan meletakkannya di meja kerja berdebu sebelum pemasangan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi); Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi); Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata; Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Studi Kasus 2 (Bantalan Terkelupas): Inspeksi Visual, Uji Oli, dan Metalografi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bukti laboratorium yang memverifikasi kontaminasi partikel keras, mengecek keutuhan kekerasan baja AISI 52100, serta menyingkirkan faktor salah diagnosis lain.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>A. Analisis Debri Pelumas dan Kebersihan Oli (ISO 4406)</h3></summary>
+  <p><strong>Catatan:</strong> Membaca hasil uji sampel oli untuk membuktikan tingkat pencemaran dan asal unsur kimia partikel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bantalan terkelupas (flaking akibat kontaminasi) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerjemahkan kode ISO 4406 dan rasio keausan unsur ke keputusan diagnosis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Pokok hubungan dasar bantalan terkelupas (flaking akibat kontaminasi) pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jumlah partikel pada batas `4 µm`, `6 µm`, dan `14 µm`; spektroskopi unsur (Fe, Cr, Si, Al, Cu, H$_2$O ppm); perbandingan terhadap batas kebersihan target bantalan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap kenaikan 1 angka kode ISO 4406 berarti jumlah partikel berlipat sekitar **2 kali** per mL.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah baca: (1) cocokkan kode aktual terhadap target `15/13/10` atau `16/14/11`; (2) periksa rasio kenaikan Fe/Cr (dari bantalan 52100) terhadap Si (debu luar); (3) periksa kadar air bebas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kode ISO 4406 aktual `22/20/17` dibandingkan target `16/14/11` menunjukkan selisih 6 tingkat, artinya jumlah partikel keras di dalam oli sekitar $2^6 = 64$ kali lipat batas aman! Latihan: Jika laporan lab menunjukkan kadar `Fe` tinggi, `Cr` rendah, dan `Si` tinggi, komponen apa yang paling mungkin sedang menggerus dan dari mana pemicunya?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas prosedur operasional kalibrasi *laser particle counter*.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bantalan terkelupas (flaking akibat kontaminasi) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membuktikan data fisik dari hipotesis jalur kontaminasi Bab 5F. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bantalan terkelupas (flaking akibat kontaminasi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fraktografi membedakan getas, ulet, dan lelah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengambil sampel oli dari dasar lubang kuras (*drain plug*) yang penuh endapan lama sehingga hasilnya tidak mewakili oli sirkulasi aktif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>B. Pemeriksaan Mikroskop Optik/SEM pada Dent dan Kawah Spalling</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati geometri tepi *dent* serta keberadaan retak mikro dan *beach marks* kecil di dalam kawah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi).</p>
-
+  <p>Mampu membedakan kawah akibat kontaminasi partikel dari kawah *false brinelling* atau erosi listrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ciri *dent* partikel keras: cekungan tak beraturan dengan bibir terangkat mengilap (*bright rim*); retak mikro berbentuk V (*arrowhead spall*) yang mengarah ke arah gelinding.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Orientasi sudut kawah: ujung lancip V mengarah berlawanan dengan arah pergerakan elemen gelinding di atas permukaan tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah inspeksi: (1) bersihkan cincin dengan ultrasonik ringan; (2) amati tepi *dent* pada perbesaran `20–100×`; (3) catat keberadaan serpihan tertanam (*embedded particles*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pemeriksaan SEM–EDS pada partikel yang tertanam di dasar *dent* menemukan spektrum kuat `Si` dan `O`, membuktikan pasir silika masuk ke ruang bantalan sebelum pengelupasan terjadi. Latihan: Apa ciri visual yang membedakan kawah *fluting* akibat arus listrik motor listrik terhadap *spalling* kontaminasi?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menjelaskan metode kalibrasi EDS kuantitatif standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Memvalidasi temuan analisis oli Bab 6A langsung pada logam bantalan. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fraktografi membedakan getas, ulet, dan lelah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggosok lintasan bantalan dengan amplas agar mengilap sebelum difoto, sehingga menghancurkan bukti *dent* mikro dan partikel tertanam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>C. Verifikasi Kekerasan dan Struktur Mikro Baja Bantalan (52100)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kegagalan tidak disebabkan oleh baja lunak (*under-hardened*), *over-tempering*, atau cacat panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi).</p>
-
+  <p>Mampu menilai apakah sampel cincin bantalan memenuhi rentang kekerasan operasi yang disyaratkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Pokok kegagalan model bantalan terkelupas (flaking akibat kontaminasi) pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kekerasan standar baja AISI 52100 (`60–65 HRC`); struktur martensit temper halus + karbida sferoid terdispersi; pengecekan *white etching layer* atau penurunan kekerasan akibat panas berlebih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ambang kritis: di bawah `58 HRC`, kapasitas beban dinamis $C$ turun tajam sehingga umur RCF merosot secara eksponensial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah uji: (1) ukur kekerasan di lokasi sehat jauh dari *spall*; (2) lakukan uji kekerasan mikro melintang ke bawah permukaan; (3) periksa keseragaman distribusi karbida.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika cincin bantalan terukur `63 HRC` di seluruh penampang sehat tanpa jejak *over-tempering* lokal, dugaan cacat perlakuan panas pabrik dapat disingkirkan dan fokus tetap pada kontaminasi pelumas. Latihan: Mengapa suhu operasi `240 °C` selama berjam-jam mampu melunakkan bantalan AISI 52100 standar secara permanen?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang resep anil sferoidisasi dan *double tempering* Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bantalan terkelupas (flaking akibat kontaminasi) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi cek silang material wajib sebelum menulis keputusan perbaikan Bab 7. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis pantai (beach marks) pada patahan menandai kelelahan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengukur kekerasan tepat di samping kawah *spall* yang mungkin sudah mengalami pengerasan ulang atau pelunakan akibat gesekan parah saat gagal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>D. Menyingkirkan Mode Kegagalan Pembanding: Erosi Listrik & Korosi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada gejala arus poros (*stray current*) atau air bebas yang menyamar sebagai *flaking*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membedakan jejak *electrical pitting/fluting* dan karat lembap dari kontaminasi padat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi) dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ciri *electrical erosion*: permukaan kusam abu-abu kelabu dengan kawah bundar mikro akibat percikan serta garis gelombang teratur (*fluting*); ciri *moisture corrosion*: noda cokelat–hitam jarak antar bola saat mesin diam (*standstill corrosion*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tegangan poros puncak (`>0,5–1,0 V`) cukup untuk menembus film oli EHL tipis dan memicu busur listrik mikro.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah saring: (1) cari pola garis paralel berjarak sama; (2) periksa spasi noda korosi apakah persis sama dengan jarak antar bola/rol; (3) cek riwayat VFD (*variable frequency drive*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bila ditemukan garis-garis bergelombang mengilap berjarak seragam pada motor yang dikendalikan inverter VFD tanpa *grounding brush*, penyebab utamanya adalah erosi listrik, bukan debu silika. Latihan: Mengapa bantalan yang disimpan terlalu lama di lantai lembap bergetar dapat rusak meski belum pernah berputar?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rangkaian instalasi filter *dV/dt* inverter (milik Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Mencegah salah diagnosis dalam matriks keputusan Bab 7. Sumber: ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melihat bantalan berwarna gelap di dalam motor VFD lalu langsung menuduh 'oli terbakar', padahal itu oksidasi dari percikan arus poros.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>E. Memeriksa Kelonggaran Pemasangan (Fit) dan Bukti Fretting</h3></summary>
+  <p><strong>Catatan:</strong> Mengecek apakah cincin dalam/luar berputar relatif terhadap poros/rumah akibat toleransi longgar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bantalan terkelupas (flaking akibat kontaminasi) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengenali tanda *fretting corrosion* dan kerusakan *press-fit* sebagai faktor penyerta.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Serbuk merah–cokelat seperti bubuk kopi (*fretting*) pada lubang dalam cincin atau permukaan luar cincin; jejak goresan selip keliling (*creep*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda *creep*: permukaan mengilap tergerus pada dudukan yang seharusnya diam mutlak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah periksa: (1) amati warna bubuk di permukaan luar/lubang cincin; (2) ukur ulang diameter poros dan rumah memakai mikrometer/bore gauge di tiga bidang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Serbuk cokelat kemerahan di sekeliling diameter luar cincin luar disertai kawah *flaking* menunjukkan dudukan rumah sudah longgar sehingga bantalan bergetar dan memicu partikel aus oksida besi keras yang ikut mencemari ruang oli. Latihan: Mengapa serbuk *fretting* besi oksida ($\alpha$-Fe$_2$O$_3$) sangat merusak apabila masuk ke lintasan bantalan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyusun tabel toleransi penyesuaian poros ISO penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami bantalan terkelupas (flaking akibat kontaminasi) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi peta bukti fisik sebelum sintesis Bab 7. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengoleskan perekat seadanya pada poros yang sudah tergerus `0,2 mm` lalu memasang bantalan baru tanpa memperbaiki ukuran dudukan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue); Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah; Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata; Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Studi Kasus 2 (Bantalan Terkelupas): Akar Masalah dan Paket Perbaikan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup studi kasus bantalan terkelupas dengan menyusun diagnosis akhir berbasis ISO 15243:2017 dan menetapkan perbaikan desain seal, kebersihan pelumas, proses perakitan, serta pemantauan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>A. Menyintesis Bukti Kontaminasi ke Diagnosis Akhir ISO 15243</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pola *dent*, analisis ISO 4406, EDS partikel, dan uji kekerasan 52100 ke satu kesimpulan sah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menulis pernyataan akar masalah bantalan yang dapat dipertanggungjawabkan secara teknis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok hubungan dasar kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Format pernyataan akhir: mode primer (*surface-initiated fatigue* akibat *indentation*), sumber partikel (silika luar melalui *seal*/*breather* aus), dan konfirmasi ketiadaan cacat material (kekerasan `63 HRC`).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kesesuaian bukti: setiap klaim kontaminasi harus terikat minimal dengan dua bukti bebas (misal *dent* SEM + kode ISO 4406).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah sintesis: (1) uji semua hipotesis alternatif; (2) dokumentasikan alasan penolakan cacat material pabrik atau erosi listrik; (3) tulis rantai sebab-akibat satu paragraf.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Diagnosis menyatakan kegagalan pada `280 jam` dipicu kontaminasi silika (`ISO 4406: 22/20/17`, spektrum `Si–O` di dasar *dent*), bukan cacat baja (`63 HRC`, struktur martensit temper normal). Latihan: Sebutkan satu bukti tambahan yang diperlukan bila dicurigai kontaminasi air ikut berperan bersama debu silika.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab berikutnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup prosedur klaim garansi hukum vendor.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ke depan, hasilnya diteruskan ke "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan langsung paket perbaikan Bab 7B–7D. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyalahkan 'kualitas bantalan merek X' semata-mata karena umur aktual lebih pendek dari katalog $L_{10h}$ tanpa menyelidiki kebersihan pelumas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Keputusan Perbaikan: Sistem Segel, Breather, dan Filtrasi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan perbaikan pertahanan luar agar partikel keras tidak kembali masuk ke ruang bantalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu memilih peningkatan sistem penyegelan dan filtrasi sesuai lingkungan operasi berdebu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Upgrade dari *seal* bibir tunggal ke *labyrinth/double-lip seal*; pemasangan *desiccant breather* pada gearbox; peningkatan rating filter oli ($\beta_x$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio filtrasi $\beta_x = N_{\text{hulu}} / N_{\text{hilir}}$: filter $\beta_{10} = 200$ menyaring `99,5%` partikel `≥10 µm`.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pilih: (1) petakan ukuran partikel dominan; (2) perbaiki jalur masuk (*seal* dan *breather*) lebih dulu; (3) sesuaikan rating filter agar mencapai target ISO 4406.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dengan mengganti filter $\beta_{25} = 2$ (efisiensi `50%`) ke filter $\beta_{10} = 200$ (efisiensi `99,5%`) dan menambah *desiccant breather* `3 µm`, kode oli turun dari `22/20/17` menjadi `16/14/11`, mengurangi jumlah partikel sekitar `64×`. Latihan: Hitung persentase efisiensi penyaringan jika suatu filter memiliki $\beta_6 = 100$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang mekanikal rumah seal penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjawab langsung sumber kontaminasi Bab 5F dan Bab 6A. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menguras oli sekali saat ganti bantalan tanpa memperbaiki *breather* yang rusak, sehingga kontaminasi baru segera terulang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Keputusan Perbaikan: Pembersihan, Penyimpanan, dan Pemasangan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan prosedur pemasangan higienis agar bantalan baru tidak tercemar sebelum mesin mulai berputar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu merancang empat kendali praktis untuk perakitan bantalan yang bersih dan tanpa kerusakan awal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pembukaan kemasan tepat saat dipasang; pemanas induksi terkontrol (`≤110 °C`) untuk *interference fit* cincin dalam; larangan memukul cincin luar saat memasang poros; pembilasan (*flushing*) rumah gearbox.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batas suhu pemanasan pemasangan bantalan bersegel/baja 52100 standar: umumnya `≤110 °C` agar gemuk dan struktur tidak rusak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah standar: (1) bersihkan poros/housing bebas geram; (2) panaskan cincin dalam dengan *induction heater*; (3) pastikan gaya dorong selalu lewat cincin yang mengalami *press-fit*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem SEM-EDS membaca morfologi patahan dan komposisi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bila poros berdiameter `50 mm` dan lubang cincin dalam lebih kecil `0,020 mm`, pemanasan cincin sebesar $\Delta T = 80\text{ K}$ ($\alpha = 11{,}5 \times 10^{-6}\text{ /K}$) memberi ekspansi $\Delta d = 11{,}5 \times 10^{-6} \times 50 \times 80 = 0{,}046\text{ mm}$, cukup untuk masuk bebas tanpa dipalu! Latihan: Mengapa memanaskan bantalan menggunakan obor gas (*oxy-acetylene torch*) sangat dilarang?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan manual pemasangan OEM pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah *brinelling* dan kontaminasi perakitan pada Bab 5C. Sumber: ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menekan cincin luar dengan palu ketika memasang bantalan ke poros, sehingga seluruh gaya benturan melintasi elemen gelinding dan meninggalkan bekas *brinelling*.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>D. Evaluasi Kapan Beralih ke Bantalan Berpelindung atau Pelumas Kental</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pertukaran teknis antara perbaikan *seal* eksternal versus mengganti tipe bantalan ke `2RS`/`ZZ`.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menilai keuntungan dan batas pemakaian bantalan *sealed* untuk lingkungan berdebu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kelebihan bantalan `2RS` (segel karet kontak mencegah masuknya pasir halus); keterbatasan batas kecepatan putar dan disipasi panas; opsi *grease barrier* pada celah luar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batas suhu/kecepatan segel elastomer NBR tipikal lebih rendah dibanding bantalan terbuka berpelumas oli sirkulasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah evaluasi: (1) cek apakah putaran $n$ dan suhu kerja masih di bawah rating bantalan `2RS`; (2) bandingkan umur pakai yang diharapkan terhadap biaya modifikasi *housing*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada konveyor tambang putaran lambat (`300 rpm`) berdebu tinggi, pemakaian bantalan `2RS` berlapis *labyrinth shield* jauh lebih efektif menekan *flaking* kontaminasi dibanding membiarkan bantalan terbuka dengan gemuk manual. Latihan: Mengapa bantalan `2RS` standar tidak cocok menggantikan bantalan terbuka di dalam *gearbox* putaran tinggi berpendingin oli sirkulasi?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merinci formulasi aditif gemuk sintetis penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi opsi solusi desain/material pada kasus bantalan. Sumber: ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang bantalan tertutup rapat (`2RS`) di dalam rendaman oli yang justru mengandalkan aliran oli untuk mendinginkan cincin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>E. Ringkasan Kartu Kasus Bantalan dan Ambang Pemantauan Dini</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun satu kartu kasus bantalan lengkap beserta indikator pemicu inspeksi dini untuk tim perawatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menetapkan batas peringatan dini berbasis kode oli dan getaran pasca-perbaikan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kartu kasus: identitas bantalan, $L_{10h}$ vs umur aktual, kode ISO 15243, kode ISO 4406 sebelum/sesudah, dan jadwal uji ulang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Target pemantauan berkala: verifikasi ISO 4406 setelah `100` jam operasi awal pasca-perbaikan, lalu tren berkala.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah tutup: arsipkan foto *dent* sebagai referensi latih teknisi agar kasus kontaminasi mudah dikenali tanpa menunggu kerusakan total.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Target verifikasi pasca-perbaikan ditetapkan: `ISO 4406 ≤ 16/14/11`, suhu bantalan stabil `<70 °C`, dan tren getaran envelope/BPFO tidak menunjukkan kenaikan `>2 dB` selama `1000` jam pertama. Latihan: Sebutkan dua tindakan segera bila uji oli ulang `100` jam menunjukkan kadar `Si` tetap tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Studi Kasus 2 (Bantalan) dan siap berpindah ke Studi Kasus 3 (Poros).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem fraktografi membedakan getas, ulet, dan lelah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi acuan kartu kasus sejajar dengan Bab 4E dan Bab 10E. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap pekerjaan selesai begitu bantalan baru terpasang tanpa menguji apakah kebersihan oli sudah benar-benar membaik.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang dalam besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada kasus nyata: baut utama putus (preload kurang, fatigue) untuk dipakai pada bab berikutnya, "Model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini; Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah; Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue); Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Studi Kasus 3 (Poros Retak di Fillet): Konsentrasi Tegangan dan Lelah Lentur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah kasus ketiga mengenai poros baja yang mengalami retak lelah melingkar tepat di transisi bahu-fillet akibat konsentrasi tegangan tinggi (Kt dan Kf) yang berpadu beban lentur putar.</p>
   <details>
-  <summary><h3>A. Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kronologi Kasus Poros Transmisi Retak di Bahu-Fillet</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan kasus nyata poros bertingkat berdiameter `D = 60 mm` mengecil ke `d = 45 mm` yang patah di pangkal *fillet* dudukan bantalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menghitung tegangan nominal lentur dan torsi awal pada penampang kritis poros bertingkat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Geometri bahu poros (`D=60 mm`, `d=45 mm`, jari-jari *fillet* aktual `r=0,8 mm` akibat kesalahan bubut dari rancangan `r=3,0 mm`), beban lentur putar $M$, dan torsi $T$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tegangan lentur nominal: $\sigma = \frac{32 M}{\pi d^3}$; tegangan geser torsi nominal: $\tau = \frac{16 T}{\pi d^3}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah hitung: (1) masukkan diameter kecil $d$ penampang kritis; (2) hitung $\sigma$ dan $\tau$ nominal; (3) catat rasio $D/d$ dan $r/d$ untuk mencari $K_t$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk $d = 45\text{ mm}$ ($0{,}045\text{ m}$) yang memikul momen lentur bolak-balik $M = 1200\text{ N}\cdot\text{m}$ dan torsi konstan $T = 900\text{ N}\cdot\text{m}$, maka $\sigma = \frac{32 \times 1200}{\pi \times 0{,}045^3} = 134{,}1\text{ MPa}$ dan $\tau = \frac{16 \times 900}{\pi \times 0{,}045^3} = 50{,}3\text{ MPa}$. Latihan: Hitung kembali tegangan nominal $\sigma$ bila diameter kecil diturunkan ke `40 mm` dengan momen sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab berikutnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang ulang ukuran penuh poros atau pemilihan sistem bantalan baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Ke depan, hasilnya diteruskan ke "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dimensi hitung terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar perhitungan konsentrasi tegangan Bab 8B–8D. Sumber: Budynas & Nisbett (2020), Ch. 6 & Ch. 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung tegangan menggunakan diameter bahu besar $D=60\text{ mm}$ alih-alih diameter kecil $d=45\text{ mm}$ di tempat retak terbentuk.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>B. Faktor Konsentrasi Tegangan Geometris (Kt) pada Fillet Tajam</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan secara kuantitatif betapa drastisnya lonjakan $K_t$ saat jari-jari *fillet* $r$ dibuat terlalu kecil oleh mesin bubut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu membaca dan membandingkan pengaruh rasio $r/d$ terhadap lonjakan faktor $K_t$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok kegagalan model kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bentuk aliran garis tegangan (*stress flow lines*) yang memadat di sudut tajam bahu; grafik Peterson/Shigley untuk poros bertingkat lentur ($D/d = 1{,}33$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio $r/d$ pada rancangan (`3,0/45 = 0,067`, $K_t \approx 1{,}85$) versus aktual bengkel (`0,8/45 = 0,018`, $K_t \approx 2{,}85$ ilustratif dari kurva poros bertingkat).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah evaluasi: (1) ukur $r$ aktual memakai *radius gauge* atau proyektor profil; (2) hitung $r/d$ dan $D/d$; (3) cari $K_t$ lentur dan torsi pada bagan standar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kesalahan operator membubut *fillet* `r = 0,8 mm` alih-alih `3,0 mm` menaikkan $K_t$ lentur sekitar `54%` (dari `~1,85` ke `~2,85`), sehingga tegangan puncak lokal di tepi *fillet* langsung melonjak tajam! Latihan: Mengapa takik sudut tajam `0,1 mm` (*sharp corner*) akibat pahat patah jauh lebih berbahaya daripada penyusutan diameter poros merata?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan persamaan teori elastisitas Airy/Neuber penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; kerangka kerja terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan cacat permesinan bengkel dengan faktor lelah $K_f$ di Bab 8C. Sumber: Budynas & Nisbett (2020), Ch. 3 & Ch. 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap ukuran *fillet* hanya detail kosmetik bebas di bengkel bubut asalkan diameter dudukan bantalan sesuai toleransi.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>C. Sensitivitas Takik (q) dan Faktor Konsentrasi Tegangan Lelah (Kf)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana kekuatan baja memengaruhi sensitivitas takik $q$ dan menghasilkan tegangan lelah efektif $K_f$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menghitung $K_f$ dan membandingkan risiko takik antara baja lunak dan baja paduan keras.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Baja paduan kuat (misal AISI 4140/4340 Q&T) memiliki sensitivitas takik $q$ lebih tinggi dibanding baja karbon rendah lunak, sehingga $K_f$ mendekati $K_t$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rumus Peterson: $K_f = 1 + q (K_t - 1)$, dengan $q = \frac{1}{1 + \sqrt{a}/\sqrt{r}}$ (di mana $\sqrt{a}$ konstanta Neuber baja).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah hitung: (1) peroleh $q$ dari kekuatan tarik baja dan jari-jari $r$; (2) hitung $K_f$ lentur; (3) kalikan tegangan amplitudo nominal dengan $K_f$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk baja poros kuat dengan $q = 0{,}85$, pada *fillet* rancangan ($K_t = 1{,}85$) diperoleh $K_f = 1 + 0{,}85(0{,}85) = 1{,}72$; namun pada *fillet* tajam aktual ($K_t = 2{,}85$), $K_f = 1 + 0{,}85(1{,}85) = 2{,}57$. Maka tegangan lelah efektif $\sigma_{a,\text{eff}} = 2{,}57 \times 134{,}1 = 344{,}6\text{ MPa}$ (melonjak dari `230,7 MPa`!). Latihan: Hitung $K_f$ jika $K_t = 2{,}85$ dan material diganti baja lebih lunak dengan $q = 0{,}65$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan *strain-life* ($\varepsilon-N$) plastik lokal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk kasus nyata: baut utama putus (preload kurang, fatigue) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi data masukan wajib untuk evaluasi faktor keamanan lelah di Bab 8D. Sumber: Budynas & Nisbett (2020), Ch. 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengganti poros baja sedang dengan baja sangat keras tanpa memperbesar *fillet*, padahal kenaikan $q$ membuat lonjakan $K_f$ justru lebih parah.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Faktor Marin dan Estimasi Batas Lelah Poros Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa batas lelah poros aktual ($S_e$) selalu jauh lebih rendah daripada nilai spesimen uji poles laboratorium ($S_e'$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung estimasi batas lelah terkoreksi $S_e$ dan faktor keamanan lelah dinamis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Faktor pengurang utama: kondisi permukaan ($k_a$), ukuran penampang ($k_b$), pembebanan ($k_c$), suhu ($k_d$), dan keandalan ($k_e$).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan Marin: $S_e = k_a k_b k_c k_d k_e S_e'$, dengan $S_e' \approx 0{,}5 S_{ut}$ untuk baja $S_{ut} \le 1400\text{ MPa}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah evaluasi: (1) hitung $S_e'$; (2) kalikan semua faktor Marin relevan; (3) bandingkan $\sigma_{a,\text{eff}}$ terhadap $S_e$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Poros baja paduan ($S_{ut} = 900\text{ MPa}$, $S_e' = 450\text{ MPa}$) dengan $k_a = 0{,}78$ (bubut halus), $k_b = 0{,}82$ ($d=45\text{ mm}$), $k_c = 1{,}0$, $k_d = 1{,}0$, $k_e = 0{,}814$ (keandalan `99%`) memiliki $S_e = 0{,}78 \times 0{,}82 \times 0{,}814 \times 450 = 234{,}3\text{ MPa}$. Nilai $\sigma_{a,\text{eff}} = 230{,}7\text{ MPa}$ (`r=3 mm`) masih mendekati aman, namun `344,6 MPa` (`r=0,8 mm`) pasti retak lelah! Latihan: Hitung $S_e$ bila permukaan di-*fillet* dipoles halus sehingga $k_a$ naik ke `0,90`.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus empiris $k_a$ dan $k_b$ dari data mentah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab secara kuantitatif mengapa poros patah meski beban nominal `134 MPa` tampak jauh di bawah $S_{ut}=900\text{ MPa}$. Sumber: Budynas & Nisbett (2020), Ch. 6–7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan tegangan lentur nominal langsung terhadap kekuatan luluh statis $S_y$ tanpa memperhitungkan $K_f$ dan faktor pengurang Marin.</p>
+  </details>
+  <details>
+  <summary><h3>E. Tanda Beban Gabungan: Lentur Putar vs Torsi dan Alur Pasak</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan ciri sudut retak akibat dominasi lentur putar dari retak akibat dominasi torsi siklik atau *keyway*.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu membaca arah perambatan retak poros untuk menentukan beban paling merusak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Retak lentur putar: tegak lurus sumbu poros (`90°`) mengelilingi *fillet*; retak torsi: bersudut `45°` spiral/heliks; retak gabungan lentur+torsi: bidang miring di antara `0°` dan `45°`.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio $\sigma / \tau$ menentukan orientasi tegangan utama maksimum dan sudut bidang awal retak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah baca: (1) potret poros utuh sebelum memotong; (2) ukur sudut kemiringan retak terhadap sumbu poros; (3) periksa apakah retak berawal di ujung alur pasak (*keyway*).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Poros kasus `d=45 mm` yang menunjukkan retak lurus melingkar tepat di pangkal *fillet* (tegak lurus sumbu) mengonfirmasi bahwa tegangan lentur putar ($134{,}1\text{ MPa}$, bolak-balik) lebih dominan sebagai pemicu lelah daripada torsi konstan ($50{,}3\text{ MPa}$). Latihan: Mengapa poros penggerak dengan torsi pulsa tinggi yang patah tanpa lentur justru retak membentuk spiral `45°`?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas diagram Goodman/Gerber multi-sumbu penuh (cakupan Perancangan Mekanikal).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teori tegangan Bab 8A–8D ke pembacaan fraktografi Bab 9. Sumber: ASM Handbook Vol. 11 (2021); Budynas & Nisbett (2020), Ch. 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peran ketidaksejajaran kopling (*misalignment*) yang menciptakan momen lentur putar tersembunyi pada poros yang semula dianggap hanya memikul torsi murni.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah; Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan; Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata; Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Studi Kasus 3 (Poros Retak di Fillet): Membaca Jejak Fraktografi Poros</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memandu pembaca menafsirkan ratchet marks, beach marks, dan posisi zona patah akhir pada permukaan patahan poros putar untuk mengonfirmasi tingkat konsentrasi tegangan dan besar beban.</p>
   <details>
-  <summary><h3>A. Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Ratchet Marks sebagai Sidik Jari Konsentrasi Tegangan Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa banyak titik inisiasi kecil di keliling *fillet* bergabung membentuk tangga *ratchet marks*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu menilai tingkat keparahan konsentrasi tegangan $K_t$ dari jumlah dan kerapatan *ratchet marks*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pembentukan *ratchet marks*: beberapa retak lelah tumbuh pada bidang sedikit berbeda lalu bertemu membentuk garis radial pendek di tepi luar poros.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kaidah baca ASM: makin banyak *ratchet marks* melingkar penuh `360°`, makin tinggi faktor konsentrasi tegangan $K_t$ lokal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah baca: (1) hitung dan tandai setiap garis radial kecil di tepi luar patahan; (2) periksa apakah tersebar merata `360°` (lentur putar + $K_t$ tinggi) atau hanya satu sisi (lentur satu arah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada poros `d=45 mm` dengan *fillet* tajam `0,8 mm`, ditemukan lebih dari `15` *ratchet marks* rapat sepanjang keliling penuh `360°` yang segera menyatu menjadi satu bidang retak rata melingkar. Latihan: Apa perbedaan arti antara patahan poros yang memiliki `1` titik inisiasi jelas versus `16` *ratchet marks* keliling penuh?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik pencitraan tomografi sinar-X mikro.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelajaran pencegahan untuk tim pemeliharaan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengonfirmasi perhitungan $K_t$ tinggi pada Bab 8B langsung di logam patah. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira garis radial *ratchet marks* adalah goresan pahat yang tembus ke dalam poros sebelum mesin beroperasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>B. Posisi Zona Patah Akhir (Final Fracture) untuk Menilai Arah Beban</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan ukuran, bentuk, dan lokasi zona kasar patah akhir untuk menyimpulkan apakah poros menerima beban rendah atau tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelajaran pencegahan untuk tim pemeliharaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu membedakan pola patah akhir lentur putar simetris, lentur putar beban tinggi, dan lentur satu arah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Zona patah akhir di pusat (lingkaran konsentris kecil): beban nominal rendah + $K_t$ tinggi; zona patah akhir menggeser keluar tepi: lentur satu arah/dua arah tidak seimbang; zona kasar lebar (`>50%`): beban nominal sangat tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Arah putaran poros terkadang terindikasi oleh sedikit pembelokan/pelengkungan *beach marks* berlawanan arah putar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah baca: (1) ukur estimasi persentase luas zona kasar akhir; (2) catat jarak titik pusatnya terhadap pusat geometri poros.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada kasus poros `d=45 mm`, zona patah akhir berbentuk hampir melingkar sempurna tepat di tengah poros seluas `~25%` dari total penampang, membuktikan beban lentur putar berulang merata `360°` dengan konsentrasi tegangan *fillet* sangat tinggi. Latihan: Jika sebuah poros putar memiliki zona patah akhir berbentuk bulan sabit sempit di salah satu tepi saja, beban apa yang paling dominan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah") dan subbab berikutnya ("Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan kurva laju perambatan retak Paris $da/dN$ secara numerik di bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan bukti makroskopis dengan mekanika beban Bab 8. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelajaran pencegahan untuk tim pemeliharaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menyimpulkan beban torsi berlebih hanya karena terlihat zona patah akhir bulat tanpa memeriksa kelurusan *beach marks*.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>C. Mendeteksi Cacat Permesinan Mikro dan Goresan Bubut di Fillet</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa bagian *fillet* sehat yang tersisa di sekitar patahan menggunakan stereomikroskop dan replika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelajaran pencegahan untuk tim pemeliharaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengenali tanda *tool chatter*, alur pahat melingkar tajam, atau *undercut* yang memicu retak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbedaan antara goresan pahat melingkar (tegak lurus sumbu lentur, sangat berbahaya) terhadap jejak pengamplasan/gerinda memanjang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kekasaran permukaan ($R_a$ / $R_z$) pada zona *fillet* memengaruhi faktor Marin $k_a$ secara langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah periksa: (1) amati permukaan *fillet* tetangga pada perbesaran `20–50×`; (2) ukur jari-jari $r$ dengan replika silikon dan proyektor profil; (3) periksa keberadaan langkah *undercut* tajam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem SEM-EDS membaca morfologi patahan dan komposisi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pengamatan stereomikroskop `40×` pada sisa *fillet* poros memperlihatkan alur pahat dalam bertanda *tear* akibat pahat bubut tumpul serta *radius* aktual `0,8 mm` (bukan `3,0 mm` sesuai gambar kerja). Latihan: Mengapa satu alur pahat bubut melingkar di pangkal *fillet* jauh lebih berbahaya daripada goresan aksial sejajar sumbu poros?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan modul metrologi kekasaran permukaan ISO 4287 penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan cacat bengkel ke kenaikan faktor $K_f$ di Bab 8C. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membersihkan atau membubut ulang bagian *fillet* patah sebelum pengukuran profil selesai dilakukan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>D. Memeriksa Adanya Cacat Pengelasan Perbaikan (Weld Repair) Tersembunyi</h3></summary>
+  <p><strong>Catatan:</strong> Mewaspadai praktik las timbun (*build-up welding*) pada dudukan bantalan poros yang memicu retak prematur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelajaran pencegahan untuk tim pemeliharaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengenali jejak zona terpengaruh panas (HAZ) dan tegangan sisa tarik dari las perbaikan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Etsa makro penampang memanjang poros (Nital 5%–10%) untuk menyingkap garis batas *weld deposit*, porositas, *lack of fusion*, dan martensit tak-ditemper di HAZ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tegangan sisa tarik hasil las yang tak di-*stress relieve* langsung menambah tegangan rata-rata $\sigma_m$ di sekitar *fillet*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah deteksi: (1) potong poros melintang melintasi zona *fillet*/dudukan bantalan; (2) amplas dan etsa makro; (3) ukur kekerasan melintang dari permukaan ke inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bila etsa makro memperlihatkan pita gelap HAZ dengan kekerasan melonjak ke `520 HV` (martensit tak-ditemper getas) tepat di bawah *fillet* baja AISI 4140 (`~300 HV` di inti), maka las perbaikan tanpa *preheat* dan *PWHT* menjadi pemicu tambahan retak yang sangat kuat. Latihan: Mengapa pengelasan poros baja paduan sedang untuk mengembalikan diameter aus sering berujung patah lelah dalam beberapa bulan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kualifikasi prosedur las WPS/PQR (milik cabang Pengelasan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelajaran pencegahan untuk tim pemeliharaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
+  <p>Memastikan tidak ada cacat proses tersembunyi sebelum diagnosis akhir Bab 10. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelajaran pencegahan untuk tim pemeliharaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Meloloskan poros bekas las timbun tanpa melakukan uji etsa makro atau inspeksi partikel magnetik (MT).</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>E. Membedakan Patah Lelah dari Retak Korosi atau Fretting Dudukan</h3></summary>
+  <p><strong>Catatan:</strong> Menyingkirkan faktor *fretting fatigue* di bawah bahu bantalan atau korosi air di sekitar *fillet*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membedakan retak akibat geometri *fillet* tajam murni dari retak yang diawali *fretting* atau *pit* korosi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tanda *fretting*: bubuk cokelat kemerahan di tepi dudukan bantalan dengan retak miring dangkal pada awalnya; tanda *corrosion fatigue*: lubang *pit* berwarna cokelat tua dan banyak cabang retak halus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor penurunan batas lelah akibat *fretting* dapat memangkas umur lelah baja hingga `50%` meski *fillet* tampak cukup mulus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah saring: (1) cek apakah titik awal retak berada tepat di bawah tepi cincin bantalan (curiga *fretting*) atau di lengkungan bebas *fillet* (curiga $K_t$); (2) periksa noda karat di sekitar patahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika tidak ada bubuk *fretting* maupun lubang *pit* korosi dan retak lahir seragam di cekungan tersempit *fillet* `r=0,8 mm`, bukti mengunci kelelahan akibat konsentrasi tegangan geometris. Latihan: Sebutkan satu solusi mekanis untuk mengurangi tegangan kontak tepat di tepi dudukan bantalan pada poros.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas kimia korosi baja tahan karat secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan untuk dipakai pada bab berikutnya, "Poros retak di fillet (konsentrasi tegangan)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi filter bukti sebelum penutupan kasus poros di Bab 10. Sumber: ASM Handbook Vol. 11 (2021); ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan semua retak yang berada di dekat dudukan bantalan sebagai 'korosi biasa' tanpa memeriksa jari-jari *fillet*.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Poros retak di fillet (konsentrasi tegangan)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian poros retak di fillet (konsentrasi tegangan) dan kedudukannya dalam bab ini; Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata; Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan); Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan poros retak di fillet (konsentrasi tegangan) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Studi Kasus 3 (Poros Retak di Fillet): Diagnosis Akhir dan Pencegahan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup studi kasus poros dengan merumuskan kesimpulan berbukti, mengevaluasi perbaikan fillet, perlakuan permukaan, pengendalian manufaktur, serta inspeksi NDT berkala.</p>
   <details>
-  <summary><h3>A. Pengertian poros retak di fillet (konsentrasi tegangan) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Verifikasi Spesifikasi Material dan Kekerasan Poros</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kekuatan dan kebersihan baja poros (misal AISI 4140 Q&T) sesuai gambar kerja.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poros retak di fillet (konsentrasi tegangan) secara tepat dalam rangkaian poros retak di fillet (konsentrasi tegangan). Pada akhir subbab, pembaca sanggup membedakan poros retak di fillet (konsentrasi tegangan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam poros retak di fillet (konsentrasi tegangan).</p>
-
+  <p>Mampu memverifikasi apakah material poros memenuhi target $S_{ut}$ dan ketangguhan desain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian poros retak di fillet (konsentrasi tegangan) dalam poros retak di fillet (konsentrasi tegangan)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji tarik/kekerasan inti (`270–310 HBW` untuk $S_{ut} \approx 900\text{ MPa}$); pengecekan mikrostruktur martensit temper seragam dan tidak adanya inklusi besar memanjang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah poros retak di fillet (konsentrasi tegangan), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — poros retak di fillet (konsentrasi tegangan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di poros retak di fillet (konsentrasi tegangan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konversi pendekatan baja paduan: $S_{ut}\text{ (MPa)} \approx 3{,}45 \times \text{HBW}$ (estimasi cepat, bukan pengganti uji tarik standar).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks poros retak di fillet (konsentrasi tegangan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah cek: (1) uji kekerasan di tiga titik radial dari tepi ke inti; (2) cocokkan dengan batas gambar kerja; (3) pastikan tidak ada *banded pearlite* kasar akibat *quench* gagal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang poros retak di fillet (konsentrasi tegangan) yang memuat poros retak di fillet (konsentrasi tegangan): diketahui dan ditanyakan ditulis lebih dulu, pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda diterapkan pada poros retak di fillet (konsentrasi tegangan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada poros retak di fillet (konsentrasi tegangan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pengukuran menunjukkan `265 HBW` merata (`S_ut ≈ 914 MPa`) dengan struktur martensit temper halus sesuai AISI 4140 Q&T. Dengan demikian cacat material pabrik tersingkirkan, menguatkan akar masalah *fillet* tajam `r=0,8 mm`. Latihan: Mengapa baja poros yang kekerasannya jauh lebih rendah dari spesifikasi tetap harus diperiksa meski *fillet* sudah dibuat `3,0 mm`?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam poros retak di fillet (konsentrasi tegangan). Ruang subbab berikutnya ("Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang standar uji tarik ASTM E8 penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, poros retak di fillet (konsentrasi tegangan) meletakkan bekal bagi seluruh rangkaian poros retak di fillet (konsentrasi tegangan). Ke depan, hasilnya diteruskan ke "Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem uji impak Charpy mengukur ketangguhan dan suhu transisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poros retak di fillet (konsentrasi tegangan) secara tepat dalam rangkaian poros retak di fillet (konsentrasi tegangan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil poros retak di fillet (konsentrasi tegangan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata dalam poros retak di fillet (konsentrasi tegangan)</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah poros retak di fillet (konsentrasi tegangan), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — poros retak di fillet (konsentrasi tegangan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di poros retak di fillet (konsentrasi tegangan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks poros retak di fillet (konsentrasi tegangan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang poros retak di fillet (konsentrasi tegangan) yang memuat poros retak di fillet (konsentrasi tegangan): diketahui dan ditanyakan ditulis lebih dulu, pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak diterapkan pada poros retak di fillet (konsentrasi tegangan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada poros retak di fillet (konsentrasi tegangan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam poros retak di fillet (konsentrasi tegangan). Ruang subbab sebelumnya ("Pengertian poros retak di fillet (konsentrasi tegangan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian poros retak di fillet (konsentrasi tegangan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, poros retak di fillet (konsentrasi tegangan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi verifikasi lab kasus poros sebelum paket perbaikan Bab 10B–10E. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada poros retak di fillet (konsentrasi tegangan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis pantai (beach marks) pada patahan menandai kelelahan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengukur kekerasan hanya satu titik di ujung poros yang bisa jadi mengalami pengerasan berbeda dari area *fillet* tengah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan)</h3></summary>
-
+  <summary><h3>B. Keputusan Perbaikan Desain: Memperbesar Fillet dan Relief Groove</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efektivitas pembesaran radius *fillet*, *elliptical fillet*, dan *stress-relief groove*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poros retak di fillet (konsentrasi tegangan) secara tepat dalam rangkaian poros retak di fillet (konsentrasi tegangan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil poros retak di fillet (konsentrasi tegangan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu memilih modifikasi geometri lokal *fillet* paling praktis agar kompatibel dengan bahu bantalan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan) dalam poros retak di fillet (konsentrasi tegangan)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kendala radius maksimum *fillet* oleh *chamfer* cincin bantalan; solusi *undercut/relief groove* saat ruang bahu terbatas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah poros retak di fillet (konsentrasi tegangan), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (poros retak di fillet (konsentrasi tegangan)) diurai lebih dulu, sebab kekeliruan pada poros retak di fillet (konsentrasi tegangan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menurunkan $K_t$ dari `2,85` ke `1,85` langsung menurunkan $K_f$ sekitar `33%` (dari `2,57` ke `1,72`), seringkali mendorong umur poros dari gagal cepat ke umur tak hingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks poros retak di fillet (konsentrasi tegangan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pilih: (1) cek *chamfer* minimum cincin dalam bantalan; (2) jika ruang mencukupi, wajibkan $r = 3{,}0\text{ mm}$ sesuai gambar; (3) bila bantalan butuh bahu tegak sempit, gunakan *relief groove* melandai terverifikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang poros retak di fillet (konsentrasi tegangan) yang memuat poros retak di fillet (konsentrasi tegangan): diketahui dan ditanyakan ditulis lebih dulu, pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV diterapkan pada poros retak di fillet (konsentrasi tegangan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada poros retak di fillet (konsentrasi tegangan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada poros retak di fillet (konsentrasi tegangan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Mengembalikan *fillet* ke `r = 3,0 mm` menurunkan tegangan efektif $\sigma_{a,\text{eff}}$ dari `344,6 MPa` menjadi `230,7 MPa` (di bawah $S_e = 234{,}3\text{ MPa}$), dan bila disertai pemolesan halus ($k_a=0{,}90$), $S_e$ naik ke `270,4 MPa` memberi margin aman `+17%`! Latihan: Mengapa *relief groove* berbentuk persegi tajam justru akan memperburuk masalah dibanding *fillet* kecil?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam poros retak di fillet (konsentrasi tegangan). Ruang subbab sebelumnya ("Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang ulang geometri sistem penggerak poros penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan poros retak di fillet (konsentrasi tegangan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, poros retak di fillet (konsentrasi tegangan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poros retak di fillet (konsentrasi tegangan) secara tepat dalam rangkaian poros retak di fillet (konsentrasi tegangan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai poros retak di fillet (konsentrasi tegangan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan) dalam poros retak di fillet (konsentrasi tegangan)</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti poros retak di fillet (konsentrasi tegangan) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (poros retak di fillet (konsentrasi tegangan)) diurai lebih dulu, sebab kekeliruan pada poros retak di fillet (konsentrasi tegangan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur poros retak di fillet (konsentrasi tegangan) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi poros retak di fillet (konsentrasi tegangan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus poros retak di fillet (konsentrasi tegangan) dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada poros retak di fillet (konsentrasi tegangan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data poros retak di fillet (konsentrasi tegangan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang poros retak di fillet (konsentrasi tegangan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam poros retak di fillet (konsentrasi tegangan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan)") dan subbab berikutnya ("Sintesis sementara mengenai poros retak di fillet (konsentrasi tegangan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang poros retak di fillet (konsentrasi tegangan)" sebagai bekal masuk; tanpa bekal itu, poros retak di fillet (konsentrasi tegangan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai poros retak di fillet (konsentrasi tegangan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil poros retak di fillet (konsentrasi tegangan) sebagai bahan mentahnya.</p>
-
+  <p>Menjawab langsung temuan Bab 8B–8D. Sumber: Budynas & Nisbett (2020), Ch. 6–7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada poros retak di fillet (konsentrasi tegangan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam poros retak di fillet (konsentrasi tegangan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membuat *fillet* sangat besar sehingga cincin dalam bantalan tidak bisa duduk rapat rata pada bahu poros.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai poros retak di fillet (konsentrasi tegangan)</h3></summary>
-
+  <summary><h3>C. Keputusan Perbaikan Proses: Pemolesan Fillet dan Fillet Rolling</h3></summary>
+  <p><strong>Catatan:</strong> Meningkatkan ketahanan lelah lokal melalui penghalusan kekasaran dan pemberian tegangan sisa tekan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poros retak di fillet (konsentrasi tegangan) secara tepat dalam rangkaian poros retak di fillet (konsentrasi tegangan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil poros retak di fillet (konsentrasi tegangan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu membedakan efek pemolesan halus terhadap *shot peening*/*deep rolling* pada *fillet* poros.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai poros retak di fillet (konsentrasi tegangan) dalam poros retak di fillet (konsentrasi tegangan)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pemolesan searah aksial menghapus alur pahat melingkar ($k_a$ naik); *deep rolling/fillet rolling* menanam tegangan sisa tekan di serat terluar yang menghambat bukaan retak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti poros retak di fillet (konsentrasi tegangan) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (poros retak di fillet (konsentrasi tegangan)) diurai lebih dulu, sebab kekeliruan pada poros retak di fillet (konsentrasi tegangan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tegangan sisa tekan permukaan bekerja mengurangi tegangan tarik rata-rata $\sigma_m$ lokal di akar *fillet*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur poros retak di fillet (konsentrasi tegangan) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi poros retak di fillet (konsentrasi tegangan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah aplikasi: (1) pastikan pahat bubut tajam dan tidak *chatter*; (2) lakukan gerinda/pemolesan *fillet* ke $R_a \le 0{,}4\,\mu\text{m}$; (3) terapkan *fillet rolling* bila margin kelelahan masih tipis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus poros retak di fillet (konsentrasi tegangan) dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada poros retak di fillet (konsentrasi tegangan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data poros retak di fillet (konsentrasi tegangan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang poros retak di fillet (konsentrasi tegangan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Menggabungkan koreksi `r = 3,0 mm` dengan *polishing* ($k_a = 0{,}90$) mengangkat batas lelah nyata poros `45 mm` dari `234,3 MPa` menjadi `270,4 MPa` tanpa mengganti material AISI 4140. Latihan: Mengapa *fillet rolling* tidak boleh diikuti operasi pemanasan tinggi di atas suhu *stress relief*?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini poros retak di fillet (konsentrasi tegangan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merinci desain alat rol hidrolik khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan poros retak di fillet (konsentrasi tegangan)" sebagai bekal masuk; tanpa bekal itu, poros retak di fillet (konsentrasi tegangan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal poros retak di fillet (konsentrasi tegangan) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan analisis langkah demi langkah". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem garis pantai (beach marks) pada patahan menandai kelelahan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil poros retak di fillet (konsentrasi tegangan) sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi perbaikan geometri Bab 10B untuk margin aman yang lebih lega. Sumber: Budynas & Nisbett (2020), Ch. 6; ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengampelas *fillet* secara memutar melingkar saat poros berputar di bubut dengan amplas kasar sehingga justru meninggalkan takik baru melingkar.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Keputusan Inspeksi: Verifikasi Radius dan NDT Berkala (MT / UT)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kontrol mutu di bengkel bubut dan pemantauan retak dini pada poros beroperasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih metode NDT yang tepat untuk mendeteksi retak permukaan *fillet* secara berkala.</p>
+  <h4>Poin bahasan</h4>
+  <p>Inspeksi *Incoming QC*: cek radius *fillet* dengan *radius gauge* / komparator optik sebelum pasang; inspeksi operasional: *Magnetic Particle Testing* (MT) atau *Dye Penetrant* (PT) untuk retak permukaan, serta *Ultrasonic Testing* (UT) dari ujung poros tanpa bongkar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Retak lelah *fillet* berawal di permukaan luar sehingga MT/PT ber-sensitivitas tertinggi ketika poros dibongkar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kontrol: (1) ukur 100% poros kritis saat diterima dari bengkel; (2) periksa kembali kesejajaran kopling (*alignment*); (3) jadwalkan inspeksi UT/MT pada jendela *overhaul*.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Penambahan inspeksi *radius gauge* `r = 3,0 mm ± 0,2 mm` di titik penerimaan barang langsung menangkap cacat *fillet* `0,8 mm` sebelum poros pernah dirakit ke dalam mesin. Latihan: Kapan metode UT dari ujung poros lebih dipilih daripada MT?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan sertifikasi level II NDT ASNT/ISO 9712.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup rantai pencegahan poros retak sebelum masuk sintesis Bab 11–12. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa diameter bantalan dengan mikrometer di bengkel dan tidak pernah mengukur jari-jari *fillet* yang tertulis di gambar kerja.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan Kartu Kasus Poros dan Aturan Larangan Praktik Bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh bukti kasus poros dan larangan kritis bengkel ke dalam satu lembar acuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun kartu kasus poros retak lengkap dengan parameter wajib kontrol mutu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kartu kasus: `d=45 mm / D=60 mm`, `r_aktual=0,8 mm vs r_desain=3,0 mm`, `Kf=2,57 vs 1,72`, `16 ratchet marks`, kekerasan `265 HBW`, paket perbaikan 4 dimensi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga larangan wajib bengkel: (1) dilarang mengubah radius *fillet* tanpa izin desain; (2) dilarang las timbun tanpa prosedur PWHT; (3) dilarang menyisakan alur pahat melingkar kasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah sosialisasi: tempelkan kartu kasus ringkas di area QC pemesinan dan *overhaul* poros agar operator langsung memahami alasan teknis di balik spesifikasi gambar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Checklist pra-pasang poros: `diameter tepat + radius fillet 3,0±0,2 mm + Ra fillet ≤0,4 µm + lolos MT bebas retak + laser alignment kopling`. Latihan: Tuliskan satu klausul tegas pada *purchase order* bubut poros agar kesalahan *fillet* tidak terulang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Studi Kasus 3 (Poros Retak di Fillet).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung ke sintesis komparatif tiga kasus di Bab 11–12. Sumber: Budynas & Nisbett (2020), Ch. 6–7; ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan laporan kegagalan poros hanya di lemari manajer tanpa menginformasikannya kepada operator mesin bubut.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Contoh penerapan gagasan analisis langkah demi langkah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar analisis langkah demi langkah; Penerapan analisis langkah demi langkah pada kasus nyata; Salah tafsir yang lazim mengenai analisis langkah demi langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan analisis langkah demi langkah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Sintesis Keputusan Perbaikan Lintas Kasus: Desain, Material, Proses, Inspeksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan pelajaran dari ketiga studi kasus menjadi kerangka pengambilan keputusan perbaikan empat dimensi yang proporsional, hemat biaya, dan berbasis bukti fisik.</p>
   <details>
-  <summary><h3>A. Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Matriks Perbandingan Tiga Akar Masalah Utama</h3></summary>
+  <p><strong>Catatan:</strong> Menjajarkan baut, bantalan, dan poros untuk melihat pola kesamaan dan perbedaan pemicu kegagalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis langkah demi langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membandingkan lokasi inisiasi, faktor pendorong dominan, dan bukti penentu di tiga komponen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian analisis langkah demi langkah dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Baut (akar ulir pertama, *preload* rendah/gesekan $K$, zona lelah + *striation*); Bantalan (permukaan lintasan, kontaminasi silika, *dent* + ISO 4406); Poros (*fillet* bahu, $K_t$ tinggi/salah bubut, *ratchet marks* `360°`).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis langkah demi langkah dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — analisis langkah demi langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan analisis langkah demi langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tiga kesamaan lintas kasus: semuanya dipicu oleh **kondisi batas/perakitan/kontaminasi lokal**, bukan cacat material induk dari pabrik baja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis langkah demi langkah bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis langkah demi langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah evaluasi: gunakan matriks ini sebagai saringan awal agar tim tidak terlalu cepat menyalahkan mutu baja saat menghadapi kegagalan lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan analisis langkah demi langkah diambil kasus yang memuat analisis langkah demi langkah, lalu analisis langkah demi langkah dikerjakan mengikuti pakem garis pantai (beach marks) pada patahan menandai kelelahan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis langkah demi langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis langkah demi langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada ketiga kasus Buku 57, uji kekerasan dan mikrostruktur membuktikan material induk sesuai standar (baut `348 HV` / 10.9, bantalan `63 HRC` / 52100, poros `265 HBW` / 4140); penyebab patah semuanya lahir dari kendali *preload*, kebersihan oli, dan jari-jari *fillet*. Latihan: Tambahkan satu kolom perbandingan untuk komponen pasak (*key*) yang patah terpotong geser.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan analisis langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggeneralisasi bahwa seluruh kegagalan industri selalu bebas dari cacat material pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis langkah demi langkah meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan analisis langkah demi langkah. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan analisis langkah demi langkah dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi landasan pemikiran Bab 11B–11E. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada analisis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara analisis langkah demi langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mengganti pemasok baja setiap kali terjadi kerusakan mekanikal sebelum melakukan verifikasi *preload*, kebersihan oli, atau dimensi geometri.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Hierarki Keputusan: Perbaikan Proses vs Ganti Material vs Desain Ulang</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan urutan prioritas intervensi agar solusi tepat sasaran dan menghindari biaya berlebih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan analisis langkah demi langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan analisis langkah demi langkah.</p>
-
+  <p>Mampu memeringkat alternatif perbaikan berdasarkan efektivitas penghilangan akar masalah dan risiko sampingan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Pokok hubungan dasar analisis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Urutan biaya-efektivitas: (1) pemulihan prosedur perakitan/kebersihan/pemesinan sesuai desain awal; (2) perbaikan inspeksi QC; (3) perbaikan desain lokal (*fillet/seal*); (4) penggantian kelas material hanya bila margin desain memang kurang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis langkah demi langkah dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan analisis langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio pengurangan risiko terhadap biaya (*cost-benefit*): mencegah satu *downtime* dengan perbaikan prosedur jauh lebih murah daripada mengganti spesifikasi baja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis langkah demi langkah bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis langkah demi langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pilih: (1) uji apakah desain asli sudah memenuhi syarat bila dibuat dan dipasang benar; (2) jika ya, kunci kontrol proses dan inspeksi; (3) jika tidak, baru naik ke desain lokal atau ganti material.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan analisis langkah demi langkah diambil kasus yang memuat analisis langkah demi langkah, lalu analisis langkah demi langkah dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis langkah demi langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis langkah demi langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Mengembalikan pelumasan baut ($K=0{,}15$) memulihkan margin lelah tanpa biaya modifikasi flens; memperbaiki filter oli $\beta_{10}=200$ menyelamatkan bantalan 52100; mengembalikan `r=3,0 mm` menyelamatkan poros 4140. Latihan: Kapan mengganti material ke paduan lebih tinggi menjadi satu-satunya jalan keluar yang sah?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan analisis langkah demi langkah. Ruang subbab sebelumnya ("Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan analisis langkah demi langkah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis ekonomi *life-cycle costing* (LCC) rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan analisis langkah demi langkah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan analisis langkah demi langkah dengan pakem fraktografi membedakan getas, ulet, dan lelah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memandu tim dalam menyusun rekomendasi teknis di Bab 11C–11E. Sumber: ASM Handbook Vol. 11 (2021); Budynas & Nisbett (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada analisis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara analisis langkah demi langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompat langsung ke solusi termahal (ganti baja eksotis) sementara akar masalah sebenarnya (debu masuk lewat *breather* patah) dibiarkan tetap ada.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan analisis langkah demi langkah pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Jebakan Over-Engineering dan Efek Samping Salah Perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kasus di mana 'perbaikan yang tampak lebih kuat' justru memicu kegagalan baru yang lebih fatal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan analisis langkah demi langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan analisis langkah demi langkah.</p>
-
+  <p>Mampu mengidentifikasi minimal satu risiko efek samping saat menaikkan kekuatan atau kekakuan komponen secara sepihak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan analisis langkah demi langkah pada kasus nyata dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Risiko naik baut ke `12.9` (penggetasan hidrogen dan sensitif takik); risiko menambah *preload* terlalu jauh di atas *proof load*; risiko memakai bantalan tertutup `2RS` di sirkulasi oli panas; risiko mengeraskan poros tanpa memperbesar *fillet*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis langkah demi langkah, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan analisis langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prinsip rekayasa: setiap perubahan parameter harus diperiksa dampak sekundernya pada seluruh pasangan kontak di rakitan tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis langkah demi langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis langkah demi langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah cek silang: sebelum menyetujui perubahan, tanyakan 'mode kegagalan baru apa yang muncul akibat solusi ini?'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan analisis langkah demi langkah yang memuat analisis langkah demi langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada analisis langkah demi langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis langkah demi langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis langkah demi langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Mengganti poros `4140` (`900 MPa`) menjadi baja sangat keras `1400 MPa` sementara *fillet* tetap `0,8 mm` hanya menaikkan sensitivitas takik $q$ sehingga poros tetap patah mendadak tanpa peringatan deformasi. Latihan: Apa efek samping bila operator mengencangkan baut M12 10.9 hingga `95%` dari kekuatan tariknya untuk memastikan tidak kendor?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan analisis langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar analisis langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup audit perubahan manajemen (*Management of Change*) skala ISO 9001 penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem fraktografi membedakan getas, ulet, dan lelah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melindungi keputusan perbaikan di Bab 4, 7, dan 10 dari cacat desain baru. Sumber: ISO 898-1 (2013); Budynas & Nisbett (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis langkah demi langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyetujui rekomendasi 'pakai bahan yang lebih keras saja' tanpa mengevaluasi ketangguhan retak ($K_{Ic}$) dan sensitivitas takik ($q$).</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>D. Verifikasi Keberhasilan Perbaikan dengan Data Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kriteria terukur pasca-perbaikan agar tim bisa memastikan akar masalah benar-benar hilang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Pada akhir subbab, pembaca sanggup membedakan analisis langkah demi langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan analisis langkah demi langkah.</p>
-
+  <p>Mampu menyusun indikator verifikasi keberhasilan jangka pendek dan menengah untuk tiga kasus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai analisis langkah demi langkah dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Baut: pengecekan *torque stripe* dan *audit torque* sampel; Bantalan: uji ISO 4406 pada `100` jam dan tren getaran BPFO/BPFI; Poros: ukur *radius gauge* pra-pasang + *laser alignment* + inspeksi MT saat *overhaul*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis langkah demi langkah sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan analisis langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prinsip tutup buku: tindakan perbaikan belum dinyatakan efektif sebelum minimal satu siklus verifikasi data lulus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis langkah demi langkah diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis langkah demi langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pantau: (1) tetapkan nilai batas lulus kuantitatif; (2) jadwalkan tanggal pemeriksaan ulang; (3) catat hasilnya di kartu riwayat mesin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada analisis langkah demi langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis langkah demi langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis langkah demi langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kasus bantalan baru dinyatakan tuntas secara teknis setelah dua kali uji oli berturut-turut (`100` dan `500` jam) konsisten mencatat kode `≤16/14/11` tanpa lonjakan unsur `Si` dan `Fe`. Latihan: Tentukan indikator verifikasi paling tepat untuk mengecek keberhasilan perbaikan *fillet* poros `1000` jam pasca-pemasangan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan analisis langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan analisis langkah demi langkah pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membangun dasbor digital CMMS penuh (ranah Manajemen Perawatan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan analisis langkah demi langkah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis langkah demi langkah sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani hasil analisis ke operasi pemeliharaan harian di Bab 12. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan analisis langkah demi langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menutup tiket investigasi tepat saat mesin kembali menyala tanpa pernah mengecek data kondisi pasca-perbaikan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>E. Menyusun Rekomendasi Teknis Terukur yang Dapat Dijalankan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah temuan analisis panjang menjadi butir tindakan spesifik, terukur, dan memiliki kriteria terima jelas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis langkah demi langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengubah saran kabur menjadi kalimat spesifikasi rekayasa operasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan analisis langkah demi langkah dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbandingan redaksi lemah ('kencangkan lebih baik', 'jaga kebersihan oli', 'perhalus *fillet*') terhadap redaksi terukur lengkap dengan angka, standar, dan metode verifikasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis langkah demi langkah dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Unsur istilah yang menyusunnya (analisis langkah demi langkah) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan analisis langkah demi langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Formula kalimat tindakan: `[Komponen] + [Aksi Spesifik] + [Target Angka/Standar] + [Metode Verifikasi]`.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis langkah demi langkah bertumpu pada pakem kelompok ini: garis pantai (beach marks) pada patahan menandai kelelahan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis langkah demi langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah tulis: (1) periksa apakah kalimat memuat angka jelas; (2) cantumkan standar acuan; (3) pastikan teknisi lapangan dapat mengujinya dengan alat yang tersedia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan analisis langkah demi langkah diambil kasus yang memuat analisis langkah demi langkah, lalu analisis langkah demi langkah dikerjakan mengikuti pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis langkah demi langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis langkah demi langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Ganti frasa lemah 'baut harus dikencangkan lebih rapi' menjadi 'baut M12×1,75 kelas 10.9 (ISO 898-1) dilumasi MoS2 ($K=0{,}15$), dikencangkan metode *torque-angle* ke target $F_i = 50\text{ kN}$, verifikasi tanda cat saksi'. Latihan: Ubah saran kabur 'perbaiki kondisi oli gearbox' menjadi dua kalimat tindakan terukur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan analisis langkah demi langkah. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai analisis langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menulis dokumen SOP lengkap departemen perawatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan analisis langkah demi langkah dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi keluaran puncak sintesis menuju pelajaran pencegahan Bab 12. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada analisis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara analisis langkah demi langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengeluarkan rekomendasi generik seperti 'tingkatkan kesadaran operator' yang tidak dapat diukur maupun diaudit.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai analisis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian contoh penerapan gagasan analisis langkah demi langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai analisis langkah demi langkah dalam contoh penerapan gagasan analisis langkah demi langkah</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis langkah demi langkah sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan analisis langkah demi langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis langkah demi langkah diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis langkah demi langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV pada analisis langkah demi langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis langkah demi langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis langkah demi langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan analisis langkah demi langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan analisis langkah demi langkah untuk dipakai pada bab berikutnya, "Keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis langkah demi langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan analisis langkah demi langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis pantai (beach marks) pada patahan menandai kelelahan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar analisis langkah demi langkah; Bukti, data, dan contoh pendukung analisis langkah demi langkah; Pertanyaan terbuka terkait analisis langkah demi langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pelajaran Pencegahan untuk Tim Pemeliharaan dan Pengawas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan hasil forensik tiga studi kasus menjadi daftar periksa pencegahan praktis untuk teknisi perakitan, mekanik pemeliharaan, dan pengawas bengkel tanpa masuk ke implementasi RCM pabrik.</p>
   <details>
-  <summary><h3>A. Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Disiplin Perakitan Baut: Pelumasan, Urutan Silang, dan Kalibrasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan lapangan singkat untuk menjaga akurasi *preload* pada sambungan kritis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menjelaskan empat aturan kunci perakitan baut kritis yang langsung mencegah kegagalan lelah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian analisis langkah demi langkah dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penggunaan pelumas sesuai spesifikasi ($K$ terkontrol); urutan pengencangan pola silang bertahap (`30% → 70% → 100%`); kalibrasi berkala kunci torsi; larangan menggunakan ulang baut lelah bekas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis langkah demi langkah sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Istilah penyusunnya — analisis langkah demi langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batas kalibrasi alat torsi umum: tiap `6–12` bulan atau setiap `5000` siklus pakai (mana yang lebih dulu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis langkah demi langkah diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis langkah demi langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah lapangan: (1) bersihkan ulir bebas karat/cat; (2) lumasi konsisten; (3) kencangkan bertahap pola bintang/silang; (4) berikan *torque stripe*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak pada analisis langkah demi langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis langkah demi langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis langkah demi langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada flens melingkar 8 baut, mengencangkan searah jarum jam langsung ke 100% torsi menyebabkan flens miring sehingga baut pertama kehilangan *preload* saat baut kelima dikencangkan; pola silang bertahap meratakan kompresi paking. Latihan: Mengapa baut M20 bekas dari flens yang salah satu bautnya putus lelah sebaiknya diganti satu set penuh?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan manual sistem manajemen RCM (cakupan Rekayasa Terapan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis langkah demi langkah meletakkan bekal bagi seluruh rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis langkah demi langkah sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan hasil Bab 2–4 secara langsung ke lantai kerja. Sumber: ISO 898-1 (2013); Budynas & Nisbett (2020), Ch. 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis pantai (beach marks) pada patahan menandai kelelahan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengencangkan baut kritis memakai kunci impak udara (*impact wrench*) tanpa kendali torsi atau verifikasi akhir.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Disiplin Penanganan Pelumas dan Bantalan Baru</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan prinsip kebersihan ISO 4406 menjadi kebiasaan harian penyimpanan, pemasangan, dan pengisian oli.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menyusun daftar cek kebersihan 5 butir untuk mencegah *flaking* akibat kontaminasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar analisis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penyimpanan bantalan mendatar dalam kemasan tertutup; penggunaan *induction heater* (`≤110 °C`); wadah pengisian oli bersih berpenutup dan disaring (*filtered transfer*); pemeriksaan visual *breather* dan *seal*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis langkah demi langkah sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — analisis langkah demi langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Oli baru dari drum segel pabrik sekalipun sering berada di kode ISO `20/18/15`, sehingga tetap perlu disaring sebelum masuk *gearbox* presisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis langkah demi langkah diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis langkah demi langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah harian: (1) lap bersih area sekitar tutup pengisian oli sebelum dibuka; (2) gunakan pompa transfer berfilter `≤10 µm`; (3) catat tanggal penggantian *desiccant breather*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada analisis langkah demi langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis langkah demi langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis langkah demi langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kebiasaan menuang oli memakai corong plastik berdebu yang tergeletak di lantai bengkel langsung mendorong kode ISO 4406 oli segar melampaui batas `20/18/15` sebelum mesin mulai berputar. Latihan: Mengapa kemasan bantalan baru baru boleh dibuka tepat satu menit sebelum pemasangan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup desain gudang pelumasan pabrik berskala besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian analisis langkah demi langkah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem fraktografi membedakan getas, ulet, dan lelah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis langkah demi langkah sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan hasil Bab 5–7 ke aktivitas pemeliharaan rutin. Sumber: ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis pantai (beach marks) pada patahan menandai kelelahan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap oli baru dari drum langsung bersih sempurna tanpa pernah melakukan penyaringan ulang saat pengisian.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Disiplin Kontrol Bengkel untuk Poros dan Komponen Berputar</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan panduan pengawasan cepat saat mengirim atau menerima poros dari bengkel bubut/reparasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis langkah demi langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu memeriksa tiga titik kritis poros hasil permesinan sebelum dipasang kembali ke mesin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung analisis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengecekan jari-jari *fillet* (*radius gauge*); pengecekan visual kehalusan *fillet* bebas alur pahat dalam; larangan tegas praktik las timbun tanpa prosedur rekayasa; verifikasi *laser alignment* saat perakitan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis langkah demi langkah dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Standar kehalusan *fillet* kritis umumnya $R_a \le 0{,}4\text{–}0{,}8\,\mu\text{m}$ tanpa tanda *chatter* atau *undercut*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis langkah demi langkah bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis langkah demi langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah terima barang: (1) ukur diameter dudukan; (2) ukur *fillet* dengan *radius gauge* sesuai gambar; (3) periksa *runout* total poros dengan *dial indicator*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini diambil kasus yang memuat analisis langkah demi langkah, lalu analisis langkah demi langkah dikerjakan mengikuti pakem fraktografi membedakan getas, ulet, dan lelah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis langkah demi langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis langkah demi langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pemeriksaan `2` menit menggunakan *radius gauge* di meja terima barang dapat menyelamatkan pabrik dari kerusakan poros `d=45 mm` dan waktu henti produksi berhari-hari akibat *fillet* tajam `0,8 mm`. Latihan: Sebutkan dua pertanyaan wajib yang harus dijawab pengawas saat mekanik mengusulkan 'las timbun saja dudukan bantalan yang aus'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar analisis langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menulis instruksi kerja permesinan CNC penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan hasil Bab 8–10 ke pengendalian kualitas bengkel. Sumber: Budynas & Nisbett (2020); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada analisis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara analisis langkah demi langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang poros baru hasil bubut luar hanya dengan melihat sekilas tanpa pernah mencocokkan jari-jari *fillet* ke gambar kerja.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>D. Komunikasi Efektif Temuan Kegagalan ke Tim Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah laporan forensik kaku menjadi pengarahan singkat (*toolbox talk*) `10` menit yang mudah diingat teknisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu merancang satu sesi *toolbox talk* berbasis foto bukti fisik tanpa budaya saling menyalahkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait analisis langkah demi langkah dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pendekatan belajar dari bukti (bukan mencari kambing hitam); memperlihatkan perbandingan nyata benda gagal vs benda benar (misal baut berkarat vs berpelumas, *fillet* `0,8 mm` vs `3,0 mm`).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis langkah demi langkah, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Pembaca dikenalkan pada kosakata pokoknya — analisis langkah demi langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prinsip budaya mutu: koreksi sistem dan prosedur agar siapa pun yang bekerja berikutnya tetap terlindungi dari kesalahan yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis langkah demi langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis langkah demi langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah sesi `10` menit: (1) tunjukkan komponen patah nyata; (2) jelaskan satu mekanisme fisik sederhana; (3) demonstrasikan satu kebiasaan pencegahan wajib.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini yang memuat analisis langkah demi langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada analisis langkah demi langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis langkah demi langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis langkah demi langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Memperlihatkan dua potong baja ber-radius `0,8 mm` dan `3,0 mm` berdampingan saat *toolbox talk* membuat operator bubut langsung memahami bahaya takik tajam jauh lebih efektif daripada membaca memo teks 5 halaman. Latihan: Susun poin utama `3` kalimat untuk menjelaskan kepada teknisi mengapa baut kelas `10.9` kering lebih cepat putus lelah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung analisis langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori psikologi organisasi atau kepemimpinan SDM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memastikan hasil investigasi benar-benar mengubah kebiasaan kerja. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada analisis langkah demi langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji impak Charpy mengukur ketangguhan dan suhu transisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengarsipkan laporan investigasi sebagai dokumen rahasia manajemen sehingga kesalahan perakitan yang sama terulang di *shift* lain.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>E. Menangkap Gejala Dini Saat Inspeksi Harian (Ronde Operator)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih mata dan telinga operator untuk mengenali tanda awal sebelum kegagalan membesar menjadi patah fatal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis langkah demi langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menghubungkan tiga gejala indrawi lapangan dengan tindakan eskalasi dini yang tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang analisis langkah demi langkah dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Baut: garis *torque stripe* bergeser atau bunyi berderak logam; Bantalan: suara mendesis/gemuruh naik + suhu rumah bantalan meningkat + rembesan oli di *seal*; Poros: getaran abnormal pasca-perbaikan/bongkar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis langkah demi langkah dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (analisis langkah demi langkah) diurai lebih dulu, sebab kekeliruan pada keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tiga level respons: catat & pantau (perubahan kecil), jadwalkan inspeksi (tren naik jelas), hentikan aman (suhu/getaran lonjak tajam atau baut putus).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis langkah demi langkah bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal analisis langkah demi langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah inspeksi: (1) periksa secara konsisten pada titik ukur yang sama; (2) bandingkan dengan baseline sehat; (3) eskalasi ke tim keandalan sebelum melewati ambang rusak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini diambil kasus yang memuat analisis langkah demi langkah, lalu analisis langkah demi langkah dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis langkah demi langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis langkah demi langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Operator yang melihat rembesan debu bercampur oli di sekitar *seal* *gearbox* dan segera melaporkannya memungkinkan penggantian *seal* murah pada jadwal *shutdown* akhir pekan, mencegah masuknya silika yang menghancurkan bantalan utama. Latihan: Apa tindakan pertama yang tepat jika operator menemukan satu garis *torque stripe* baut flens bergeser `15°`?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait analisis langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan strategi pemeliharaan prediktif berbasis sensor otomatis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam analisis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengakhiri bagian pelajaran pencegahan lapangan sebelum masuk Bab 13–15. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada analisis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara analisis langkah demi langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyuruh mesin terus beroperasi meski terdengar bunyi gemuruh bantalan baru karena mengejar target produksi harian.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam analisis langkah demi langkah</h3></summary>
-
+  <summary><h3>F. Daftar Periksa Terpadu Pencegahan Tiga Komponen Kritis</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh kendali teknis dari tiga studi kasus dalam satu tabel daftar cek ringkas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis langkah demi langkah secara tepat dalam rangkaian keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis langkah demi langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menggunakan satu halaman daftar cek terpadu untuk audit ringan rakitan mesin berputar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam analisis langkah demi langkah dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengelompokan 3 blok (Baut Utama, Bantalan Gelinding, Poros Bertingkat) masing-masing 4 titik cek kuantitatif dan tanda lulus/gagal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis langkah demi langkah sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Istilah penyusunnya — analisis langkah demi langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ambang lulus minimum: 100% titik kritis (kelas baut, pelumasan, target ISO 4406, *radius fillet*, *alignment*) wajib terverifikasi sebelum *start-up*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis langkah demi langkah diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi analisis langkah demi langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pakai: isi saat *overhaul* selesai, tandatangani pelaksana dan pemeriksa, dan simpan sebagai lampiran riwayat mesin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada analisis langkah demi langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis langkah demi langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis langkah demi langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Baris cek poros berbunyi `Jari-jari fillet sesuai gambar kerja (±0,2 mm) — terukur dengan radius gauge sebelum perakitan`; baris baut `Torsi/sudut sesuai kelas 10.9 & pelumas MoS2`. Latihan: Tambahkan satu butir cek wajib untuk motor listrik berpenggerak VFD guna mencegah erosi listrik bantalan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang analisis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup audit K3 atau izin kerja bertegangan tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang analisis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, analisis langkah demi langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis langkah demi langkah sebagai bahan mentahnya.</p>
-
+  <p>Menjadi alat kerja siap pakai bagi tim pemeliharaan dan pengawas. Sumber: ISO 898-1 (2013); ISO 15243 (2017); Budynas & Nisbett (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan analisis langkah demi langkah dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyetujui daftar cek secara massal tanpa benar-benar mengukur parameter yang tertulis di kolom verifikasi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue); Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata; Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Kegagalan Berantai: Interaksi Baut, Bantalan, dan Poros</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bagaimana satu kegagalan lokal pada satu komponen (misal baut longgar atau bantalan terkelupas) memicu kerusakan berantai pada komponen pasangannya sehingga analis harus berhati-hati menetapkan akar primer.</p>
   <details>
-  <summary><h3>A. Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Rantai Domino: Baut Pondasi Longgar Menuju Kerusakan Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana hilangnya *preload* baut fondasi atau rumah bantalan menggeser keselarasan poros dan membebani bantalan secara ekstrem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menelusuri apakah *flaking* bantalan sebenarnya dipicu oleh baut penahan yang kendur lebih dulu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kasus nyata: baut utama putus (preload kurang dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Baut kaki motor/gearbox kendor → peningkatan amplitudo getaran *soft foot* → ketidaksejajaran kopling → beban tepi dan *edge loading* pada rol bantalan → pengelupasan dini.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kaidah waktu: jejak *fretting* atau keausan lobang baut yang lebih tua menandakan pelonggaran terjadi lebih awal sebelum kawah *spall* terbaru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah urut: (1) periksa seluruh baut penahan dan *baseplate* sebelum memvonis bantalan; (2) cocokkan umur relatif jejak aus; (3) tulis diagram urutan kejadian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bila satu sisi kaki *gearbox* menunjukkan celah *soft foot* `0,25 mm` dengan baut kendor berbubuk karat *fretting* merah dan bantalan sisi tersebut mengalami *edge spalling* berat, maka baut/keselarasan kaki adalah pemicu primer sebelum *flaking*. Latihan: Sebutkan satu pengukuran sederhana saat *overhaul* untuk memastikan tidak ada *soft foot* sebelum mengencangkan baut fondasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis dinamika getaran struktur pondasi beton penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kasus nyata: baut utama putus (preload kurang dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
+  <p>Mengingatkan pembaca agar tidak mengisolasi satu komponen seperti silo terpisah. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengganti bantalan yang rusak berulang setiap enam bulan tanpa pernah mengecek apakah baut dudukan *baseplate* masih kencang dan rata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>B. Rantai Domino: Bantalan Terkelupas Menuju Patah Poros</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana peningkatan panas, getaran, dan tahanan putar akibat bantalan macet mengirim beban kejut ke *fillet* poros.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membedakan retak poros yang dimulai sebelum bantalan gagal dari retak poros akibat macetnya bantalan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok kegagalan model kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bantalan *seized* (macet mendadak) → lonjakan torsi pengereman ekstrem → puntiran/patah geser spiral `45°` pada poros atau *slip* cincin dalam yang menggores tajam dudukan *fillet*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Petunjuk urutan: patah akibat bantalan macet mendadak umumnya berupa patah torsi cepat berzona *dimple*/kasar besar, bukan retak lelah perlahan dengan banyak *beach marks*.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah bedah: (1) cek warna biru panas (*temper tint*) pada cincin bantalan dan dudukan poros; (2) ukur arah sudut patahan poros; (3) periksa rasio luas zona lelah terhadap zona patah akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Poros yang menunjukkan pita biru gosong pada dudukan bantalan diikuti patahan kasar spiral `45°` tanpa *beach marks* membuktikan poros dipaksa berhenti mendadak oleh bantalan macet, bukan lelah jangka panjang karena *fillet*. Latihan: Bagaimana jejak visual poros bila skenarionya terbalik (poros retak perlahan dulu lalu getarannya menghancurkan bantalan)?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menghitung dinamika momen inersia pengereman transien.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 5–7 (bantalan) langsung dengan Bab 8–10 (poros). Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kasus nyata: baut utama putus (preload kurang, fatigue) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis pantai (beach marks) pada patahan menandai kelelahan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melihat poros patah dan bantalan hancur lalu langsung menuduh 'baja poros kurang kuat' tanpa memeriksa jejak panas macet dari bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
+  <summary><h3>C. Rantai Domino: Retak Poros Menuju Putus Baut Kopling</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana lenturan poros yang sudah retak menciptakan goyangan eksentrik yang segera memutus baut kopling flens.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kasus nyata: baut utama putus (preload kurang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengenali tanda *radial/axial runout* akibat retak poros sebagai pemicu kelelahan baut kopling.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kasus nyata: baut utama putus (preload kurang dalam contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue)</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penurunan kekakuan lokal poros akibat retak → defleksi radial besar tiap putaran → beban lentur siklik berlebih pada baut kopling flens → baut putus beruntun sebelum poros terbelah dua.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda khas: baut kopling putus asimetris di satu sisi sudut atau disertai *witness marks* geser pada lubang baut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah cek: (1) putar poros pelan dengan *dial indicator* bila baut kopling putus tanpa alasan jelas; (2) lakukan MT/PT pada bahu *fillet* terdekat sebelum mengganti baut kopling saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Ketika `4` dari `8` baut kopling putus lelah setelah `2` minggu diganti, pemeriksaan MT pada poros mengungkap retak lelah melingkar sedalam `12 mm` di dekat *fillet* dudukan bantalan yang membuat poros melengkung tiap putaran. Latihan: Mengapa pemeriksaan MT pada poros wajib dilakukan setiap kali terjadi kasus putus baut kopling berulang?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi kekakuan lentur poros retak bernafas (*breathing crack*).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan kasus nyata: baut utama putus (preload kurang, fatigue) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambungkan ketiga komponen dalam satu siklus kegagalan penuh. Sumber: ASM Handbook Vol. 11 (2021); Budynas & Nisbett (2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengganti baut kopling yang putus tanpa pernah memeriksa kelurusan dan retak tersembunyi pada poros penggeraknya.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Teknik Memisahkan Kerusakan Primer dari Kerusakan Sekunder</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun metode sistematis berbasis usia jejak aus, panas, korosi, dan fraktografi untuk menentukan urutan kejadian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengurutkan minimal tiga bukti fisik dari kejadian paling awal hingga kejadian paling akhir.</p>
+  <h4>Poin bahasan</h4>
+  <p>Indikator kronologi: derajat oksidasi/karat di permukaan retak (lebih tua = lebih gelap); permukaan *rubbing/smearing* pada patahan lama yang saling bergesekan; ada tidaknya deformasi plastis tajam pada kerusakan akhir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip 'lapisan jejak': kerusakan sekunder sering menimpa dan menghancurkan sebagian bukti kerusakan primer.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah urut: (1) kumpulkan seluruh pecahan tanpa dibuang; (2) kelompokkan berdasarkan tingkat oksidasi dan keausan gesek; (3) susun garis waktu logis sebelum mengambil kesimpulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada suatu kegagalan *gearbox*, bagian *fillet* poros memperlihatkan zona lelah tua berkarat gelap, sementara pecahan gigi dan *spall* bantalan tampak mengilap segar; ini membuktikan retak poros mendahului kehancuran bantalan dan roda gigi. Latihan: Mengapa retak lelah yang terendam oli mesin tetap dapat terlihat lebih gelap daripada zona patah akhir yang baru putus?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode kimia penanggalan oksida XPS.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih nalar kronologi forensik bagi Bab 14–16. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap komponen yang paling hancur berkeping-keping selalu merupakan titik awal penyebab kegagalan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jebakan Bias Konfirmasi dalam Investigasi Multi-Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Mewaspadai kecenderungan manusia menyalahkan penyebab favorit sebelum seluruh bukti diuji.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan satu teknik *red-team check* sederhana untuk menguji kesimpulan sementara.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bias paling sering: bias ketersediaan ('bulan lalu juga baut yang kendor'), bias menyalahkan vendor ('merek baru pasti jelek'), dan bias berhenti dini setelah menemukan satu gejala.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan pembuktian silang: hipotesis utama wajib bertahan setelah kita sengaja mencari bukti yang dapat **membantahnya**.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah cek: (1) tulis kesimpulan sementara; (2) tuliskan 2 bukti apa yang *seharusnya* ada jika kesimpulan itu benar; (3) cek apakah bukti itu benar-benar muncul di sampel fisik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila investigator menduga 'baut patah karena mutu baja jelek', ia harus mencari bukti kekerasan di bawah `320 HV` atau mikrostruktur buruk; jika uji lab justru menghasilkan `348 HV` bersih, ia wajib membuang dugaan awal dan beralih memeriksa *preload*. Latihan: Sebutkan satu bias yang muncul jika analis tidak pernah membaca riwayat perawatan mesin sebelum menulis laporan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas teori psikologi kognitif secara akademik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga objektivitas ilmiah saat menyusun laporan resmi di Bab 14. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan penyebab kerusakan hanya dalam `5` menit di ruang rapat berdasarkan pengalaman kasus lain tanpa memotong dan menguji sampel.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini; Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah; Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata; Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Menyusun Laporan Analisis Kegagalan yang Dapat Diaudit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memandu penyusunan laporan teknis singkat namun lengkap agar setiap kesimpulan mengenai baut, bantalan, maupun poros dapat ditelusuri kembali ke foto, angka pengujian, dan standar acuan.</p>
   <details>
-  <summary><h3>A. Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Struktur Laporan Satu Hingga Lima Halaman untuk Kasus Industri</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan susunan laporan forensik yang ringkas bagi manajer namun tetap padat bukti bagi insinyur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan perbaikan (desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyusun kerangka laporan analisis kegagalan berurutan dari ringkasan eksekutif hingga rekomendasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bagian wajib: (1) Ringkasan eksekutif, (2) Kronologi & data operasi, (3) Pengamatan visual/fraktografi, (4) Hasil uji lab & standar, (5) Analisis akar masalah (termasuk hipotesis yang ditolak), (6) Rekomendasi terukur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Aturan kejelasan: setiap klaim di ringkasan eksekutif harus merujuk nomor foto, tabel data, atau persamaan pada isi laporan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah tulis: (1) susun data fakta dan foto terlebih dulu; (2) tarik kesimpulan hanya dari fakta tersebut; (3) tulis ringkasan eksekutif paling akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Laporan kasus baut M12 menempatkan foto zona lelah `70%` di Gambar 3, hasil uji `348 HV` di Tabel 2, perhitungan $P_0 < P$ di Lampiran A, lalu merangkum akar masalah dalam `3` kalimat tegas di halaman pertama. Latihan: Mengapa bagian 'hipotesis yang sudah diperiksa dan ditolak' penting dicantumkan di laporan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas format dokumen hukum pengadilan (*litigation report*).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan perbaikan (desain, material, proses, inspeksi) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ke depan, hasilnya diteruskan ke "Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan perbaikan (desain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan perbaikan (desain, material, proses, inspeksi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan perbaikan (desain, material, proses, inspeksi) bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan perbaikan (desain, material, proses, inspeksi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) diambil kasus yang memuat keputusan perbaikan (desain, lalu keputusan perbaikan (desain, material, proses, inspeksi) dikerjakan mengikuti pakem fraktografi membedakan getas, ulet, dan lelah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan perbaikan (desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan perbaikan (desain, material, proses, inspeksi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keputusan perbaikan (desain, material, proses, inspeksi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan seluruh bukti kasus Buku 57 ke dokumen kerja nyata. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keputusan perbaikan (desain, material, proses, inspeksi), kekeliruan khas pembaca adalah tertukar antara keputusan perbaikan (desain dan material, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampurkan opini pribadi dan spekulasi tanpa label jelas di dalam bagian data pengamatan faktual.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Standar Penyajian Foto Makro, SEM, dan Skala Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan foto bukti dalam laporan selalu tajam, memiliki penggaris/skala jelas, dan mudah ditafsirkan pembaca lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan perbaikan (desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyiapkan satu halaman panel foto bukti yang informatif dan dapat diverifikasi ulang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kebutuhan wajib foto: skala ukuran (`mm` atau `µm`), panah penunjuk arah retak/titik inisiasi, kode orientasi posisi jam, dan keterangan pencahayaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan perbaikan (desain, material, proses, inspeksi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — keputusan perbaikan (desain; material; proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keterangan foto (*caption*) efektif menyebut: apa objeknya, perbesaran/skala, lokasi spesifik, dan satu temuan teknis utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan perbaikan (desain, material, proses, inspeksi) bertumpu pada pakem kelompok ini: garis pantai (beach marks) pada patahan menandai kelelahan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan perbaikan (desain, material, proses, inspeksi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah dokumentasi: (1) selalu letakkan penggaris/stiker skala sejajar bidang fokus; (2) tambahkan panah putih/merah kontras; (3) hindari pemotongan ekstrem tanpa foto konteks utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) diambil kasus yang memuat keputusan perbaikan (desain, lalu keputusan perbaikan (desain, material, proses, inspeksi) dikerjakan mengikuti pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan perbaikan (desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan perbaikan (desain, material, proses, inspeksi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Caption buruk: 'Bantalan rusak'. Caption baik: 'Cincin dalam bantalan 52100, posisi pukul 6, perbesaran 40× (skala 200 µm): tampak 4 dent kontaminasi berbingkai mengilap (panah kuning) yang memicu kawah spalling dangkal ke arah gelinding'. Latihan: Perbaiki caption buruk 'Baut patah dilihat dari atas' menjadi caption teknis lengkap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas teknik penyuntingan gambar ilmiah tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keputusan perbaikan (desain, material, proses, inspeksi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dengan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin kualitas visual pelaporan untuk ketiga studi kasus Buku 57. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keputusan perbaikan (desain, material, proses, inspeksi), kekeliruan khas pembaca adalah tertukar antara keputusan perbaikan (desain dan material, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengunggah foto kamera ponsel buram tanpa penggaris skala sehingga analis lain tidak bisa memperkirakan ukuran kawah atau *fillet*.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
+  <summary><h3>C. Menulis Kalimat Kesimpulan Berbasis Bukti dan Tingkat Kepastian</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan secara tegas antara fakta yang terukur, kesimpulan terkonfirmasi, dan kemungkinan yang belum diverifikasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan perbaikan (desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyusun pernyataan kesimpulan yang jujur tentang batas bukti tanpa menyembunyikan ketidakpastian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok kegagalan model keputusan perbaikan (desain pada subbab ini</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kata kerja presisi: 'terkonfirmasi' (didukung data lab langsung), 'sangat mungkin' (didukung kuat tapi 1 data operasi hilang), 'belum dapat disingkirkan' (data tidak tersedia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan perbaikan (desain, material, proses, inspeksi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — keputusan perbaikan (desain; material; proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skala bukti: tidak boleh menaikkan status 'diduga' menjadi 'dipastikan' tanpa data pengukuran penunjang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan perbaikan (desain, material, proses, inspeksi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah sunting: (1) tinjau ulang tiap kalimat sebab-akibat; (2) cek apakah buktinya langsung atau tidak langsung; (3) nyatakan data apa yang masih kurang bila ada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) yang memuat keputusan perbaikan (desain: diketahui dan ditanyakan ditulis lebih dulu, pakem uji impak Charpy mengukur ketangguhan dan suhu transisi diterapkan pada keputusan perbaikan (desain, material, proses, inspeksi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan perbaikan (desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan perbaikan (desain, material, proses, inspeksi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika tidak ada sampel oli lama yang tersisa tetapi ratusan *dent* berspektrum `Si–O` ditemukan di dalam lintasan bantalan, kalimat tepat adalah: 'Kontaminasi partikel silika keras terkonfirmasi sebagai pemicu *flaking*; namun titik masuk pastinya (*seal* vs *breather*) perlu diverifikasi ulang pada *housing*'. Latihan: Tandai klaim berlebihan pada kalimat 'Pasti operator lupa melumasi baut sehingga seluruh pabrik berhenti'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis statistik ketidakpastian pengukuran GUM penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keputusan perbaikan (desain, material, proses, inspeksi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan perbaikan (desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan perbaikan (desain, material, proses, inspeksi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (keputusan perbaikan (desain; material; proses) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan perbaikan (desain, material, proses, inspeksi) bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan perbaikan (desain, material, proses, inspeksi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) diambil kasus yang memuat keputusan perbaikan (desain, lalu keputusan perbaikan (desain, material, proses, inspeksi) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan perbaikan (desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan perbaikan (desain, material, proses, inspeksi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)") dan subbab berikutnya ("Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempertahankan integritas profesional laporan rekayasa. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keputusan perbaikan (desain, material, proses, inspeksi), kekeliruan khas pembaca adalah tertukar antara keputusan perbaikan (desain dan material, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan kata mutlak '100% pasti' untuk menyimpulkan kesalahan manusia ketika bukti kunci di lapangan sudah dibuang.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
+  <summary><h3>D. Menautkan Rujukan Standar Resmi Secara Akurat di Laporan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap kriteria lulus/gagal dalam laporan merujuk nomor standar, tahun edisi, dan klausul yang benar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan perbaikan (desain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu memformat sitasi standar ISO 898-1, ISO 15243, dan buku pegangan secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penulisan lengkap: `ISO 898-1:2013` (bukan sekadar 'standar baut'), `ISO 15243:2017` (bukan 'katalog bantalan'), `ISO 4406` (kode kebersihan oli), dan edisi buku `Budynas & Nisbett (2020)`.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan perbaikan (desain, material, proses, inspeksi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — keputusan perbaikan (desain; material; proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pencantuman tahun edisi mencegah salah baca bila suatu nilai batas diperbarui pada edisi baru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan perbaikan (desain, material, proses, inspeksi) diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan perbaikan (desain, material, proses, inspeksi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah cek: (1) pastikan nomor standar sama di seluruh paragraf; (2) pastikan rentang angka (`320–380 HV`, `60–65 HRC`, `260–300 HBW`) persis berasal dari dokumen acuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan perbaikan (desain dari awal sampai akhir: rumusan soal, penerapan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV pada keputusan perbaikan (desain, material, proses, inspeksi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan perbaikan (desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan perbaikan (desain, material, proses, inspeksi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 'Kekerasan inti baut terukur `348 HV` memenuhi rentang kelas `10.9` sesuai ISO 898-1:2013 (`320–380 HV`)'. Latihan: Mengapa merujuk 'ISO 15243:2004' tanpa memeriksa pembaruannya ke `ISO 15243:2017` dapat menimbulkan perbedaan istilah submode kerusakan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keputusan perbaikan (desain, material, proses, inspeksi)") dan subbab berikutnya ("Sintesis sementara mengenai keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menjadi panduan legal paten atau kepatuhan regulasi ekspor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keputusan perbaikan (desain, material, proses, inspeksi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan perbaikan (desain, material, proses, inspeksi) sebagai bahan mentahnya.</p>
-
+  <p>Menjaga ketertelusuran standar di seluruh laporan Bab 14–16. Sumber: ISO 898-1 (2013); ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'sesuai standar internasional' tanpa menyebut kode dan tahun standar apa yang digunakan.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai keputusan perbaikan (desain, material, proses, inspeksi)</h3></summary>
-
+  <summary><h3>E. Menutup Laporan dengan Matriks Tindakan (Who, What, Target, Verify)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah daftar saran menjadi rencana tindak lanjut berpenanggung jawab dan ber-target angka terukur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan perbaikan (desain, material, proses, inspeksi) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan perbaikan (desain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengisi satu tabel tindak lanjut 4 kolom untuk memastikan rekomendasi benar-benar ditindaklanjuti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai keputusan perbaikan (desain dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi)</li>
-    <li>Pokok material pada subbab ini</li>
-    <li>Pokok proses pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kolom wajib: Tindakan Spesifik (Desain/Material/Proses/Inspeksi), Nilai Target Terukur, Metode Verifikasi, dan Batas Waktu/Jendela *Overhaul*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan perbaikan (desain, material, proses, inspeksi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — keputusan perbaikan (desain; material; proses — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengukuran keberhasilan: setiap baris rekomendasi wajib terhubung ke satu akar masalah di pohon 5-Why.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan perbaikan (desain, material, proses, inspeksi) bertumpu pada pakem kelompok ini: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan perbaikan (desain, material, proses, inspeksi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah susun: (1) urutkan tindakan paling cepat dan berdampak besar di atas; (2) tetapkan ukuran lulus kuantitatif; (3) cantumkan tindak lanjut verifikasi `100–1000` jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) diambil kasus yang memuat keputusan perbaikan (desain, lalu keputusan perbaikan (desain, material, proses, inspeksi) dikerjakan mengikuti pakem SEM-EDS membaca morfologi patahan dan komposisi lokal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan perbaikan (desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan perbaikan (desain, material, proses, inspeksi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Baris rekomendasi kasus poros: `Perbaiki radius fillet ke 3,0 ± 0,2 mm & poles Ra ≤ 0,4 µm | Verifikasi: radius gauge + uji MT bebas retak sebelum rakit | Jadwal: sebelum start-up unit cadangan`. Latihan: Buat satu baris tabel tindak lanjut untuk temuan kode oli `ISO 4406: 22/20/17`.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas manajemen jadwal proyek pabrik penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keputusan perbaikan (desain, material, proses, inspeksi)" sebagai bekal masuk; tanpa bekal itu, keputusan perbaikan (desain, material, proses, inspeksi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) untuk dipakai pada bab berikutnya, "Keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keputusan perbaikan (desain, material, proses, inspeksi) dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi keluaran operasional terakhir dari siklus investigasi kasus. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup laporan hanya dengan daftar saran panjang tanpa kejelasan siapa yang memverifikasi dan bagaimana cara mengukurnya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi); Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah; Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Latihan Diagnostik Kuantitatif Tiga Komponen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan rangkaian soal perhitungan terapan lengkap agar pembaca menguasai ulang kalkulasi cepat beban baut, umur bantalan, konsentrasi tegangan poros, dan kebersihan oli di lapangan.</p>
   <details>
-  <summary><h3>A. Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Latihan Hitung Kasus Baut: Preload, Faktor K, dan Separasi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kemampuan pembaca menghitung perubahan $F_i$, $P_0$, dan amplitudo tegangan $\sigma_a$ pada skenario baut M20 kelas 10.9.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini.</p>
-
+  <p>Mampu menyelesaikan perhitungan lengkap beban baut M20 untuk mengecek risiko lelah akibat kurang *preload*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bantalan terkelupas (flaking akibat kontaminasi) dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Data soal: baut M20 ($d=0{,}020\text{ m}$, $A_s = 245\text{ mm}^2$), kelas `10.9` ($S_p = 830\text{ MPa}$), $C=0{,}25$, beban luar siklik `0–80 kN`.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan utama: $F_p = S_p A_s$; $F_i = T / (K d)$; $P_0 = F_i / (1-C)$; $\sigma_a = \Delta F_b / (2 A_s)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah kerja: (1) hitung $F_p$ dan target $70\%$ $F_p$; (2) hitung $F_i$ aktual bila ditorsi kering ($K=0{,}28$) pada torsi yang dirancang untuk $K=0{,}15$; (3) cek apakah flens terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh solusi: $F_p = 830 \times 245 = 203{,}4\text{ kN}$; target $F_i = 0{,}70 \times 203{,}4 = 142{,}4\text{ kN}$. Dengan $K=0{,}15$, torsi desain $T = 0{,}15 \times 142400 \times 0{,}020 = 427\text{ N}\cdot\text{m}$. Bila dipasang kering ($K=0{,}28$) pada `427 N·m`, $F_i$ jatuh ke $76{,}3\text{ kN}$! Ambang pemisahan $P_0 = 76{,}3 / 0{,}75 = 101{,}7\text{ kN}$ (masih rapat, namun marginnya tinggal `27%` dibanding `137%` saat terlumasi!). Latihan: Hitung $P_0$ bila torsi turun lagi ke `300 N·m` kering ($K=0{,}28$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan efek beban geser melintang tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bantalan terkelupas (flaking akibat kontaminasi) meletakkan bekal bagi seluruh rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar bantalan terkelupas (flaking akibat kontaminasi) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (bantalan terkelupas (flaking akibat kontaminasi)) diurai lebih dulu, sebab kekeliruan pada keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem uji impak Charpy mengukur ketangguhan dan suhu transisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melatih penguasaan persamaan inti Bab 2. Sumber: ISO 898-1 (2013); Budynas & Nisbett (2020), Ch. 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bantalan terkelupas (flaking akibat kontaminasi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekerasan Rockwell, Vickers, Brinell untuk skala berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengubah diameter $d$ dari `mm` ke `m` saat memakai torsi dalam satuan `N·m`.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Latihan Hitung Kasus Bantalan: Umur L10h dan Rasio Kode ISO 4406</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kemampuan pembaca membandingkan umur katalog terhadap realitas lapangan dan kuantifikasi lonjakan partikel oli.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menghitung rasio umur pakai aktual bantalan rol/bola serta kelipatan pencemaran oli.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Data soal: bantalan rol ($p=10/3$), $C=65\text{ kN}$, $P=13\text{ kN}$, $n=1000\text{ rpm}$, gagal pada `600 jam`; kode oli `21/19/16` vs target `15/13/10`.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan: $L_{10h} = \frac{10^6}{60 n} (C/P)^{10/3}$; faktor kelipatan partikel $= 2^{\Delta \text{kode}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah kerja: (1) hitung $L_{10}$ juta putaran; (2) ubah ke jam $L_{10h}$; (3) hitung persentase umur aktual terhadap $L_{10h}$ dan rasio lonjakan partikel ISO 4406.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh solusi: $(65/13)^{10/3} = 5^{3{,}333} = 213{,}7$ juta putaran; $L_{10h} = 10^6 \times 213{,}7 / 60000 = 3562\text{ jam}$. Gagal di `600 jam` berarti hanya `16,8%` dari umur dasar! Selisih kode ISO 4406 sebesar `6` tingkat berarti jumlah partikel sekitar $2^6 = 64\times$ lipat batas target. Latihan: Hitung $L_{10h}$ baru jika beban $P$ diturunkan ke `10 kN`.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup faktor koreksi viskositas $a_{ISO}$ penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem garis pantai (beach marks) pada patahan menandai kelelahan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Melatih penguasaan perhitungan inti Bab 5–6. Sumber: ISO 15243 (2017); Budynas & Nisbett (2020), Ch. 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai eksponen $p=3$ (bola) untuk menghitung umur bantalan rol silinder yang seharusnya memakai $p=10/3$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>C. Latihan Hitung Kasus Poros: Tegangan Fillet dan Batas Lelah Marin</h3></summary>
+  <p><strong>Catatan:</strong> Menguji evaluasi penuh poros bertingkat saat menerima cacat *fillet* maupun setelah diperbaiki.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini.</p>
-
+  <p>Mampu menghitung apakah suatu perubahan jari-jari *fillet* cukup mendorong tegangan lelah efektif di bawah $S_e$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Data soal: poros `d=50 mm`, $M=1500\text{ N}\cdot\text{m}$, baja $S_{ut}=960\text{ MPa}$, $q=0{,}84$, *fillet* tajam ($K_t=2{,}70$) vs *fillet* rancangan ($K_t=1{,}75$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Istilah penyusunnya — bantalan terkelupas (flaking akibat kontaminasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan: $\sigma = \frac{32M}{\pi d^3}$; $K_f = 1 + q(K_t - 1)$; $\sigma_{a,\text{eff}} = K_f \sigma$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah kerja: (1) hitung $\sigma$ nominal; (2) hitung $K_f$ untuk kedua kondisi *fillet*; (3) bandingkan $\sigma_{a,\text{eff}}$ terhadap estimasi $S_e$ terkoreksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh solusi: $\sigma = \frac{32 \times 1500}{\pi \times 0{,}050^3} = 122{,}2\text{ MPa}$. Pada *fillet* tajam: $K_f = 1 + 0{,}84(1{,}70) = 2{,}43$, sehingga $\sigma_{a,\text{eff}} = 2{,}43 \times 122{,}2 = 297{,}0\text{ MPa}$! Pada *fillet* rancangan: $K_f = 1 + 0{,}84(0{,}75) = 1{,}63$, sehingga $\sigma_{a,\text{eff}} = 199{,}2\text{ MPa}$ (turun `32,9%`!). Latihan: Bila $S_e = 240\text{ MPa}$, hitung faktor keamanan lelah $n_f = S_e / \sigma_{a,\text{eff}}$ pada kedua kondisi *fillet* tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan kontribusi torsi gabungan kecil dalam latihan lentur dasar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bantalan terkelupas (flaking akibat kontaminasi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem uji impak Charpy mengukur ketangguhan dan suhu transisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melatih perhitungan Bab 8 dan Bab 10. Sumber: Budynas & Nisbett (2020), Ch. 6–7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bantalan terkelupas (flaking akibat kontaminasi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekerasan Rockwell, Vickers, Brinell untuk skala berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan diameter dalam `mm` sementara momen dalam `N·m`, menyebabkan kesalahan skala $10^9$ kali.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>D. Latihan Hitung Efisiensi Filter dan Ekspansi Pemasangan Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih dua perhitungan praktis harian bengkel terkait filter $\beta_x$ dan pemanasan induksi bantalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini.</p>
-
+  <p>Mampu menghitung efisiensi filtrasi oli dan kenaikan suhu pemanasan minimum untuk *interference fit*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Data soal: filter $\beta_{10} = 75$; poros `d=60 mm`, interferensi `0,025 mm`, koefisien muai termal baja $\alpha = 11{,}5 \times 10^{-6}\text{ /K}$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bantalan terkelupas (flaking akibat kontaminasi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Efisiensi: $\eta = (1 - 1/\beta_x) \times 100\%$; ekspansi termal: $\Delta d = \alpha d \Delta T$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bantalan terkelupas (flaking akibat kontaminasi) bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bantalan terkelupas (flaking akibat kontaminasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah kerja: (1) hitung $\eta$ filter; (2) hitung $\Delta T$ minimum agar lubang cincin mengembang minimal `0,025 mm` ditambah kelonggaran pasang `0,025 mm` (`total 0,050 mm`).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini diambil kasus yang memuat bantalan terkelupas (flaking akibat kontaminasi), lalu bantalan terkelupas (flaking akibat kontaminasi) dikerjakan mengikuti pakem uji impak Charpy mengukur ketangguhan dan suhu transisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bantalan terkelupas (flaking akibat kontaminasi) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bantalan terkelupas (flaking akibat kontaminasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh solusi: $\eta = (1 - 1/75) \times 100\% = 98{,}7\%$. Untuk $\Delta d = 0{,}050\text{ mm}$, dibutuhkan $\Delta T = 0{,}050 / (11{,}5 \times 10^{-6} \times 60) = 72{,}5\text{ K}$ (bila suhu ruang `25 °C`, panaskan bantalan hingga `~98 °C`, masih aman di bawah `110 °C`!). Latihan: Berapa $\eta$ untuk filter $\beta_5 = 200$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memperhitungkan penyusutan sementara pendinginan poros memakai nitrogen cair.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan bantalan terkelupas (flaking akibat kontaminasi) dengan bahasan lain di buku ini dengan pakem garis pantai (beach marks) pada patahan menandai kelelahan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melatih perhitungan praktis dari Bab 7B–7C. Sumber: ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memanaskan bantalan hingga `160 °C` atau lebih karena tidak menghitung $\Delta T$ minimum terlebih dahulu.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kuis Cepat Identifikasi Bukti Makro–Mikro (10 Kasus Singkat)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji refleks diagnostik pembaca dalam memilih hipotesis utama dari satu kalimat gejala lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memetakan 10 deskripsi gejala cepat ke mode kegagalan atau uji verifikasi yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Daftar 10 skenario pendek mencakup: ulir pertama patah *beach marks*, garis gelombang *fluting*, serbuk cokelat *fretting*, `16 ratchet marks`, *dent* bibir mengilap, HAZ biru di poros, kekerasan `245 HV` pada baut `10.9`, dll.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan penilaian: tiap jawaban wajib menyebut (a) dugaan mode primer dan (b) satu uji verifikasi cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah jawab: kerjakan tanpa melihat kembali Bab 3, 6, dan 9; cocokkan alasan verifikasi setelah selesai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh soal: 'Bantalan motor VFD bising, lintasan berpola garis paralel bergelombang rapi mengilap.' Jawaban tepat: dugaan *electrical erosion/fluting* (ISO 15243); verifikasi keberadaan *grounding brush* poros dan cek tegangan poros. Latihan: Tentukan dugaan dan uji cepat untuk 'baut flens kelas 10.9 patah di akar ulir pertama dengan karat berat di ulir, terukur `352 HV`'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji diagnosis konseptual awal, bukan sertifikasi kompetensi NDT/forensik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan daya ingat lintas ketiga studi kasus sebelum simulasi Bab 16. Sumber: ISO 898-1 (2013); ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab hanya nama mode kerusakan tanpa menyebutkan bukti uji apa yang dipakai untuk memastikannya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini; Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah; Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan; Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Skenario Latihan Keputusan Rekayasa Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menempatkan pembaca pada enam situasi dilema nyata di pabrik agar mampu menyeimbangkan bukti teknis, biaya perbaikan, keamanan operasi, dan jadwal produksi.</p>
   <details>
-  <summary><h3>A. Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Skenario A: Flens Kompresor Bocor dan 2 Baut Patah Saat Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Memutuskan apakah aman mengencangkan ulang baut tetangga untuk mengejar target produksi atau harus berhenti total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu menyusun keputusan *stop/go* dan rencana pemeriksaan darurat berbasis risiko kelelahan baut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pelajaran pencegahan untuk tim pemeliharaan dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kondisi: kompresor bertekanan tinggi kehilangan 2 dari 12 baut M20 kelas `10.9`; beban pada 10 baut tersisa melonjak `20%` ditambah ketidakseimbangan jepitan lokal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelajaran pencegahan untuk tim pemeliharaan, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prinsip keselamatan: setelah 2 baut patah lelah pada satu flens, baut tetangga yang mengalami kelebihan beban siklik tidak lagi memiliki umur sisa yang terjamin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelajaran pencegahan untuk tim pemeliharaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah keputusan: (1) hentikan mesin secara aman; (2) periksa seluruh 12 baut dan ganti satu set penuh dengan baut baru berpelumas terkontrol; (3) periksa kerataan muka flens.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan yang memuat pelajaran pencegahan untuk tim pemeliharaan: diketahui dan ditanyakan ditulis lebih dulu, pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV diterapkan pada pelajaran pencegahan untuk tim pemeliharaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelajaran pencegahan untuk tim pemeliharaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Mengganti hanya 2 baut yang patah lalu membiarkan 10 baut lama berjalan lagi sering memicu patah beruntun dalam hitungan minggu karena retak mikro sudah lahir di ulir tetangga. Latihan: Sebutkan satu parameter dokumen pengadaan yang wajib diperiksa sebelum memasang 12 baut baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan prosedur keselamatan tekanan pabrik resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelajaran pencegahan untuk tim pemeliharaan meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Ke depan, hasilnya diteruskan ke "Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dengan pakem fraktografi membedakan getas, ulet, dan lelah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan pelajaran Bab 2–4 pada keputusan krisis lapangan. Sumber: ISO 898-1 (2013); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjalankan kembali mesin bertekanan tinggi hanya dengan menambah torsi pada 10 baut yang masih utuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>B. Skenario B: Gearbox Baru Gagal 3 Bulan — Klaim Garansi vs Audit Oli</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan langkah verifikasi objektif saat manajemen ingin langsung menyalahkan pemasok bantalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu mencegah konflik vendor prematur dengan menempatkan uji bukti *dent* dan kode ISO 4406 lebih dulu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kondisi: *gearbox* pengangkut debu baru berjalan `1800 jam` (umur desain `>20.000 jam`); bantalan rol mengalami *flaking* parah di cincin luar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Standar keadilan teknis: pisahkan cacat pabrik (inklusi/kekerasan salah) dari kontaminasi lingkungan operasi (debu silika masuk lewat *breather*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah tindakan: (1) simpan sampel oli dan cincin bantalan utuh sebelum klaim; (2) cek ISO 4406 dan keberadaan *dent*; (3) uji kekerasan 52100 di area sehat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika ditemukan kode oli `22/20/17` dengan kandungan `Si` tinggi dan *dent* merata sementara kekerasan `63 HRC` normal, klaim garansi material akan ditolak dan solusi sebenarnya adalah memperbaiki *desiccant breather* serta filtrasi. Latihan: Bukti lab apa yang justru memperkuat klaim bahwa kegagalan memang cacat pabrik?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah") dan subbab berikutnya ("Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas klausul hukum kontrak pembelian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pelajaran pencegahan untuk tim pemeliharaan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelajaran pencegahan untuk tim pemeliharaan, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelajaran pencegahan untuk tim pemeliharaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan yang memuat pelajaran pencegahan untuk tim pemeliharaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada pelajaran pencegahan untuk tim pemeliharaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelajaran pencegahan untuk tim pemeliharaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan integritas bukti Bab 5–7. Sumber: ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelajaran pencegahan untuk tim pemeliharaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengirim bantalan yang sudah dicuci bersih dengan solar ke pemasok sambil membuang seluruh oli lamanya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>C. Skenario C: Poros Patah di Akhir Pekan — Tawaran Las Timbun Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi risiko tawaran bengkel luar yang menjanjikan 'las timbun & bubut selesai dalam 12 jam' vs membuat poros baru dengan *fillet* benar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan.</p>
-
+  <p>Mampu menolak solusi cepat berisiko fatal menggunakan argumen metalurgi dan perhitungan $K_f$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok kegagalan model pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kondisi: poros `4140` patah di *fillet* `0,8 mm`; bengkel lokal menawarkan menyambung/menimbun las tanpa *preheat* maupun *PWHT* agar mesin bisa jalan Senin pagi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Risiko utama: HAZ martensit getas tak-ditemper + tegangan sisa tarik + porositas las pada lokasi tegangan lentur maksimum ($M$ puncak).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah keputusan: (1) tolak perbaikan las pada zona *fillet* berbeban lentur putar tinggi; (2) pesan/bubut poros baru dari batang baja terverifikasi dengan *fillet* `3,0 mm` dan pemolesan halus; (3) audit bengkel bubut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Meski solusi las timbun menghemat `3` hari *downtime* awal, probabilitas patah ulang sangat tinggi dalam hitungan hari/minggu dan membawa risiko kerusakan sekunder pada *gearbox* maupun keselamatan operator. Latihan: Di kondisi komponen statis mana perbaikan las timbun masih bisa dipertimbangkan secara aman?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kualifikasi khusus las perbaikan poros turbin dengan *PWHT* terkontrol ketat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pelajaran pencegahan untuk tim pemeliharaan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelajaran pencegahan untuk tim pemeliharaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — garis pantai (beach marks) pada patahan menandai kelelahan. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem fraktografi membedakan getas, ulet, dan lelah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pelajaran pencegahan untuk tim pemeliharaan dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan peringatan Bab 9D dan Bab 10. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyetujui las darurat di zona *fillet* utama hanya karena tekanan jadwal produksi tanpa menimbang risiko patah getas sekunder.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Skenario D: Memilih Upgrade Material vs Upgrade Proses pada Anggaran Terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Membantu insinyur memilih alokasi anggaran perbaikan paling efektif untuk ketiga aset pabrik sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun prioritas belanja teknis berdasarkan pengurangan risiko kegagalan tertinggi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pilihan anggaran terbatas: (a) beli baut `12.9` mahal tanpa pelumas; (b) beli pelumas MoS$_2$ + kalibrasi kunci torsi + *desiccant breather* + *radius gauge* QC.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dampak sistemik: perbaikan kontrol proses/inspeksi pada tiga kasus sekaligus umumnya memberi penurunan kegagalan jauh lebih besar per rupiah dibanding menaikkan kelas baja satu titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah alokasi: (1) tutupi seluruh akar masalah proses lebih dulu; (2) sisihkan anggaran tersisa untuk peningkatan desain lokal (*seal*, *fillet*, *filter*).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan biaya kecil untuk `desiccant breather`, filter $\beta_{10}$, pelumas MoS$_2$, kalibrasi torsi, dan *radius gauge*, pabrik langsung menekan risiko kegagalan pada **seluruh** baut, bantalan, dan poros secara serentak. Latihan: Jelaskan mengapa opsi (a) justru berpotensi menambah kasus patah getas akibat hidrogen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyusun angka anggaran keuangan spesifik perusahaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan hierarki biaya-efektivitas Bab 11B. Sumber: Budynas & Nisbett (2020); ISO 898-1 (2013); ISO 15243 (2017).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan anggaran perawatan untuk membeli komponen cadangan berkelas eksotis tanpa menutup jalur masuk debu atau kesalahan bubut.</p>
+  </details>
+  <details>
+  <summary><h3>E. Skenario E: Audit Ulang Unit Identik Sebelum Gagal (Fleet Check)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah satu kejadian kegagalan menjadi aksi pencegahan proaktif pada mesin sejenis di seluruh pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang rencana inspeksi armada (*fleet check*) cepat setelah satu kasus terkonfirmasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konsep *horizontal deployment* (*yokoten*): jika satu poros dari batch bubut yang sama memiliki *fillet* `0,8 mm`, semua poros dari pemasok/batch tersebut wajib dianggap berisiko!</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prioritas armada: periksa unit paling kritis dan berjam operasi tertinggi lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: (1) lacak semua unit dengan batch baut, *gearbox*, atau bengkel bubut sama; (2) lakukan audit sampel torsi/ISO 4406/radius; (3) perbaiki sebelum patah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah menemukan *fillet* `0,8 mm` pada Poros #1, audit *fleet check* di gudang suku cadang langsung menemukan `3` poros cadangan lain dari bengkel yang sama yang juga ber-radius `0,8–1,0 mm` sebelum sempat dipasang. Latihan: Buat satu urutan prioritas `3` langkah untuk memeriksa `10` *gearbox* kembar pasca-temuan kontaminasi silika pada Unit #3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup sistem peramalan reliabilitas Weibull skala pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas dampak positif satu laporan investigasi ke seluruh lini produksi. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memperbaiki mesin yang sudah patah dan menunggu mesin kembar lainnya ikut patah sebelum bertindak.</p>
+  </details>
+  <details>
+  <summary><h3>F. Skenario F: Simulasi Rapat Tinjauan Manajemen 15 Menit</h3></summary>
+  <p><strong>Catatan:</strong> Melatih insinyur menyampaikan temuan tiga studi kasus secara ringkas, jujur, dan persuasif kepada pimpinan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyajikan kesimpulan teknis rumit dalam 5 poin kunci bebas jargon berlebihan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pesan inti rapat: (1) Apa yang terjadi & dampaknya; (2) Akar masalah fisik terkonfirmasi (beserta 1 bukti visual utama); (3) Apa yang bukan penyebab (menghindari buang biaya); (4) Paket perbaikan & biaya relatif; (5) Indikator verifikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kejujuran teknis: nyatakan dengan tenang mana kesimpulan yang terkonfirmasi lab dan mana yang masih perlu tindak lanjut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah presentasi: batasi slide utama `3–5` lembar berisi perbandingan visual (misal `0,8 mm` vs `3,0 mm`) dan satu tabel tindak lanjut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembuka efektif: 'Material ketiga komponen sesuai standar. Kegagalan dipicu tiga hal yang bisa langsung kita cegah: kurang *preload* baut akibat pemasangan kering, debu silika lewat *breather*, dan radius *fillet* bubut `0,8 mm` (seharusnya `3,0 mm`).' Latihan: Ringkas temuan kasus bantalan menjadi maksimal `40` kata untuk dibaca pimpinan pabrik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik negosiasi anggaran tingkat korporat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus keterampilan praktis dari investigasi fisik hingga pengambilan keputusan. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca tabel data kimia mentah baris demi baris di rapat manajemen sehingga poin keputusan inti tenggelam.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi); Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata; Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Keterhubungan dengan Rumpun Pengujian, Metalografi, dan RCM</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperjelas batas kompetensi Buku 57 dan memetakan jalan lanjutan menuju Buku 58 (metalografi kuantitatif), Buku 56 (metode investigasi sistematis), serta rumpun Perancangan dan Manajemen Perawatan.</p>
   <details>
-  <summary><h3>A. Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Jembatan Mundur ke Buku 56 (Metode Investigasi Sistematis)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana delapan tahap investigasi di Buku 56 menghidupkan urutan kerja nyata pada ketiga kasus Buku 57.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menautkan setiap tahap studi kasus baut, bantalan, dan poros kembali ke prosedur umum Buku 56.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bantalan terkelupas (flaking akibat kontaminasi) dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemetaan: tahap preservasi bukti → Bab 1C; tahap analisis bukti fisik → Bab 3, 6, 9; tahap pohon sebab-akibat → Bab 4B, 7A; tahap pelaporan → Bab 14.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hubungan komplementer: Buku 56 menyediakan 'kerangka proses', sedangkan Buku 57 menyediakan 'kedalaman kasus fisik'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah tinjau: bila menghadapi komponen baru di luar baut/bantalan/poros (misal sudu turbin), kembalilah ke kerangka kerja umum Buku 56.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem garis pantai (beach marks) pada patahan menandai kelelahan diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat menghadapi kasus patahnya pegas daun atau poros pompa yang asing, analis tetap dapat menerapkan alur preservasi, dokumentasi orientasi, serta uji kekerasan inti dari Buku 56 sebelum mencari standar komponen spesifiknya. Latihan: Petakan `4` tahap Buku 56 terhadap urutan kerja kasus baut pada Bab 2–4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang isi bab metode umum Buku 56.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bantalan terkelupas (flaking akibat kontaminasi) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Pokok hubungan dasar bantalan terkelupas (flaking akibat kontaminasi) pada subbab ini</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan terkelupas (flaking akibat kontaminasi), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: garis pantai (beach marks) pada patahan menandai kelelahan. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan terkelupas (flaking akibat kontaminasi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) yang memuat bantalan terkelupas (flaking akibat kontaminasi): diketahui dan ditanyakan ditulis lebih dulu, pakem fraktografi membedakan getas, ulet, dan lelah diterapkan pada bantalan terkelupas (flaking akibat kontaminasi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan terkelupas (flaking akibat kontaminasi) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan terkelupas (flaking akibat kontaminasi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bantalan terkelupas (flaking akibat kontaminasi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat navigasi internal rumpun Pengujian Material dan Analisis Kegagalan. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bantalan terkelupas (flaking akibat kontaminasi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap aturan khusus untuk baut (seperti faktor $K$) dapat langsung diterapkan secara mentah pada bantalan gelinding atau poros.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Jembatan Maju ke Buku 58 (Metalografi Kuantitatif ASTM E112 & E45)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan pemeriksaan visual/kualitatif Buku 57 sudah cukup dan kapan analis wajib naik ke pengukuran kuantitatif Buku 58.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bantalan terkelupas (flaking akibat kontaminasi) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengenali gejala yang membutuhkan rating inklusi ASTM E45 atau pengukuran ukuran butir ASTM E112.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kapan butuh Buku 58: bila *flaking* bantalan 52100 terjadi **tanpa** *dent* kontaminasi dan dicurigai inklusi oksida internal; bila poros `4140` patah getas dengan butir sangat kasar akibat panas berlebih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Transisi analisis: dari pemeriksaan kualitatif 'ada/tidak cacat makro' menuju kuantifikasi stereologi 'berapa fraksi volume dan peringkat inklusi'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah keputusan: (1) pastikan kekerasan inti dan bukti operasi normal; (2) jika kecurigaan mengarah ke kebersihan baja cair atau ukuran butir, kirim sampel ke prosedur Buku 58.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kasus bantalan tanpa bukti *dent* silika dan ISO 4406 bersih (`15/13/10`), langkah lanjutan yang benar adalah menguji rating inklusi ASTM E45 sesuai Buku 58 untuk memeriksa kebersihan baja 52100. Latihan: Sebutkan satu alasan mengapa rating inklusi ASTM E45 tidak perlu dijalankan di tahap awal bila ratusan *dent* silika sudah terlihat jelas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menjelaskan metode planimetri Heyn atau tabel perbandingan E112 (milik Buku 58).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Membuka jalan mulus ke buku lanjutan dalam rumpun yang sama. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung meminta uji laboratorium metalografi mahal setiap kali melihat komponen rusak tanpa memeriksa bukti lapangan sederhana lebih dulu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>C. Batas Ranah terhadap Perancangan Mekanikal (Desain Ulang Geometri)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan rekomendasi koreksi lokal (seperti mengembalikan *fillet* ke gambar `3,0 mm`) dari perancangan ulang geometri penuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi).</p>
-
+  <p>Mampu mengenali kapan temuan analisis kegagalan harus diserahkan kepada insinyur perancangan mekanikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tanggung jawab analis kegagalan: membuktikan mengapa komponen gagal dan menyarankan arah perbaikan lokal; tanggung jawab desainer mekanikal: menghitung ulang dimensi poros, ketebalan flens, atau perubahan tipe bantalan beserta FEA.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (bantalan terkelupas (flaking akibat kontaminasi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Serah terima teknis: lampirkan profil beban aktual, nilai $K_f$, dan batas ruang *housing* sebagai masukan desain ulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah batas: jika komponen gagal **meskipun** sudah dibuat 100% sesuai gambar kerja dan dirawat benar, eskalasikan ke tim desain ulang penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem fraktografi membedakan getas, ulet, dan lelah pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kasus poros `d=45 mm` yang gagal karena `r=0,8 mm` melenceng dari gambar `r=3,0 mm`, cukup kembalikan ke desain asli. Namun bila poros sudah benar `r=3,0 mm` dan tetap retak lelah karena kapasitas produksi pabrik naik `40%`, serahkan perhitungan ulang diameter ke tim Perancangan Mekanikal. Latihan: Sebutkan satu contoh kasus baut yang wajib diserahkan ke desainer flens penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menegaskan batas cakupan tertulis di awal berkas Buku 57.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bantalan terkelupas (flaking akibat kontaminasi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan cabang Material dan Metalurgi dengan Konstruksi dan Perancangan Mekanikal. Sumber: Budynas & Nisbett (2020), Ch. 7–8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SEM-EDS membaca morfologi patahan dan komposisi lokal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengubah diameter poros atau jumlah baut secara sepihak di bengkel tanpa persetujuan analisis tegangan perancang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>D. Batas Ranah terhadap Manajemen Perawatan dan RCM</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan identifikasi pelajaran pencegahan teknis dari penyusunan program pemeliharaan pabrik menyeluruh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Pada akhir subbab, pembaca sanggup membedakan bantalan terkelupas (flaking akibat kontaminasi) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi).</p>
-
+  <p>Mampu menyiapkan keluaran analisis kegagalan agar siap dimasukkan ke sistem RCM oleh tim perawatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi) dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Keluaran Buku 57: mode kegagalan (ISO 15243), interval tanda awal, parameter verifikasi (torsi, ISO 4406, *radius gauge*); keluaran tim RCM: penentuan strategi PM/PdM, penjadwalan CMMS, stok suku cadang, dan anggaran tahunan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bantalan terkelupas (flaking akibat kontaminasi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — bantalan terkelupas (flaking akibat kontaminasi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kesesuaian format: setiap pelajaran pencegahan Bab 12 diformat agar langsung dapat diterjemahkan menjadi tugas pemeliharaan berbasis kondisi (*task*). </p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bantalan terkelupas (flaking akibat kontaminasi) bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bantalan terkelupas (flaking akibat kontaminasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah serah terima: bagikan kartu kasus Bab 4E, 7E, dan 10E beserta nilai ambang verifikasinya kepada *reliability engineer*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) diambil kasus yang memuat bantalan terkelupas (flaking akibat kontaminasi), lalu bantalan terkelupas (flaking akibat kontaminasi) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bantalan terkelupas (flaking akibat kontaminasi) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bantalan terkelupas (flaking akibat kontaminasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Ambang teknis `ISO 4406 ≤ 16/14/11` dan pemeriksaan *desiccant breather* dari Buku 57 diteruskan ke tim RCM untuk ditetapkan jadwal inspeksi bulanan di sistem CMMS pabrik. Latihan: Mengapa insinyur kegagalan harus memberikan *nilai ambang angka* dan bukan sekadar kalimat 'rutin cek oli' kepada tim perawatan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metodologi FMECA/RCM penuh (ranah Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) dengan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bantalan terkelupas (flaking akibat kontaminasi) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi) dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bantalan terkelupas (flaking akibat kontaminasi) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Unsur istilah yang menyusunnya (bantalan terkelupas (flaking akibat kontaminasi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bantalan terkelupas (flaking akibat kontaminasi) diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bantalan terkelupas (flaking akibat kontaminasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bantalan terkelupas (flaking akibat kontaminasi) dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada bantalan terkelupas (flaking akibat kontaminasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bantalan terkelupas (flaking akibat kontaminasi) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bantalan terkelupas (flaking akibat kontaminasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)") dan subbab berikutnya ("Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bantalan terkelupas (flaking akibat kontaminasi) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan cabang Material dan Metalurgi dengan cabang Rekayasa Terapan dan Keandalan. Sumber: ISO 15243 (2017); ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bantalan terkelupas (flaking akibat kontaminasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap seluruh rekomendasi teknis gagal berjalan hanya karena analis tidak langsung mengubah jadwal CMMS sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi)</h3></summary>
-
+  <summary><h3>E. Peta Sumber Belajar Lanjutan dan Standar Referensi Utama</h3></summary>
+  <p><strong>Catatan:</strong> Mengarahkan pembaca pada referensi resmi terbaru untuk memperdalam analisis kegagalan komponen mekanikal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan terkelupas (flaking akibat kontaminasi) secara tepat dalam rangkaian batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bantalan terkelupas (flaking akibat kontaminasi) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memilih standar atau bab buku acuan yang tepat saat menghadapi kasus industri baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bantalan terkelupas (flaking akibat kontaminasi) dalam batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi)</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rujukan inti: *ASM Handbook Vol. 11: Failure Analysis and Prevention* (2021); *ISO 15243:2017* (bantalan); *ISO 898-1:2013* (baut baja); *Shigley's Mechanical Engineering Design* (Budynas & Nisbett, 2020).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bantalan terkelupas (flaking akibat kontaminasi) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Unsur istilah yang menyusunnya (bantalan terkelupas (flaking akibat kontaminasi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prinsip keterbaruan: selalu periksa status revisi terakhir standar ISO/ASTM sebelum dipakai dalam audit resmi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bantalan terkelupas (flaking akibat kontaminasi) bertumpu pada pakem kelompok ini: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bantalan terkelupas (flaking akibat kontaminasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah rujukan: gunakan ISO 15243 sebagai kamus resmi bantalan, ISO 898-1 untuk verifikasi sifat mekanis baut, dan ASM Vol. 11 untuk panduan fraktografi lengkap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) diambil kasus yang memuat bantalan terkelupas (flaking akibat kontaminasi), lalu bantalan terkelupas (flaking akibat kontaminasi) dikerjakan mengikuti pakem fraktografi membedakan getas, ulet, dan lelah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bantalan terkelupas (flaking akibat kontaminasi) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bantalan terkelupas (flaking akibat kontaminasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Saat menghadapi kerusakan baut `M20` yang tidak lazim pada suhu tinggi, mulailah dari verifikasi kelas `ISO 898-1:2013` (batas suhu ruang) lalu periksa standar pengencang suhu tinggi relevan serta bab *Fastener Failures* di ASM Vol. 11 (2021). Latihan: Sebutkan satu standar yang harus dicek untuk menentukan apakah sebuah bantalan rusak akibat *electrical erosion*.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memuat daftar pustaka lengkap seluruh disiplin Teknik Mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan bantalan terkelupas (flaking akibat kontaminasi)" sebagai bekal masuk; tanpa bekal itu, bantalan terkelupas (flaking akibat kontaminasi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bantalan terkelupas (flaking akibat kontaminasi) dengan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi panduan belajar berkelanjutan sebelum penutup Buku 57. Sumber: ASM Handbook Vol. 11 (2021); ISO 15243 (2017); ISO 898-1 (2013); Budynas & Nisbett (2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan potongan gambar blog internet tanpa label skala dan tanpa verifikasi standar resmi untuk menetapkan kesimpulan teknis.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan; Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan; Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Evaluasi Akhir dan Rencana Proyek Audit Komponen Nyata</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum kompetensi inti Buku 57 melalui proyek mini audit kegagalan mandiri dan refleksi profesional tentang peran bukti fisik dalam mencegah kecelakaan dan waktu henti industri.</p>
   <details>
-  <summary><h3>A. Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Daftar Cek Penguasaan Kompetensi Akhir Buku 57</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca memeriksa sendiri penguasaan konsep, kalkulasi, dan pembacaan bukti pada tiga kasus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menilai kesiapan diri pada enam indikator inti analisis kegagalan baut, bantalan, dan poros.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pelajaran pencegahan untuk tim pemeliharaan dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Indikator: (1) hitung $F_i$, $P_0$, faktor $K$ baut; (2) baca proporsi zona lelah vs patah akhir; (3) klasifikasi ISO 15243 & baca ISO 4406; (4) bedakan *dent* kontaminasi dari erosi listrik; (5) hitung $K_f$, $S_e$ *fillet* poros; (6) susun laporan berbukti & matriks perbaikan 4 dimensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelajaran pencegahan untuk tim pemeliharaan, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Standar penguasaan mandiri: mampu menjelaskan alasan teknis di balik tiap keputusan tanpa menghafal rumus secara buta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelajaran pencegahan untuk tim pemeliharaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah tinjau: beri tanda cek jujur pada 6 indikator; ulangi subbab terkait jika masih ada perhitungan atau tanda visual yang ragu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan yang memuat pelajaran pencegahan untuk tim pemeliharaan: diketahui dan ditanyakan ditulis lebih dulu, pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda diterapkan pada pelajaran pencegahan untuk tim pemeliharaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelajaran pencegahan untuk tim pemeliharaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bila pembaca masih bingung membedakan `16 ratchet marks` pada poros dari *striation* mikroskopis SEM, tinjau kembali Bab 3D dan Bab 9A. Latihan: Pilih satu indikator tersulit bagi Anda dan kerjakan ulang contoh hitungnya dengan angka sendiri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan ujian sertifikasi profesional analisis kegagalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelajaran pencegahan untuk tim pemeliharaan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem SEM-EDS membaca morfologi patahan dan komposisi lokal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelajaran pencegahan untuk tim pemeliharaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Pokok hubungan dasar pelajaran pencegahan untuk tim pemeliharaan pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pelajaran pencegahan untuk tim pemeliharaan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem fraktografi membedakan getas, ulet, dan lelah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meninjau capaian dari Bab 1 hingga Bab 17. Sumber: ASM Handbook Vol. 11 (2021).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pelajaran pencegahan untuk tim pemeliharaan, kekeliruan khas pembaca adalah tertukar antara pelajaran pencegahan untuk tim pemeliharaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melangkah ke proyek lapangan tanpa memverifikasi kemampuan dasar membaca batas cakupan dan standar ISO terkait.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>B. Panduan Proyek Mini: Bedah Satu Komponen Bekas di Bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Mengajak pembaca mempraktikkan alur pengamatan visual, pengukuran geometri, dan hipotesis pada satu komponen gagal nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyusun laporan singkat 2 halaman lengkap dengan foto berskala dan daftar perbaikan terukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Objek pilihan: satu baut patah bekas, satu bantalan bekas berisik/terkelupas, atau satu poros bekas aus/retak yang aman diambil dari kotak besi tua bengkel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelajaran pencegahan untuk tim pemeliharaan sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Pembaca dikenalkan pada kosakata pokoknya — pelajaran pencegahan untuk tim pemeliharaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Format wajib: foto konteks + foto detail berskala, pengukuran kunci (diameter, *radius*, atau kekerasan bila tersedia), hipotesis utama + satu hipotesis pembanding, dan 3 rekomendasi pencegahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelajaran pencegahan untuk tim pemeliharaan diringkas oleh pakem kelompok berikut: SEM-EDS membaca morfologi patahan dan komposisi lokal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelajaran pencegahan untuk tim pemeliharaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah kerja: (1) ambil foto sebelum dibersihkan; (2) ukur dimensi relevan; (3) cocokkan gejala terhadap Bab 3/6/9; (4) tulis kesimpulan hati-hati sesuai batas bukti (Bab 14C).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelajaran pencegahan untuk tim pemeliharaan dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada pelajaran pencegahan untuk tim pemeliharaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelajaran pencegahan untuk tim pemeliharaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelajaran pencegahan untuk tim pemeliharaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Proyek mini pada bantalan pompa air bekas mendokumentasikan karat jarak antar bola (*standstill corrosion*) di sisi cincin bawah, lalu menyarankan perbaikan *seal* air dan pengeringan ruang simpan. Latihan: Pilih satu komponen bekas yang aman diakses dan lengkapi 4 bagian laporan singkatnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mewajibkan pengujian laboratorium SEM merusak bila alat tidak tersedia; nyatakan batas buktinya secara jujur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem fraktografi membedakan getas, ulet, dan lelah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelajaran pencegahan untuk tim pemeliharaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Pada akhir subbab, pembaca sanggup membedakan pelajaran pencegahan untuk tim pemeliharaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: fraktografi membedakan getas, ulet, dan lelah; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelajaran pencegahan untuk tim pemeliharaan, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Istilah penyusunnya — pelajaran pencegahan untuk tim pemeliharaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelajaran pencegahan untuk tim pemeliharaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan yang memuat pelajaran pencegahan untuk tim pemeliharaan: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada pelajaran pencegahan untuk tim pemeliharaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelajaran pencegahan untuk tim pemeliharaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelajaran pencegahan untuk tim pemeliharaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan teori buku ke pengamatan nyata sehari-hari. Sumber: ASM Handbook Vol. 11 (2021); ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelajaran pencegahan untuk tim pemeliharaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis pantai (beach marks) pada patahan menandai kelelahan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat kesimpulan 'pasti cacat pabrik' tanpa melakukan satu pun pengukuran atau foto perbandingan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan</h3></summary>
-
+  <summary><h3>C. Rubrik Penilaian Mandiri Laporan Analisis Kegagalan</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan 5 kriteria objektif untuk menilai kualitas laporan proyek mini maupun laporan kerja nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelajaran pencegahan untuk tim pemeliharaan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelajaran pencegahan untuk tim pemeliharaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengevaluasi apakah sebuah laporan analisis kegagalan layak diterima untuk rapat teknis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pelajaran pencegahan untuk tim pemeliharaan dalam sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; dimensi hitung terkait: garis pantai (beach marks) pada patahan menandai kelelahan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lima kriteria (bobot merata): (1) Kualitas foto & skala, (2) Akurasi perhitungan & standar, (3) Pemisahan fakta vs dugaan, (4) Kedalaman penolakan hipotesis alternatif, (5) Ketepatan ukuran rekomendasi 4 dimensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelajaran pencegahan untuk tim pemeliharaan dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (pelajaran pencegahan untuk tim pemeliharaan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai lulus praktis: tidak ada klaim tanpa bukti dan minimal satu hipotesis alternatif telah diuji secara rasional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelajaran pencegahan untuk tim pemeliharaan bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelajaran pencegahan untuk tim pemeliharaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah uji: minta rekan kerja membaca laporan Anda dan tanyakan 'di bagian mana buktinya paling lemah?'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan diambil kasus yang memuat pelajaran pencegahan untuk tim pemeliharaan, lalu pelajaran pencegahan untuk tim pemeliharaan dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelajaran pencegahan untuk tim pemeliharaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelajaran pencegahan untuk tim pemeliharaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sebuah laporan mendapat nilai tinggi bila dengan jujur menulis 'kadar `Si` oli tidak tersedia karena sampel lama terbuang, sehingga kesimpulan kontaminasi didasarkan pada *dent* mengilap merata'. Latihan: Nilai satu paragraf kesimpulan laporan lama Anda memakai 5 kriteria rubrik ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup audit akreditasi laboratorium ISO/IEC 17025 penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pelajaran pencegahan untuk tim pemeliharaan" sebagai bekal masuk; tanpa bekal itu, pelajaran pencegahan untuk tim pemeliharaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan untuk dipakai pada bab berikutnya, "Studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pelajaran pencegahan untuk tim pemeliharaan dengan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kualitas keluaran Bab 14 dan proyek Bab 18B. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai bagus sebuah laporan hanya karena tebal dan penuh istilah asing meski kesimpulannya tidak didukung foto atau angka.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kesalahan Berpikir Klasik yang Wajib Ditinggalkan Analis</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan lima jebakan paling sering ditemukan pada investigasi pemula agar tidak terulang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengenali dan mengoreksi lima pola pikir keliru selama menyelidiki kerusakan mesin.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima jebakan: (1) menganggap komponen termahal/terhancur sebagai pemicu utama; (2) menyalahkan baja sebelum cek *preload*/oli/*fillet*; (3) mencuci bukti sebelum difoto; (4) menaikkan kelas baja secara buta (*over-engineering*); (5) menutup kasus tanpa verifikasi data pasca-perbaikan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengingat ringkas: di ketiga kasus Buku 57, **disiplin perakitan, kebersihan, dan pemesinan** adalah benteng pertahanan utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah refleksi: jadikan 5 larangan ini sebagai daftar periksa mental sebelum menandatangani laporan kegagalan apa pun.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menghentikan kebiasaan menggosok permukaan patahan dengan sikat kawat baja sebelum difoto sudah menyelamatkan lebih banyak informasi forensik daripada menambah perangkat mahal di laboratorium. Latihan: Jebakan mana dari kelima butir tersebut yang paling sering Anda jumpai di tempat kerja atau bengkel praktikum?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan kajian etika profesi insinyur secara luas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum peringatan kesalahan umum dari Bab 1–17. Sumber: ASM Handbook Vol. 11 (2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengalaman bertahun-tahun membuat seorang analis kebal terhadap bias konfirmasi dan lompatan kesimpulan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Refleksi Akhir: Mendengarkan Pesan dari Logam yang Gagal</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 57 dengan sudut pandang rekayasa bahwa setiap patahan dan pengelupasan menyimpan jejak sejarah beban, panas, dan disiplin manusia yang dapat dipelajari untuk mencegah kecelakaan berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu merangkum nilai utama analisis kegagalan sebagai investasi keselamatan, keandalan, dan efisiensi industri.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sintesis tiga komponen: baut mengajari disiplin *preload* dan gesekan; bantalan mengajari disiplin kebersihan dan penyegelan; poros mengajari disiplin geometri detail dan inspeksi bengkel.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak memerlukan persamaan tambahan; penutup reflektif yang terikat pada praktik lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penutup: simpan kartu kasus Bab 4E, 7E, 10E, serta daftar cek Bab 12F sebagai buku saku kerja saat mendampingi inspeksi *overhaul*.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ketika satu baut M12 putus, satu bantalan 52100 terkelupas, atau satu poros 4140 retak di *fillet*, tujuan akhir insinyur bukanlah mencari siapa yang disalahkan, melainkan membaca bukti fisiknya secara jujur lalu memperbaiki sistem agar mesin berikutnya beroperasi lebih lama dan lebih aman. Latihan: Tulis satu komitmen praktis yang akan Anda terapkan saat merakit atau memeriksa sambungan baut, bantalan, atau poros berikutnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup secara utuh Buku 57 tanpa membuka materi buku baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Akhir resmi Blueprint Buku 57 (Rumpun Pengujian Material dan Analisis Kegagalan, Cabang Material dan Metalurgi, Bidang 02 Teknik Mesin). Sumber: ASM Handbook Vol. 11 (2021); ISO 15243 (2017); ISO 898-1 (2013); Budynas & Nisbett (2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan kegagalan komponen hanya sebagai rutinitas 'ganti baru lalu jalan lagi' sehingga peluang perbaikan keandalan hilang selamanya.</p>
+  </details>
 </details>
 
-<details>
-<summary><h2>Bab 19: Studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini; Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah; Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue); Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — kasus nyata: baut utama putus (preload kurang; fatigue) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem uji impak Charpy mengukur ketangguhan dan suhu transisi diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab berikutnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kasus nyata: baut utama putus (preload kurang, fatigue) meletakkan bekal bagi seluruh rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: uji impak Charpy mengukur ketangguhan dan suhu transisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus nyata: baut utama putus (preload kurang, fatigue) sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus nyata: baut utama putus (preload kurang, fatigue) diringkas oleh pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kasus nyata: baut utama putus (preload kurang, fatigue) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus nyata: baut utama putus (preload kurang dari awal sampai akhir: rumusan soal, penerapan pakem garis pantai (beach marks) pada patahan menandai kelelahan pada kasus nyata: baut utama putus (preload kurang, fatigue), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus nyata: baut utama putus (preload kurang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus nyata: baut utama putus (preload kurang, fatigue) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab sebelumnya ("Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kasus nyata: baut utama putus (preload kurang, fatigue) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem SEM-EDS membaca morfologi patahan dan komposisi lokal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus nyata: baut utama putus (preload kurang, fatigue) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus nyata: baut utama putus (preload kurang, fatigue) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan kasus nyata: baut utama putus (preload kurang dari fatigue) dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kasus nyata: baut utama putus (preload kurang pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; dimensi hitung terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Pembaca dikenalkan pada kosakata pokoknya — kasus nyata: baut utama putus (preload kurang; fatigue) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem SEM-EDS membaca morfologi patahan dan komposisi lokal diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah") dan subbab berikutnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kasus nyata: baut utama putus (preload kurang, fatigue) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak; kerangka kerja terkait: SEM-EDS membaca morfologi patahan dan komposisi lokal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: uji impak Charpy mengukur ketangguhan dan suhu transisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata dengan pakem garis pantai (beach marks) pada patahan menandai kelelahan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kasus nyata: baut utama putus (preload kurang, fatigue), kekeliruan khas pembaca adalah tertukar antara kasus nyata: baut utama putus (preload kurang dan fatigue), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; kerangka kerja terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: fraktografi membedakan getas, ulet, dan lelah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kasus nyata: baut utama putus (preload kurang, fatigue) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata dengan pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kasus nyata: baut utama putus (preload kurang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kasus nyata: baut utama putus (preload kurang, fatigue), dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fraktografi membedakan getas, ulet, dan lelah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kasus nyata: baut utama putus (preload kurang, fatigue).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata yang memuat kasus nyata: baut utama putus (preload kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak diterapkan pada kasus nyata: baut utama putus (preload kurang, fatigue) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kasus nyata: baut utama putus (preload kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kasus nyata: baut utama putus (preload kurang, fatigue), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)") dan subbab berikutnya ("Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kasus nyata: baut utama putus (preload kurang, fatigue) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fraktografi membedakan getas, ulet, dan lelah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang, fatigue)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus nyata: baut utama putus (preload kurang, fatigue) secara tepat dalam rangkaian studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kasus nyata: baut utama putus (preload kurang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kasus nyata: baut utama putus (preload kurang dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata</li>
-    <li>Pokok fatigue) pada subbab ini</li>
-    <li>Kerangka: uji impak Charpy mengukur ketangguhan dan suhu transisi; dimensi hitung terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kasus nyata: baut utama putus (preload kurang, fatigue) dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Unsur istilah yang menyusunnya (kasus nyata: baut utama putus (preload kurang; fatigue)) diurai lebih dulu, sebab kekeliruan pada studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kasus nyata: baut utama putus (preload kurang, fatigue) bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kasus nyata: baut utama putus (preload kurang, fatigue) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata diambil kasus yang memuat kasus nyata: baut utama putus (preload kurang, lalu kasus nyata: baut utama putus (preload kurang, fatigue) dikerjakan mengikuti pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kasus nyata: baut utama putus (preload kurang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kasus nyata: baut utama putus (preload kurang, fatigue) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kasus nyata: baut utama putus (preload kurang, fatigue)" sebagai bekal masuk; tanpa bekal itu, kasus nyata: baut utama putus (preload kurang, fatigue) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan studi kasus: kasus nyata: baut utama putus (preload kurang, fatigue) pada sistem nyata dengan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Kegagalan: Baut, Bantalan, dan Poros" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Pengujian Material dan Analisis Kegagalan). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengujian Material dan Analisis Kegagalan — NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: SEM-EDS membaca morfologi patahan dan komposisi lokal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros dengan pakem garis pantai (beach marks) pada patahan menandai kelelahan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda; dimensi hitung terkait: fraktografi membedakan getas, ulet, dan lelah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: uji impak Charpy mengukur ketangguhan dan suhu transisi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kekerasan Rockwell, Vickers, Brinell untuk skala berbeda pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: garis pantai (beach marks) pada patahan menandai kelelahan; dimensi hitung terkait: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: SEM-EDS membaca morfologi patahan dan komposisi lokal. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: garis pantai (beach marks) pada patahan menandai kelelahan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem uji impak Charpy mengukur ketangguhan dan suhu transisi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis pantai (beach marks) pada patahan menandai kelelahan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SEM-EDS membaca morfologi patahan dan komposisi lokal; kerangka kerja terkait: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengujian Material dan Analisis Kegagalan: fraktografi membedakan getas, ulet, dan lelah. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: uji impak Charpy mengukur ketangguhan dan suhu transisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV; kerangka kerja terkait: NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengujian Material dan Analisis Kegagalan: kekerasan Rockwell, Vickers, Brinell untuk skala berbeda. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: estimasi Pavlina-Van Tyne: TS = -99,8 + 3,734 x HV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem NDT: ultrasonik, magnetik, penetran, radiografi tanpa merusak diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus Kegagalan: Baut, Bantalan, dan Poros. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pengujian Material dan Analisis Kegagalan. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem garis pantai (beach marks) pada patahan menandai kelelahan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
