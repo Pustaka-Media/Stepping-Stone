@@ -2,1620 +2,4096 @@
 
 <h2>Daftar Bab Buku 26</h2>
 
-<p><strong>Catatan:</strong> Blueprint Produksi Ebook Bidang 04 (KELISTRIKAN) — Cabang Instalasi, Proteksi, dan Keselamatan Listrik, Rumpun Kode dan Standar Instalasi Listrik: NEC dan IEC 60364 (Buku 26, No. 73). Edisi ini disusun menggunakan seri terbaru IEC 60364-4 (4-41:2005+AMD1:2017, 4-42:2024, 4-43:2023, dan 4-44:2024).</p>
-<p><strong>Batas Cakupan:</strong> Pendalaman teknis dan perhitungan rekayasa IEC 60364-4 meliputi proteksi kejut listrik (Part 4-41: basic/fault/additional protection, ADS pada TN/TT/IT, Tabel 41.1, SELV/PELV, separasi listrik, ikatan tambahan), proteksi efek termal (Part 4-42:2024: kebakaran, luka bakar, panas berlebih, BE2, AFDD, Cl. 425 kebakaran arus gangguan, Cl. 427 busur internal panel), proteksi arus lebih (Part 4-43:2023: beban lebih IB ≤ In ≤ IZ dan I2 ≤ 1,45 IZ, hubung singkat I²t ≤ k²S², nilai k, netral/harmonik triplen, konduktor paralel), proteksi gangguan tegangan dan EMI (Part 4-44:2024: TOV Cl. 442, SPD AC/DC Cl. 443, EMI/mesh bonding Cl. 444, undervoltage Cl. 445), serta rekayasa pemilihan RCD (Tipe AC, A, F, B, sensitivitas, dan selektivitas). TIDAK membahas arsitektur pasal NEC/NFPA 70 (Buku 22), gambaran umum struktur seri IEC 60364 (Buku 23), perbandingan NEC vs IEC (Buku 24), prinsip fundamental IEC 60364-1 (Buku 25), pemilihan dan pemasangan peralatan IEC 60364-5 (Buku 27), maupun verifikasi pengujian IEC 60364-6 dan adopsi nasional PUIL/SNI 0225:2020 (Buku 28–33).</p>
-
-
+<p><strong>Batas Cakupan:</strong> Protection against electric shock (Part 4-41); thermal effects (4-42); overcurrent (4-43); voltage disturbances (4-44); RCD selection. TIDAK membahas instalasi equipment (dibahas di Buku 27, rumpun Kode dan Standar Instalasi Listrik: NEC dan IEC 60364)</p>
 
 <details>
-<summary><h2>Bab 1: Posisi, Evolusi Edisi, dan Peta Arsitektur IEC 60364-4</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menempatkan IEC 60364-4 dalam struktur seri IEC 60364, mencatat edisi empat bagiannya yang menjadi acuan, serta memetakan hubungan proteksi terhadap ancaman dan batas antarbagiannya. Pembahasan dibatasi pada arsitektur, koordinasi, dan contoh pengantar; desain instalasi terperinci, pemilihan peralatan, serta verifikasi berada di luar cakupan bab ini.</p>
+<summary><h2>Bab 1: Arsitektur, Prinsip, dan Ruang Lingkup IEC 60364 Bagian 4</h2></summary>
+
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan posisi Bagian 4 dalam ekosistem seri IEC 60364 sebagai panduan utama proteksi keselamatan pada instalasi listrik tegangan rendah. Pembahasan mencakup keterkaitan Bagian 4 dengan Bagian 1, 5, 6, dan 7, klasifikasi bahaya Bagian 4-41 hingga 4-44 dan 4-45, peran kondisi pengaruh eksternal, serta pemisahan cakupan tegas dari pemasangan peralatan di Buku 27.</p>
 
   <details>
-  <summary><h3>A. Posisi Part 4 dalam Struktur Standar dan Koordinasi TC 64</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memetakan fungsi persyaratan proteksi Part 4 dan kaitannya dengan pekerjaan teknis IEC/TC 64.</p>
+  <summary><h3>A. Posisi Bagian 4 dalam Struktur Seri IEC 60364</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengelompokkan empat bagian IEC 60364-4 menurut ancaman yang dikendalikan dan menunjukkan satu antarmuka koordinasi teknis untuk tiap bagian.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-41 menetapkan persyaratan proteksi terhadap kejut listrik, termasuk pemutusan suplai otomatis (ADS); 2. IEC 60364-4-42 mengatur proteksi terhadap efek termal dan risiko kebakaran; 3. IEC 60364-4-43 menetapkan proteksi terhadap arus lebih; 4. IEC 60364-4-44 menangani gangguan tegangan dan gangguan elektromagnetik; 5. IEC/TC 64 mengembangkan standar instalasi listrik tegangan rendah, termasuk koordinasi persyaratan keselamatan dalam seri IEC 60364.</p>
-  <h4>Definisi &amp; notasi</h4><p>Part adalah bagian bernomor dalam seri standar; ADS adalah automatic disconnection of supply atau pemutusan suplai otomatis; TC adalah technical committee; U<sub>0</sub> ialah tegangan nominal terhadap bumi dalam volt (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi ancaman yang hendak dikendalikan; 2. petakan ancaman ke bagian terkait: kejut ke 4-41, termal ke 4-42, arus lebih ke 4-43, dan gangguan tegangan/EMI ke 4-44; 3. tandai antarmuka antarproteksi; 4. periksa persyaratan rinci pada klausul bagian yang bersangkutan sebelum menetapkan rancangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sirkit TN dengan U<sub>0</sub> = 230 V memerlukan waktu pemutusan maksimum 0,4 s untuk kondisi yang termasuk Table 41.1 IEC 60364-4-41; hasil pemetaan arsitektur: persyaratan waktu tersebut berada di 4-41, bukan di 4-43. Latihan: petakan proteksi kebakaran untuk lokasi dengan lebih dari 25 L cairan mudah terbakar ke bagian dan klausul yang tepat. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Table 41.1; IEC 60364-4-42:2024, Clause 421.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan arsitektur pasal NEC/NFPA 70 dalam Buku 22, gambaran umum Parts 1–6 dalam Buku 23, perbandingan NEC–IEC dalam Buku 24, atau definisi fundamental IEC 60364-1 dalam Buku 25. Pemilihan dan pemasangan peralatan diserahkan ke Buku 27; verifikasi diserahkan ke Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi peta awal untuk Subbab B yang membahas edisi, Subbab C yang mengelompokkan ancaman, serta Subbab D yang menguji koordinasinya pada satu sirkit.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh proteksi instalasi berada dalam 4-41 mengabaikan persyaratan termal, arus lebih, dan gangguan tegangan pada bagian lain. Menggunakan angka waktu pemutusan tanpa memeriksa jenis sistem pembumian dan kondisi sirkit dapat menghasilkan kriteria yang keliru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan bagaimana IEC 60364 Bagian 4 menerjemahkan prinsip dasar keselamatan menjadi persyaratan proteksi teknis yang terukur. (Sumber: [S1], [S2])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keterhubungan vertikal dari Bagian 1 (prinsip dasar) ke Bagian 4 (proteksi keselamatan), lalu ke Bagian 5 (pemilihan dan pemasangan peralatan).</li>
+    <li>Pembedaan antara aturan kinerja keselamatan (*performance requirements*) di Bagian 4 dan spesifikasi perangkat keras di Bagian 5.</li>
+    <li>Peran Bagian 6 (verifikasi awal dan berkala) untuk membuktikan bahwa seluruh ukuran proteksi Bagian 4 benar-benar aktif di lapangan.</li>
+    <li>Koordinasi dengan Bagian 7 untuk lokasi khusus yang memperketat batas tegangan sentuh atau waktu pemutusan Bagian 4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Proteksi keselamatan: Kumpulan tindakan teknis untuk melindungi manusia, ternak, dan harta benda dari bahaya listrik.</li>
+    <li>Persyaratan kinerja: Batas terukur seperti waktu pemutusan maksimum atau impedansi loop yang harus dicapai instalasi.</li>
+    <li>TC 64: Komite teknis IEC yang menyusun dan memelihara seri standar instalasi listrik tegangan rendah IEC 60364.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tidak ada rumus aljabar; gunakan alur desain empat langkah: identifikasi bahaya (Bagian 1) -&gt; tetapkan ukuran proteksi (Bagian 4) -&gt; pilih dan pasang peralatan (Bagian 5) -&gt; uji dan verifikasi (Bagian 6).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang perancang gedung rumah sakit harus menentukan batas waktu pemutusan sirkuit stopkontak 230 V. Pembaca memetakan standar mana yang dirujuk untuk nilai waktu (Bagian 4-41), pemilihan merk/kurva MCB (Bagian 5-53), dan metode uji impedansi loop (Bagian 6). Jawaban: batas 0,4 s dirujuk dari 4-41, gawai dipilih lewat 5-53, dan pengujian dilakukan lewat Bagian 6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas arsitektur normatif Bagian 4 secara umum; tidak membahas detail pemasangan mekanik peralatan atau pengawatan (dibahas di Buku 27).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka umum seri IEC 60364 dari Buku 23 dan Buku 25, serta menjadi fondasi bagi seluruh bab teknis Buku 26.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan batas kinerja proteksi Bagian 4 dengan panduan instalasi fisik peralatan di Bagian 5 sehingga verifikasi desain menjadi tidak fokus.</p>
   </details>
 
   <details>
-  <summary><h3>B. Jejak Edisi Empat Bagian Proteksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menata edisi acuan 4-41, 4-42, 4-43, dan 4-44 serta menandai perubahan penting yang perlu diperhitungkan saat membaca persyaratan.</p>
+  <summary><h3>B. Matriks Bahaya: Bagian 4-41, 4-42, 4-43, dan 4-44/445</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mencatat edisi yang digunakan untuk keempat bagian dan mengidentifikasi sedikitnya satu perubahan penting pada 4-42, 4-43, dan 4-44.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-41:2005+AMD1:2017 CSV adalah Ed. 5.1; 2. IEC 60364-4-42:2024 menggantikan edisi 2010+AMD1:2014 dan mencakup ketentuan baru tentang kebakaran akibat arus gangguan serta busur internal rakitan panel; 3. IEC 60364-4-43:2023 Ed. 4.0 menggantikan edisi 2008 dan memuat persyaratan arus lebih, netral, serta harmonik triplen; 4. IEC 60364-4-44:2024 Ed. 3.0 menggantikan edisi 2007 beserta amendemennya; 5. IEC 4-42:2024 diterbitkan pada November 2024.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ed. menyatakan edisi; AMD menandai amendemen; CSV ialah consolidated version; triplen adalah harmonik kelipatan tiga, misalnya orde ke-3, ke-9, dan ke-15.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Catat nomor bagian dan tahun edisi pada daftar acuan; 2. cocokkan amendemen atau edisi terkonsolidasi yang dirujuk; 3. identifikasi klausul yang berubah; 4. jangan menerapkan persyaratan edisi lama tanpa menilai penggantinya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jarak tahun antara edisi dasar 4-41 tahun 2005 dan amendemen 1 tahun 2017 adalah 2017 − 2005 = 12 tahun; acuan kerja tetap ditulis lengkap sebagai IEC 60364-4-41:2005+AMD1:2017 CSV, bukan hanya “IEC 2005”. Latihan: tuliskan urutan tahun edisi acuan 4-43 dan 4-44, lalu sebutkan dokumen terdahulu yang digantikan oleh masing-masing. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV; IEC 60364-4-43:2023, Ed. 4.0; IEC 60364-4-44:2024, Ed. 3.0.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menafsirkan seluruh klausul edisi sebelumnya dan tidak menggantikan pemeriksaan naskah standar resmi. Riwayat seri IEC 60364 secara menyeluruh berada di Buku 23; aspek NEC, definisi IEC 60364-1, pemilihan peralatan, dan verifikasi tetap berada di Buku 22, 24, 25, 27, dan 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menyediakan peta bagian; subbab ini menetapkan versi rujukan sebelum Subbab C menjelaskan kelompok ancaman dan Subbab D menerapkan persyaratan secara koordinatif.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan 4-42:2010+AMD1:2014 sebagai edisi acuan saat spesifikasi mensyaratkan edisi 2024 menimbulkan ketidakselarasan dokumen. Mengutip 4-44:2007 tanpa menyebut amendemen atau penggantinya mengaburkan dasar persyaratan yang dipakai.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan empat domain proteksi keselamatan utama dalam Bagian 4 beserta sumber risiko listrik yang ditangani masing-masing. (Sumber: [S3], [S6], [S8], [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian 4-41: Proteksi terhadap sengatan listrik akibat sentuh langsung (*basic protection*) maupun sentuh tak langsung (*fault protection*).</li>
+    <li>Bagian 4-42: Proteksi terhadap efek termal, luka bakar, kebakaran, dan degradasi material akibat panas atau busur listrik.</li>
+    <li>Bagian 4-43: Proteksi terhadap arus lebih, meliputi arus beban lebih (*overload*) dan arus hubung singkat (*short-circuit*).</li>
+    <li>Bagian 4-44 (dan Klausul 445): Proteksi terhadap gangguan tegangan sementara (TOV), transien/petir, EMI, dan tegangan kurang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Sengatan listrik: Efek fisiologis akibat aliran arus listrik yang melewati tubuh manusia atau ternak.</li>
+    <li>Efek termal: Kenaikan suhu berbahaya pada penghantar, isolasi, atau material sekitar akibat disipasi daya atau busur.</li>
+    <li>Gangguan tegangan: Penyimpangan amplitudo atau bentuk gelombang tegangan dari nilai nominal sistem dalam durasi mikrodetik hingga detik.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemetaan bahaya berbasis matriks: setiap sirkuit wajib diaudit terhadap minimal 4 gerbang (4-41 sengatan, 4-42 termal, 4-43 arus lebih, 4-44 tegangan).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan audit cepat: sebuah panel pompa air di ruang lembap mengalami isolasi kabel retak dan lonjakan tegangan saat petir. Sebutkan bagian IEC 60364-4 yang relevan untuk tiap risiko. Jawaban: isolasi retak memicu risiko sentuh (4-41) dan panas/busur (4-42), arus gangguan diatasi oleh (4-43), sedangkan lonjakan petir diatasi oleh (4-44).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memetakan domain Bagian 4; tidak mengulas detail proteksi petir eksternal pada struktur bangunan yang diatur dalam IEC 62305.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi daftar isi konseptual yang memandu Bab 2 hingga Bab 16 dalam buku ini.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pemasangan MCB saja sudah memenuhi seluruh Bagian 4, padahal MCB tidak memberikan proteksi tambahan sengatan 30 mA maupun proteksi surja transien.</p>
   </details>
 
   <details>
-  <summary><h3>C. Klasifikasi Ancaman: Kejut, Termal, Arus Lebih, dan Gangguan Tegangan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan empat kelompok ancaman dan menghubungkannya dengan bagian IEC 60364-4 serta contoh parameter pengendalinya.</p>
+  <summary><h3>C. Hubungan Pengaruh Eksternal (Kode BA, BD, BE) dengan Desain Proteksi</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan empat skenario gangguan dan memilih bagian IEC 60364-4 yang memuat persyaratan utamanya.</p>
-  <h4>Poin bahasan</h4><p>1. Kejut listrik: kontak langsung atau tidak langsung dan tindakan proteksi menurut 4-41; 2. efek termal: kebakaran, luka bakar, dan pemanasan berlebih menurut 4-42; 3. arus lebih: beban lebih serta hubung singkat menurut 4-43; 4. gangguan tegangan/EMI: tegangan lebih sementara, tegangan lebih transien, dan kompatibilitas elektromagnetik menurut 4-44; 5. 4-42:2024 Clause 421 mencakup risiko kebakaran dengan cairan mudah terbakar lebih dari 25 L.</p>
-  <h4>Definisi &amp; notasi</h4><p>Arus lebih mencakup arus beban lebih dan arus hubung singkat; TOV adalah temporary overvoltage; SPD adalah surge protective device; EMI adalah electromagnetic interference; L menyatakan liter dan A menyatakan ampere.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk pengujian termal konduktor pada kondisi yang memenuhi asumsi adiabatik, gunakan I<sup>2</sup>t ≤ k<sup>2</sup>S<sup>2</sup>, dengan I dalam A, t dalam s, S dalam mm<sup>2</sup>, dan k sesuai bahan serta isolasi. Urutan klasifikasi: 1. tentukan kejadian pemicu; 2. identifikasi pihak atau aset yang terancam; 3. pilih bagian utama; 4. periksa apakah ancaman yang sama memerlukan tindakan pada bagian lain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk konduktor tembaga berisolasi PVC dengan luas penampang S = 2,5 mm<sup>2</sup>, k = 115; batas integral termal ialah (115 × 2,5)<sup>2</sup> = 82 656,25 A<sup>2</sup>s. Hasil ini merupakan batas perhitungan adiabatik, bukan bukti bahwa alat proteksi tertentu pasti memenuhi syarat. Latihan: klasifikasikan ruang yang menyimpan 30 L cairan mudah terbakar dan sebutkan klausul utama yang perlu diperiksa. Sumber: IEC 60364-4-43:2023, Clause 434 dan Table 2; IEC 60364-4-42:2024, Clause 421.</p>
-  <h4>Batas Cakupan</h4><p>Nilai k di sini hanya dipakai untuk memperkenalkan pengelompokan ancaman arus lebih; penentuan kabel dan alat proteksi rinci tidak dibahas. Pembahasan tidak masuk ke IP dasar Buku 25, pemilihan peralatan Buku 27, atau pengujian instalasi Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab B menetapkan edisi yang menjadi dasar klasifikasi. Subbab ini menyiapkan pembaca untuk menelaah satu sirkit dengan beberapa ancaman sekaligus pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan kebakaran akibat pemanasan dengan kebakaran akibat arus gangguan dapat melewatkan perbedaan fokus klausul 4-42. Menganggap SPD menyelesaikan risiko kejut, beban lebih, dan semua gangguan tegangan mencampuradukkan fungsi proteksi yang berbeda.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan penyesuaian tingkat proteksi keselamatan Bagian 4 berdasarkan kondisi lingkungan, kemampuan pengguna, dan risiko kebakaran. (Sumber: [S1], [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kode BA (kompetensi orang): BA1 (orang biasa), BA4 (orang terampil), BA5 (orang berwenang) menentukan boleh tidaknya proteksi rintangan.</li>
+    <li>Kode BD (kondisi evakuasi darurat): BD2 (kepadatan tinggi sulit evakuasi), BD3 (gedung tinggi), BD4 (kepadatan tinggi dan tinggi).</li>
+    <li>Kode BE (sifat bahan yang diproses): BE2 menandai risiko kebakaran tinggi akibat debu, serat, atau cairan mudah terbakar.</li>
+    <li>Pengaruh kondisi basah/lembap (AD) terhadap penurunan ambang tegangan sentuh aman dan kebutuhan RCD sensitivitas tinggi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Pengaruh eksternal: Kondisi lingkungan atau pemanfaatan yang memengaruhi pemilihan ukuran proteksi dan karakteristik peralatan.</li>
+    <li>BA1: Kategori pengguna awam yang tidak memiliki pelatihan kelistrikan khusus.</li>
+    <li>BE2: Klasifikasi lokasi dengan risiko kebakaran karena keberadaan bahan mudah terbakar dalam jumlah signifikan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan keputusan pengaruh eksternal: jika kode lingkungan berada di tingkat kritis (misal BE2 atau BD4), maka persyaratan dasar 4-41/4-42 wajib diperketat dengan RCD ≤ 300 mA atau kabel tahan api.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: gudang penyimpanan kain dan kertas (kode BE2) dibandingkan ruang kantor biasa (BE1). Jelaskan perbedaan proteksi Bagian 4-42 yang wajib ditambahkan. Jawaban: gudang BE2 mewajibkan tindakan ekstra pencegahan kebakaran arus gangguan (misal RCD ≤ 300 mA) serta pertimbangan AFDD pada sirkuit akhir sesuai Klausul 422/425.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas pengaruh kode BA/BD/BE terhadap desain proteksi Bagian 4; tidak merinci peringkat mekanik IP/IK untuk pemilihan fisik kotak panel (lihat Buku 27).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Kode BE2 dan BD2–BD4 diterapkan secara langsung dalam Bab 7 dan Bab 8 (IEC 60364-4-42:2024).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan desain proteksi standar ruang kering (BA1/BE1) secara seragam pada gudang industri mudah terbakar atau area publik padat.</p>
   </details>
 
   <details>
-  <summary><h3>D. Koordinasi Persyaratan pada Sirkit Akhir 230/400 V</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperlihatkan cara membaca tuntutan beberapa bagian secara berurutan pada sirkit akhir TN 230 V tanpa menggantikan desain lengkap.</p>
+  <summary><h3>D. Hierarki Keandalan dan Prinsip Proteksi Berlapis</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memeriksa secara awal koordinasi ADS dan proteksi beban lebih menggunakan nilai sirkit yang diberikan.</p>
-  <h4>Poin bahasan</h4><p>1. ADS TN dinilai dengan Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub>; 2. waktu maksimum TN pada U<sub>0</sub> = 230 V adalah 0,4 s untuk kondisi Table 41.1; 3. koordinasi beban lebih memakai I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> dan I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub>; 4. penilaian termal dan bahaya kebakaran tetap memerlukan telaah 4-42; 5. perlindungan dari transien atau EMI dapat memerlukan pertimbangan 4-44.</p>
-  <h4>Definisi &amp; notasi</h4><p>Z<sub>s</sub> adalah impedansi loop gangguan dalam ohm (Ω); I<sub>a</sub> adalah arus yang menyebabkan operasi alat proteksi dalam ampere (A); U<sub>0</sub> adalah tegangan fase ke bumi dalam volt (V); I<sub>B</sub> adalah arus desain; I<sub>n</sub> adalah arus nominal alat proteksi; I<sub>Z</sub> adalah kemampuan hantar arus konduktor; I<sub>2</sub> adalah arus yang memastikan operasi efektif alat pada kondisi konvensional.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan sistem pembumian, U<sub>0</sub>, dan jenis sirkit; 2. periksa batas waktu pemutusan yang berlaku; 3. uji Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub>; 4. periksa I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> serta I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub>, lalu lanjutkan penilaian ancaman lain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sirkit TN 230 V memakai pemutus kurva C 16 A; untuk pemeriksaan awal yang konservatif, ambil I<sub>a</sub> = 10 × 16 = 160 A. Dengan Z<sub>s</sub> = 0,80 Ω, Z<sub>s</sub> × I<sub>a</sub> = 128 V ≤ 230 V, dan syarat impedansi terpenuhi pada pemeriksaan awal. Jika I<sub>B</sub> = 12 A, I<sub>n</sub> = 16 A, I<sub>Z</sub> = 20 A, serta I<sub>2</sub> = 23,2 A, maka 12 ≤ 16 ≤ 20 A dan 23,2 ≤ 29 A; pemeriksaan kurva waktu-arus aktual tetap diperlukan untuk memastikan waktu pemutusan. Latihan: hitung Z<sub>s</sub> maksimum untuk U<sub>0</sub> = 230 V dan I<sub>a</sub> = 100 A. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Table 41.1 dan persyaratan ADS TN; IEC 60364-4-43:2023, Clause 431.4.2.</p>
-  <h4>Batas Cakupan</h4><p>Contoh ini adalah pemeriksaan koordinasi awal, bukan rancangan final atau hasil verifikasi. Pemilihan kabel, pemutus, dan metode pemasangan berada di Buku 27; pengukuran dan verifikasi berada di Buku 28–33. Topik NEC/NFPA 70, perbandingan NEC–IEC, serta definisi fundamental IEC 60364-1 tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Subbab C memberi klasifikasi ancaman; subbab ini menggabungkan persyaratan yang relevan. Peta batas pada Subbab E menjelaskan bagian mana yang harus dirujuk untuk pekerjaan lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lolosnya syarat impedansi saja membuktikan waktu pemutusan aktual tanpa memeriksa karakteristik alat dapat menghasilkan kesimpulan keselamatan yang tidak lengkap. Menggunakan I<sub>n</sub> sebagai pengganti I<sub>a</sub> tanpa dasar karakteristik alat juga dapat membuat uji ADS tidak sah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang strategi proteksi keselamatan dengan lapisan pertahanan independen agar kegagalan tunggal tidak berakibat fatal. (Sumber: [S1], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi proteksi dasar (isolasi/selungkup) sebagai pertahanan pertama saat operasi normal.</li>
+    <li>Proteksi gangguan (ADS, isolasi ganda, separasi) sebagai pertahanan kedua saat terjadi kegagalan isolasi.</li>
+    <li>Proteksi tambahan (RCD ≤ 30 mA atau ikatan ekuipotensial suplemen) sebagai pengaman terakhir terhadap kelalaian pengguna.</li>
+    <li>Pengurangan risiko melalui koordinasi energi (batas let-through I²t) sebelum efek termal atau mekanis berkembang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Kegagalan tunggal (*single fault*): Kondisi rusaknya satu lapis proteksi utama, seperti terkelupasnya isolasi dasar.</li>
+    <li>Proteksi tambahan (*additional protection*): Tindakan ekstra yang tidak menggantikan proteksi dasar maupun gangguan, tetapi memperkecil risiko kematian.</li>
+    <li>Pertahanan berlapis: Arsitektur keselamatan yang mewajibkan minimal dua penghalang independen sebelum bahaya mencapai manusia.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prinsip probabilistik kualitatif: risiko fatal ≈ P(gagal lapis 1) × P(gagal lapis 2); tidak diperbolehkan mengandalkan RCD 30 mA sebagai satu-satunya proteksi tanpa isolasi dasar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: seorang teknisi ingin menghilangkan selungkup IP2X pada terminal terbuka di area umum karena sudah memasang RCD 30 mA di hulu. Nilai kepatuhannya menurut Bagian 4-41. Jawaban: tidak patuh, karena RCD ≤ 30 mA hanya berfungsi sebagai proteksi tambahan dan tidak boleh menggantikan proteksi dasar (isolasi atau selungkup IP2X/IPXXB).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjelaskan filosofi lapisan keselamatan Bagian 4; tidak mengulas metode pengujian reliabilitas statistik MTBF peralatan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi benang merah konsep untuk Bab 2 (4-41), Bab 6 (RCD 30 mA), dan Bab 15 (pemilihan tipe RCD).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan proteksi tambahan (RCD 30 mA) sebagai alasan untuk mengabaikan mutu isolasi dasar atau ikatan pembumian PE.</p>
   </details>
 
   <details>
-  <summary><h3>E. Antarmuka Part 4 dengan Parts 1, 5, 6, dan Standar Produk</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas kerja antara persyaratan proteksi Part 4, persyaratan umum instalasi, pemilihan peralatan, verifikasi, dan standar produk.</p>
+  <summary><h3>E. Batas Cakupan Terhadap Bagian 5 (Peralatan) dan Bagian 7 (Lokasi Khusus)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menempatkan satu pertanyaan desain pada dokumen yang tepat dan membedakan persyaratan instalasi dari standar produk.</p>
-  <h4>Poin bahasan</h4><p>1. Part 1 menyediakan kerangka dan prinsip umum instalasi, tanpa mengulang pembahasan definisi fundamental Buku 25; 2. Part 4 menetapkan hasil proteksi yang perlu dicapai terhadap ancaman; 3. Part 5 mengatur pemilihan dan pemasangan peralatan, termasuk seri 5-51 hingga 5-54; 4. Part 6 mengatur verifikasi instalasi; 5. standar produk seperti IEC 61008, IEC 61009, IEC 60898-1, IEC 60947-2, dan IEC 60269 menetapkan karakteristik produk dalam ruang lingkup masing-masing.</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar instalasi menetapkan persyaratan pada instalasi; standar produk menetapkan persyaratan pada produk; RCCB ialah residual current operated circuit-breaker tanpa proteksi arus lebih integral; RCBO menggabungkan proteksi arus sisa dan arus lebih; SPD ialah perangkat proteksi surja.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Rumuskan pertanyaan: hasil proteksi, pemilihan/pemasangan, karakteristik produk, atau verifikasi; 2. rujuk Part 4 untuk hasil proteksi; 3. rujuk Part 5 untuk penerapan peralatan dan Part 6 untuk verifikasi; 4. cocokkan jenis produk dengan standar produk yang sesuai, tanpa menganggap sertifikasi produk sebagai bukti otomatis kepatuhan instalasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: rancangan menyebut RCBO 16 A; pemetaan dokumen menghasilkan empat pemeriksaan berbeda: persyaratan ADS pada 4-41, proteksi arus lebih pada 4-43, pemilihan dan pemasangan pada seri Part 5, serta verifikasi pada Part 6. IEC 61009 adalah rujukan produk RCBO, sedangkan IEC 61008 merujuk RCCB. Hasil pemetaan: empat ranah persyaratan, bukan satu pemeriksaan produk. Latihan: petakan pertanyaan “apakah pemutus memenuhi karakteristik produk?” dan “apakah instalasi terpasang memenuhi persyaratan proteksi?” ke jenis dokumen yang tepat. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV; IEC 60364-4-43:2023; IEC 61008; IEC 61009.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini hanya memetakan batas rujukan. Tidak membahas arsitektur NEC/NFPA 70 dalam Buku 22, gambaran Parts 1–6 dalam Buku 23, perbandingan NEC–IEC dalam Buku 24, atau definisi fundamental dan IP dasar dalam Buku 25. Pemilihan serta erection equipment diserahkan ke Buku 27; verifikasi IEC 60364-6 dan PUIL/SNI 0225:2020 diserahkan ke Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab A memperkenalkan posisi Part 4, sedangkan Subbab B–D mengembangkan edisi, ancaman, dan koordinasi. Subbab ini menutup bab dengan jalur rujukan untuk pembahasan teknis sesudahnya.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan instalasi aman hanya karena perangkat memenuhi standar produknya mengabaikan pemilihan, pemasangan, dan koordinasi pada tingkat instalasi. Sebaliknya, mengutip persyaratan instalasi sebagai bukti karakteristik produk tidak menetapkan kesesuaian perangkat terhadap standar produk.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan garis batas tegas agar desain proteksi Bagian 4 tetap presisi tanpa tumpang tindih dengan pemilihan perangkat keras Bagian 5. (Sumber: [S1], [S12])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian 4 menetapkan nilai batas keselamatan (contoh: IΔn ≤ 30 mA, Zs maks, I²t ≤ k²S²), bukan metode pemasangan kabel fisik.</li>
+    <li>Bagian 5 (dibahas di Buku 27) mengatur pemilihan katalog perangkat, kapasitas hantar arus tabel kabel, radius tekuk, dan rakitan fisik.</li>
+    <li>Bagian 7 mengatur instalasi khusus seperti kamar mandi (701), kolam renang (702), lokasi medis (710), dan EV charging (722).</li>
+    <li>Cara merujuk klausul lintas bagian secara tertib pada dokumen spesifikasi teknik dan gambar kerja.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Instalasi khusus: Area dengan risiko lingkungan luar biasa yang mengubah nilai ambang Bagian 4 secara spesifik.</li>
+    <li>Koordinasi lintas bagian: Praktik menyinkronkan angka desain dari Bagian 4 dengan spesifikasi produk di Bagian 5.</li>
+    <li>Buku 27: Volume pasangan dalam rumpun ini yang membahas IEC 60364-5 untuk pemilihan dan pemasangan peralatan listrik.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan rujukan: gunakan klausa 4-4x untuk menjustifikasi syarat batas keselamatan, dan klausa 5-5x untuk memilih produk atau ukuran fisik peralatan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: dalam dokumen spesifikasi tertulis syarat "stopkontak kamar mandi wajib dilindungi RCD 30 mA dan memiliki rating IPX4". Pisahkan mana ranah Bagian 4 dan mana ranah Bagian 5/7. Jawaban: syarat proteksi tambahan RCD 30 mA berasal dari Bagian 4-41 (dan dipertegas 7-701), sedangkan peringkat selungkup IPX4 dan metode pemasangan fisiknya masuk ranah Bagian 5 dan 7-701.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas panduan pemasangan mekanis komponen listrik, metode pengawatan saluran, maupun isi rinci Bagian 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjamin batas buku ini selaras dengan transisi ke Buku 27 pada Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan rincian tata cara pemasangan tray kabel atau torsi baut terminal ke dalam perhitungan kepatuhan Bagian 4.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Prinsip Proteksi Kejut Listrik dan Hierarki IEC 61140 (IEC 60364-4-41)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas prinsip proteksi terhadap kejut listrik menurut IEC 61140 dan penerapannya dalam IEC 60364-4-41:2005+AMD1:2017 CSV (Ed. 5.1), termasuk pemilihan tindakan proteksi dan proteksi tambahan. Cakupan dibatasi pada kejut listrik; proteksi termal, arus lebih, tegangan lebih, pemilihan peralatan, dan verifikasi instalasi diserahkan kepada bab atau buku terkait.</p>
+<summary><h2>Bab 2: Fisiologi Sengatan Listrik dan Konsep Dasar Part 4-41</h2></summary>
 
-<details>
-<summary><h3>A. Hierarki Proteksi dan Peralihan Istilah Kontak</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memetakan terminologi kontak langsung dan tidak langsung ke proteksi dasar serta proteksi gangguan dalam hierarki IEC 61140.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengklasifikasikan setiap skenario kejut listrik sebagai kegagalan proteksi dasar, kegagalan proteksi gangguan, atau kegagalan gabungan, lalu menetapkan lapisan proteksi yang sesuai.</p>
-<h4>Poin bahasan</h4><p>1. IEC 61140 menetapkan prinsip umum proteksi terhadap kejut listrik melalui proteksi dasar dan proteksi gangguan; 2. Istilah kontak langsung dikaitkan dengan sentuhan bagian aktif dalam kondisi normal dan dikendalikan oleh proteksi dasar; 3. Istilah kontak tidak langsung dikaitkan dengan sentuhan bagian konduktif terbuka yang menjadi bertegangan akibat gangguan dan dikendalikan oleh proteksi gangguan; 4. IEC 60364-4-41 Klausul 410.3 membingkai pemilihan tindakan proteksi, sedangkan Klausul 411–414 merinci tindakan tersebut; 5. Proteksi tambahan tidak menggantikan proteksi dasar maupun proteksi gangguan.</p>
-<h4>Definisi &amp; notasi</h4><p>Proteksi dasar: tindakan yang mencegah sentuhan bagian aktif berbahaya dalam kondisi normal. Proteksi gangguan: tindakan yang membatasi bahaya saat terjadi gangguan isolasi. Bagian aktif: konduktor atau bagian konduktif yang dimaksudkan untuk dialiri arus dalam operasi normal. Bagian konduktif terbuka: bagian konduktif peralatan yang dapat tersentuh dan dapat menjadi bertegangan saat gangguan. Simbol U<sub>0</sub> menyatakan tegangan nominal AC ke bumi, dalam volt (V).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi bagian yang mungkin disentuh dan keadaan operasi yang menyebabkan sentuhan; 2. Tentukan apakah bahaya muncul saat kondisi normal atau akibat gangguan isolasi; 3. Tetapkan proteksi dasar untuk risiko sentuhan bagian aktif dan proteksi gangguan untuk risiko sentuhan bagian konduktif terbuka; 4. Periksa apakah tindakan proteksi bekerja bersama sebagai sistem dan apakah diperlukan proteksi tambahan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: badan logam mesin bertegangan 230 V terhadap bumi akibat gangguan isolasi. Sentuhan pada badan tersebut merupakan skenario kontak tidak langsung dalam istilah lama dan memerlukan proteksi gangguan; klasifikasi ini tidak menganggap badan mesin aman hanya karena tidak aktif saat operasi normal. Latihan: klasifikasikan sentuhan pada terminal aktif 230 V yang terbuka saat operasi normal, lalu sebutkan lapisan proteksi yang dituntut. Sumber: IEC 61140, prinsip proteksi dasar dan proteksi gangguan; IEC 60364-4-41:2005+AMD1:2017 CSV, Klausul 410.3 dan 411–414.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan arsitektur pasal NEC/NFPA 70 (Buku 22), gambaran seri IEC 60364 Parts 1–6 (Buku 23), perbandingan NEC–IEC (Buku 24), atau definisi fundamental IEC 60364-1 dan IP dasar (Buku 25). Pemilihan dan pemasangan peralatan berada di Buku 27; pengujian dan verifikasi berada di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi landasan untuk subbab B mengenai batas tegangan sentuh dan subbab C mengenai tindakan proteksi. Pemahaman tentang skenario sentuhan diperlukan sebelum memilih strategi pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap proteksi gangguan saja cukup untuk mencegah sentuhan bagian aktif saat kondisi normal; kedua jenis bahaya menuntut lapisan proteksi yang berbeda. Menganggap proteksi tambahan dapat menggantikan isolasi dasar atau pemutusan otomatis; perangkat tambahan tidak menghapus kewajiban proteksi utama.</p>
-</details>
-
-<details>
-<summary><h3>B. Batas Tegangan Sentuh dan Kondisi Lingkungan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menafsirkan nilai konvensional U<sub>L</sub> serta membatasi penggunaannya pada kondisi dan konteks proteksi yang tepat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai apakah tegangan sentuh berada di atas atau di bawah nilai konvensional 50 V AC atau 120 V DC, serta mengidentifikasi keadaan basah atau konduktif yang menuntut penilaian risiko lebih ketat.</p>
-<h4>Poin bahasan</h4><p>1. Nilai konvensional U<sub>L</sub> yang dirujuk untuk kondisi normal ialah 50 V AC atau 120 V DC tanpa riak; 2. Nilai tersebut bukan jaminan bahwa sentuhan selalu aman, karena arus melalui tubuh dipengaruhi jalur, durasi, dan kondisi kontak; 3. Kondisi basah, permukaan konduktif, atau kontak tubuh yang luas dapat meningkatkan risiko; 4. IEC 60364-4-41 Klausul 414 mengatur sistem SELV/PELV, sedangkan batas tegangan yang dipakai dalam rancangan harus diperiksa terhadap ketentuan tindakan proteksi terkait; 5. U<sub>L</sub> tidak menggantikan pemutusan otomatis saat kondisi instalasi mensyaratkannya.</p>
-<h4>Definisi &amp; notasi</h4><p>U<sub>L</sub>: batas tegangan sentuh konvensional, dalam volt (V). AC: tegangan bolak-balik nilai efektif (r.m.s.). DC tanpa riak: tegangan searah dengan riak yang tidak melampaui batas yang ditetapkan standar. Tegangan sentuh: beda potensial yang dapat muncul antara bagian konduktif yang disentuh serentak oleh seseorang.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan jenis tegangan dan ukurannya sebagai AC nilai efektif atau DC tanpa riak; 2. Bandingkan nilainya dengan U<sub>L</sub>: 50 V AC atau 120 V DC; 3. Identifikasi kondisi eksternal basah, kontak luas, atau permukaan konduktif; 4. Jika risiko meningkat, pilih tindakan proteksi yang memenuhi ketentuan instalasi, bukan sekadar menyimpulkan aman dari perbandingan tegangan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: suatu rangkaian SELV menghasilkan 24 V AC nilai efektif. Perbandingan 24 V &lt; 50 V menunjukkan tegangan berada di bawah nilai konvensional U<sub>L</sub> untuk AC; hasil ini tetap tidak membenarkan pengabaian persyaratan pemisahan sumber dan tata letak rangkaian SELV. Latihan: tentukan hasil perbandingan untuk 48 V DC tanpa riak terhadap U<sub>L</sub> DC, lalu nyatakan satu alasan kondisi basah tetap perlu ditinjau. Sumber: IEC 61140, nilai konvensional tegangan sentuh; IEC 60364-4-41:2005+AMD1:2017 CSV, Klausul 414.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kondisi lingkungan secara lengkap, tidak merinci pemilihan peralatan untuk lokasi khusus, dan tidak menggantikan ketentuan proteksi pada masing-masing sistem. Definisi dasar IEC 60364-1/IP berada di Buku 25; pemilihan dan pemasangan peralatan di Buku 27; verifikasi di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan klasifikasi bahaya yang menjadi dasar penilaian tegangan sentuh. Hasil penilaian di sini mendukung pemilihan SELV/PELV atau tindakan lain pada subbab C, serta strategi instalasi pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menyatakan setiap tegangan di bawah 50 V AC aman tanpa memperhatikan jalur arus dan keadaan basah; nilai konvensional bukan jaminan keselamatan untuk semua kondisi. Menyamakan nilai 120 V DC tanpa riak dengan 120 V AC; keduanya adalah batas untuk jenis tegangan yang berbeda.</p>
-</details>
-
-<details>
-<summary><h3>C. Empat Tindakan Proteksi dan Pemilihan Lapisan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini merangkum empat pendekatan proteksi kejut yang menjadi fokus bab dan membedakan prinsip kerja masing-masing.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih satu atau lebih tindakan proteksi dari empat pendekatan—ADS, isolasi ganda atau diperkuat, separasi listrik, dan SELV/PELV—berdasarkan skenario gangguan serta karakteristik rangkaian.</p>
-<h4>Poin bahasan</h4><p>1. ADS menghubungkan proteksi gangguan dengan pemutusan suplai otomatis sesuai Klausul 411; 2. Isolasi ganda atau diperkuat menyediakan pemisahan protektif tanpa bergantung pada konduktor proteksi peralatan Kelas II, sesuai Klausul 412; 3. Separasi listrik memakai sumber terpisah dan pemisahan rangkaian sesuai Klausul 413; 4. SELV dan PELV membatasi tegangan serta menetapkan persyaratan sumber dan pemisahan sesuai Klausul 414; 5. Pemilihan harus mempertimbangkan proteksi dasar dan proteksi gangguan, bukan hanya satu unsur rangkaian.</p>
-<h4>Definisi &amp; notasi</h4><p>ADS: automatic disconnection of supply, pemutusan suplai otomatis. PE: konduktor proteksi. SELV: sistem tegangan ekstra-rendah yang memenuhi persyaratan tegangan dan pemisahan protektif. PELV: sistem tegangan ekstra-rendah dengan satu titik yang dapat dibumikan sesuai ketentuan sistem. U<sub>0</sub>: tegangan nominal terhadap bumi, dalam volt (V).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan apakah risiko utamanya ialah sentuhan bagian aktif, gangguan isolasi, atau keduanya; 2. Pilih tindakan yang sesuai dengan Klausul 411, 412, 413, atau 414; 3. Untuk ADS, periksa syarat pemutusan dan batas waktu pada Klausul 411; 4. Pastikan pemisahan, pembumian, dan perangkat proteksi konsisten dengan jenis tindakan yang dipilih.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: rangkaian kendali 24 V DC tanpa riak menggunakan sumber yang memenuhi persyaratan SELV dan pemisahan protektif. Nilai 24 V DC lebih kecil daripada 120 V DC, sehingga batas tegangan konvensional terpenuhi; rancangan tetap harus memenuhi seluruh persyaratan sumber dan pemisahan SELV. Latihan: untuk peralatan Kelas II yang diberi suplai 230 V AC, identifikasi tindakan proteksi gangguan yang menjadi ciri konstruksinya dan klausul IEC 60364-4-41 yang relevan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Klausul 411–414.</p>
-<h4>Batas Cakupan</h4><p>Uraian ini tidak menghitung rancangan rinci perangkat proteksi, tidak membahas pemilihan dan pemasangan peralatan menurut IEC 60364-5-51/5-52/5-53/5-54 (Buku 27), dan tidak mencakup prosedur verifikasi IEC 60364-6 (Buku 28–33). Batas NEC/NFPA 70, gambaran umum Parts 1–6, dan perbandingan NEC–IEC tetap berada di Buku 22–24.</p>
-<h4>Keterkaitan</h4><p>Subbab A menjelaskan lapisan proteksi yang diperlukan, sedangkan subbab B memberi konteks batas tegangan. Pemahaman empat pendekatan ini menjadi prasyarat bagi evaluasi proteksi tambahan di subbab D dan pemilihan strategi di subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap SELV dan PELV identik; persyaratan pembumian dan susunan rangkaiannya berbeda. Menggunakan isolasi ganda sebagai alasan mengabaikan kerusakan mekanis atau persyaratan konstruksi; tindakan tersebut bergantung pada integritas isolasi protektif.</p>
-</details>
-
-<details>
-<summary><h3>D. Proteksi Tambahan sebagai Lapisan Pelengkap</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan fungsi RCD dan ikatan ekuipotensial tambahan sebagai proteksi pelengkap, bukan pengganti tindakan proteksi utama.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan kapan proteksi tambahan diperlukan pada sirkit umum atau khusus, serta memastikan perangkat dan batas penerapannya dinyatakan secara terukur.</p>
-<h4>Poin bahasan</h4><p>1. IEC 60364-4-41 Klausul 415.1 menetapkan proteksi tambahan dengan RCD berarus operasi sisa nominal tidak melebihi 30 mA pada kondisi yang ditentukan standar; 2. Klausul 415.2 mengatur ikatan ekuipotensial protektif tambahan sebagai tindakan pelengkap; 3. Proteksi tambahan menangani risiko sisa, termasuk kegagalan tindakan proteksi lain atau penggunaan yang tidak cermat; 4. Persyaratan sirkit khusus harus diperiksa pada klausul terkait, bukan digeneralisasi ke seluruh sirkit; 5. RCD tidak menggantikan proteksi arus lebih kecuali perangkat gabungan memang dirancang untuk fungsi tersebut.</p>
-<h4>Definisi &amp; notasi</h4><p>RCD: perangkat proteksi arus sisa. I<sub>Δn</sub>: arus operasi sisa nominal, dalam miliampere (mA). Ikatan ekuipotensial tambahan: hubungan protektif antara bagian konduktif yang dapat disentuh serentak untuk mengurangi beda potensial berbahaya. RCCB: RCD tanpa proteksi arus lebih terpadu; RCBO: RCD dengan proteksi arus lebih terpadu.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi apakah sirkit atau lokasi termasuk kategori yang mewajibkan RCD tambahan; 2. Bila ketentuan 30 mA berlaku, pilih RCD dengan I<sub>Δn</sub> &le; 30 mA; 3. Pastikan koordinasi dengan tindakan proteksi utama dan jenis beban; 4. Evaluasi kebutuhan ikatan ekuipotensial tambahan menurut Klausul 415.2.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: RCD dengan I<sub>Δn</sub> = 30 mA memenuhi batas maksimum I<sub>Δn</sub> &le; 30 mA untuk proteksi tambahan pada sirkit yang memang diwajibkan menggunakannya. Nilai ini tidak membuktikan bahwa proteksi dasar dan proteksi gangguan lain telah terpenuhi. Latihan: sebuah perangkat RCD memiliki I<sub>Δn</sub> = 100 mA; tentukan apakah nilainya memenuhi batas 30 mA untuk fungsi proteksi tambahan yang dimaksud dan jelaskan alasannya. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Klausul 415.1 dan 415.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan selektivitas, kurva trip, atau pemilihan tipe RCD secara rinci. Standar produk terkait ialah IEC 61008, IEC 61009, IEC 62423, dan IEC 60755; pemilihan peralatan berada di Buku 27. Pengujian RCD dan verifikasi instalasi berada di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab C menjelaskan tindakan proteksi utama yang dilengkapi oleh lapisan tambahan ini. Subbab E memakai hasil penilaian risiko dan ketentuan sirkit untuk memilih strategi yang sesuai dengan pengguna instalasi.</p>
-<h4>Kesalahan umum</h4><p>Menganggap RCD 30 mA menghapus kebutuhan proteksi dasar; RCD tidak mencegah semua sentuhan berbahaya. Menganggap RCCB selalu melindungi dari arus lebih; fungsi tersebut hanya tersedia bila perangkat dirancang sebagai perangkat gabungan, seperti RCBO.</p>
-</details>
-
-<details>
-<summary><h3>E. Strategi Berdasarkan Pengawasan dan Jenis Pengguna</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghubungkan pemilihan tindakan proteksi dengan tingkat pengawasan instalasi dan kemampuan pengguna sesuai Klausul 410.3.5–410.3.6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan keputusan strategi proteksi yang mencatat kategori pengguna, keberadaan pengawasan tenaga ahli, tindakan proteksi utama, dan kebutuhan proteksi tambahan.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 410.3.5–410.3.6 membatasi penggunaan tindakan proteksi berdasarkan kondisi instalasi dan siapa yang mengawasi atau menggunakannya; 2. Instalasi yang diawasi secara efektif oleh tenaga terampil atau terinstruksi dapat memiliki pilihan tindakan yang berbeda dari instalasi untuk pengguna awam, sesuai syarat klausul; 3. Pembatasan akses dan pengendalian operasional harus nyata, bukan sekadar tercantum pada dokumen; 4. Instalasi yang diakses pengguna awam memerlukan strategi yang tidak bergantung pada pengetahuan teknis atau tindakan khusus pengguna; 5. Proteksi tambahan tetap menjadi pelengkap dan tidak membenarkan penghilangan proteksi dasar atau proteksi gangguan.</p>
-<h4>Definisi &amp; notasi</h4><p>Tenaga terampil: orang dengan pendidikan, pengetahuan, dan pengalaman yang memadai untuk menghindari bahaya listrik. Tenaga terinstruksi: orang yang diarahkan atau diawasi oleh tenaga terampil sehingga mampu menghindari bahaya. Pengguna awam: orang yang tidak diasumsikan memiliki kompetensi atau instruksi khusus terkait bahaya listrik. ADS: pemutusan suplai otomatis.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Catat siapa yang memiliki akses rutin dan siapa yang bertanggung jawab atas pengawasan; 2. Tentukan apakah pengawasan tenaga terampil atau terinstruksi berlangsung efektif dan berkelanjutan; 3. Pilih tindakan proteksi yang diizinkan untuk kondisi tersebut menurut Klausul 410.3.5–410.3.6; 4. Untuk akses pengguna awam, pastikan proteksi tidak bergantung pada perilaku atau kompetensi yang tidak dapat dijamin, lalu dokumentasikan dasar keputusan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ruang teknis terkunci hanya dapat dimasuki tenaga terampil yang bertanggung jawab atas pengawasan. Catatan akses menunjukkan 4 tenaga terampil dan tidak ada akses publik; kondisi ini mendukung evaluasi strategi sesuai Klausul 410.3.5–410.3.6, tetapi tidak dengan sendirinya membuktikan kepatuhan tanpa pemeriksaan setiap tindakan proteksi yang dipakai. Latihan: sebuah ruang utilitas memiliki akses 12 pekerja terinstruksi di bawah pengawasan tenaga terampil; susun daftar tiga bukti operasional yang perlu diperiksa sebelum memilih strategi proteksi. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Klausul 410.3.5–410.3.6.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan penilaian kompetensi personel, prosedur keselamatan kerja, atau rancangan rinci instalasi. Pembahasan NEC/NFPA 70 dan perbandingan lintas sistem berada di Buku 22 dan 24; pemilihan peralatan di Buku 27; pengujian serta verifikasi instalasi di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab A–D menyediakan dasar klasifikasi bahaya, batas tegangan, tindakan proteksi, dan lapisan tambahan. Keputusan strategi di sini menjadi masukan bagi bab berikutnya yang membahas penerapan proteksi kejut secara lebih spesifik.</p>
-<h4>Kesalahan umum</h4><p>Menganggap label “ruang teknis” membuktikan pengawasan efektif; akses, tanggung jawab, dan pengendalian aktual harus dapat ditunjukkan. Mengizinkan tindakan yang lebih terbatas untuk instalasi terawasi pada area yang dapat diakses pengguna awam; kategori pengguna harus ditentukan berdasarkan kondisi akses nyata.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Proteksi Dasar (Basic Protection): Isolasi, Penghalang, Selungkup, dan Jarak</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas metode proteksi dasar terhadap sentuh langsung menurut IEC 60364-4-41:2005+AMD1:2017 CSV, terutama Annex A dan Annex B. Cakupannya meliputi isolasi bagian aktif, penghalang, selungkup, rintangan, jarak jangkau, akses untuk membuka selungkup, serta pemeriksaan desain mekanis panel tegangan rendah; bab ini tidak menggantikan koordinasi proteksi gangguan, pemilihan peralatan, atau verifikasi instalasi.</p>
-
-<details>
-<summary><h3>A. Isolasi Dasar Bagian Aktif dan Ketahanan Material</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan cara menilai isolasi yang menutup bagian aktif dan ketahanannya terhadap tekanan mekanis serta pengaruh termal sesuai Annex A.1.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun kriteria desain isolasi dasar yang menutup seluruh bagian aktif dan menetapkan bukti kesesuaian material terhadap tegangan kerja, suhu, abrasi, serta kondisi penggunaan yang ditentukan.</p>
-<h4>Poin bahasan</h4><p>1. Annex A.1: isolasi bagian aktif harus hanya dapat dilepas dengan cara merusaknya; 2. Isolasi harus sesuai tegangan nominal dan kondisi operasi yang diperkirakan; 3. Permukaan isolasi perlu terlindung dari kerusakan mekanis, pengaruh termal, dan pengaruh eksternal yang relevan; 4. Cat, pernis, lak, dan bahan sejenis tidak dapat dianggap sebagai isolasi memadai untuk proteksi dasar; 5. Sambungan, tepi, dan ujung konduktor tidak boleh menyisakan bagian aktif yang dapat disentuh.</p>
-<h4>Definisi &amp; notasi</h4><p>Bagian aktif: konduktor atau bagian konduktif yang dimaksudkan bertegangan dalam operasi normal; isolasi dasar: isolasi yang diterapkan pada bagian aktif untuk menyediakan proteksi dasar; U<sub>n</sub>: tegangan nominal, dalam volt (V); T<sub>max</sub>: suhu maksimum material yang diizinkan, dalam derajat Celsius (°C).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi bagian aktif dan rentang U<sub>n</sub>; 2. Tentukan sistem isolasi dan data tegangan serta suhu dari dokumentasi material/peralatan; 3. Periksa kesinambungan penutupan pada sambungan, terminasi, dan tepi; 4. Pastikan konstruksi tidak dapat dilepas tanpa merusak isolasi dan tidak terpapar tekanan mekanis atau suhu melebihi batas yang dinyatakan produsen.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: konduktor panel bertegangan 400 V menggunakan selubung isolasi dengan rating kerja 600 V dan batas suhu 90 °C. Suhu terukur saat kondisi beban rancangan adalah 72 °C; margin termal terhadap batas tercatat 90 − 72 = 18 °C. Hasil pemeriksaan rancangan: rating tegangan memadai dan suhu berada 18 °C di bawah batas material, dengan syarat ketahanan mekanis serta penutupan di terminasi dibuktikan terpisah. Latihan: untuk konduktor 230 V dengan isolasi berating 300 V dan suhu operasi rancangan 84 °C, batas material 90 °C, hitung margin termal dan sebutkan dua pemeriksaan konstruksi yang masih diperlukan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex A.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan pemilihan kabel atau metode pemasangannya menurut IEC 60364-5-52 (Buku 27), tidak menguraikan definisi fundamental IEC 60364-1 (Buku 25), dan tidak membahas verifikasi instalasi IEC 60364-6 atau PUIL/SNI 0225:2020 (Buku 28–33); arsitektur NEC/NFPA 70, seri IEC 60364 Parts 1–6, serta perbandingan NEC–IEC berada di luar cakupan Buku 22–24.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan pengenalan bagian aktif dan terminologi instalasi dari bab sebelumnya; hasil penilaian isolasi menjadi masukan bagi pembahasan penghalang dan selungkup pada Subbab B, lalu akses servis dibahas pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap lapisan cat sebagai isolasi dasar karena tampak menutup logam; lapisan tersebut dapat terkelupas dan tidak memenuhi kriteria Annex A.1. Kesalahan lain ialah mengabaikan tepi tajam yang menggesek selubung konduktor sehingga isolasi dapat rusak saat operasi.</p>
-</details>
-
-<details>
-<summary><h3>B. Penghalang dan Selungkup dengan Tingkat Proteksi Minimum</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan penggunaan penghalang atau selungkup dengan proteksi minimum IP2X/IPXXB dan IP4X/IPXXD pada permukaan atas yang mudah dijangkau.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan tingkat proteksi akses yang diperlukan pada tiap sisi panel dan merumuskan kriteria penerimaan rancangan bukaan, celah, pintu, serta permukaan atas.</p>
-<h4>Poin bahasan</h4><p>1. Annex A.2: penghalang dan selungkup harus mencegah akses ke bagian aktif berbahaya; 2. Proteksi minimum yang lazim ditetapkan ialah IP2X atau IPXXB; 3. Permukaan atas yang mudah dijangkau memerlukan sekurang-kurangnya IP4X atau IPXXD; 4. Celah ventilasi dan bukaan kabel dinilai sebagai bagian dari selungkup; 5. Persyaratan akses tidak boleh dinilai hanya berdasarkan posisi pintu dalam keadaan tertutup tanpa mempertimbangkan kondisi pemasangan.</p>
-<h4>Definisi &amp; notasi</h4><p>IP: kode tingkat proteksi selungkup; IP2X: perlindungan terhadap akses dengan jari uji dan benda asing padat berdiameter sesuai kode; IPXXB: perlindungan terhadap akses dengan jari uji; IP4X/IPXXD: tingkat proteksi terhadap akses dengan kawat uji berdiameter 1 mm; d: jarak celah, dalam milimeter (mm).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Petakan sisi depan, samping, belakang, dan permukaan atas yang dapat dijangkau; 2. Tetapkan IP2X/IPXXB sebagai minimum untuk akses umum ke bagian aktif; 3. Tetapkan IP4X/IPXXD pada permukaan atas yang mudah dijangkau; 4. Periksa bukaan aktual memakai kriteria uji dan konfigurasi selungkup yang ditetapkan standar produk terkait, termasuk kondisi setelah pemasangan gland dan penutup.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: panel mempunyai celah kisi 12 mm pada sisi depan dan 2 mm pada permukaan atas yang dapat dijangkau. Celah depan 12 mm melebihi ukuran bukaan yang dapat diterima untuk perlindungan IP2X/IPXXB; permukaan atas juga tidak otomatis memenuhi IP4X/IPXXD hanya karena celahnya 2 mm, sehingga harus dinilai dengan probe yang sesuai dan desain kisi perlu diperbaiki. Hasil rancangan: ganti kisi depan dan atas dengan konstruksi yang lulus kriteria probe masing-masing, lalu evaluasi ulang. Latihan: sebuah panel memiliki kisi sisi depan yang lulus uji IPXXB, sedangkan kisi atas gagal uji IPXXD; tentukan tindakan desain untuk permukaan atas dan tuliskan bukti pemeriksaan yang harus diminta. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex A.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas tingkat akses proteksi dasar, bukan pemilihan IP untuk debu atau air berdasarkan lingkungan; pemilihan dan erection selungkup/peralatan menurut IEC 60364-5-51 dan bagian terkait berada di Buku 27. Pengujian instalasi IEC 60364-6 serta PUIL/SNI 0225:2020 berada di Buku 28–33; Buku 22–25 juga tidak dibahas di sini.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan kriteria isolasi bila selungkup tidak menjadi satu-satunya penghalang; Subbab B menjadi dasar bagi Subbab C dan D untuk mengenali metode perlindungan yang hanya sesuai pada kondisi akses tertentu.</p>
-<h4>Kesalahan umum</h4><p>Menganggap kode IP selungkup kosong tetap berlaku setelah dibuat lubang untuk kabel; bukaan tanpa gland atau penutup dapat menurunkan proteksi akses. Kesalahan lain ialah memakai IPXXB pada permukaan atas yang mudah dijangkau tanpa menilai kebutuhan IPXXD.</p>
-</details>
-
-<details>
-<summary><h3>C. Rintangan dan Pembatasan Penggunaannya</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menguraikan fungsi rintangan sebagai penghalang kontak tak disengaja serta batas penerapannya bagi lokasi yang hanya dapat diakses tenaga terlatih atau terinstruksi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan keputusan terdokumentasi apakah rintangan dapat diterapkan pada lokasi tertentu, berdasarkan pengendalian akses dan kemungkinan kontak tak disengaja, bukan sebagai pengganti isolasi atau selungkup untuk akses umum.</p>
-<h4>Poin bahasan</h4><p>1. Annex B.2: rintangan dimaksudkan mencegah kontak tak disengaja dengan bagian aktif; 2. Rintangan tidak dirancang untuk mencegah sentuhan yang disengaja dengan mengatasi atau memindahkannya; 3. Penerapannya terbatas pada kondisi akses yang dikendalikan untuk tenaga terlatih atau terinstruksi sebagaimana dibenarkan standar; 4. Bentuk, posisi, dan kestabilan rintangan harus mencegah pendekatan tak sengaja saat pekerjaan atau pergerakan normal; 5. Lokasi dengan akses publik memerlukan metode proteksi yang mencegah akses, bukan sekadar peringatan atau rintangan.</p>
-<h4>Definisi &amp; notasi</h4><p>Rintangan: bagian yang mencegah kontak tak disengaja dengan bagian aktif, tetapi tidak menghalangi kontak yang disengaja; tenaga terlatih: personel dengan pengetahuan dan pengalaman yang memadai untuk mengenali serta menghindari bahaya listrik; tenaga terinstruksi: personel yang diawasi atau diberi instruksi memadai untuk menghindari bahaya.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan pengguna yang dapat memasuki lokasi; 2. Pastikan akses dibatasi dan pengendalian personel sesuai ketentuan; 3. Petakan arah pendekatan dan aktivitas normal yang dapat menyebabkan kontak tak sengaja; 4. Terima rancangan rintangan hanya bila kontak tak sengaja dicegah dan tindakan sengaja mengatasi rintangan tidak menjadi skenario akses normal.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ruang servis berpintu terkunci berisi busbar 400 V; hanya teknisi terlatih yang dapat masuk, dan pagar rintangan dipasang 0,8 m di depan busbar untuk mencegah sentuhan tak sengaja saat melintas. Hasil penilaian: rintangan dapat dipertimbangkan sebagai metode terbatas apabila kontrol kunci, pelatihan, tata letak, dan kondisi kerja memenuhi ketentuan; pagar tersebut tidak memadai sebagai proteksi untuk koridor yang dapat dimasuki publik. Latihan: ruang panel 230 V memiliki pintu akses umum dan rantai pembatas 0,6 m dari terminal terbuka; putuskan apakah rintangan dapat diterima dan sebutkan perubahan desain yang diperlukan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex B.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tata kelola kompetensi kerja, prosedur isolasi energi, atau pemilihan peralatan; rincian pemilihan dan erection peralatan dibahas di Buku 27. Bab ini juga tidak membahas arsitektur NEC, gambaran seri IEC 60364, perbandingan NEC–IEC, definisi IEC 60364-1, maupun verifikasi IEC 60364-6/PUIL/SNI 0225:2020 pada Buku 22–25 dan 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab B menjelaskan proteksi dengan penghalang atau selungkup yang mencegah akses; Subbab C mempersempit pembahasan pada rintangan, sedangkan Subbab D membahas jarak yang membatasi jangkauan.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan rantai atau pagar rendah di area yang dapat dimasuki publik; rintangan tidak dirancang untuk menghentikan akses yang disengaja. Kesalahan lain ialah menganggap tanda peringatan sebagai pengganti pengendalian akses dan proteksi fisik.</p>
-</details>
-
-<details>
-<summary><h3>D. Penempatan Bagian Aktif di Luar Jangkauan Tangan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan geometri ruang jangkau menurut Annex B.3, dengan jarak 2,5 m ke atas dan 1,25 m ke samping dalam kondisi penerapan yang diizinkan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung batas penempatan bagian aktif terhadap posisi orang dan memastikan seluruh bagian aktif yang mengandalkan metode ini berada di luar ruang jangkau yang ditentukan.</p>
-<h4>Poin bahasan</h4><p>1. Annex B.3 menetapkan ruang jangkau tangan sebagai batas geometris terhadap posisi orang; 2. Jarak vertikal di atas permukaan tempat orang dapat berdiri sekurang-kurangnya 2,5 m; 3. Jarak horizontal ke samping sekurang-kurangnya 1,25 m; 4. Penilaian memperhitungkan kemungkinan posisi orang, permukaan pijakan, dan lintasan pendekatan; 5. Metode ini tidak menggantikan selungkup atau penghalang pada lokasi yang tidak memenuhi kondisi penggunaannya.</p>
-<h4>Definisi &amp; notasi</h4><p>Arm’s reach: ruang yang dapat dijangkau tangan tanpa alat bantu; h: tinggi bagian aktif dari permukaan pijakan, dalam meter (m); x: jarak horizontal bagian aktif dari batas ruang jangkau, dalam meter (m); permukaan pijakan: bidang tempat seseorang dapat berdiri atau berpijak secara wajar.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan permukaan pijakan yang dapat diakses; 2. Ukur h dari permukaan tersebut dan pastikan h ≥ 2,5 m untuk penempatan vertikal di atas jangkauan; 3. Ukur jarak samping x dari batas ruang jangkau dan pastikan x ≥ 1,25 m; 4. Nilai ulang bila terdapat tangga, platform, atau akses yang mengubah posisi efektif orang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: konduktor terbuka berada 2,65 m di atas lantai, sedangkan platform tetap yang dapat diakses berada 0,30 m di atas lantai. Tinggi efektif dari platform ialah 2,65 − 0,30 = 2,35 m; selisih terhadap syarat 2,5 m adalah −0,15 m. Hasil: lokasi tidak memenuhi jarak vertikal 2,5 m bila platform menjadi pijakan yang dapat diakses. Latihan: bagian aktif berada 2,70 m di atas lantai dan 1,10 m ke samping dari batas ruang jangkau; tentukan hasil pemeriksaan kedua dimensi dan perubahan minimum pada jarak samping. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex B.3.</p>
-<h4>Batas Cakupan</h4><p>Jarak ini bukan metode universal untuk lokasi publik atau kondisi yang memungkinkan akses dengan alat bantu; penentuan proteksi lingkungan dan tata letak peralatan berada di Buku 27. Buku 22–25 dan 28–33 tetap di luar cakupan bab ini.</p>
-<h4>Keterkaitan</h4><p>Subbab C membatasi pemakaian rintangan berdasarkan pengendalian akses; Subbab D melanjutkannya dengan kriteria jarak, dan Subbab E mengatur kondisi ketika perlindungan selungkup dibuka untuk akses.</p>
-<h4>Kesalahan umum</h4><p>Mengukur tinggi dari lantai utama meskipun terdapat platform permanen yang dapat dinaiki; acuan yang keliru dapat membuat bagian aktif sebenarnya berada dalam jangkauan. Kesalahan lain ialah hanya memeriksa tinggi dan mengabaikan jarak samping 1,25 m.</p>
-</details>
-
-<details>
-<summary><h3>E. Pembukaan Selungkup dengan Kunci, Alat, atau Interlok</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan kondisi akses ke bagian aktif yang dilindungi selungkup, termasuk penggunaan kunci atau alat dan interlok yang mencegah pembukaan berbahaya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan mekanisme pembukaan yang membatasi akses ke bagian aktif serta urutan interlok yang mencegah pembukaan sebelum kondisi aman tercapai.</p>
-<h4>Poin bahasan</h4><p>1. Annex A.2 mengatur perlindungan dengan penghalang atau selungkup yang memerlukan tindakan khusus untuk dibuka; 2. Pembukaan dapat dibatasi dengan kunci atau alat; 3. Interlok harus menghalangi akses berbahaya atau memicu urutan yang membuat bagian terkait aman sebelum akses; 4. Pelepasan interlok hanya boleh dimungkinkan melalui tindakan yang terkendali dan tidak menciptakan akses langsung ke bagian aktif; 5. Rancangan perlu mempertimbangkan kemungkinan pintu terbuka saat peralatan masih bertegangan.</p>
-<h4>Definisi &amp; notasi</h4><p>Interlok: mekanisme yang mengoordinasikan keadaan pintu atau penutup dengan keadaan peralatan; alat khusus: alat yang diperlukan untuk membuka penutup dan tidak tersedia sebagai akses bebas; akses terkendali: pembukaan yang dibatasi melalui prosedur atau perangkat yang dirancang untuk mencegah akses tak berwenang.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi bagian aktif yang dapat dijangkau setelah penutup dibuka; 2. Tentukan apakah penutup memerlukan kunci/alat atau interlok; 3. Uji urutan logis desain: perintah buka → pemutusan atau pencegahan akses → konfirmasi keadaan aman → pembukaan; 4. Pastikan kegagalan mekanisme atau penggunaan alat pelepas tidak memungkinkan akses tak terkendali ke bagian aktif.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pintu kompartemen busbar 400 V dilengkapi interlok yang menahan pintu sampai pemutus utama berada pada posisi terbuka dan mekanisme pemisah mencapai posisi aman. Waktu pembukaan normal tercatat 8 s, tetapi kriteria penerimaan utamanya ialah pintu tetap terkunci selama syarat posisi aman belum terpenuhi; hasil kajian desain: interlok diterima secara fungsional hanya jika urutan tersebut tidak dapat dipintas dalam operasi normal dan akses tetap terlindung. Latihan: sebuah panel 230 V memakai kunci pintu, tetapi kunci tersedia tanpa kendali di ruang umum; sebutkan dua perubahan akses atau desain yang mengurangi kemungkinan pembukaan oleh orang tidak berwenang. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex A.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menilai fungsi proteksi akses, bukan rancangan sistem kendali keselamatan secara terperinci atau pemilihan pemutus; hal tersebut berada pada standar produk dan lingkup Buku 27. Pemeriksaan instalasi menurut IEC 60364-6 atau PUIL/SNI 0225:2020 tidak dibahas pada Buku 28–33; Buku 22–25 juga berada di luar batas bab.</p>
-<h4>Keterkaitan</h4><p>Subbab B menetapkan proteksi selungkup saat tertutup; Subbab E melengkapi kriteria itu dengan pengendalian akses saat pembukaan, lalu Subbab F menggabungkan kriteria mekanis dalam tinjauan desain panel.</p>
-<h4>Kesalahan umum</h4><p>Mengandalkan kunci yang dapat diakses bebas sebagai pengendalian akses; pembatasan tersebut tidak efektif bila siapa pun dapat membuka selungkup. Kesalahan lain ialah membuat interlok yang hanya mematikan indikator, bukan mencegah akses atau memastikan bagian terkait berada dalam keadaan aman.</p>
-</details>
-
-<details>
-<summary><h3>F. Pemeriksaan Desain Mekanis Proteksi Dasar Panel Distribusi</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menyatukan pemeriksaan desain mekanis isolasi, penghalang, selungkup, jarak, dan akses panel sebelum rancangan diterbitkan untuk pembuatan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan daftar pemeriksaan desain yang dapat ditelusuri untuk setiap sisi panel, bukaan, permukaan atas, bagian aktif, dan mekanisme akses, disertai status lulus, revisi, atau bukti tambahan.</p>
-<h4>Poin bahasan</h4><p>1. Cocokkan bagian aktif dengan penutup isolasi atau penghalang yang dirancang; 2. Petakan tingkat proteksi minimum IP2X/IPXXB dan IP4X/IPXXD pada lokasi yang sesuai; 3. Periksa rintangan serta jarak 2,5 m vertikal dan 1,25 m samping jika metode tersebut digunakan; 4. Tinjau kunci, alat, dan interlok terhadap skenario pembukaan; 5. Rekam revisi gambar, komponen, dan kriteria probe atau ukuran yang menjadi dasar penerimaan desain.</p>
-<h4>Definisi &amp; notasi</h4><p>Daftar pemeriksaan desain: rekaman butir persyaratan, bukti, dan status; s: ukuran celah atau bukaan, dalam milimeter (mm); H: tinggi titik aktif dari pijakan yang relevan, dalam meter (m); status: lulus, revisi, atau bukti tambahan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tandai semua bagian aktif pada gambar tata letak dan potongan panel; 2. Cocokkan setiap area dengan metode proteksi dan tingkat IP yang disyaratkan; 3. Ukur celah s serta dimensi H dan jarak samping bila relevan, kemudian evaluasi akses pintu dan panel lepas; 4. Tutup seluruh temuan dengan revisi gambar atau bukti desain, lalu catat status dan penanggung jawab.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: panel dengan 6 sisi akses mempunyai 4 sisi dan permukaan atas yang dinilai; tiga sisi memenuhi IPXXB, satu sisi memiliki bukaan 15 mm yang gagal pemeriksaan akses, dan permukaan atas belum dibuktikan IPXXD. Hasil daftar pemeriksaan: 3 area lulus, 1 area revisi, dan 1 area memerlukan bukti; tindakan ialah memperbaiki bukaan sisi tersebut dan memperoleh bukti uji/probe untuk permukaan atas. Latihan: pada rancangan panel, dua dari lima bukaan kabel tidak memiliki penutup, dan pintu servis dapat terbuka tanpa kunci; hitung jumlah temuan terbuka dan tuliskan dua tindakan desain yang harus dicatat sebelum penerbitan gambar. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Annex A.1, Annex A.2, Annex B.2, dan Annex B.3.</p>
-<h4>Batas Cakupan</h4><p>Pemeriksaan ini adalah tinjauan desain mekanis proteksi dasar, bukan pengujian lapangan atau verifikasi IEC 60364-6 dan PUIL/SNI 0225:2020 (Buku 28–33), serta bukan proses pemilihan dan erection peralatan menurut IEC 60364-5-51/5-52/5-53/5-54 (Buku 27). Batas Buku 22–25 juga berlaku: tidak membahas arsitektur NEC/NFPA 70, gambaran seri IEC 60364, perbandingan NEC–IEC, atau definisi fundamental IEC 60364-1.</p>
-<h4>Keterkaitan</h4><p>Subbab F memakai kriteria Subbab A sampai E sebagai daftar masukan; hasil tinjauan menjadi dasar koordinasi dengan bab berikutnya mengenai metode proteksi terhadap gangguan, tanpa menggantikan pengujian dan verifikasi pada buku yang ditetapkan khusus untuk hal tersebut.</p>
-<h4>Kesalahan umum</h4><p>Menghitung jumlah sisi yang lulus tanpa mengaitkan temuan dengan lokasi pada gambar; cacat bukaan dapat terlewat saat pembuatan. Kesalahan lain ialah menandai panel lulus hanya berdasarkan katalog selungkup, padahal lubang, kisi, pintu, dan aksesori setelah dirakit dapat mengubah proteksi aktual.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Pemutusan Catu Otomatis (ADS) pada Sistem TN: Impedansi Loop dan Tabel 41.1</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas mekanisme gangguan dan perancangan pemutusan catu otomatis pada sistem TN menurut IEC 60364-4-41:2005+AMD1:2017 CSV (Ed. 5.1), terutama Table 41.1 dan ketentuan ADS. Fokus dibatasi pada proteksi gangguan sistem TN; pemilihan dan pemasangan peralatan, verifikasi instalasi, serta ketentuan NEC dibahas di buku lain.</p>
-
-<details>
-<summary><h3>A. Jalur Gangguan Hubung Badan dan Arus Gangguan pada TN</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengidentifikasi jalur arus gangguan hubung badan pada TN-S, TN-C, dan TN-C-S serta dampaknya terhadap arus gangguan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menggambar jalur arus gangguan untuk tiga konfigurasi TN dan menghitung arus gangguan prospektif pada titik gangguan dengan data impedansi yang diberikan.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.4.1: prinsip proteksi TN melalui hubungan bagian konduktif terbuka ke titik netral sumber yang dibumikan; 2) IEC 60364-4-41 Cl. 411.4.2: impedansi loop gangguan mencakup sumber, konduktor aktif, titik gangguan, dan jalur balik PE/PEN; 3) perbedaan jalur PE terpisah pada TN-S, PEN gabungan pada TN-C, serta pemisahan PEN menjadi PE dan N pada TN-C-S; 4) IEC 60364-4-41 Cl. 411.4.4: syarat karakteristik perangkat proteksi dan impedansi loop untuk pemutusan dalam waktu yang ditentukan; 5) arus gangguan dihitung dari tegangan fase-ke-bumi dan impedansi loop, bukan dari arus beban nominal.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>f</sub></em> adalah arus gangguan hubung badan dalam ampere (A); <em>U<sub>0</sub></em> adalah tegangan nominal fase-ke-bumi dalam volt (V); <em>Z<sub>s</sub></em> adalah impedansi loop gangguan dalam ohm (Ω). TN-S memakai PE dan N terpisah sepanjang instalasi; TN-C memakai PEN gabungan; TN-C-S memakai PEN pada sebagian sistem yang kemudian dipisah menjadi PE dan N.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Tetapkan konfigurasi TN dan titik gangguan; 2) identifikasi lintasan arus dari sumber melalui konduktor fase menuju badan peralatan, lalu kembali ke titik netral melalui PE atau PEN; 3) jumlahkan impedansi lintasan untuk memperoleh <em>Z<sub>s</sub></em>; 4) hitung arus prospektif dengan <em>I<sub>f</sub> = U<sub>0</sub>/Z<sub>s</sub></em>, lalu bandingkan dengan karakteristik perangkat proteksi dan waktu pemutusan yang berlaku. PEN tidak boleh diperlakukan sebagai konduktor yang dapat diputus tersendiri.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada TN-S dengan <em>U<sub>0</sub> = 230 V</em> dan impedansi loop terhitung <em>Z<sub>s</sub> = 0,46 Ω</em>, arus gangguan prospektif adalah <em>I<sub>f</sub> = 230/0,46 = 500 A</em>. Latihan: hitung <em>I<sub>f</sub></em> untuk sistem TN-C-S dengan <em>U<sub>0</sub> = 230 V</em> dan <em>Z<sub>s</sub> = 0,72 Ω</em>, lalu sebutkan jalur balik gangguannya. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.4.1, 411.4.2, dan 411.4.4.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan definisi dasar instalasi atau IP dari Buku 25, arsitektur NEC/NFPA 70 dari Buku 22, maupun pemilihan dan pemasangan konduktor serta peralatan menurut IEC 60364-5 dari Buku 27. Pemeriksaan lapangan dan pengujian diserahkan kepada Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan notasi dan prasyarat proteksi yang telah ditetapkan sebelum bab ini. Jalur gangguan yang dikenali di sini menjadi masukan untuk pemilihan waktu pemutusan pada Subbab B dan penghitungan impedansi pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Menghitung jalur balik gangguan hanya melalui elektroda bumi mengabaikan jalur logam PE/PEN yang menjadi ciri sistem TN. Kesalahan lain ialah menganggap N sebagai pengganti PE setelah titik pemisahan TN-C-S, sehingga fungsi penghantar proteksi dan netral tercampur.</p>
-</details>
-
-<details>
-<summary><h3>B. Waktu Pemutusan Maksimum Menurut Table 41.1</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menentukan waktu pemutusan maksimum TN berdasarkan tegangan nominal ke bumi dan jenis sirkit.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat memilih batas waktu pemutusan Table 41.1 untuk sirkit akhir dan sirkit distribusi TN berdasarkan tegangan <em>U<sub>0</sub></em>.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.3.2.2 dan Table 41.1: waktu untuk sirkit akhir yang termasuk lingkup tabel; 2) untuk sirkit akhir TN, batasnya 0,8 s pada 120 V, 0,4 s pada 230 V, 0,2 s pada 400 V, dan 0,1 s di atas 400 V; 3) sirkit akhir yang dimaksud mencakup sirkit dengan perangkat proteksi arus lebih berperingkat sampai 63 A yang memasok stop kontak dan sampai 32 A yang memasok beban tetap; 4) batas sirkit distribusi TN adalah 5 s; 5) tegangan yang dipakai untuk memilih baris tabel ialah tegangan fase-ke-bumi <em>U<sub>0</sub></em>, bukan tegangan antarfase.</p>
-<h4>Definisi &amp; notasi</h4><p><em>t<sub>max</sub></em> adalah waktu pemutusan maksimum dalam sekon (s); <em>U<sub>0</sub></em> adalah tegangan nominal fase-ke-bumi dalam volt (V). Sirkit akhir memasok langsung beban atau stop kontak, sedangkan sirkit distribusi menyalurkan daya ke sirkit atau panel lain.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Klasifikasikan sirkit sebagai sirkit akhir atau distribusi; 2) untuk sirkit akhir, periksa batas peringkat perangkat dan jenis beban yang ditentukan Cl. 411.3.2.2; 3) pilih nilai <em>t<sub>max</sub></em> pada Table 41.1 berdasarkan <em>U<sub>0</sub></em>; 4) pastikan kurva waktu-arus perangkat proteksi menunjukkan pemutusan dalam waktu tidak melebihi <em>t<sub>max</sub></em> pada arus gangguan yang tersedia.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: sirkit akhir TN memasok stop kontak melalui perangkat proteksi 32 A pada sistem dengan <em>U<sub>0</sub> = 230 V</em>. Karena nilai tersebut berada dalam batas 63 A untuk sirkit stop kontak, waktu pemutusan maksimum yang dipilih dari Table 41.1 adalah <em>0,4 s</em>. Latihan: tentukan batas waktu bagi sirkit distribusi TN dengan <em>U<sub>0</sub> = 400 V</em> dan jelaskan apakah batas tersebut diambil dari kolom sirkit akhir atau distribusi. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.3.2.2 dan Table 41.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas waktu pemutusan untuk sistem TT, pemilihan peralatan menurut seri IEC 60364-5, atau perbandingan umum dengan NEC dari Buku 24. Verifikasi bahwa perangkat terpasang memenuhi waktu yang dipersyaratkan termasuk lingkup Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan gambaran arus gangguan yang memungkinkan perangkat bekerja. Nilai waktu pada subbab ini menjadi kriteria desain bagi penghitungan <em>Z<sub>s</sub></em> di Subbab C dan pemilihan karakteristik pemutus di Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan tegangan antarfase untuk memilih baris tabel dapat menghasilkan batas waktu yang keliru. Kesalahan lain ialah menerapkan batas 5 s kepada sirkit akhir yang harus memenuhi batas lebih singkat sesuai Table 41.1.</p>
-</details>
-
-<details>
-<summary><h3>C. Batas Impedansi Loop dan Koreksi Kondisi Konduktor</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan persamaan ADS TN dan memperhitungkan kenaikan impedansi konduktor ketika suhu operasinya lebih tinggi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menentukan batas <em>Z<sub>s</sub></em> dari arus yang menjamin pemutusan dan menilai dampak koreksi suhu terhadap hasil desain.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.4.4: syarat ADS TN <em>Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub></em>; 2) <em>I<sub>a</sub></em> adalah arus yang menyebabkan perangkat proteksi memutus dalam waktu yang ditentukan, bukan sekadar nilai nominalnya; 3) impedansi konduktor meningkat saat suhu konduktor naik; 4) evaluasi dilakukan pada kondisi yang mewakili keadaan terburuk untuk pemutusan; 5) nilai desain dibandingkan dengan impedansi loop maksimum yang diperbolehkan.</p>
-<h4>Definisi &amp; notasi</h4><p><em>Z<sub>s</sub></em> adalah impedansi total loop gangguan (Ω); <em>I<sub>a</sub></em> adalah arus operasi perangkat untuk waktu pemutusan yang disyaratkan (A); <em>U<sub>0</sub></em> adalah tegangan nominal fase-ke-bumi (V). Faktor koreksi suhu <em>k<sub>T</sub></em> adalah rasio impedansi pada suhu evaluasi terhadap impedansi pada suhu acuan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Ambil <em>t<sub>max</sub></em> dari Table 41.1; 2) tentukan <em>I<sub>a</sub></em> dari kurva atau data perangkat pada <em>t<sub>max</sub></em>; 3) hitung batas <em>Z<sub>s,max</sub> = U<sub>0</sub>/I<sub>a</sub></em>; 4) koreksi nilai resistif konduktor ke suhu evaluasi, misalnya untuk tembaga dengan pendekatan <em>R<sub>T</sub> = R<sub>20</sub>[1 + 0,00393(T − 20)]</em>, lalu evaluasi kembali impedansi loop. Ketidaksamaan desain tetap <em>Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub></em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada sistem TN 230 V, perangkat memerlukan <em>I<sub>a</sub> = 500 A</em> untuk memutus dalam 0,4 s. Maka <em>Z<sub>s,max</sub> = 230/500 = 0,46 Ω</em>. Jika resistansi konduktor tembaga pada 20 °C adalah 0,30 Ω dan suhu evaluasi 70 °C, pendekatan koreksi memberi <em>R<sub>70</sub> = 0,30[1 + 0,00393(50)] = 0,359 Ω</em>; bila bagian loop lain 0,10 Ω, jumlah 0,459 Ω masih di bawah batas 0,46 Ω, dengan margin sangat kecil. Latihan: hitung batas <em>Z<sub>s</sub></em> untuk <em>U<sub>0</sub> = 230 V</em> dan <em>I<sub>a</sub> = 800 A</em>, lalu nilai hasil pengukuran desain 0,25 Ω. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.4.4; koreksi resistansi menggunakan koefisien suhu tembaga yang dinyatakan dalam prosedur desain.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode pemasangan, luas penampang, atau karakteristik konstruksi kabel menurut IEC 60364-5-52 dari Buku 27. Pengukuran akhir dan verifikasi instalasi tidak dibahas karena termasuk Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Nilai <em>t<sub>max</sub></em> dari Subbab B menentukan waktu evaluasi perangkat. Batas impedansi yang diperoleh menjadi dasar untuk membandingkan kurva MCB atau MCCB pada Subbab D serta perlindungan sekering pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan arus nominal <em>I<sub>n</sub></em> sebagai <em>I<sub>a</sub></em> dapat membuat batas impedansi tampak lebih longgar daripada kenyataannya. Mengabaikan suhu konduktor juga dapat meremehkan impedansi operasi dan memperkirakan arus gangguan terlalu tinggi.</p>
-</details>
-
-<details>
-<summary><h3>D. Pemilihan Karakteristik Trip MCB dan MCCB untuk Waktu ADS</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghubungkan arus gangguan minimum dengan karakteristik trip MCB dan MCCB agar waktu pemutusan TN tercapai.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menentukan arus trip yang perlu dijamin dan menguji apakah kurva pemutus memenuhi batas 0,4 s atau 0,2 s pada titik yang dinilai.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.4.4: kecocokan karakteristik perangkat dengan impedansi loop; 2) IEC 60898-1: rentang operasi magnetik MCB tipe B, C, dan D masing-masing 3–5, 5–10, dan 10–20 kali <em>I<sub>n</sub></em>; 3) untuk jaminan desain, gunakan batas atas rentang magnetik yang relevan atau data kurva produsen; 4) sasaran 0,4 s pada <em>U<sub>0</sub> = 230 V</em> dan 0,2 s pada <em>U<sub>0</sub> = 400 V</em> harus diperiksa terhadap kurva waktu-arus; 5) MCCB dinilai dengan setelan dan kurva trip aktual, bukan asumsi rentang MCB.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>n</sub></em> adalah arus nominal MCB (A); <em>I<sub>a</sub></em> adalah arus yang menjamin pemutusan pada waktu yang ditetapkan (A); <em>t</em> adalah waktu operasi (s). MCCB adalah pemutus kotak cetak yang kurva dan setelan tripnya dapat bervariasi menurut model.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Tetapkan <em>t<sub>max</sub></em> dari Table 41.1; 2) ambil arus gangguan minimum di titik yang dinilai dari <em>I<sub>f,min</sub> = U<sub>0</sub>/Z<sub>s,max</sub></em>; 3) untuk pemeriksaan MCB tipe B/C/D, periksa apakah arus tersebut mencapai ambang yang menjamin trip magnetik—secara konservatif, gunakan 5, 10, atau 20 kali <em>I<sub>n</sub></em> sesuai tipe; 4) untuk MCCB, baca kurva dan setelan produsen pada arus gangguan minimum serta pastikan waktu operasi tidak melampaui <em>t<sub>max</sub></em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: MCB tipe C 16 A melindungi sirkit akhir TN 230 V dengan batas waktu 0,4 s. Untuk pemeriksaan konservatif pada ambang magnetik atas, <em>I<sub>a</sub> = 10 × 16 = 160 A</em>, sehingga <em>Z<sub>s,max</sub> = 230/160 = 1,4375 Ω</em>. Latihan: untuk MCB tipe B 20 A pada sirkit TN 400 V dengan batas 0,2 s, hitung batas impedansi konservatif menggunakan ambang magnetik atas dan nyatakan asumsi yang dipakai. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.4.4 dan Table 41.1; IEC 60898-1, karakteristik waktu-arus MCB.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas kriteria fungsional ADS, bukan tata cara pemasangan pemutus atau koordinasi lengkap perangkat menurut IEC 60364-5-53 dari Buku 27. Verifikasi hasil instalasi diserahkan kepada Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab C menyediakan <em>Z<sub>s,max</sub></em> dan kebutuhan <em>I<sub>a</sub></em>. Hasil evaluasi MCB/MCCB dapat dibandingkan dengan pilihan sekering di Subbab E dan digunakan untuk mengidentifikasi kegagalan ADS pada Subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan batas bawah rentang trip magnetik sebagai nilai yang dijamin dapat menyebabkan pemutus tidak bekerja secepat yang diasumsikan. Pada MCCB, mengabaikan setelan trip atau toleransi kurva produsen membuat nilai <em>I<sub>a</sub></em> tidak mewakili perangkat aktual.</p>
-</details>
-
-<details>
-<summary><h3>E. Proteksi Sekering gG dan aM serta Pemeriksaan Titik Jauh</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan kriteria ADS pada sekering IEC 60269 dengan perhatian pada fungsi berbeda antara gG dan aM.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menentukan arus yang diperlukan untuk pemutusan sekering dalam waktu yang ditargetkan dan memeriksa apakah titik terjauh sirkit menghasilkan arus memadai.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.4.4: sekering harus memutus sesuai waktu yang berlaku untuk sistem TN; 2) IEC 60269: gG merupakan sekering penggunaan umum dengan perlindungan beban lebih dan hubung singkat dalam batas karakteristiknya; 3) aM ditujukan untuk proteksi hubung singkat motor dan memerlukan proteksi beban lebih terpisah; 4) arus pemutusan dalam waktu target ditentukan dari kurva waktu-arus pabrikan untuk ukuran sekering yang dipilih; 5) titik terjauh diuji karena biasanya mempunyai impedansi loop terbesar dan arus gangguan paling kecil.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>a,fuse</sub></em> adalah arus yang menyebabkan sekering memutus dalam waktu target menurut kurva (A); <em>Z<sub>s,end</sub></em> adalah impedansi loop di ujung sirkit (Ω); <em>U<sub>0</sub></em> adalah tegangan fase-ke-bumi (V). gG dan aM adalah kategori penggunaan sekering menurut IEC 60269.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Tetapkan waktu target dari Table 41.1; 2) baca <em>I<sub>a,fuse</sub></em> pada kurva sekering produsen untuk waktu tersebut; 3) hitung batas <em>Z<sub>s,max</sub> = U<sub>0</sub>/I<sub>a,fuse</sub></em>; 4) tentukan arus prospektif di titik jauh dengan <em>I<sub>f,end</sub> = U<sub>0</sub>/Z<sub>s,end</sub></em> dan pastikan <em>I<sub>f,end</sub> ≥ I<sub>a,fuse</sub></em>. Untuk aM, pastikan fungsi proteksi beban lebih disediakan secara terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk sekering gG 16 A pada sirkit akhir TN 230 V, kurva produsen menunjukkan arus 100 A diperlukan untuk pemutusan dalam 0,4 s. Maka <em>Z<sub>s,max</sub> = 230/100 = 2,30 Ω</em>. Jika impedansi loop di titik jauh 2,10 Ω, arus gangguan perkiraan adalah <em>230/2,10 = 109,5 A</em>, lebih besar daripada 100 A. Latihan: sebuah sekering aM membutuhkan 250 A pada waktu target yang ditetapkan kurva; hitung batas impedansi pada <em>U<sub>0</sub> = 230 V</em> dan sebutkan proteksi tambahan yang harus dipastikan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.4.4 dan Table 41.1; IEC 60269, karakteristik sekering gG dan aM.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak memilih ukuran kabel, kondisi pemasangan, atau model sekering tertentu; hal tersebut memerlukan data peralatan dan ketentuan pemilihan pada Buku 27. Pengukuran dan pengujian instalasi berada di luar cakupan dan diserahkan kepada Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Metode ini menggunakan waktu dari Subbab B dan batas loop dari Subbab C, dengan kurva sekering sebagai pengganti kurva pemutus pada Subbab D. Bila syarat ADS tidak terpenuhi, analisis berlanjut ke Subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menganggap aM menyediakan proteksi beban lebih dapat meninggalkan penghantar atau motor tanpa proteksi tersebut. Memakai nilai arus lebur nominal sebagai <em>I<sub>a,fuse</sub></em> mengabaikan waktu pemutusan aktual yang ditunjukkan oleh kurva.</p>
-</details>
-
-<details>
-<summary><h3>F. ADS Tidak Tercapai dan Ikatan Ekuipotensial Tambahan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menilai langkah yang dapat dipertimbangkan ketika ADS TN tidak memenuhi waktu yang dipersyaratkan, termasuk ketentuan ikatan ekuipotensial tambahan pada Annex D.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mahasiswa dapat mengenali kondisi kegagalan pemenuhan ADS, menghitung batas beda potensial untuk ikatan ekuipotensial tambahan, dan menentukan bahwa kegagalan desain harus ditangani sebelum instalasi dinyatakan memenuhi syarat.</p>
-<h4>Poin bahasan</h4><p>1) IEC 60364-4-41 Cl. 411.4.4: syarat <em>Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub></em> harus dipenuhi untuk pemutusan yang dipersyaratkan; 2) Annex D membahas penggunaan ikatan ekuipotensial tambahan sebagai langkah proteksi dalam kondisi yang ditentukan; 3) ikatan tambahan menghubungkan bagian konduktif terbuka dan bagian konduktif asing yang dapat disentuh serentak; 4) hubungan tegangan sentuh dan arus operasi perangkat perlu dinilai terhadap batas yang relevan; 5) ikatan tambahan bukan pengganti otomatis bagi koreksi impedansi, pemilihan proteksi yang sesuai, atau pemutusan catu.</p>
-<h4>Definisi &amp; notasi</h4><p><em>U<sub>T</sub></em> adalah beda potensial antara bagian konduktif yang dapat disentuh serentak (V); <em>R</em> adalah resistansi jalur ikatan dalam ohm (Ω); <em>I<sub>a</sub></em> adalah arus operasi perangkat proteksi (A). Ikatan ekuipotensial tambahan adalah sambungan konduktif lokal untuk mengurangi beda potensial antara bagian yang dapat disentuh bersamaan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Hitung atau evaluasi <em>Z<sub>s</sub> × I<sub>a</sub></em> dan bandingkan dengan <em>U<sub>0</sub></em>; 2) bila syarat tidak terpenuhi, telusuri penyebab seperti sambungan berimpedansi tinggi, lintasan PE/PEN tidak memadai, atau arus gangguan terlalu rendah; 3) lakukan koreksi desain yang sesuai dan evaluasi ulang waktu pemutusan; 4) jika Annex D memperkenankan penggunaan ikatan tambahan untuk kondisi tersebut, nilai beda potensial dengan hubungan desain <em>R × I<sub>a</sub> ≤ 50 V</em> sebagai kriteria tegangan sentuh konvensional, serta pastikan sambungan mencakup bagian yang dapat disentuh serentak. Kriteria ini tidak menghapus kewajiban memenuhi persyaratan lain yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: arus operasi perangkat untuk waktu yang disyaratkan adalah 200 A dan resistansi jalur ikatan ekuipotensial tambahan yang dinilai 0,20 Ω. Beda potensial perkiraan adalah <em>U<sub>T</sub> = 0,20 × 200 = 40 V</em>, di bawah 50 V; hasil ini saja tidak membuktikan seluruh syarat ADS telah terpenuhi. Latihan: hitung batas resistansi jalur ikatan untuk <em>I<sub>a</sub> = 160 A</em> dengan kriteria 50 V, lalu jelaskan pemeriksaan desain lain yang tetap diperlukan bila <em>Z<sub>s</sub> × I<sub>a</sub> &gt; U<sub>0</sub></em>. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.4.4 dan Annex D.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan ketentuan pemilihan dan pemasangan konduktor ikatan menurut IEC 60364-5-54 dari Buku 27, serta tidak memuat prosedur verifikasi atau pengujian Buku 28–33. Perbandingan proteksi dengan NEC dari Buku 22–24 dan definisi dasar Buku 25 berada di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggabungkan hasil pemeriksaan waktu dan impedansi pada Subbab B–E. Temuannya menjadi masukan untuk tahap desain berikutnya yang menangani pemilihan, pemasangan, dan verifikasi sesuai batas buku yang telah ditetapkan.</p>
-<h4>Kesalahan umum</h4><p>Menganggap ikatan tambahan selalu membuat instalasi memenuhi ADS dapat membiarkan perangkat tidak memutus dalam waktu yang dipersyaratkan. Kesalahan lain ialah mengukur resistansi ikatan tanpa menilai bagian yang dapat disentuh serentak dan arus operasi perangkat yang digunakan dalam perhitungan.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Pemutusan Catu Otomatis (ADS) pada Sistem TT: Resistansi Pembumian dan Koordinasi RCD</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas jalur arus gangguan tanah, waktu pemutusan, dan koordinasi proteksi ADS pada sistem TT berdasarkan IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, khususnya Klausul 411.3.2 dan 411.5 serta Tabel 41.1. Cakupan dibatasi pada proteksi gangguan tanah sistem TT; pemilihan dan pemasangan peralatan, verifikasi, serta topik buku lain diserahkan kepada bab atau buku terkait.</p>
-
-<details>
-<summary><h3>A. Jalur Arus Gangguan Tanah dan Peran Elektroda R<sub>A</sub> serta R<sub>B</sub></h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menelusuri lintasan arus gangguan dari bagian konduktif terbuka menuju sumber melalui tanah dan elektroda pembumian.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambarkan lintasan gangguan fase-ke-bagian konduktif terbuka pada sistem TT serta mengidentifikasi komponen impedansi yang menentukan arus gangguan dan kebutuhan pemutusan otomatis.</p>
-<h4>Poin bahasan</h4><p>1. Pada sistem TT, bagian konduktif terbuka instalasi dihubungkan ke elektroda lokal melalui konduktor proteksi; 2. Arus gangguan kembali ke titik netral sumber melalui elektroda instalasi R<sub>A</sub>, tanah, dan elektroda pembumian sumber R<sub>B</sub>; 3. Impedansi lintasan juga mencakup konduktor fase, konduktor sumber, dan impedansi sumber; 4. Klausul 411.5 menetapkan prinsip ADS untuk sistem TT dan koordinasi proteksi terhadap tegangan sentuh; 5. Ikatan N–PE lokal yang tidak diizinkan dapat mengubah lintasan arus dan merusak pemisahan sistem TT.</p>
-<h4>Definisi &amp; notasi</h4><p>R<sub>A</sub> adalah jumlah resistansi elektroda pembumian instalasi dan konduktor proteksi terkait, dalam ohm (Ω); R<sub>B</sub> adalah resistansi elektroda pembumian sumber, dalam Ω; U<sub>0</sub> adalah tegangan nominal fase-ke-bumi, dalam volt (V); I<sub>f</sub> adalah arus gangguan tanah, dalam ampere (A); Z<sub>loop</sub> adalah impedansi total lintasan gangguan, dalam Ω.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi titik gangguan fase-ke-bagian konduktif terbuka; 2. Telusuri lintasan balik melalui PE, R<sub>A</sub>, tanah, R<sub>B</sub>, dan titik netral sumber; 3. Untuk model sederhana, perkirakan I<sub>f</sub> = U<sub>0</sub>/Z<sub>loop</sub>, dengan Z<sub>loop</sub> mencakup seluruh impedansi lintasan; 4. Evaluasi apakah gawai proteksi memutus catu dalam waktu yang disyaratkan dan apakah syarat koordinasi Klausul 411.5 terpenuhi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk U<sub>0</sub> = 230 V dan Z<sub>loop</sub> terukur 120 Ω, estimasi arus gangguan ialah I<sub>f</sub> = 230/120 = 1,92 A. Nilai ini menunjukkan mengapa proteksi arus lebih saja dapat tidak memutus cepat pada lintasan TT berimpedansi tinggi; hasil akhir estimasi arus adalah 1,92 A. Latihan: gambarkan lintasan arus gangguan pada instalasi dengan R<sub>A</sub> = 35 Ω dan R<sub>B</sub> = 2 Ω, lalu sebutkan impedansi lain yang perlu dimasukkan sebelum menentukan I<sub>f</sub>. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, Klausul 411.5.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan definisi fundamental IEC 60364-1 atau IP dasar (Buku 25), arsitektur NEC/NFPA 70 (Buku 22), gambaran seri IEC 60364 Parts 1–6 (Buku 23), maupun perbandingan NEC–IEC (Buku 24). Pemilihan dan erection peralatan diserahkan ke Buku 27; verifikasi dan pengujian ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman sistem pembumian dan istilah bagian konduktif terbuka dari materi sebelumnya. Hasil pemetaan lintasan menjadi masukan untuk penentuan waktu pemutusan pada Subbab B dan koordinasi RCD pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Menghitung arus gangguan hanya dari R<sub>A</sub> mengabaikan impedansi penghantar dan elektroda sumber sehingga hasil dapat terlalu besar. Menghubungkan N dan PE kembali di instalasi TT menciptakan jalur paralel yang tidak sesuai dengan pemisahan sistem dan dapat menyebabkan arus pada penghantar proteksi.</p>
-</details>
-
-<details>
-<summary><h3>B. Waktu Pemutusan Maksimum TT Menurut Tabel 41.1</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan batas waktu pemutusan Tabel 41.1 IEC 60364-4-41 untuk rangkaian akhir dan rangkaian distribusi TT.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan batas waktu ADS yang berlaku untuk tegangan nominal terhadap bumi dan mengklasifikasikan rangkaian sebagai rangkaian akhir atau distribusi.</p>
-<h4>Poin bahasan</h4><p>1. Tabel 41.1 menetapkan waktu maksimum TT 0,3 s pada 120 V; 2. Untuk TT, batasnya 0,2 s pada 230 V, 0,07 s pada 400 V, dan 0,04 s di atas 400 V; 3. Batas untuk rangkaian distribusi TT adalah 1 s; 4. Nilai tegangan yang digunakan ialah U<sub>0</sub>, yaitu tegangan nominal fase-ke-bumi; 5. Penentuan waktu aktual gawai harus memperhitungkan karakteristik operasinya pada arus gangguan yang mungkin terjadi.</p>
-<h4>Definisi &amp; notasi</h4><p>t<sub>max</sub> adalah waktu pemutusan maksimum, dalam sekon (s); U<sub>0</sub> adalah tegangan nominal fase-ke-bumi, dalam V; rangkaian akhir memasok beban akhir, sedangkan rangkaian distribusi memasok papan distribusi atau rangkaian lain sesuai pembagian instalasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan U<sub>0</sub>, bukan tegangan antarfase; 2. Tetapkan apakah rangkaian merupakan rangkaian akhir atau distribusi; 3. Ambil t<sub>max</sub> dari kolom TT Tabel 41.1: 120 V → 0,3 s; 230 V → 0,2 s; 400 V → 0,07 s; &gt;400 V → 0,04 s; distribusi → 1 s; 4. Pastikan gawai ADS memenuhi waktu tersebut pada kondisi gangguan yang ditentukan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: rangkaian akhir TT dengan U<sub>0</sub> = 230 V harus diputus paling lama 0,2 s; bila karakteristik gawai menunjukkan pemutusan 0,16 s pada kondisi gangguan yang dinilai, waktu itu berada di bawah batas 0,2 s. Hasil akhir: batas waktu yang berlaku adalah 0,2 s. Latihan: tentukan t<sub>max</sub> untuk rangkaian distribusi TT pada 400 V dan untuk rangkaian akhir TT pada 120 V. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, Tabel 41.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas waktu pemutusan sistem TN, persyaratan umum seri IEC 60364, atau arsitektur NEC. Kurva dan pemilihan perangkat proteksi bukan fokus bab ini dan diserahkan ke Buku 27; pengukuran serta pembuktian hasil instalasi diserahkan ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan model lintasan gangguan pada Subbab A. Batas waktunya menjadi kriteria untuk menilai koordinasi RCD pada Subbab C dan kelayakan proteksi arus lebih pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan tegangan antarfase 400 V sebagai U<sub>0</sub> pada sistem 230/400 V dapat menghasilkan batas waktu yang keliru; U<sub>0</sub> adalah tegangan fase-ke-bumi. Menerapkan batas 1 s pada rangkaian akhir mengabaikan pembedaan rangkaian dalam Tabel 41.1.</p>
-</details>
-
-<details>
-<summary><h3>C. Koordinasi RCD dan Batas Resistansi R<sub>A</sub></h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghitung batas resistansi pembumian dari syarat proteksi TT dan menegaskan bahwa batas tersebut tidak menggantikan pemeriksaan waktu operasi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung R<sub>A</sub> maksimum teoretis untuk RCD dengan arus operasi residual nominal 30 mA, 100 mA, dan 300 mA berdasarkan batas tegangan sentuh konvensional 50 V.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 411.5.3 menyatakan syarat R<sub>A</sub> · I<sub>a</sub> ≤ 50 V untuk kondisi yang ditentukan; 2. I<sub>a</sub> adalah arus yang menyebabkan operasi otomatis perangkat proteksi dalam waktu yang dipersyaratkan; 3. Untuk koordinasi berbasis RCD, I<sub>Δn</sub> dapat digunakan sebagai dasar hitung batas nominal, dengan pemeriksaan karakteristik operasi tetap diperlukan; 4. Perhitungan batas R<sub>A</sub> tidak membuktikan sendiri terpenuhinya Tabel 41.1; 5. Faktor kondisi lokasi dan ketidakpastian pengukuran memerlukan margin desain di bawah batas hitung.</p>
-<h4>Definisi &amp; notasi</h4><p>R<sub>A</sub> adalah resistansi elektroda pembumian instalasi beserta konduktor proteksi terkait, dalam Ω; I<sub>a</sub> adalah arus yang memicu pemutusan dalam waktu yang ditetapkan, dalam A; I<sub>Δn</sub> adalah arus residual operasi nominal RCD, dalam A; 50 V adalah batas tegangan konvensional yang digunakan pada syarat tersebut.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Terapkan R<sub>A</sub> · I<sub>a</sub> ≤ 50 V; 2. Susun ulang menjadi R<sub>A</sub> ≤ 50 V/I<sub>a</sub>; 3. Untuk hitungan nominal RCD, masukkan I<sub>Δn</sub> dalam ampere; 4. Periksa terpisah waktu operasi RCD terhadap Tabel 41.1 serta pertimbangkan kondisi terburuk dan margin desain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk RCD 30 mA, I<sub>Δn</sub> = 0,030 A sehingga R<sub>A</sub> ≤ 50/0,030 = 1.666,7 Ω. Untuk 100 mA, batas hitungnya 500 Ω; untuk 300 mA, 166,7 Ω. Hasil akhir batas teoretis masing-masing ialah sekitar 1.667 Ω, 500 Ω, dan 167 Ω; nilai desain sebaiknya lebih rendah dan tetap memenuhi waktu pemutusan. Latihan: hitung batas teoretis R<sub>A</sub> untuk RCD 100 mA, kemudian jelaskan mengapa hasil itu belum membuktikan waktu pemutusan 0,2 s pada rangkaian akhir 230 V. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, Klausul 411.5.3 dan Tabel 41.1.</p>
-<h4>Batas Cakupan</h4><p>Perhitungan ini bukan panduan pemilihan tipe RCD atau tata cara pemasangannya; hal tersebut berada di Buku 27. Bab ini tidak membahas karakterisasi RCD secara rinci menurut IEC 61008, IEC 61009, IEC 62423, atau IEC 60755, dan tidak mencakup prosedur verifikasi Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Perhitungan menggunakan lintasan TT dari Subbab A dan kriteria waktu Subbab B. Batas resistansi hasil hitung menjadi masukan untuk menilai pendekatan proteksi arus lebih pada Subbab D serta kestabilan kondisi pembumian pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap batas R<sub>A</sub> hasil rumus otomatis membuktikan waktu pemutusan memadai mencampur dua pemeriksaan berbeda: tegangan sentuh dan waktu operasi. Memasukkan miliampere tanpa mengubahnya ke ampere menghasilkan batas resistansi yang salah seribu kali.</p>
-</details>
-
-<details>
-<summary><h3>D. Penggunaan Proteksi Arus Lebih pada TT dengan Ikatan Ekuipotensial Menyeluruh</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menilai kondisi terbatas ketika perangkat arus lebih dapat digunakan untuk ADS pada sistem TT apabila persyaratan ikatan ekuipotensial dan lintasan gangguan terpenuhi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguji secara terukur apakah perangkat arus lebih mampu memutus gangguan tanah dalam waktu yang disyaratkan, tanpa menganggap keberadaan ikatan ekuipotensial saja sebagai bukti kecukupan proteksi.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 411.3.2.2 menetapkan kondisi waktu pemutusan untuk rangkaian yang tercakup, termasuk penggunaan proteksi arus lebih dalam keadaan yang dipersyaratkan; 2. Ikatan ekuipotensial menyeluruh mengurangi beda potensial sentuh yang mungkin terjadi, tetapi tidak dengan sendirinya menjamin arus gangguan cukup besar; 3. Arus gangguan harus dibandingkan dengan karakteristik operasi perangkat arus lebih; 4. Waktu pemutusan yang diwajibkan Tabel 41.1 tetap menjadi kriteria; 5. Jika arus gangguan tidak menghasilkan pemutusan dalam waktu yang berlaku, metode tersebut tidak memenuhi tujuan ADS.</p>
-<h4>Definisi &amp; notasi</h4><p>I<sub>f</sub> adalah arus gangguan prospektif, dalam A; I<sub>a</sub> adalah arus yang menyebabkan perangkat proteksi beroperasi dalam waktu yang diwajibkan, dalam A; Z<sub>loop</sub> adalah impedansi lintasan gangguan TT, dalam Ω; t<sub>max</sub> adalah waktu pemutusan maksimum, dalam s.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Verifikasi keberadaan ikatan ekuipotensial menyeluruh sebagaimana dipersyaratkan; 2. Tentukan Z<sub>loop</sub> dan hitung I<sub>f</sub> = U<sub>0</sub>/Z<sub>loop</sub>; 3. Gunakan kurva atau karakteristik perangkat untuk memastikan pemutusan pada I<sub>f</sub> terjadi dalam t ≤ t<sub>max</sub>; 4. Jika syarat waktu tidak terpenuhi, jangan mengandalkan perangkat arus lebih sebagai ADS untuk kondisi itu dan evaluasi metode proteksi yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada rangkaian akhir TT 230 V, Z<sub>loop</sub> = 8 Ω menghasilkan I<sub>f</sub> = 230/8 = 28,75 A. Jika karakteristik perangkat yang dipasang menunjukkan pemutusan pada arus tersebut dalam 0,12 s, maka waktu itu memenuhi batas 0,2 s; hasil akhir penilaian waktu adalah lulus, dengan asumsi persyaratan ikatan ekuipotensial dan kondisi proteksi lainnya juga terpenuhi. Latihan: untuk U<sub>0</sub> = 230 V dan Z<sub>loop</sub> = 40 Ω, hitung I<sub>f</sub> dan tentukan data karakteristik apa yang diperlukan untuk menilai syarat 0,2 s. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, Klausul 411.3.2.2, 411.5, dan Tabel 41.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran atau metode pemasangan konduktor ikatan dan tidak memilih MCB, MCCB, ACB, atau sekering; pemilihan dan erection menjadi ranah Buku 27. Tidak dibahas arsitektur NEC Buku 22, gambaran IEC Buku 23, perbandingan Buku 24, definisi Buku 25, maupun verifikasi Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Analisis memakai lintasan gangguan Subbab A dan batas waktu Subbab B. Hasilnya melengkapi koordinasi RCD Subbab C dan memberi konteks bahwa kestabilan resistansi pembumian pada Subbab E berpengaruh pada arus gangguan.</p>
-<h4>Kesalahan umum</h4><p>Menyatakan proteksi arus lebih memadai hanya karena semua bagian logam terikat ekuipotensial mengabaikan besar arus gangguan dan waktu operasinya. Menggunakan arus nominal perangkat sebagai pengganti I<sub>a</sub> pada waktu pemutusan yang ditentukan dapat menghasilkan keputusan keliru.</p>
-</details>
-
-<details>
-<summary><h3>E. Variasi Resistansi Tanah dan Dampak Putusnya Penghantar Netral</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghubungkan perubahan resistansi tanah musiman dengan margin koordinasi RCD dan menjelaskan batas proteksi TT saat penghantar netral terputus.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun evaluasi desain yang memperhitungkan kenaikan R<sub>A</sub> pada tanah kering atau musiman serta membedakan proteksi gangguan tanah dari proteksi terhadap kegagalan netral.</p>
-<h4>Poin bahasan</h4><p>1. Kelembapan, suhu, kondisi tanah, dan perubahan musiman dapat mengubah resistansi elektroda; 2. Kenaikan R<sub>A</sub> mengurangi margin terhadap syarat R<sub>A</sub> · I<sub>a</sub> ≤ 50 V; 3. Batas 50 V dan waktu Tabel 41.1 tetap harus dinilai untuk kondisi yang relevan; 4. Putusnya netral bukan otomatis gangguan fase-ke-bumi sehingga RCD mungkin tidak mendeteksinya sebagai arus residual; 5. Gangguan netral, termasuk pergeseran tegangan pada sistem dengan beban tidak seimbang, memerlukan penilaian risiko dan tindakan proteksi yang sesuai di luar asumsi bahwa RCD akan menyelesaikannya.</p>
-<h4>Definisi &amp; notasi</h4><p>R<sub>A,d</sub> adalah resistansi elektroda pada kondisi kering atau kondisi musiman terburuk yang ditinjau, dalam Ω; I<sub>a</sub> adalah arus operasi proteksi, dalam A; U<sub>T</sub> adalah hasil kali R<sub>A</sub> dan I<sub>a</sub> sebagai besaran evaluasi tegangan, dalam V; N adalah penghantar netral.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan rentang kondisi tanah yang mungkin memengaruhi R<sub>A</sub>; 2. Gunakan nilai R<sub>A</sub> yang mewakili kondisi paling tidak menguntungkan untuk memeriksa R<sub>A</sub> · I<sub>a</sub> ≤ 50 V; 3. Verifikasi secara terpisah bahwa waktu pemutusan memenuhi Tabel 41.1; 4. Untuk risiko putus N, evaluasi kondisi suplai dan beban serta pertimbangkan pemantauan tegangan atau perangkat proteksi yang sesuai, tanpa membuat ikatan N–PE lokal sebagai tindakan pengganti.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: R<sub>A</sub> berubah dari 80 Ω saat tanah lembap menjadi 140 Ω pada musim kering, dengan RCD 300 mA. Pada kondisi kering, R<sub>A</sub> · I<sub>Δn</sub> = 140 × 0,300 = 42 V, masih di bawah 50 V; hasil akhir margin terhadap batas adalah 8 V. Pemeriksaan waktu operasi dan kondisi aktual tetap diperlukan. Latihan: untuk R<sub>A,d</sub> = 190 Ω dan RCD 300 mA, hitung hasil kali resistansi-arus serta tentukan apakah syarat 50 V terpenuhi; sebutkan satu alasan RCD belum tentu memutus saat N putus tanpa gangguan tanah. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Ed. 5.1, Klausul 411.5.3 dan Tabel 41.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode pengukuran resistansi elektroda atau prosedur inspeksi dan pengujian; hal itu diserahkan kepada Buku 28–33. Pembahasan bukan panduan desain sistem pemantauan tegangan, bukan materi pemilihan peralatan Buku 27, dan tidak mencakup PUIL/SNI 0225:2020.</p>
-<h4>Keterkaitan</h4><p>Subbab ini memakai syarat koordinasi RCD dari Subbab C dan batas waktu Subbab B. Hasil evaluasi musiman melengkapi keputusan proteksi pada Subbab D serta menjadi masukan untuk evaluasi dan verifikasi pada materi berikutnya.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan hanya nilai R<sub>A</sub> saat tanah basah dapat melebihkan margin proteksi ketika tanah mengering. Menganggap RCD selalu memutus saat netral putus keliru karena pemutusan netral tidak dengan sendirinya membentuk arus residual gangguan yang melampaui ambang operasi RCD.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Pemutusan Catu Otomatis (ADS) pada Sistem IT: Gangguan Pertama, IMD, dan Gangguan Kedua</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas proteksi ADS pada sistem IT berdasarkan IEC 60364-4-41:2005+AMD1:2017 CSV (Ed. 5.1), terutama Cl. 411.6, dengan perangkat IMD dan IFLS menurut IEC 61557-8 dan IEC 61557-9. Cakupannya terbatas pada gangguan pertama, pemantauan isolasi, gangguan kedua, penerapan, serta pengaruh panjang kabel dan arus kapasitif; pemilihan peralatan, pemasangan, dan verifikasi instalasi berada di luar bab ini.</p>
-  <details>
-  <summary><h3>A. Arus Gangguan Pertama dan Batas Tegangan Sentuh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan syarat keselamatan ketika gangguan isolasi pertama terjadi pada sistem IT.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung batas arus gangguan pertama dan menentukan apakah pembumian bagian konduktif terbuka memenuhi batas tegangan sentuh konvensional 50 V sesuai IEC 60364-4-41, Cl. 411.6.2.</p>
-  <h4>Poin bahasan</h4><p>1. Gangguan pertama antara konduktor aktif dan bagian konduktif terbuka; 2. Arus Id dipengaruhi impedansi sumber, impedansi gangguan, kebocoran resistif, dan kapasitansi distribusi; 3. Syarat RA · Id ≤ 50 V menurut Cl. 411.6.2; 4. Pengawasan berkelanjutan diperlukan agar gangguan pertama được phát hiện—được phát hiện</p>
-  <h4>Definisi &amp; notasi</h4><p>RA là resistans total jalur pembumian bagian konduktif terbuka, dalam ohm (Ω); Id adalah arus gangguan pertama yang mengalir melalui gangguan dan jalur pembumian, dalam ampere (A); 50 V adalah batas tegangan sentuh konvensional yang digunakan dalam syarat tersebut, dalam volt (V). Perhitungan Id harus memperhitungkan kondisi jaringan yang relevan, termasuk kapasitansi terhadap bumi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan RA · Id ≤ 50 V. 1. Tentukan konfigurasi sistem IT dan bagian konduktif yang terhubung ke pembumian; 2. Peroleh atau hitung Id untuk kondisi gangguan pertama yang dinilai; 3. Kalikan RA dengan Id; 4. Terima syarat ini bila hasilnya tidak melebihi 50 V, lalu sediakan pemantauan untuk mengidentifikasi gangguan pertama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: RA = 18 Ω dan Id = 0,42 A, sehingga RA · Id = 18 × 0,42 = 7,56 V; syarat 7,56 V ≤ 50 V terpenuhi. Latihan: untuk RA = 32 Ω dan Id = 1,1 A, hitung tegangan hasil kali dan tentukan apakah memenuhi batas. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.6.2.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan definisi fundamental IEC 60364-1 atau IP dasar (Buku 25), arsitektur NEC (Buku 22), gambaran seri IEC 60364 Parts 1–6 (Buku 23), maupun perbandingan NEC–IEC (Buku 24). Pemilihan dan pemasangan elektroda serta konduktor pembumian diserahkan ke Buku 27; pengujian dan verifikasi instalasi diserahkan ke Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan prinsip proteksi gangguan listrik yang telah diperkenalkan sebelum Bab 6. Hasil penilaian Id dan RA menjadi masukan bagi pemilihan pemantauan isolasi pada subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan arus gangguan resistif saja dapat meremehkan Id bila kapasitansi jaringan besar. Menganggap gangguan pertama tidak perlu ditandai karena beban tetap beroperasi mengabaikan risiko berkembangnya gangguan kedua.</p>
-  </details>
-  <details>
-  <summary><h3>B. IMD dan IFLS untuk Deteksi Gangguan Isolasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merinci fungsi pemantau isolasi dan pelokasi gangguan untuk mempercepat penanganan gangguan pertama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan keluaran pemantauan yang harus ditentukan dalam rancangan: ambang alarm IMD, tindakan operator, dan cakupan pelokasian IFLS pada sirkuit yang diawasi.</p>
-  <h4>Poin bahasan</h4><p>1. IMD memantau resistans isolasi sistem IT terhadap bumi menurut IEC 61557-8; 2. Setelan alarm dan respons harus selaras dengan prosedur operasi fasilitas; 3. IFLS membantu menemukan sirkuit yang mengalami penurunan isolasi menurut IEC 61557-9; 4. Pemberitahuan alarm tidak menggantikan syarat RA · Id ≤ 50 V; 5. Kesesuaian perangkat terhadap karakteristik jaringan harus diperiksa dari dokumen pabrikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>IMD (insulation monitoring device) adalah perangkat pemantau resistans isolasi sistem IT terhadap bumi; IFLS (insulation fault locating system) adalah sistem untuk melokasikan sirkuit yang mengalami gangguan isolasi. Riso dinyatakan dalam ohm (Ω); Rset adalah ambang alarm yang ditetapkan, dalam Ω; t adalah waktu respons, dalam sekon (s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu nilai ambang Rset universal yang ditetapkan di sini untuk semua instalasi. 1. Tentukan resistans isolasi minimum operasi yang dapat diterima untuk proses; 2. Tetapkan Rset dan respons alarm berdasarkan kebutuhan operasi serta petunjuk perangkat; 3. Tentukan sirkuit yang perlu dilokasikan IFLS; 4. Dokumentasikan tindakan operator dan eskalasi bila alarm aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: suatu fasilitas menetapkan alarm Rset = 50 kΩ; IMD membaca Riso = 38 kΩ dan mengaktifkan alarm karena 38 kΩ di bawah 50 kΩ. Hasilnya adalah tindakan inspeksi sesuai prosedur fasilitas, bukan pemutusan otomatis yang diasumsikan hanya dari angka tersebut. Latihan: jika Rset = 60 kΩ dan hasil pemantauan 72 kΩ, tentukan apakah alarm berbasis ambang itu aktif dan tuliskan langkah tindak lanjut yang dirancang. Sumber: IEC 61557-8:2014, persyaratan IMD; IEC 61557-9:2014, persyaratan IFLS.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pengujian verifikasi instalasi atau prosedur pemeriksaan IEC 60364-6 (Buku 28–33), pemilihan dan erection peralatan menurut IEC 60364-5-51/5-52/5-53/5-54 (Buku 27), maupun PUIL/SNI 0225:2020.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menyediakan dasar arus gangguan pertama dan syarat pembumian. Hasil alarm serta pelokasian di subbab ini menjadi masukan untuk mengelola gangguan pertama sebelum kemungkinan gangguan kedua yang dibahas pada subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap alarm IMD sebagai bukti bahwa lokasi gangguan telah diketahui keliru karena fungsi pelokasian memerlukan IFLS yang sesuai. Menyetel ambang tanpa memperhitungkan kebocoran normal jaringan dapat menghasilkan alarm yang tidak dapat ditindaklanjuti.</p>
-  </details>
-  <details>
-  <summary><h3>C. Gangguan Kedua pada Konduktor Berbeda dan Syarat Loop</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menilai pemutusan saat gangguan kedua terjadi pada konduktor aktif yang berbeda dalam sistem IT.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji secara hitung apakah perangkat proteksi memenuhi kriteria impedansi loop gangguan kedua untuk konfigurasi konduktor sistem IT yang ditinjau.</p>
-  <h4>Poin bahasan</h4><p>1. Gangguan kedua pada konduktor berbeda dapat membentuk lintasan arus melalui bagian konduktif terbuka dan pengikatan protektif; 2. Dengan netral terdistribusi, gunakan Zs · Ia ≤ U0 / 2; 3. Tanpa netral terdistribusi, gunakan Zs · Ia ≤ U / 2; 4. Ia adalah arus yang menjamin operasi perangkat pemutus dalam waktu yang disyaratkan; 5. Rujuk konfigurasi serta kondisi penerapan dalam IEC 60364-4-41, Cl. 411.6.4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Zs adalah impedansi loop gangguan kedua, dalam ohm (Ω); Ia adalah arus yang menyebabkan perangkat proteksi beroperasi dalam waktu yang disyaratkan, dalam ampere (A); U0 adalah tegangan nominal antara konduktor aktif dan netral, dalam volt (V); U adalah tegangan nominal antarkonduktor aktif, dalam volt (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sistem dengan netral terdistribusi: Zs · Ia ≤ U0 / 2. Untuk sistem tanpa netral terdistribusi: Zs · Ia ≤ U / 2. 1. Identifikasi apakah netral didistribusikan; 2. Tentukan tegangan nominal yang sesuai; 3. Tentukan Ia berdasarkan karakteristik perangkat proteksi dan waktu pemutusan yang berlaku; 4. Bandingkan hasil Zs · Ia dengan ruas tegangan yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem tanpa netral terdistribusi memiliki U = 400 V, Zs = 0,32 Ω, dan Ia = 500 A. Zs · Ia = 160 V, sedangkan U / 2 = 200 V; syarat 160 V ≤ 200 V terpenuhi. Latihan: sistem dengan netral terdistribusi memiliki U0 = 230 V, Zs = 0,25 Ω, dan Ia = 400 A; uji syarat loop yang berlaku. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.6.4.</p>
-  <h4>Batas Cakupan</h4><p>Bab ini tidak menggantikan pemilihan karakteristik perangkat proteksi dan pemasangan konduktor menurut Buku 27. Verifikasi impedansi loop, pemeriksaan hasil instalasi, serta pengujian pemutusan berada di Buku 28–33. Pembahasan NEC/NFPA 70, gambaran Parts 1–6, perbandingan NEC–IEC, dan definisi IEC 60364-1/IP dasar berada di Buku 22–25.</p>
-  <h4>Keterkaitan</h4><p>Subbab A dan B menjelaskan kondisi gangguan pertama beserta pemantauannya. Kriteria yang dihitung di sini menjadi dasar mempertimbangkan kontinuitas layanan dan batas operasi pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan U0 / 2 pada sistem tanpa netral terdistribusi memilih ruas tegangan yang salah. Memilih Ia tanpa memperhatikan waktu operasi perangkat dapat membuat hasil perhitungan loop tampak memenuhi syarat, padahal waktu pemutusan tidak sesuai.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penerapan IT pada Ruang Medis Kritis dan Proses Kontinu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyusun pertimbangan desain dan operasi sistem IT untuk fasilitas yang memerlukan kontinuitas layanan tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar keputusan desain untuk satu beban kritis yang menetapkan alasan penggunaan sistem IT, respons terhadap alarm, dan kondisi pemutusan saat gangguan kedua.</p>
-  <h4>Poin bahasan</h4><p>1. Nilai kebutuhan kontinuitas beban dan konsekuensi kehilangan catu; 2. Rancang pemantauan gangguan pertama beserta prosedur tindak lanjut; 3. Tetapkan proteksi gangguan kedua menurut Cl. 411.6.4; 4. Untuk lokasi medis, koordinasikan penerapan dengan persyaratan instalasi medis yang berlaku di luar cakupan bab ini; 5. Pastikan penanggung jawab operasi mampu merespons alarm IMD/IFLS.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beban kritis adalah beban yang penghentian catu tak terencana dapat mengganggu fungsi layanan atau proses; Tcont adalah durasi kontinuitas operasi yang dibutuhkan, dalam jam (h); P adalah daya beban, dalam watt (W); Riso dan Id mengikuti notasi subbab A dan B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Catat P, Tcont, dan konsekuensi penghentian; 2. Tetapkan kondisi gangguan pertama yang memungkinkan alarm dan penanganan terencana; 3. Hitung syarat RA · Id ≤ 50 V; 4. Uji kriteria gangguan kedua Zs · Ia ≤ U0 / 2 atau Zs · Ia ≤ U / 2 sesuai konfigurasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: beban proses 12 kW direncanakan beroperasi 8 h sebelum penghentian terjadwal; energi operasi yang perlu dipertahankan adalah 12 kW × 8 h = 96 kWh. Angka ini menjadi masukan untuk penilaian kontinuitas, bukan ukuran langsung perangkat IT; syarat RA · Id dan proteksi gangguan kedua tetap harus dinilai terpisah. Latihan: untuk beban 7,5 kW dengan kebutuhan operasi 6 h, hitung energi operasi yang direncanakan dan sebutkan dua keputusan proteksi yang tetap harus dibuktikan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.6.2 dan Cl. 411.6.4.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan persyaratan lengkap instalasi listrik lokasi medis, pemilihan transformator atau perangkat, maupun desain sumber cadangan. Pemilihan dan erection equipment dibahas di Buku 27; verifikasi instalasi di Buku 28–33; perbandingan dengan NEC serta cakupan IEC 60364 lainnya tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4><p>Subbab C menyediakan kriteria pemutusan gangguan kedua yang harus masuk ke rancangan beban kritis. Subbab E melanjutkan penilaian dengan batas panjang kabel dan arus kapasitif yang dapat mengganggu keandalan pemantauan.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan kontinuitas saat gangguan pertama dengan jaminan keselamatan tanpa batas mengabaikan kebutuhan penanganan segera dan risiko gangguan kedua. Menentukan sistem IT hanya dari label “kritis” tanpa menghitung arus gangguan serta memeriksa kriteria pemutusan tidak membuktikan kesesuaian proteksi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Panjang Kabel, Kebocoran Kapasitif, dan Keandalan Pemantauan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan pertambahan panjang jaringan dengan arus kapasitif dan kestabilan fungsi pemantauan isolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengestimasi kontribusi kapasitif kabel terhadap arus gangguan pertama dan menetapkan titik pemeriksaan keandalan pemantauan tanpa menganggap adanya satu batas panjang universal.</p>
-  <h4>Poin bahasan</h4><p>1. Kapasitansi total terhadap bumi cenderung bertambah seiring panjang kabel dan jumlah sirkuit; 2. Arus kapasitif bergantung pada tegangan, frekuensi, dan kapasitansi; 3. Arus gangguan pertama dapat meningkat dan memengaruhi pemenuhan RA · Id ≤ 50 V; 4. Batas operasi IMD harus dicocokkan dengan kapasitansi jaringan yang didukung perangkat; 5. IEC 60364-4-41 tidak memberikan satu panjang kabel maksimum universal untuk seluruh jaringan IT.</p>
-  <h4>Definisi &amp; notasi</h4><p>CΣ adalah kapasitansi total jaringan terhadap bumi, dalam farad (F); f adalah frekuensi, dalam hertz (Hz); U adalah tegangan yang digunakan dalam model perhitungan, dalam volt (V); Ic adalah arus kapasitif, dalam ampere (A); L adalah panjang kabel, dalam meter (m).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk model kapasitif sinusoidal sederhana, Ic = 2πfCΣU. 1. Dapatkan kapasitansi per satuan panjang dari data kabel yang digunakan; 2. Estimasikan CΣ dengan menjumlahkan kontribusi kabel dan elemen jaringan; 3. Hitung Ic pada frekuensi dan tegangan operasi yang ditetapkan; 4. Periksa apakah nilai serta kapasitansi jaringan berada dalam rentang operasi IMD/IFLS dan nilai kembali RA · Id ≤ 50 V.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada f = 50 Hz, CΣ = 0,80 μF, dan U = 230 V, Ic = 2π × 50 × 0,80 × 10⁻⁶ × 230 = 0,0578 A, atau sekitar 57,8 mA. Nilai ini adalah estimasi komponen kapasitif dalam model tersebut, bukan pengganti pengukuran atau evaluasi keseluruhan Id. Latihan: hitung Ic untuk CΣ = 1,20 μF, f = 50 Hz, dan U = 230 V; nyatakan hasil dalam mA. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.6.2; IEC 61557-8:2014, persyaratan IMD.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan panjang maksimum kabel, karena hasil bergantung pada data kabel, konfigurasi jaringan, tegangan, dan batas perangkat pemantau. Perhitungan rinci pemilihan serta pemasangan kabel berada di Buku 27; pengukuran dan verifikasi instalasi berada di Buku 28–33. Buku 22–25 tidak menjadi cakupan bab ini.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menetapkan syarat tegangan untuk gangguan pertama, sedangkan subbab B menjelaskan pemantauan dan pelokasian. Estimasi pada subbab ini melengkapi keduanya dan memberi masukan untuk evaluasi penerapan beban kritis pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kabel panjang hanya menambah jatuh tegangan mengabaikan kontribusi kapasitansi terhadap bumi. Menggunakan Ic sebagai pengganti Id total dapat menghasilkan kesimpulan keselamatan yang keliru karena Id juga dipengaruhi komponen resistif dan kondisi jaringan lainnya.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: SELV, PELV, Separasi Listrik, dan Proteksi Tambahan RCD 30 mA</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas metode proteksi kejut listrik menurut IEC 60364-4-41:2005+AMD1:2017 CSV (Ed. 5.1), khususnya Cl. 411.3.3, 411.3.4, 413, 414, 415.2, dan Annex C.3. Cakupan dibatasi pada SELV, PELV, separasi listrik, RCD 30 mA, dan ikatan ekuipotensial tambahan; pemilihan peralatan, verifikasi instalasi, serta ketentuan buku lain tidak dibahas.</p>
+<p><strong>Catatan:</strong> Untuk menetapkan batas waktu pemutusan dan tegangan sentuh aman pada sistem tenaga, perancang harus memahami respons tubuh manusia terhadap arus listrik. Bab ini membedah zona arus AC menurut IEC 60479-1, impedansi tubuh dan jalur arus, definisi sentuh langsung vs tak langsung, serta nilai ambang tegangan sentuh aman.</p>
 
   <details>
-  <summary><h3>A. SELV dan PELV: Batas Tegangan serta Sumber Aman</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas tegangan dan persyaratan sumber serta pemisahan protektif untuk sirkit SELV dan PELV berdasarkan Cl. 414.</p>
+  <summary><h3>A. Kurva Zona Arus AC IEC 60479-1 (AC-1 sampai AC-4)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan klasifikasi sirkit SELV atau PELV dari tegangan, sumber, dan pemisahannya, lalu memeriksa apakah rancangan memenuhi persyaratan dasar Cl. 414.</p>
-  <h4>Poin bahasan</h4><p>1) Batas nominal SELV/PELV tidak melebihi 50 V AC atau 120 V DC bebas riak sesuai kondisi penggunaan; 2) Sumber berupa transformator keselamatan yang memenuhi IEC 61558-2-6 atau sumber lain yang memenuhi Cl. 414; 3) Sirkuit keluaran dipisahkan secara protektif dari sirkit tegangan lebih tinggi; 4) PELV mengizinkan satu titik atau bagian konduktif terbuka dihubungkan ke bumi, sedangkan SELV tidak menghubungkan sirkit sekundernya ke bumi; 5) Perlindungan terhadap kontak langsung tetap ditentukan dengan mempertimbangkan kondisi instalasi dan ketentuan Cl. 414.</p>
-  <h4>Definisi &amp; notasi</h4><p>SELV (safety extra-low voltage): tegangan ekstra rendah pada sirkit yang terpisah secara protektif dan tidak dibumikan; PELV (protective extra-low voltage): sirkit tegangan ekstra rendah terpisah secara protektif yang dapat dibumikan. U<sub>n</sub> adalah tegangan nominal keluaran dalam volt (V); AC berarti tegangan bolak-balik dan DC bebas riak berarti tegangan searah dengan riak yang berada dalam batas standar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Periksa U<sub>n</sub> ≤ 50 V AC atau U<sub>n</sub> ≤ 120 V DC bebas riak; 2) identifikasi jenis dan kesesuaian sumber terhadap IEC 61558-2-6 atau ketentuan sumber lain Cl. 414; 3) telusuri pemisahan protektif antara primer dan sekunder; 4) tetapkan SELV bila sekunder tidak dibumikan, atau PELV bila pembumian sirkit diizinkan dan diterapkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: transformator keselamatan menghasilkan 24 V AC, memiliki pemisahan protektif yang dipersyaratkan, dan sekundernya tidak dibumikan. Karena 24 V ≤ 50 V AC, klasifikasinya SELV; hasil pemeriksaan tegangan memenuhi batas Cl. 414. Latihan: klasifikasikan keluaran 48 V DC bebas riak dengan satu kutub terhubung ke bumi, apabila sumber dan pemisahannya memenuhi Cl. 414. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 414; IEC 61558-2-6.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak merinci pemilihan dan pemasangan transformator atau kabel menurut IEC 60364-5-51/5-52/5-53/5-54 (Buku 27), tidak mengulang definisi fundamental IEC 60364-1/IP dasar (Buku 25), dan tidak membahas pengujian atau verifikasi instalasi IEC 60364-6 (Buku 28–33). Arsitektur NEC/NFPA 70, gambaran Parts 1–6, serta perbandingan NEC–IEC berada di luar cakupan Buku 22–24.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan konsep pemisahan protektif dan kontak dengan bagian konduktif sebagai prasyarat. Pemisahan antar-sirkit dibahas pada Subbab B, sedangkan metode separasi listrik tersendiri dibahas pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menggolongkan keluaran 24 V sebagai SELV hanya berdasarkan nilai tegangannya mengabaikan syarat sumber dan pemisahan protektif. Membumikan salah satu konduktor sekunder lalu tetap menyebut sirkit itu SELV mengubah klasifikasi yang sesuai menjadi PELV.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan efek fisiologis arus bolak-balik 50/60 Hz terhadap tubuh manusia berdasarkan besar arus dan durasi aliran. (Sumber: [S5], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Zona AC-1 (≤ 0,5 mA): umumnya tidak menimbulkan reaksi fisiologis atau hanya sensasi ambang persepsi.</li>
+    <li>Zona AC-2 (0,5 mA hingga ambang lepas): sensasi kesemutan hingga kontraksi otot ringan tanpa gangguan jantung.</li>
+    <li>Zona AC-3 (kontraksi otot kuat / kesulitan bernapas): dapat menyebabkan kejang namun umumnya reversibel tanpa fibrilasi ventrikel.</li>
+    <li>Zona AC-4 (di atas kurva c1): risiko fibrilasi ventrikel jantung yang meningkat tajam dari probabilitas ≤ 5% (AC-4.1) hingga &gt; 50% (AC-4.3).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Fibrilasi ventrikel: Gangguan ritme detak jantung tak terkendali yang mematikan bila tidak segera diatasi dengan defibrilasi.</li>
+    <li>Ambang lepas (*let-go threshold*): Nilai arus maksimum saat seseorang masih mampu melepaskan genggaman dari konduktor bertegangan (sekitar 10 mA AC).</li>
+    <li>IEC 60479-1: Standar efek arus listrik pada manusia dan ternak yang mendasari angka batas IEC 60364-4-41.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hubungan kualitatif risiko: efek berbahaya ditentukan oleh pasangan titik (I_tubuh, t_paparan); memperpendek waktu pemutusan t dari 1 s ke 0,2 s menaikkan arus yang masih dapat ditoleransi tanpa masuk zona AC-4.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan evaluasi: arus 30 mA mengalir selama 40 ms vs arus 500 mA mengalir selama 1.000 ms pada tubuh manusia. Tentukan posisi zona fisiologisnya. Jawaban: 30 mA selama 40 ms berada di zona aman AC-2 (tidak menyebabkan fibrilasi), sedangkan 500 mA selama 1.000 ms masuk zona AC-4.3 dengan risiko fibrilasi sangat tinggi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada arus AC 50/60 Hz yang relevan bagi instalasi bangunan; efek arus frekuensi tinggi atau gelombang pulsa khusus dibahas ringkas pada konteks RCD.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar ilmiah untuk penetapan batas RCD 30 mA pada Bab 6 dan waktu pemutusan 0,4 s/0,2 s pada Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tegangan saja yang menentukan kematian tanpa mempertimbangkan besar arus yang melintasi organ vital dan lamanya paparan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pemisahan Protektif Sirkit SELV/PELV</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini meninjau cara mempertahankan pemisahan protektif antara konduktor SELV/PELV dan sirkit dengan tegangan lebih tinggi sesuai Cl. 414.</p>
+  <summary><h3>B. Impedansi Tubuh Manusia dan Pengaruh Jalur Arus</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar pemeriksaan pemisahan fisik dan isolasi yang mencegah tegangan dari sirkit lain berpindah ke sirkit SELV/PELV.</p>
-  <h4>Poin bahasan</h4><p>1) Cl. 414 mensyaratkan pemisahan protektif dari sirkit selain SELV/PELV; 2) pemisahan dapat dipenuhi melalui isolasi ganda atau diperkuat, atau pengaturan konduktor yang menjaga isolasi ekuivalen; 3) bila konduktor berlainan sirkit berada dalam satu kabel atau selungkup, isolasi tiap konduktor harus sesuai tegangan tertinggi yang hadir; 4) selungkup, sekat, dan jalur kabel diperiksa sebagai bagian dari kesinambungan penghalang; 5) sambungan silang atau kesalahan terminasi dapat merusak proteksi walaupun sumbernya memenuhi persyaratan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemisahan protektif adalah pemisahan listrik yang mencegah perpindahan tegangan berbahaya dari sirkit lain ke sirkit SELV/PELV. U<sub>m</sub> menyatakan tegangan tertinggi yang hadir pada sirkit atau kabel bersama, dalam volt (V); U<sub>i</sub> menyatakan kemampuan tegangan isolasi yang relevan bagi konduktor, dalam volt (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Petakan sirkit SELV/PELV dan sirkit tegangan lebih tinggi; 2) periksa jalur, kabel, terminal, dan selungkup yang digunakan bersama; 3) pastikan isolasi atau sekat memberi pemisahan protektif sesuai Cl. 414, termasuk kecukupan isolasi terhadap U<sub>m</sub> bila konduktor berada bersama; 4) periksa bahwa terminasi dan pengawatan tidak menghubungkan kedua sirkit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kabel multinti memuat konduktor SELV 24 V dan sirkit 230 V. Jika konduktor SELV memiliki isolasi yang hanya dinilai untuk 60 V, sedangkan susunan bersama mengharuskan isolasi terhadap tegangan tertinggi 230 V, rancangan gagal memenuhi pemeriksaan pemisahan; gunakan pemisah fisik atau isolasi yang sesuai untuk tegangan tertinggi. Latihan: buat daftar tiga titik inspeksi pada kotak sambung yang menampung sirkit PELV 12 V dan sirkit 230 V untuk membuktikan pemisahan protektif. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 414.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini menetapkan kriteria proteksi, bukan metode pemilihan kabel, selungkup, atau sistem pengawatan menurut Buku 27. Pengujian kontinuitas dan verifikasi akhir instalasi diserahkan kepada IEC 60364-6 dan Buku 28–33; ketentuan NEC, ikhtisar seri IEC, serta perbandingan standar tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menetapkan identitas dan sumber sirkit SELV/PELV. Kriteria pemisahan di sini menjadi landasan untuk membedakan SELV/PELV dari separasi listrik satu peralatan atau banyak peralatan pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan warna isolasi sebagai satu-satunya bukti pemisahan tidak mencegah tembus isolasi atau kontak pada terminal. Memasukkan konduktor 230 V dan SELV ke selungkup tanpa pemisah atau isolasi yang sesuai dapat meneruskan tegangan berbahaya ke sirkit tegangan ekstra rendah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung arus sentuh perkiraan berdasarkan tegangan sentuh, kondisi kulit, serta jalur lintasan arus melewati tubuh. (Sumber: [S3], [S5])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Komposisi impedansi tubuh total (Z_T): resistansi kulit pada dua titik kontak ditambah impedansi internal jaringan tubuh.</li>
+    <li>Penurunan drastis impedansi kulit ketika basah, berkeringat, atau terendam air dibandingkan kondisi kulit kering.</li>
+    <li>Faktor jantung (*heart-current factor* F): jalur tangan kiri ke kaki memiliki faktor lebih berbahaya daripada kaki kiri ke kaki kanan.</li>
+    <li>Pengaruh luas bidang kontak dan tegangan sentuh terhadap kerusakan lapisan dielektrik kulit.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Z_T: Impedansi total tubuh manusia antara dua titik sentuh dalam satuan ohm (Ω).</li>
+    <li>Tegangan sentuh (U_T): Tegangan yang muncul di antara bagian konduktif yang dapat tersentuh secara bersamaan saat gangguan.</li>
+    <li>Faktor jantung (F): Rasio risiko fibrilasi untuk jalur arus tertentu terhadap jalur referensi tangan kiri ke kedua kaki.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>I_tubuh = U_T / (Z_T + Z_tambahan); pada kondisi kering standar (tangan-ke-kaki) Z_T tipikal sekitar 1.000 Ω hingga 2.000 Ω, sedangkan kondisi basah bisa turun mendekati 500 Ω hingga 1.000 Ω.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: seseorang tersentuh bodi logam bertegangan sentuh 230 V dalam kondisi basah (Z_T ≈ 1.000 Ω, Z_tambahan ≈ 0 Ω). Hitung arus yang mengalir dan bandingkan dengan nilai ambang lepas 10 mA. Jawaban: I_tubuh = 230 / 1.000 = 0,23 A = 230 mA, yaitu 23 kali lipat di atas ambang lepas dan masuk area bahaya fatal jika tidak diputus cepat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan nilai impedansi tubuh referensi sederhana untuk perhitungan keselamatan dasar, bukan pemodelan biomedis rinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa instalasi di area basah memerlukan perlindungan tambahan lebih ketat dibandingkan ruang kering.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan asumsi resistansi tubuh 10.000 Ω dari pengukuran multimeter DC tegangan rendah untuk menilai bahaya sentuh pada 230 V AC.</p>
   </details>
 
   <details>
-  <summary><h3>C. Separasi Listrik untuk Satu atau Banyak Peralatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan separasi listrik untuk satu peralatan dari konfigurasi banyak peralatan dengan ikatan ekuipotensial lokal yang tidak dibumikan, menurut Cl. 413 dan Annex C.3.</p>
+  <summary><h3>C. Proteksi Dasar vs Proteksi Gangguan dalam Terminologi Modern</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih konfigurasi separasi listrik yang tepat dan memeriksa sambungan sisi sekunder serta ikatan lokal untuk jumlah peralatan yang dilayani.</p>
-  <h4>Poin bahasan</h4><p>1) Cl. 413 menggunakan pemisahan listrik sebagai metode proteksi terhadap kejut listrik; 2) satu sumber separasi pada konfigurasi dasar melayani satu peralatan; 3) konfigurasi banyak peralatan memerlukan pengaturan tambahan sesuai Annex C.3; 4) bagian konduktif terbuka peralatan yang disuplai bersama dihubungkan dengan konduktor ikatan ekuipotensial protektif yang tidak dibumikan; 5) pengawatan harus mencegah hubungan sisi sekunder ke bumi atau ke sirkit lain yang menghilangkan efek separasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Separasi listrik adalah pemisahan sirkit yang membatasi arus kejut melalui sambungan protektif antara sumber dan bumi. U<sub>s</sub> adalah tegangan keluaran sumber separasi dalam volt (V); R<sub>i</sub> adalah resistansi isolasi yang dinyatakan dalam ohm (Ω); ikatan lokal adalah sambungan antara bagian konduktif terbuka yang disuplai oleh sumber separasi yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1) Tetapkan apakah sumber menyuplai satu peralatan atau lebih dari satu; 2) untuk satu peralatan, pastikan pemisahan sumber dan sisi sekundernya tetap terjaga; 3) untuk banyak peralatan, hubungkan bagian konduktif terbuka dengan ikatan lokal yang tidak dibumikan sesuai Annex C.3; 4) telusuri semua konduktor sekunder untuk memastikan tidak ada pembumian atau hubungan silang yang membatalkan separasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu sumber separasi 230 V menyuplai dua peralatan kelas I di area kerja. Karena ada dua peralatan, rancangan memakai ikatan lokal antara kedua bagian konduktif terbuka; pemeriksaan menemukan ikatan tersambung ke bumi pada panel, sehingga konfigurasi tidak memenuhi syarat bebas-bumi dan harus diperbaiki sebelum digunakan. Latihan: gambarkan skema satu sumber separasi untuk tiga peralatan dan tandai sambungan yang harus tetap bebas dari bumi menurut Annex C.3. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 413 dan Annex C.3.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak merancang sumber separasi atau menentukan pemilihan dan pemasangan peralatan menurut Buku 27, serta tidak menjadi prosedur pengujian IEC 60364-6 (Buku 28–33). Topik NEC/Buku 22, ikhtisar IEC/Buku 23, perbandingan/Buku 24, dan definisi fundamental/Buku 25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Subbab B menjelaskan pemisahan SELV/PELV dari sirkit lain; Subbab C menerapkan prinsip pemisahan pada metode proteksi tersendiri. Subbab D beralih ke proteksi tambahan RCD pada sirkit yang masuk dalam cakupan klausul terkait.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan satu sumber separasi untuk banyak peralatan tanpa ikatan lokal yang dipersyaratkan dapat membiarkan beda potensial berbahaya antara bagian konduktif terbuka. Membumikan ikatan lokal dapat membentuk jalur arus ke bumi dan menggagalkan konfigurasi separasi bebas-bumi.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan secara tepat dua pilar utama IEC 60364-4-41 dan menyelaraskannya dengan istilah klasik sentuh langsung serta tak langsung. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proteksi dasar (*basic protection*): proteksi terhadap sengatan listrik pada kondisi bebas gangguan (dahulu disebut sentuh langsung).</li>
+    <li>Proteksi gangguan (*fault protection*): proteksi terhadap sengatan listrik pada kondisi gangguan tunggal (dahulu disebut sentuh tak langsung).</li>
+    <li>Bagian aktif (*live part*): penghantar atau bagian konduktif yang dialiri arus pada operasi normal, termasuk penghantar netral (N).</li>
+    <li>Bagian konduktif terbuka (*exposed-conductive-part* / BKT): bodi logam peralatan yang normalnya tidak bertegangan namun bisa menjadi aktif saat isolasi rusak.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>BKT (exposed-conductive-part): Bagian konduktif peralatan yang dapat tersentuh dan menjadi bertegangan jika isolasi dasar gagal.</li>
+    <li>Bagian konduktif ekstra (*extraneous-conductive-part* / BKE): Elemen logam bukan bagian instalasi listrik (misal pipa air) yang dapat membawa potensial bumi.</li>
+    <li>Bagian aktif (*live part*): Konduktor fase maupun netral yang dalam kerja normal memiliki beda potensial terhadap bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar keselamatan: bagian aktif dilindungi dengan proteksi dasar; BKT dilindungi dengan proteksi gangguan agar tegangan sentuh tidak bertahan melewati batas aman.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang teknisi menyentuh terminal fase terbuka di panel dan sekaligus mengalami sengatan dari bodi mesin cuci yang kabel isolasinya robek. Klasifikasikan kedua insiden tersebut. Jawaban: menyentuh terminal fase adalah kegagalan proteksi dasar (sentuh langsung), sedangkan menyentuh bodi mesin cuci bertegangan adalah kegagalan proteksi gangguan (sentuh tak langsung).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada klasifikasi terminologi IEC 60364-4-41; tidak membandingkan langsung nomenklatur NEC (yang dibahas di Buku 24).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kunci pembeda antara Bab 3 (proteksi dasar) dan Bab 4–5 (proteksi gangguan melalui ADS).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut penghantar netral bukan bagian aktif atau menghubungkan bodi logam BKT ke netral di sisi hilir sistem TT/TN-S.</p>
   </details>
 
   <details>
-  <summary><h3>D. Proteksi Tambahan RCD dengan IΔn ≤ 30 mA</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan persyaratan RCD proteksi tambahan pada stop kontak dan sirkit pencahayaan rumah tangga yang ditetapkan Cl. 411.3.3 dan 411.3.4.</p>
+  <summary><h3>D. Aturan Utama Proteksi Keselamatan (Klausul 410.3.2)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi sirkit yang wajib memperoleh RCD berarus operasi sisa nominal tidak lebih dari 30 mA dan menghitung batas arus operasi perangkat yang dipilih.</p>
-  <h4>Poin bahasan</h4><p>1) Cl. 411.3.3 mensyaratkan RCD dengan I<sub>Δn</sub> ≤ 30 mA untuk stop kontak dengan arus pengenal ≤ 32 A dalam ruang lingkup klausul; 2) klausul yang sama mencakup stop kontak bergerak luar ruang hingga 32 A; 3) Cl. 411.3.4 mensyaratkan proteksi tambahan RCD ≤ 30 mA pada sirkit akhir AC yang menyuplai luminer di tempat tinggal; 4) RCD adalah proteksi tambahan dan tidak menggantikan proteksi dasar maupun pemutusan otomatis bila disyaratkan; 5) pilih perangkat sesuai jenis arus sisa dan karakteristik beban berdasarkan standar produk yang relevan.</p>
-  <h4>Definisi &amp; notasi</h4><p>RCD (residual current device) adalah perangkat yang memutus sirkit saat arus sisa mencapai kondisi operasinya. I<sub>Δn</sub> adalah arus operasi sisa nominal dalam ampere (A) atau miliampere (mA); I<sub>n</sub> adalah arus pengenal sirkit atau perangkat arus lebih dalam ampere (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Persyaratan pemilihan: I<sub>Δn</sub> ≤ 30 mA = 0,030 A. 1) Identifikasi jenis sirkit dan penggunaan; 2) periksa arus pengenal stop kontak atau status sirkit luminer rumah tangga AC; 3) pilih RCD dengan I<sub>Δn</sub> tidak lebih dari 30 mA; 4) koordinasikan perlindungan tambahan dengan proteksi lain, tanpa menganggap RCD menggantikan proteksi kelebihan arus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sirkit stop kontak dengan arus pengenal 16 A dilindungi RCBO ber-I<sub>Δn</sub> 30 mA. Karena 16 A ≤ 32 A dan 30 mA ≤ 30 mA, nilai pengenal memenuhi batas proteksi tambahan pada Cl. 411.3.3. Latihan: tentukan apakah RCD 100 mA memenuhi batas untuk sirkit akhir AC yang menyuplai luminer di tempat tinggal menurut Cl. 411.3.4. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 411.3.3 dan 411.3.4; IEC 61008; IEC 61009.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas verifikasi operasi RCD atau pengujian instalasi IEC 60364-6 (Buku 28–33), juga tidak menentukan pemilihan dan pemasangan perangkat secara rinci menurut Buku 27. Pembahasan NEC, ikhtisar IEC, perbandingan standar, serta definisi fundamental berada di luar batas Buku 22–25.</p>
-  <h4>Keterkaitan</h4><p>Subbab C membahas metode separasi listrik. RCD 30 mA pada Subbab D adalah proteksi tambahan bagi sirkit yang memenuhi cakupan klausul; Subbab E membahas ikatan ekuipotensial tambahan sebagai tindakan protektif tersendiri.</p>
-  <h4>Kesalahan umum</h4><p>Memilih RCD 100 mA untuk sirkit yang diwajibkan memiliki batas 30 mA tidak memenuhi persyaratan klausul. Menganggap RCD menggantikan konduktor protektif atau proteksi arus lebih meninggalkan bahaya akibat gangguan yang tidak ditangani perangkat tersebut.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami kombinasi baku antara proteksi dasar dan proteksi gangguan yang diizinkan oleh IEC 60364-4-41 untuk instalasi umum. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi 1: Pemutusan otomatis pasokan (ADS) sebagai proteksi gangguan, dipadukan dengan isolasi dasar atau selungkup.</li>
+    <li>Kombinasi 2: Isolasi ganda atau diperkuat (Kelas II) yang meniadakan kebutuhan penghantar pembumian PE.</li>
+    <li>Kombinasi 3: Separasi listrik (*electrical separation*) untuk suplai peralatan tunggal atau kelompok terbatas.</li>
+    <li>Kombinasi 4: Tegangan ekstra rendah (SELV dan PELV) yang membatasi tegangan sumber sejak awal.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>ADS (*Automatic Disconnection of Supply*): Metode pemutusan sumber otomatis dalam waktu aman saat terjadi gangguan isolasi ke BKT.</li>
+    <li>SELV (*Separated Extra-Low Voltage*): Sistem tegangan ekstra rendah yang terpisah secara elektrik dari bumi dan sistem lain.</li>
+    <li>PELV (*Protective Extra-Low Voltage*): Sistem tegangan ekstra rendah yang tetap diikat ke sistem pembumian untuk keperluan fungsional.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan validasi 410.3.2: setiap instalasi wajib menerapkan minimal satu kombinasi lengkap (proteksi dasar + proteksi gangguan) dari empat kategori resmi di atas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan pemilihan: tentukan kombinasi proteksi yang paling cocok untuk (a) bor tangan plastik berlogo kotak ganda, (b) panel distribusi kantor 400/230 V, dan (c) lampu kolam renang bawah air. Jawaban: (a) isolasi ganda Kelas II, (b) ADS dipadu isolasi dasar/selungkup, (c) SELV tegangan rendah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip empat kombinasi utama; rincian angka tiap metode diuraikan terpisah di Bab 3 hingga Bab 6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani prinsip umum Bab 1 menuju perhitungan teknis rinci pada Bab 4, 5, dan 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ukuran proteksi parsial (seperti hanya mengandalkan isolasi dasar di lokasi umum) tanpa memasangkan lapisan proteksi gangguan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Ikatan Ekuipotensial Protektif Tambahan dan Pemeriksaan Resistansi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan Cl. 415.2 untuk menghubungkan bagian konduktif secara lokal dan memeriksa batas resistansi lintasan ikatan.</p>
+  <summary><h3>E. Tegangan Sentuh Konvensional Aman (UL) pada Kondisi Kering dan Basah</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung batas resistansi ikatan ekuipotensial tambahan dari arus operasi perangkat proteksi dan memutuskan apakah hasil pengukuran memenuhi kriteria Cl. 415.2.</p>
-  <h4>Poin bahasan</h4><p>1) Ikatan tambahan menghubungkan bagian konduktif terbuka dengan bagian konduktif asing yang dapat disentuh bersamaan; 2) Cl. 415.2 memberi kriteria resistansi berdasarkan tegangan sentuh konvensional dan arus operasi perangkat proteksi; 3) untuk kondisi yang menggunakan 50 V, batasnya R ≤ 50/I<sub>a</sub>; 4) I<sub>a</sub> adalah arus yang menyebabkan operasi otomatis perangkat proteksi dalam waktu yang ditentukan, bukan otomatis sama dengan arus pengenal; 5) hasil ukur dan asumsi perangkat harus dinyatakan agar keputusan dapat ditelusuri.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ikatan ekuipotensial protektif tambahan adalah sambungan protektif lokal untuk mengurangi beda potensial antara bagian yang dapat disentuh bersamaan. R adalah resistansi lintasan ikatan dalam ohm (Ω); U<sub>L</sub> adalah batas tegangan sentuh konvensional, di sini 50 V; I<sub>a</sub> adalah arus operasi perangkat proteksi dalam ampere (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan R ≤ U<sub>L</sub>/I<sub>a</sub>; untuk U<sub>L</sub> = 50 V, R ≤ 50/I<sub>a</sub>. 1) Tentukan perangkat proteksi dan I<sub>a</sub> pada waktu pemutusan yang relevan; 2) hitung R<sub>maks</sub> = 50/I<sub>a</sub>; 3) ukur atau tentukan resistansi lintasan ikatan dengan metode yang sesuai; 4) terima bila R ≤ R<sub>maks</sub> dan pastikan bagian yang perlu diikat telah tercakup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: arus operasi perangkat proteksi yang digunakan untuk pemeriksaan adalah 0,50 A. Maka R<sub>maks</sub> = 50 V/0,50 A = 100 Ω. Jika resistansi lintasan ikatan terukur 0,80 Ω, maka 0,80 Ω ≤ 100 Ω dan kriteria resistansi terpenuhi berdasarkan nilai I<sub>a</sub> tersebut. Latihan: hitung R<sub>maks</sub> bila I<sub>a</sub> = 2,0 A, lalu nilai apakah lintasan 18 Ω memenuhi ketidaksamaan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV, Cl. 415.2.</p>
-  <h4>Batas Cakupan</h4><p>Rumus ini bukan pengganti penentuan I<sub>a</sub> dan waktu pemutusan yang sesuai, juga bukan prosedur uji atau verifikasi IEC 60364-6 (Buku 28–33). Ukuran dan pemasangan konduktor ikatan mengikuti batas Buku 27; cakupan Buku 22–25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Subbab D membahas RCD sebagai proteksi tambahan. Subbab E menghubungkan bagian konduktif untuk membatasi beda potensial, sehingga melengkapi proteksi kejut yang dibahas dalam Bab 7 tanpa menggantikan metode proteksi lain.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan arus pengenal pemutus sebagai I<sub>a</sub> tanpa memeriksa arus yang benar-benar menyebabkan operasi dalam waktu relevan dapat menghasilkan batas resistansi yang keliru. Menganggap nilai resistansi rendah saja cukup, tanpa mengidentifikasi bagian yang harus diikat, dapat meninggalkan beda potensial pada bagian yang dapat disentuh bersamaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan batas tegangan sentuh prospektif maksimum yang masih boleh bertahan lama tanpa menimbulkan bahaya fatal. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas tegangan sentuh aman konvensional AC: U_L = 50 V AC rms untuk lingkungan kering normal.</li>
+    <li>Batas tegangan sentuh aman konvensional DC: U_L = 120 V DC bebas riak untuk lingkungan kering normal.</li>
+    <li>Penurunan batas U_L pada lokasi khusus lembap, basah, atau ruang konduktif terbatas (sering menjadi 25 V AC atau 60 V DC).</li>
+    <li>Kaitan langsung antara batas U_L = 50 V dengan rumus proteksi gangguan sistem TT (R_A × I_a ≤ 50 V) dan gangguan pertama IT.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>U_L: Batas tegangan sentuh prospektif konvensional (*conventional touch voltage limit*) yang boleh bertahan terus-menerus tanpa risiko fatal.</li>
+    <li>DC bebas riak (*ripple-free DC*): Arus searah dengan faktor riak tegangan efektif ≤ 10%.</li>
+    <li>Ruang konduktif terbatas: Area logam sempit tempat tubuh pengguna bersentuhan luas dengan potensial bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat keamanan tanpa pemutusan cepat: U_sentuh ≤ U_L, dengan U_L = 50 V AC rms (normal) atau U_L = 120 V DC bebas riak (normal).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: pada suatu instalasi sistem TT kering, tahanan elektroda bumi R_A = 120 Ω dan arus trip RCD I_Δn = 300 mA (0,3 A). Periksa apakah tegangan sentuh memenuhi batas U_L. Jawaban: U_sentuh = R_A × I_Δn = 120 × 0,3 = 36 V ≤ 50 V, sehingga memenuhi syarat batas aman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai batas 25 V / 12 V untuk area medis dan kolam renang khusus dibahas sebagai catatan konteks; detail normatifnya berada di IEC 60364-7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Angka U_L = 50 V dipakai langsung dalam perhitungan ADS TT dan IT pada Bab 5 serta ikatan ekuipotensial suplemen di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan angka batas 50 V AC pada instalasi ruang terendam air atau menggunakan rumus 50 V untuk membenarkan tegangan 120 V AC.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Evolusi dan Ruang Lingkup IEC 60364-4-42:2024: Proteksi terhadap Efek Termal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perubahan ruang lingkup dan orientasi IEC 60364-4-42:2024, terbit 22 November 2024, dengan fokus pada terminologi kebakaran, tujuan proteksi termal, batas dengan proteksi arus lebih, serta peta klausul 425 dan 427. Bab ini tidak menggantikan ketentuan lengkap standar atau membahas pemilihan dan pemasangan peralatan maupun verifikasi instalasi.</p>
+<summary><h2>Bab 3: Proteksi Dasar (Sentuh Langsung) menurut Part 4-41</h2></summary>
 
-<details>
-<summary><h3>A. Peralihan Edisi 2010+AMD1:2014 ke Edisi 2024</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memetakan perubahan ruang lingkup IEC 60364-4-42:2024 terhadap IEC 60364-4-42:2010+AMD1:2014 tanpa menganggap perubahan edisi sebagai pengganti evaluasi risiko proyek.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan tabel perbandingan dua edisi yang mencatat tanggal terbit, klausul yang berubah atau ditambahkan, dan dampak awalnya terhadap daftar pemeriksaan desain.</p>
-<h4>Poin bahasan</h4><p>1. Edisi 2024 terbit 22 November 2024 dan menggantikan edisi 2010 beserta AMD1:2014; 2. Klausul 421 memuat ketentuan terkait bahaya kebakaran dan cairan mudah terbakar lebih dari 25 L; 3. Klausul 422 mengaitkan kondisi BE2, evakuasi, dan perlindungan aset kritis; 4. Klausul 425 membahas kebakaran akibat arus gangguan sebagai klausul baru; 5. Klausul 427 membahas busur internal pada rakitan panel sebagai klausul baru.</p>
-<h4>Definisi &amp; notasi</h4><p>Edisi berarti versi terbitan standar; AMD berarti amendemen; BE2 adalah kode kondisi eksternal yang dirujuk dalam standar; L adalah liter (satuan volume). Istilah “baru” pada peta ini menandai penambahan ruang lingkup terhadap edisi sebelumnya, bukan pernyataan bahwa semua tindakan proteksi tertentu wajib diterapkan pada setiap instalasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan: 1. Catat edisi yang dijadikan dasar kontrak; 2. Cocokkan daftar klausul lama dan edisi 2024; 3. Tandai perubahan pada register desain; 4. Telusuri persyaratan rinci pada klausul terkait sebelum menentukan tindakan proyek.</p>
-<h4>Contoh &amp; latihan</h4><p>Studi kasus: ruang memiliki 30 L cairan mudah terbakar. Perbandingan kuantitasnya dengan ambang yang disebut pada klausul 421 adalah 30 L − 25 L = 5 L di atas ambang. Hasil ini menandai perlunya menelaah ketentuan klausul 421; angka tersebut bukan penilaian lengkap kepatuhan. Latihan: susun tabel perubahan untuk proyek yang dokumen desain awalnya memakai edisi 2010+AMD1:2014, dengan kolom klausul, perubahan pada edisi 2024, dan tindak lanjut. Sumber: IEC 60364-4-42:2024, klausul 421, 422, 425, dan 427.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak mengulas arsitektur NEC/NFPA 70 (Buku 22), gambaran umum IEC 60364 Parts 1–6 (Buku 23), perbandingan NEC dan IEC (Buku 24), definisi fundamental atau IP dasar (Buku 25), pemilihan dan erection equipment (Buku 27), ataupun verifikasi IEC 60364-6 dan PUIL/SNI 0225:2020 (Buku 28–33).</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi peta perubahan untuk subbab B–E. Pembaca perlu mengetahui identitas edisi yang dipakai pada dokumen proyek; rincian mitigasi mengikuti klausul dan bab teknis yang relevan.</p>
-<h4>Kesalahan umum</h4><p>Menganggap penambahan klausul berarti seluruh desain lama otomatis tidak patuh; perubahan perlu ditelaah berdasarkan ruang lingkup dan kondisi instalasi. Kesalahan lain ialah memakai tanggal atau nomor klausul dari edisi lama saat menyusun register revisi.</p>
-</details>
-
-<details>
-<summary><h3>B. Terminologi Kebakaran dalam Klausul 420.3</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerangkan penggunaan istilah combustible, ignition, flame, dan fire dalam klausul 420.3 dengan merujuk terminologi ISO 13943:2023.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan glosarium kerja empat istilah kebakaran yang dapat digunakan konsisten dalam telaah bahaya dan komunikasi desain.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 420.3 mengadopsi istilah keselamatan kebakaran yang dirujuk dari ISO 13943:2023; 2. Combustible menunjuk sifat bahan yang dapat mengalami pembakaran; 3. Ignition menunjuk proses atau kejadian awal pembakaran; 4. Flame adalah zona reaksi pembakaran yang tampak; 5. Fire adalah pembakaran yang menimbulkan bahaya dan perlu dikendalikan dalam konteks keselamatan instalasi.</p>
-<h4>Definisi &amp; notasi</h4><p>Combustible: mudah terbakar atau mampu terbakar dalam kondisi tertentu; ignition: penyalaan; flame: nyala; fire: kebakaran. Makna operasional harus mengikuti definisi standar yang dirujuk, bukan sekadar penggunaan sehari-hari. ΔT menyatakan perubahan suhu dalam kelvin (K), m massa dalam kilogram (kg), dan c kapasitas kalor jenis dalam joule per kilogram-kelvin (J/(kg·K)).</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk ilustrasi energi pemanasan sebelum penyalaan, gunakan Q = m·c·ΔT. Persamaan ini merupakan estimasi kalor sensibel dan bukan kriteria penyalaan atau metode pembuktian kepatuhan IEC 60364-4-42.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh estimasi: sampel bahan bermassa 0,50 kg, dengan c = 1.000 J/(kg·K), mengalami kenaikan suhu 40 K. Maka Q = 0,50 × 1.000 × 40 = 20.000 J atau 20 kJ. Hasil itu hanya energi pemanasan sensibel; tidak menetapkan suhu penyalaan. Latihan: hitung Q untuk sampel 0,30 kg, c = 1.200 J/(kg·K), dan ΔT = 25 K, lalu jelaskan mengapa hasilnya tidak cukup untuk menyatakan bahan akan menyala. Sumber: IEC 60364-4-42:2024, klausul 420.3; ISO 13943:2023, terminologi keselamatan kebakaran.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan sifat bahan tertentu atau suhu penyalaannya. Penilaian bahan dan metode uji berada di luar pembahasan ini; batas Buku 22–25, Buku 27, dan Buku 28–33 tetap berlaku sebagaimana dinyatakan dalam catatan bab.</p>
-<h4>Keterkaitan</h4><p>Glosarium ini menjadi landasan istilah bagi pembahasan tujuan proteksi pada subbab C dan peta klausul pada subbab E. Pembaca sebaiknya menggunakan istilah yang sama dalam catatan bahaya dan spesifikasi.</p>
-<h4>Kesalahan umum</h4><p>Menyamakan combustible dengan kondisi pasti menyala; kemampuan terbakar tidak dengan sendirinya membuktikan terjadinya penyalaan. Menganggap nilai Q hasil pemanasan sensibel sebagai energi minimum penyalaan juga keliru karena mekanisme penyalaan tidak ditentukan oleh persamaan tersebut saja.</p>
-</details>
-
-<details>
-<summary><h3>C. Tiga Tujuan Proteksi terhadap Efek Termal</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengelompokkan tujuan proteksi termal menjadi perlindungan manusia dan material, pencegahan perambatan api, serta keberlangsungan fungsi layanan keselamatan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan matriks yang menghubungkan setiap tujuan proteksi dengan bahaya, objek yang dilindungi, dan bukti desain yang perlu ditelusuri.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 423 menyoroti risiko luka bakar; 2. Klausul 424 menangani risiko panas berlebih; 3. Klausul 421 dan 422 menyediakan konteks proteksi terhadap bahaya kebakaran, penyebaran, evakuasi, dan aset kritis; 4. Fungsi layanan keselamatan perlu dipertimbangkan agar paparan termal tidak menggagalkan fungsi yang diperlukan saat keadaan darurat; 5. Penentuan tindakan harus merujuk kondisi instalasi dan klausul yang berlaku, bukan satu indikator suhu saja.</p>
-<h4>Definisi &amp; notasi</h4><p>Layanan keselamatan berarti layanan instalasi yang diperlukan untuk fungsi keselamatan; T adalah suhu dalam derajat Celsius (°C); t adalah waktu dalam sekon (s). “Keberlangsungan fungsi” di sini merupakan tujuan desain yang harus diterjemahkan menjadi kriteria proyek, bukan satu nilai universal yang ditetapkan oleh subbab ini.</p>
-<h4>Rumus &amp; prosedur</h4><p>Prosedur: 1. Identifikasi orang, material, jalur evakuasi, dan layanan keselamatan yang terpapar; 2. Tentukan skenario panas berlebih atau kebakaran; 3. Catat tindakan proteksi dan kriteria penerimaan proyek; 4. Pastikan tiap tujuan memiliki bukti desain yang dapat ditelusuri.</p>
-<h4>Contoh &amp; latihan</h4><p>Studi kasus terukur: daftar fasilitas memuat empat fungsi layanan keselamatan yang harus tetap tersedia pada skenario yang ditetapkan proyek. Telaah awal menemukan tiga fungsi memiliki jalur perlindungan termal terdokumentasi. Cakupan dokumentasi adalah 3/4 × 100% = 75%; satu fungsi masih memerlukan tindak lanjut. Angka 75% mengukur kelengkapan telaah, bukan tingkat keselamatan atau batas penerimaan IEC. Latihan: buat matriks untuk lima fungsi keselamatan dan hitung persentase yang sudah memiliki bukti desain termal; tandai fungsi yang belum terdokumentasi. Sumber: IEC 60364-4-42:2024, klausul 421–424.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan desain rinci kabel, metode penjagaan fungsi, atau kriteria waktu operasi layanan keselamatan. Pemilihan dan erection equipment diserahkan ke Buku 27; verifikasi instalasi ke Buku 28–33. Batas Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Subbab B menyediakan terminologi kebakaran; subbab ini mengubah istilah tersebut menjadi tujuan telaah. Subbab D kemudian memisahkan proteksi termal peralatan dari proteksi arus lebih konduktor.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan satu ambang suhu sebagai bukti bahwa ketiga tujuan telah tercapai; risiko terhadap manusia, rambatan api, dan fungsi keselamatan berbeda. Kesalahan lain ialah menghitung fungsi yang terdokumentasi tanpa memeriksa apakah dokumennya berkaitan dengan skenario termal yang ditetapkan.</p>
-</details>
-
-<details>
-<summary><h3>D. Batas Proteksi Efek Termal dan Proteksi Arus Lebih</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membedakan perlindungan terhadap efek termal pada peralatan dari perlindungan konduktor terhadap beban lebih dan hubung singkat yang dibahas dalam IEC 60364-4-43.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan pemisahan tanggung jawab desain yang mencegah satu pemeriksaan proteksi dianggap otomatis memenuhi pemeriksaan lainnya.</p>
-<h4>Poin bahasan</h4><p>1. IEC 60364-4-42 membahas bahaya termal dan kebakaran; 2. IEC 60364-4-43 membahas proteksi konduktor terhadap arus lebih; 3. Untuk beban lebih, kriteria yang dirujuk adalah IB ≤ In ≤ IZ dan I2 ≤ 1,45 × IZ; 4. Hubung singkat konduktor ditelaah dengan kriteria adiabatik I²t ≤ k²S²; 5. Pemenuhan kriteria arus lebih tidak dengan sendirinya membuktikan bahwa seluruh bahaya termal peralatan telah ditangani.</p>
-<h4>Definisi &amp; notasi</h4><p>IB adalah arus desain beban (A); In adalah arus nominal perangkat proteksi (A); IZ adalah kemampuan hantar arus konduktor (A); I2 adalah arus yang menjamin operasi efektif perangkat dalam waktu konvensional (A); t adalah waktu (s); k adalah faktor material dan isolasi; S adalah luas penampang konduktor (mm²).</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa beban lebih dengan IB ≤ In ≤ IZ dan I2 ≤ 1,45 × IZ. Untuk hubung singkat, periksa I²t ≤ k²S² dengan nilai k yang sesuai menurut material, isolasi, dan ketentuan standar. Setelah itu, telaah terpisah bahaya termal pada peralatan menurut IEC 60364-4-42; hasil satu pemeriksaan tidak menggantikan pemeriksaan lainnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan beban lebih: IB = 18 A, In = 20 A, IZ = 25 A, dan I2 = 29 A. Maka 18 ≤ 20 ≤ 25 terpenuhi dan 29 ≤ 1,45 × 25 = 36,25 A juga terpenuhi. Hasil ini hanya lulus pemeriksaan beban lebih berdasarkan angka tersebut, bukan evaluasi efek termal peralatan. Latihan: untuk IB = 22 A, In = 25 A, IZ = 24 A, dan I2 = 36 A, tentukan ketidaksamaan yang gagal. Sumber: IEC 60364-4-42:2024, ruang lingkup klausul 420–424; IEC 60364-4-43:2023, klausul 431.4.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak memilih perangkat proteksi atau menentukan metode pemasangan konduktor. Detail pemilihan dan erection diserahkan ke Buku 27. Bab ini juga tidak membahas arsitektur NEC (Buku 22), gambaran umum seri IEC (Buku 23), perbandingan NEC–IEC (Buku 24), definisi fundamental atau IP dasar (Buku 25), maupun verifikasi (Buku 28–33).</p>
-<h4>Keterkaitan</h4><p>Subbab C menetapkan tujuan termal yang perlu ditelaah; subbab ini memisahkan ranahnya dari kriteria arus lebih. Subbab E menutup bab dengan peta klausul baru untuk bahaya arus gangguan dan busur internal.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan perlindungan kebakaran peralatan hanya dari kelulusan ketidaksamaan beban lebih; kedua evaluasi memiliki cakupan berbeda. Kesalahan lain ialah memakai IZ yang tidak sesuai kondisi desain, sehingga pemeriksaan arus lebih menghasilkan kesimpulan yang menyesatkan.</p>
-</details>
-
-<details>
-<summary><h3>E. Peta Klausul 425 dan 427: Arus Gangguan serta Busur Internal</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menunjukkan letak klausul 425 tentang kebakaran akibat arus gangguan dan klausul 427 tentang busur internal rakitan panel dalam struktur edisi 2024.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan peta tindak lanjut yang membedakan skenario kebakaran akibat arus gangguan dari skenario busur internal di dalam rakitan panel.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 425 merupakan tambahan edisi 2024 mengenai kebakaran akibat arus gangguan; 2. Klausul 427 membahas busur internal rakitan panel; 3. Kajian busur internal merujuk IEC TS 63107:2020 dan IEC TR 61641; 4. Pemetaan skenario harus mencatat lokasi, sumber bahaya, dampak yang mungkin, serta dokumen acuan; 5. AFDD merujuk IEC 62606 dan tidak boleh dianggap otomatis menggantikan semua tindakan yang dibahas pada klausul 425 atau 427.</p>
-<h4>Definisi &amp; notasi</h4><p>Arus gangguan adalah arus yang timbul akibat kondisi gangguan listrik; busur internal adalah busur yang terjadi di dalam rakitan panel; AFDD adalah perangkat deteksi gangguan busur. I adalah arus dalam ampere (A), dan t adalah waktu dalam sekon (s). Istilah dan cakupan rinci mengikuti standar rujukan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan: 1. Catat apakah skenario berada pada instalasi atau di dalam rakitan panel; 2. Hubungkan skenario kebakaran akibat arus gangguan dengan klausul 425; 3. Hubungkan busur internal rakitan dengan klausul 427; 4. Catat acuan teknis dan pihak yang bertanggung jawab menelaah tindakan berikutnya. Bab ini tidak menyediakan persamaan penentuan energi busur internal.</p>
-<h4>Contoh &amp; latihan</h4><p>Studi kasus terukur: register bahaya mencatat enam skenario, terdiri atas empat skenario arus gangguan pada instalasi dan dua skenario busur internal di rakitan panel. Alokasi awalnya adalah 4 skenario ke telaah klausul 425 dan 2 skenario ke telaah klausul 427; jumlah terpetakan 4 + 2 = 6. Pengelompokan ini bukan bukti bahwa mitigasi telah memenuhi persyaratan. Latihan: petakan lima skenario proyek—tiga arus gangguan dan dua busur internal—ke klausul yang relevan, lalu sebutkan dokumen rujukan untuk kajian busur internal. Sumber: IEC 60364-4-42:2024, klausul 425 dan 427; IEC TS 63107:2020; IEC TR 61641.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menghitung energi insiden, menetapkan tingkat ketahanan panel, atau memilih AFDD. Hal tersebut memerlukan penelaahan dokumen rujukan dan desain produk yang berlaku. Pemilihan serta pemasangan equipment berada di luar cakupan bab ini (Buku 27); verifikasi instalasi dibahas pada Buku 28–33. Batas Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Subbab A menandai klausul 425 dan 427 sebagai tambahan ruang lingkup edisi 2024; subbab B dan C menyediakan istilah serta tujuan telaah; subbab D membedakan ranah arus lebih. Bab berikutnya dapat melanjutkan kajian ke persyaratan desain rinci yang sesuai dengan ruang lingkup buku.</p>
-<h4>Kesalahan umum</h4><p>Menganggap AFDD sebagai solusi tunggal untuk setiap skenario kebakaran arus gangguan; fungsi perangkat perlu dinilai terhadap bahaya dan persyaratan yang berlaku. Kesalahan lain ialah menyamakan busur internal panel dengan seluruh gangguan busur pada instalasi, padahal klausul 427 berfokus pada rakitan panel.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Pencegahan Kebakaran dari Peralatan Listrik, Cairan Mudah Terbakar, dan Lokasi BE2</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pencegahan penyalaan dan pembatasan perambatan api berdasarkan IEC 60364-4-42:2024, khususnya Klausul 421 dan 422. Cakupan dibatasi pada bahaya kebakaran dari peralatan, cairan mudah terbakar, lokasi BE2, struktur CA2, serta penetrasi kompartemen; pemilihan peralatan, verifikasi instalasi, dan ketentuan standar lain diserahkan kepada bab terkait.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan lima metode proteksi dasar untuk mencegah kontak tubuh manusia dengan bagian aktif bertegangan dalam kondisi operasi normal. Fokus pembahasan mencakup isolasi dasar bagian aktif, persyaratan derajat perlindungan selungkup dan penghalang (IP2X/IPXXB dan IP4X/IPXXD), perintang, penempatan di luar jangkauan, serta batas ketat penggunaannya untuk personel terampil.</p>
 
   <details>
-  <summary><h3>A. Pengendalian Suhu Permukaan Peralatan dan Bahan di Sekitarnya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengarahkan pemeriksaan terhadap suhu permukaan peralatan dan potensi penyalaan material di sekitarnya sesuai IEC 60364-4-42:2024 Klausul 421.1–421.2.</p>
+  <summary><h3>A. Isolasi Dasar Bagian Aktif (Lampiran A.1)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar peralatan yang berpotensi menyalakan material sekitar, disertai suhu permukaan acuan, batas suhu material yang terdokumentasi, jarak bebas atau penghalang yang ditetapkan, dan tindakan desain yang dapat diperiksa.</p>
-  <h4>Poin bahasan</h4><p>1. Inventarisasi permukaan panas pada peralatan tetap dan bergerak serta identifikasi material yang dapat terbakar di dekatnya (Cl. 421.1); 2. Periksa potensi penumpukan debu, serat, atau residu mudah terbakar pada permukaan dan ventilasi peralatan (Cl. 421.1–421.2); 3. Bandingkan suhu permukaan maksimum dalam kondisi operasi yang relevan dengan batas suhu penyalaan material berdasarkan data yang dapat ditelusuri; 4. Tetapkan jarak bebas, penghalang, atau pemindahan material sebagai tindakan desain dan catat asumsi kondisi operasi.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>T<sub>s</sub></em> adalah suhu permukaan peralatan (°C); <em>T<sub>i</sub></em> adalah suhu penyalaan material yang dirujuk dari data material (°C); <em>d</em> adalah jarak bebas (m). Nilai suhu harus dikaitkan dengan kondisi operasi dan metode penentuannya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi sumber panas dan material di sekitarnya; 2. Peroleh <em>T<sub>s,max</sub></em> dari data pabrikan atau pengukuran yang sesuai; 3. Peroleh <em>T<sub>i</sub></em> dari dokumentasi material dan tentukan batas desain dengan margin yang dinyatakan sebagai kriteria proyek; 4. Jika pemisahan suhu tidak dapat dibuktikan, ubah tata letak, kurangi akumulasi material, atau gunakan penghalang yang sesuai. Hubungan pemeriksaan awal: <em>T<sub>s,max</sub> &lt; T<sub>i</sub></em>; hubungan ini bukan pengganti ketentuan desain lengkap atau data uji material.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: permukaan luar pemanas tercatat 180 °C pada kondisi operasi yang ditentukan, sedangkan lembar data residu proses menyatakan suhu penyalaan 210 °C. Selisih suhu yang tersedia ialah 210 − 180 = 30 °C. Karena margin desain proyek ditetapkan 40 °C, selisih tersebut tidak memenuhi kriteria proyek; rancangan memindahkan residu dan menetapkan penghalang sebelum persetujuan tata letak. Latihan: sebuah motor memiliki suhu permukaan maksimum terdokumentasi 145 °C dan material terdekat memiliki suhu penyalaan terdokumentasi 195 °C; hitung selisih suhu dan putuskan apakah memenuhi margin proyek 35 °C. Sumber: IEC 60364-4-42:2024, Cl. 421.1–421.2.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan suhu penyalaan universal atau jarak bebas numerik yang berlaku untuk semua material. Pemilihan dan pemasangan peralatan dibahas dalam Buku 27; definisi dasar yang menjadi lingkup Buku 25 tidak diulang. Arsitektur NEC Buku 22, gambaran seri IEC Buku 23, dan perbandingan NEC–IEC Buku 24 berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah daftar beban, kondisi operasi, dan tata letak yang disusun pada bab sebelumnya. Hasil inventarisasi bahaya termal menjadi masukan bagi Subbab B tentang percikan dan Subbab C tentang cairan mudah terbakar.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan suhu nominal ruang sebagai pengganti suhu permukaan maksimum dapat melewatkan titik panas lokal. Mengabaikan endapan debu atau serat dapat menimbulkan lapisan bahan bakar yang mengubah kondisi pelepasan panas dan meningkatkan risiko penyalaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kriteria teknis isolasi dasar agar bagian aktif tertutup rapat dan hanya dapat dilepas melalui perusakan fisik. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian aktif wajib tertutup seluruhnya oleh isolasi yang hanya dapat dihilangkan dengan merusaknya.</li>
+    <li>Isolasi harus tahan terhadap pengaruh mekanis, kimia, elektrik, dan termal selama masa pakai peralatan.</li>
+    <li>Cat, pernis, lak, dan enamel biasa umumnya tidak diakui sebagai isolasi dasar yang memadai untuk proteksi sentuh langsung.</li>
+    <li>Penerapan pita isolasi khusus hanya boleh dilakukan bila mengembalikan kekuatan dielektrik dan mekanik setara isolasi pabrik.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Isolasi dasar: Lapisan isolator yang diaplikasikan langsung pada bagian aktif untuk mencegah kontak langsung.</li>
+    <li>Kekuatan dielektrik: Kemampuan maksimum bahan isolasi menahan medan listrik tanpa tembus (*breakdown*).</li>
+    <li>Penutup tak-terbuka: Pelapis yang melekat permanen dan memerlukan pemotongan atau penghancuran untuk melepasnya.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria lulus isolasi dasar: kontinuitas penutup 100% + tahan tegangan uji sesuai standar produk + tidak dapat dilepas tanpa alat perusak.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang teknisi melapisi busbar tembaga telanjang di panel dengan dua lapis cat epoksi berwarna merah dan menganggapnya sudah aman sebagai proteksi dasar. Evaluasi kepatuhannya. Jawaban: tidak memenuhi syarat, karena lapisan cat dan pernis tipis tidak diakui sebagai isolasi dasar yang mampu melindungi dari sengatan listrik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas persyaratan fungsi isolasi dasar menurut Part 4-41; tidak menguraikan standar pengujian bahan polimer kabel (ranah IEC 60502/60227).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bekerja berdampingan dengan isolasi tambahan pada sistem isolasi ganda Kelas II yang diulas di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan selotip PVC kantor atau lakban listrik tipis pada sambungan kabel terbuka lalu menganggapnya setara isolasi pabrik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pengendalian Percikan dan Partikel Panas dari Operasi Normal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menilai apakah busur atau percikan yang dipancarkan peralatan selama operasi normal dapat mencapai bahan mudah terbakar sesuai IEC 60364-4-42:2024 Klausul 421.3.</p>
+  <summary><h3>B. Penghalang dan Selungkup: IP2X/IPXXB serta IP4X/IPXXD</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendokumentasikan sumber percikan, arah dan jarak pancar yang relevan, bahan sasaran, serta tindakan pemisahan atau penghalang untuk mencegah penyalaan selama operasi normal.</p>
-  <h4>Poin bahasan</h4><p>1. Kenali peralatan yang dapat memancarkan busur, bunga api, atau partikel panas dalam operasi normal (Cl. 421.3); 2. Petakan lintasan pancaran terhadap bahan mudah terbakar dan bukaan ventilasi; 3. Pertimbangkan gerak udara dan posisi pemasangan yang dapat membawa partikel ke sasaran; 4. Tentukan apakah sumber perlu dipindahkan, dikurung, atau dipisahkan dengan penghalang yang sesuai.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>R</em> adalah jangkauan pancaran yang dinilai (m); <em>d<sub>t</sub></em> adalah jarak dari sumber ke sasaran (m); <em>v</em> adalah kecepatan aliran udara yang dipakai dalam evaluasi proyek (m/s). Nilai <em>R</em> harus berasal dari data, pengujian, atau evaluasi terdokumentasi, bukan asumsi tanpa dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Catat sumber dan kondisi operasi normal yang menghasilkan percikan; 2. Tentukan arah pancaran serta pengaruh aliran udara; 3. Bandingkan jangkauan yang dibuktikan dengan jarak sasaran: jika <em>d<sub>t</sub> ≤ R</em>, sasaran berada dalam zona yang perlu dikendalikan; 4. Ubah posisi atau tambahkan penghalang, kemudian evaluasi kembali lintasan dan ventilasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: uji operasional yang terdokumentasi menunjukkan partikel dari suatu perangkat dapat mencapai jarak 1,2 m. Bahan kemasan berada 0,9 m dari sumber pada lintasan pancaran. Karena 0,9 m ≤ 1,2 m, bahan berada dalam zona jangkauan; rancangan memindahkannya menjadi 1,6 m dan menambahkan pelindung pada sisi lintasan, lalu meminta evaluasi ulang terhadap aliran udara. Latihan: jangkauan percikan terukur 0,75 m, sedangkan bahan mudah terbakar berjarak 0,82 m; tentukan apakah berdasarkan perbandingan jarak saja bahan berada dalam zona jangkauan dan sebutkan satu faktor yang masih harus diperiksa. Sumber: IEC 60364-4-42:2024, Cl. 421.3.</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi ini tidak menetapkan jangkauan percikan baku dan tidak menggantikan penilaian bahaya khusus proses. Persyaratan pemilihan peralatan dan metode pemasangannya berada dalam Buku 27; pengujian instalasi berada dalam Buku 28–33. Materi Buku 22–25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah inventarisasi peralatan dan material dari Subbab A. Hasil penilaian menjadi masukan bagi pengendalian peralatan berisi cairan mudah terbakar pada Subbab C dan evaluasi lokasi berisiko pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menilai hanya jarak garis lurus tanpa mempertimbangkan arah pancaran dan aliran udara dapat salah mengklasifikasikan sasaran. Menganggap penutup biasa selalu menghentikan partikel panas tanpa memeriksa celah atau bukaan dapat membiarkan lintasan penyalaan tetap terbuka.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan tingkat perlindungan bukaan selungkup panel agar jari tangan maupun kawat lurus tidak mampu menjangkau bagian aktif. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seluruh sisi panel atau kotak sambung wajib memenuhi minimal IPXXB atau IP2X terhadap akses bagian aktif.</li>
+    <li>Permukaan horizontal bagian atas panel yang mudah dijangkau wajib memenuhi minimal IPXXD atau IP4X untuk mencegah benda kecil jatuh ke dalam.</li>
+    <li>Penghalang dan selungkup harus terpasang kokoh serta hanya dapat dibuka memakai kunci/perkakas atau setelah pasokan terputus.</li>
+    <li>Jika pintu dibuka dengan kunci, harus ada penghalang dalam minimal IPXXB/IP2X atau tanda peringatan jelas bagi personel berwenang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IP2X / IPXXB: Proteksi terhadap masuknya jari uji standar berdiameter 12 mm dan panjang 80 mm.</li>
+    <li>IP4X / IPXXD: Proteksi terhadap masuknya kawat uji standar berdiameter 1 mm dan panjang 100 mm.</li>
+    <li>Penghalang (*barrier*): Elemen pelindung yang mencegah sentuh langsung dari arah pendekatan normal.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan bukaan selungkup: sisi samping/depan/bawah ≥ IP2X (IPXXB); sisi atas horizontal yang mudah dijangkau ≥ IP4X (IPXXD).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan pemeriksaan: sebuah panel distribusi lantai memiliki celah ventilasi 8 mm di tutup atas horizontal dan celah 5 mm di pintu depan. Nilai kepatuhannya terhadap Part 4-41. Jawaban: pintu depan lulus IP2X (&lt; 12 mm), tetapi tutup atas GAGAL IP4X karena celah 8 mm melampaui batas uji kawat 1 mm (perlu penutup rapat atau saringan halus).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas derajat proteksi sentuh IP kode huruf/angka pertama terkait Part 4-41; rating tahan air (digit kedua seperti IPX4/IPX5) dibahas pada pemilihan peralatan di Buku 27.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan inspeksi visual verifikasi awal pada IEC 60364-6 (Buku 23).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan lubang *knockout* kabel kosong terbuka di bagian atas panel yang dapat menjatuhkan sekrup atau kawat ke busbar aktif.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penampungan Cairan Mudah Terbakar pada Peralatan Berkapasitas Signifikan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan langkah desain untuk mengendalikan risiko kebakaran dari peralatan yang mengandung lebih dari 25 L cairan mudah terbakar sesuai IEC 60364-4-42:2024 Klausul 421.4.</p>
+  <summary><h3>C. Perintang (Obstacles) untuk Personel Terampil</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan rancangan penempatan peralatan, penampungan tumpahan, dan pemisahan ruang tahan api yang memiliki kapasitas dan dimensi terdokumentasi untuk kasus cairan lebih dari 25 L.</p>
-  <h4>Poin bahasan</h4><p>1. Verifikasi jenis cairan dan volume maksimum yang mungkin tertahan pada peralatan (Cl. 421.4); 2. Identifikasi jalur tumpahan yang dapat menjangkau sumber penyalaan atau area lain; 3. Rancang tanggul atau penampung serta ruang yang dipisahkan dengan konstruksi tahan api sebagaimana diperlukan; 4. Tetapkan dasar kapasitas penampungan, kondisi drainase, dan akses pemeliharaan sebagai kriteria desain terdokumentasi.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>V<sub>c</sub></em> adalah volume cairan maksimum pada peralatan (L); <em>V<sub>p</sub></em> adalah kapasitas geometris penampung (L); <em>A</em> adalah luas bersih penampung (m²); <em>h</em> adalah tinggi cairan tertampung (m). Pemilihan kapasitas desain harus mengikuti ketentuan proyek dan penilaian risiko yang berlaku.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Catat <em>V<sub>c</sub></em> maksimum dan tentukan apakah <em>V<sub>c</sub> &gt; 25 L</em>; 2. Petakan rute tumpahan dan titik masuk ke saluran; 3. Tentukan kapasitas penampung menurut kriteria desain yang dinyatakan, lalu periksa <em>V<sub>p</sub> = A × h × 1000</em> bila <em>A</em> dalam m² dan <em>h</em> dalam m; 4. Pastikan tata letak ruang tahan api dan drainase tidak menyalurkan cairan ke area berisiko lain. Rumus kapasitas tidak menetapkan rasio penampungan yang diwajibkan standar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah unit berisi maksimum 80 L cairan. Penampung dirancang berukuran 1,5 m × 1,0 m dengan tinggi tampung efektif 0,08 m. Kapasitas geometrisnya 1,5 × 1,0 × 0,08 × 1000 = 120 L. Hasil 120 L melebihi volume unit 80 L, tetapi penerimaan akhir tetap bergantung pada kriteria proyek, volume bebas yang terpakai, dan konfigurasi drainase. Latihan: peralatan berisi 140 L; penampung berukuran 2,0 m × 1,2 m dengan tinggi efektif 0,07 m. Hitung kapasitas geometris dan selisihnya terhadap volume cairan. Sumber: IEC 60364-4-42:2024, Cl. 421.4.</p>
-  <h4>Batas Cakupan</h4><p>Contoh kapasitas di atas adalah perhitungan geometris, bukan rasio normatif IEC. Penentuan ketahanan api, kesesuaian bahan penampung, dan persyaratan lingkungan mengikuti dokumen desain serta peraturan terkait. Pemilihan dan erection peralatan berada dalam Buku 27; verifikasi berada dalam Buku 28–33; cakupan Buku 22–25 tidak dibahas ulang.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah data volume cairan dan peta bahaya dari Subbab A–B. Hasil desain penampungan diteruskan ke evaluasi klasifikasi lokasi pada Subbab D dan perlindungan struktur pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung kapasitas berdasarkan dimensi luar penampung mengabaikan tebal dinding dan volume yang ditempati penyangga. Menghubungkan penampung langsung ke drainase tanpa evaluasi jalur aliran dapat memindahkan tumpahan menuju sumber penyalaan lain.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kondisi khusus di mana perintang fisik diperbolehkan untuk mencegah sentuh tak disengaja pada ruang tertutup listrik. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perintang hanya mencegah sentuh tak disengaja saat melintas, bukan kontak yang dilakukan secara sengaja.</li>
+    <li>Metode ini hanya boleh diterapkan di area yang aksesnya dibatasi khusus untuk personel terampil (BA4) atau berwenang (BA5).</li>
+    <li>Perintang harus mencegah gerakan tubuh tak terkendali ke arah bagian aktif tanpa menghambat evakuasi.</li>
+    <li>Boleh dilepas tanpa kunci atau perkakas, tetapi harus dirancang agar tidak mudah terlepas secara tidak sengaja.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Perintang (*obstacle*): Elemen pembatas (misal palang pagar) yang mencegah sentuh tidak sengaja pada bagian aktif.</li>
+    <li>BA4 (terampil): Orang dengan pendidikan dan pengalaman teknis kelistrikan untuk menilai risiko dan menghindari bahaya.</li>
+    <li>BA5 (berwenang): Orang yang mendapat pelatihan keselamatan listrik di bawah pengawasan BA4.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat penerapan: Izin perintang = Benar hanya jika (akses terbatas BA4/BA5) DAN (diawasi secara operasional).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: ruang gardu transformator pabrik memiliki rel busbar terbuka yang hanya dibatasi palang pagar setinggi 1,2 m. Apakah ruang ini boleh dibuka untuk kunjungan tamu kantor (BA1)? Jawaban: tidak boleh; perintang hanya sah jika seluruh pengunjung dibatasi pada personel BA4/BA5 atau berada di bawah pengawasan ketat terus-menerus.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengizinkan penggunaan perintang pada instalasi perumahan, perkantoran umum, atau fasilitas publik yang dapat diakses orang awam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan kode pengaruh eksternal BA4/BA5 pada Bab 1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang rantai plastik longgar di sekeliling panel terbuka di area lobi gedung lalu menganggapnya proteksi dasar yang sah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pengendalian Sumber Penyalaan pada Lokasi Berisiko Kebakaran BE2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan ketentuan lokasi dengan risiko kebakaran BE2 yang timbul dari pemrosesan atau penyimpanan bahan mudah terbakar sesuai IEC 60364-4-42:2024 Klausul 422.3.</p>
+  <summary><h3>D. Penempatan di Luar Jangkauan Tangan (Out of Reach)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun daftar bahaya BE2 per area, menghubungkan setiap bahaya dengan sumber penyalaan listrik yang berpotensi, dan mendokumentasikan tindakan pencegahan yang dapat ditinjau.</p>
-  <h4>Poin bahasan</h4><p>1. Identifikasi area pemrosesan atau penyimpanan bahan yang dapat menimbulkan risiko kebakaran (Cl. 422.3); 2. Catat bentuk bahan, lokasi, proses, dan kondisi yang dapat mempertemukannya dengan sumber panas atau percikan; 3. Evaluasi kebutuhan pemisahan, pengurangan akumulasi bahan, dan pengendalian sumber penyalaan; 4. Koordinasikan batas area berisiko dengan tata letak dan prosedur operasi fasilitas.</p>
-  <h4>Definisi &amp; notasi</h4><p>BE2 adalah kode karakteristik lokasi untuk risiko kebakaran. <em>S</em> adalah luas area yang dievaluasi (m²); <em>Q</em> adalah jumlah bahan tersimpan yang dinyatakan dalam satuan sesuai inventaris, misalnya kg atau L. Kode BE2 tidak boleh ditafsirkan sebagai ukuran kuantitatif tunggal tanpa data proses dan bahan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Bagi fasilitas menjadi area berdasarkan proses dan penyimpanan; 2. Catat jenis serta jumlah bahan pada tiap area; 3. Tandai sumber penyalaan listrik dan jalur paparan potensial pada denah; 4. Tetapkan tindakan pengendalian dan penanggung jawab, kemudian tinjau kembali bila proses atau inventaris berubah. Tidak ada rumus tunggal untuk menetapkan BE2 dari <em>S</em> atau <em>Q</em> saja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ruang penyimpanan berukuran 12 m × 8 m memiliki luas 96 m² dan menyimpan 18 drum, masing-masing 20 L, sehingga inventaris maksimum tercatat 360 L. Denah menunjukkan satu pemanas listrik berjarak 2,4 m dari area drum dan satu jalur perpindahan bahan. Hasil kajian awal ialah menandai area penyimpanan sebagai lokasi yang memerlukan evaluasi BE2, menghapus pemanas dari area tersebut melalui revisi tata letak, serta mencatat prosedur pengendalian inventaris; penetapan akhir mengikuti penilaian bahaya lokasi. Latihan: area 10 m × 6 m menyimpan 12 wadah berkapasitas 25 L; hitung inventaris maksimum dan sebutkan dua informasi proses yang perlu dikumpulkan sebelum menetapkan tindakan pengendalian. Sumber: IEC 60364-4-42:2024, Cl. 422.3.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengklasifikasikan atmosfer eksplosif atau menetapkan zona berdasarkan standar lain. Pemilihan peralatan dan pemasangan dibahas dalam Buku 27; pengujian dalam Buku 28–33. Ketentuan NEC, gambaran umum seri IEC, perbandingan NEC–IEC, dan definisi dasar yang menjadi lingkup Buku 22–25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah inventaris bahan dan tata letak dari Subbab C. Hasil pemetaan BE2 digunakan bersama evaluasi CA2, evakuasi, dan fasilitas kritis pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap jumlah wadah saja cukup untuk menetapkan tindakan mengabaikan sifat bahan dan aktivitas proses. Membiarkan pemanas atau peralatan yang menghasilkan percikan dekat bahan tersimpan tanpa memetakan jalur paparan dapat mempertahankan sumber penyalaan yang dapat dihindari.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan dimensi jarak minimum vertikal dan horizontal zona jangkauan tangan agar bagian aktif aman dari sentuh tidak sengaja. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi zona jangkauan tangan standar (*arm's reach*): 2,5 m ke atas, 1,25 m ke samping, dan 0,75 m ke bawah dari permukaan pijakan.</li>
+    <li>Jika benda panjang/konduktif biasa ditangani di area tersebut (misal tangga atau pipa logam), jarak wajib diperbesar.</li>
+    <li>Hanya sah digunakan di lingkungan tertutup yang dikendalikan personel terampil atau berwenang (BA4/BA5).</li>
+    <li>Kombinasi penempatan di luar jangkauan dengan perintang untuk memaksimalkan jarak aman di area bengkel industri.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Jangkauan tangan (*arm's reach*): Volume ruang yang dapat disentuh oleh telapak tangan tanpa alat bantu dari permukaan berdiri.</li>
+    <li>Permukaan pijakan (*surface S*): Lantai, panggung, atau landasan tempat seseorang berdiri atau bergerak normal.</li>
+    <li>Benda konduktif besar: Material seperti batang tulangan atau pipa aluminium yang berisiko menyentuh konduktor di atas kepala.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas geometri standar: tinggi ≥ 2,50 m di atas lantai S; jarak lateral ≥ 1,25 m dari tepi S; jarak ke bawah tepi S ≥ 0,75 m.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan geometri: di ruang mesin terawasi (BA4), sebuah rel konduktor telanjang dipasang pada ketinggian 2,2 m tepat di atas lantai kerja tanpa penutup. Evaluasi kepatuhannya. Jawaban: GAGAL syarat luar jangkauan karena 2,2 m &lt; 2,5 m; harus dinaikkan minimal 0,3 m lagi atau ditutup dengan selungkup minimal IP2X.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas jarak proteksi dasar tegangan rendah (≤ 1.000 V AC); jarak aman saluran udara tegangan menengah/tinggi mengacu standar utilitas berbeda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi syarat perintang pada subbab C untuk area kerja khusus industri.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur tinggi 2,5 m dari tanah tanpa memperhitungkan panggung kerja atau tumpukan palet permanen di bawah rel konduktor.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perlindungan Struktur CA2, Barang Tak Tergantikan, dan Fasilitas Kritis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan struktur mudah terbakar CA2 dengan konsekuensi kebakaran terhadap barang tak tergantikan dan fasilitas bisnis kritis dalam lingkup IEC 60364-4-42:2024 Klausul 422.</p>
+  <summary><h3>E. Pengawasan Operasional dan Proteksi Parsial di Ruang Khusus</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar struktur dan aset yang rentan, menentukan skenario paparan kebakaran, serta menetapkan perlindungan dan urutan pemulihan yang tercatat untuk area prioritas.</p>
-  <h4>Poin bahasan</h4><p>1. Tandai bagian bangunan dengan struktur atau elemen mudah terbakar CA2 dan hubungkan dengan sumber bahaya kebakaran listrik (Cl. 422); 2. Inventarisasi barang tak tergantikan dan fasilitas bisnis kritis yang dapat terdampak; 3. Tentukan pemisahan fisik, perlindungan, atau penataan ulang yang sesuai dengan konsekuensi kehilangan; 4. Dokumentasikan dependensi fasilitas, akses pemadaman, dan prioritas pemulihan sebagai masukan koordinasi desain.</p>
-  <h4>Definisi &amp; notasi</h4><p>CA2 menunjukkan karakteristik konstruksi dengan bahan mudah terbakar. <em>C<sub>i</sub></em> adalah konsekuensi aset ke-<em>i</em> menurut skala prioritas proyek yang didefinisikan (tanpa satuan); <em>t<sub>r</sub></em> adalah waktu pemulihan target (h). Skala konsekuensi dan sasaran pemulihan harus ditetapkan oleh pemilik fasilitas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Petakan struktur CA2 dan aset yang terdampak; 2. Tetapkan skala prioritas <em>C<sub>i</sub></em> serta sumber data penilaiannya; 3. Susun skenario kehilangan, dependensi, dan target <em>t<sub>r</sub></em>; 4. Rancang pemisahan atau perlindungan, lalu tinjau apakah risiko sisa memenuhi kriteria pemilik. Indeks internal dapat dihitung sebagai <em>P = ΣC<sub>i</sub></em> untuk aset terdampak, tetapi <em>P</em> bukan indeks normatif IEC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah ruang berstruktur kayu menampung arsip asli bernilai prioritas 5 dan pusat kendali operasi bernilai prioritas 4 pada skala internal 1–5. Jika keduanya terdampak skenario yang sama, indeks internal <em>P</em> = 5 + 4 = 9. Pemilik menetapkan target pemulihan pusat kendali 8 jam; desain kemudian memisahkan fungsi kendali ke ruang terpisah dan menetapkan perlindungan arsip sebagai tindakan proyek. Nilai indeks tidak membuktikan kepatuhan dengan sendirinya. Latihan: struktur CA2 memuat tiga aset dengan prioritas internal 5, 3, dan 2; hitung <em>P</em> serta tentukan satu data tambahan yang diperlukan untuk menyusun tindakan perlindungan. Sumber: IEC 60364-4-42:2024, Cl. 422, ketentuan lokasi dengan risiko khusus dan perlindungan aset.</p>
-  <h4>Batas Cakupan</h4><p>Skala prioritas, indeks <em>P</em>, dan target pemulihan dalam contoh merupakan alat proyek, bukan nilai yang ditentukan IEC. Subbab ini tidak menetapkan desain struktur bangunan atau rencana kesinambungan bisnis. Pemilihan peralatan dan erection ditangani Buku 27; verifikasi instalasi ditangani Buku 28–33; materi Buku 22–25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah pemetaan BE2 pada Subbab D serta data struktur dan aset dari pemilik fasilitas. Keluaran subbab ini memberi dasar penentuan sekat kompartemen dan penyegelan penetrasi kabel pada Subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menggolongkan semua aset sebagai sama pentingnya dapat mengabaikan dampak berantai terhadap fasilitas kritis. Menganggap struktur CA2 hanya sebagai isu bahan bangunan dapat melewatkan cara jalur kabel dan sumber penyalaan memperluas konsekuensi kebakaran.</p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum syarat pengawasan yang wajib mendampingi proteksi parsial agar tidak menimbulkan celah hukum maupun celah keselamatan. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan perintang dan penempatan di luar jangkauan hanya merupakan proteksi parsial untuk kondisi khusus.</li>
+    <li>Tanggung jawab pemilik fasilitas dalam memastikan akses fisik terkunci dan papan peringatan terpasang jelas.</li>
+    <li>Larangan keras penggunaan proteksi parsial pada sirkuit stopkontak umum atau perangkat yang dioperasikan orang awam.</li>
+    <li>Transisi wajib dari proteksi parsial ke selungkup penuh apabila fungsi ruangan berubah menjadi area umum.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Proteksi parsial: Metode proteksi dasar yang tidak menjamin keamanan bila seseorang dengan sengaja mengabaikan batas akses.</li>
+    <li>Pengawasan operasional: Sistem kontrol kunci, izin kerja, dan pemantauan personel berwenang pada suatu ruangan listrik.</li>
+    <li>Area umum (BA1): Seluruh ruang yang bisa dimasuki pelanggan, penghuni, atau staf non-teknis.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Validasi kepatuhan ruang = (Metode proteksi parsial) ∧ (Akses terkunci) ∧ (Pelabelan bahaya) ∧ (Hanya BA4/BA5).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah gudang lama dengan instalasi rel terbuka diubah menjadi area pameran produk yang dibuka untuk publik. Langkah apa yang wajib dilakukan sebelum beroperasi? Jawaban: seluruh proteksi parsial (perintang/luar jangkauan) wajib diganti dengan isolasi dasar penuh atau selungkup minimal IP2X (IP4X di atas).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada persyaratan kepatuhan ruang menurut Part 4-41; prosedur izin kerja listrik (*Lockout/Tagout*) dibahas di Buku 17 dan Buku 21.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan proteksi dasar sebelum memasuki mekanisme proteksi gangguan otomatis (ADS) di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengunci pintu panel hanya dengan grendel biasa yang bisa dibuka siapa saja namun mengklaim ruangan tersebut berstatus akses terbatas BA4/BA5.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Pemutusan Otomatis Pasokan (ADS) pada Sistem TN</h2></summary>
+
+<p><strong>Catatan:</strong> Pemutusan otomatis pasokan (ADS) merupakan metode proteksi gangguan paling umum pada instalasi bangunan. Bab ini membahas syarat inti ADS pada sistem TN (TN-S, TN-C-S, dan TN-C terbatas), tabel waktu pemutusan maksimum 0,4 s / 0,2 s / 5 s, verifikasi impedansi loop gangguan Zs × Ia ≤ U0, faktor koreksi tegangan dan suhu, pemilihan gawai arus lebih vs RCD, serta larangan RCD pada penghantar PEN.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Kerja ADS dan Integrasi Ikatan Ekuipotensial Utama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami prasyarat struktural ikatan ekuipotensial dan penghantar PE agar pemutusan otomatis pada sistem TN bekerja andal. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>ADS memadukan proteksi dasar dengan pemutusan sumber otomatis ketika terjadi gangguan ke BKT.</li>
+    <li>Kewajiban ikatan ekuipotensial protektif utama yang menghubungkan terminal pembumian utama (MET) ke pipa air, gas, dan rangka baja gedung.</li>
+    <li>Pada sistem TN, seluruh BKT instalasi terhubung kembali ke titik netral trafo melalui penghantar pelindung PE.</li>
+    <li>Aliran arus gangguan hubung singkat fase-ke-PE yang tinggi memungkinkan MCB atau sekering bekerja secara instan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>MET (*Main Earthing Terminal*): Terminal pembumian utama tempat bertemunya konduktor PE, elektroda bumi, dan ikatan ekuipotensial.</li>
+    <li>Sistem TN: Sistem pembumian dengan satu titik sumber dibumikan langsung dan BKT instalasi terhubung ke titik tersebut lewat PE.</li>
+    <li>Arus gangguan fase-PE: Arus hubung singkat yang mengalir saat fase menyentuh bodi logam peralatan yang dibumikan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kondisi pemutusan TN: jalur gangguan membentuk loop impedansi rendah (fase -&gt; titik gangguan -&gt; PE -&gt; titik netral trafo), sehingga arus gangguan I_f cukup besar untuk memutus gawai proteksi dalam waktu aman.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada instalasi gedung kantor TN-S, kabel PE satu sirkuit stopkontak terputus di kotak cabang. Jelaskan apa yang terjadi saat kabel fase menyentuh bodi komputer. Jawaban: arus gangguan tidak memiliki jalur balik ke trafo sehingga MCB tidak trip dan bodi komputer tetap bertegangan 230 V sampai tersentuh manusia.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip ADS sistem TN; sistem TT dan IT dibahas terpisah pada Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat untuk perhitungan waktu pemutusan (subbab B) dan impedansi loop Zs (subbab C).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan BKT secara terpisah ke batang elektroda bumi sendiri di tengah instalasi TN tanpa menyatukannya dengan jaringan PE utama.</p>
   </details>
 
   <details>
-  <summary><h3>F. Kontinuitas Sekat Kompartemen dan Penyegelan Penetrasi Kabel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjabarkan kontrol jalur perambatan api melalui batas kompartemen dan bukaan kabel sebagai bagian dari penerapan ketentuan risiko khusus dalam IEC 60364-4-42:2024 Klausul 422.</p>
+  <summary><h3>B. Waktu Pemutusan Maksimum Tabel 41.1 (0,4 s, 0,2 s, dan 5 s)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar seluruh penetrasi kabel pada batas kompartemen, identitas sistem penyegelannya, kapasitas bukaan yang digunakan, dan bukti inspeksi sebelum bukaan ditutup atau area diserahterimakan.</p>
-  <h4>Poin bahasan</h4><p>1. Tandai batas kompartemen kebakaran dan seluruh tray, konduit, atau kabel yang menembusnya (Cl. 422); 2. Pilih sistem penyegelan yang sesuai dengan jenis konstruksi, konfigurasi kabel, dan klasifikasi yang disyaratkan proyek; 3. Cegah celah terbuka di sekitar kabel serta pertahankan kesinambungan sekat setelah pekerjaan tambahan; 4. Beri identitas pada setiap penetrasi dan simpan dokumentasi produk serta catatan pemasangan.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>A<sub>o</sub></em> adalah luas bukaan penetrasi (m²); <em>A<sub>c</sub></em> adalah luas total penampang kabel di dalam bukaan (m²); <em>f</em> adalah fraksi pengisian kabel, sehingga <em>f = A<sub>c</sub>/A<sub>o</sub></em> (tanpa satuan). Rasio pengisian bukan ukuran kinerja ketahanan api.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi identitas sekat dan lokasi penetrasi pada gambar; 2. Ukur bukaan dan hitung <em>f = A<sub>c</sub>/A<sub>o</sub></em> untuk pencatatan geometri; 3. Cocokkan konfigurasi aktual dengan sistem penyegelan yang dinyatakan sesuai untuk tipe dinding atau lantai dan susunan kabel tersebut; 4. Pasang, identifikasi, dokumentasikan, dan inspeksi setiap penetrasi sebelum ditutup. Nilai <em>f</em> tidak boleh digunakan sendiri untuk menyatakan ketahanan api.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bukaan kabel berbentuk persegi 0,20 m × 0,15 m memiliki <em>A<sub>o</sub></em> = 0,030 m². Jumlah luas penampang kabel yang melewati bukaan adalah 0,006 m², sehingga <em>f</em> = 0,006/0,030 = 0,20 atau 20%. Catatan desain menetapkan sistem penyegelan yang terdokumentasi untuk konstruksi dan konfigurasi kabel aktual; rasio 20% hanya data geometri dan bukan pembuktian rating api. Latihan: bukaan 0,25 m × 0,12 m memuat kabel dengan jumlah luas penampang 0,0045 m²; hitung <em>f</em> dan sebutkan dua bukti yang harus dicatat selain hasil perhitungan. Sumber: IEC 60364-4-42:2024, Cl. 422, ketentuan pencegahan perambatan kebakaran pada lokasi dengan risiko khusus.</p>
-  <h4>Batas Cakupan</h4><p>Rasio pengisian tidak menentukan kelas ketahanan api dan tidak menggantikan spesifikasi sistem penyegelan yang diuji atau disetujui untuk konfigurasi terkait. Persyaratan pemilihan kabel dan metode pemasangan berada dalam Buku 27; inspeksi dan verifikasi instalasi berada dalam Buku 28–33. Materi Buku 22–25 tidak dibahas ulang.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah peta struktur CA2, aset kritis, dan batas kompartemen dari Subbab E. Hasil dokumentasi penetrasi menjadi masukan bagi kajian desain lanjutan dan inspeksi yang berada di luar cakupan bab ini.</p>
-  <h4>Kesalahan umum</h4><p>Mengisi celah dengan bahan yang tidak terdokumentasi untuk konfigurasi kabel dan konstruksi tersebut tidak membuktikan fungsi sekat tetap terjaga. Membiarkan penetrasi baru tanpa pembaruan identitas dan catatan membuat inspeksi berikutnya sulit memastikan kesinambungan perlindungan.</p>
-  </details>
-</details>
 
-<details>
-<summary><h2>Bab 10: Proteksi Luka Bakar, Panas Berlebih, dan Rute Evakuasi pada Bangunan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas batas suhu permukaan yang dapat disentuh, pencegahan panas berlebih, pemutus termal dengan reset manual, pengkabelan pada rute evakuasi, serta koordinasi temperatur kabel dan luminer berdasarkan IEC 60364-4-42:2024. Cakupan dibatasi pada proteksi tersebut; pemilihan dan pemasangan peralatan secara menyeluruh, verifikasi instalasi, serta ketentuan NEC dan definisi umum IEC dibahas di buku lain.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan batas waktu pemutusan maksimum wajib untuk sirkuit akhir dan sirkuit distribusi berdasarkan tegangan nominal U0. (Sumber: [S4], [S3])</p>
 
-<details>
-<summary><h3>A. Batas Suhu Permukaan Bagian yang Dapat Disentuh</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan cara membandingkan temperatur permukaan peralatan dengan batas luka bakar pada IEC 60364-4-42:2024, Klausul 423 dan Tabel 42.1.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan pemeriksaan terukur yang mengelompokkan permukaan berdasarkan bahan dan kemungkinan kontak, lalu memastikan temperatur maksimumnya tidak melampaui batas Tabel 42.1.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 423 dan Tabel 42.1 menetapkan batas bagi permukaan logam dan nonlogam; 2. Pegangan yang dimaksudkan untuk digenggam dibedakan dari bagian yang mungkin tersentuh secara tidak sengaja; 3. Batas pegangan: logam 55 °C dan nonlogam 65 °C; 4. Batas bagian yang tidak dimaksudkan untuk disentuh: logam 70 °C dan nonlogam 80 °C; 5. Penilaian menggunakan temperatur permukaan maksimum pada kondisi operasi relevan, bukan hanya temperatur nominal komponen.</p>
-<h4>Definisi &amp; notasi</h4><p><em>T</em><sub>s</sub> adalah temperatur permukaan dalam °C; logam dan nonlogam menunjukkan bahan permukaan yang dinilai; “pegangan” berarti bagian yang dirancang untuk digenggam, sedangkan “bagian tidak sengaja disentuh” adalah permukaan yang bukan pegangan tetapi dapat terjangkau.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi bahan permukaan dan fungsi kontaknya; 2. Tetapkan batas Tabel 42.1 untuk kategori tersebut; 3. Tentukan <em>T</em><sub>s,max</sub> pada operasi terburuk yang diperkirakan; 4. Terima hanya bila <em>T</em><sub>s,max</sub> ≤ batas kategori yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pegangan logam memiliki temperatur maksimum terukur 52 °C. Batas Tabel 42.1 adalah 55 °C, sehingga margin 55 − 52 = 3 °C dan pemeriksaan batas temperatur lulus. Latihan: permukaan nonlogam yang bukan pegangan mencapai 77 °C; hitung marginnya terhadap batas Tabel 42.1 dan nyatakan hasil pemeriksaan. Sumber: IEC 60364-4-42:2024, Klausul 423 dan Tabel 42.1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode pengukuran atau verifikasi instalasi menurut IEC 60364-6 maupun PUIL/SNI 0225:2020 (Buku 28–33). Definisi fundamental IEC 60364-1 dan IP dasar berada di Buku 25; pemilihan serta pemasangan peralatan berada di Buku 27; arsitektur NEC berada di Buku 22.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman beban panas dan kondisi operasi peralatan; hasil klasifikasi batas suhu menjadi masukan bagi pemeriksaan pemanas pada Subbab B dan koordinasi luminer pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menerapkan batas pegangan pada seluruh permukaan dapat meloloskan bagian yang terlalu panas untuk disentuh. Menganggap semua permukaan nonlogam otomatis aman mengabaikan batas 65 °C untuk pegangan nonlogam.</p>
-</details>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk sirkuit akhir dengan arus pengenal ≤ 63 A (stopkontak) atau ≤ 32 A (peralatan tetap): U0 = 230 V AC → t_maks = 0,4 s.</li>
+    <li>Untuk sistem dengan U0 = 400 V AC (atau &gt; 230 V s.d. 400 V AC): t_maks sistem TN adalah 0,2 s.</li>
+    <li>Untuk sirkuit tegangan U0 ≤ 120 V AC: t_maks sistem TN = 0,8 s.</li>
+    <li>Untuk sirkuit distribusi dan sirkuit akhir besar di luar ambang di atas: waktu pemutusan sistem TN diperbolehkan maksimum 5 s.</li>
+  </ul>
 
-<details>
-<summary><h3>B. Proteksi Panas Berlebih pada Pemanas Udara Paksa dan Pemanas Ruang</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memeriksa pencegahan temperatur berlebih pada pemanas udara paksa dan peralatan pemanas ruang menurut Klausul 424.1–424.2.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun urutan pemeriksaan aliran udara, kondisi operasi, dan fungsi pembatas temperatur sehingga risiko pemanasan berlebih pada pemanas dapat diidentifikasi sebelum penentuan kesesuaian desain.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 424.1 membahas pemanas udara paksa dan risiko panas akibat aliran udara tidak memadai; 2. Klausul 424.2 membahas peralatan pemanas ruang; 3. Evaluasi mencakup kondisi yang dapat menghambat pelepasan panas, seperti saluran terhalang atau kipas gagal; 4. Pembatas temperatur harus dinilai terhadap fungsi proteksi yang ditetapkan produsen dan desain; 5. Pemeriksaan harus memasukkan kondisi operasi abnormal yang dapat menyebabkan kenaikan temperatur.</p>
-<h4>Definisi &amp; notasi</h4><p><em>T</em><sub>op</sub> adalah temperatur operasi dalam °C; <em>T</em><sub>lim</sub> adalah ambang kerja pembatas temperatur dalam °C; <em>Q</em> adalah laju aliran udara dalam m³/s; pemanas udara paksa memindahkan panas dengan aliran udara yang digerakkan kipas.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jalur udara masuk dan keluar; 2. Tetapkan kondisi gangguan aliran yang masuk akal; 3. Pastikan perangkat pembatas temperatur memutus atau membatasi pemanasan sesuai rancangan ketika ambang tercapai; 4. Bandingkan temperatur maksimum hasil desain dengan batas peralatan dan kondisi instalasi yang dinyatakan produsen.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pemanas udara berdaya 2,0 kW memiliki pembatas yang bekerja pada 90 °C; pengujian desain menunjukkan pemutusan saat titik sensor mencapai 88 °C. Selisih terhadap ambang adalah 90 − 88 = 2 °C, sehingga fungsi pemutusan terjadi sebelum ambang nominal terlampaui. Latihan: bila pemanas 1,5 kW mencapai 96 °C dan pembatasnya disetel 92 °C, tentukan selisih temperatur dan nyatakan penyimpangannya. Sumber: IEC 60364-4-42:2024, Klausul 424.1–424.2.</p>
-<h4>Batas Cakupan</h4><p>Penilaian ini bukan prosedur uji lapangan IEC 60364-6 atau PUIL/SNI 0225:2020 (Buku 28–33), dan bukan pembahasan pemilihan atau pemasangan menyeluruh menurut Buku 27. Perbandingan IEC–NEC berada di luar cakupan Buku 24.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah identifikasi batas temperatur permukaan pada Subbab A. Hasil analisis gangguan aliran udara menjadi dasar penentuan kebutuhan pemutus termal dengan reset manual pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Mengandalkan kipas sebagai satu-satunya proteksi gagal-aman dapat menyebabkan elemen tetap memanas ketika kipas berhenti. Menempatkan sensor jauh dari titik panas dapat membuat pemutusan terlambat terhadap kenaikan temperatur lokal.</p>
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Sirkuit akhir: Sirkuit yang terhubung langsung ke peralatan pemakai daya atau ke stopkontak.</li>
+    <li>Sirkuit distribusi: Sirkuit yang menyuplai panel distribusi (sub-panel) dan tidak terhubung langsung ke beban genggam.</li>
+    <li>t_maks: Batas waktu pemutusan total maksimum gawai proteksi dari saat gangguan muncul hingga arus terhenti.</li>
+  </ul>
 
-<details>
-<summary><h3>C. Pemutus Termal dengan Reset Manual pada Sistem Pemanas</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini merumuskan kriteria penerapan pemutus termal yang mengharuskan reset manual dalam konteks Klausul 422.1.3 dan 424.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan keputusan terdokumentasi tentang kebutuhan reset manual dengan mengaitkan bahaya pemanasan, kemungkinan penyebab gangguan, dan risiko pemanas hidup kembali tanpa pemeriksaan.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 422.1.3 mengarahkan perhatian pada risiko kebakaran dan bahaya akibat panas pada kondisi khusus; 2. Klausul 424 menjadi rujukan proteksi panas berlebih pada peralatan pemanas; 3. Reset manual mencegah pemanasan otomatis berulang setelah pemutus termal bekerja; 4. Penilaian mempertimbangkan kemungkinan penyebab trip masih ada setelah pendinginan; 5. Fungsi reset dan kondisi yang mengizinkan pengaktifan kembali harus dinyatakan dalam rancangan peralatan.</p>
-<h4>Definisi &amp; notasi</h4><p><em>T</em><sub>trip</sub> adalah temperatur trip dalam °C; <em>T</em><sub>reset</sub> adalah temperatur yang memungkinkan reset dalam °C; reset manual adalah pengaktifan kembali yang memerlukan tindakan manusia setelah pemutus termal bekerja.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan mode kegagalan yang dapat menaikkan temperatur; 2. Nilai apakah pemulihan otomatis dapat mengulang bahaya; 3. Bila pengaktifan kembali tanpa inspeksi menimbulkan risiko, tetapkan reset manual; 4. Pastikan nilai trip, metode reset, dan pemeriksaan sebelum reset tercantum dalam dokumen desain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: elemen pemanas 1,8 kW memiliki trip termal pada 100 °C. Setelah trip, temperatur turun ke 70 °C, tetapi saluran udara masih tersumbat. Reset otomatis akan menghidupkan kembali elemen pada gangguan yang sama; karena itu reset manual dengan pemeriksaan saluran sebelum pengaktifan kembali merupakan kriteria desain yang tepat. Latihan: pada pemanas 2,4 kW dengan trip 105 °C, identifikasi risiko jika kipas gagal dan perangkat melakukan reset otomatis setelah suhu turun menjadi 75 °C. Sumber: IEC 60364-4-42:2024, Klausul 422.1.3 dan 424.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan persyaratan produk atau petunjuk produsen, dan tidak menetapkan prosedur verifikasi IEC 60364-6 atau PUIL/SNI 0225:2020 (Buku 28–33). Pembahasan pemilihan dan erection peralatan diserahkan ke Buku 27; definisi umum standar tidak diulang dari Buku 25.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah analisis pemanas udara paksa dan pemanas ruang pada Subbab B. Hasil penilaian risiko pemulihan otomatis berkaitan dengan pemilihan rute dan strategi keselamatan pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menganggap reset manual selalu diperlukan tanpa menilai risiko dapat menimbulkan prosedur operasi yang tidak proporsional. Sebaliknya, membiarkan reset otomatis pada gangguan yang belum dihilangkan dapat mengulang kondisi panas berlebih.</p>
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan cepat Tabel 41.1 (TN AC): U0 = 230 V → 0,4 s (akhir) / 5 s (distribusi); U0 = 400 V → 0,2 s (akhir) / 5 s (distribusi).</p>
 
-<details>
-<summary><h3>D. Pengkabelan pada Rute Evakuasi Kategori BD2, BD3, dan BD4</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas pengendalian kontribusi sistem pengkabelan terhadap penyebaran api pada kondisi evakuasi BD2/BD3/BD4 dalam Klausul 422.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun kriteria dokumentasi rute kabel yang mengurangi kontribusi penyebaran api dan mengidentifikasi sirkuit keselamatan yang memerlukan fungsi tetap bekerja selama kebakaran.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 422 mengaitkan kondisi eksternal khusus, tingkat evakuasi, dan risiko kebakaran; 2. Kategori BD2, BD3, dan BD4 digunakan untuk membedakan kondisi evakuasi bangunan; 3. Sistem pengkabelan harus dipilih agar tidak membantu penyebaran api sesuai persyaratan yang berlaku; 4. Sifat tidak merambatkan api dan ketahanan fungsi saat kebakaran adalah karakteristik berbeda; 5. Kebutuhan mempertahankan operasi sirkuit keselamatan ditetapkan berdasarkan fungsi sirkuit dan strategi kebakaran, bukan diasumsikan untuk semua kabel pada rute.</p>
-<h4>Definisi &amp; notasi</h4><p>BD2, BD3, dan BD4 adalah kategori kondisi evakuasi bangunan sebagaimana digunakan dalam IEC 60364; “tidak merambatkan api” membatasi penyebaran api sepanjang sistem kabel; “tahan api” berarti kemampuan mempertahankan fungsi sirkuit untuk kondisi dan durasi yang ditentukan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan klasifikasi evakuasi bangunan dan rute; 2. Inventarisasi jenis kabel, susunan, dan sirkuit yang melintasi rute; 3. Verifikasi karakteristik kabel yang membatasi perambatan api; 4. Tetapkan ketahanan fungsi hanya bagi sirkuit keselamatan yang harus tetap beroperasi, lalu dokumentasikan dasar dan durasi desainnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada rute evakuasi BD3 sepanjang 36 m terdapat satu sirkuit penerangan biasa dan satu sirkuit alarm kebakaran. Rancangan menetapkan kabel keduanya tidak merambatkan api; sirkuit alarm juga ditetapkan memiliki ketahanan fungsi selama 60 menit, sedangkan sirkuit penerangan biasa tidak diberi klaim ketahanan fungsi tersebut. Hasilnya, 2 sirkuit tercatat, dengan 1 sirkuit memerlukan ketahanan fungsi 60 menit sesuai strategi keselamatan proyek. Latihan: rute BD4 sepanjang 48 m memuat tiga sirkuit, satu di antaranya memasok sistem keselamatan; tentukan data karakteristik kabel yang harus dicatat untuk masing-masing fungsi. Sumber: IEC 60364-4-42:2024, Klausul 422, termasuk ketentuan kondisi evakuasi dan pencegahan penyebaran api.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan analisis kebakaran bangunan, penetapan strategi evakuasi, atau spesifikasi sistem keselamatan. Pemilihan dan pemasangan kabel dibahas di Buku 27; verifikasi instalasi dan PUIL/SNI 0225:2020 berada pada Buku 28–33. Arsitektur NEC/NFPA 70 tidak dibahas (Buku 22), dan perbandingan umum IEC–NEC berada di Buku 24.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah penilaian risiko panas dan pemulihan pada Subbab B–C serta klasifikasi kondisi evakuasi proyek. Kriteria kabel yang ditetapkan perlu dikoordinasikan dengan temperatur kabel dan luminer pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menyamakan kabel tidak merambatkan api dengan kabel tahan api dapat menghasilkan sirkuit keselamatan yang kehilangan fungsi saat kebakaran. Mewajibkan ketahanan fungsi pada setiap kabel rute tanpa membedakan fungsi sirkuit dapat mengaburkan kebutuhan desain yang sebenarnya.</p>
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan penentuan: tentukan waktu pemutusan maksimum sistem TN untuk (a) stopkontak 16 A 230 V, (b) kabel feeder utama 160 A menuju panel lantai 2 (230/400 V), dan (c) sirkuit akhir mesin 25 A tegangan fase-bumi 400 V. Jawaban: (a) 0,4 s, (b) 5 s, (c) 0,2 s.</p>
 
-<details>
-<summary><h3>E. Koordinasi Temperatur Kabel dan Batas Insulasi Luminer</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengevaluasi koordinasi temperatur konduktor dan kabel di sekitar luminer terhadap batas temperatur insulasi berdasarkan IEC 60598-2-24.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung margin temperatur antara kondisi kabel terpasang dan batas insulasi luminer, kemudian menetapkan apakah konfigurasi memerlukan pengurangan temperatur atau perubahan tata letak.</p>
-<h4>Poin bahasan</h4><p>1. IEC 60598-2-24 menjadi rujukan untuk luminer yang dirancang sesuai kondisi penggunaan dengan temperatur permukaan terbatas; 2. Temperatur kabel harus dinilai pada kondisi operasi yang relevan di dekat luminer; 3. Batas insulasi atau kabel yang dinyatakan produsen luminer tidak boleh dilampaui; 4. Pengaruh kedekatan elemen panas dan ventilasi harus diperhitungkan; 5. Pemeriksaan ini melengkapi, bukan menggantikan, batas temperatur permukaan pada Tabel 42.1.</p>
-<h4>Definisi &amp; notasi</h4><p><em>T</em><sub>c</sub> adalah temperatur kabel dalam °C; <em>T</em><sub>lim</sub> adalah batas temperatur insulasi yang dinyatakan untuk konfigurasi luminer dalam °C; <em>M</em> adalah margin temperatur dalam K, dihitung sebagai <em>T</em><sub>lim</sub> − <em>T</em><sub>c</sub>.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Ambil batas temperatur kabel atau insulasi dari data luminer dan kabel yang berlaku; 2. Tentukan <em>T</em><sub>c,max</sub> pada kondisi pemasangan terburuk; 3. Hitung <em>M</em> = <em>T</em><sub>lim</sub> − <em>T</em><sub>c,max</sub>; 4. Terima koordinasi temperatur bila <em>M</em> ≥ 0, dengan tetap memenuhi batas permukaan dan petunjuk produsen.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: data luminer menetapkan batas insulasi kabel 90 °C, sedangkan temperatur kabel maksimum hasil evaluasi di dekat luminer adalah 82 °C. Margin <em>M</em> = 90 − 82 = 8 K; koordinasi batas temperatur lulus dengan margin 8 K. Latihan: luminer memiliki batas 85 °C dan kabel mencapai 88 °C; hitung margin serta nyatakan tindakan desain yang diperlukan. Sumber: IEC 60598-2-24 dan IEC 60364-4-42:2024, Klausul 423–424 untuk koordinasi terhadap bahaya temperatur.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan metode pengujian lapangan IEC 60364-6 atau PUIL/SNI 0225:2020 (Buku 28–33), dan tidak menggantikan petunjuk produsen luminer. Pemilihan serta pemasangan kabel dan peralatan diserahkan ke Buku 27; definisi fundamental IEC 60364-1/IP dasar berada di Buku 25; perbandingan umum NEC–IEC tidak termasuk cakupan Buku 24.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah batas sentuh pada Subbab A dan persyaratan kabel rute pada Subbab D. Hasil koordinasi temperatur menjadi masukan untuk dokumentasi desain sebelum verifikasi instalasi pada buku terkait.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan rating temperatur kabel saja tanpa memeriksa batas yang dinyatakan luminer dapat menyebabkan insulasi di titik sambungan terpapar temperatur berlebih. Menganggap temperatur permukaan luminer sama dengan temperatur kabel mengabaikan perbedaan lokasi dan kondisi termal.</p>
-</details>
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel 41.1 berlaku untuk lokasi kering standar; lokasi khusus (seperti medis atau konstruksi) dapat memaksa batas waktu jauh lebih singkat.</p>
 
-<details>
-<summary><h2>Bab 11: Deteksi Busur Listrik (AFDD), Kebakaran Arus Gangguan (Cl. 425), dan Busur Internal Panel (Cl. 427)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas deteksi busur pada sirkit akhir, pencegahan kebakaran akibat arus gangguan bumi, serta mitigasi busur internal pada rakitan panel dengan acuan IEC 60364-4-42:2024, IEC 62606, IEC TS 63107:2020, dan IEC TR 61641. Cakupan dibatasi pada persyaratan dan koordinasi proteksi terkait; pemilihan serta pemasangan peralatan terperinci dan verifikasi instalasi berada di luar bab ini.</p>
-  <details>
-  <summary><h3>A. Mekanisme Busur Seri dan Paralel Berarus Rendah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi karakteristik busur seri dan paralel yang dapat menghasilkan pemanasan tanpa mencapai arus kerja pemutus arus lebih.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengklasifikasikan dua jenis gangguan busur berdasarkan jalur arusnya dan menjelaskan mengapa MCB atau RCD konvensional belum tentu memutusnya.</p>
-  <h4>Poin bahasan</h4><p>1. Busur seri terbentuk pada konduktor yang terputus sebagian atau sambungan longgar dan tetap berada dalam jalur beban; 2. Busur paralel terjadi di antara konduktor aktif atau antara konduktor aktif dan bumi; 3. Arus busur seri dapat lebih kecil daripada arus nominal MCB sehingga proteksi beban lebih tidak bekerja; 4. RCD merespons ketakseimbangan arus, sehingga busur seri L–N yang seimbang dapat tidak terdeteksi; 5. Hubungan dengan bahaya kebakaran dibahas dalam konteks IEC 60364-4-42:2024, khususnya Cl. 425.</p>
-  <h4>Definisi &amp; notasi</h4><p>Busur seri adalah pelepasan listrik pada sambungan yang tersusun seri dengan beban; busur paralel adalah pelepasan listrik lintas dua titik berpotensial berbeda. I<sub>L</sub> ialah arus beban dalam ampere (A), I<sub>n</sub> ialah arus nominal MCB dalam ampere (A), dan I<sub>Δ</sub> ialah arus residual dalam ampere (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk busur seri, bandingkan I<sub>L</sub> dengan I<sub>n</sub>; jika I<sub>L</sub> &lt; I<sub>n</sub>, proteksi beban lebih tidak dijamin bekerja sebagai deteksi busur. Untuk RCD, evaluasi arus residual I<sub>Δ</sub>; busur L–N dapat menghasilkan I<sub>Δ</sub> ≈ 0 A. Urutan analisis: 1. tentukan lintasan busur; 2. catat arus gangguan dan arus beban; 3. bandingkan dengan karakteristik MCB; 4. evaluasi apakah ada arus residual yang cukup untuk mengoperasikan RCD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: beban 1,2 kW pada 230 V menarik I<sub>L</sub> = 1.200/230 = 5,22 A. Pada sirkit dengan MCB 16 A, busur seri yang tidak menaikkan arus di atas 5,22 A tidak memicu proteksi beban lebih berdasarkan nilai arus tersebut; busur L–N juga dapat memiliki I<sub>Δ</sub> mendekati 0 A. Latihan: hitung arus beban 920 W pada 230 V dan tentukan apakah arus itu melampaui MCB 10 A. Sumber: IEC 60364-4-42:2024, Cl. 425; IEC 60898-1, karakteristik proteksi arus lebih.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kurva MCB atau metode instalasi; aspek tersebut berada di luar cakupan Bab 11 dan terkait Buku 27. Arsitektur NEC/NFPA 70 dan perbandingan NEC–IEC tidak dibahas; Buku 22–24 tetap menjadi rujukan terpisah. Verifikasi lapangan berada pada Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman proteksi arus lebih dan proteksi kejut listrik dari bab sebelumnya. Hasil identifikasi jenis busur menjadi dasar pembahasan AFDD pada Subbab B serta gangguan bumi pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap MCB selalu mendeteksi busur seri adalah keliru karena arus busur dapat tetap di bawah arus nominal. Menganggap RCD selalu mendeteksi semua busur juga keliru karena busur L–N dapat tidak menghasilkan ketakseimbangan arus yang memadai.</p>
-  </details>
-  <details>
-  <summary><h3>B. AFDD: Fungsi, Penempatan, dan Batas Ambang Deteksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan cara menilai penggunaan AFDD menurut IEC 62606 tanpa mengasumsikan satu ambang arus universal untuk semua bentuk gelombang busur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun daftar sirkit yang memerlukan penilaian AFDD berdasarkan penggunaan ruang, risiko kebakaran, dan ketentuan edisi standar yang berlaku.</p>
-  <h4>Poin bahasan</h4><p>1. AFDD menganalisis ciri arus dan memutus sirkit ketika pola gangguan busur memenuhi kriteria perangkat; 2. IEC 62606 menjadi acuan produk dan pengujian AFDD, bukan dasar untuk menyatakan satu ambang deteksi arus berlaku bagi seluruh perangkat; 3. IEC 60364-4-42:2024 mengarahkan penilaian risiko pada hunian, tempat tidur, dan lokasi dengan klasifikasi BE2; 4. Penempatan ditentukan pada sirkit yang memasok beban atau ruang berisiko sesuai persyaratan edisi dan aturan adopsi yang berlaku; 5. AFDD tidak menggantikan proteksi arus lebih maupun RCD.</p>
-  <h4>Definisi &amp; notasi</h4><p>AFDD adalah perangkat deteksi gangguan busur listrik; I<sub>arc</sub> menyatakan arus busur dalam ampere (A), sedangkan I<sub>n</sub> menyatakan arus nominal sirkit dalam ampere (A). BE2 merujuk pada klasifikasi kondisi yang menimbulkan risiko kebakaran menurut kerangka standar instalasi yang berlaku.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu persamaan ambang I<sub>arc</sub> yang dapat menggantikan kriteria produk IEC 62606. Prosedur: 1. identifikasi fungsi ruang dan klasifikasi bahaya; 2. tentukan sirkit yang memasok ruang tersebut; 3. periksa ketentuan IEC 60364-4-42:2024 dan adopsi nasional yang berlaku; 4. pilih AFDD yang sesuai IEC 62606 dan koordinasikan dengan proteksi lain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu sirkit 230 V, 16 A memasok kamar tidur dan memiliki dua titik sambungan yang perlu dinilai sebagai potensi sumber busur. Hasil penilaian: masukkan sirkit tersebut ke daftar kajian AFDD, lalu verifikasi kewajiban penempatannya terhadap ketentuan edisi yang diadopsi; jangan menetapkan ambang deteksi buatan. Latihan: buat matriks tiga sirkit—ruang tidur, ruang utilitas BE2, dan koridor—serta tandai sirkit yang perlu pemeriksaan persyaratan AFDD. Sumber: IEC 60364-4-42:2024, Cl. 422; IEC 62606, persyaratan dan pengujian AFDD.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak merinci konstruksi elektronik, algoritma proprietary, atau pemilihan kabel. Pembahasan pemilihan dan pemasangan peralatan berada di Buku 27; definisi dasar IEC 60364-1 dan IP berada di Buku 25. Tidak dibahas persyaratan NEC pada Buku 22, gambaran seri pada Buku 23, perbandingan pada Buku 24, atau prosedur verifikasi Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan klasifikasi gangguan pada Subbab A. Daftar sirkit berisiko menjadi masukan bagi evaluasi kebakaran arus gangguan pada Subbab C dan koordinasi AFDD–RCD pada Subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan angka ambang AFDD generik tanpa merujuk karakteristik produk IEC 62606 dapat menghasilkan kriteria desain yang tidak sahih. Menganggap pemasangan AFDD menghapus kebutuhan MCB atau RCD mengabaikan fungsi proteksi yang berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pencegahan Kebakaran oleh Arus Gangguan Bumi — Cl. 425</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas penerapan proteksi residual untuk mengurangi risiko kebakaran akibat arus gangguan bumi sesuai klausul baru Cl. 425 pada IEC 60364-4-42:2024.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih nilai arus residual nominal yang sesuai dengan skenario proteksi kebakaran serta menghitung margin antara arus gangguan bumi dan ambang operasi RCD.</p>
-  <h4>Poin bahasan</h4><p>1. Cl. 425:2024 menangani pencegahan kebakaran akibat arus gangguan; 2. RCD dengan I<sub>Δn</sub> 300 mA atau 500 mA dapat menjadi bagian strategi proteksi sesuai kondisi dan persyaratan yang berlaku; 3. Nilai tersebut bukan alasan untuk mengabaikan proteksi kejut listrik yang mungkin membutuhkan RCD dengan sensitivitas lebih tinggi; 4. Pastikan arus gangguan bumi dan waktu pemutusan memenuhi tujuan proteksi; 5. Koordinasikan pemilihan RCD dengan jenis beban dan perangkat proteksi lain.</p>
-  <h4>Definisi &amp; notasi</h4><p>I<sub>Δn</sub> ialah arus operasi residual nominal RCD dalam miliampere (mA); I<sub>f</sub> ialah arus gangguan bumi dalam ampere (A); RA ialah jumlah resistansi elektroda bumi dan konduktor proteksi yang relevan dalam ohm (Ω).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dalam model sederhana gangguan bumi melalui jalur resistif, I<sub>f</sub> = U<sub>0</sub>/RA. Untuk pemeriksaan ambang nominal, bandingkan I<sub>f</sub> dengan I<sub>Δn</sub> setelah satuan disamakan: 300 mA = 0,300 A dan 500 mA = 0,500 A. Urutan: 1. tentukan skenario gangguan; 2. hitung atau ukur parameter desain yang relevan; 3. periksa karakteristik dan waktu operasi RCD; 4. pastikan proteksi tambahan terhadap kejut tetap dipenuhi secara terpisah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada U<sub>0</sub> = 230 V dan RA = 460 Ω, I<sub>f</sub> = 230/460 = 0,50 A = 500 mA. Nilai arus tersebut sama dengan I<sub>Δn</sub> RCD 500 mA, sehingga desain harus diperiksa terhadap karakteristik operasi dan waktu pemutusan perangkat, bukan dianggap otomatis memenuhi seluruh persyaratan. Latihan: untuk U<sub>0</sub> = 230 V dan RA = 1.150 Ω, hitung I<sub>f</sub> dan bandingkan dengan I<sub>Δn</sub> 300 mA. Sumber: IEC 60364-4-42:2024, Cl. 425; IEC 61008, persyaratan RCCB.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan ini tidak menggantikan evaluasi waktu pemutusan ADS atau desain sistem pembumian. Pemilihan dan erection peralatan terkait Buku 27; prinsip ADS dan proteksi kejut dirinci pada bab terkait IEC 60364-4-41. Buku 28–33 membahas verifikasi, sedangkan NEC, gambaran seri IEC, dan perbandingan standar berada di Buku 22–24.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini bertumpu pada pemahaman RCD serta jalur gangguan bumi. Hasilnya menjadi masukan koordinasi dengan AFDD pada Subbab F dan membantu membedakan bahaya kebakaran instalasi dari busur internal panel pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan RCD 300 mA atau 500 mA selalu diwajibkan untuk setiap sirkit tidak mencerminkan penilaian kondisi dan ketentuan yang berlaku. Menganggap kesesuaian arus nominal saja membuktikan waktu pemutusan terpenuhi mengabaikan karakteristik operasi RCD.</p>
-  </details>
-  <details>
-  <summary><h3>D. Mitigasi Busur Internal pada Rakitan Panel — Cl. 427</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum tujuan mitigasi busur internal pada rakitan panel sesuai Cl. 427:2024 dan membedakannya dari proteksi busur pada sirkit akhir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar pemeriksaan rekayasa untuk mengurangi dampak busur internal pada PSC-Assemblies, termasuk rakitan yang merujuk IEC 61439-2 atau IEC 61439-6.</p>
-  <h4>Poin bahasan</h4><p>1. Cl. 427:2024 membahas mitigasi busur internal rakitan panel; 2. PSC-Assemblies dapat mencakup rakitan daya dan rakitan busbar yang relevan dengan IEC 61439-2 dan IEC 61439-6; 3. Bahaya mencakup tekanan, gas panas, dan pelepasan energi yang dapat membahayakan manusia serta merusak instalasi; 4. Mitigasi dapat mencakup desain rakitan, pembatasan energi, deteksi, dan pemutusan cepat; 5. Klaim kinerja harus ditautkan pada konfigurasi rakitan dan bukti pengujian yang sesuai.</p>
-  <h4>Definisi &amp; notasi</h4><p>Busur internal adalah busur yang terjadi di dalam selungkup rakitan. I<sub>k</sub> ialah arus hubung singkat prospektif dalam kiloampere (kA), t ialah durasi gangguan dalam sekon (s), dan PSC-Assembly adalah rakitan sakelar dan kendali daya menurut terminologi standar produk yang berlaku.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Energi termal gangguan dapat dibandingkan secara awal melalui integral I²t; untuk arus konstan, nilai pendekatannya ialah I²t = I<sub>k</sub>² × t. Urutan: 1. tentukan I<sub>k</sub> prospektif di terminal panel; 2. identifikasi batas rakitan dan zona berpenghuni; 3. telaah desain serta bukti pengujian busur internal; 4. verifikasi bahwa perangkat pembatas dan strategi pemutusan sesuai konfigurasi rakitan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: panel dengan I<sub>k</sub> prospektif 25 kA dan waktu pemutusan 0,10 s memiliki ukuran awal I²t = 25² × 0,10 = 62,5 kA²s. Nilai ini merupakan ukuran paparan gangguan, bukan bukti bahwa panel lulus uji busur internal. Latihan: hitung I²t untuk 18 kA selama 0,15 s dan tulis dua bukti desain yang perlu diperiksa sebelum menyatakan mitigasi memadai. Sumber: IEC 60364-4-42:2024, Cl. 427; IEC 61439-2, ketentuan rakitan daya.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan rancangan mekanis panel, pemilihan pemutus, atau prosedur pemasangan; rincian equipment berada di Buku 27. Tidak membahas persyaratan NEC Buku 22, gambaran umum IEC Buku 23, perbandingan Buku 24, maupun verifikasi instalasi Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah data hubung singkat dan pemahaman bahaya termal. Subbab ini menyiapkan kebutuhan integrasi sistem pada Subbab E dan koordinasi perangkat proteksi pada Subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap nilai I²t hasil hitung sebagai sertifikasi ketahanan busur adalah keliru karena uji rakitan menilai konfigurasi dan efek busur yang lebih luas. Memindahkan hasil uji satu konfigurasi panel ke konfigurasi berbeda tanpa dasar teknis dapat membatalkan relevansi bukti tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>E. Integrasi Mitigasi Busur Internal dan Kriteria Pengujian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan fungsi deteksi, pemutusan, dan containment dengan panduan integrasi IEC TS 63107:2020 serta kriteria uji IEC TR 61641.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun urutan pemeriksaan integrasi sistem mitigasi busur internal serta menilai keterlacakan hasil pengujian terhadap konfigurasi panel yang dipasang.</p>
-  <h4>Poin bahasan</h4><p>1. IEC TS 63107:2020 menjadi rujukan integrasi sistem proteksi busur internal; 2. IEC TR 61641 menyediakan panduan pengujian busur internal rakitan; 3. Rantai proteksi perlu menghubungkan sensor, logika, aktuator pemutus, dan rancangan containment; 4. Waktu deteksi dan pemutusan harus dinilai bersama arus gangguan prospektif; 5. Hasil uji hanya relevan jika kesesuaian konfigurasi, kompartemen, dan kondisi pengujian terdokumentasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>t<sub>d</sub> ialah waktu deteksi dalam milisekon (ms); t<sub>o</sub> ialah waktu operasi pemutus dalam milisekon (ms); t<sub>c</sub> ialah waktu total sampai arus terputus dalam milisekon (ms); I<sub>arc</sub> ialah arus busur dalam kiloampere (kA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk rantai deteksi dan pemutusan, t<sub>c</sub> = t<sub>d</sub> + t<sub>o</sub> + t<sub>tambahan</sub>, dengan t<sub>tambahan</sub> mencakup jeda relevan pada rantai kendali. Prosedur: 1. petakan sensor dan zona yang dipantau; 2. telusuri sinyal sampai perangkat pemutus; 3. hitung waktu total berdasarkan data perangkat; 4. cocokkan hasil dan konfigurasi dengan bukti uji IEC TR 61641.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: t<sub>d</sub> = 8 ms, t<sub>o</sub> = 42 ms, dan jeda kendali 5 ms menghasilkan t<sub>c</sub> = 55 ms. Untuk I<sub>arc</sub> = 20 kA, ukuran awal I²t = 20² × 0,055 = 22 kA²s. Angka tersebut membantu membandingkan skenario, tetapi tidak menggantikan kriteria dan hasil uji rakitan. Latihan: jika t<sub>d</sub> = 12 ms, t<sub>o</sub> = 35 ms, dan jeda 7 ms, hitung t<sub>c</sub> serta I²t pada 16 kA. Sumber: IEC TS 63107:2020, panduan integrasi; IEC TR 61641, pengujian busur internal rakitan.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengklaim satu waktu pemutusan universal atau menggantikan pengujian produk. Detail pemilihan dan pemasangan equipment berada di Buku 27; tata cara verifikasi instalasi berada di Buku 28–33. NEC dan perbandingan lintas standar tidak dibahas dalam Buku 22–24.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan prinsip mitigasi pada Subbab D. Data waktu pemutusan dan bukti uji menjadi masukan untuk koordinasi proteksi utama pada Subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan waktu sensor dan pemutus tanpa memasukkan jeda relai atau aktuator dapat meremehkan durasi busur. Mengutip laporan uji tanpa memastikan konfigurasi rakitan sepadan tidak membuktikan kinerja panel yang berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>F. Koordinasi AFDD, RCD, dan Pemutus Utama</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas fungsi tiap perangkat dan langkah koordinasi agar proteksi busur, arus residual, serta arus lebih tidak diperlakukan sebagai fungsi yang saling menggantikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun matriks koordinasi yang menunjukkan perangkat yang diharapkan merespons tiga skenario gangguan serta memeriksa selektivitas berdasarkan data kurva dan spesifikasi perangkat.</p>
-  <h4>Poin bahasan</h4><p>1. AFDD mendeteksi pola gangguan busur sesuai IEC 62606; 2. RCD merespons arus residual dan tidak menggantikan proteksi arus lebih; 3. MCB, MCCB, atau pemutus utama menangani arus lebih sesuai karakteristiknya; 4. Busur seri berarus rendah dapat berada di luar jangkauan pemutus arus lebih dan tidak menghasilkan residual yang cukup; 5. Koordinasi selektif harus ditentukan dari kurva waktu-arus dan data perangkat, bukan hanya dari urutan pemasangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>I<sub>Δn</sub> ialah arus residual nominal dalam ampere (A); I<sub>n</sub> ialah arus nominal pemutus dalam ampere (A); t ialah waktu operasi dalam sekon (s); selektivitas berarti perangkat yang paling dekat dengan gangguan bekerja tanpa operasi perangkat hulu yang tidak diperlukan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk beban lebih menurut IEC 60364-4-43, gunakan I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> dan I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub>. Untuk gangguan kejut dan arus residual, evaluasi RCD secara terpisah; untuk busur, gunakan fungsi AFDD sesuai IEC 62606. Urutan koordinasi: 1. petakan skenario gangguan; 2. tentukan perangkat yang mendeteksi tiap skenario; 3. bandingkan kurva waktu-arus perangkat hulu dan hilir; 4. dokumentasikan batas selektivitas dan fungsi yang tetap tidak tercakup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: beban I<sub>B</sub> = 12 A, pemutus sirkit I<sub>n</sub> = 16 A, dan kapasitas hantar arus kabel I<sub>Z</sub> = 20 A memenuhi 12 A ≤ 16 A ≤ 20 A. Jika I<sub>2</sub> = 23 A, maka 23 A ≤ 1,45 × 20 A = 29 A juga terpenuhi untuk pemeriksaan beban lebih tersebut. Hasil ini tidak membuktikan deteksi busur atau selektivitas terhadap pemutus utama. Latihan: evaluasi syarat yang sama untuk I<sub>B</sub> = 18 A, I<sub>n</sub> = 20 A, I<sub>Z</sub> = 19 A, dan I<sub>2</sub> = 27 A. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2; IEC 62606, persyaratan AFDD; IEC 61009, persyaratan RCBO.</p>
-  <h4>Batas Cakupan</h4><p>Contoh tidak menetapkan ukuran konduktor, kurva pemutus tertentu, atau rancangan sistem final. Pemilihan dan erection equipment terkait Buku 27; persyaratan ADS lengkap dibahas pada bab proteksi kejut. Buku 22–25 dan Buku 28–33 tidak diulang di sini.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini merangkum fungsi yang dibahas pada Subbab A–E. Matriks koordinasinya menjadi masukan untuk desain proteksi instalasi, sedangkan pemeriksaan dan pembuktian hasil termasuk cakupan Buku 28–33.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap AFDD menggantikan RCD atau pemutus arus lebih mencampuradukkan besaran gangguan yang dideteksi. Mengasumsikan selektivitas hanya dari perbedaan rating arus tanpa membandingkan kurva waktu-arus dapat menyebabkan pemutus utama ikut terlepas.</p>
-  </details>
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan nilai pengali arus trip magnetik I_a pada kurva MCB atau sekering di subbab C.</p>
 
-<details>
-<summary><h2>Bab 12: Arsitektur Baru IEC 60364-4-43:2023: Proteksi terhadap Arus Lebih</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas arsitektur IEC 60364-4-43:2023 (Edisi 4.0), yang menggantikan edisi 2008, dengan fokus pada proteksi terhadap arus lebih. Pembahasannya terbatas pada struktur klausul, metode proteksi, karakteristik arus dan gawai, serta pengecualian yang dibahas dalam Annex A dan B; pemilihan serta pemasangan peralatan dan verifikasi instalasi berada di luar cakupan bab ini.</p>
-
-<details>
-<summary><h3>A. Restrukturisasi Klausul IEC 60364-4-43:2023</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memetakan perubahan susunan topik dari edisi 2008 ke Edisi 4.0 tahun 2023 tanpa menganggap seluruh nomor klausul lama memiliki padanan satu-ke-satu.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan tabel pemetaan topik yang membedakan lokasi pembahasan edisi 2008 dari struktur dan rujukan utama edisi 2023, serta mengidentifikasi tiga pokok desain yang perlu ditelusuri pada teks resmi.</p>
-<h4>Poin bahasan</h4><p>1. Edisi 2023 menggantikan IEC 60364-4-43:2008 dan menyusun ulang pendekatan proteksi; 2. proteksi dengan pemutusan otomatis (ADS) ditegaskan sebagai metode utama dalam klausul inti; 3. metode alternatif dipindahkan ke Annex A, B, dan C yang normatif; 4. Cl. 431.3 membedakan fungsi proteksi gawai, sedangkan Cl. 431.4.2 menetapkan kriteria proteksi beban lebih; 5. tabel berikut merupakan pemetaan topik, bukan klaim korelasi nomor klausul satu-ke-satu.</p>
-<h4>Definisi &amp; notasi</h4><p>ADS: automatic disconnection of supply, yaitu pemutusan otomatis catu sebagai metode proteksi; Cl.: klausul; Annex normatif: lampiran yang persyaratannya menjadi bagian normatif standar; IB: arus desain sirkit, dalam ampere (A); In: arus nominal atau setelan gawai proteksi, dalam A; IZ: kemampuan hantar arus konduktor, dalam A.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pemetaan topik: edisi 2008—persyaratan umum proteksi arus lebih pada struktur klausul utama, termasuk topik pemilihan dan koordinasi gawai—edisi 2023—prinsip ADS pada klausul inti dan metode alternatif pada Annex A/B/C; edisi 2008—proteksi beban lebih—edisi 2023—kriteria beban lebih pada Cl. 431.4.2; edisi 2008—proteksi hubung singkat—edisi 2023—persyaratan arus gangguan dan pemutusan dalam struktur yang direvisi; edisi 2008—pembahasan jenis gawai—edisi 2023—pemisahan fungsi gawai pada Cl. 431.3. Prosedur penelusuran: 1. tentukan topik desain; 2. cari rujukan pada daftar isi edisi 2023; 3. periksa klausul inti dan Annex normatif terkait; 4. cocokkan persyaratan pada teks resmi, bukan hanya nomor klausul edisi lama.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terukur: untuk sirkit dengan IB = 18 A dan IZ = 24 A, rentang In yang memenuhi bagian pertama kriteria Cl. 431.4.2 adalah 18 A ≤ In ≤ 24 A; pilihan gawai 20 A memenuhi rentang tersebut, tetapi pemenuhan kriteria I2 masih harus diperiksa terpisah. Latihan: untuk IB = 27 A dan IZ = 32 A, tentukan rentang In yang memenuhi ketidaksamaan pertama Cl. 431.4.2. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2 dan struktur Annex A/B/C.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan arsitektur NEC/NFPA 70 (Buku 22), gambaran umum IEC 60364 Parts 1–6 (Buku 23), perbandingan NEC–IEC (Buku 24), atau definisi fundamental IEC 60364-1 (Buku 25). Pemilihan dan erection equipment dibahas pada Buku 27; verifikasi serta pengujian IEC 60364-6 dan PUIL/SNI 0225:2020 berada pada Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi peta baca bagi subbab B–E. Prasyaratnya ialah pemahaman notasi arus dasar instalasi; hasil pemetaan dipakai untuk menempatkan metode proteksi, karakteristik arus, klasifikasi gawai, dan pengecualian pada subbab berikutnya.</p>
-<h4>Kesalahan umum</h4><p>Menganggap nomor klausul edisi 2008 otomatis berlaku pada edisi 2023 dapat mengarahkan perancang ke persyaratan yang salah; menganggap Annex normatif hanya bersifat informatif dapat menyebabkan metode alternatif diterapkan tanpa memenuhi ketentuannya.</p>
-</details>
-
-<details>
-<summary><h3>B. ADS sebagai Metode Utama dan Metode Alternatif dalam Annex Normatif</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerangkan hierarki metode proteksi arus lebih pada edisi 2023 dan cara menelusuri metode alternatif di Annex A, B, dan C.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan keputusan desain yang mencatat apakah proteksi menggunakan ADS atau metode alternatif, berikut rujukan klausul atau Annex normatif yang menjadi dasar penerapannya.</p>
-<h4>Poin bahasan</h4><p>1. ADS ditempatkan sebagai metode utama pada edisi 2023; 2. metode alternatif dirujuk melalui Annex A, B, dan C yang normatif; 3. penerapan metode alternatif harus memenuhi kondisi serta batas yang dinyatakan dalam Annex terkait; 4. metode proteksi tidak boleh dipilih hanya berdasarkan jenis gawai tanpa memeriksa fungsi proteksi yang diwajibkan; 5. pemenuhan proteksi beban lebih dan hubung singkat tetap harus dinilai menurut kondisi sirkit.</p>
-<h4>Definisi &amp; notasi</h4><p>ADS: pemutusan otomatis catu; Ia: arus yang menyebabkan gawai proteksi bekerja dalam waktu yang dipersyaratkan, dalam A; U0: tegangan nominal AC ke bumi, dalam volt (V); Zs: impedans loop gangguan, dalam ohm (Ω). Untuk evaluasi ADS pada sistem TN, syarat yang digunakan ialah Zs × Ia ≤ U0.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk sistem TN, evaluasi ADS dengan Zs × Ia ≤ U0. Langkah desain: 1. identifikasi sistem pembumian dan kondisi gangguan; 2. tentukan Ia berdasarkan karakteristik gawai serta waktu pemutusan yang berlaku; 3. hitung atau tetapkan Zs dan U0; 4. bila pendekatan ADS tidak digunakan, identifikasi Annex normatif yang sesuai dan buktikan pemenuhan seluruh kondisi di dalamnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hitung: pada sistem TN dengan U0 = 230 V, Zs = 0,80 Ω, dan Ia = 250 A, diperoleh Zs × Ia = 200 V; karena 200 V ≤ 230 V, ketidaksamaan ADS terpenuhi untuk nilai masukan tersebut. Latihan: untuk U0 = 230 V dan Zs = 0,92 Ω, hitung arus Ia minimum yang memenuhi Zs × Ia ≤ U0. Sumber: IEC 60364-4-43:2023, ketentuan ADS pada klausul inti serta Annex A, Annex B, dan Annex C normatif.</p>
-<h4>Batas Cakupan</h4><p>Evaluasi ini tidak menggantikan persyaratan proteksi kejut IEC 60364-4-41 atau pembuktian waktu pemutusan rinci di luar fokus bab ini. Bab ini juga tidak menguraikan praktik NEC/NFPA 70 (Buku 22), gambaran umum seri IEC (Buku 23), perbandingan NEC–IEC (Buku 24), maupun definisi fundamental IEC 60364-1 (Buku 25). Pemilihan dan pemasangan peralatan dirujuk ke Buku 27; verifikasi ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab A memberikan peta struktur edisi 2023. Subbab ini menjadi dasar bagi subbab C untuk membedakan kondisi arus yang harus diputus, dan bagi subbab E untuk menilai pengecualian serta metode alternatif.</p>
-<h4>Kesalahan umum</h4><p>Menganggap lolos ketidaksamaan ADS otomatis membuktikan semua proteksi arus lebih terpenuhi mengabaikan proteksi beban lebih dan hubung singkat; menggunakan metode Annex tanpa memeriksa batas penggunaannya dapat menghasilkan perlindungan yang tidak sesuai kondisi sirkit.</p>
-</details>
-
-<details>
-<summary><h3>C. Profil Termal Arus Beban Lebih dan Hubung Singkat</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membedakan durasi dan dampak termal arus beban lebih dari arus hubung singkat serta mengaitkannya dengan kriteria konduktor IEC 60364-4-43:2023.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung batas arus beban lebih dan memeriksa kemampuan termal konduktor terhadap energi hubung singkat menggunakan ketidaksamaan standar yang relevan.</p>
-<h4>Poin bahasan</h4><p>1. Arus beban lebih dapat berlangsung cukup lama untuk menaikkan suhu konduktor secara berkelanjutan; 2. arus hubung singkat bernilai tinggi dan berjangka pendek, sehingga energi termal selama pemutusan menjadi pertimbangan; 3. Cl. 431.4.2 mensyaratkan IB ≤ In ≤ IZ dan I2 ≤ 1,45 × IZ; 4. untuk pemeriksaan adiabatik hubung singkat digunakan I² × t ≤ k² × S²; 5. nilai k bergantung pada bahan konduktor dan isolasi.</p>
-<h4>Definisi &amp; notasi</h4><p>IB: arus desain (A); In: arus nominal/setelan gawai (A); IZ: kemampuan hantar arus konduktor (A); I2: arus yang menjamin operasi efektif gawai dalam waktu konvensional, sesuai jenis gawai (A); I: arus gangguan efektif (A); t: waktu pemutusan (s); k: konstanta bahan dan isolasi; S: luas penampang konduktor (mm²). Nilai k pada Table 2 meliputi Cu PVC, S ≤ 300 mm²: 115; Cu PVC, S &gt; 300 mm²: 103; Cu XLPE/EPR: 143; Al PVC, S ≤ 300 mm²: 76; Al PVC, S &gt; 300 mm²: 68; Al XLPE/EPR: 94.</p>
-<h4>Rumus &amp; prosedur</h4><p>Proteksi beban lebih: IB ≤ In ≤ IZ dan I2 ≤ 1,45 × IZ. Pemeriksaan adiabatik: I² × t ≤ k² × S². Langkah: 1. tentukan IB dan IZ; 2. pilih In lalu verifikasi I2; 3. tetapkan arus gangguan serta waktu pemutusan; 4. pilih k sesuai bahan, isolasi, dan luas penampang lalu periksa ketidaksamaan adiabatik.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hitung adiabatik: konduktor tembaga berisolasi PVC, S = 10 mm², dengan arus gangguan I = 1 000 A selama t = 0,05 s. Energi sisi kiri ialah I²t = 50 000 A²s; batas sisi kanan ialah k²S² = 115² × 10² = 1 322 500 A²s. Karena 50 000 ≤ 1 322 500, pemeriksaan adiabatik terpenuhi untuk asumsi tersebut. Latihan: konduktor Al XLPE/EPR berpenampang 16 mm² menerima arus gangguan 2 500 A selama 0,08 s; periksa I²t ≤ k²S² dengan k = 94. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2 dan Table 2.</p>
-<h4>Batas Cakupan</h4><p>Perhitungan ini tidak menetapkan metode pengukuran atau verifikasi instalasi IEC 60364-6 dan PUIL/SNI 0225:2020 (Buku 28–33), juga tidak membahas pemilihan serta pemasangan kabel secara lengkap (Buku 27). Batas lintas buku tetap berlaku untuk Buku 22–25.</p>
-<h4>Keterkaitan</h4><p>Subbab B menetapkan konteks ADS; subbab ini menyediakan dasar termal untuk memahami pemisahan fungsi gawai di subbab D. Hasil pemeriksaan juga menjadi masukan ketika mempertimbangkan pengecualian pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan nilai k untuk bahan atau isolasi yang berbeda mengubah batas energi termal secara keliru; memeriksa IB ≤ In ≤ IZ saja tanpa memeriksa I2 ≤ 1,45 × IZ belum membuktikan pemenuhan seluruh kriteria beban lebih.</p>
-</details>
-
-<details>
-<summary><h3>D. Pemisahan Fungsi Gawai Proteksi Menurut Cl. 431.3</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengklasifikasikan gawai berdasarkan fungsi proteksi beban lebih, hubung singkat, atau kombinasi keduanya sebagaimana dibedakan dalam Cl. 431.3.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan matriks fungsi gawai yang menunjukkan proteksi apa yang disediakan dan pemeriksaan tambahan apa yang masih diperlukan pada sirkit.</p>
-<h4>Poin bahasan</h4><p>1. Gawai proteksi beban lebih saja dinilai terhadap arus beban lebih dan kemampuan hantar arus konduktor; 2. gawai proteksi hubung singkat saja tidak otomatis menyediakan proteksi beban lebih; 3. gawai kombinasi dinilai terhadap kedua fungsi sesuai karakteristiknya; 4. koordinasi fungsi perlu ditunjukkan bila dua gawai terpisah digunakan; 5. standar produk yang relevan mencakup IEC 60898-1, IEC 60947-2, dan IEC 60269, sesuai jenis gawai.</p>
-<h4>Definisi &amp; notasi</h4><p>Gawai beban lebih saja: gawai yang berfungsi untuk memutus arus beban lebih; gawai hubung singkat saja: gawai yang berfungsi untuk memutus arus hubung singkat; gawai kombinasi: gawai yang memenuhi fungsi proteksi beban lebih dan hubung singkat; In: arus nominal/setelan gawai (A); I2: arus yang menjamin operasi efektif (A); IZ: kemampuan hantar arus konduktor (A).</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk fungsi beban lebih, verifikasi IB ≤ In ≤ IZ dan I2 ≤ 1,45 × IZ. Langkah: 1. tetapkan jenis gawai dan fungsi yang dinyatakan; 2. cocokkan fungsi gawai dengan risiko arus pada sirkit; 3. verifikasi kriteria beban lebih jika fungsi itu diperlukan; 4. verifikasi pemutusan hubung singkat dan ketahanan termal konduktor secara terpisah bila tidak disediakan oleh gawai yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hitung: sirkit mempunyai IB = 22 A dan IZ = 28 A; gawai kombinasi dipilih dengan In = 25 A dan I2 = 36 A. Kriteria pertama terpenuhi karena 22 A ≤ 25 A ≤ 28 A. Kriteria kedua juga terpenuhi karena 36 A ≤ 1,45 × 28 A = 40,6 A. Latihan: sirkit memiliki IB = 16 A, IZ = 20 A, In = 20 A, dan I2 = 30 A; tentukan apakah kedua kriteria beban lebih terpenuhi. Sumber: IEC 60364-4-43:2023, Cl. 431.3 dan Cl. 431.4.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan prosedur pemilihan, pemasangan, atau koordinasi lengkap peralatan proteksi, yang berada pada Buku 27. Tidak membahas arsitektur NEC/NFPA 70, ikhtisar seri IEC, perbandingan NEC–IEC, ataupun definisi IEC 60364-1 (Buku 22–25); pemeriksaan dan pengujian diserahkan ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab C menyediakan kriteria termal dan arus yang dipakai untuk menilai fungsi beban lebih. Subbab D menjadi dasar untuk menilai apakah pengecualian atau konfigurasi khusus pada subbab E mengubah kebutuhan proteksi.</p>
-<h4>Kesalahan umum</h4><p>Menganggap gawai hubung singkat saja juga melindungi beban lebih dapat membiarkan konduktor mengalami pemanasan berlebih; menganggap label gawai kombinasi meniadakan pemeriksaan kriteria sirkit mengabaikan koordinasi antara karakteristik gawai, IB, dan IZ.</p>
-</details>
-
-<details>
-<summary><h3>E. Pengecualian untuk Layanan Keselamatan dan Catu Terbatas</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas kondisi pengecualian proteksi arus lebih yang dirujuk dalam Annex A dan B, dengan penekanan bahwa pengecualian hanya berlaku setelah seluruh kondisi normatif terkait diverifikasi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun catatan keputusan yang mengidentifikasi sirkit layanan keselamatan atau instalasi dengan keterbatasan catu, alasan pengecualian, serta pemeriksaan pengganti yang harus dibuktikan menurut Annex terkait.</p>
-<h4>Poin bahasan</h4><p>1. Annex A dan B memuat kondisi khusus terkait pengecualian proteksi arus lebih; 2. sirkit layanan keselamatan perlu dinilai berdasarkan kebutuhan kesinambungan fungsi dan ketentuan Annex yang berlaku; 3. instalasi dengan catu terbatas dinilai berdasarkan kemampuan sumber membatasi arus gangguan; 4. pengecualian bukan izin umum untuk mengabaikan proteksi termal atau keselamatan; 5. keputusan harus mencatat dasar normatif dan batas penerapannya.</p>
-<h4>Definisi &amp; notasi</h4><p>Sirkit layanan keselamatan: sirkit yang memasok fungsi keselamatan yang ditentukan desain; catu terbatas: sumber yang karakteristiknya membatasi arus yang dapat disalurkan; Imax: arus maksimum yang dapat disediakan pada kondisi yang ditetapkan, dalam A; S: luas penampang konduktor, dalam mm²; t: durasi arus, dalam s.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan termal konduktor terhadap arus gangguan, gunakan I² × t ≤ k² × S² bila ketentuan dan kondisi penerapannya sesuai. Prosedur: 1. identifikasi fungsi sirkit dan sumber catu; 2. tentukan Annex normatif yang mengatur kondisi tersebut; 3. dokumentasikan batas arus serta durasi gangguan atau pemutusan yang relevan; 4. buktikan bahwa kondisi pengecualian dan perlindungan yang tetap diwajibkan terpenuhi.</p>
-<h4>Contoh &amp; latihan</h4><p>Studi terukur: sumber catu terbatas dinyatakan mampu memasok maksimum 8 A, sedangkan konduktor tembaga PVC 1,5 mm² memiliki k = 115. Bila evaluasi kondisi gangguan menetapkan durasi 5 s, batas adiabatik adalah k²S²/t = 115² × 1,5² / 5 = 5 945,6 A²; untuk arus 8 A, I²t = 320 A²s, sehingga pemeriksaan adiabatik ini terpenuhi. Hasil tersebut tidak dengan sendirinya membuktikan hak pengecualian; seluruh syarat Annex tetap harus diperiksa. Latihan: untuk catu terbatas 12 A, konduktor Cu PVC 2,5 mm², dan durasi 3 s, hitung I²t serta k²S² dan nyatakan hasil pemeriksaan adiabatik. Sumber: IEC 60364-4-43:2023, Annex A dan Annex B normatif serta Table 2 untuk nilai k.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan prosedur desain lengkap sistem layanan keselamatan atau metode verifikasi instalasi. Pembahasan NEC/NFPA 70, ikhtisar IEC Parts 1–6, perbandingan NEC–IEC, dan definisi IEC 60364-1 dikecualikan sesuai batas Buku 22–25; pemilihan serta erection equipment berada di Buku 27; verifikasi IEC 60364-6 dan PUIL/SNI 0225:2020 berada di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Subbab B memperkenalkan kedudukan metode alternatif, sementara subbab C dan D menetapkan kriteria termal serta fungsi gawai yang tetap relevan saat pengecualian dinilai. Keputusan akhir harus ditautkan ke klausul atau Annex normatif yang tepat dalam teks resmi.</p>
-<h4>Kesalahan umum</h4><p>Menerapkan pengecualian hanya karena sirkit disebut layanan keselamatan mengabaikan kondisi khusus Annex; menyimpulkan catu terbatas selalu aman berdasarkan arus nominal sumber tanpa memeriksa arus gangguan dan durasinya dapat menghasilkan penilaian termal yang keliru.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Proteksi Beban Lebih Konduktor: Kriteria IB ≤ In ≤ IZ dan I2 ≤ 1,45 IZ</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kriteria proteksi beban lebih konduktor menurut IEC 60364-4-43:2023, terutama Cl. 431.4.2 serta ketentuan penempatan dan konduktor paralel yang terkait. Cakupan dibatasi pada koordinasi arus beban, gawai proteksi, dan kapasitas hantar arus; pemilihan metode pemasangan lengkap, verifikasi instalasi, dan proteksi bahaya lain diserahkan kepada bab atau buku terkait.</p>
-
-<details>
-<summary><h3>A. Penetapan IB, In, dan IZ untuk Koordinasi Beban Lebih</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan besaran arus yang diperlukan sebelum koordinasi termal konduktor diperiksa.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan nilai IB, In, dan IZ dalam ampere untuk setiap ruas sirkit yang akan diperiksa terhadap beban lebih.</p>
-<h4>Poin bahasan</h4><p>1. Penentuan IB dari beban rencana dan faktor kebutuhan yang dapat dibuktikan; 2. Penetapan In sebagai arus pengenal atau setelan gawai proteksi; 3. Penentuan IZ dari data hantar arus yang sesuai dengan bahan, isolasi, dan kondisi pemasangan; 4. Penerapan faktor koreksi pengelompokan dan suhu ambien pada kapasitas dasar sesuai metode pemasangan.</p>
-<h4>Definisi &amp; notasi</h4><p>IB ialah arus desain sirkit, dalam A; In ialah arus pengenal atau setelan proteksi beban lebih, dalam A; IZ ialah kapasitas hantar arus konduktor pada kondisi pemasangan aktual, dalam A. IZ bukan sekadar nilai tabel sebelum faktor koreksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Hitung IB dari daya dan konfigurasi sirkit, dengan faktor daya serta efisiensi bila relevan; 2. pilih calon In yang sesuai dengan karakteristik dan rentang setelan gawai; 3. ambil kapasitas dasar kabel dari data yang sesuai; 4. hitung IZ = IZ, dasar × k1 × k2 × …, dengan setiap ki faktor koreksi yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p>Sirkit tiga fase 400 V memasok beban 18 kW, faktor daya 0,90, dan efisiensi 0,95. IB = 18 000/(√3 × 400 × 0,90 × 0,95) = 30,4 A. Untuk contoh awal dipilih gawai 32 A dan konduktor dengan IZ aktual 36 A; hasilnya IB = 30,4 A, In = 32 A, dan IZ = 36 A, sebelum pemeriksaan ketidaksamaan kedua. Latihan: hitung IB beban tiga fase 15 kW pada 400 V, faktor daya 0,85 dan efisiensi 0,92, lalu tentukan nilai IZ minimum bila In dipilih 25 A. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan pemilihan lengkap kabel dan metode pemasangannya menurut IEC 60364-5-52, yang berada dalam Buku 27; tidak membahas arsitektur NEC Buku 22, gambaran seri IEC Buku 23, perbandingan NEC–IEC Buku 24, atau definisi dasar Buku 25. Pengujian dan verifikasi instalasi berada di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah data beban dan kondisi pemasangan yang telah ditetapkan. Nilai hasil subbab ini menjadi masukan bagi pemeriksaan ketidaksamaan pertama pada Subbab B dan ketidaksamaan kedua pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan kapasitas tabel sebagai IZ tanpa faktor koreksi dapat melebihkan kemampuan kabel. Menetapkan IB hanya dari arus nominal sumber, bukan dari beban desain, dapat menghasilkan koordinasi yang tidak mewakili operasi sirkit.</p>
-</details>
-
-<details>
-<summary><h3>B. Pemeriksaan IB ≤ In ≤ IZ dan Batas Operasional Termal</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menguji ketidaksamaan pertama sebagai pemeriksaan koordinasi beban normal dengan gawai dan konduktor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan nilai desain sirkit memenuhi IB ≤ In ≤ IZ sesuai kriteria IEC 60364-4-43:2023 Cl. 431.4.2.</p>
-<h4>Poin bahasan</h4><p>1. Batas bawah In agar gawai tidak membatasi beban desain; 2. batas atas In agar kapasitas konduktor tidak terlampaui; 3. penggunaan setelan aktual pada gawai yang dapat disetel; 4. pemeriksaan ulang setelah perubahan kondisi operasi atau kapasitas kabel.</p>
-<h4>Definisi &amp; notasi</h4><p>IB adalah arus desain dalam A; In adalah rating atau setelan proteksi dalam A; IZ adalah kapasitas hantar arus konduktor pada kondisi aktual dalam A. Ketidaksamaan pertama memeriksa koordinasi beban dan rating, bukan waktu pemutusan gangguan hubung singkat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa IB ≤ In dan In ≤ IZ. Untuk gawai setel, gunakan setelan arus yang membatasi proteksi beban lebih; jika salah satu hubungan gagal, sesuaikan rating/setelan atau desain konduktor, lalu hitung ulang IZ untuk kondisi pemasangan aktual.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebuah sirkit memiliki IB = 27 A, gawai dengan In = 32 A, dan kabel dengan IZ = 30 A. Pemeriksaan memberi 27 ≤ 32 benar, tetapi 32 ≤ 30 salah; pasangan tersebut tidak memenuhi kriteria. Jika kabel diganti sehingga IZ aktual menjadi 36 A, maka 27 ≤ 32 ≤ 36 A terpenuhi. Latihan: evaluasi sirkit dengan IB = 41 A, In = 40 A, dan IZ = 44 A; nyatakan hubungan yang gagal dan satu tindakan desain yang dapat memperbaikinya. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2.</p>
-<h4>Batas Cakupan</h4><p>Pemeriksaan ini tidak menggantikan verifikasi waktu pemutusan gangguan, proteksi kejut listrik, atau penilaian arus hubung singkat. Ketentuan pemilihan dan erection peralatan IEC 60364-5 berada di Buku 27; verifikasi instalasi berada di Buku 28–33. Bab ini tidak membahas NEC Buku 22, seri IEC Buku 23, perbandingan Buku 24, ataupun definisi fundamental Buku 25.</p>
-<h4>Keterkaitan</h4><p>Gunakan IB, In, dan IZ yang ditetapkan pada Subbab A. Setelah ketidaksamaan pertama lolos, Subbab C memeriksa kinerja arus konvensional operasi gawai melalui I2.</p>
-<h4>Kesalahan umum</h4><p>Menerima desain hanya karena IB lebih kecil daripada In mengabaikan batas In ≤ IZ. Memakai rating muka gawai yang dapat disetel, bukan setelan arus aktual, dapat membuat pemeriksaan tidak mencerminkan proteksi terpasang.</p>
-</details>
-
-<details>
-<summary><h3>C. Ketidaksamaan I2 ≤ 1,45 IZ untuk Pemutus dan Sekering</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memeriksa arus yang menyebabkan gawai beroperasi dalam kondisi konvensional, bukan hanya arus pengenalnya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan apakah karakteristik gawai memenuhi I2 ≤ 1,45 IZ untuk konduktor yang dilindungi.</p>
-<h4>Poin bahasan</h4><p>1. Arti I2 sebagai arus yang menjamin operasi proteksi dalam waktu konvensional; 2. pengambilan data karakteristik MCB menurut IEC 60898-1; 3. penggunaan data setelan dan kurva MCCB menurut IEC 60947-2; 4. penggunaan arus konvensional sekering gG menurut IEC 60269, tanpa menganggap I2 selalu sama dengan 1,45 In.</p>
-<h4>Definisi &amp; notasi</h4><p>I2 ialah arus konvensional operasi gawai, dalam A; IZ ialah kapasitas hantar arus konduktor, dalam A. Untuk karakteristik yang dinyatakan sebagai kelipatan rating, I2 ditentukan dari data standar atau pabrikan yang sesuai dengan tipe dan setelan gawai.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung atau ambil I2 dari karakteristik gawai, kemudian periksa I2 ≤ 1,45 × IZ. Bagi MCB IEC 60898-1, gunakan arus konvensional operasi yang berlaku untuk rating dan jenisnya; bagi MCCB IEC 60947-2, gunakan setelan serta kurva pabrikan; bagi sekering gG IEC 60269, gunakan arus konvensional yang sesuai dengan rating dan kategori sekering.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebuah MCB memiliki rating 25 A dan data arus konvensional operasi I2 = 1,45 × 25 = 36,25 A. Dengan IZ = 28 A, batas konduktor adalah 1,45 × 28 = 40,6 A; karena 36,25 ≤ 40,6 A, kriteria kedua terpenuhi. Latihan: MCCB memiliki I2 pabrikan 72 A dan kabel memiliki IZ = 48 A; hitung batas 1,45 IZ dan putuskan apakah kriteria terpenuhi. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2; karakteristik gawai dirujuk ke IEC 60898-1.</p>
-<h4>Batas Cakupan</h4><p>Nilai I2 harus ditelusuri ke standar produk atau data pabrikan yang cocok; subbab ini tidak menetapkan kurva universal untuk semua MCCB atau sekering. Seleksi perangkat secara menyeluruh berada di luar cakupan dan terkait Buku 27; verifikasi instalasi berada di Buku 28–33. Buku 22–25 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Ketidaksamaan pertama pada Subbab B tetap harus dipenuhi. Hasil Subbab C kemudian menjadi bagian dari koordinasi perangkat pada titik perubahan sirkit dan konduktor paralel yang dibahas di Subbab D dan E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap I2 = 1,45 In untuk setiap sekering gG dapat memberi hasil yang keliru karena arus konvensional bergantung pada rating dan standar produk. Menggunakan kurva MCCB tanpa memperhitungkan setelan aktual juga dapat salah menilai batas termal kabel.</p>
-</details>
-
-<details>
-<summary><h3>D. Lokasi Gawai pada Perubahan Kapasitas Konduktor dan Pergeseran Terbatas</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menelaah penempatan proteksi beban lebih ketika ruas konduktor di hilir memiliki kapasitas hantar arus lebih rendah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan lokasi gawai proteksi atau dasar penilaian pengecualian untuk perubahan penampang dan kapasitas konduktor.</p>
-<h4>Poin bahasan</h4><p>1. Pemeriksaan lokasi proteksi pada titik perubahan kapasitas arus; 2. penilaian ruas tanpa proteksi di sisi hilir berdasarkan kondisi pengecualian yang berlaku; 3. batas jarak pergeseran 3 m dan perlindungan ruas tersebut dari arus gangguan serta risiko kebakaran; 4. dokumentasi dasar teknis jika gawai tidak ditempatkan tepat pada titik perubahan.</p>
-<h4>Definisi &amp; notasi</h4><p>Titik perubahan ialah lokasi ketika penampang, jenis, atau kondisi pemasangan mengubah IZ. Jarak pergeseran 3 m adalah batas panjang yang terkait pengecualian penempatan tertentu, bukan izin umum untuk membiarkan kabel tanpa proteksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan IZ pada setiap ruas; 2. tempatkan gawai pada titik yang memulai ruas ber-IZ lebih rendah; 3. bila memakai pengecualian pergeseran hingga 3 m, pastikan syarat pengecualian yang relevan terpenuhi dan ruas terlindung dari kerusakan serta risiko gangguan; 4. evaluasi proteksi arus lebih dan bahaya termal untuk seluruh ruas.</p>
-<h4>Contoh &amp; latihan</h4><p>Ruas utama memiliki IZ = 50 A dan kabel cabang ber-IZ = 32 A. Gawai 32 A dipasang 2,5 m dari titik perubahan; jaraknya berada dalam batas 3 m, tetapi desain hanya dapat diterima bila seluruh syarat pengecualian dan perlindungan ruas terpenuhi. Jika gawai dipindah menjadi 3,4 m, batas jarak tersebut tidak terpenuhi. Latihan: gawai cabang berjarak 2,8 m dari perubahan menuju kabel ber-IZ = 25 A; sebutkan pemeriksaan yang diperlukan sebelum menyatakan penempatan sah. Sumber: IEC 60364-4-43:2023, ketentuan lokasi proteksi beban lebih dan pengecualian pada Cl. 433.2–433.3.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan seluruh pemeriksaan pengecualian, proteksi hubung singkat, atau penilaian risiko instalasi. Detail pemilihan dan pemasangan kabel terkait Buku 27; verifikasi terkait Buku 28–33. Batas Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Gunakan IZ per ruas dari Subbab A dan kriteria gawai pada Subbab B–C. Perubahan kapasitas juga perlu diperiksa bila kabel disusun paralel, sebagaimana dibahas pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap jarak kurang dari 3 m otomatis membolehkan penghilangan proteksi mengabaikan syarat pengecualian lainnya. Mengukur jarak tanpa menetapkan titik perubahan IZ dapat menempatkan gawai di sisi yang salah.</p>
-</details>
-
-<details>
-<summary><h3>E. Proteksi Beban Lebih pada Konduktor yang Dipasang Paralel</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membedakan penggunaan gawai individual untuk setiap konduktor paralel dari penggunaan satu gawai untuk gabungan konduktor.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan pemeriksaan proteksi beban lebih bagi susunan konduktor paralel dengan mengacu pada skema Figure C.1 dan C.2.</p>
-<h4>Poin bahasan</h4><p>1. Proteksi individual tiap cabang paralel dan pemeriksaan arus cabang; 2. proteksi tunggal pada konduktor paralel sebagai satu kelompok; 3. pemerataan arus melalui keseragaman karakteristik, panjang, penampang, dan jalur pemasangan; 4. penilaian kondisi gangguan yang dapat menyebabkan distribusi arus tidak seimbang.</p>
-<h4>Definisi &amp; notasi</h4><p>Konduktor paralel ialah beberapa konduktor yang dihubungkan pada titik asal dan titik beban yang sama untuk membawa arus sirkit. IZ, total adalah kapasitas kelompok hanya bila konfigurasi dan pembagian arus memenuhi asumsi yang digunakan dalam penentuan kapasitas tersebut.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk gawai individual, periksa arus dan kapasitas tiap cabang serta koordinasi gawai cabang. Untuk gawai tunggal, tentukan IZ kelompok sesuai konfigurasi yang sah, lalu periksa IB ≤ In ≤ IZ, total dan I2 ≤ 1,45 IZ, total. Jangan mengasumsikan arus terbagi sama tanpa dasar desain.</p>
-<h4>Contoh &amp; latihan</h4><p>Dua kabel paralel identik masing-masing memiliki IZ aktual 40 A dan dirancang berbagi arus secara seimbang; untuk penilaian awal kelompok, kapasitas gabungan adalah 80 A. Dengan IB = 70 A, In = 80 A, dan I2 = 116 A, batas kedua ialah 1,45 × 80 = 116 A sehingga kriteria tepat terpenuhi. Latihan: dua konduktor paralel memiliki IZ masing-masing 35 A, tetapi jalurnya berbeda dan pembagian arus belum dibuktikan; jelaskan mengapa kapasitas 70 A belum boleh langsung dipakai sebagai IZ kelompok. Sumber: IEC 60364-4-43:2023, Annex C, Figure C.1 dan Figure C.2.</p>
-<h4>Batas Cakupan</h4><p>Contoh kapasitas gabungan bergantung pada asumsi pembagian arus yang dinyatakan dan bukan aturan penjumlahan universal. Penentuan konstruksi serta pemasangan kabel paralel berada di ranah terkait Buku 27; pemeriksaan dan verifikasi instalasi ada di Buku 28–33. Buku 22–25 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Dasar IB, In, dan IZ berasal dari Subbab A–C. Hasil penentuan IZ kelompok menjadi masukan bagi evaluasi margin termal pada susunan kabel yang terkelompok di Subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menjumlahkan kapasitas setiap kabel tanpa memeriksa pembagian arus dapat melebihkan kapasitas kelompok. Memasang satu gawai tanpa menilai kemungkinan ketidakseimbangan dapat membiarkan salah satu konduktor menerima beban termal berlebih.</p>
-</details>
-
-<details>
-<summary><h3>F. Margin Termal pada Kabel Terkelompok dan Suhu Ambien Tinggi</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengevaluasi dampak pengelompokan dan suhu ambien terhadap IZ serta sisa margin termal setelah proteksi dipilih.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung kapasitas konduktor terkoreksi dan memastikan kedua kriteria proteksi tetap terpenuhi pada kondisi operasi yang ditetapkan.</p>
-<h4>Poin bahasan</h4><p>1. Penurunan IZ akibat pengelompokan kabel multikabel; 2. koreksi kapasitas untuk suhu ambien di atas kondisi acuan; 3. pengaruh faktor koreksi gabungan pada kedua ketidaksamaan; 4. penilaian margin antara In dan IZ serta antara I2 dan 1,45 IZ.</p>
-<h4>Definisi &amp; notasi</h4><p>IZ, dasar ialah kapasitas sebelum koreksi kondisi aktual, dalam A; kg ialah faktor pengelompokan; kt ialah faktor suhu; IZ, aktual = IZ, dasar × kg × kt untuk dua faktor tersebut, dengan faktor lain ditambahkan bila berlaku. Margin termal merupakan selisih terhadap batas yang diperiksa, bukan pengganti perhitungan standar.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan IZ, dasar dari data kabel dan metode pemasangan yang sesuai; 2. ambil faktor koreksi yang cocok untuk jumlah kabel, susunan, dan suhu; 3. hitung IZ, aktual; 4. uji IB ≤ In ≤ IZ, aktual serta I2 ≤ 1,45 IZ, aktual.</p>
-<h4>Contoh &amp; latihan</h4><p>Kabel memiliki IZ, dasar = 50 A, faktor pengelompokan kg = 0,80, dan faktor suhu kt = 0,91. Maka IZ, aktual = 50 × 0,80 × 0,91 = 36,4 A. Untuk In = 32 A, IB = 29 A, dan I2 = 46 A, pemeriksaan pertama lolos karena 29 ≤ 32 ≤ 36,4; batas kedua 1,45 × 36,4 = 52,78 A, sehingga 46 ≤ 52,78 juga terpenuhi. Latihan: IZ, dasar kabel 63 A, kg = 0,75, kt = 0,87, In = 40 A, dan I2 = 58 A; hitung IZ, aktual lalu evaluasi kedua kriteria. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2; faktor koreksi kapasitas kabel dirujuk pada data pemasangan yang berlaku.</p>
-<h4>Batas Cakupan</h4><p>Nilai faktor koreksi harus berasal dari metode pemasangan dan kondisi aktual yang sesuai; subbab ini tidak menetapkan tabel universal untuk seluruh kabel. Pemilihan kabel dan metode pemasangan dibahas dalam Buku 27, sedangkan verifikasi instalasi ada di Buku 28–33. Buku 22–25 tidak menjadi cakupan bab ini.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan IZ dan faktor koreksi yang ditetapkan pada Subbab A, lalu mengulang pemeriksaan Subbab B–C dalam keadaan terkelompok dan bersuhu tinggi. Hasilnya menjadi dasar untuk menyatakan koordinasi termal desain yang dinilai.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan faktor pengelompokan tetapi mengabaikan suhu ambien dapat menghasilkan IZ yang terlalu besar. Membulatkan IZ sebelum menerapkan semua faktor koreksi juga dapat mengubah hasil pemeriksaan ketika margin sangat kecil.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Proteksi Hubung Singkat: Energi Tembus I²t ≤ k²S², Konstanta k, dan Konduktor Paralel</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penentuan arus hubung singkat maksimum dan minimum, ketahanan termal konduktor, koordinasi gawai proteksi, serta proteksi konduktor paralel berdasarkan IEC 60364-4-43:2023, khususnya persyaratan proteksi hubung singkat dalam Klausul 434 dan konstanta k pada Tabel 2. Bab ini tidak membahas pemilihan dan pemasangan umum peralatan, prosedur verifikasi instalasi, arsitektur NEC, atau pengantar seri IEC 60364.</p>
-
-<details>
-<summary><h3>A. Arus Hubung Singkat Maksimum, Minimum, dan Kapasitas Pemutusan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan arus prospektif di titik pemasangan untuk memeriksa kapasitas pemutusan dan kemampuan gawai beroperasi pada kondisi arus minimum.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan nilai Ik,max di terminal gawai dan Ik,min pada ujung rangkaian, lalu membuktikan kapasitas pemutusan serta kemampuan pemutusan pada kondisi gangguan terlemah.</p>
-<h4>Poin bahasan</h4><p>1) Hitung arus hubung singkat prospektif maksimum pada titik pemasangan dengan impedansi sumber dan penghantar pada kondisi yang menghasilkan arus terbesar; 2) Hitung arus minimum di ujung rangkaian dengan mempertimbangkan impedansi lintasan gangguan dan kondisi operasi yang menghasilkan arus terkecil; 3) Bandingkan Ik,max dengan kapasitas pemutusan gawai sesuai standar produknya; 4) Periksa waktu pemutusan dan ketahanan termal pada Ik,min menurut IEC 60364-4-43:2023 Klausul 434.</p>
-<h4>Definisi &amp; notasi</h4><p>Ik,max dan Ik,min adalah arus hubung singkat prospektif maksimum dan minimum, dalam ampere (A); U adalah tegangan yang relevan, dalam volt (V); Zk adalah impedansi total lintasan hubung singkat, dalam ohm (Ω); Icu adalah kapasitas pemutusan ultimit dan Ics kapasitas pemutusan operasional pemutus menurut IEC 60947-2, dalam A. Untuk MCB, kapasitas pemutusan dinilai menurut IEC 60898-1 dan penandaan yang berlaku bagi produk.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Tentukan skenario arus terbesar dan terkecil, termasuk konfigurasi sumber serta impedansi lintasan yang relevan; 2) Untuk pendekatan satu fasa yang sesuai, gunakan Ik = U/Zk, dengan model jaringan yang tepat untuk jenis gangguan; 3) Pastikan kapasitas pemutusan gawai sekurang-kurangnya sama dengan Ik,max di lokasi gawai, kecuali kemampuan tersebut diperoleh melalui koordinasi back-up yang telah diverifikasi; 4) Pastikan Ik,min memicu pemutusan dalam waktu yang dipersyaratkan dan energi tembusnya tidak melampaui ketahanan termal penghantar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada titik pemasangan pemutus, U = 230 V dan Zk,min untuk kondisi arus maksimum adalah 0,115 Ω, sehingga Ik,max = 230/0,115 = 2.000 A. Pemutus dengan kapasitas pemutusan 6 kA memenuhi pemeriksaan kapasitas untuk nilai tersebut. Di ujung rangkaian, jika Zk untuk kondisi arus minimum = 1,15 Ω, Ik,min = 230/1,15 = 200 A; nilai ini masih harus diperiksa terhadap kurva waktu-arus dan ketahanan termal kabel. Latihan: hitung Ik,max dan Ik,min untuk U = 230 V, Zk,max-current = 0,082 Ω dan Zk,min-current = 1,64 Ω, lalu tentukan kapasitas pemutusan minimum sebelum memperhitungkan koordinasi back-up. Sumber: IEC 60364-4-43:2023 Klausul 434; IEC 60947-2; IEC 60898-1.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode lengkap pemodelan jaringan atau pemilihan penghantar menurut IEC 60364-5-52; topik tersebut berada di Buku 27. Arsitektur NEC tidak dibahas (Buku 22), begitu pula gambaran seri IEC 60364 (Buku 23), perbandingan NEC–IEC (Buku 24), definisi dasar IEC 60364-1/IP (Buku 25), serta verifikasi dan pengujian (Buku 28–33).</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah data sumber, tegangan, panjang rangkaian, dan impedansi penghantar yang telah ditetapkan pada tahap desain sebelumnya. Nilai arus pada subbab ini menjadi masukan untuk perhitungan energi tembus di subbab B dan pemeriksaan koordinasi di subbab F.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan kapasitas pemutusan dengan arus nominal beban, bukan Ik,max, dapat membuat gawai gagal memutus gangguan prospektif. Menggunakan Ik,max untuk membuktikan operasi pada ujung rangkaian mengabaikan kondisi Ik,min yang dapat menyebabkan pemutusan terlambat.</p>
-</details>
-
-<details>
-<summary><h3>B. Batas Adiabatik Energi Tembus hingga 5 Detik</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan kriteria adiabatik untuk membatasi pemanasan konduktor selama gangguan hubung singkat dengan durasi pemutusan hingga 5 s.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguji apakah integral energi arus gangguan yang melewati penghantar tidak melebihi kemampuan termalnya menurut kriteria I²t ≤ k²S².</p>
-<h4>Poin bahasan</h4><p>1) Gunakan IEC 60364-4-43:2023 Klausul 434 untuk perlindungan terhadap arus hubung singkat; 2) Terapkan persamaan adiabatik untuk durasi pemutusan hingga 5 s; 3) Gunakan energi tembus aktual gawai bila karakteristik pembatas arus tersedia; 4) Periksa bahwa arus dan waktu yang dipakai mewakili kondisi gangguan serta perangkat proteksi yang benar.</p>
-<h4>Definisi &amp; notasi</h4><p>I adalah arus hubung singkat efektif dalam ampere (A); t adalah waktu pemutusan dalam sekon (s); S adalah luas penampang konduktor dalam mm²; k adalah konstanta material dan isolasi dengan satuan A√s/mm²; I²t adalah integral Joule dalam A²s untuk arus tetap selama durasi t, atau integral waktu bagi arus yang berubah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk arus tetap, syarat adiabatik ditulis I²t ≤ k²S². Untuk arus yang berubah terhadap waktu, gunakan ∫i²dt ≤ k²S², atau energi tembus let-through I²t yang dinyatakan pabrikan. Langkah kerja: 1) tentukan arus gangguan dan waktu total pemutusan; 2) tetapkan material, jenis isolasi, dan k yang sesuai; 3) hitung sisi kiri dan kanan ketidaksamaan; 4) jika hasil tidak memenuhi, ubah penampang atau proteksi, lalu hitung ulang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: konduktor tembaga berisolasi PVC berpenampang 16 mm² memiliki k = 115. Untuk arus tetap 1.500 A selama 0,05 s, I²t = 1.500² × 0,05 = 112.500 A²s, sedangkan k²S² = 115² × 16² = 3.385.600 A²s; ketidaksamaan terpenuhi. Latihan: untuk konduktor aluminium PVC 25 mm² dengan k = 76 dan arus gangguan 4.000 A, hitung waktu maksimum adiabatik yang diizinkan. Sumber: IEC 60364-4-43:2023 Klausul 434 dan Tabel 2.</p>
-<h4>Batas Cakupan</h4><p>Kriteria ini berfokus pada pemanasan penghantar selama gangguan hubung singkat dan tidak menggantikan penilaian kondisi pemasangan, pemilihan kabel, atau proteksi beban lebih. Pemilihan dan erection peralatan diserahkan ke Buku 27; verifikasi instalasi diserahkan ke Buku 28–33. Batas topik Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan arus gangguan dan subbab C menetapkan k. Hasil pemeriksaan digunakan pada subbab D untuk menentukan penampang minimum dan mengevaluasi pembatasan energi oleh gawai.</p>
-<h4>Kesalahan umum</h4><p>Menganggap arus gangguan selalu konstan saat memakai I²t = I²t dapat keliru untuk gawai pembatas arus; energi tembus pabrikan lebih tepat untuk bentuk gelombang yang dibatasi. Memakai k tanpa mencocokkan material dan isolasi menghasilkan batas termal yang tidak sah.</p>
-</details>
-
-<details>
-<summary><h3>C. Pemilihan Konstanta k dan Kondisi Suhu Konduktor</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memilih konstanta k dari material konduktor dan jenis isolasi, dengan memahami pasangan kondisi suhu awal dan akhir yang mendasarinya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan k yang benar untuk dimasukkan ke pemeriksaan adiabatik, tanpa mencampur nilai tembaga, aluminium, PVC, dan XLPE/EPR.</p>
-<h4>Poin bahasan</h4><p>1) Gunakan nilai k pada Tabel 2 IEC 60364-4-43:2023; 2) Untuk Cu PVC, gunakan 115 hingga 300 mm² dan 103 di atas 300 mm²; 3) Untuk Cu XLPE/EPR gunakan 143, Al PVC gunakan 76 hingga 300 mm² dan 68 di atas 300 mm², serta Al XLPE/EPR gunakan 94; 4) Cocokkan kondisi suhu awal dan suhu akhir konduktor dengan material dan isolasi yang dimaksud dalam tabel.</p>
-<h4>Definisi &amp; notasi</h4><p>k adalah konstanta adiabatik dalam A√s/mm²; Cu berarti tembaga, Al berarti aluminium, PVC ialah polivinil klorida, dan XLPE/EPR ialah jenis isolasi polimer yang dicantumkan pada tabel. Suhu awal adalah suhu konduktor sebelum gangguan dan suhu akhir adalah batas suhu yang dicapai pada akhir pemutusan. Nilai k berpasangan dengan asumsi suhu untuk kombinasi material dan isolasi terkait.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih baris Tabel 2 sesuai material dan isolasi, lalu pilih rentang luas penampang yang berlaku. Nilai: Cu PVC ≤300 mm², k = 115; Cu PVC &gt;300 mm², k = 103; Cu XLPE/EPR, k = 143; Al PVC ≤300 mm², k = 76; Al PVC &gt;300 mm², k = 68; Al XLPE/EPR, k = 94. Setelah itu gunakan I²t ≤ k²S². Jangan mengganti suhu batas dengan asumsi lain tanpa dasar standar yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk konduktor Cu XLPE 70 mm², k = 143 A√s/mm². Batas adiabatiknya adalah k²S² = 143² × 70² = 100.200.100 A²s. Jika energi tembus gawai tercatat 8,0 × 10⁶ A²s, hasilnya berada di bawah batas tersebut. Latihan: pilih k yang sesuai untuk konduktor Al PVC 400 mm², lalu hitung batas k²S². Sumber: IEC 60364-4-43:2023 Tabel 2.</p>
-<h4>Batas Cakupan</h4><p>Nilai k di sini terbatas pada pasangan material dan isolasi yang tercantum dalam Tabel 2; subbab ini tidak menetapkan kesesuaian seluruh jenis kabel atau suhu operasi pemasangan. Pemilihan kabel dan metode instalasi dirujuk ke Buku 27. Buku 22–25 dan Buku 28–33 tetap di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Subbab B memperkenalkan kriteria adiabatik, sedangkan subbab ini memasok nilai k. Nilai terpilih digunakan untuk memperoleh Smin pada subbab D serta memeriksa setiap penghantar paralel pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Memakai k = 115 untuk Cu PVC di atas 300 mm² mengabaikan nilai tabel yang turun menjadi 103 pada rentang tersebut. Memilih k XLPE untuk konduktor PVC menaikkan batas energi secara tidak sah karena pasangan isolasinya berbeda.</p>
-</details>
-
-<details>
-<summary><h3>D. Luas Penampang Minimum dan Energi Tembus Gawai Pembatas Arus</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengubah kriteria adiabatik menjadi penampang minimum dan menghubungkannya dengan energi tembus yang dinyatakan untuk MCB atau sekering pembatas arus.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung Smin untuk kondisi gangguan tertentu dan menentukan apakah energi tembus gawai proteksi memenuhi ketahanan termal konduktor.</p>
-<h4>Poin bahasan</h4><p>1) Turunkan Smin = I√t/k dari ketidaksamaan adiabatik; 2) Gunakan arus gangguan dan waktu pemutusan yang sesuai untuk kasus yang diperiksa; 3) Untuk gawai pembatas arus, bandingkan energi tembus pabrikan dengan k²S²; 4) Rujuk karakteristik MCB ke IEC 60898-1 dan sekering ke IEC 60269, tanpa menyamakan energi tembus antarproduk.</p>
-<h4>Definisi &amp; notasi</h4><p>Smin adalah penampang minimum hasil pemeriksaan termal, dalam mm²; I dalam A; t dalam s; k dalam A√s/mm². I²t let-through adalah energi tembus yang dibatasi oleh gawai, dalam A²s. Nilai energi produk harus diambil untuk kondisi tegangan dan arus prospektif yang relevan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Dari I²t ≤ k²S², diperoleh Smin = I√t/k untuk arus efektif tetap. Langkah kerja: 1) tetapkan Ik dan waktu pemutusan; 2) pilih k sesuai subbab C; 3) hitung Smin dan pilih penampang standar yang tidak lebih kecil, lalu periksa kembali nilai k bila rentang penampang berubah; 4) jika tersedia kurva atau tabel energi tembus, bandingkan I²t gawai ≤ k²S² pada arus prospektif yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: arus gangguan 5.000 A berlangsung 0,10 s pada Cu PVC dengan k = 115. Smin = 5.000√0,10/115 = 13,75 mm²; penampang standar yang dipilih harus tidak lebih kecil dari hasil tersebut dan tetap diperiksa terhadap rentang k yang berlaku. Latihan: sekering memiliki energi tembus 1,2 × 10⁶ A²s; tentukan apakah konduktor Cu PVC 10 mm² dengan k = 115 memenuhi ketahanan adiabatik. Sumber: IEC 60364-4-43:2023 Klausul 434 dan Tabel 2; IEC 60269; IEC 60898-1.</p>
-<h4>Batas Cakupan</h4><p>Perhitungan ini hanya menilai ketahanan termal akibat hubung singkat. Pemeriksaan kapasitas hantar arus, jatuh tegangan, dan metode pemasangan bukan bagian subbab ini dan dirujuk ke Buku 27. Verifikasi instalasi berada di Buku 28–33; batas Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Subbab B dan C menyediakan persamaan serta konstanta k. Hasilnya menjadi dasar pemeriksaan setiap jalur konduktor paralel di subbab E dan evaluasi energi pada pasangan gawai di subbab F.</p>
-<h4>Kesalahan umum</h4><p>Membulatkan Smin ke bawah dapat membuat I²t melampaui k²S². Mengambil energi tembus pada arus prospektif yang berbeda dari kondisi desain menghasilkan pembandingan yang tidak mewakili gangguan yang harus diputus.</p>
-</details>
-
-<details>
-<summary><h3>E. Lokasi Gawai Proteksi dan Penghantar Paralel dengan Pemutusan Terhubung</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengatur pemeriksaan penempatan proteksi hubung singkat pada penghantar paralel serta kebutuhan pemutusan terhubung agar seluruh penghantar terkait terisolasi saat gangguan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan lokasi gawai proteksi dan cara pemutusannya melindungi setiap penghantar paralel, bukan hanya cabang yang kebetulan dilalui arus gangguan.</p>
-<h4>Poin bahasan</h4><p>1) Tempatkan proteksi hubung singkat pada titik yang memungkinkan gangguan penghantar terlindungi sesuai IEC 60364-4-43:2023 Klausul 434; 2) Nilai gangguan pada bagian penghantar di antara sumber dan gawai serta kondisi sambungan cabang; 3) Untuk konduktor paralel, periksa arus dan energi pada masing-masing jalur, termasuk ketidakseimbangan impedansi; 4) Gunakan gawai proteksi dengan pemutusan terhubung (linked protective device) bila pemutusan satu jalur saja dapat meninggalkan penghantar paralel lain tetap bertegangan atau menerima arus gangguan.</p>
-<h4>Definisi &amp; notasi</h4><p>Konduktor paralel adalah dua atau lebih konduktor yang dihubungkan pada titik awal dan akhir untuk membawa arus rangkaian. Linked protective device adalah susunan gawai yang menghubungkan tindakan pemutusan sehingga penghantar terkait diputus bersama. Ij adalah arus pada jalur ke-j, dan Sj adalah luas penampang jalur ke-j; keduanya dinyatakan dalam A dan mm².</p>
-<h4>Rumus &amp; prosedur</h4><p>Jangan mengasumsikan arus gangguan terbagi sama rata tanpa pembuktian. Untuk setiap jalur j, periksa Ij²t ≤ kj²Sj² menggunakan arus yang dapat mengalir pada jalur tersebut dan energi pemutusan yang relevan. Prosedur: 1) petakan sambungan dan lokasi gangguan yang mungkin; 2) tentukan kontribusi arus tiap jalur berdasarkan impedansi; 3) verifikasi ketahanan termal serta kemampuan pemutusan semua penghantar; 4) gunakan pemutusan terhubung bila diperlukan agar satu operasi proteksi tidak meninggalkan jalur paralel dalam kondisi berbahaya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dua penghantar Cu PVC paralel masing-masing 25 mm² membawa arus gangguan total 8 kA. Karena impedansi jalur kedua 1,5 kali impedansi jalur pertama, pembagian arus ideal berbanding terbalik dengan impedansi: sekitar 4,8 kA pada jalur pertama dan 3,2 kA pada jalur kedua. Untuk durasi 0,05 s dan k = 115, energi pada jalur pertama adalah 1,152 × 10⁶ A²s, di bawah batas 115² × 25² = 8,266 × 10⁶ A²s. Latihan: hitung pembagian arus pada dua penghantar dengan impedansi 0,12 Ω dan 0,18 Ω ketika arus total 6 kA, lalu tentukan energi masing-masing untuk waktu 0,08 s. Sumber: IEC 60364-4-43:2023 Klausul 434; Tabel 2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak mengatur tata cara mekanis pemasangan penghantar paralel, terminal, atau pemilihan peralatan; hal tersebut dirujuk ke Buku 27. Pengujian kontinuitas dan verifikasi lapangan berada di Buku 28–33. Topik Buku 22–25 tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Subbab A menetapkan arus gangguan, sedangkan subbab C dan D menyediakan kriteria termal. Pemeriksaan penghantar paralel melengkapi evaluasi koordinasi gawai hulu-hilir di subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menganggap setiap penghantar paralel menerima tepat setengah arus mengabaikan perbedaan impedansi dan sambungan. Memutus hanya satu jalur saat penghantar lain masih terhubung dapat meninggalkan kondisi gangguan atau tegangan yang tidak tertangani.</p>
-</details>
-
-<details>
-<summary><h3>F. Koordinasi Back-up antara MCCB Hulu dan MCB Hilir</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memeriksa penggunaan koordinasi back-up atau cascading untuk memungkinkan MCB hilir bekerja pada tingkat arus gangguan yang melebihi kapasitas pemutusannya sendiri.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membuktikan bahwa kombinasi MCCB hulu dan MCB hilir memiliki kapasitas pemutusan yang memadai pada Ik,max berdasarkan data koordinasi yang sah untuk pasangan perangkat tersebut.</p>
-<h4>Poin bahasan</h4><p>1) Bandingkan Ik,max di titik MCB dengan kapasitas pemutusan mandiri MCB menurut IEC 60898-1; 2) Bila Ik,max melampaui nilai mandiri, gunakan hanya kombinasi back-up yang dinyatakan atau diuji pabrikan; 3) Cocokkan model, rating, tegangan, jumlah kutub, dan konfigurasi MCCB–MCB dengan tabel koordinasi; 4) Pastikan energi tembus yang diteruskan tetap sesuai dengan ketahanan termal penghantar berdasarkan IEC 60364-4-43:2023 Klausul 434.</p>
-<h4>Definisi &amp; notasi</h4><p>Back-up atau cascading adalah koordinasi ketika gawai hulu membantu membatasi energi gangguan sehingga gawai hilir dapat digunakan pada arus prospektif yang melampaui kapasitas pemutusan mandirinya, hanya dalam kombinasi yang telah diverifikasi. MCCB adalah pemutus rangka cetak; MCB adalah pemutus miniatur. Icn adalah kapasitas pemutusan MCB menurut standar produknya, sedangkan Icu dan Ics adalah kapasitas pemutusan pemutus menurut IEC 60947-2.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Hitung Ik,max di lokasi MCB; 2) jika Ik,max ≤ kapasitas pemutusan mandiri MCB, pemeriksaan kapasitas dapat dipenuhi tanpa mengandalkan back-up; 3) jika Ik,max lebih besar, periksa tabel koordinasi resmi pabrikan untuk pasangan MCCB–MCB tepat pada tegangan dan konfigurasi terkait; 4) verifikasi batas kombinasi yang dinyatakan pabrikan serta ketahanan termal konduktor terhadap energi tembus. Tidak ada nilai cascading universal yang dapat dihitung hanya dari rating MCCB dan MCB.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Ik,max di panel hilir adalah 12 kA, sedangkan kapasitas pemutusan mandiri MCB adalah 6 kA. Data koordinasi pabrikan untuk pasangan MCCB hulu model X dan MCB hilir model Y pada tegangan sistem yang digunakan menyatakan kapasitas kombinasi 15 kA. Pasangan tersebut memenuhi pemeriksaan kapasitas untuk Ik,max = 12 kA, dengan syarat semua konfigurasi cocok dan energi tembus memenuhi pemeriksaan termal kabel. Latihan: Ik,max = 9 kA, kapasitas MCB = 6 kA, dan tabel pabrikan untuk pasangan yang sama mencantumkan kombinasi maksimum 8 kA; tentukan apakah pasangan itu dapat diterima. Sumber: IEC 60364-4-43:2023 Klausul 434; IEC 60947-2; IEC 60898-1; tabel koordinasi pabrikan.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menyediakan daftar pasangan produk atau menyatakan nilai koordinasi generik; pembuktian harus memakai dokumen pabrikan untuk perangkat aktual. Pemilihan dan pemasangan pemutus dirujuk ke Buku 27. Verifikasi instalasi berada di Buku 28–33, sedangkan Buku 22–25 tidak termasuk cakupan.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan Ik,max; subbab B–D memeriksa energi dan ketahanan termal; subbab E menangani jalur paralel. Hasil gabungan pemeriksaan tersebut menjadi dasar persetujuan koordinasi akhir pasangan gawai.</p>
-<h4>Kesalahan umum</h4><p>Menganggap rating arus MCCB hulu otomatis menaikkan kapasitas pemutusan MCB hilir tidak sah tanpa tabel pasangan yang diverifikasi. Menggunakan tabel koordinasi pada tegangan atau model perangkat berbeda dapat membuat kapasitas kombinasi yang diklaim tidak berlaku.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Proteksi Konduktor Netral, Harmonik Triplen, dan Koordinasi Gawai Arus Lebih</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas proteksi netral dan titik tengah, pemanasan netral akibat harmonik triplen, deteksi serta pemutusan netral pada sistem IT, dan koordinasi gawai arus lebih berdasarkan IEC 60364-4-43:2023. Cakupannya berpusat pada ketentuan proteksi konduktor dan koordinasi gawai, bukan pemilihan atau pemasangan peralatan, verifikasi instalasi, ataupun pembahasan standar lain secara menyeluruh.</p>
-
-<details>
-<summary><h3>A. Proteksi Penghantar Netral dan Titik Tengah pada Sistem TN dan TT</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menguraikan kondisi pendeteksian arus lebih serta ketentuan pemutusan netral dan titik tengah pada TN dan TT menurut IEC 60364-4-43:2023.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan apakah netral atau titik tengah memerlukan deteksi arus lebih, serta menetapkan kondisi pemutusannya tanpa membiarkan fasa tetap tersuplai ketika netral harus diputus.</p>
-<h4>Poin bahasan</h4><p>1. Penerapan ketentuan proteksi netral dan titik tengah pada Cl. 431.2 IEC 60364-4-43:2023; 2. Evaluasi arus netral terhadap kemampuan hantar arus penghantar netral; 3. Kondisi penggunaan deteksi arus lebih pada netral dan keterkaitannya dengan pemutusan penghantar fasa; 4. Pembedaan kebutuhan proteksi penghantar pada sistem TN dan TT tanpa mengubah ketentuan ADS yang berlaku.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>N</sub></em> ialah arus netral, dalam ampere (A); <em>I<sub>Z,N</sub></em> ialah kemampuan hantar arus netral, dalam A; <em>I<sub>B,N</sub></em> ialah arus desain netral, dalam A; <em>U<sub>0</sub></em> ialah tegangan nominal fasa-ke-bumi, dalam volt (V). Titik tengah adalah penghantar yang terhubung ke titik tengah sistem, bukan otomatis penghantar proteksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan arus desain netral, termasuk pengaruh ketakseimbangan dan harmonik; 2. Bandingkan arus operasi yang diperkirakan dengan <em>I<sub>Z,N</sub></em>; 3. Terapkan ketentuan Cl. 431.2 untuk memutuskan apakah deteksi arus lebih pada netral diperlukan; 4. Jika deteksi netral memicu pemutusan, pastikan penghantar fasa terkait ikut diputus sesuai ketentuan, bukan netral saja. Untuk pemutusan akibat gangguan ke bumi, evaluasi ADS secara terpisah: TN <em>Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub></em>; TT <em>R<sub>A</sub> × I<sub>a</sub> ≤ 50 V</em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Sirkit TN memiliki netral dengan <em>I<sub>Z,N</sub></em> = 32 A dan arus netral desain 28 A. Pada kondisi operasi yang dianalisis, arus tersebut tidak melampaui kemampuan hantar netral; jika pengkajian beban dan harmonik memastikan kondisi ini tetap berlaku, kebutuhan deteksi netral ditetapkan dengan menerapkan kondisi Cl. 431.2, bukan dengan menganggap netral selalu bebas arus lebih. Hasil pemeriksaan arus: 28 A di bawah 32 A, selisih 4 A. Latihan: netral TT berkemampuan 25 A diperkirakan membawa 29 A; tentukan pemeriksaan proteksi netral yang harus dilakukan dan jelaskan tindakan pemutusan yang perlu dikaji menurut Cl. 431.2. Sumber: IEC 60364-4-43:2023, Cl. 431.2.</p>
-<h4>Batas Cakupan</h4><p>Rincian konduktor, pemilihan gawai, serta pemasangan berada di luar cakupan bab ini dan diserahkan kepada Buku 27; pengujian serta verifikasi diserahkan kepada Buku 28–33. Bab ini tidak membahas arsitektur NEC/NFPA 70 pada Buku 22, gambaran seri IEC 60364 pada Buku 23, perbandingan NEC–IEC pada Buku 24, ataupun definisi fundamental IEC 60364-1/IP pada Buku 25.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggunakan besaran arus dan kemampuan hantar penghantar yang telah ditetapkan pada materi sebelumnya. Hasilnya menjadi masukan bagi analisis harmonik netral pada Subbab B dan pemutusan netral pada sistem IT di Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Menganggap arus netral selalu sama dengan ketakseimbangan fasa mengabaikan harmonik triplen yang dapat menjumlah pada netral. Memutus netral saja ketika kondisi mensyaratkan pemutusan fasa dapat menyisakan bagian sirkit yang masih bertegangan.</p>
-</details>
-
-<details>
-<summary><h3>B. Penaksiran Arus Netral dari Harmonik Triplen Beban Elektronik</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghitung penjumlahan harmonik kelipatan tiga pada netral dan menilai implikasinya terhadap proteksi arus lebih.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung arus netral dari komponen fundamental dan harmonik beban LED, komputer, atau VFD, lalu membandingkannya dengan kemampuan hantar penghantar netral.</p>
-<h4>Poin bahasan</h4><p>1. Arus harmonik ke-3, ke-9, dan ke-15 sebagai komponen triplen; 2. Penjumlahan sefasa komponen triplen dari tiga fasa pada netral; 3. Penggunaan nilai RMS untuk menggabungkan komponen frekuensi berbeda; 4. Penerapan hasil perhitungan dalam evaluasi proteksi menurut IEC 60364-4-43:2023, Cl. 431.2 dan Cl. 431.4.2.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>1</sub></em> ialah arus fundamental per fasa, dalam A; <em>I<sub>h,n</sub></em> ialah arus harmonik orde <em>n</em> pada fasa <em>h</em>, dalam A; <em>I<sub>N</sub></em> ialah arus RMS netral, dalam A. <em>h</em> menandai fasa dan <em>n</em> orde harmonik, tanpa satuan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk tiga fasa seimbang dengan harmonik triplen sefasa, hitung komponen netral tiap orde: <em>I<sub>N,n</sub> = 3 × I<sub>fase,n</sub></em>, untuk <em>n</em> = 3, 9, 15. Gabungkan komponen berlainan frekuensi dengan <em>I<sub>N</sub> = √(I<sub>N,1</sub><sup>2</sup> + I<sub>N,3</sub><sup>2</sup> + I<sub>N,9</sub><sup>2</sup> + I<sub>N,15</sub><sup>2</sup> + …)</em>. Langkah: 1. Dapatkan spektrum arus setiap fasa; 2. Kalikan komponen triplen per fasa dengan tiga untuk kondisi seimbang; 3. Gabungkan RMS seluruh orde; 4. Bandingkan hasil dengan rating netral dan kaji proteksi beban lebih.</p>
-<h4>Contoh &amp; latihan</h4><p>Tiga fasa seimbang masing-masing membawa harmonik ke-3 sebesar 8 A, ke-9 sebesar 2 A, dan ke-15 sebesar 1 A. Arus triplen netral berturut-turut 24 A, 6 A, dan 3 A. Jika komponen fundamental netral dianggap nol, arus netral RMS yang dihitung adalah √(24² + 6² + 3²) = √621 = 24,92 A. Latihan: beban komputer tiga fasa memiliki komponen triplen per fasa 5 A, 3 A, dan 2 A untuk orde ke-3, ke-9, dan ke-15; hitung arus netral RMS triplen. Sumber: IEC 60364-4-43:2023, Cl. 431.2 dan Cl. 431.4.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada perhitungan arus harmonik dan kaitannya dengan proteksi netral. Pemilihan ukuran penghantar, metode pemasangan, serta karakteristik peralatan berada pada Buku 27; pengukuran dan verifikasi lapangan berada pada Buku 28–33. Uraian tidak mencakup NEC Buku 22, seri IEC secara keseluruhan pada Buku 23, perbandingan standar pada Buku 24, atau definisi fundamental Buku 25.</p>
-<h4>Keterkaitan</h4><p>Subbab A menetapkan konteks proteksi netral; subbab ini menyediakan nilai arus yang diperlukan untuk menilai ketentuan tersebut. Nilai hasil perhitungan juga menjadi masukan bagi evaluasi koordinasi beban lebih pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menjumlahkan arus harmonik triplen secara aritmetis dengan fundamental mengabaikan perbedaan frekuensi; komponen berlainan orde harus digabungkan secara RMS. Menganggap tiga arus harmonik triplen saling meniadakan keliru karena komponen tersebut sefasa pada netral.</p>
-</details>
-
-<details>
-<summary><h3>C. Deteksi Arus Lebih dan Pemutusan Netral pada Sistem IT</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan alur evaluasi deteksi arus lebih netral dan pemutusan penghantar aktif pada sistem IT yang memiliki netral terdistribusi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun keputusan desain yang dapat diaudit untuk pendeteksian arus lebih pada netral sistem IT dan memastikan urutan pemutusan tidak meninggalkan fasa tersuplai ketika netral telah diputus.</p>
-<h4>Poin bahasan</h4><p>1. Identifikasi netral terdistribusi dan arus yang dapat mengalir padanya menurut Cl. 431.2 IEC 60364-4-43:2023; 2. Penentuan kebutuhan deteksi berdasarkan kemungkinan arus lebih netral; 3. Hubungan antara operasi deteksi netral dan pemutusan penghantar fasa; 4. Pembedaan keputusan proteksi arus lebih dari evaluasi kondisi gangguan bumi pada sistem IT.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>N</sub></em> adalah arus netral dalam A; <em>I<sub>Z,N</sub></em> adalah kemampuan hantar netral dalam A; <em>U<sub>LL</sub></em> adalah tegangan antarfasa dalam V; <em>U<sub>0</sub></em> adalah tegangan fasa-ke-bumi dalam V. Sistem IT memiliki bagian aktif yang diisolasi dari bumi atau dihubungkan ke bumi melalui impedans.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan apakah netral didistribusikan dan tentukan arus operasi maksimum, termasuk harmonik; 2. Bandingkan arus yang mungkin terjadi dengan <em>I<sub>Z,N</sub></em>; 3. Terapkan ketentuan deteksi netral dalam Cl. 431.2; 4. Bila perangkat deteksi netral memerintahkan pemutusan, rancang pemutusan penghantar fasa terkait secara bersamaan atau dengan urutan yang tidak membiarkan fasa tetap tersambung setelah netral terbuka. Jangan mengganti evaluasi arus lebih ini dengan kriteria ADS.</p>
-<h4>Contoh &amp; latihan</h4><p>Sirkit IT tiga fasa dengan netral terdistribusi mempunyai <em>I<sub>Z,N</sub></em> = 20 A. Perhitungan spektrum beban memperkirakan arus netral 23 A. Hasilnya melampaui kemampuan hantar sebesar 3 A; desain harus mengevaluasi deteksi arus lebih netral menurut Cl. 431.2 dan memastikan operasi pemutusan mencakup fasa terkait. Latihan: untuk netral IT berkemampuan 30 A dengan arus maksimum hasil kajian 27 A, tentukan pemeriksaan kondisi yang masih diperlukan sebelum menyimpulkan konfigurasi deteksi dan pemutusan. Sumber: IEC 60364-4-43:2023, Cl. 431.2.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan desain sistem pembumian IT atau pemilihan perangkat isolasi. Pemilihan dan pemasangan peralatan diserahkan kepada Buku 27, sedangkan pembuktian melalui pengujian diserahkan kepada Buku 28–33. Batas lintas buku untuk Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Perhitungan arus dari Subbab B menjadi masukan untuk menentukan kemungkinan arus lebih netral. Keputusan deteksi dan pemutusan pada subbab ini berhubungan dengan koordinasi dua gawai pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menganggap netral sistem IT tidak mungkin mengalami arus lebih dapat mengabaikan beban tak seimbang atau harmonik. Membuka netral tanpa mengikutsertakan fasa terkait dapat meninggalkan bagian instalasi dalam keadaan bertegangan.</p>
-</details>
-
-<details>
-<summary><h3>D. Koordinasi Beban Lebih dan Hubung Singkat dengan Dua Gawai</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menguji pembagian fungsi proteksi beban lebih dan hubung singkat antara dua gawai dengan memperhatikan arus peralihan operasinya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memeriksa secara terukur bahwa kombinasi dua gawai menutup kebutuhan proteksi beban lebih dan hubung singkat pada penghantar, termasuk pada arus peralihan <em>I<sub>b</sub></em>.</p>
-<h4>Poin bahasan</h4><p>1. Syarat beban lebih <em>I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub></em> dan <em>I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub></em> menurut Cl. 431.4.2; 2. Pembagian fungsi antara gawai beban lebih dan gawai hubung singkat; 3. Penetapan arus peralihan dari data koordinasi pabrikan, bukan dari asumsi; 4. Pemeriksaan batas termal penghantar dengan <em>I²t ≤ k²S²</em> menurut ketentuan hubung singkat IEC 60364-4-43:2023.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>B</sub></em> adalah arus desain sirkit dalam A; <em>I<sub>n</sub></em> adalah arus nominal atau setelan gawai dalam A; <em>I<sub>Z</sub></em> adalah kemampuan hantar penghantar dalam A; <em>I<sub>2</sub></em> adalah arus yang menjamin operasi efektif gawai dalam waktu konvensional dalam A; <em>I<sub>b</sub></em> di sini menandai arus peralihan koordinasi sebagaimana didefinisikan pada data kombinasi gawai; <em>I²t</em> dalam A²s, <em>k</em> dalam A√s/mm², dan <em>S</em> dalam mm².</p>
-<h4>Rumus &amp; prosedur</h4><p>Verifikasi beban lebih dengan <em>I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub></em> serta <em>I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub></em>. Untuk koordinasi dua gawai: 1. Tetapkan gawai yang menangani beban lebih dan yang membatasi hubung singkat; 2. Dapatkan <em>I<sub>b</sub></em> dan batas koordinasi dari tabel atau kurva kombinasi yang tervalidasi; 3. Pastikan rentang arus gangguan yang mungkin terjadi ditangani gawai yang ditetapkan; 4. Verifikasi energi lolos pada penghantar dengan <em>I²t ≤ k²S²</em>. Jangan menyimpulkan koordinasi hanya dari arus nominal kedua gawai.</p>
-<h4>Contoh &amp; latihan</h4><p>Penghantar memiliki <em>I<sub>Z</sub></em> = 40 A, beban desain <em>I<sub>B</sub></em> = 32 A, gawai beban lebih <em>I<sub>n</sub></em> = 40 A, dan <em>I<sub>2</sub></em> = 58 A. Pemeriksaan menghasilkan 32 ≤ 40 ≤ 40 A dan 58 A ≤ 1,45 × 40 A = 58 A. Kedua syarat beban lebih terpenuhi tepat pada batas; koordinasi hubung singkat tetap memerlukan validasi <em>I<sub>b</sub></em> dan energi lolos. Latihan: dengan <em>I<sub>Z</sub></em> = 50 A dan <em>I<sub>2</sub></em> = 74 A, tentukan apakah syarat <em>I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub></em> terpenuhi. Sumber: IEC 60364-4-43:2023, Cl. 431.4.2 dan ketentuan proteksi hubung singkat Cl. 434.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas prinsip koordinasi dan pemeriksaan persamaan; kurva, tabel kombinasi, serta pemilihan produk tertentu berada di luar cakupan dan dirujuk ke dokumentasi teknis serta Buku 27. Pengujian instalasi berada pada Buku 28–33. Batas lintas Buku 22–25 tetap berlaku.</p>
-<h4>Keterkaitan</h4><p>Arus beban dan arus netral hasil Subbab B memberi masukan bagi pemeriksaan beban lebih. Setelah koordinasi dua gawai ditetapkan, selektivitas sistem bertingkat dievaluasi pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap dua gawai yang masing-masing memenuhi rating nominal pasti terkoordinasi dapat melewatkan daerah arus saat keduanya beroperasi. Mengabaikan energi lolos pada hubung singkat dapat membiarkan penghantar mengalami pemanasan melebihi batas termalnya.</p>
-</details>
-
-<details>
-<summary><h3>E. Selektivitas Amperometrik dan Berbasis Waktu-Arus</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membandingkan pemeriksaan selektivitas berbasis tingkat arus dengan pemeriksaan kurva waktu-arus agar gangguan sirkit akhir tidak menjatuhkan feeder utama.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan apakah gawai hilir bekerja lebih dahulu daripada gawai hulu pada rentang arus gangguan yang relevan, dan mengidentifikasi batas selektivitas yang harus dikonfirmasi melalui data pabrikan.</p>
-<h4>Poin bahasan</h4><p>1. Selektivitas amperometrik berdasarkan batas arus gangguan dan ambang operasi gawai; 2. Pemeriksaan tumpang tindih kurva waktu-arus pada rentang gangguan; 3. Dampak daerah instan dan pembatasan arus terhadap selektivitas; 4. Penggunaan tabel selektivitas teruji sebagai dasar klaim koordinasi menurut ketentuan proteksi hubung singkat IEC 60364-4-43:2023, Cl. 434.</p>
-<h4>Definisi &amp; notasi</h4><p><em>I<sub>sc</sub></em> ialah arus hubung singkat prospektif dalam A; <em>I<sub>s</sub></em> ialah batas selektivitas dalam A; <em>t<sub>u</sub></em> dan <em>t<sub>d</sub></em> ialah waktu operasi gawai hulu dan hilir dalam sekon (s). Selektivitas penuh berarti gawai hilir memutus gangguan tanpa operasi gawai hulu hingga batas arus yang ditentukan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan waktu-arus pada arus yang dibandingkan, syarat dasar ialah <em>t<sub>d</sub>(I) &lt; t<sub>u</sub>(I)</em>, dengan margin yang sesuai data koordinasi. Langkah: 1. Tentukan rentang <em>I<sub>sc</sub></em> di titik sirkit akhir; 2. Periksa ambang operasi magnetik atau instan kedua gawai; 3. Bandingkan kurva waktu-arus pada seluruh rentang itu; 4. Tetapkan <em>I<sub>s</sub></em> dari kurva atau tabel kombinasi yang tervalidasi. Jika selektivitas amperometrik tidak terpenuhi, evaluasi selektivitas berbasis waktu-arus dan batas energi lolos.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk gangguan 600 A di sirkit akhir, kurva contoh menunjukkan gawai hilir bekerja dalam 0,08 s dan gawai hulu dalam 0,30 s; selisih waktu 0,22 s mendukung urutan kerja hilir pada titik uji tersebut. Hasil satu titik ini tidak membuktikan selektivitas penuh; batas arus <em>I<sub>s</sub></em> harus diperiksa pada seluruh rentang gangguan dengan kurva atau tabel kombinasi yang sah. Latihan: pada arus gangguan 1.200 A, gawai hilir bekerja 0,12 s dan hulu 0,10 s; tentukan apakah urutan waktu pada titik itu selektif dan nyatakan data tambahan yang dibutuhkan. Sumber: IEC 60364-4-43:2023, Cl. 434, bersama data selektivitas pabrikan untuk kombinasi gawai yang dinilai.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tabel selektivitas universal atau memilih produk tertentu; konfirmasi kombinasi gawai mengacu pada data teruji pabrikan dan pekerjaan pemilihan peralatan di Buku 27. Verifikasi instalasi berada pada Buku 28–33. Bab ini tidak mengambil materi arsitektur NEC Buku 22, gambaran IEC Buku 23, perbandingan Buku 24, atau definisi fundamental Buku 25.</p>
-<h4>Keterkaitan</h4><p>Subbab D menyediakan kerangka koordinasi dua gawai dan pemeriksaan energi lolos. Subbab ini menerapkan kerangka tersebut pada susunan feeder dan sirkit akhir untuk membatasi pemadaman yang tidak perlu.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan selektivitas hanya dari perbedaan arus nominal mengabaikan daerah operasi instan dan kemungkinan tumpang tindih kurva. Menguji satu nilai arus lalu menyatakan selektivitas penuh mengabaikan rentang arus gangguan prospektif.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 16: IEC 60364-4-44:2024: Tegangan Lebih Sementara (TOV) dan Gangguan Tegangan Rendah (Cl. 442 &amp; 445)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas ketentuan IEC 60364-4-44:2024, Ed. 3.0, terbit 19 Desember 2024, dengan fokus pada tegangan lebih sementara akibat gangguan HV-LV dalam Klausul 442 dan penurunan tegangan dalam Klausul 445. Pembahasan dibatasi pada analisis tegangan dan fungsi proteksi tersebut; pemilihan peralatan, koordinasi menyeluruh, dan pengujian instalasi tidak dibahas.</p>
-
-  <details>
-  <summary><h3>A. Perubahan Ed. 3.0 dan Peta Klausul 442–445</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memetakan cakupan edisi 2024 dan menempatkan Klausul 442 serta 445 di antara ketentuan proteksi tegangan lainnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan peta kerja empat klausul 442–445 yang menunjukkan fenomena, masukan analisis, dan keluaran desain yang harus dicatat.</p>
-  <h4>Poin bahasan</h4><p>1. Klausul 442 membahas proteksi instalasi tegangan rendah terhadap gangguan tanah pada sistem HV dan kondisi gangguan terkait; 2. Klausul 443 membahas proteksi terhadap tegangan lebih transien dan penggunaan SPD pada sistem AC maupun DC; 3. Klausul 444 menangani gangguan elektromagnetik, termasuk praktik bonding dan konfigurasi jaringan; 4. Klausul 445 menetapkan perhatian terhadap penurunan tegangan dan pemilihan fungsi proteksi yang sesuai.</p>
-  <h4>Definisi &amp; notasi</h4><p>TOV (temporary overvoltage) adalah tegangan lebih sementara yang terkait kondisi gangguan atau operasi jaringan; HV berarti tegangan tinggi, LV berarti tegangan rendah; SPD adalah perangkat proteksi tegangan lebih; t adalah durasi dalam sekon (s), sedangkan U adalah tegangan dalam volt (V).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan kejadian sebagai TOV, tegangan lebih transien, gangguan EMI, atau penurunan tegangan; 2. Tetapkan batas sistem dan titik ukur tegangan; 3. Rujuk klausul yang sesuai—442, 443, 444, atau 445—tanpa mencampur mekanisme dan kriteria; 4. Catat asumsi, nilai masukan, ketentuan yang dipakai, dan tindakan proteksi dalam dokumen desain.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus pemetaan: kejadian yang dianalisis adalah gangguan tanah pada sisi HV dengan tegangan terukur sementara 82 V antara pembumian LV dan bumi jauh selama 0,18 s. Klasifikasi awalnya ialah TOV terkait HV-LV untuk ditelaah menurut Klausul 442; nilai ini belum membuktikan kepatuhan tanpa evaluasi terhadap kriteria klausul yang berlaku. Latihan: klasifikasikan lonjakan transien 1,2 kV selama 30 μs pada terminal LV dan tentukan klausul yang perlu ditelaah. Sumber: IEC 60364-4-44:2024, Klausul 442–445.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan arsitektur NEC/NFPA 70 (Buku 22), gambaran umum IEC 60364 Parts 1–6 (Buku 23), perbandingan NEC dan IEC (Buku 24), atau definisi fundamental IEC 60364-1/IP dasar (Buku 25). Pemilihan dan pemasangan peralatan diserahkan ke Buku 27; verifikasi dan pengujian ke Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman batas sistem HV dan LV serta titik ukur yang ditetapkan pada bab sebelumnya. Subbab B–C menerapkan peta ini pada Klausul 442; Subbab D membahas gangguan LV; Subbab E membahas Klausul 445.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan TOV dengan impuls transien dapat mengarahkan perancang ke metode proteksi yang tidak sesuai karena durasi dan mekanisme gangguannya berbeda. Menganggap semua ketentuan Klausul 442–445 sebagai satu kriteria tunggal mengaburkan batas analisis tiap klausul.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan batas 5 s pada sirkuit stopkontak rumah tangga 230 V hanya karena panjang kabel menyebabkan Zs terlalu besar.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme TOV dari Gangguan Tanah pada Sistem HV</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menelusuri jalur kopling tegangan dari gangguan tanah HV ke instalasi LV sebagaimana dianalisis dalam Klausul 442.2.</p>
+  <summary><h3>C. Syarat Impedansi Loop Gangguan Bumi (Zs × Ia ≤ U0)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun model ekuivalen yang menghitung perkiraan tegangan yang berpindah ke pembumian LV dari tegangan gangguan tanah HV.</p>
-  <h4>Poin bahasan</h4><p>1. Arus gangguan tanah HV menimbulkan kenaikan potensial pada sistem pembumian gardu; 2. Pembumian bersama atau kopling konduktif dapat meneruskan sebagian potensial ke instalasi LV; 3. Besar tegangan yang dialami bergantung pada impedansi pembumian, jalur konduktif, dan konfigurasi jaringan; 4. Evaluasi Klausul 442.2 harus memasukkan durasi gangguan serta nilai tegangan stres yang relevan, bukan hanya tegangan nominal LV.</p>
-  <h4>Definisi &amp; notasi</h4><p>U<sub>E</sub> adalah kenaikan potensial bumi pada lokasi gangguan, dalam volt; U<sub>f</sub> adalah tegangan stres yang diterapkan pada bagian instalasi LV yang ditinjau, dalam volt; k<sub>t</sub> adalah faktor perpindahan efektif tanpa satuan; t<sub>f</sub> adalah durasi gangguan dalam sekon.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk model kopling yang dinyatakan sebagai faktor perpindahan: U<sub>f</sub> = k<sub>t</sub> × U<sub>E</sub>. 1. Dapatkan U<sub>E</sub> dan t<sub>f</sub> dari studi gangguan HV; 2. Tentukan jalur kopling dan k<sub>t</sub> dari model jaringan/pembumian; 3. Hitung U<sub>f</sub>; 4. Bandingkan kombinasi U<sub>f</sub> dan t<sub>f</sub> dengan kriteria Klausul 442.2 yang berlaku untuk konfigurasi tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh hitung: studi jaringan memberi U<sub>E</sub> = 1.200 V, k<sub>t</sub> = 0,035, dan t<sub>f</sub> = 0,25 s. Tegangan stres perkiraan ialah U<sub>f</sub> = 0,035 × 1.200 = 42 V selama 0,25 s; hasil ini menjadi masukan evaluasi Klausul 442.2, bukan pernyataan otomatis bahwa instalasi memenuhi persyaratan. Latihan: hitung U<sub>f</sub> jika U<sub>E</sub> = 1.800 V dan k<sub>t</sub> = 0,022, lalu tuliskan dua data tambahan yang diperlukan untuk penilaian. Sumber: IEC 60364-4-44:2024, Klausul 442.2.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan rinci sistem pembumian HV dan pemilihan konduktor instalasi tidak menjadi lingkup subbab ini. Materi ini tidak menggantikan pemilihan dan erection equipment IEC 60364-5 (Buku 27) maupun verifikasi IEC 60364-6 dan PUIL/SNI 0225:2020 (Buku 28–33); batas Buku 22–25 tetap berlaku.</p>
-  <h4>Keterkaitan</h4><p>Subbab A menyediakan klasifikasi klausul. Hasil U<sub>f</sub> dan t<sub>f</sub> dari subbab ini menjadi masukan Subbab C untuk menilai konfigurasi pembumian bersama atau terpisah.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan tegangan nominal LV sebagai pengganti U<sub>f</sub> mengabaikan kopling dari sistem HV. Mengabaikan durasi gangguan juga dapat menghasilkan penilaian keliru karena tegangan dan lamanya paparan harus dipertimbangkan bersama.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung impedansi loop gangguan maksimum yang diizinkan agar MCB atau sekering memutus arus dalam waktu aman. (Sumber: [S4], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan inti ADS sistem TN: Zs × Ia ≤ U0.</li>
+    <li>Penentuan nilai Ia untuk MCB: tipe B = 5 × In, tipe C = 10 × In, tipe D = 20 × In (trip magnetik instan ≤ 0,1 s).</li>
+    <li>Perbedaan impedansi loop eksternal (Ze) dari sisi sumber terhadap impedansi kabel internal instalasi (R1 + R2).</li>
+    <li>Hubungan Zs maksimum dengan batas panjang kabel sirkuit akhir maksimum.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Zs: Impedansi total loop gangguan bumi (sumber + fase + PE) dalam ohm (Ω).</li>
+    <li>Ia: Arus minimum yang memastikan pemutusan otomatis gawai proteksi dalam waktu yang ditentukan (A).</li>
+    <li>Ze: Impedansi loop gangguan bumi eksternal yang diukur di sisi hulu titik awal instalasi (Ω).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Zs_maks = U0 / Ia; untuk MCB tipe B pada U0 = 230 V berlaku Zs_maks = 230 / (5 × In), sedangkan untuk tipe C berlaku Zs_maks = 230 / (10 × In).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah sirkuit stopkontak 230 V TN-S menggunakan MCB 20 A tipe B (Ia = 5 × 20 = 100 A). Hitung Zs maksimum teoritis dan periksa apakah aman jika Zs terukur adalah 1,85 Ω. Jawaban: Zs_maks = 230 / 100 = 2,30 Ω. Karena 1,85 Ω ≤ 2,30 Ω, sirkuit lulus syarat ADS (belum dikoreksi faktor c_min).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Contoh teoritis di sini menggunakan U0 murni; penyesuaian faktor koreksi tegangan c_min dan suhu konduktor dibahas pada subbab D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi parameter utama yang diuji saat komisioning Bagian 6 dan menentukan panjang maksimum kabel di Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai arus pengenal In (20 A) menggantikan arus trip magnetik Ia (100 A) ke dalam persamaan Zs × Ia ≤ U0.</p>
   </details>
 
   <details>
-  <summary><h3>C. Ambang U<sub>f</sub> dan Durasi Gangguan pada Pembumian Bersama atau Terpisah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan alur evaluasi tegangan stres dan waktu gangguan dengan membedakan topologi pembumian transformator distribusi.</p>
+  <summary><h3>D. Faktor Koreksi Tegangan (c_min) dan Suhu Konduktor</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan keputusan desain terdokumentasi yang menghubungkan nilai U<sub>f</sub> dan t<sub>f</sub> dengan kriteria Klausul 442 untuk konfigurasi pembumian yang benar-benar digunakan.</p>
-  <h4>Poin bahasan</h4><p>1. Pembumian bersama menciptakan jalur konduktif yang dapat memindahkan kenaikan potensial dari sisi HV ke sisi LV; 2. Pembumian terpisah mengubah jalur perpindahan, tetapi tidak boleh diasumsikan menghilangkan seluruh kopling; 3. Penilaian menggunakan pasangan nilai U<sub>f</sub> dan t<sub>f</sub> serta kriteria yang berlaku, bukan satu ambang tegangan yang dilepaskan dari durasi; 4. Kategori konfigurasi dan asumsi pembumian harus dicatat agar pemilihan kriteria dapat ditelusuri.</p>
-  <h4>Definisi &amp; notasi</h4><p>U<sub>f</sub> adalah tegangan stres LV dalam volt; t<sub>f</sub> adalah waktu pemutusan gangguan dalam sekon; U<sub>lim</sub>(t) menyatakan batas tegangan yang berlaku pada durasi t menurut kriteria standar yang sesuai; “bersama” dan “terpisah” merujuk pada konfigurasi pembumian sisi HV dan LV yang dianalisis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria evaluasi dapat ditulis U<sub>f</sub> ≤ U<sub>lim</sub>(t<sub>f</sub>), dengan U<sub>lim</sub> diambil dari ketentuan yang berlaku dalam Klausul 442, bukan ditetapkan melalui angka asumsi. 1. Tetapkan konfigurasi pembumian; 2. Tentukan U<sub>f</sub> dan t<sub>f</sub> dari studi gangguan; 3. Pilih kriteria Klausul 442 yang sesuai dengan konfigurasi; 4. Periksa ketidaksamaan dan dokumentasikan tindak lanjut bila tidak terpenuhi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Studi untuk transformator dengan pembumian bersama menghasilkan U<sub>f</sub> = 68 V dan t<sub>f</sub> = 0,12 s. Jika pembacaan kriteria yang berlaku untuk durasi tersebut pada dokumen desain yang disetujui adalah U<sub>lim</sub>(0,12 s) = 75 V, maka 68 V ≤ 75 V dan kriteria itu terpenuhi pada data yang diberikan; hasil tersebut tidak menggantikan pemeriksaan aspek lain. Latihan: konfigurasi terpisah menghasilkan U<sub>f</sub> = 54 V selama 0,30 s; susun pemeriksaan yang diperlukan tanpa mengasumsikan ambang U<sub>lim</sub>. Sumber: IEC 60364-4-44:2024, Klausul 442, evaluasi tegangan stres dan durasi untuk pembumian sistem HV-LV.</p>
-  <h4>Batas Cakupan</h4><p>Angka U<sub>lim</sub> pada contoh adalah data ilustratif dari dokumen desain, bukan nilai ambang universal yang diklaim berasal dari standar. Subbab ini tidak merancang elektroda atau menetapkan sistem pembumian menurut IEC 60364-5 (Buku 27), serta tidak mencakup pengujian lapangan (Buku 28–33). Batas Buku 22–25 tetap berlaku.</p>
-  <h4>Keterkaitan</h4><p>Subbab B memberikan cara memperkirakan U<sub>f</sub>. Subbab ini menambahkan pemilihan kriteria menurut konfigurasi; Subbab D beralih ke gangguan yang terjadi di dalam sistem LV.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan satu nilai ambang untuk semua durasi mengabaikan ketergantungan kriteria pada waktu gangguan. Menganggap pembumian terpisah selalu berarti U<sub>f</sub> nol mengabaikan kopling dan jalur penghubung lain yang mungkin ada.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyesuaikan nilai batas Zs maksimum agar desain tetap aman saat tegangan turun dan kabel memanas pada suhu kerja penuh. (Sumber: [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan faktor tegangan c_min = 0,95 pada sistem 230/400 V (memperhitungkan variasi jatuh tegangan utilitas).</li>
+    <li>Kenaikan resistansi tembaga sebesar sekitar 20% saat suhu naik dari 20 °C (uji dingin) ke 70 °C (isolasi PVC).</li>
+    <li>Aturan praktis aturan 0,8 (80%) pada pengukuran lapangan dingin: Zs_ukur ≤ 0,8 × Zs_maks_teori.</li>
+    <li>Penggunaan faktor koreksi lebih ketat untuk kabel XLPE suhu kerja 90 °C (faktor resistansi suhu sekitar 1,28).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>c_min: Faktor tegangan IEC 60909 yang mencerminkan kondisi tegangan terendah jaringan saat gangguan terjadi (tipikal 0,95).</li>
+    <li>Faktor suhu: Pengali kenaikan resistansi penghantar dari kondisi suhu ruang uji (20 °C) ke suhu operasi maksimum konduktor.</li>
+    <li>Aturan 80%: Ambang praktis untuk membandingkan pembacaan alat uji dingin langsung dengan tabel batas Zs standar.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Zs_maks_desain = (c_min × U0) / Ia; sedangkan ambang ukur lapangan pada suhu ruang 20 °C: Zs_ukur ≤ 0,8 × Zs_maks_desain.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: MCB 16 A tipe C (Ia = 160 A) pada sistem 230 V menggunakan c_min = 0,95. Hitung Zs desain dan ambang maksimum saat diukur dingin di lapangan (aturan 0,8). Jawaban: Zs_desain = (0,95 × 230) / 160 = 218,5 / 160 = 1,37 Ω. Batas ukur lapangan dingin (aturan 0,8) = 0,8 × 1,37 = 1,09 Ω.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan 0,8 bersifat konservatif praktis untuk kabel PVC; perhitungan detail suhu menggunakan koefisien termal tembaga α = 0,004/°C.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan hasil teoritis subbab C agar lulus inspeksi ketat pada IEC 60364-6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil ukur dingin 1,35 Ω sebagai lulus mutlak terhadap batas Zs desain 1,37 Ω tanpa memperhitungkan kenaikan resistansi saat kabel panas.</p>
   </details>
 
   <details>
-  <summary><h3>D. TOV Akibat Gangguan Fasa-ke-Netral dan Netral Putus pada Sistem LV</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan tegangan lebih sementara dalam sistem LV akibat gangguan fasa-ke-netral dan akibat hilangnya kontinuitas netral menurut Klausul 442.3–442.4.</p>
+  <summary><h3>E. Penggunaan Gawai Arus Lebih vs RCD pada Sistem TN-S dan TN-C-S</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi kondisi tegangan yang berpotensi membebani peralatan LV dan menetapkan besaran yang perlu dihitung atau diukur dalam analisis gangguan.</p>
-  <h4>Poin bahasan</h4><p>1. Gangguan fasa-ke-netral dapat mengubah tegangan yang diterima bagian instalasi bergantung pada susunan sistem dan lintasan gangguan; 2. Netral putus pada sistem dengan beban tak seimbang dapat menggeser titik netral beban; 3. Tegangan fasa-ke-netral pada kelompok beban dapat naik atau turun dari nilai normal akibat pergeseran tersebut; 4. Evaluasi Klausul 442.3–442.4 memerlukan topologi, kondisi beban, dan durasi gangguan yang dinyatakan secara eksplisit.</p>
-  <h4>Definisi &amp; notasi</h4><p>U<sub>LN</sub> adalah tegangan fasa-ke-netral dalam volt; U<sub>LL</sub> adalah tegangan antarfasa dalam volt; R<sub>1</sub> dan R<sub>2</sub> adalah resistansi beban dalam ohm (Ω); titik netral mengambang adalah titik netral beban yang tidak terikat efektif ke netral sumber.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk dua beban resistif seri yang terhubung antarfasa, arus I = U<sub>LL</sub>/(R<sub>1</sub> + R<sub>2</sub>), sedangkan tegangan pada beban 1 ialah U<sub>1</sub> = I × R<sub>1</sub>. 1. Petakan sambungan dan lokasi netral putus; 2. Tentukan beban yang tersisa serta nilai impedansinya; 3. Hitung atau simulasikan tegangan tiap beban; 4. Evaluasi durasi serta dampak menurut Klausul 442.3–442.4 dan tetapkan respons proteksi yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh hitung: setelah netral putus pada beban dua cabang antarfasa 400 V, R<sub>1</sub> = 40 Ω dan R<sub>2</sub> = 160 Ω. Arus seri I = 400/(40 + 160) = 2 A; tegangan cabang pertama U<sub>1</sub> = 2 × 40 = 80 V dan cabang kedua U<sub>2</sub> = 2 × 160 = 320 V. Hasil menunjukkan pembagian tegangan tidak seimbang; rangkaian ini merupakan model resistif sederhana. Latihan: ulangi perhitungan untuk R<sub>1</sub> = 60 Ω, R<sub>2</sub> = 140 Ω, dan U<sub>LL</sub> = 400 V. Sumber: IEC 60364-4-44:2024, Klausul 442.3–442.4.</p>
-  <h4>Batas Cakupan</h4><p>Contoh merupakan model rangkaian, bukan pengganti analisis jaringan dengan beban nonlinier atau perubahan kondisi operasi. Pemilihan pemutus, konduktor, dan perangkat distribusi diserahkan ke Buku 27; verifikasi instalasi ke Buku 28–33. Materi Buku 22–25 tidak diulang.</p>
-  <h4>Keterkaitan</h4><p>Subbab C membahas TOV akibat gangguan HV yang berpindah ke LV. Subbab ini membahas penyebab di dalam LV; Subbab E membahas proteksi ketika tegangan turun dan tindakan pemutusan atau pengendalian.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap tegangan tiap cabang tetap sama setelah netral putus mengabaikan pergeseran titik netral. Menghitung hanya tegangan sumber tanpa mempertimbangkan impedansi beban dapat melewatkan tegangan lebih pada cabang tertentu.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih antara MCB/sekering atau RCD sebagai pelaksana pemutusan otomatis ADS pada sistem TN sesuai nilai impedansi loop. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gawai arus lebih (MCB/MCCB/sekering) menjadi pilihan utama bila Zs cukup rendah sehingga arus gangguan besar tercapai.</li>
+    <li>RCD boleh digunakan untuk memenuhi fungsi proteksi gangguan ADS di sistem TN ketika Zs terlalu tinggi (misal kabel panjang).</li>
+    <li>Kombinasi RCD 30 mA pada sirkuit stopkontak TN memberikan proteksi gangguan sekaligus proteksi tambahan dalam satu perangkat.</li>
+    <li>Pentingnya memastikan bahwa kapasitas pemutusan hubung singkat tetap dipenuhi oleh MCB/sekering hulu meskipun RCD aktif.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD (*Residual Current Device*): Gawai proteksi arus sisa yang memutus sirkuit saat terjadi ketidakseimbangan arus fase dan netral.</li>
+    <li>I_Δn: Arus operasi sisa pengenal RCD (misal 30 mA, 100 mA, atau 300 mA).</li>
+    <li>RCCB vs RCBO: RCCB hanya mendeteksi arus sisa (perlu MCB pendamping), sedangkan RCBO menggabungkan keduanya.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketika RCD digunakan untuk ADS sistem TN: Ia diganti menjadi I_Δn sehingga Zs_maks = U0 / I_Δn (secara teoritis sangat besar, tetap wajib dibatasi agar arus hubung singkat minimum terpenuhi).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah sirkuit lampu taman TN-S 230 V menggunakan MCB 10 A tipe C (Zs_maks = 2,19 Ω), namun hasil ukur Zs adalah 3,4 Ω karena kabel sangat panjang. Bagaimana cara memenuhinya tanpa mengganti kabel? Jawaban: tambahkan RCD 30 mA (RCBO C10/30 mA) karena batas Zs oleh RCD mencapai &gt; 1.600 Ω (jauh di atas 3,4 Ω).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas peran RCD sebagai alternatif ADS pada sistem TN; pilihan jenis gelombang (AC/A/F/B) dibahas mendalam di Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani syarat TN di bab ini dengan syarat wajib RCD sistem TT di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCCB murni pada sirkuit TN tanpa MCB/sekering seri sehingga instalasi tidak terlindung dari hubung singkat fase-netral.</p>
   </details>
 
   <details>
-  <summary><h3>E. Proteksi Penurunan Tegangan dan Pencegahan Start Ulang Berbahaya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan Klausul 445 pada fungsi proteksi penurunan tegangan, khususnya untuk mencegah pengoperasian ulang motor dan peralatan keselamatan yang tidak terkendali.</p>
+  <summary><h3>F. Larangan Pemasangan RCD pada Sistem TN-C (Penghantar PEN)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun urutan respons proteksi yang memastikan peralatan tidak memulai kembali secara berbahaya setelah tegangan pulih, kecuali jika restart memang dirancang dan dikendalikan.</p>
-  <h4>Poin bahasan</h4><p>1. Penurunan tegangan dapat melepas kontaktor atau mengganggu fungsi kontrol; 2. Pemulihan tegangan dapat menimbulkan restart otomatis bila rangkaian kontrol tidak mensyaratkan perintah mulai baru; 3. Motor dan peralatan keselamatan perlu dianalisis berdasarkan konsekuensi berhenti maupun mulai kembali; 4. Klausul 445 menjadi dasar peninjauan fungsi proteksi, sedangkan setelan dan perangkat spesifik harus ditentukan sesuai karakteristik sistem dan ketentuan produk yang relevan.</p>
-  <h4>Definisi &amp; notasi</h4><p>U<sub>n</sub> adalah tegangan nominal dalam volt; U<sub>min</sub> adalah batas tegangan operasi yang ditetapkan untuk fungsi tertentu dalam volt; t<sub>d</sub> adalah waktu tunda respons dalam sekon; U(t) adalah tegangan terukur sebagai fungsi waktu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Contoh kriteria fungsi yang ditetapkan peralatan: U(t) &lt; U<sub>min</sub> selama t ≥ t<sub>d</sub> → keluaran proteksi aktif dan keadaan mulai ulang terkendali. 1. Tentukan batas tegangan dan waktu dari kebutuhan peralatan; 2. Tetapkan keadaan keluaran saat tegangan turun; 3. Verifikasi bahwa pemulihan tegangan tidak memicu start ulang tanpa syarat keselamatan terpenuhi; 4. Catat interlock, reset, dan kondisi restart yang diizinkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Studi fungsi: motor 400 V memiliki batas operasi kontrol U<sub>min</sub> = 320 V dan t<sub>d</sub> = 0,20 s berdasarkan spesifikasi sistem. Tegangan turun menjadi 300 V selama 0,35 s, sehingga syarat U(t) &lt; 320 V selama lebih dari 0,20 s terpenuhi; fungsi proteksi melepas perintah jalan. Saat tegangan pulih ke 400 V, rangkaian mensyaratkan reset manual sebelum motor dapat dijalankan kembali. Latihan: untuk U<sub>min</sub> = 340 V dan t<sub>d</sub> = 0,15 s, tentukan apakah penurunan ke 330 V selama 0,10 s memenuhi kriteria fungsi tersebut. Sumber: IEC 60364-4-44:2024, Klausul 445.</p>
-  <h4>Batas Cakupan</h4><p>Nilai U<sub>min</sub> dan t<sub>d</sub> pada contoh ialah parameter desain ilustratif, bukan setelan universal yang ditetapkan IEC 60364-4-44. Pemilihan perangkat kontrol dan pemasangannya termasuk lingkup Buku 27; inspeksi dan pengujian fungsi termasuk Buku 28–33. Batas Buku 22–25 tetap berlaku.</p>
-  <h4>Keterkaitan</h4><p>Subbab D memberi konteks gangguan tegangan pada LV. Subbab ini menutup urutan dengan respons terhadap tegangan rendah; perancangan rinci rangkaian kontrol dilanjutkan pada materi peralatan dan instalasi terkait.</p>
-  <h4>Kesalahan umum</h4><p>Mengizinkan motor kembali berjalan otomatis tanpa menilai bahaya mekanis atau proses dapat membahayakan personel dan peralatan. Menetapkan ambang serta waktu tunda tanpa mengacu pada kebutuhan beban dapat menyebabkan pelepasan yang tidak perlu atau gagal merespons penurunan tegangan yang berbahaya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan teknis dan keselamatan mengapa RCD tidak dapat berfungsi maupun dilarang dipasang pada sirkuit TN-C. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada sistem TN-C, fungsi netral (N) dan pelindung pembumian (PE) digabung menjadi satu konduktor PEN.</li>
+    <li>Jika penghantar PEN melewati inti toroidal RCD bersama fase, arus gangguan ke bodi terhitung sebagai arus balik normal sehingga RCD buta.</li>
+    <li>Pemutusan konduktor PEN oleh sakelar RCD akan memutus jalur pembumian seluruh beban hilir sekaligus.</li>
+    <li>Pada sistem TN-C-S, RCD hanya boleh dipasang setelah titik pemisahan PEN menjadi PE dan N yang terpisah permanen.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>PEN: Penghantar gabungan yang memikul fungsi sekaligus sebagai penghantar netral (N) dan pelindung pembumian (PE).</li>
+    <li>TN-C: Sistem TN dengan fungsi N dan PE tergabung di seluruh bagian instalasi.</li>
+    <li>Titik pemisahan (TN-C-S): Titik di panel utama tempat PEN dipecah menjadi PE dan N yang tidak boleh digabung kembali di sisi hilir.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan topologi RCD: ∑ I_melewati_toroid = I_L1 + I_L2 + I_L3 + I_N = 0 (normal); penghantar PE atau PEN DILARANG pernah melewati sensor maupun kontak pemutus RCD.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan diagnosis: pada gedung lama dengan sistem TN-C-S, teknisi menghubungkan ulang kabel netral ke busbar PE di panel lantai 2 setelah melewati RCD 30 mA utama. Apa dampaknya? Jawaban: sebagian arus balik netral lari lewat jalur PE, menimbulkan *nuisance tripping* terus-menerus dan melanggar aturan larangan penggabungan ulang N-PE di hilir titik pemisahan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengecualian instalasi lama TN-C di luar pemenuhan syarat keselamatan dasar IEC 60364-4-41.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi peringatan penting sebelum membahas integrasi panel TN-C-S dengan EV charger pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memutus penghantar PEN melalui kutub sakelar RCD atau menyambungkan kembali N dan PE setelah titik pemisahan TN-C-S.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Proteksi Surja Transien dan Pemilihan SPD AC/DC (IEC 60364-4-44 Cl. 443)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas evaluasi overvoltage transien, penetapan kebutuhan SPD, koordinasi bertingkat, pemilihan parameter, serta proteksi cadangan pada sisi AC dan DC dengan acuan IEC 60364-4-44:2024, Klausul 443, dan standar produk SPD yang terkait. Batas bab ini tidak mencakup desain rinci sistem proteksi petir eksternal, pemilihan serta pemasangan peralatan menurut IEC 60364-5, atau prosedur verifikasi instalasi.</p>
+<summary><h2>Bab 5: ADS pada Sistem TT dan Sistem IT</h2></summary>
 
-<details>
-<summary><h3>A. Sumber Overvoltage Transien dan Kategori Ketahanan Impuls</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengidentifikasi sumber surja dan menghubungkan kondisi instalasi dengan kategori ketahanan impuls menurut IEC 60364-4-44 Klausul 443.4–443.6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu mencatat sumber surja yang relevan dan menetapkan kategori ketahanan impuls peralatan yang akan dilindungi tanpa menyamakan kategori tersebut dengan tipe SPD.</p>
-<h4>Poin bahasan</h4><p>1. Surja akibat sambaran petir langsung pada bangunan atau jalur masuk layanan dan surja induksi akibat sambaran tidak langsung; 2. Surja pensaklaran jaringan, termasuk pengoperasian beban induktif dan perubahan konfigurasi jaringan; 3. Penerapan Klausul 443.4–443.6 untuk menentukan kondisi yang memerlukan proteksi serta ketahanan impuls peralatan; 4. Kategori I untuk peralatan sensitif yang dilindungi di sisi hilir, II untuk peralatan beban, III untuk peralatan distribusi tetap, dan IV untuk peralatan di awal instalasi.</p>
-<h4>Definisi &amp; notasi</h4><p>Overvoltage transien adalah tegangan lebih berdurasi singkat; U<sub>imp</sub> adalah tegangan tahan impuls terukur dalam kilovolt (kV); kategori I–IV menunjukkan tingkat ketahanan impuls yang diperlukan menurut lokasi peralatan dalam instalasi, bukan kelas SPD.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Catat apakah instalasi terhubung ke saluran udara, memiliki sistem proteksi petir, atau berisiko mengalami surja pensaklaran; 2. Tentukan titik masuk layanan dan lokasi peralatan yang dinilai; 3. Tetapkan kategori ketahanan impuls peralatan sesuai Klausul 443.6 dan koordinasikan dengan tegangan sistem serta data pabrikan; 4. Evaluasi kebutuhan SPD memakai kriteria Klausul 443.5 dan metode CRL yang dibahas pada subbab B. Jangan menganggap kategori I–IV sebagai pengganti perhitungan koordinasi tegangan proteksi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Peralatan elektronik sensitif yang dipasang setelah panel distribusi akhir ditetapkan sebagai kategori I. Jika data pabrikan menyatakan U<sub>imp</sub> = 1,5 kV dan SPD hulu memiliki U<sub>p</sub> = 1,2 kV, selisih nominalnya 0,3 kV; nilai ini belum membuktikan koordinasi memadai karena tegangan pada terminal juga dipengaruhi kabel penghubung dan karakteristik SPD. Latihan: Untuk instalasi dengan saluran masuk udara dan panel distribusi tetap, identifikasi dua sumber surja yang mungkin serta kategori ketahanan impuls bagi peralatan pada panel dan peralatan elektronik di hilir. Sumber: IEC 60364-4-44:2024 Klausul 443.4–443.6.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menghitung sistem terminasi petir, jarak pisah, atau risiko IEC 62305; arsitektur NEC/NFPA 70 berada di Buku 22, gambaran seri IEC 60364 Parts 1–6 di Buku 23, perbandingan NEC–IEC di Buku 24, dan definisi dasar IEC 60364-1 di Buku 25. Pemilihan serta erection peralatan dirujuk ke Buku 27; verifikasi instalasi ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman tegangan nominal instalasi dan susunan titik masuk layanan. Hasil identifikasi sumber dan kategori menjadi masukan bagi penilaian CRL pada subbab B serta penentuan tingkat SPD pada subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menyamakan kategori ketahanan impuls dengan Tipe 1, 2, atau 3 SPD; kedua klasifikasi memiliki fungsi berbeda. Mengabaikan surja pensaklaran karena instalasi tidak memiliki saluran udara dapat melewatkan sumber transien internal.</p>
-</details>
-
-<details>
-<summary><h3>B. Penilaian CRL untuk Kewajiban Pemasangan SPD</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengarahkan penggunaan metode CRL dalam IEC 60364-4-44 Klausul 443 untuk menilai kebutuhan SPD pada bangunan publik, komersial, dan hunian.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu menyusun lembar evaluasi CRL yang dapat ditelusuri, menetapkan keputusan pemasangan SPD berdasarkan ambang standar, dan mencatat asumsi masukan.</p>
-<h4>Poin bahasan</h4><p>1. Penggunaan metode penilaian risiko CRL sebagaimana ditentukan Klausul 443; 2. Pengumpulan data kerapatan sambaran petir, karakteristik lingkungan, jenis serta panjang jalur suplai sesuai metode standar; 3. Penerapan keputusan berdasarkan nilai ambang CRL yang ditetapkan edisi standar; 4. Pencatatan fungsi bangunan publik, komersial, atau hunian sebagai konteks evaluasi, tanpa mengganti masukan formal metode dengan label jenis bangunan.</p>
-<h4>Definisi &amp; notasi</h4><p>CRL adalah calculated risk level, yaitu indeks hasil metode penilaian risiko yang ditentukan standar; N<sub>g</sub> menyatakan kerapatan sambaran ke tanah dengan satuan sambaran per kilometer persegi per tahun; f<sub>env</sub> adalah faktor lingkungan sesuai definisi metode. Nilai masukan dan satuannya harus mengikuti tabel atau prosedur edisi standar yang digunakan.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan edisi yang dipakai IEC 60364-4-44:2024 dan ambil faktor serta definisi variabel dari metode CRL pada edisi tersebut; 2. Kumpulkan data lokasi dan konfigurasi suplai yang dipersyaratkan; 3. Hitung CRL hanya dengan persamaan dan faktor yang dinyatakan standar, tanpa mengganti variabel atau satuan; 4. Bandingkan hasil dengan ambang keputusan dalam Klausul 443 dan dokumentasikan apakah SPD diwajibkan atau dapat ditentukan melalui pertimbangan risiko. Jangan memakai rumus ringkas dari sumber sekunder tanpa memeriksa definisi faktor dan ambangnya pada standar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh studi terukur: Lembar evaluasi sebuah gedung komersial mencatat N<sub>g</sub> = 2,0 sambaran/km²/tahun, tetapi faktor lingkungan dan parameter jalur belum diverifikasi terhadap tabel edisi 2024. Karena masukan wajib belum lengkap, hasil CRL tidak boleh dinyatakan sebagai angka keputusan; tindakan yang benar ialah menahan persetujuan desain dan melengkapi masukan sebelum membandingkan hasil dengan ambang Klausul 443. Latihan: Susun daftar data yang perlu diperoleh untuk menilai CRL gedung hunian dengan suplai kabel bawah tanah, lalu tunjukkan bagian lembar kerja tempat setiap data dicatat. Sumber: IEC 60364-4-44:2024 Klausul 443.5 dan metode CRL pada klausul tersebut.</p>
-<h4>Batas Cakupan</h4><p>CRL di sini digunakan untuk keputusan proteksi surja transien instalasi, bukan penilaian risiko petir menyeluruh berdasarkan IEC 62305. Buku 22 membahas NEC/NFPA 70, Buku 23 gambaran seri IEC 60364, Buku 24 perbandingan NEC–IEC, dan Buku 25 definisi dasar IEC 60364-1. Buku 27 menangani pemilihan serta erection peralatan; Buku 28–33 menangani verifikasi.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah inventaris sumber surja dan kategori ketahanan impuls dari subbab A. Hasil keputusan CRL menjadi dasar memilih susunan proteksi pada subbab C dan koordinasi SPD pada subbab D.</p>
-<h4>Kesalahan umum</h4><p>Mengisi variabel dengan satuan atau definisi dari metode lain membuat angka CRL tidak sah untuk keputusan IEC. Menganggap semua bangunan komersial otomatis memiliki keputusan yang sama mengabaikan parameter lokasi dan konfigurasi suplai.</p>
-</details>
-
-<details>
-<summary><h3>C. Penerapan SPD DC pada Instalasi PV, ESS, dan Pengisi Daya EV</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan pembaruan IEC 60364-4-44:2024 Klausul 443 terkait pengenalan SPD DC, dengan perhatian pada tegangan operasi, polaritas, dan standar produk yang sesuai.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu memetakan sisi AC dan DC suatu sistem, menentukan data yang harus dicocokkan sebelum memilih SPD DC, dan mencegah penggunaan perangkat yang rating-nya tidak sesuai.</p>
-<h4>Poin bahasan</h4><p>1. Pembaruan Klausul 443 pada IEC 60364-4-44:2024 untuk pengenalan dan penerapan SPD pada sistem DC; 2. Penentuan lokasi proteksi pada rangkaian PV, penyimpanan energi (ESS), dan sistem pengisian EV berdasarkan konfigurasi instalasi; 3. Pemeriksaan tegangan DC maksimum, polaritas, skema pembumian, dan kemampuan pemutusan atau pemisahan yang dinyatakan pabrikan; 4. Penggunaan IEC 61643-11/-12 untuk sisi AC dan standar produk DC yang berlaku untuk aplikasi terkait, termasuk IEC 61643-31 untuk aplikasi fotovoltaik.</p>
-<h4>Definisi &amp; notasi</h4><p>U<sub>dc,max</sub> adalah tegangan operasi DC maksimum yang harus ditahan SPD; U<sub>c</sub> ialah tegangan operasi kontinu maksimum SPD; PV berarti fotovoltaik; ESS berarti energy storage system; SPD DC ialah perangkat proteksi surja yang dinyatakan sesuai untuk rangkaian DC dan konfigurasi spesifiknya.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gambar batas sisi AC dan DC serta titik sambungan sumber, konverter, baterai, atau pengisi daya; 2. Tentukan U<sub>dc,max</sub> dari kondisi operasi dan data sistem, termasuk kondisi rangkaian terbuka PV bila relevan; 3. Pilih SPD dengan U<sub>c</sub> dan rating DC yang sesuai terhadap tegangan, polaritas, serta konfigurasi pembumian; 4. Verifikasi standar produk, arus surja, proteksi cadangan, dan instruksi pabrikan sebelum menetapkan model. Jangan menerapkan angka U<sub>c</sub> AC langsung pada sisi DC.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Rangkaian PV memiliki tegangan rangkaian terbuka terkoreksi suhu sebesar 1.000 V DC. SPD yang ditinjau memiliki U<sub>c</sub> maksimum 1.000 V DC dan penandaan aplikasi PV. Selisih tegangan nominal adalah 0 V; kelayakan belum dapat disahkan hanya dari perbandingan itu, sehingga rating, toleransi desain, skema pembumian, dan petunjuk pabrikan wajib diperiksa sebelum pemilihan akhir. Latihan: Untuk ESS 800 V DC yang terhubung ke konverter dengan sisi AC 400 V, buat matriks parameter yang harus diverifikasi terpisah bagi SPD DC dan SPD AC. Sumber: IEC 60364-4-44:2024 Klausul 443 serta IEC 61643-31 untuk SPD aplikasi fotovoltaik.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak merancang string PV, baterai, konverter, atau rangkaian pengisi daya secara lengkap. Arsitektur NEC/NFPA 70 berada di Buku 22, gambaran seri IEC di Buku 23, perbandingan NEC–IEC di Buku 24, dan definisi dasar IEC 60364-1 di Buku 25. Pemilihan serta erection peralatan dibatasi ke Buku 27; pengujian dan verifikasi instalasi ke Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah keputusan kebutuhan SPD dari subbab B dan data tegangan sistem DC. Hasil pemetaan AC/DC menjadi masukan bagi koordinasi tahap SPD pada subbab D dan pemilihan parameter pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Memakai SPD AC pada sisi DC tanpa rating DC dapat menyebabkan kegagalan pemadaman busur internal. Memilih U<sub>c</sub> tepat sama dengan tegangan nominal tanpa memperhitungkan tegangan maksimum operasi berisiko menimbulkan konduksi atau degradasi SPD.</p>
-</details>
-
-<details>
-<summary><h3>D. Koordinasi SPD Tipe 1, Tipe 2, dan Tipe 3</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menyusun tahapan proteksi dan pengawatan SPD dengan bentuk gelombang uji yang sesuai serta panjang penghubung sependek mungkin.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu menyusun urutan SPD bertingkat, membedakan bentuk gelombang uji tiap tipe, dan membatasi panjang total penghubung SPD hingga 0,5 m bila konfigurasi memungkinkan.</p>
-<h4>Poin bahasan</h4><p>1. SPD Tipe 1 diuji dengan arus impuls 10/350 µs untuk menghadapi sebagian arus petir; 2. SPD Tipe 2 diuji dengan arus 8/20 µs untuk surja induksi dan pensaklaran; 3. SPD Tipe 3 menggunakan gelombang kombinasi tegangan 1,2/50 µs–arus 8/20 µs dan ditempatkan dekat peralatan yang dilindungi; 4. Koordinasi energi dan tegangan proteksi antarperangkat harus mengikuti data pabrikan; 5. Panjang total konduktor penghubung SPD ditargetkan ≤ 0,5 m untuk membatasi tegangan tambahan akibat induktansi kabel.</p>
-<h4>Definisi &amp; notasi</h4><p>Tipe 1, 2, dan 3 menyatakan kelas pengujian SPD; 10/350 µs dan 8/20 µs menyatakan bentuk gelombang arus impuls; 1,2/50 µs menyatakan bentuk gelombang tegangan pada uji kombinasi; U<sub>p</sub> adalah tingkat proteksi tegangan dalam kV.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jika terdapat risiko arus petir parsial pada titik masuk, tentukan kebutuhan Tipe 1; 2. Tambahkan Tipe 2 untuk distribusi hilir atau koordinasi sesuai rancangan; 3. Tempatkan Tipe 3 dekat peralatan sensitif bila diperlukan dan pastikan koordinasi energi dengan SPD hulu; 4. Jumlahkan panjang semua konduktor sambungan SPD pada konfigurasi yang dipakai dan upayakan L<sub>total</sub> ≤ 0,5 m. Periksa tegangan efektif di terminal dengan mempertimbangkan jatuh tegangan induktif kabel, bukan hanya U<sub>p</sub> SPD.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Panel memakai SPD Tipe 2 dengan penghubung fase 0,18 m dan penghubung PE 0,22 m. L<sub>total</sub> = 0,18 + 0,22 = 0,40 m, sehingga memenuhi sasaran ≤ 0,5 m; sambungan netral yang ada pada konfigurasi aktual tetap harus dihitung bila menjadi bagian lintasan penghubung. Latihan: Pada instalasi dengan SPD Tipe 1 di pintu masuk, panel hilir berjarak 18 m, dan beban elektronik sensitif, usulkan lokasi Tipe 2 dan Tipe 3 serta data koordinasi yang perlu dikonfirmasi kepada pabrikan. Sumber: IEC 60364-4-44:2024 Klausul 443 dan IEC 61643-11/-12 untuk bentuk gelombang serta karakteristik SPD.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan desain sistem proteksi petir eksternal atau tata letak seluruh panel. Buku 22 membahas NEC/NFPA 70, Buku 23 seri IEC 60364 secara keseluruhan, Buku 24 perbandingan NEC–IEC, dan Buku 25 definisi dasar IEC 60364-1. Persyaratan pemilihan serta erection peralatan berada di Buku 27; verifikasi hasil pemasangan di Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah penentuan kebutuhan dan tipe sistem dari subbab A–C. Susunan koordinasi ini menjadi dasar pemilihan U<sub>c</sub>, U<sub>p</sub>, serta rating arus pada subbab E dan perangkat proteksi cadangan pada subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menganggap pemasangan berurutan Tipe 1, 2, dan 3 otomatis menghasilkan koordinasi; energi dan jarak antarperangkat tetap harus diperiksa. Penghubung yang terlalu panjang menambah tegangan pada terminal peralatan sehingga proteksi aktual dapat lebih buruk daripada angka U<sub>p</sub>.</p>
-</details>
-
-<details>
-<summary><h3>E. Pemilihan Parameter Uc, Up, Iimp, In, dan Imax</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menafsirkan parameter SPD berdasarkan karakteristik sistem dan standar produk IEC 61643-11/-12 untuk sisi AC serta standar DC yang sesuai bagi aplikasinya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu membuat daftar pemeriksaan parameter SPD yang konsisten dengan tegangan sistem, tipe SPD, tingkat ketahanan peralatan, dan bentuk gelombang surja yang diperkirakan.</p>
-<h4>Poin bahasan</h4><p>1. U<sub>c</sub> harus sesuai dengan tegangan operasi kontinu maksimum dan sistem pembumian; 2. U<sub>p</sub> dibandingkan dengan ketahanan impuls peralatan serta mempertimbangkan tegangan sambungan; 3. I<sub>imp</sub> digunakan untuk karakteristik arus impuls SPD Tipe 1; 4. I<sub>n</sub> menyatakan arus nominal pelepasan SPD Tipe 2 dan I<sub>max</sub> arus pelepasan maksimum yang dinyatakan pabrikan; 5. Standar produk dan konfigurasi AC/DC harus cocok dengan aplikasi aktual.</p>
-<h4>Definisi &amp; notasi</h4><p>U<sub>c</sub> adalah tegangan operasi kontinu maksimum (V); U<sub>p</sub> adalah tingkat proteksi tegangan (V atau kV); I<sub>imp</sub> adalah arus impuls (kA) untuk uji Tipe 1; I<sub>n</sub> adalah arus nominal pelepasan (kA) untuk Tipe 2; I<sub>max</sub> adalah arus pelepasan maksimum (kA) untuk Tipe 2 menurut deklarasi produk.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan tegangan nominal, toleransi, frekuensi, skema pembumian, dan kemungkinan overvoltage sementara; 2. Pilih U<sub>c</sub> yang sesuai dengan kondisi operasi kontinu; 3. Pastikan U<sub>p</sub> SPD dan tegangan tambahan pada pengawatan tidak melampaui ketahanan impuls peralatan yang dilindungi; 4. Tetapkan I<sub>imp</sub>, I<sub>n</sub>, dan I<sub>max</sub> sesuai posisi, tipe SPD, serta tingkat surja yang ditentukan desain. Parameter tersebut tidak dapat saling menggantikan dan tidak dijumlahkan sebagai satu rating tunggal.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Peralatan memiliki ketahanan impuls 2,5 kV; SPD yang diperiksa memiliki U<sub>p</sub> = 1,5 kV dan sambungan menghasilkan tambahan tegangan terukur 0,6 kV pada kondisi evaluasi desain. Tegangan efektif yang diperkirakan = 1,5 + 0,6 = 2,1 kV, lebih rendah 0,4 kV daripada ketahanan impuls 2,5 kV. Margin tersebut harus dinilai bersama kondisi toleransi dan metode koordinasi yang berlaku. Latihan: Bandingkan dua SPD Tipe 2 dengan U<sub>p</sub> masing-masing 1,2 kV dan 1,8 kV, I<sub>n</sub> 10 kA dan 20 kA, untuk peralatan berketahanan impuls 2,5 kV; jelaskan data tambahan yang diperlukan sebelum memilih. Sumber: IEC 60364-4-44:2024 Klausul 443; IEC 61643-11 dan IEC 61643-12 untuk karakteristik SPD AC.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas pembacaan parameter dan koordinasi proteksi, bukan pemilihan kabel, metode pemasangan, atau verifikasi instalasi. Buku 22–25 mencakup NEC/NFPA 70, gambaran seri IEC, perbandingan, dan definisi fundamental; Buku 27 menangani pemilihan serta erection peralatan; Buku 28–33 menangani verifikasi dan pengujian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah klasifikasi sumber surja, keputusan CRL, dan skema koordinasi dari subbab A–D. Parameter terpilih menjadi masukan untuk menentukan proteksi cadangan SPD pada subbab F.</p>
-<h4>Kesalahan umum</h4><p>Memilih SPD hanya dari I<sub>max</sub> tertinggi mengabaikan U<sub>p</sub>, I<sub>n</sub>, dan koordinasi peralatan. Memilih U<sub>c</sub> terlalu rendah dapat menyebabkan operasi tidak diinginkan atau degradasi saat tegangan operasi berada di atas rating tersebut.</p>
-</details>
-
-<details>
-<summary><h3>F. Proteksi Cadangan Arus Lebih untuk SPD</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan prinsip pemeriksaan backup fuse, MCB, atau SCB di hulu SPD berdasarkan batas perlindungan produk dan arus gangguan prospektif.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta mampu memilih perangkat proteksi cadangan yang kompatibel dengan SPD dan instalasi, serta memastikan rating-nya tidak melampaui maksimum yang diizinkan pabrikan.</p>
-<h4>Poin bahasan</h4><p>1. Fungsi proteksi cadangan adalah memutus arus lebih frekuensi daya akibat kegagalan SPD, bukan membatasi surja secara langsung; 2. Periksa rating maksimum backup fuse atau MCB yang dinyatakan pabrikan SPD; 3. Cocokkan kapasitas pemutusan perangkat dengan arus hubung singkat prospektif pada titik pemasangan; 4. Evaluasi penggunaan SCB khusus SPD bila disyaratkan atau direkomendasikan pabrikan; 5. Pastikan koordinasi proteksi cadangan dengan proteksi hulu dan penghantar menurut desain instalasi.</p>
-<h4>Definisi &amp; notasi</h4><p>Backup fuse adalah sekering cadangan di hulu SPD; MCB adalah pemutus sirkuit mini; SCB adalah perangkat pemutus khusus untuk rangkaian SPD sesuai spesifikasi produk; I<sub>k</sub> adalah arus hubung singkat prospektif (kA); I<sub>n,backup</sub> adalah arus nominal perangkat proteksi cadangan (A).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Catat jenis dan rating proteksi hulu yang sudah ada; 2. Ambil nilai maksimum backup fuse/MCB dan jenis kurva atau perangkat yang disetujui dari dokumentasi SPD; 3. Pastikan I<sub>n,backup</sub> tidak melampaui batas pabrikan serta kapasitas pemutusan perangkat memenuhi I<sub>k</sub> di titik pemasangan; 4. Periksa koordinasi dengan penghantar, SPD, dan proteksi hulu berdasarkan data pabrikan serta rancangan instalasi. Tidak ada satu nilai backup universal yang berlaku untuk semua SPD.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Lembar data SPD mengizinkan sekering cadangan maksimum 125 A. Instalasi memiliki MCB hulu 100 A dengan kapasitas pemutusan 10 kA, sedangkan arus hubung singkat prospektif pada titik SPD adalah 8 kA. Rating 100 A berada di bawah batas maksimum 125 A dan kapasitas pemutusan 10 kA melebihi 8 kA; kecocokan akhir tetap mensyaratkan pabrikan mengizinkan jenis MCB tersebut serta koordinasi penghantar terverifikasi. Latihan: SPD lain membatasi sekering cadangan pada 80 A, sementara proteksi hulu 100 A dan I<sub>k</sub> = 12 kA. Tentukan tindakan desain yang perlu dievaluasi dan data pabrikan yang harus diperiksa. Sumber: IEC 60364-4-44:2024 Klausul 443 dan IEC 61643-11/-12, bersama instruksi proteksi cadangan dari pabrikan SPD.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan desain proteksi arus lebih seluruh instalasi menurut IEC 60364-4-43 atau pemilihan peralatan dan penghantar menurut IEC 60364-5. Buku 22 membahas NEC/NFPA 70, Buku 23 gambaran seri IEC, Buku 24 perbandingan NEC–IEC, dan Buku 25 definisi dasar IEC 60364-1. Buku 27 menangani pemilihan serta erection; Buku 28–33 menangani verifikasi dan pengujian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tipe SPD dan parameter yang ditentukan pada subbab D–E. Hasil pemeriksaan backup menjadi masukan bagi gambar satu garis dan dokumen desain yang kemudian diperiksa melalui proses verifikasi instalasi pada ruang lingkup Buku 28–33.</p>
-<h4>Kesalahan umum</h4><p>Memilih sekering lebih besar daripada batas pabrikan dapat membuat SPD gagal tanpa pemutusan yang memadai. Mengabaikan kapasitas pemutusan terhadap I<sub>k</sub> dapat menyebabkan perangkat proteksi tidak mampu memutus gangguan dengan aman.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 18: Mitigasi Gangguan Elektromagnetik (EMI) dan Tata Letak Ikatan (IEC 60364-4-44 Cl. 444)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas mitigasi gangguan elektromagnetik pada instalasi gedung, dengan acuan IEC 60364-4-44:2024 Edisi 3.0, khususnya Klausul 444. Cakupannya meliputi kopling EMI, topologi pembumian, ikatan bermata jala, pemisahan kabel, dan pengalihan catu; bab ini tidak menetapkan rancangan rinci sistem pembumian atau prosedur verifikasi instalasi.</p>
-
-<details>
-<summary><h3>A. Mekanisme Kopling EMI pada Instalasi Gedung Berperalatan TI</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengidentifikasi jalur kopling induktif, kapasitif, konduktif, dan radiasi yang dapat mengganggu peralatan TI.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan daftar sumber gangguan dan jalur kopling yang dapat diuji, serta mengukur tegangan induksi pada satu lintasan kabel korban dengan asumsi desain yang dinyatakan.</p>
-<h4>Poin bahasan</h4><p>1. Kopling induktif akibat perubahan arus dan luas lingkaran lintasan kabel; 2. Kopling kapasitif akibat beda tegangan dan kapasitansi antarkonduktor; 3. Kopling konduktif melalui impedansi bersama pada penghantar ikatan atau catu; 4. Kopling radiasi dari sumber frekuensi tinggi dan respons kabel sebagai antena; 5. Hubungan mitigasi EMC dengan IEC 60364-4-44:2024 Klausul 444, terutama pengaturan ikatan dan instalasi.</p>
-<h4>Definisi &amp; notasi</h4><p>EMI ialah gangguan elektromagnetik; M ialah induktansi bersama dalam henry (H); dI/dt ialah laju perubahan arus dalam ampere per sekon (A/s); V<sub>ind</sub> ialah tegangan induksi dalam volt (V); C<sub>m</sub> ialah kapasitansi bersama dalam farad (F); dV/dt ialah laju perubahan tegangan dalam V/s. Persamaan pendekatan bergantung pada geometri dan frekuensi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk kopling induktif, gunakan |V<sub>ind</sub>| ≈ M·|dI/dt| sebagai estimasi orde pertama; untuk kopling kapasitif, gunakan |I<sub>kopel</sub>| ≈ C<sub>m</sub>·|dV/dt|. Prosedur: 1. Catat sumber, spektrum frekuensi, dan arus/tegangan transien; 2. Petakan lintasan kabel korban serta ikatan bersama; 3. Estimasikan kopling dengan model yang sesuai dan validasi melalui pengukuran atau analisis EMC; 4. Uji mitigasi berupa pengurangan luas loop, peningkatan pemisahan, pelindung, atau perbaikan ikatan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: lintasan kabel daya dan sinyal memiliki induktansi bersama terestimasi M = 0,8 µH; transien arus sumber berubah 20 A dalam 10 µs, sehingga dI/dt = 2,0 × 10<sup>6</sup> A/s dan V<sub>ind</sub> ≈ 1,6 V. Angka ini estimasi awal, bukan batas kepatuhan; geometri dan respons frekuensi harus divalidasi. Latihan: jika M = 0,35 µH dan arus berubah 12 A dalam 6 µs, hitung V<sub>ind</sub> dengan pendekatan yang sama. Sumber: IEC 60364-4-44:2024, Klausul 444; IEC 61000-5-2 sebagai panduan instalasi dan mitigasi EMC.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak merinci uji imunitas produk, emisi perangkat, atau desain filter khusus; aspek tersebut ditangani standar EMC produk dan rancangan peralatan. IEC 60364-4-44:2024 menjadi acuan instalasi, bukan pengganti pemilihan peralatan pada Buku 27 atau verifikasi pada Buku 28–33. Tidak membahas NEC/NFPA 70 Buku 22, ikhtisar seri IEC 60364 Buku 23, perbandingan NEC–IEC Buku 24, maupun definisi dasar IEC 60364-1/IP Buku 25.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman jalur penghantar dan ikatan instalasi dari bab sebelumnya. Hasil identifikasi sumber dan kopling menjadi masukan bagi Subbab B tentang topologi pembumian, Subbab C tentang jaringan ikatan, dan Subbab D tentang pemisahan kabel.</p>
-<h4>Kesalahan umum</h4><p>Menganggap kabel berpelindung selalu menghilangkan semua kopling: terminasi pelindung dan impedansi ikatan menentukan efektivitasnya. Mengabaikan impedansi bersama pada penghantar ikatan dapat membuat arus gangguan atau transien menimbulkan beda potensial pada perangkat TI.</p>
-</details>
-
-<details>
-<summary><h3>B. Topologi TN-S dan Pembatasan Penggunaan PEN pada Beban Sensitif</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan pertimbangan pemisahan fungsi netral dan proteksi untuk membatasi arus gangguan yang mengalir pada jalur ikatan peralatan sensitif.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan keputusan topologi TN-S bagi zona dengan beban TI sensitif dan menandai titik pemisahan PEN menjadi PE serta N pada gambar satu garis.</p>
-<h4>Poin bahasan</h4><p>1. TN-S menyediakan penghantar PE dan N terpisah pada bagian instalasi yang dirancang demikian; 2. IEC 60364-4-44:2024 Klausul 444.4.3 membahas pengurangan gangguan dengan sistem TN-S dan pembatasan TN-C pada bagian instalasi yang memasok peralatan sensitif; 3. PEN membawa fungsi proteksi dan netral sekaligus sehingga arus operasional netral dapat menimbulkan beda potensial pada ikatan; 4. PEN tidak disambungkan kembali ke PE dan N secara berulang setelah titik pemisahan; 5. Pemilihan konduktor dan pemasangan rinci berada di luar cakupan bab ini.</p>
-<h4>Definisi &amp; notasi</h4><p>TN-S ialah susunan dengan penghantar netral N dan penghantar proteksi PE terpisah; TN-C menggunakan penghantar gabungan PEN; I<sub>N</sub> ialah arus netral dalam ampere (A); ΔV ialah beda potensial dalam volt (V); Z ialah impedansi lintasan dalam ohm (Ω). Keberadaan PEN dan titik pemisahannya harus ditetapkan dalam rancangan sistem.</p>
-<h4>Rumus &amp; prosedur</h4><p>Estimasi beda potensial akibat impedansi bersama: ΔV ≈ I<sub>N</sub>·Z<sub>bersama</sub>. Prosedur: 1. Identifikasi susunan pembumian sumber dan titik awal instalasi bangunan; 2. Tentukan titik pemisahan PEN yang sah sesuai rancangan pasokan; 3. Tetapkan PE dan N terpisah ke zona sensitif serta larang penyatuan ulang di sisi hilir; 4. Tinjau arus netral, jalur ikatan, dan potensi beda potensial pada antarmuka peralatan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: arus netral 18 A melewati lintasan bersama berimpedansi 0,025 Ω; estimasi beda potensialnya ΔV ≈ 18 × 0,025 = 0,45 V. Pemisahan fungsi PE dan N pada zona sensitif menghindari rancangan yang sengaja menjadikan jalur ikatan sebagai lintasan arus netral operasional. Latihan: hitung ΔV untuk I<sub>N</sub> = 11 A dan Z<sub>bersama</sub> = 0,04 Ω, lalu nyatakan apakah PEN layak diteruskan ke hilir zona beban sensitif menurut prinsip Klausul 444.4.3. Sumber: IEC 60364-4-44:2024, Klausul 444.4.3.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan rancangan rinci konduktor PE/PEN, elektroda, atau sambungan instalasi; hal tersebut berada dalam IEC 60364-5-54 dan Buku 27. Persyaratan proteksi sengatan listrik dirujuk ke IEC 60364-4-41, bukan diulang di sini. Tidak membahas NEC/NFPA 70 Buku 22, ikhtisar seri IEC Buku 23, perbandingan NEC–IEC Buku 24, definisi dasar IEC 60364-1/IP Buku 25, atau pengujian Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah identifikasi jalur kopling EMI pada Subbab A dan pengetahuan tentang susunan pasokan yang ditetapkan proyek. Keputusan TN-S menjadi landasan bagi Subbab C dalam merancang jaringan ikatan dan bagi Subbab E dalam mengendalikan arus sirkulasi saat pengalihan catu.</p>
-<h4>Kesalahan umum</h4><p>Menyatukan kembali PE dan N setelah titik pemisahan PEN dapat mengalihkan arus netral ke jalur ikatan dan menambah gangguan. Menganggap semua susunan TN-C sesuai untuk zona TI sensitif mengabaikan risiko beda potensial dan arus pada ikatan.</p>
-</details>
-
-<details>
-<summary><h3>C. Jaringan Ikatan Bermata Jala untuk Ruang Server dan Otomasi</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas tata letak ikatan ekuipotensial bermata jala untuk menyediakan lintasan berimpedansi rendah bagi arus gangguan elektromagnetik.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun rancangan awal jaringan ikatan ruang server atau otomasi yang menunjukkan titik ikat, ukuran sel jala, dan panjang lintasan penghubung.</p>
-<h4>Poin bahasan</h4><p>1. Jaringan ikatan bersama menghubungkan rangka, tray, kabinet, dan bidang referensi sesuai rancangan instalasi; 2. Jala memperbanyak lintasan paralel dan mengurangi luas loop pada frekuensi yang relevan; 3. Sambungan harus memiliki kontinuitas dan tata letak yang sesuai dengan lingkungan elektromagnetik; 4. Ikatan pelindung keselamatan tidak boleh digantikan oleh jaringan referensi fungsional; 5. IEC 60364-4-44:2024 Klausul 444.4 membahas tindakan instalasi untuk mengurangi gangguan elektromagnetik.</p>
-<h4>Definisi &amp; notasi</h4><p>CBN (common bonding network) ialah jaringan ikatan bersama; s ialah jarak antarpenghubung jala dalam meter (m); L ialah panjang lintasan konduktif dalam meter (m); R ialah resistansi lintasan dalam ohm (Ω); Z(f) ialah impedansi pada frekuensi f dalam hertz (Hz). Ukuran jala adalah parameter rancangan, bukan nilai universal yang ditetapkan untuk semua ruang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk estimasi resistif arus searah, R = ρL/A, dengan ρ dalam Ω·m dan A dalam m²; impedansi frekuensi tinggi juga dipengaruhi induktansi serta geometri. Prosedur: 1. Petakan kabinet, tray, lantai teknis, dan jalur kabel; 2. Tentukan titik ikat yang menghindari lintasan panjang dan loop besar; 3. Pilih ukuran jala berdasarkan frekuensi gangguan, tata letak, dan panduan EMC proyek; 4. Verifikasi kontinuitas serta koordinasi dengan ikatan proteksi dan sambungan pelindung kabel.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ruang 12 m × 8 m memakai penghubung jala dengan jarak rancangan s = 2 m. Jumlah garis arah panjang adalah 8 m / 2 m + 1 = 5, dan arah lebar 12 m / 2 m + 1 = 7; terbentuk 35 titik persilangan. Ini ukuran tata letak awal, bukan ambang normatif IEC, dan perlu ditinjau terhadap frekuensi gangguan serta konstruksi aktual. Latihan: untuk ruang 10 m × 6 m dan s = 1,5 m, tentukan jumlah garis tiap arah dengan pembulatan ke atas agar jarak aktual tidak melampaui sasaran. Sumber: IEC 60364-4-44:2024, Klausul 444.4; IEC 61000-5-2 sebagai panduan praktik ikatan dan pengawatan EMC.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan dimensi konduktor, elektroda bumi, atau desain sistem proteksi petir; rujuk persyaratan terkait dan IEC 60364-5-54, yang cakupan pemilihan dan pemasangannya berada di Buku 27. Pemeriksaan kontinuitas formal dan pengujian instalasi diserahkan kepada Buku 28–33. Tidak membahas NEC/NFPA 70 Buku 22, ikhtisar IEC 60364 Buku 23, perbandingan umum Buku 24, atau definisi dasar IEC 60364-1/IP Buku 25.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah keputusan pemisahan PE dan N pada Subbab B serta identifikasi jalur kopling pada Subbab A. Jaringan ikatan yang dirancang menjadi acuan penataan jalur kabel pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan satu sambungan panjang dari kabinet ke titik ikat jauh dapat menghasilkan induktansi lintasan yang tinggi pada frekuensi transien. Menganggap jaringan ikatan fungsional sebagai pengganti penghantar proteksi dapat menghilangkan jalur keselamatan yang diwajibkan.</p>
-</details>
-
-<details>
-<summary><h3>D. Pemisahan dan Penataan Kabel Daya terhadap Kabel Sinyal</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerapkan prinsip pemisahan dan pengaturan lintasan kabel untuk mengurangi tegangan induksi serta kopling antarkabel.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan denah rute yang menetapkan pemisahan, titik persilangan, dan pengendalian lintasan paralel antara kabel daya dan kabel sinyal/komunikasi.</p>
-<h4>Poin bahasan</h4><p>1. IEC 60364-4-44:2024 Klausul 444.6 membahas pemisahan dan pengaturan instalasi untuk mengurangi gangguan elektromagnetik; 2. Besar pemisahan dipengaruhi tingkat gangguan, arus, jenis kabel, pelindung, dan keberadaan pembatas logam; 3. Rute paralel panjang dapat meningkatkan kopling induktif dan kapasitif; 4. Persilangan mendekati sudut siku-siku mengurangi panjang bagian yang saling berdekatan; 5. Jarak minimum proyek harus ditetapkan dari tabel/pedoman yang berlaku untuk konfigurasi aktual, bukan diasumsikan sebagai angka universal.</p>
-<h4>Definisi &amp; notasi</h4><p>d ialah jarak bebas antara kabel dalam meter (m); l<sub>p</sub> ialah panjang lintasan paralel dalam meter (m); M ialah induktansi bersama dalam henry (H); V<sub>ind</sub> ialah tegangan induksi dalam volt (V). Penghalang logam dan pelindung kabel dapat mengubah kopling, tetapi kinerjanya bergantung pada kontinuitas serta terminasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Estimasi induktif: |V<sub>ind</sub>| ≈ M(d,l<sub>p</sub>)·|dI/dt|; nilai M harus diperoleh dari geometri atau data rekayasa yang sesuai. Prosedur: 1. Kelompokkan kabel berdasarkan fungsi dan tingkat gangguan; 2. Tetapkan d dari standar/pedoman instalasi yang berlaku dan data kabel; 3. Kurangi l<sub>p</sub>, pisahkan tray, atau gunakan pembatas yang sesuai; 4. Atur persilangan mendekati 90° dan tinjau ulang rute pada titik masuk kabinet.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: rute awal memiliki lintasan paralel 24 m. Perubahan tray mengurangi bagian sejajar menjadi 7 m, yakni pengurangan 17 m atau 70,8%. Jika kondisi geometri lain sebanding dan kopling terdistribusi merata, kontribusi induktif lintasan paralel diperkirakan turun sebanding; nilai tegangan akhir tetap harus dihitung atau diukur karena M juga bergantung pada jarak dan susunan kabel. Latihan: rute sinyal sejajar 18 m dengan kabel daya; rancang perubahan agar lintasan sejajar tidak melebihi 6 m dan nyatakan persentase pengurangan panjangnya. Sumber: IEC 60364-4-44:2024, Klausul 444.6; IEC 61000-5-2 sebagai panduan pemisahan jalur kabel.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan satu jarak numerik minimum yang berlaku bagi seluruh jenis kabel dan kondisi; gunakan ketentuan instalasi yang relevan, data pabrikan, serta kajian EMC proyek. Pemilihan kabel, tray, dan metode pemasangan rinci termasuk Buku 27. Tidak membahas NEC/NFPA 70 Buku 22, ikhtisar IEC 60364 Buku 23, perbandingan IEC–NEC Buku 24, definisi dasar IEC 60364-1/IP Buku 25, atau verifikasi Buku 28–33.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemetaan kopling dari Subbab A dan rancangan jaringan ikatan pada Subbab C. Hasil penataan rute harus dikoordinasikan dengan topologi PE/N Subbab B serta skema pengalihan catu Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menetapkan jarak tetap tanpa mempertimbangkan arus, panjang paralel, frekuensi, dan konstruksi kabel dapat memberi perlindungan yang tidak memadai. Mengikat kabel sinyal dan daya bersama pada lintasan panjang memperbesar kopling meskipun kedua kabel memakai tray terpisah di sebagian rute.</p>
-</details>
-
-<details>
-<summary><h3>E. Pengalihan Catu Empat Kutub untuk Membatasi Arus Sirkulasi Tanah</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas pengalihan catu dan pemutusan penghantar netral dengan sakelar empat kutub sesuai pertimbangan IEC 60364-4-44:2024 Klausul 444.4.8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun skema transfer dua sumber yang mengendalikan hubungan netral dan mencegah jalur arus sirkulasi tak disengaja melalui sistem pembumian.</p>
-<h4>Poin bahasan</h4><p>1. Klausul 444.4.8 membahas pengalihan catu dalam konteks pengurangan gangguan; 2. Sakelar empat kutub memindahkan tiga fasa dan netral sesuai konfigurasi sistem; 3. Pemutusan atau penyambungan netral harus dikoordinasikan dengan susunan pembumian sumber dan jenis sistem; 4. PE tidak diputus oleh sakelar transfer; 5. Interlok dan urutan perpindahan mencegah hubungan sumber yang tidak diinginkan.</p>
-<h4>Definisi &amp; notasi</h4><p>ATS ialah sakelar transfer otomatis; 4P berarti empat kutub yang dialihkan; N ialah penghantar netral; PE ialah penghantar proteksi yang tidak dialihkan; I<sub>circ</sub> ialah arus sirkulasi dalam ampere (A); Z<sub>loop</sub> ialah impedansi loop dalam ohm (Ω). Kelayakan pemutusan netral bergantung pada pembumian dan konfigurasi sumber.</p>
-<h4>Rumus &amp; prosedur</h4><p>Estimasi arus pada loop sirkulasi: I<sub>circ</sub> ≈ ΔV<sub>N</sub>/Z<sub>loop</sub>, dengan ΔV<sub>N</sub> beda potensial netral antarsumber. Prosedur: 1. Gambar susunan pembumian kedua sumber dan lokasi ikatan netral-bumi; 2. Tentukan apakah netral perlu dialihkan berdasarkan sistem dan aturan yang berlaku; 3. Pilih ATS 4P dengan urutan dan interlok yang sesuai, tanpa memutus PE; 4. Analisis kondisi normal, transisi, dan gangguan agar tidak terbentuk lintasan arus netral paralel melalui ikatan atau bumi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dua sumber memiliki beda potensial netral 0,6 V dan lintasan sirkulasi ekuivalen 0,12 Ω; estimasi I<sub>circ</sub> = 0,6/0,12 = 5 A. Nilai tersebut menunjukkan perlunya meninjau topologi netral dan lintasan paralel; pemilihan 4P harus disesuaikan dengan skema pembumian, bukan hanya angka arus. Latihan: untuk ΔV<sub>N</sub> = 0,9 V dan Z<sub>loop</sub> = 0,18 Ω, hitung arus sirkulasi dan sebutkan penghantar yang tidak boleh diputus oleh ATS. Sumber: IEC 60364-4-44:2024, Klausul 444.4.8.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak merinci koordinasi proteksi, kapasitas hubung singkat, atau pemilihan peralatan sakelar; rujuk standar produk yang sesuai dan cakupan pemilihan/perakitan pada Buku 27. Persyaratan keselamatan, pembumian sumber, dan verifikasi harus ditinjau oleh perancang kompeten serta dibuktikan melalui proses Buku 28–33. Tidak membahas NEC/NFPA 70 Buku 22, ikhtisar IEC 60364 Buku 23, perbandingan umum Buku 24, atau definisi dasar IEC 60364-1/IP Buku 25.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah topologi TN-S dan pemisahan PE/N pada Subbab B serta jaringan ikatan pada Subbab C. Skema transfer harus dikoordinasikan dengan pemisahan kabel Subbab D agar jalur catu, netral, dan ikatan tidak membentuk lintasan kopling atau arus paralel yang tidak direncanakan.</p>
-<h4>Kesalahan umum</h4><p>Mengalihkan fasa tetapi membiarkan netral bersama tanpa kajian dapat membentuk lintasan arus netral paralel antarsumber. Memutus PE bersama netral dapat menghilangkan jalur proteksi; PE harus tetap memenuhi fungsi keselamatannya selama perpindahan catu.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 19: Rekayasa Pemilihan RCD: Tipe AC, A, F, B, Sensitivitas, dan Selektivitas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas prinsip kerja, pemilihan tipe dan sensitivitas, selektivitas, serta pencegahan trip palsu RCD dengan rujukan IEC 61008, IEC 61009, IEC 62423, dan ketentuan proteksi IEC 60364-4-41. Batasnya mencakup pemilihan dan koordinasi RCD; pemilihan serta pemasangan peralatan instalasi secara menyeluruh dan verifikasi instalasi dibahas pada Buku 27 dan Buku 28–33.</p>
-  <details>
-  <summary><h3>A. Pengindraan Arus Residual dengan Transformator Arus Jumlah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah menjelaskan bagaimana RCCB dan RCBO mendeteksi ketakseimbangan arus melalui transformator arus jumlah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menghitung arus residual pada rangkaian satu fasa dan tiga fasa empat kawat, lalu mengidentifikasi kondisi yang dapat mengaktifkan mekanisme trip RCCB atau RCBO.</p>
-  <h4>Poin bahasan</h4><p>1. Penjumlahan vektor arus semua konduktor aktif yang melewati jendela transformator arus jumlah; 2. Arus residual sebagai besaran yang memicu mekanisme pelepas RCCB menurut IEC 61008-1 dan RCBO menurut IEC 61009-1; 3. Konduktor proteksi PE tidak dilewatkan melalui inti pengindra; 4. Hubungan fungsi RCD dengan proteksi tambahan pada IEC 60364-4-41, Klausul 415.1.</p>
-  <h4>Definisi &amp; notasi</h4><p>RCD ialah perangkat proteksi arus residual; RCCB ialah RCD tanpa proteksi arus lebih terpadu; RCBO ialah RCD dengan proteksi arus lebih terpadu. Arus residual, I<sub>Δ</sub>, dinyatakan dalam ampere (A) dan merupakan jumlah aljabar arus konduktor aktif yang melewati inti. I<sub>Δn</sub> ialah arus residual pengenal dalam ampere.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk satu fasa: I<sub>Δ</sub> = |I<sub>L</sub> + I<sub>N</sub>|, dengan tanda arus ditentukan menurut arah melewati inti. Untuk tiga fasa empat kawat: I<sub>Δ</sub> = |I<sub>L1</sub> + I<sub>L2</sub> + I<sub>L3</sub> + I<sub>N</sub>|. Prosedur: 1. Tentukan seluruh konduktor aktif yang melayani beban; 2. Pastikan semuanya melewati inti pengindra; 3. Keluarkan PE dari inti; 4. Telusuri penyimpangan arus balik yang mengalir di luar konduktor aktif tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rangkaian satu fasa, arus keluar melalui L sebesar 12,00 A dan arus balik melalui N sebesar 11,97 A. Maka I<sub>Δ</sub> = |12,00 − 11,97| = 0,03 A atau 30 mA. Hasil ini mencapai nilai I<sub>Δn</sub> RCD 30 mA; kondisi trip aktual tetap mengikuti karakteristik perangkat. Latihan: hitung I<sub>Δ</sub> bila jumlah vektor arus L1, L2, dan L3 adalah 4 A, −2,5 A, dan −1,1 A, sedangkan arus N adalah −0,2 A. Sumber: IEC 61008-1 dan IEC 61009-1, persyaratan fungsi RCD; IEC 60364-4-41:2005+AMD1:2017, Klausul 415.1.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tata letak panel, pemilihan kabel, atau pemasangan peralatan; hal tersebut berada di Buku 27. Tidak membahas arsitektur NEC/NFPA 70 (Buku 22), gambaran seri IEC 60364 Parts 1–6 (Buku 23), perbandingan NEC–IEC (Buku 24), definisi dasar IEC 60364-1/IP (Buku 25), ataupun verifikasi dan pengujian (Buku 28–33).</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menjadi prasyarat untuk memahami batas kemampuan pengindra pada subbab B dan pemilihan tipe pada subbab C. Pemahaman tentang arus residual juga mendasari penetapan sensitivitas pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan PE melalui inti dapat membatalkan atau mengubah respons pengindraan karena arus gangguan ikut dijumlahkan. Kesalahan lain ialah membiarkan sebagian konduktor aktif melewati jalur di luar inti, sehingga arus beban normal tampak sebagai arus residual.</p>
-  </details>
-  <details>
-  <summary><h3>B. Batas Deteksi RCD Tipe AC dan Tipe A</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan bentuk arus gangguan yang dapat dideteksi Tipe AC dan Tipe A serta menjelaskan risiko arus DC mulus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memilih antara Tipe AC dan Tipe A berdasarkan bentuk gelombang residual yang mungkin dihasilkan beban, serta mengenali kapan DC mulus dapat membutakan perangkat yang tidak sesuai.</p>
-  <h4>Poin bahasan</h4><p>1. Tipe AC untuk arus residual AC sinusoidal; 2. Tipe A untuk AC sinusoidal dan DC berdenyut dengan komponen DC sampai 6 mA sesuai karakteristik perangkat; 3. Risiko penurunan kepekaan akibat DC mulus pada tipe yang tidak dirancang untuk bentuk gelombang tersebut; 4. Kebutuhan memilih tipe berdasarkan beban dan petunjuk pabrikan, sejalan dengan IEC 62423 dan ketentuan tambahan IEC 60364-4-41, Klausul 415.1.</p>
-  <h4>Definisi &amp; notasi</h4><p>AC sinusoidal ialah arus bolak-balik dengan bentuk gelombang sinus; DC berdenyut ialah arus satu arah yang berubah besarannya dan dapat memiliki komponen bolak-balik; DC mulus ialah arus searah dengan riak kecil. Nilai 6 mA di sini merujuk batas karakteristik DC berdenyut yang dapat dideteksi Tipe A, bukan nilai sensitivitas nominal I<sub>Δn</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu persamaan amplitudo yang menentukan kecocokan tipe; keputusan mengikuti bentuk gelombang residual yang mungkin muncul. Prosedur: 1. Identifikasi konverter elektronik pada beban; 2. Periksa bentuk arus gangguan yang dinyatakan pabrikan; 3. Gunakan Tipe AC hanya bila arus residual yang diharapkan berbentuk AC sinusoidal; 4. Gunakan Tipe A bila terdapat AC sinusoidal atau DC berdenyut dalam batas kemampuan tipe tersebut; 5. Bila DC mulus mungkin terjadi melebihi kemampuan Tipe A, evaluasi Tipe B atau tindakan proteksi yang ditentukan standar dan pabrikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah catu daya penyearah menghasilkan arus residual DC berdenyut sebesar 4 mA di atas komponen AC sinusoidal 18 mA. Tipe A sesuai dengan jenis gelombang tersebut karena komponen DC berdenyut berada di bawah 6 mA; pemilihan I<sub>Δn</sub> tetap dilakukan terpisah. Latihan: tentukan apakah Tipe A memadai bila penggerak elektronik dapat menghasilkan DC mulus residual 8 mA dan jelaskan tipe yang perlu dievaluasi. Sumber: IEC 62423, karakteristik RCD Tipe A dan ketentuan relevan Tipe F/B; IEC 60364-4-41:2005+AMD1:2017, Klausul 415.1.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan prosedur pengujian RCD terpasang atau kriteria verifikasi penerimaan, yang termasuk Buku 28–33. Pemilihan jenis kabel dan peralatan instalasi selain RCD berada di Buku 27; batas lintas Buku 22–25 tetap berlaku.</p>
-  <h4>Keterkaitan</h4><p>Prinsip inti pengindraan pada subbab A membantu memahami mengapa bentuk gelombang memengaruhi deteksi. Batas tipe ini menjadi dasar untuk pembahasan Tipe F dan B pada subbab C, kemudian sensitivitas pada subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Memilih Tipe AC untuk beban elektronik tanpa menilai bentuk arus gangguan dapat menyebabkan kegagalan deteksi terhadap gelombang non-sinusoidal. Menganggap Tipe A dapat mendeteksi DC mulus tanpa batas juga keliru karena DC tersebut dapat mengurangi kepekaan perangkat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Penerapan Tipe F dan Tipe B pada Beban Konverter</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah mencocokkan karakteristik Tipe F atau Tipe B dengan bentuk arus residual pada beban berkonverter.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menyusun keputusan awal pemilihan RCD bagi VFD satu fasa, pompa panas, pengisi daya EV, dan inverter tiga fasa dengan memeriksa bentuk arus residual serta persyaratan pabrikan.</p>
-  <h4>Poin bahasan</h4><p>1. Tipe F untuk karakteristik arus residual yang ditentukan IEC 62423, termasuk beban konverter satu fasa tertentu; 2. Tipe B untuk karakteristik residual yang mencakup AC, DC berdenyut, serta DC mulus sesuai cakupan standar; 3. Penilaian VFD satu fasa dan pompa panas berdasarkan spesifikasi pabrikan; 4. Pengisi daya EV dan inverter tiga fasa ditentukan menurut rancangan internal, pemantauan DC, dan instruksi produk; 5. Koordinasi dengan ketentuan instalasi IEC 60364-4-41, Klausul 411.3.3, bila RCD digunakan sebagai proteksi tambahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tipe F dan Tipe B ialah kategori karakteristik deteksi RCD yang ditetapkan IEC 62423. VFD adalah penggerak frekuensi variabel; EV adalah kendaraan listrik. Arus DC residual dinyatakan dalam ampere (A), sedangkan komponen AC dan frekuensi residual harus ditinjau menurut data beban serta perangkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemilihan tidak cukup ditentukan oleh rumus tunggal. Prosedur: 1. Catat topologi penyearah atau inverter dan jenis beban; 2. Peroleh bentuk arus residual yang mungkin dari dokumentasi peralatan; 3. Cocokkan bentuk tersebut dengan karakteristik IEC 62423; 4. Untuk pengisi daya EV, periksa apakah pemantauan DC 6 mA terpadu diizinkan oleh standar produk dan petunjuk pemasangan; 5. Dokumentasikan tipe RCD serta syarat koordinasinya. Jangan menganggap semua perangkat dengan nama beban yang sama menghasilkan bentuk residual yang identik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah VFD satu fasa memiliki dokumentasi yang menyatakan arus residual dapat mencakup komponen frekuensi campuran dan DC berdenyut, tetapi tidak menyatakan adanya DC mulus yang menuntut Tipe B. Keputusan awal: evaluasi Tipe F yang sesuai IEC 62423, lalu pastikan persyaratan pabrikan; angka arus residual dalam dokumentasi tetap harus dibandingkan dengan I<sub>Δn</sub> perangkat yang dipilih. Latihan: pengisi daya EV memiliki pemantauan DC residual 6 mA yang dinyatakan pabrikan; tentukan informasi tambahan yang harus diperiksa sebelum menetapkan Tipe A atau Tipe B. Sumber: IEC 62423, persyaratan karakteristik RCD Tipe F dan Tipe B; IEC 60364-4-41:2005+AMD1:2017, Klausul 411.3.3.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan desain internal pengisi daya, VFD, atau inverter, dan tidak menggantikan instruksi pabrikan. Pemilihan serta pemasangan peralatan instalasi di luar RCD diserahkan ke Buku 27; prosedur verifikasi dan pengujian diserahkan ke Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab B menyediakan dasar untuk menilai kemampuan Tipe A terhadap bentuk gelombang tertentu. Hasil pemilihan tipe menjadi masukan bagi penetapan I<sub>Δn</sub> pada subbab D dan koordinasi bertingkat pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap seluruh pengisi daya EV memerlukan Tipe B tanpa memeriksa pemantauan DC yang terintegrasi dapat menghasilkan spesifikasi yang tidak sesuai rancangan produk. Sebaliknya, mengasumsikan Tipe A aman untuk semua inverter tiga fasa dapat mengabaikan kemungkinan DC mulus residual.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penetapan Sensitivitas I<sub>Δn</sub> dan Ambang Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan arus residual pengenal dari rentang arus yang dapat memicu operasi RCD.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat membandingkan pilihan I<sub>Δn</sub> 10 mA, 30 mA, 100 mA, 300 mA, dan 500 mA terhadap tujuan proteksi, batas operasi, serta risiko trip yang tidak diinginkan.</p>
-  <h4>Poin bahasan</h4><p>1. I<sub>Δn</sub> sebagai nilai pengenal perangkat, bukan ambang tunggal trip; 2. Rentang operasi residual AC umum yang berada antara 0,5 I<sub>Δn</sub> dan I<sub>Δn</sub> sesuai karakteristik perangkat; 3. RCD 30 mA sebagai proteksi tambahan terhadap kejut dalam kondisi yang ditetapkan IEC 60364-4-41, Klausul 411.3.3; 4. Nilai 10 mA, 100 mA, 300 mA, dan 500 mA dipilih berdasarkan tujuan, skema proteksi, risiko kebakaran, serta koordinasi, bukan sebagai pengganti otomatis proteksi kejut 30 mA.</p>
-  <h4>Definisi &amp; notasi</h4><p>I<sub>Δn</sub> ialah arus residual pengenal dalam ampere (A). 0,5 I<sub>Δn</sub> ialah setengah nilai pengenal; rentang 0,5 I<sub>Δn</sub> hingga I<sub>Δn</sub> menjelaskan batas tidak-operasi dan operasi yang berlaku pada karakteristik RCD AC terkait, bukan jaminan satu nilai trip yang sama bagi semua tipe gelombang dan perangkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rentang arus operasi residual AC: 0,5 I<sub>Δn</sub> ≤ I<sub>Δ</sub> ≤ I<sub>Δn</sub>. Contoh batas: untuk I<sub>Δn</sub> = 30 mA, 0,5 I<sub>Δn</sub> = 15 mA. Prosedur: 1. Tetapkan tujuan proteksi; 2. Pilih nilai pengenal sesuai ketentuan instalasi dan perangkat; 3. Hitung rentang respons berdasarkan I<sub>Δn</sub>; 4. Pastikan arus bocor operasi normal dan koordinasi bertingkat tidak menyebabkan trip yang tidak dikehendaki.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk perangkat dengan I<sub>Δn</sub> = 100 mA, batas setengah nilai pengenal ialah 50 mA. Dengan karakteristik operasi AC yang dinyatakan, arus 40 mA berada di bawah 0,5 I<sub>Δn</sub>, sedangkan arus 80 mA berada di antara 0,5 I<sub>Δn</sub> dan I<sub>Δn</sub>; hasil aktual harus mengikuti tipe gelombang dan data perangkat. Latihan: hitung batas 0,5 I<sub>Δn</sub> untuk RCD 500 mA dan jelaskan mengapa perangkat itu tidak otomatis memenuhi kebutuhan proteksi tambahan 30 mA. Sumber: IEC 60364-4-41:2005+AMD1:2017, Klausul 411.3.3 dan 415.1.1; IEC 61008-1, karakteristik arus operasi residual.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan tidak menetapkan nilai sensitivitas untuk setiap jenis ruang atau setiap sistem pembumian tanpa data rancangan. Proteksi kejut pada instalasi tertentu tetap harus memenuhi ketentuan IEC 60364-4-41. Pemilihan dan pemasangan peralatan lainnya berada di Buku 27; verifikasi akhir berada di Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Subbab C menentukan karakteristik tipe RCD yang sesuai beban; subbab ini menentukan nilai pengenal sensitivitasnya. Nilai tersebut menjadi salah satu parameter koordinasi vertikal pada subbab E dan pembatasan arus bocor kumulatif pada subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap RCD 30 mA pasti baru trip tepat pada 30 mA mengabaikan rentang karakteristik operasinya. Menggunakan 100 mA atau 300 mA sebagai pengganti otomatis proteksi tambahan 30 mA dapat meninggalkan tingkat proteksi kejut yang dipersyaratkan tanpa terpenuhi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Selektivitas Vertikal dengan Perangkat Waktu Tunda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah mengoordinasikan RCD hulu dan hilir melalui diskriminasi arus serta waktu agar gangguan lokal tidak memutus seluruh instalasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat menyusun pemeriksaan selektivitas untuk RCD bertingkat dengan membandingkan sensitivitas, karakteristik waktu, tipe selektif S, dan data koordinasi pabrikan.</p>
-  <h4>Poin bahasan</h4><p>1. Diskriminasi arus melalui pemisahan nilai I<sub>Δn</sub> hulu dan hilir; 2. Diskriminasi waktu dengan perangkat hulu bertunda, termasuk Tipe S yang sesuai; 3. Perbandingan kurva operasi dan tabel selektivitas pabrikan; 4. Tipe G sebagai penandaan yang dapat berbeda antarstandar atau produk dan bukan asumsi universal IEC; 5. Koordinasi tanpa mengorbankan waktu pemutusan yang diwajibkan IEC 60364-4-41, Tabel 41.1, untuk kondisi penerapannya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selektivitas ialah koordinasi sehingga perangkat terdekat dengan gangguan beroperasi lebih dahulu. Tipe S ialah RCD selektif dengan waktu tunda sesuai karakteristik produknya. Tipe G digunakan oleh sejumlah sistem penandaan untuk perangkat bertunda singkat; makna dan kompatibilitasnya harus dipastikan pada standar yang berlaku dan dokumentasi pabrikan. I<sub>Δn,u</sub> dan I<sub>Δn,d</sub> masing-masing ialah arus residual pengenal perangkat hulu dan hilir.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rasio arus nominal R = I<sub>Δn,u</sub> / I<sub>Δn,d</sub>; rasio ini saja tidak membuktikan selektivitas. Prosedur: 1. Petakan tingkat hulu dan hilir; 2. Bandingkan I<sub>Δn</sub> dan bentuk gelombang yang dapat dideteksi; 3. Periksa apakah perangkat hulu bertunda, misalnya Tipe S; 4. Validasi tumpang tindih kurva waktu-arus dan selektivitas penuh atau parsial menurut tabel pabrikan; 5. Pastikan waktu pemutusan maksimum sistem tetap dipenuhi.</p>
-  <h4>Contoh &amp; latihan</h4><p>RCD hilir memiliki I<sub>Δn,d</sub> = 30 mA dan perangkat hulu bertipe S memiliki I<sub>Δn,u</sub> = 300 mA, sehingga R = 300/30 = 10. Rasio 10 dan penundaan hulu mendukung koordinasi, tetapi belum membuktikan selektivitas penuh; tabel pabrikan dan kurva waktu-arus tetap harus diperiksa. Latihan: untuk susunan hilir 100 mA dan hulu 300 mA, hitung R lalu sebutkan dua data pabrikan yang diperlukan sebelum menyatakan selektivitas. Sumber: IEC 60364-4-41:2005+AMD1:2017, Tabel 41.1 dan Klausul 411.3.2; IEC 61008-1, karakteristik RCD selektif.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan rasio tetap yang menjamin selektivitas untuk semua kombinasi produk. Koordinasi harus memakai data perangkat aktual. Desain distribusi instalasi di luar koordinasi RCD berada di Buku 27; verifikasi pemutusan dan pengujian instalasi berada di Buku 28–33.</p>
-  <h4>Keterkaitan</h4><p>Sensitivitas dari subbab D menjadi masukan utama pemeriksaan selektivitas. Hasil koordinasi bertingkat perlu ditinjau kembali bersama arus bocor kumulatif dan surja transien yang dibahas pada subbab F.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan selektivitas hanya dari rasio I<sub>Δn</sub> dapat gagal karena kurva operasi perangkat mungkin bertumpang tindih. Menganggap label G selalu setara dengan Tipe S tanpa memeriksa standar produk dan data pabrikan dapat menghasilkan penundaan atau koordinasi yang tidak sesuai.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pengendalian Trip Palsu akibat Kebocoran dan Surja</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini ialah mengurangi trip palsu dengan mengelola arus bocor kumulatif dan mengendalikan pengaruh transien tanpa menurunkan tingkat proteksi yang disyaratkan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca dapat memperkirakan akumulasi arus bocor normal pada satu RCD, mengenali kontribusi surja transien, dan menyusun langkah mitigasi yang mempertahankan fungsi proteksi.</p>
-  <h4>Poin bahasan</h4><p>1. Penjumlahan arus bocor operasi normal dari beberapa beban yang dilayani satu RCD; 2. Kontribusi filter EMC, panjang kabel, dan peralatan elektronik terhadap arus residual; 3. Transien saat penyakelaran atau surja sebagai kemungkinan pemicu trip sesaat; 4. Pembagian rangkaian dan pemilihan tipe perangkat sesuai beban, bukan penonaktifan proteksi; 5. Hubungan proteksi surja dengan IEC 60364-4-44:2024, Klausul 443, dan perangkat IEC 61643-11/12.</p>
-  <h4>Definisi &amp; notasi</h4><p>Trip palsu ialah operasi RCD tanpa gangguan instalasi yang memerlukan pemutusan menurut rancangan proteksi. I<sub>leak</sub> ialah arus bocor operasi normal dalam ampere (A); I<sub>Δ</sub> ialah arus residual total yang terindra; U<sub>c</sub> ialah tegangan kontinu maksimum SPD sesuai spesifikasi perangkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk perkiraan konservatif arus bocor sefasa: I<sub>leak,total</sub> = ΣI<sub>leak,i</sub>. Untuk kontribusi yang berbeda fase atau frekuensi, jumlah vektor dan evaluasi bentuk gelombang diperlukan; penjumlahan skalar sederhana tidak selalu mewakili nilai terindra. Prosedur: 1. Inventarisasi arus bocor tiap beban dari data pabrikan atau pengukuran yang sesuai; 2. Hitung atau ukur total pada keadaan operasi representatif; 3. Pisahkan rangkaian bila akumulasi terlalu dekat dengan ambang operasi; 4. Periksa kompatibilitas tipe RCD terhadap transien dan beban; 5. Evaluasi koordinasi SPD menurut IEC 60364-4-44, Klausul 443 dan standar produk SPD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Empat beban pada satu rangkaian masing-masing memiliki arus bocor operasi terukur 2, 3, 4, dan 5 mA dengan arah serta karakteristik yang cukup serupa untuk perkiraan skalar. Jumlahnya 14 mA, yaitu sekitar 47% dari I<sub>Δn</sub> 30 mA; kondisi ini menyisakan margin terbatas terhadap perubahan beban dan transien, sehingga pembagian beban patut dievaluasi. Latihan: tiga perangkat masing-masing menyumbang 6 mA; hitung jumlah skalar dan tentukan apakah pembagian rangkaian layak dikaji untuk RCD 30 mA. Sumber: IEC 60364-4-44:2024, Klausul 443; IEC 61643-11 dan IEC 61643-12, persyaratan SPD sisi AC.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan prosedur pengujian formal arus bocor maupun penerimaan instalasi; hal tersebut termasuk Buku 28–33. Pemilihan SPD dan tata letak pemasangan lengkap berada di Buku 27. Tidak membahas ketentuan NEC/NFPA 70, gambaran umum seri IEC 60364, perbandingan NEC–IEC, atau definisi fundamental IEC 60364-1 (Buku 22–25).</p>
-  <h4>Keterkaitan</h4><p>Arus bocor kumulatif dipengaruhi oleh tipe RCD yang dipilih pada subbab B dan C serta sensitivitas pada subbab D. Peninjauan transien dan distribusi beban melengkapi koordinasi hulu-hilir pada subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menaikkan I<sub>Δn</sub> atau menonaktifkan RCD hanya untuk menghentikan trip tanpa menilai risiko dapat mengurangi proteksi yang diwajibkan. Mengabaikan kontribusi filter EMC dan akumulasi beberapa beban dapat membuat trip berulang tetap terjadi meskipun setiap perangkat secara individual tampak normal.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 20: Studi Kasus Terintegrasi dan Audit Kepatuhan IEC 60364-4 pada Instalasi Nyata</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan persyaratan IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1, IEC 60364-4-42:2024, IEC 60364-4-43:2023 Ed. 4.0, dan IEC 60364-4-44:2024 Ed. 3.0 pada empat studi kasus dan satu audit desain. Batas bahasan adalah proteksi keselamatan, bukan pemilihan dan pemasangan peralatan, pengujian instalasi, atau pembahasan NEC; rincian tersebut dirujuk ke buku terkait.</p>
+<p><strong>Catatan:</strong> Berbeda dari sistem TN, sistem TT mengandalkan jalur kembali arus gangguan melalui massa tanah sedangkan sistem IT mengisolasi titik sumber dari bumi. Bab ini mengupas syarat pemutusan RA × Ia ≤ 50 V pada sistem TT, kewajiban RCD pada TT, mekanisme gangguan bumi pertama dan kedua pada sistem IT, perangkat pemantau insulasi (IMD), serta strategi mempertahankan kontinuitas pasokan pada fasilitas kritis.</p>
 
   <details>
-  <summary><h3>A. Sirkit Akhir Hunian TN-C-S: Integrasi ADS, RCD, AFDD, dan SPD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguji koordinasi proteksi sengatan listrik, gangguan busur, dan tegangan lebih pada sirkit akhir 230 V TN-C-S.</p>
+  <summary><h3>A. Topologi dan Syarat ADS Sistem TT (RA × Ia ≤ 50 V)</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan lembar desain sirkit akhir yang menunjukkan waktu pemutusan ADS maksimum 0,4 s, pemeriksaan impedansi lintasan gangguan, fungsi RCD Tipe A 30 mA, pertimbangan AFDD, dan kebutuhan koordinasi SPD Tipe 2.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1, Table 41.1: TN pada U<sub>0</sub> 230 V memiliki waktu pemutusan maksimum 0,4 s untuk sirkit akhir; 2. Hubungan ADS TN Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub> dan pembuktian arus gangguan yang mengoperasikan alat proteksi dalam waktu yang disyaratkan; 3. Penggunaan RCD Tipe A 30 mA sebagai proteksi tambahan dengan pemutus arus lebih yang tetap memenuhi waktu ADS; 4. Pertimbangan AFDD menurut IEC 60364-4-42:2024 dan IEC 62606 serta koordinasi SPD Tipe 2 menurut IEC 60364-4-44:2024 Cl. 443 dan IEC 61643-11.</p>
-  <h4>Definisi &amp; notasi</h4><p>U<sub>0</sub> adalah tegangan nominal terhadap bumi, dalam volt (V); Z<sub>s</sub> adalah impedansi lintasan gangguan, dalam ohm (Ω); I<sub>a</sub> adalah arus yang menyebabkan alat proteksi bekerja dalam waktu yang ditentukan, dalam ampere (A); ADS adalah pemutusan suplai otomatis; RCD Tipe A mendeteksi arus sisa bolak-balik sinusoidal dan arus sisa berdenyut searah sesuai karakteristik perangkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan U<sub>0</sub> = 230 V dan batas waktu Table 41.1 sebesar 0,4 s; 2. Ambil I<sub>a</sub> dari karakteristik waktu-arus perangkat yang dipilih; 3. Periksa Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub> serta kecocokan waktu operasinya dengan 0,4 s; 4. Periksa fungsi proteksi tambahan RCD 30 mA, pertimbangkan AFDD sesuai risiko dan ketentuan 4-42, lalu tetapkan kebutuhan SPD berdasarkan penilaian 4-44 Cl. 443.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk Z<sub>s</sub> = 0,72 Ω dan I<sub>a</sub> = 300 A, Z<sub>s</sub> × I<sub>a</sub> = 216 V ≤ 230 V. Hasil ini memenuhi pemeriksaan hubungan ADS TN; desain masih harus memastikan kurva perangkat menunjukkan pemutusan tidak lebih dari 0,4 s. Latihan: hitung nilai maksimum Z<sub>s</sub> bila I<sub>a</sub> = 400 A pada U<sub>0</sub> = 230 V, lalu nyatakan pemeriksaan waktu yang harus dilakukan. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1, Table 41.1 dan persyaratan ADS TN; IEC 60364-4-42:2024 Cl. 421–423; IEC 60364-4-44:2024 Cl. 443.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode erection penghantar, pemilihan rinci produk AFDD/RCD/SPD, atau prosedur pengujian. Pemilihan dan pemasangan peralatan diserahkan ke Buku 27; verifikasi dan pengujian ke Buku 28–33. Arsitektur NEC tidak dibahas (Buku 22), demikian pula ikhtisar seri IEC 60364 (Buku 23), perbandingan NEC–IEC (Buku 24), dan definisi fundamental IEC 60364-1/IP (Buku 25).</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan persyaratan ADS dan waktu pemutusan yang telah diperkenalkan pada bab sebelumnya. Hasilnya menjadi masukan untuk studi panel distribusi TT pada Subbab B dan daftar periksa desain pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap label RCD 30 mA saja membuktikan pemutusan ADS 0,4 s tanpa memeriksa kondisi lintasan gangguan dan karakteristik operasi. Menganggap SPD Tipe 2 menggantikan proteksi arus lebih atau proteksi sengatan listrik, padahal fungsinya berbeda.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan mengapa sistem TT tidak dapat mengandalkan MCB biasa untuk proteksi gangguan bumi dan menghitung syarat RA × Ia ≤ 50 V. (Sumber: [S3], [S4])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada sistem TT, elektroda pembumian instalasi (RA) terpisah secara elektrik dari elektroda pembumian sumber trafo (RB).</li>
+    <li>Impedansi loop gangguan bumi didominasi oleh jumlah RA + RB yang biasanya bernilai puluhan ohm sehingga arus gangguan kecil.</li>
+    <li>Rumus wajib ADS sistem TT: RA × Ia ≤ 50 V (atau ≤ 25 V pada lokasi tertentu berisiko tinggi).</li>
+    <li>Seluruh BKT yang dilindungi oleh satu gawai proteksi yang sama wajib terhubung ke elektroda pembumian yang sama.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RA: Jumlah resistansi elektroda bumi instalasi dan penghantar pelindung PE menuju BKT (Ω).</li>
+    <li>RB: Resistansi elektroda pembumian titik netral transformator sumber (Ω).</li>
+    <li>Ia: Arus operasi yang memicu pemutusan gawai proteksi (umumnya I_Δn untuk RCD).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>RA × Ia ≤ 50 V; dengan U_L = 50 V AC (kering normal), untuk RCD 30 mA diperoleh RA_maks = 50 / 0,03 = 1.666 Ω, sedangkan untuk RCD 300 mA diperoleh RA_maks = 50 / 0,3 = 166,7 Ω.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah rumah sistem TT memiliki resistansi elektroda bumi RA = 40 Ω dan RB = 5 Ω pada U0 = 230 V. Hitung arus gangguan bumi jika terjadi kontak fase-BKT dan periksa apakah MCB 16 A tipe B (Ia = 80 A) dapat trip. Jawaban: I_f ≈ 230 / (40 + 5) = 5,11 A. Karena 5,11 A jauh di bawah 80 A, MCB tidak akan trip; tegangan bodi mencapai 5,11 × 40 = 204,4 V (fatal). Wajib memasang RCD!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip ADS sistem TT; tata cara penancapan batang elektroda dan pengukuran tahanan jenis tanah masuk Buku 27 / IEC 60364-6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan kaitan langsung antara batas U_L = 50 V (Bab 2) dengan pemilihan sensitivitas RCD (Bab 15).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sistem TT tanpa RCD hanya karena menganggap resistansi tanah 5 Ω sudah cukup membuat MCB 16 A memutus gangguan bumi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Panel Distribusi Komersial 400 V TT: RCD Selektif, Pembumian, dan Beban Lebih</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa proteksi gangguan bumi dan beban lebih pada panel distribusi TT dengan koordinasi RCD selektif 300 mA.</p>
+  <summary><h3>B. Waktu Pemutusan Sistem TT Menurut Tabel 41.1</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun pemeriksaan desain panel TT yang membuktikan hubungan R<sub>A</sub> × I<sub>a</sub> ≤ 50 V, memeriksa batas waktu pemutusan sirkit distribusi, dan memenuhi kriteria proteksi beban lebih.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1: hubungan ADS TT R<sub>A</sub> × I<sub>a</sub> ≤ 50 V; 2. Table 41.1: waktu maksimum sirkit distribusi TT 1 s; 3. Penggunaan RCD Tipe S 300 mA untuk koordinasi selektif dengan perangkat hilir, dengan verifikasi kurva dan fungsi proteksi yang dituju; 4. IEC 60364-4-42:2024 Cl. 425: penilaian risiko kebakaran akibat arus gangguan; 5. IEC 60364-4-43:2023 Cl. 431.4.2: I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> dan I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p>R<sub>A</sub> adalah jumlah resistans elektroda bumi dan penghantar proteksi terkait, dalam ohm (Ω); I<sub>a</sub> adalah arus operasi perangkat proteksi dalam ampere (A); I<sub>B</sub> adalah arus desain sirkit (A); I<sub>n</sub> adalah arus nominal perangkat proteksi (A); I<sub>Z</sub> adalah kemampuan hantar arus penghantar (A); I<sub>2</sub> adalah arus yang menjamin operasi perangkat proteksi dalam kondisi konvensional (A).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan skema TT dan tentukan R<sub>A</sub> serta karakteristik arus operasi RCD; 2. Verifikasi R<sub>A</sub> × I<sub>a</sub> ≤ 50 V; 3. Pastikan pemutusan sirkit distribusi memenuhi batas 1 s pada kondisi yang berlaku dan periksa selektivitas RCD 300 mA terhadap perangkat hilir; 4. Verifikasi I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> serta I<sub>2</sub> ≤ 1,45 × I<sub>Z</sub>, lalu dokumentasikan penilaian risiko kebakaran sesuai Cl. 425.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika R<sub>A</sub> = 80 Ω dan arus operasi yang digunakan dalam pemeriksaan adalah 0,30 A, maka R<sub>A</sub> × I<sub>a</sub> = 24 V ≤ 50 V. Untuk sirkit dengan I<sub>B</sub> = 32 A, I<sub>n</sub> = 32 A, I<sub>Z</sub> = 40 A, dan I<sub>2</sub> = 58 A, diperoleh 32 ≤ 32 ≤ 40 A serta 58 A ≤ 1,45 × 40 A = 58 A. Latihan: evaluasi batas R<sub>A</sub> untuk I<sub>a</sub> = 0,30 A dan periksa syarat beban lebih jika I<sub>2</sub> naik menjadi 60 A dengan I<sub>Z</sub> tetap 40 A. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1, Table 41.1 dan persyaratan ADS TT; IEC 60364-4-42:2024 Cl. 425; IEC 60364-4-43:2023 Cl. 431.4.2.</p>
-  <h4>Batas Cakupan</h4><p>Contoh ini tidak menggantikan pemilihan RCD, penentuan konstruksi elektroda, pemasangan, atau pengujian selektivitas di lapangan. Aspek pemilihan dan erection diserahkan ke Buku 27; verifikasi instalasi ke Buku 28–33. Batas lintas buku lainnya mengikuti cakupan Bab 20.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menerapkan ADS pada sistem TT setelah studi TN-C-S pada Subbab A. Pemeriksaan pembebanan dan arus gangguan menjadi prasyarat studi feeder motor pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan arus nominal RCD sebagai I<sub>a</sub> tanpa memeriksa karakteristik operasi perangkat dan konteks persyaratan ADS. Menganggap arus sisa 300 mA otomatis membuktikan selektivitas terhadap RCD hilir tanpa pemeriksaan kurva waktu-arus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan batas waktu pemutusan maksimum yang lebih ketat pada sistem TT dibandingkan sistem TN. (Sumber: [S4], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk sirkuit akhir U0 = 230 V AC pada sistem TT: t_maks = 0,2 s (lebih ketat daripada TN yang 0,4 s).</li>
+    <li>Untuk sirkuit akhir U0 = 400 V AC pada sistem TT: t_maks = 0,07 s.</li>
+    <li>Untuk sirkuit distribusi dan sirkuit akhir besar: t_maks sistem TT maksimum 1 s (dibandingkan TN 5 s).</li>
+    <li>Alasan pengetatan: saat gangguan TT terjadi, tegangan sentuh bodi mendekati penuh U0 karena pembagian tegangan RA/(RA+RB).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Pembagi tegangan bumi: Rasio RA / (RA + RB) yang menentukan seberapa besar tegangan sumber jatuh pada BKT instalasi.</li>
+    <li>RCD waktu tunda (Tipe S): RCD selektif di sisi distribusi yang masih mampu memenuhi batas t_maks ≤ 1 s pada sistem TT.</li>
+    <li>Sirkuit akhir TT: Sirkuit stopkontak dan beban tetap dengan batas waktu 0,2 s (U0 = 230 V).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan Tabel 41.1 (230 V AC): t_maks(TT akhir) = 0,2 s ≤ t_maks(TN akhir) = 0,4 s; t_maks(TT distribusi) = 1 s ≤ t_maks(TN distribusi) = 5 s.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: sebuah panel distribusi sistem TT 230/400 V dilengkapi RCD Tipe S di sisi hulu. Berapa batas waktu pemutusan maksimum untuk gangguan di sisi distribusi tersebut? Jawaban: berdasarkan Tabel 41.1 sistem TT, waktu pemutusan sirkuit distribusi maksimum 1 s (RCD Tipe S harus memutus ≤ 1 s pada arus gangguan).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai 0,2 s / 0,07 s / 1 s berlaku pada sistem AC standar; untuk jaringan DC khusus perlu merujuk Tabel 41.1 kolom DC.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menentukan kriteria waktu trip saat mengoordinasikan selektivitas RCD Tipe S di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas waktu pemutusan TN (0,4 s dan 5 s) untuk mengevaluasi lulus tidaknya komisioning instalasi sistem TT.</p>
   </details>
 
   <details>
-  <summary><h3>C. Feeder Motor VFD: Harmonika Triplen, RCD Tipe B, dan Ketahanan Termal Hubung Singkat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggabungkan pemeriksaan arus netral akibat harmonik, pemilihan fungsi deteksi arus sisa, dan ketahanan termal penghantar feeder.</p>
+  <summary><h3>C. Karakteristik Sistem IT dan Gangguan Bumi Pertama</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan perhitungan awal feeder motor VFD yang mencatat dampak harmonik triplen pada penghantar netral, alasan penggunaan RCD Tipe B bila sesuai karakteristik beban, serta pemeriksaan adiabatik hubung singkat.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-43:2023 Ed. 4.0: perhatikan arus harmonik triplen dalam penilaian penghantar netral dan proteksi arus lebih; 2. Tentukan karakteristik arus sisa yang dapat muncul pada VFD dan gunakan IEC 62423 untuk karakteristik RCD Tipe B; 3. Verifikasi ketahanan termal dengan I² × t ≤ k² × S²; 4. Gunakan nilai k Table 2 yang sesuai bahan, luas penampang, dan isolasi penghantar; 5. Koordinasikan hasil perhitungan terhadap proteksi arus lebih dan waktu pemutusan yang berlaku.</p>
-  <h4>Definisi &amp; notasi</h4><p>I adalah arus gangguan prospektif dalam ampere (A); t adalah waktu pemutusan dalam sekon (s); k adalah konstanta bahan dan isolasi dalam A·√s/mm²; S adalah luas penampang penghantar dalam mm²; I²t dan k²S² dinyatakan dalam A²·s. Harmonika triplen adalah komponen harmonik kelipatan tiga yang dapat saling menambah pada penghantar netral sistem tiga fase.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi konfigurasi VFD dan karakteristik arus sisa yang mungkin timbul; 2. Tentukan arus fase dan netral dengan memperhitungkan harmonik triplen, bukan hanya arus fundamental; 3. Pilih k dari IEC 60364-4-43:2023 Table 2 sesuai bahan, isolasi, dan ukuran penghantar; 4. Hitung I² × t dan bandingkan dengan k² × S² untuk setiap penghantar yang perlu diperiksa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penghantar tembaga XLPE 25 mm² memiliki k = 143. Untuk arus gangguan 5 kA dan waktu pemutusan 0,4 s, I²t = 5.000² × 0,4 = 10.000.000 A²·s; k²S² = 143² × 25² = 12.780.625 A²·s. Karena 10.000.000 ≤ 12.780.625 A²·s, pemeriksaan adiabatik terpenuhi untuk asumsi tersebut. Latihan: ulangi pemeriksaan untuk penghantar aluminium PVC 25 mm² dengan k = 76, arus 3 kA, dan waktu pemutusan 0,5 s. Sumber: IEC 60364-4-43:2023 Ed. 4.0, persyaratan netral dan harmonik serta Table 2; IEC 62423 untuk RCD Tipe B.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan tata letak kabel, metode pemasangan, derating rinci, atau pengaturan parameter VFD; aspek pemilihan dan erection dirujuk ke Buku 27. Pengukuran harmonik dan verifikasi akhir dirujuk ke Buku 28–33. Batas lintas buku lainnya mengikuti cakupan Bab 20.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini memakai prinsip proteksi beban lebih dari Subbab B dan memperluasnya ke beban dengan konverter daya. Hasil perhitungan arus gangguan dan perlindungan transien menjadi masukan bagi studi PV dan EV pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan harmonik triplen sehingga arus penghantar netral dan kebutuhan proteksinya dinilai terlalu rendah. Menggunakan nilai k untuk bahan atau jenis isolasi yang berbeda dari penghantar aktual, sehingga kapasitas termal hasil hitung tidak sah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami mengapa sistem IT tetap boleh beroperasi saat terjadi satu gangguan bumi tunggal dan syarat RA × Id ≤ 50 V. (Sumber: [S5], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada sistem IT, seluruh bagian aktif terisolasi dari bumi (atau dihubungkan ke bumi melalui impedansi tinggi).</li>
+    <li>Ketika gangguan bumi pertama terjadi, arus gangguan (Id) sangat kecil karena hanya mengalir lewat kapasitansi bocor kabel ke tanah.</li>
+    <li>Pemutusan otomatis TIDAK diwajibkan pada gangguan pertama bila syarat RA × Id ≤ 50 V terpenuhi.</li>
+    <li>Keunggulan utama: kontinuitas pasokan tetap terjaga untuk ruang operasi rumah sakit, kapal, atau lini produksi kritis.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Sistem IT: Sistem tenaga yang titik netralnya terisolasi dari bumi atau dibumikan lewat impedansi tinggi.</li>
+    <li>Id: Arus gangguan bumi pertama (*first-fault current*) yang nilainya ditentukan oleh kapasitansi total jaringan dan impedansi pentanahan.</li>
+    <li>Gangguan pertama (*first fault*): Kegagalan isolasi awal antara satu fase (atau netral) terhadap BKT/bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat keamanan gangguan pertama IT: RA × Id ≤ 50 V (atau ≤ 25 V pada lokasi khusus tertentu); bila terpenuhi, sistem cukup membunyikan alarm tanpa trip.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah instalasi sistem IT industri memiliki arus kapasitif gangguan pertama Id = 0,4 A dan resistansi elektroda bumi BKT RA = 25 Ω. Periksa apakah tegangan sentuh masih aman saat gangguan pertama terjadi. Jawaban: U_sentuh = RA × Id = 25 × 0,4 = 10 V ≤ 50 V, sehingga aman dan operasi boleh dilanjutkan sambil mencari titik gangguan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip sistem IT umum sesuai Part 4-41; ketentuan khusus ruang medis grup 2 mengacu IEC 60364-7-710.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat untuk memahami fungsi perangkat IMD (subbab D) dan risiko gangguan kedua (subbab E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan alarm gangguan bumi pertama sistem IT aktif berhari-hari tanpa pelacakan perbaikan sehingga rentan berubah menjadi gangguan ganda.</p>
   </details>
 
   <details>
-  <summary><h3>D. PV Rooftop dan Pengisi Daya EV: SPD DC dan Batas Arus Lebih Paralel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menata pemeriksaan proteksi tegangan lebih transien pada sisi AC/DC dan batas proteksi arus lebih untuk cabang PV paralel.</p>
+  <summary><h3>D. Perangkat Pemantau Insulasi (IMD) dan Pelaporan Alarm</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun matriks titik proteksi untuk sistem PV rooftop dan pengisi daya EV, menghitung arus gabungan cabang PV, serta mengidentifikasi kebutuhan koordinasi SPD AC dan DC berdasarkan penilaian risiko dan konfigurasi sistem.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-44:2024 Ed. 3.0 Cl. 443: penilaian proteksi terhadap tegangan lebih transien pada sistem AC dan DC; 2. Rujuk IEC 61643-11 untuk SPD AC dan IEC 61643-12 untuk prinsip pemilihan serta penerapan SPD AC; 3. Tetapkan kebutuhan dan lokasi SPD DC berdasarkan konfigurasi PV serta karakteristik sistem DC yang relevan; 4. IEC 60364-4-43:2023: periksa arus lebih akibat kontribusi gabungan cabang paralel dan koordinasi perangkat proteksi; 5. Pisahkan fungsi SPD dari proteksi arus lebih dan proteksi gangguan bumi.</p>
-  <h4>Definisi &amp; notasi</h4><p>I<sub>sc</sub> adalah arus hubung singkat cabang PV dalam ampere (A); n adalah jumlah cabang paralel; U<sub>oc</sub> adalah tegangan rangkaian terbuka dalam volt (V); SPD adalah perangkat proteksi tegangan lebih; DC adalah arus searah dan AC adalah arus bolak-balik. Nilai desain PV harus mengikuti data modul dan persyaratan sistem yang berlaku.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Petakan antarmuka PV DC, konverter, jaringan AC, dan pengisi daya EV; 2. Lakukan penilaian Cl. 443 untuk kebutuhan proteksi transien dan tentukan koordinasi SPD AC/DC berdasarkan konfigurasi aktual; 3. Hitung kontribusi arus gabungan cabang paralel dengan I<sub>gabungan</sub> = n × I<sub>sc</sub> sebagai pemeriksaan awal; 4. Bandingkan arus yang mungkin mengalir ke cabang terganggu dengan kemampuan penghantar dan karakteristik proteksi arus lebih yang dirancang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: susunan empat cabang paralel dengan I<sub>sc</sub> tiap cabang 12 A menghasilkan pemeriksaan arus gabungan 4 × 12 A = 48 A. Angka 48 A merupakan kontribusi gabungan awal, bukan nilai otomatis untuk menetapkan rating sekering; evaluasi akhir harus memasukkan data modul, arus balik yang mungkin, perangkat proteksi, dan batas penghantar. Latihan: hitung arus gabungan awal untuk enam cabang dengan I<sub>sc</sub> 10,5 A per cabang, lalu sebutkan dua data desain yang masih diperlukan sebelum menetapkan proteksi cabang. Sumber: IEC 60364-4-44:2024 Ed. 3.0 Cl. 443; IEC 61643-11 dan IEC 61643-12; IEC 60364-4-43:2023 Ed. 4.0.</p>
-  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan desain lengkap sistem PV, pemasangan SPD, spesifikasi pengisi daya EV, atau prosedur pengujian. Pemilihan dan erection peralatan diserahkan ke Buku 27; verifikasi instalasi ke Buku 28–33. Batas lintas buku lainnya mengikuti cakupan Bab 20.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggunakan pemeriksaan arus lebih dari Subbab B dan C serta menambahkan penilaian transien menurut 4-44. Hasil seluruh studi kasus dirangkum dalam daftar periksa audit Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap keberadaan SPD saja membuktikan seluruh sistem terlindungi tanpa menilai konfigurasi, titik pemasangan, dan koordinasi sisi AC/DC. Menetapkan rating proteksi cabang hanya dari hasil n × I<sub>sc</sub> tanpa mempertimbangkan arus balik yang mungkin dan data desain sistem.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan peran Insulation Monitoring Device (IMD) untuk mendeteksi penurunan resistansi isolasi sejak dini pada sistem IT. (Sumber: [S5])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kewajiban pemasangan IMD sesuai IEC 61557-8 ketika sistem IT didesain untuk tidak trip pada gangguan pertama.</li>
+    <li>IMD terus-menerus memantau resistansi insulasi antara bagian aktif dan bumi menggunakan sinyal uji DC/frekuensi rendah.</li>
+    <li>Indikasi gangguan pertama wajib berupa sinyal audio dan/atau visual yang jelas serta ditempatkan di area yang dipantau personel.</li>
+    <li>Pelacakan lokasi gangguan (*insulation fault location system* / IFLS) membantu mempercepat perbaikan tanpa memutus daya.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IMD (*Insulation Monitoring Device*): Perangkat aktif yang memantau resistansi isolasi keseluruhan jaringan IT terhadap bumi.</li>
+    <li>IFLS (*Insulation Fault Location System*): Sistem pelacak otomatis yang menunjukkan sirkuit mana tempat terjadinya gangguan bumi pertama.</li>
+    <li>Ambang pra-alarm: Nilai resistansi insulasi awal (misal 100 kΩ) sebelum jatuh ke ambang alarm utama (misal 50 kΩ).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan respons IMD: jika R_isolasi &lt; R_alarm, sistem wajib mengeluarkan sinyal audio/visual dan memicu protokol perbaikan dalam waktu sesingkat mungkin.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada fasilitas IT data center, nilai R_isolasi turun perlahan dari 500 kΩ ke 40 kΩ akibat kelembapan di satu rak server. Jika ambang alarm IMD disetel 50 kΩ, tindakan apa yang wajib dilakukan operator? Jawaban: alarm harus berbunyi, operator mengisolasi sirkuit terdampak secara terencana (tanpa memutus beban lain) dan memperbaiki isolasi sebelum terjadi gangguan kedua.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas fungsi pemantauan IMD pada sistem IT; bukan panduan instalasi perangkat keras pengawasan gedung (BMS).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjamin agar keunggulan kontinuitas sistem IT di subbab C tidak berubah menjadi bahaya laten pada gangguan ganda.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan tombol buzzer alarm IMD secara permanen karena dianggap mengganggu tanpa pernah memperbaiki sumber kebocoran isolasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Daftar Periksa Audit Desain Terpadu IEC 60364-4 Sebelum Erection</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyediakan gerbang tinjauan dokumen desain lintas 4-41, 4-42, 4-43, dan 4-44 sebelum pekerjaan diserahkan ke tahap erection.</p>
+  <summary><h3>E. Gangguan Bumi Ganda pada Sistem IT dan Syarat Pemutusan</h3></summary>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghasilkan daftar periksa audit dengan status lulus, belum lulus, atau tidak berlaku untuk setiap persyaratan yang diterapkan, dilengkapi bukti desain, nilai hitung, dan penanggung jawab tindak lanjut.</p>
-  <h4>Poin bahasan</h4><p>1. IEC 60364-4-41: catat sistem pembumian, hubungan ADS, waktu pemutusan Table 41.1, dan asumsi U<sub>0</sub>; 2. IEC 60364-4-42: catat penilaian kebakaran, kondisi BE2, evakuasi, aset kritis, luka bakar, panas berlebih, arus gangguan penyebab kebakaran Cl. 425, serta risiko busur internal rakitan panel Cl. 427; 3. IEC 60364-4-43: audit proteksi beban lebih, netral dan harmonik, serta ketahanan adiabatik; 4. IEC 60364-4-44: audit TOV Cl. 442, tegangan lebih transien Cl. 443, EMI dan bonding Cl. 444, serta tegangan kurang Cl. 445; 5. Tutup semua temuan desain sebelum paket diserahkan untuk erection dan verifikasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Temuan adalah ketidaksesuaian atau bukti desain yang belum lengkap; status lulus berarti bukti memenuhi kriteria yang ditetapkan, belum lulus berarti ada tindakan terbuka, dan tidak berlaku berarti dasar pengecualiannya dicatat. TOV adalah tegangan lebih sementara; EMI adalah gangguan elektromagnetik; BE2 adalah klasifikasi kondisi bahaya terkait kebakaran menurut konteks standar yang berlaku.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan daftar sirkit dan kondisi desain yang menjadi lingkup audit; 2. Cocokkan setiap sirkit dengan persyaratan 4-41, 4-42, 4-43, dan 4-44 yang berlaku; 3. Tinjau bukti hitung, asumsi, kurva proteksi, dan kesesuaian antarperangkat; 4. Catat temuan, pemilik tindakan, tenggat, serta bukti penutupan; jangan serahkan temuan keselamatan yang belum ditutup ke tahap erection.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: audit sirkit TN 230 V menemukan Z<sub>s</sub> = 0,90 Ω dan I<sub>a</sub> = 300 A. Hasil kali 270 V melebihi U<sub>0</sub> = 230 V, sehingga hubungan Z<sub>s</sub> × I<sub>a</sub> ≤ U<sub>0</sub> tidak terpenuhi; auditor mencatat temuan belum lulus dan meminta revisi desain atau pemilihan proteksi yang membuktikan pemutusan sesuai batas 0,4 s sebelum paket diteruskan. Latihan: buat tiga butir bukti audit untuk Cl. 443 pada instalasi yang memiliki PV DC dan pengisi daya EV AC. Sumber: IEC 60364-4-41:2005+AMD1:2017 CSV Ed. 5.1, Table 41.1 dan ADS TN; IEC 60364-4-42:2024 Cl. 421–427; IEC 60364-4-43:2023 Cl. 431.4.2 dan Table 2; IEC 60364-4-44:2024 Cl. 442–445.</p>
-  <h4>Batas Cakupan</h4><p>Daftar ini adalah audit desain, bukan instruksi pemasangan atau sertifikat verifikasi. Tahap pemilihan dan erection peralatan dirujuk ke Buku 27; inspeksi, pengujian, dan verifikasi ke Buku 28–33. Pembahasan NEC, gambaran umum seri IEC 60364, perbandingan NEC–IEC, serta definisi fundamental IEC 60364-1/IP tetap di luar cakupan sesuai Buku 22–25.</p>
-  <h4>Keterkaitan</h4><p>Subbab ini menggabungkan hasil Subbab A sampai D dan menutup alur desain Bab 20. Paket yang telah lulus audit menjadi masukan bagi tahap erection pada Buku 27, kemudian dilanjutkan dengan verifikasi sesuai Buku 28–33.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah status temuan menjadi lulus hanya karena tindakan direncanakan, tanpa bukti perhitungan atau revisi dokumen. Menganggap audit desain menggantikan inspeksi dan pengujian setelah pemasangan, padahal tahap tersebut memiliki tujuan dan bukti verifikasi tersendiri.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung syarat impedansi loop saat dua fase berbeda mengalami gangguan bumi bersamaan pada sistem IT. (Sumber: [S5], [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat gangguan bumi kedua terjadi pada fase berbeda, tercipta hubung singkat fase-ke-fase melalui jaringan PE (atau tanah).</li>
+    <li>Jika seluruh BKT terhubung ke satu sistem PE bersama (interkoneksi), perilaku gangguan menyerupai sistem TN.</li>
+    <li>Rumus gangguan kedua tanpa penghantar netral (IT 3 kawat): 2 × Zs × Ia ≤ U (di mana U adalah tegangan antar-fase).</li>
+    <li>Jika penghantar netral ikut didistribusikan (IT 4 kawat): berlaku 2 × Zs × Ia ≤ U0 (lebih ketat karena tegangan lebih rendah).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Gangguan ganda (*double fault*): Dua gangguan isolasi simultan pada dua penghantar aktif berbeda terhadap BKT atau bumi.</li>
+    <li>U: Tegangan nominal antar-fase (misal 400 V pada sistem 230/400 V).</li>
+    <li>Faktor 2: Menggambarkan bahwa jalur arus gangguan ganda melintasi dua sirkuit loop paralel sebelum kembali ke sumber.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sistem IT (BKT saling terhubung): tanpa netral berlaku Zs ≤ U / (2 × Ia); dengan netral berlaku Zs ≤ U0 / (2 × Ia).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sistem IT 230/400 V tanpa netral didistribusikan dengan MCB 16 A tipe B (Ia = 80 A). Hitung batas Zs maksimum tiap sirkuit agar aman bila terjadi gangguan ganda. Jawaban: Zs_maks = U / (2 × Ia) = 400 / (2 × 80) = 400 / 160 = 2,50 Ω. (Jika netral ikut didistribusikan, batas turun menjadi 230 / 160 = 1,44 Ω).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jika BKT tidak terhubung ke satu sistem pembumian bersama, maka syarat gangguan ganda mengikuti prinsip sistem TT (RA × Ia ≤ 50 V).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keseragaman logika loop impedansi antara sistem TN (Bab 4) dan gangguan ganda IT.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tegangan U = 400 V pada rumus gangguan ganda IT padahal sirkuit tersebut mendistribusikan penghantar netral (seharusnya U0 = 230 V).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Koordinasi RCD dan Kontinuitas Daya pada Sistem TT vs IT</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan strategi pemilihan proteksi gangguan bumi antara sistem TT dan IT untuk menyeimbangkan keselamatan dan keandalan. (Sumber: [S3], [S5])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sistem TT mengorbankan kontinuitas pada gangguan pertama demi kesederhanaan dan keamanan instan via RCD.</li>
+    <li>Sistem IT memaksimalkan kontinuitas pada gangguan pertama namun menuntut disiplin pemeliharaan IMD dan anggaran lebih tinggi.</li>
+    <li>Pada sistem TT yang memiliki banyak beban sensitif, pemisahan grup sirkuit akhir dengan RCBO mencegah pemadaman total satu gedung.</li>
+    <li>Kapan harus memilih TT (hunian/komersial umum di jaringan tertentu) vs IT (ruang medis kritis, proses kontinu industri).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Kontinuitas pasokan: Kemampuan instalasi mempertahankan energi listrik pada beban penting saat terjadi gangguan tunggal.</li>
+    <li>RCBO (*Residual Current Breaker with Overcurrent*): Perangkat gabungan RCD dan MCB dalam satu modul untuk tiap sirkuit akhir.</li>
+    <li>Grup terpisah: Pembagian panel ke beberapa sub-kelompok RCD agar satu gangguan hanya memutus area kecil.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Matriks keputusan arsitektur: jika biaya pemadaman sesaat sangat tinggi (medis/proses kontinu) → pilih IT + IMD; jika kesederhanaan &amp; biaya awal rendah menjadi prioritas → pilih TT + RCD selektif/RCBO.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: bandingkan solusi proteksi untuk (a) rumah tinggal 1 lantai dengan sumber PLN sistem TT dan (b) ruang bedah rumah sakit. Jawaban: (a) rumah tinggal ideal memakai TT dengan RCBO per grup atau RCD 30 mA terpisah; (b) ruang bedah mewajibkan sistem IT medis terisolasi dengan IMD dan alarm visual/audio di ruang kontrol.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas tata cara perancangan transformator isolasi medis secara fisik (IEC 60364-7-710).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan ADS lintas sistem pembumian (TN, TT, IT) sebelum masuk ke proteksi non-ADS di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih sistem IT untuk bangunan umum yang tidak memiliki teknisi pemeliharaan siaga 24 jam sehingga gangguan pertama dibiarkan tanpa tindak lanjut.</p>
+  </details>
+
 </details>
 
+<details>
+<summary><h2>Bab 6: Isolasi Ganda, Separasi Listrik, SELV, PELV, dan Proteksi Tambahan</h2></summary>
 
-<h2>Daftar Pustaka dan Standar Acuan Primer</h2>
-<ol>
-<li><strong>IEC 60364-4-41:2005+AMD1:2017 CSV (Ed. 5.1)</strong> — <em>Low-voltage electrical installations — Part 4-41: Protection for safety — Protection against electric shock</em>. IEC Technical Committee 64 (acuan Tabel 41.1, ADS TN/TT/IT, SELV/PELV, separasi listrik, RCD proteksi tambahan, Annex A–D).</li>
-<li><strong>IEC 60364-4-42:2024 (Ed. 4.0, terbit 22 November 2024)</strong> — <em>Low-voltage electrical installations — Part 4-42: Protection for safety — Protection against thermal effects</em>. Menggantikan edisi 2010+AMD1:2014; mencakup adopsi definisi ISO 13943:2023, Cl. 421–424, Cl. 425 baru (kebakaran akibat arus gangguan), dan Cl. 427 baru (busur internal rakitan panel).</li>
-<li><strong>IEC 60364-4-43:2023 (Ed. 4.0)</strong> — <em>Low-voltage electrical installations — Part 4-43: Protection for safety — Protection against overcurrent</em>. Menggantikan edisi 2008; mencakup restrukturisasi ADS sebagai metode utama, kriteria beban lebih Cl. 431.4.2, proteksi netral/harmonik triplen, persamaan adiabatik $I^2 t \le k^2 S^2$, dan Tabel 2 konstanta $k$.</li>
-<li><strong>IEC 60364-4-44:2024 (Ed. 3.0, terbit 19 Desember 2024)</strong> — <em>Low-voltage electrical installations — Part 4-44: Protection for safety — Protection against voltage disturbances and electromagnetic disturbances</em>. Menggantikan 2007+AMD1:2015+AMD2:2018; mencakup TOV (Cl. 442), surja transien &amp; pembaruan DC SPD (Cl. 443), EMI/mesh bonding (Cl. 444), dan undervoltage (Cl. 445).</li>
-<li><strong>IEC 61140</strong> — <em>Protection against electric shock — Common aspects for installation and equipment</em> (terminologi proteksi dasar, gangguan, dan tambahan).</li>
-<li><strong>IEC 61008-1 / IEC 61009-1 / IEC 62423 / IEC 60755</strong> — Persyaratan produk RCCB, RCBO, RCD Tipe F &amp; Tipe B, serta prinsip umum gawai arus sisa.</li>
-<li><strong>IEC 62606</strong> — <em>General requirements for arc fault detection devices (AFDD)</em>.</li>
-<li><strong>IEC 60898-1 / IEC 60947-2 / IEC 60269</strong> — Karakteristik MCB rumah tangga, MCCB/ACB industri, dan sekering tegangan rendah (gG/aM).</li>
-<li><strong>IEC 61643-11 / IEC 61643-12</strong> — Persyaratan pengujian, pemilihan, dan koordinasi SPD tegangan rendah AC/DC.</li>
-<li><strong>IEC 61439-2 / IEC 61439-6 / IEC TS 63107:2020 / IEC TR 61641</strong> — Rakitan panel tegangan rendah dan mitigasi busur internal.</li>
-<li><strong>IEC 61557-8 / IEC 61557-9</strong> — Perangkat pemantau isolasi (IMD) dan sistem pelokasi gangguan isolasi (IFLS) untuk sistem IT.</li>
-<li><strong>IEC 60598-2-24 / IEC 61558-2-6 / ISO 13943:2023</strong> — Luminer suhu permukaan terbatas, transformator pemisah/keselamatan, dan kosakata keselamatan kebakaran.</li>
-</ol>
+<p><strong>Catatan:</strong> Tidak semua aplikasi dapat mengandalkan pemutusan otomatis ADS. Bab ini mengulas tiga metode proteksi non-ADS resmi menurut Part 4-41 — isolasi ganda/diperkuat (Kelas II), separasi listrik, dan sistem tegangan ekstra rendah SELV/PELV — serta dua proteksi tambahan penting: RCD ≤ 30 mA (Klausul 415.1) dan ikatan ekuipotensial suplemen lokal (Klausul 415.2).</p>
 
+  <details>
+  <summary><h3>A. Isolasi Ganda atau Diperkuat (Peralatan Kelas II)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cara kerja proteksi dua lapis isolasi independen yang meniadakan kebutuhan penghantar pelindung PE pada peralatan Kelas II. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi isolasi dasar (*basic insulation*) ditambah isolasi suplemen (*supplementary insulation*), atau satu lapis isolasi diperkuat (*reinforced insulation*).</li>
+    <li>Ditandai dengan simbol dua kotak konsentris (kotak di dalam kotak) pada pelat nama peralatan.</li>
+    <li>Bagian konduktif di balik isolasi tambahan DILARANG dihubungkan ke penghantar pelindung PE agar tidak mengimpor potensial gangguan.</li>
+    <li>Penerapan pada selungkup panel isolasi plastik (Kelas II setara) untuk mencegah risiko sentuh saat kabel internal terlepas.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Isolasi suplemen: Lapisan isolasi kedua yang independen dari isolasi dasar sebagai proteksi gangguan.</li>
+    <li>Isolasi diperkuat: Satu lapis isolasi tunggal yang memiliki kekuatan dielektrik dan mekanik setara isolasi ganda.</li>
+    <li>Peralatan Kelas II: Peralatan listrik yang proteksi sengatannya bertumpu pada isolasi ganda/diperkuat tanpa koneksi bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan validasi Kelas II: proteksi = (isolasi dasar) + (isolasi suplemen) ATAU (isolasi diperkuat); koneksi PE ke bodi Kelas II = DILARANG.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang teknisi memasang panel lampu taman berbahan polikarbonat Kelas II, lalu tetap menarik kabel PE dari luar dan membautkannya ke pelat dudukan dalam panel yang tertutup. Evaluasi tindakannya. Jawaban: tidak tepat untuk membumikan bagian internal yang dirancang terisolasi ganda karena dapat membawa tegangan gangguan dari sistem luar ke dalam selungkup.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip IEC 60364-4-41 Klausul 412; standar uji mekanik/dielektrik selungkup peralatan masuk ranah standar produk (misal IEC 61439).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pilihan utama saat lokasi tidak memungkinkan penanaman elektroda bumi rendah seperti peralatan genggam portabel.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kabel listrik Kelas I dengan sekrup logam yang menembus bodi plastik Kelas II sehingga merusak integritas isolasi ganda.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Separasi Listrik: Satu Beban vs Multi-Beban Terisolasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan syarat keamanan sumber terisolasi (transformator pemisah) agar sentuh tunggal pada sekunder tidak membentuk loop arus lewat bumi. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumber daya harus terisolasi dari bumi melalui transformator pemisah (IEC 61558-2-4) atau sumber berkeamanan setara.</li>
+    <li>Sisi sekunder tidak boleh dihubungkan ke bumi pada titik mana pun, dan tegangan nominal sekunder ≤ 500 V AC.</li>
+    <li>Untuk satu peralatan tunggal: panjang kabel fleksibel dibatasi dan tidak ada risiko gangguan ganda.</li>
+    <li>Untuk beberapa peralatan sekaligus (area khusus): seluruh BKT sekunder wajib diikat bersama dengan ikatan ekuipotensial lokal tak dibumikan (tanpa koneksi PE).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Separasi listrik (*electrical separation*): Ukuran proteksi yang memisahkan sirkuit sekunder dari sistem suplai primer dan dari bumi.</li>
+    <li>Transformator pemisah (*isolating transformer*): Trafo dengan isolasi ganda/diperkuat antara belitan primer dan sekunder.</li>
+    <li>Ikatan ekuipotensial tak dibumikan: Penghantar penyama potensial antar BKT lokal yang sengaja diisolasi dari bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar separasi: I_gangguan_ke_bumi ≈ 0 (bila kapasitansi bocor sekunder dijaga kecil); jika tegangan U ≤ 500 V AC maka panjang kabel dibatasi agar produk U × L ≤ 100.000 V·m (dan L ≤ 500 m).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah bengkel pemeliharaan memakai trafo pemisah 230 V AC untuk menyuplai peralatan uji terpisah. Berapa panjang kabel sekunder maksimum menurut kriteria praktis U × L ≤ 100.000 V·m? Jawaban: L_maks = 100.000 / 230 = 434,8 m (praktiknya jauh lebih pendek, biasanya beberapa meter saja untuk satu beban).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip separasi listrik standar; pengaplikasian pada lokasi konduktif sempit atau kamar mandi tunduk pada IEC 60364-7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar konseptual bagi stopkontak alat cukur kamar mandi (*shaver socket*) dan meja uji laboratorium.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan salah satu kutub sekunder trafo pemisah ke terminal bumi atau menggunakan stopkontak dengan pin PE yang terhubung ke panel luar.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Sistem SELV (Separated Extra-Low Voltage)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan syarat ketat sistem SELV agar tegangan ekstra rendah benar-benar aman meski disentuh langsung pada kondisi normal maupun gangguan. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas tegangan nominal SELV: ≤ 50 V AC rms atau ≤ 120 V DC bebas riak.</li>
+    <li>Sumber daya wajib berupa transformator keselamatan (IEC 61558-2-6), generator terpisah, atau baterai independen.</li>
+    <li>Sirkuit SELV dan seluruh BKT-nya DILARANG dihubungkan ke bumi maupun ke penghantar PE sirkuit lain.</li>
+    <li>Steker dan stopkontak SELV wajib tidak kompatibel dengan stopkontak tegangan 230 V biasa.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>SELV: Sistem tegangan ekstra rendah yang terpisah secara elektrik dari bumi dan dari sirkuit tegangan lebih tinggi.</li>
+    <li>Transformator keselamatan (*safety isolating transformer*): Trafo khusus yang dirancang memberi pemisahan penuh pada tegangan ekstra rendah.</li>
+    <li>Pemisahan protektif: Isolasi ganda atau layar logam dibumikan antara belitan primer tegangan rendah dan sekunder ekstra rendah.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Validasi SELV = (U ≤ 50 V AC atau ≤ 120 V DC) ∧ (Sumber aman) ∧ (Isolasi penuh dari bumi) ∧ (Plug tidak kompatibel 230 V).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang kontraktor menyambungkan lampu bawah air kolam renang 12 V AC menggunakan trafo kontrol biasa (*autotransformer*) dan menghubungkan satu kutub 12 V ke tanah. Apakah ini sah disebut SELV? Jawaban: TIDAK; *autotransformer* tidak memberi isolasi galvanis dari 230 V dan koneksi kutub ke tanah melanggar syarat isolasi SELV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pada area kolam renang/kamar mandi zona 0, batas SELV diturunkan lagi menjadi 12 V AC / 30 V DC sesuai IEC 60364-7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi solusi proteksi tertinggi dibandingkan PELV (subbab D) untuk lokasi basah kritis.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan kabel SELV 24 V di dalam satu saluran tertutup bersama kabel 230 V tanpa isolasi memadai atau pemisah fisik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Sistem PELV (Protective Extra-Low Voltage)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan PELV dari SELV dan menjelaskan kapan pembumian satu sisi tegangan ekstra rendah diperbolehkan untuk fungsi kendali. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas tegangan nominal sama dengan SELV: ≤ 50 V AC rms atau ≤ 120 V DC bebas riak.</li>
+    <li>Sumber daya tetap memakai transformator keselamatan yang terisolasi penuh dari jaringan 230/400 V.</li>
+    <li>Perbedaan utama: salah satu kutub sekunder atau BKT PELV dihubungkan ke bumi (misalnya negatif 24 V DC ke terminal PE panel PLC).</li>
+    <li>Dalam lingkungan kering normal dengan tegangan ≤ 25 V AC / ≤ 60 V DC, proteksi dasar tidak wajib untuk bagian aktif tertentu.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>PELV: Sistem tegangan ekstra rendah yang memiliki pemisahan protektif dari sumber tegangan tinggi namun terhubung ke bumi untuk alasan fungsional.</li>
+    <li>0 V referensi: Titik negatif catu daya DC yang dibumikan agar sinyal sensor dan PLC memiliki referensi tegangan stabil.</li>
+    <li>Batas tanpa proteksi dasar: ≤ 25 V AC atau ≤ 60 V DC bebas riak di lokasi kering normal.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan cepat: SELV = ELV + sumber aman + TERAPUNG dari bumi; PELV = ELV + sumber aman + DIBUMIKAN di satu titik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: panel kendali mesin industri menggunakan catu daya 24 V DC yang kutub negatifnya (0 V) dihubungkan ke terminal PE guna menghindari interferensi sinyal analog. Apa klasifikasi sistem tersebut? Jawaban: PELV (bukan SELV), karena memiliki referensi bumi yang sah dan aman selama catu daya bersertifikat pemisahan protektif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>PELV tidak disarankan untuk area terendam air atau ruang basah kritis tempat risiko kontak tubuh total sangat tinggi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Banyak diterapkan pada sistem kendali otomasi dan catu daya sensor di pabrik (terkait EMI pada Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut catu daya 24 V DC yang kutub negatifnya dibumikan sebagai sistem SELV, atau memakai PELV di dalam kolam renang.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Proteksi Tambahan: RCD dengan IΔn ≤ 30 mA (Klausul 415.1)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami fungsi, batasan waktu trip, dan daftar sirkuit wajib yang memerlukan proteksi tambahan RCD ≤ 30 mA. (Sumber: [S3], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>RCD I_Δn ≤ 30 mA memberikan perlindungan tambahan saat proteksi dasar/gangguan gagal atau akibat kelalaian pengguna.</li>
+    <li>Wajib untuk sirkuit stopkontak umum ≤ 32 A (yang digunakan oleh orang awam BA1) dan peralatan bergerak luar ruang ≤ 32 A.</li>
+    <li>Wajib pula untuk sirkuit penerangan pada hunian/domestik menurut edisi amandemen IEC 60364-4-41:2005+AMD1:2017.</li>
+    <li>Pada arus uji 5 × I_Δn (150 mA), RCD tipe instan wajib memutus arus dalam waktu ≤ 40 ms agar tidak masuk zona fibrilasi AC-4.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Proteksi tambahan (*additional protection*): Pengaman cadangan untuk mencegah kematian ketika seseorang menyentuh langsung konduktor aktif.</li>
+    <li>I_Δn ≤ 30 mA: Ambang arus sisa pengenal maksimum untuk proteksi sengatan manusia langsung.</li>
+    <li>40 ms: Batas waktu pemutusan maksimum pada arus sisa 5 × I_Δn (150 mA) untuk RCD instan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas kinerja RCD 30 mA (IEC 61008/61009): pada I_Δ = 1 × I_Δn (30 mA) → t ≤ 300 ms; pada 5 × I_Δn (150 mA) → t ≤ 40 ms; non-trip ≤ 0,5 × I_Δn (15 mA).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: hasil uji alat *RCD tester* pada sirkuit stopkontak dapur menunjukkan trip pada 24 mA (dalam 28 ms pada 150 mA). Apakah RCD lulus uji? Jawaban: LULUS, karena 24 mA berada dalam rentang kerja sah 15 mA s.d. 30 mA (0,5–1 × I_Δn) dan waktu trip 28 ms ≤ 40 ms.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>RCD 30 mA tidak boleh menggantikan isolasi dasar, penghalang IP2X, atau penghantar PE; tidak melindungi dari sentuh bersamaan fase-ke-netral.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar langsung ke pembahasan pemilihan tipe gelombang AC/A/F/B di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan RCD waktu tunda (Tipe S) ber-rating 30 mA untuk proteksi tambahan, padahal waktu tripnya melampaui batas 40 ms.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Ikatan Ekuipotensial Suplemen Lokal (Klausul 415.2)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung syarat resistansi ikatan ekuipotensial lokal agar beda potensial antar logam yang dapat disentuh serentak tetap ≤ 50 V. (Sumber: [S3])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghubungkan secara langsung semua BKT dan BKE (pipa air, pipa gas, rangka logam) yang dapat disentuh bersamaan.</li>
+    <li>Diterapkan sebagai pengaman tambahan di ruangan berisiko tinggi (seperti kamar mandi) atau bila waktu pemutusan ADS terlalu lambat.</li>
+    <li>Syarat resistansi konduktor ikatan: R ≤ 50 V / Ia (di mana Ia adalah arus operasi gawai proteksi terkait).</li>
+    <li>Tidak boleh memutus kontinuitas pipa ketika peralatan dicabut; koneksi menggunakan klem pembumian permanen.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Ikatan ekuipotensial suplemen: Penyama potensial tambahan tingkat lokal di dalam satu ruangan khusus.</li>
+    <li>Sentuh serentak: Kondisi saat kedua tangan atau tangan-kaki mampu menyentuh dua permukaan logam berbeda secara bersamaan.</li>
+    <li>Ia: Arus trip dalam waktu 5 s untuk gawai arus lebih, atau I_Δn untuk RCD.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>R_ikatan ≤ 50 V / Ia (untuk sistem kering normal); untuk lokasi basah kritis dengan U_L = 25 V berlaku R_ikatan ≤ 25 V / Ia.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: di sebuah ruang bengkel basah (U_L = 50 V), sirkuit pemanas air dilindungi MCB 20 A tipe B dengan arus trip Ia = 100 A. Hitung resistansi maksimum penghantar ikatan suplemen antara bodi pemanas dan pipa logam di dekatnya. Jawaban: R_maks = 50 / 100 = 0,50 Ω.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan kebutuhan ikatan ekuipotensial utama di panel masuk gedung maupun penghantar PE utama.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi metode proteksi tambahan RCD 30 mA (subbab E) dan dipakai ulang pada konsep EMC (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang ikatan ekuipotensial suplemen ke pipa plastik PVC atau mengikat bodi logam tanpa terlebih dahulu mengecek kontinuitas sambungan ke PE.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Proteksi Efek Termal: Risiko Kebakaran dan Luka Bakar (Part 4-42:2024)</h2></summary>
+
+<p><strong>Catatan:</strong> IEC 60364-4-42 edisi 4.0 (2024) memperbarui perlindungan terhadap efek termal, risiko pembakaran, luka bakar, dan propagasi api akibat peralatan listrik. Bab ini mengulas perubahan utama dari edisi 2010, batas suhu permukaan yang boleh disentuh, pencegahan penyebaran api dan cairan mudah terbakar (&gt; 25 L), jarak aman peralatan pemanas, serta perlindungan rute evakuasi darurat (BD2–BD4).</p>
+
+  <details>
+  <summary><h3>A. Mandat IEC 60364-4-42:2024 dan Perubahan dari Edisi 2010</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan ruang lingkup dan pembaruan krusial pada IEC 60364-4-42 edisi ke-4 (terbit November 2024). (Sumber: [S6], [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>IEC 60364-4-42:2024 menggantikan edisi 2010 beserta amandemen 2014.</li>
+    <li>Perluasan ketentuan untuk lokasi penyimpanan barang tak tergantikan dan fasilitas bisnis kritis (BE2).</li>
+    <li>Penambahan Klausul 425 baru untuk pencegahan kebakaran akibat arus gangguan bumi.</li>
+    <li>Penambahan Klausul 427 baru untuk proteksi terhadap busur listrik internal di dalam rakitan panel/PHB dan *busbar trunking*.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Pembakaran (*combustion*): Proses reaksi eksotermik bahan mudah terbakar dengan oksidator yang menghasilkan panas, asap, atau nyala api.</li>
+    <li>Api tak terkendali (*uncontrolled fire*): Pembakaran mandiri yang tidak dibatasi dalam waktu maupun ruang.</li>
+    <li>Tidak merambatkan api (*non-flame propagating*): Sifat material yang padam sendiri dalam waktu singkat setelah sumber nyala dilepas.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tidak ada rumus aljabar; lakukan audit kesenjangan proyek: bandingkan dokumen spesifikasi lama (edisi 2010) terhadap tiga klausul baru (BE2 perluasan, Klausul 425, Klausul 427).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang insinyur meninjau proyek pusat data yang masih merujuk IEC 60364-4-42:2010. Sebutkan minimal dua pembaruan edisi 2024 yang relevan untuk dimasukkan ke revisi desain. Jawaban: perlindungan ekstra untuk fasilitas bisnis kritis serta penambahan evaluasi busur internal rakitan panel (Klausul 427) dan kebakaran akibat arus gangguan (Klausul 425).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip keselamatan termal instalasi listrik; sistem proteksi kebakaran aktif gedung (sprinkler/APAR) diatur kode bangunan nasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar bagi pendalaman Klausul 425 dan 427 di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap desain termal yang hanya membatasi kenaikan suhu kabel (Bagian 4-43) sudah mencakup seluruh risiko kebakaran peralatan di Bagian 4-42.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Batas Suhu Permukaan Peralatan yang Dapat Dijangkau</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan batas suhu maksimum permukaan luar peralatan listrik agar tidak menyebabkan luka bakar kulit saat tersentuh. (Sumber: [S6])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel batas suhu permukaan maksimum IEC 60364-4-42 (Tabel 42.1) membedakan bahan logam vs non-logam.</li>
+    <li>Untuk pegangan atau bagian yang sering dipegang tangan: batas logam jauh lebih rendah (sekitar 55 °C) dibandingkan non-logam (sekitar 65 °C).</li>
+    <li>Untuk bagian yang hanya mungkin tersentuh secara tidak sengaja dalam waktu singkat: batas logam sekitar 70 °C dan non-logam sekitar 80 °C.</li>
+    <li>Perbedaan konduktivitas termal menyebabkan logam mentransfer panas ke kulit jauh lebih cepat daripada plastik pada suhu sama.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Konduktivitas termal: Kemampuan material mengalirkan energi panas (logam jauh lebih tinggi daripada polimer).</li>
+    <li>Luka bakar kontak: Kerusakan jaringan kulit akibat paparan suhu permukaan melebihi ambang aman selama durasi tertentu.</li>
+    <li>Permukaan yang dapat dijangkau (*accessible part*): Bagian luar selungkup peralatan yang mudah tersentuh pengguna tanpa membuka penutup.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan evaluasi suhu: T_permukaan_terukur ≤ T_maks_Tabel_42.1 sesuai (jenis material: logam/non-logam) dan (status sentuh: digenggam/tak disengaja).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: sebuah kotak panel aluminium yang terpasang di koridor umum memiliki suhu permukaan luar 74 °C saat beban penuh. Evaluasi kepatuhannya terhadap risiko sentuh tak disengaja. Jawaban: GAGAL, karena suhu 74 °C melebihi batas referensi logam ≈ 70 °C (harus diberi ventilasi lebih baik, penutup pelindung, atau dipindahkan ke area tertutup).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku untuk komponen yang secara fungsional memang dirancang panas seperti elemen pemanas kompor listrik atau setrika.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan erat dengan pemilihan lokasi pemasangan dan ventilasi selungkup panel di Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas suhu bahan non-logam (80 °C) untuk menilai keamanan selungkup logam panel baja/aluminium.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pencegahan Penyebaran Api dan Cairan Mudah Terbakar (&gt; 25 Liter)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang pembatas fisik dan selungkup penahan agar peralatan berminyak atau berbusur tidak memicu kebakaran meluas. (Sumber: [S6])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peralatan listrik yang memancarkan panas atau percikan harus dipasang pada material tahan suhu tinggi atau dipisahkan jarak aman.</li>
+    <li>Untuk peralatan dengan cairan mudah terbakar dalam jumlah signifikan (misal &gt; 25 liter seperti transformator atau kapasitor minyak), wajib ada penahan tumpahan.</li>
+    <li>Tindakan pencegahan meliputi tanggul/bak penampung minyak serta ruang tahan api dengan ventilasi khusus langsung ke udara luar.</li>
+    <li>Material selungkup di sekitar peralatan harus tahan terhadap suhu maksimum yang mungkin ditimbulkan peralatan tersebut.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Cairan mudah terbakar signifikan: Volume cairan dielektrik mudah terbakar yang melebihi ambang referensi 25 liter.</li>
+    <li>Bak penampung (*sill/bund*): Struktur dinding rendah kedap cairan untuk mencegah penyebaran nyala dan minyak ke ruang lain.</li>
+    <li>Tahan busur (*arc-resistant*): Material penghalang yang sanggup menahan energi termal dan tekanan ledakan busur listrik tanpa terbakar.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan keputusan cairan mudah terbakar: jika V_cairan &gt; 25 L → wajib ruang tahan api + tanggul penampung cairan + ventilasi keluar langsung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: ruang listrik bawah tanah menampung transformator minyak berkapasitas 120 liter oli tanpa tanggul penahan maupun pintu tahan api. Langkah mitigasi apa yang wajib diterapkan? Jawaban: karena volume 120 L &gt; 25 L, wajib dibuatkan bak penampung minyak yang menampung volume tersebut, dinding/pintu tahan api, dan ventilasi keluar bangunan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas proteksi instalasi peralatan dalam gedung; aturan jarak gardu luar ruang utilitas tunduk standar distribusi tegangan menengah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan mitigasi ledakan busur internal rakitan panel pada Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang beberapa perangkat berminyak kecil yang total volumenya melampaui 25 L berdekatan di satu ruangan tanpa penahan penyebaran cairan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Jarak Aman dari Peralatan Pemanas, Kompor, dan Lampu Sorot</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengendalikan radiasi panas dari perangkat penghasil panas fungsional agar tidak menyalakan material mudah terbakar di sekitarnya. (Sumber: [S6])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Klausul 421.6 edisi 2024 menyoroti pencegahan kebakaran yang berasal dari kompor, oven, atau hob listrik rumah tangga.</li>
+    <li>Pemasangan pemanas ruang, lampu halogen/sorot berdaya tinggi, dan balast harus menjaga jarak bebas dari kayu, kain, atau plafon akustik.</li>
+    <li>Penghantar listrik yang dipasang melintasi atau di dekat area bersuhu tinggi wajib memiliki isolasi tahan suhu atau perlindungan termal.</li>
+    <li>Pertimbangan pemutus termal otomatis atau kontrol pembatas suhu pada peralatan pemanas udara/air.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Radiasi panas: Perpindahan energi termal melalui gelombang elektromagnetik tanpa kontak langsung.</li>
+    <li>Pemanas fungsional: Peralatan yang sengaja dirancang menghasilkan suhu tinggi (misal kompor listrik, pemanas air, oven).</li>
+    <li>Degradasi material: Penurunan kekuatan mekanik atau dielektrik isolasi kabel akibat paparan panas kronis.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan instalasi aman termal: jarak bebas d_pasang ≥ d_minimum_pabrikan, dan T_keliling_kabel ≤ T_rating_isolasi_kabel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan audit: di ruang rapat berplafon gipsum dan kayu, lampu sorot dipasang menempel langsung pada lembaran isolasi termal atap tanpa ruang udara sehingga suhu bodi mencapai 105 °C. Mengapa ini berbahaya? Jawaban: suhu 105 °C dapat memicu karbonisasi kayu dan degradasi isolasi kabel PVC standar (batas 70 °C); perlu jarak bebas sesuai manual pabrikan atau penggantian lampu ke tipe LED rendah panas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas desain teknis elemen pemanas industri atau tungku peleburan berdaya megawatt.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan dengan aturan koreksi suhu sekitar (*ambient temperature derating*) untuk penampang kabel di Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kabel NYM/PVC biasa beristirahat langsung di atas permukaan selungkup lampu sorot atau bodi pemanas air.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Perlindungan Rute Evakuasi Darurat (BD2, BD3, dan BD4)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan sistem penyaluran listrik di jalur evakuasi tidak mempercepat penyebaran api, asap pekat, maupun gas beracun. (Sumber: [S6], [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berlaku ketat pada area berkepadatan tinggi (BD2), gedung bertingkat tinggi (BD3), serta kombinasi keduanya (BD4).</li>
+    <li>Kabel di sepanjang rute evakuasi tidak boleh merambatkan nyala api dan disarankan tipe rendah asap bebas halogen (LSZH).</li>
+    <li>Peralatan sakelar dan panel distribusi umumnya tidak boleh ditempatkan tepat di dalam jalur evakuasi sempit tanpa pelindung tahan api.</li>
+    <li>Pemilihan sistem saluran kabel (IEC 61084/61386) yang meminimalkan beban api dan menjaga integritas jalan keluar.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Rute evakuasi: Koridor, tangga darurat, atau lobi yang digunakan penghuni menyelamatkan diri saat kebakaran.</li>
+    <li>LSZH (*Low Smoke Zero Halogen*): Jenis selubung kabel yang meminimalkan produksi asap hitam dan gas asam beracun saat terbakar.</li>
+    <li>BD4: Kondisi evakuasi paling kritis karena gedung tinggi dan padat penghuni.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan jalur evakuasi: jika kode lokasi ∈ {BD2, BD3, BD4} → wajib kabel non-flame propagating + pembatasan peralatan panel di jalur keluar + pertimbangan LSZH.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada proyek gedung apartemen 25 lantai (BD4), perencana menempatkan panel distribusi terbuka tanpa selungkup tahan api tepat di samping pintu tangga darurat. Apa risikonya dan bagaimana koreksinya? Jawaban: jika terjadi gangguan busur/api di panel, asap dan panas langsung memblokir satu-satunya tangga darurat; panel harus dipindah ke ruang shaft khusus atau dilindungi selungkup tahan api.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sistem suplai daya lampu darurat mandiri atau generator pemadam (diatur dalam IEC 60364-5-56 / kode bangunan).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung langsung dengan klasifikasi pengaruh eksternal BD di Bab 1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kabel berisolasi PVC murah yang menghasilkan asap tebal klorida di dalam tangga darurat tertutup gedung tinggi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Lokasi Berbahaya Kebakaran, BE2, dan Klausul Baru 425 &amp; 427</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperdalam perlindungan khusus bagi lokasi dengan bahaya kebakaran tinggi (BE2) serta fasilitas bernilai tak tergantikan, lalu mengulas dua terobosan besar IEC 60364-4-42:2024: Klausul 425 mengenai pencegahan kebakaran akibat arus gangguan bumi dan Klausul 427 mengenai proteksi busur internal pada rakitan panel serta *busbar trunking*.</p>
+
+  <details>
+  <summary><h3>A. Klasifikasi Lokasi BE2 dan Penyimpanan Barang Tak Tergantikan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan langkah proteksi ekstra untuk area produksi berdebu/berserat mudah terbakar serta museum, arsip, atau pusat data. (Sumber: [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lokasi BE2 mencakup pabrik kayu, tekstil, gudang kertas, dan tempat penyimpanan bahan mudah terbakar.</li>
+    <li>Edisi 2024 memperluas perhatian khusus pada fasilitas *business-critical* dan barang tak tergantikan (karya seni, dokumen bersejarah).</li>
+    <li>Pembatasan penempatan peralatan listrik hanya pada yang benar-benar diperlukan di dalam ruangan BE2.</li>
+    <li>Kewajiban pemantauan suhu dan derajat perlindungan debu yang mencegah akumulasi debu di atas penutup peralatan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>BE2: Klasifikasi kondisi eksternal untuk area berisiko kebakaran tinggi karena jenis dan jumlah material yang diproses.</li>
+    <li>Barang tak tergantikan (*irreplaceable goods*): Aset bernilai budaya, sejarah, atau ekonomi unik yang tidak bisa diganti bila terbakar.</li>
+    <li>Akumulasi debu: Endapan serat/serbuk yang bertindak sebagai isolator termal dan memicu penyalaan spontan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan prioritas lokasi BE2: 1) pindahkan panel utama ke luar ruangan BE2; 2) jika harus di dalam, lindungi dengan selungkup kedap debu (misal IP4X/IP5X) dan RCD ≤ 300 mA.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah gedung arsip nasional (barang tak tergantikan) memiliki panel distribusi dengan tumpukan kertas tepat di bawah lubang ventilasi bawah panel. Sebutkan dua koreksi utama menurut 4-42:2024. Jawaban: pindahkan penyimpanan kertas dengan jarak aman atau relokasi panel keluar ruang arsip, serta lengkapi sirkuit terkait dengan proteksi kebakaran arus gangguan (RCD ≤ 300 mA / AFDD).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Area dengan risiko ledakan gas/uap atau debu eksplosif (ATEX / Zona 0, 1, 2) diatur oleh seri IEC 60079, bukan semata BE2.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan perlindungan terhadap busur dan arus gangguan pada subbab C dan D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan ruang arsip berharga atau pabrik penggilingan kayu sama persis seperti gudang penyimpanan material beton/baja (BE1).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Sistem Penyaluran dan Pembatasan Penyebaran Api Kabel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih metode pemasangan saluran kabel dan *fire stopping* agar api tidak merambat antar lantai melalui celah penetrasi kabel. (Sumber: [S6], [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan sistem trunking dan konduit sesuai IEC 61084 dan IEC 61386 yang bersifat tahan rambat nyala api.</li>
+    <li>Penutupan rapat (*sealing/fire stopping*) pada setiap lubang penetrasi kabel yang menembus dinding atau lantai tahan api.</li>
+    <li>Pemisahan fisik antar bundel kabel daya besar untuk mengurangi konsentrasi beban api dalam satu shaft.</li>
+    <li>Penggunaan material penyangga kabel tahan panas agar jalur kritis tidak roboh saat suhu ruangan meningkat tajam.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Fire stopping: Material penahan api khusus (mortar/bantal/busa intumesen) untuk menutup celah penetrasi kabel pada sekat api.</li>
+    <li>Beban api (*fire load*): Total energi kalor potensial dari seluruh material mudah terbakar (termasuk isolasi kabel) dalam suatu ruang.</li>
+    <li>Sekat tahan api: Dinding atau lantai dengan peringkat ketahanan api tertentu (misal 2 jam).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan integritas sekat: peringkat ketahanan api *fire stopping* ≥ peringkat ketahanan api dinding/lantai yang ditembus kabel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan audit: sekelompok kabel feeder menembus dinding tahan api 2 jam antara ruang trafo dan koridor utama dengan celah kosong 10 cm di sekeliling kabel. Evaluasi kepatuhannya. Jawaban: GAGAL; celah wajib ditutup memakai sistem *fire stopping* tersertifikasi berperingkat tahan api minimal 2 jam.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip pembatasan rambat api instalasi listrik; detail konstruksi dinding arsitektural berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bekerja berdampingan dengan aturan kabel pada jalur evakuasi BD2–BD4 (Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup lubang tembus kabel pada dinding tahan api dengan busa poliuretan semprot biasa yang justru mudah terbakar.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Klausul 425 Baru: Kebakaran Akibat Arus Gangguan dan RCD ≤ 300 mA</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami alasan mengapa arus bocor bumi kecil (300 mA–500 mA) dapat menyulut api sebelum MCB trip dan peran RCD ≤ 300 mA. (Sumber: [S7], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arus gangguan bumi impedansi tinggi sering kali terlalu kecil untuk memutus MCB, tetapi cukup menghasilkan panas lokal tinggi.</li>
+    <li>Daya lokal sebesar 60 W hingga 100 W pada titik sambungan atau isolasi retak (setara 260–430 mA pada 230 V) mampu memicu bara api.</li>
+    <li>Klausul 425 (edisi 2024) mengatur proteksi terhadap kebakaran akibat arus gangguan bumi secara khusus.</li>
+    <li>Penggunaan RCD dengan arus sisa pengenal I_Δn ≤ 300 mA sebagai ambang baku proteksi kebakaran instalasi listrik.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Bara api lokal: Pemanasan ekstrem pada satu titik isolasi rusak akibat arus bocor berulang melalui jalur karbonisasi.</li>
+    <li>RCD proteksi kebakaran: RCD dengan I_Δn ≤ 300 mA (sering Tipe S jika di sisi hulu) untuk memutus gangguan bumi impedansi tinggi.</li>
+    <li>Klausul 425: Ketentuan baru IEC 60364-4-42:2024 yang berfokus khusus pada mitigasi kebakaran akibat arus gangguan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Estimasi daya disipasi lokal pada gangguan bumi 230 V: P = U0 × I_bocor; pada I_bocor = 0,3 A → P = 230 × 0,3 = 69 W (ambang di mana risiko penyalaan material kering mulai signifikan).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: isolasi kabel di dinding kayu mengalami kebocoran ke paku pembumian sebesar 250 mA pada jaringan 230 V. Hitung daya panas pada titik gangguan dan tentukan apakah MCB 16 A atau RCD 300 mA yang tepat melindunginya. Jawaban: P = 230 × 0,25 = 57,5 W. MCB 16 A tidak akan pernah trip; gunakan RCD 300 mA (atau 30 mA untuk proteksi tambahan) agar bahaya kebakaran dicegah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>RCD 300 mA hanya mencegah kebakaran akibat arus gangguan ke bumi; gangguan busur seri fase-netral memerlukan AFDD (subbab E).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Bagian 4-42 dengan aturan pemilihan sensitivitas RCD di Bab 15 dan Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCD 300 mA pada sirkuit stopkontak hunian dengan keyakinan bahwa ia juga melindungi manusia dari sengatan listrik langsung (wajib ≤ 30 mA).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Klausul 427 Baru: Proteksi Busur Internal pada Rakitan Panel &amp; Busbar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bahaya ledakan busur listrik internal di dalam rakitan PHB (switchgear) dan sistem *busbar trunking*. (Sumber: [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Busur internal menghasilkan suhu plasma ekstrem, tekanan mekanik tinggi, radiasi panas, dan lontaran logam cair.</li>
+    <li>Klausul 427 edisi 2024 mencakup perlindungan rakitan panel serta sistem *busbar trunking* (merujuk IEC 61439-6).</li>
+    <li>Strategi pencegahan meliputi desain pemisahan kompartemen, isolasi busbar, dan pengurangan waktu pemutusan gangguan.</li>
+    <li>Integrasi detektor optik busur (*arc flash relay*) atau pemutus elektronik cepat pada instalasi berarus hubung singkat tinggi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Busur internal (*internal arc fault*): Pelepasan arus listrik melalui udara/plasma di dalam selungkup tertutup rakitan panel.</li>
+    <li>Busbar trunking: Sistem distribusi daya terbungkus berupa rel konduktor paralel dalam selungkup logam/isolasi.</li>
+    <li>Arc fault mitigation: Kombinasi desain mekanik tahan tekanan dan percepatan waktu trip gawai proteksi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Energi insiden busur berbanding lurus dengan waktu pemutusan: E_busur ∝ I_arc × V_arc × t_trip; memangkas t_trip dari 500 ms menjadi 50 ms menekan energi termal hingga 90%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: energi insiden busur di dalam panel utama terukur 12 cal/cm² pada waktu trip 0,4 s. Jika gawai dipercepat menggunakan rele optik sehingga memutus dalam 0,04 s, estimasikan perubahan energinya secara proporsional. Jawaban: energi turun menjadi sekitar 1/10-nya, yaitu ≈ 1,2 cal/cm² (penurunan drastis dari risiko luka bakar berat).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip Klausul 427 tingkat instalasi; rincian alat pelindung diri (APD) arc flash dan batas jarak kerja K3 dibahas di Buku 17 dan Buku 21.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan perhitungan hubung singkat di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan kekuatan pintu pelat baja panel tipis biasa untuk menahan tekanan ledakan busur listrik pada arus gangguan puluhan kA.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Deteksi Gangguan Busur Sirkuit Akhir (AFDD) menurut IEC 62606</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cara kerja AFDD dalam mendeteksi busur listrik seri maupun paralel pada sirkuit akhir yang tak terbaca oleh MCB atau RCD. (Sumber: [S7], [S12])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Busur seri (misal kabel terjepit/putus sebagian atau terminal kendor) memiliki arus lebih kecil dari arus beban normal sehingga MCB tidak trip.</li>
+    <li>Busur seri dan paralel fase-netral tidak menghasilkan ketidakseimbangan arus ke bumi sehingga RCD juga tidak mendeteksinya.</li>
+    <li>AFDD (IEC 62606) menganalisis tanda tangan frekuensi tinggi dan pola acak gelombang arus guna membedakan busur berbahaya dari beban normal.</li>
+    <li>Direkomendasikan atau diwajibkan pada lokasi tidur, lokasi BE2, bangunan kayu, dan area penyimpanan barang tak tergantikan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>AFDD (*Arc Fault Detection Device*): Gawai proteksi elektronik yang memutus sirkuit saat mendeteksi pola gelombang busur listrik berbahaya.</li>
+    <li>Busur seri: Busur yang muncul di sepanjang satu konduktor yang putus sebagian atau sambungan terminal longgar.</li>
+    <li>Busur paralel: Busur yang melompat di antara konduktor fase dan netral akibat isolasi rusak.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cakupan deteksi gawai: MCB → beban lebih &amp; hubung singkat; RCD → arus bocor bumi; AFDD → busur seri &amp; busur paralel fase-netral.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: kabel lampu kamar tidur terjepit kaki lemari hingga serabut tembaganya hampir putus dan mulai memercikkan api di balik selubung PVC. Mengapa MCB 10 A dan RCD 30 mA gagal trip, dan gawai apa solusinya? Jawaban: arus busur seri masih &lt; 10 A dan tidak mengalir ke bumi; hanya AFDD yang dapat mendeteksi pola frekuensi tinggi busur seri tersebut dan memutus sirkuit.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>AFDD bukan pengganti MCB maupun RCD; gunakan unit gabungan (AFDD + RCBO) atau pasangkan berurutan sesuai spesifikasi pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan IEC 60364-4-42 sebelum memasuki koordinasi arus lebih Part 4-43 di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang AFDD tanpa memperhatikan apakah perangkat tersebut sudah memiliki fungsi proteksi arus lebih dan arus sisa terintegrasi atau masih memerlukan MCB/RCD.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Proteksi Arus Beban Lebih (Overload) menurut Part 4-43</h2></summary>
+
+<p><strong>Catatan:</strong> Proteksi arus beban lebih mencegah panas berlebih pada penghantar dan isolasi akibat aliran arus melebihi kapasitas hantar arus pada sirkuit yang secara elektrik sehat. Bab ini mengupas pembedaan beban lebih vs hubung singkat, koordinasi baku IB ≤ In ≤ IZ, syarat trip konvensional I2 ≤ 1,45 × IZ, aturan penempatan gawai proteksi beban lebih, serta perlakuan pada beban intermiten dan penghantar paralel.</p>
+
+  <details>
+  <summary><h3>A. Definisi Arus Beban Lebih vs Arus Hubung Singkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan secara tepat dua kategori arus lebih menurut IEC 60364-4-43 agar strategi pemilihan gawai proteksi tidak keliru. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arus beban lebih (*overload*): arus lebih yang muncul pada sirkuit sehat tanpa gangguan isolasi (biasanya 1,1 hingga beberapa kali IB).</li>
+    <li>Arus hubung singkat (*short-circuit*): arus lebih yang timbul akibat gangguan impedansi sangat rendah antara dua titik berpotensi berbeda.</li>
+    <li>Beban lebih berlangsung lebih lama (detik hingga jam) dan dikendalikan oleh karakteristik termal (bimetal/elektronik long-time).</li>
+    <li>Hubung singkat bersifat merusak seketika (milidetik) dan dikendalikan oleh karakteristik magnetik atau peleburan elemen sekering.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Arus lebih (*overcurrent*): Setiap arus yang melampaui nilai arus pengenal penghantar atau peralatan.</li>
+    <li>Beban lebih (*overload*): Arus lebih yang terjadi akibat penumpukan beban normal melampaui kapasitas desain.</li>
+    <li>Hubung singkat (*short-circuit*): Gangguan konduktif langsung antar fase, fase-netral, atau fase-bumi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemisahan rentang kerja: beban lebih umumnya I_B &lt; I ≤ 10 × I_n (skala detik–jam); hubung singkat umumnya I &gt; 10 × I_n hingga puluhan kA (skala milidetik).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah kabel stopkontak berkapasitas 20 A dibebani dua pemanas ruangan masing-masing 12 A secara bersamaan. Apakah ini beban lebih atau hubung singkat? Jawaban: beban lebih (total 24 A = 1,2 × IZ) karena tidak ada kerusakan isolasi; gawai proteksi harus memutus secara termal sebelum isolasi kabel rusak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip definisi arus lebih Part 4-43; tidak menguraikan kurva mekanis desain internal relai termal motor (IEC 60947-4).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pembeda antara Bab 9 (beban lebih) dan Bab 10 (hubung singkat).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih gawai proteksi beban lebih hanya dengan melihat arus hubung singkat di panel tanpa memeriksa arus desain IB dan kemampuan hantar arus IZ.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Koordinasi Dasar Arus Beban Lebih (IB ≤ In ≤ IZ)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan ketidaksamaan koordinasi pertama IEC 60364-4-43 untuk menjaga agar gawai tidak trip semu sekaligus melindungi kabel. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>IB ≤ In: arus pengenal gawai proteksi (In) tidak boleh lebih kecil dari arus desain beban maksimum (IB) agar tidak sering trip palsu.</li>
+    <li>In ≤ IZ: arus pengenal gawai proteksi tidak boleh melampaui kapasitas hantar arus kontinu kabel terkoreksi (IZ).</li>
+    <li>Nilai IZ harus sudah memasukkan faktor koreksi suhu lingkungan, pengelompokan kabel, dan metode pemasangan (rujukan Bagian 5-52).</li>
+    <li>Pada gawai yang dapat disetel (MCCB/ACB elektronik), nilai setting arus Ir menggantikan posisi In.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IB: Arus desain sirkuit (*design current*) dalam operasi normal penuh (A).</li>
+    <li>In: Arus pengenal (*nominal current*) gawai proteksi (atau setting Ir untuk MCCB yang dapat diatur).</li>
+    <li>IZ: Kapasitas hantar arus kontinu penghantar setelah memperhitungkan faktor koreksi pemasangan (A).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketidaksamaan wajib pertama (Klausul 433.1): IB ≤ In ≤ IZ.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah sirkuit pemanas air memiliki arus desain IB = 18,5 A. Kabel yang dipasang berkapasitas terkoreksi IZ = 24 A. Pilih rating MCB standar yang sah dari deret {16 A, 20 A, 25 A}. Jawaban: 16 A gagal karena &lt; 18,5 A; 25 A gagal karena &gt; 24 A. Pilihan yang sah adalah In = 20 A (18,5 ≤ 20 ≤ 24).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan detail tabel pengurangan kapasitas (*derating factor*) kabel berdasarkan cara pasang dan suhu masuk cakupan Buku 27 (Part 5-52).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi syarat wajib yang harus lolos berpasangan dengan syarat trip konvensional I2 pada subbab C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan In terhadap kapasitas katalog kabel standar 30 °C tanpa mengalikan faktor koreksi pengelompokan kabel.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Syarat Arus Operasi Konvensional (I2 ≤ 1,45 × IZ)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi bahwa gawai proteksi pasti bekerja memutus arus beban lebih sebelum isolasi kabel mengalami kerusakan termal. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketidaksamaan wajib kedua IEC 60364-4-43 Klausul 433.1: I2 ≤ 1,45 × IZ.</li>
+    <li>Untuk MCB standar (IEC 60898-1), arus trip konvensional I2 = 1,45 × In sehingga bila In ≤ IZ maka I2 ≤ 1,45 × IZ otomatis terpenuhi.</li>
+    <li>Untuk sekering gG standar (IEC 60269), arus peleburan konvensional If ≈ 1,6 × In sehingga perlu pemeriksaan lebih teliti terhadap IZ.</li>
+    <li>Batas 1,45 mencerminkan ambang beban lebih jangka pendek yang masih dapat ditoleransi isolasi kabel dalam waktu konvensional (1 jam).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>I2: Arus yang menjamin kerja efektif gawai proteksi dalam waktu konvensional sesuai standar produk.</li>
+    <li>Waktu konvensional: Durasi acuan (misal 1 jam untuk In ≤ 63 A) di mana gawai wajib trip pada arus I2.</li>
+    <li>Sekering gG: Sekering serbaguna untuk proteksi beban lebih dan hubung singkat penuh.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>I2 ≤ 1,45 × IZ; untuk sekering gG (I2 = 1,6 × In) syarat ini menuntut In ≤ (1,45 / 1,6) × IZ ≈ 0,906 × IZ.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah sirkuit menggunakan kabel berkapasitas IZ = 27 A dengan sekering gG (I2 = 1,6 × In) ber-rating In = 25 A. Periksa syarat I2 ≤ 1,45 × IZ. Jawaban: I2 = 1,6 × 25 = 40 A, sedangkan 1,45 × IZ = 1,45 × 27 = 39,15 A. Karena 40 A &gt; 39,15 A, sekering 25 A GAGAL melindungi beban lebih (turunkan ke In = 20 A atau perbesar penampang kabel).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jika MCCB/ACB tidak memenuhi I2 = 1,45 × In, rujuk nilai aktual I2 pada lembar data pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan koordinasi dasar subbab B agar valid baik untuk MCB maupun sekering.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan setiap gawai yang lulus In ≤ IZ pasti otomatis lulus I2 ≤ 1,45 × IZ, padahal sekering gG membutuhkan faktor keamanan tambahan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Penempatan Gawai Proteksi Beban Lebih dan Pengecualiannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan titik pemasangan wajib gawai beban lebih serta kondisi pengecualian ketika pengurangan penampang diperbolehkan. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip umum: pasang gawai beban lebih di setiap titik tempat terjadi pengurangan kapasitas hantar arus (IZ) penghantar.</li>
+    <li>Pengecualian 1 (Klausul 433.2.2): boleh digeser ke hilir jika panjang bagian berpenampang kecil ≤ 3 m, dilindungi hubung singkat, dan jauh dari bahan mudah terbakar.</li>
+    <li>Pengecualian 2 (Klausul 433.3): proteksi beban lebih tidak wajib untuk sirkuit yang secara fisik mustahil membawa beban lebih (seperti beban tetap tunggal).</li>
+    <li>Untuk alasan keselamatan kritis (misal pompa pemadam kebakaran atau koil pengangkat magnet), proteksi beban lebih boleh dihilangkan dan diganti alarm.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Titik reduksi penampang: Simpul di mana ukuran kabel diperkecil atau metode pemasangan menyebabkan IZ turun.</li>
+    <li>Sirkuit kritis keselamatan: Sirkuit yang pemutusan mendadaknya justru menimbulkan bahaya lebih besar daripada panas kabel.</li>
+    <li>Aturan 3 meter: Batas jarak maksimum penggeseran gawai proteksi dari titik reduksi penampang.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan penempatan: jika IZ_hilir &lt; IZ_hulu → wajib pasang gawai beban lebih di titik cabang, kecuali (L ≤ 3 m ∧ dilindungi hubung singkat ∧ minim risiko kebakaran).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada ruang pompa pemadam kebakaran, perencana ingin menghilangkan trip termal beban lebih pada kabel feeder pompa agar tidak mati saat gedung terbakar. Apakah ini sah menurut 4-43? Jawaban: SAH (Klausul 433.3.3), asalkan sirkuit tetap dilindungi terhadap hubung singkat dan dilengkapi sistem peringatan beban lebih bagi operator.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengizinkan penghilangan proteksi hubung singkat pada pompa kebakaran tanpa pemenuhan standar khusus keselamatan jiwa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan aturan 3 meter pada proteksi hubung singkat di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengecilkan penampang kabel dari 6 mm² ke 2,5 mm² di tengah ruangan berdebu tanpa memasang MCB baru atau memastikan panjangnya ≤ 3 m.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Beban Intermiten dan Faktor Tugas pada Penghantar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cara mengevaluasi perlindungan beban lebih untuk beban siklik seperti motor derek, elevator, dan mesin las. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beban intermiten memiliki periode hidup (*on*) dan istirahat (*off*) berulang sehingga konduktor tidak mencapai suhu stabil penuh.</li>
+    <li>Penggunaan arus ekuivalen termal (IB_eq) yang dibandingkan terhadap karakteristik gawai proteksi berdurasi panjang.</li>
+    <li>Untuk beban siklik, syarat In ≤ IZ tetap berlaku sebagai acuan konservatif kecuali kurva waktu-arus gawai dan konduktor diverifikasi penuh.</li>
+    <li>Perlindungan arus awal (*inrush/starting current*) motor memerlukan pemilihan kurva C/D tanpa mengorbankan proteksi kabel.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Beban intermiten (*intermittent load*): Beban listrik yang bekerja periodik dengan siklus kerja tertentu (misal S3 40%).</li>
+    <li>Arus asut (*starting current*): Arus puncak sesaat saat motor mulai berputar (tipikal 5–8 × arus nominal motor).</li>
+    <li>MCB Tipe C / D: Kurva proteksi dengan ambang magnetik lebih tinggi (10× dan 20× In) agar tidak trip akibat arus asut.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pendekatan konservatif: untuk motor dengan arus asut singkat, pastikan kurva trip magnetik gawai &gt; I_start dan relai termal beban lebih disetel ≤ 1,0–1,05 × I_FLA motor.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan pemilihan: sebuah motor pompa memiliki arus nominal 12 A dan arus asut 75 A (≈ 6,25 × In). Bandingkan kesesuaian MCB 16 A Tipe B (trip magnetik 80 A) vs Tipe C (160 A). Jawaban: Tipe B rawan trip palsu karena batas bawah magnetiknya (3×16 = 48 A) di bawah arus asut 75 A; gunakan Tipe C (ambang 80–160 A) dengan kabel IZ ≥ 16 A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas proteksi beban lebih tingkat sirkuit kabel; detail desain kurva termal internal motor dibahas pada standar motor dan kontrol.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan prinsip beban lebih ke proteksi hubung singkat di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperbesar MCB menjadi 32 A (di atas IZ kabel 20 A) semata-mata agar motor berarus nominal 12 A tidak trip saat start.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Proteksi Arus Hubung Singkat menurut Part 4-43</h2></summary>
+
+<p><strong>Catatan:</strong> Energi termal dan gaya elektrodinamis dari arus hubung singkat dapat melelehkan konduktor dan memicu kebakaran hebat dalam hitungan milidetik. Bab ini membahas persamaan batas termal adiabatik I²t ≤ k²S², tabel konstanta k untuk tembaga/aluminium, kapasitas pemutusan (Icn/Icu), arus hubung singkat minimum di ujung sirkuit, penempatan gawai (aturan 3 m), serta koordinasi terpadu beban lebih dan hubung singkat.</p>
+
+  <details>
+  <summary><h3>A. Persamaan Termal Adiabatik Hubung Singkat (I²t ≤ k²S²)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi bahwa energi panas yang diteruskan gawai proteksi selama hubung singkat tidak melampaui batas ketahanan isolasi kabel. (Sumber: [S8], [S16])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk durasi gangguan sangat singkat (t ≤ 5 s), proses pemanasan dianggap adiabatik (seluruh energi panas tertahan di dalam konduktor).</li>
+    <li>Persamaan dasar Klausul 434.5.2: I² × t ≤ k² × S² (energi *let-through* I²t gawai harus ≤ kemampuan termal kabel k²S²).</li>
+    <li>Jika gawai proteksi memutus dalam t &lt; 0,1 s (pembatas arus MCB/sekering), gunakan nilai I²t aktual dari kurva energi pabrikan.</li>
+    <li>Untuk gangguan hingga 5 s, waktu t dapat dihitung langsung dari kurva waktu-arus gawai proteksi pada arus gangguan I.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Adiabatik: Kondisi perpindahan panas di mana tidak ada energi kalor yang sempat keluar ke lingkungan selama durasi gangguan singkat.</li>
+    <li>I²t (*let-through energy*): Integral kuadrat arus terhadap waktu yang mencerminkan energi termal yang diteruskan pemutus (A²s).</li>
+    <li>S: Luas penampang konduktor fase maupun PE dalam satuan mm².</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>I² × t ≤ k² × S²  ⇔  S_min = √(I² × t) / k, di mana I dalam A, t dalam s, k dalam A·s^0,5/mm², dan S dalam mm².</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah kabel tembaga isolasi PVC (k = 115) menerima arus hubung singkat 1.500 A selama t = 0,2 s. Hitung luas penampang minimum S_min agar isolasi kabel tidak rusak. Jawaban: S_min = √(1.500² × 0,2) / 115 = √(450.000) / 115 = 670,8 / 115 = 5,83 mm². Pilih penampang standar terdekat di atasnya, yaitu 6 mm².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus adiabatik berlaku untuk waktu pemutusan t ≤ 5 s; di atas 5 s pemanasan mengikuti kondisi tunak beban lebih.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rumus kembar bagi penentuan penampang penghantar pelindung PE (IEC 60364-5-54) di Buku 23 dan Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan energi let-through I²t ketika memasang kabel kecil (1,5 mm²) langsung di panel utama berarus hubung singkat tinggi.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Nilai Konstanta k Berdasarkan Bahan Konduktor dan Isolasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih nilai konstanta k yang tepat sesuai kombinasi bahan konduktor (tembaga/aluminium) dan jenis isolasi kabel. (Sumber: [S8], [S16])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tembaga berisolasi PVC (penampang ≤ 300 mm², suhu awal 70 °C → akhir 160 °C): k = 115.</li>
+    <li>Tembaga berisolasi XLPE atau EPR (suhu awal 90 °C → akhir 250 °C): k = 143.</li>
+    <li>Aluminium berisolasi PVC (≤ 300 mm²): k = 76; aluminium berisolasi XLPE/EPR: k = 94.</li>
+    <li>Untuk penghantar PE telanjang yang tidak menyentuh kabel sensitif panas, nilai k jauh lebih tinggi (tembaga telanjang ≈ 228 atau 143 untuk kabel terisolasi).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Konstanta k: Faktor material yang merangkum resistivitas, kapasitas panas jenis, massa jenis, serta kenaikan suhu izin konduktor.</li>
+    <li>Suhu akhir hubung singkat: Batas suhu maksimum sementara (misal 160 °C untuk PVC atau 250 °C untuk XLPE) tanpa merusak isolasi permanen.</li>
+    <li>Penampang &gt; 300 mm²: Untuk PVC di atas 300 mm², suhu akhir dibatasi lebih rendah (140 °C) sehingga k tembaga turun menjadi 103.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan perbandingan ketahanan termal: rasio kemampuan energi kabel XLPE vs PVC (tembaga) = (143 / 115)² = 1,55 kali lebih tinggi untuk penampang sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan banding: kabel tembaga 4 mm² dilindungi dari gangguan 2.000 A dengan energi let-through MCB = 180.000 A²s. Periksa kelulusan jika memakai PVC (k = 115) vs XLPE (k = 143). Jawaban: PVC k²S² = 115² × 4² = 211.600 A²s (LULUS); XLPE k²S² = 143² × 4² = 327.184 A²s (LULUS dengan margin jauh lebih besar).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai k merujuk pada tabel standar IEC 60364-4-43 Tabel 43A dan 5-54; untuk kabel khusus suhu tinggi rujuk lembar data pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung pada perhitungan S_min subbab A dan studi kasus terpadu Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai k = 143 (XLPE) untuk menghitung kabel NYM/NYA berisolasi PVC yang seharusnya k = 115.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Kapasitas Pemutusan Gawai (Icn / Icu) vs Arus Hubung Singkat Maksimum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan gawai proteksi sanggup memutus arus hubung singkat prospektif maksimum di titik pemasangannya tanpa meledak. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat mutlak Klausul 434.5.1: kapasitas pemutusan gawai (Icn atau Icu) wajib ≥ arus hubung singkat prospektif maksimum (Isc_maks) di titik pasang.</li>
+    <li>MCB rumah tangga (IEC 60898-1) memakai rating Icn (deret umum: 4,5 kA, 6 kA, 10 kA).</li>
+    <li>MCCB/ACB industri (IEC 60947-2) memakai rating Icu (batas pemutusan tertinggi) dan Ics (kapasitas pemutusan layanan).</li>
+    <li>Teknik koordinasi *cascading/backup protection* mengizinkan pemakaian gawai hilir ber-rating lebih rendah bila didampingi pemutus pembatas arus teruji pabrikan di hulu.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Icn / Icu: Arus hubung singkat maksimum yang dapat diputus oleh gawai proteksi secara aman tanpa hancur.</li>
+    <li>Isc_maks: Arus hubung singkat prospektif tertinggi pada titik pemasangan (biasanya gangguan 3 fase di dekat sekunder trafo).</li>
+    <li>Cascading (*back-up protection*): Koordinasi teruji pabrikan agar pemutus hulu membantu membatasi puncak arus bagi pemutus hilir.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar: Icn_atau_Icu ≥ Isc_maks (di titik pasang); contoh trafo 1.000 kVA impedansi 4% pada 400 V menghasilkan I_sc ≈ (1.000.000 / (√3 × 400)) / 0,04 ≈ 36,1 kA.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: di dekat panel utama LVMDP terdapat Isc_maks sebesar 22 kA. Evaluasi apakah MCB 6 kA boleh dipasang langsung di busbar panel utama tanpa *cascading*. Jawaban: TIDAK BOLEH (22 kA &gt; 6 kA; berisiko ledakan). Gunakan MCCB dengan Icu ≥ 25 kA atau pastikan kombinasi *cascading* tersertifikasi pabrikan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemodelan matriks impedansi IEC 60909 lengkap dengan komponen urutan positif/negatif/nol.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan dengan keselamatan busur internal panel pada Klausul 427 (Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang MCB 4,5 kA rumah tangga langsung di panel utama gedung yang dekat dengan gardu distribusi berarus hubung singkat 15–25 kA.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Arus Hubung Singkat Minimum dan Pemutusan di Ujung Sirkuit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi bahwa gangguan hubung singkat terkecil di ujung kabel terjauh tetap mampu mengaktifkan pemutus sebelum kabel terbakar. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arus hubung singkat minimum (Isc_min) biasanya terjadi pada gangguan fase-ke-netral (atau fase-ke-fase pada 3 kawat) di titik terjauh sirkuit.</li>
+    <li>Pada titik terjauh, resistansi kabel paling besar sehingga arus gangguan kecil dan waktu trip bisa molor.</li>
+    <li>Wajib memeriksa dua syarat sekaligus di ujung kabel: gawai memutus cukup cepat (&lt; 5 s) DAN kondisi termal I²t ≤ k²S² tetap terpenuhi.</li>
+    <li>Sirkuit yang panjang sering kali gagal uji Isc_min meskipun lulus syarat jatuh tegangan normal.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Isc_min: Arus hubung singkat prospektif terkecil pada titik terjauh sirkuit saat kabel berada pada suhu kerja penuh.</li>
+    <li>Gangguan ujung sirkuit: Hubung singkat fase-ke-netral pada stopkontak atau terminal beban paling jauh dari panel.</li>
+    <li>Ia_instan: Ambang bawah trip magnetik gawai yang menjamin pemutusan cepat (&lt; 0,1 s).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pendekatan praktis fase-netral (1 fase): Isc_min ≈ (0,8 × U0) / Z_fase_netral (faktor 0,8 mencakup penurunan tegangan dan kenaikan suhu konduktor); pastikan Isc_min ≥ I_trip_magnetik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sirkuit cabang 230 V menggunakan MCB 32 A Tipe C (Ia = 10 × 32 = 320 A) dengan impedansi loop fase-netral di ujung sebesar 0,68 Ω. Hitung Isc_min praktis dan evaluasi kepatuhannya. Jawaban: Isc_min = (0,8 × 230) / 0,68 = 184 / 0,68 = 270,6 A. Karena 270,6 A &lt; 320 A, MCB Tipe C tidak trip instan magnetik di ujung sirkuit (ganti Tipe B dengan Ia = 160 A atau perbesar penampang kabel).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus 0,8 × U0 / Z merupakan penyederhanaan IEC untuk perkiraan desain cepat sebelum verifikasi suhu penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung erat dengan verifikasi impedansi loop gangguan bumi Zs pada Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menghitung arus hubung singkat maksimum di panel utama untuk rating Icu dan melupakan arus hubung singkat minimum di ujung kabel terjauh.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penempatan Gawai Proteksi Hubung Singkat (Aturan 3 Meter)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kondisi pengecualian penempatan gawai proteksi hubung singkat di sisi hilir titik pencabangan kabel. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan umum: gawai hubung singkat ditempatkan di setiap titik reduksi penampang atau perubahan karakteristik yang menurunkan kapasitas hubung singkat.</li>
+    <li>Pengecualian Klausul 434.2.1 (aturan 3 m): gawai boleh dipasang hingga jarak ≤ 3 m di hilir titik cabang.</li>
+    <li>Syarat ketat pengecualian 3 m: kabel penghubung tersebut harus dipasang sedemikian rupa sehingga risiko hubung singkat diminimalkan (misal terlindung mekanis, isolasi ganda).</li>
+    <li>Kabel pendek tersebut juga wajib terhindar dari risiko kebakaran dan tidak berdekatan dengan bahan mudah terbakar.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Minimasi risiko hubung singkat: Pemasangan kabel terpisah/berpelindung mekanis tinggi agar hampir mustahil terjadi kontak antar fase.</li>
+    <li>Kabel tap (*tap conductor*): Segmen penghantar berpenampang lebih kecil yang dicabang dari busbar atau kabel feeder utama.</li>
+    <li>Aturan 3 meter: Batas panjang maksimum absolut kabel tap tanpa gawai proteksi hubung singkat langsung di pangkalnya.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Izin pengecualian 434.2.1 = (L_kabel ≤ 3 m) ∧ (risiko hubung singkat minimum) ∧ (jauh dari bahaya kebakaran/manusia).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: dari busbar utama 1.000 A ditarik kabel berisolasi ganda sepanjang 2,2 m di dalam saluran logam tertutup menuju MCCB 100 A di sisi pintu panel. Apakah sah tanpa sekering langsung di busbar? Jawaban: SAH menurut aturan 3 meter Klausul 434.2.1, karena panjang 2,2 m ≤ 3 m, risiko gangguan diminimalkan, dan berada dalam selungkup baja.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengizinkan penggunaan pengecualian 3 m pada kabel telanjang panjang di atas plafon kayu atau ruang terbuka umum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan aturan penggeseran gawai beban lebih pada Bab 9 subbab D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menarik kabel 6 mm² sepanjang 8 meter langsung dari busbar panel utama 400 A sebelum masuk ke MCB pertama.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Koordinasi Terpadu Beban Lebih dan Hubung Singkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kapan satu gawai tunggal dapat melindungi kedua risiko sekaligus dan kapan dua gawai terpisah diperlukan. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu gawai tunggal (MCB/MCCB/sekering gG) boleh melindungi beban lebih dan hubung singkat bila lulus Klausul 433 DAN Klausul 434 sekaligus.</li>
+    <li>Dua gawai terpisah (misal relai termal motor + sekering aM/MCCB magnetik) memerlukan pemeriksaan titik silang karakteristik (*crossover current*).</li>
+    <li>Pada titik silang, arus yang dapat diputus oleh gawai hubung singkat harus dimulai sebelum kapasitas pemutusan gawai beban lebih terlampaui.</li>
+    <li>Pastikan tidak ada celah tak terlindungi pada daerah arus transisi antara beban lebih tinggi dan hubung singkat rendah.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Proteksi terpadu: Satu unit pemutus (seperti MCB) yang menjalankan fungsi termal dan magnetik secara bersama.</li>
+    <li>Sekering aM: Sekering pendamping motor yang hanya melindungi hubung singkat (tidak melindungi beban lebih).</li>
+    <li>Arus persilangan (*crossover current*): Nilai arus tempat kurva waktu-arus gawai beban lebih dan gawai hubung singkat berpotongan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan koordinasi dua gawai: pastikan I_crossover ≤ kapasitas pemutusan gawai beban lebih, dan energi let-through gawai hubung singkat memenuhi I²t ≤ k²S².</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang desainer melindungi kabel penerangan umum memakai sekering tipe aM saja tanpa relai termal. Evaluasi keamanannya. Jawaban: GAGAL; sekering aM tidak dirancang untuk beban lebih sehingga arus 1,5 × IZ dapat memanaskan kabel terus-menerus hingga terbakar tanpa pernah meleburkan sekering.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan rinci kelas koordinasi motor Tipe 1 vs Tipe 2 diatur dalam IEC 60947-4-1.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup inti Bab 9–10 sebelum memperluas cakupan ke penghantar netral dan paralel di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang gawai pemutus magnetik murni (tanpa elemen termal) pada sirkuit kabel distribusi umum yang tidak memiliki proteksi beban lebih lain.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Proteksi Arus Lebih pada Penghantar Netral dan Sistem Paralel</h2></summary>
+
+<p><strong>Catatan:</strong> Kesalahan paling sering pada instalasi tiga fase modern adalah menganggap penghantar netral selalu bebas arus atau bebas risiko panas. Bab ini menjelaskan syarat proteksi arus lebih pada penghantar netral TN/TT/IT, kasus penampang netral diperkecil, lonjakan arus netral akibat harmonik orde ke-3, serta koordinasi proteksi hubung singkat pada konduktor yang dipasang paralel.</p>
+
+  <details>
+  <summary><h3>A. Penghantar Netral pada Sistem TN dan TT Berpenampang Penuh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan kondisi di mana penghantar netral tidak wajib dideteksi arus lebihnya pada sistem TN dan TT. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada sistem TN atau TT, jika penampang netral (S_N) ≥ penampang fase (S_L), deteksi arus lebih pada netral umumnya tidak diperlukan.</li>
+    <li>Syarat tambahan: kandungan harmonik arus netral tidak boleh menyebabkan arus netral melampaui arus fase (lihat subbab C).</li>
+    <li>Jika terjadi hubung singkat fase-ke-netral, arus gangguan mengalir melalui fase sehingga gawai proteksi fase otomatis memutus sirkuit.</li>
+    <li>Sebaliknya, pada sistem IT yang mendistribusikan netral, deteksi arus lebih dan pemutusan kutub netral umumnya WAJIB dipasang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>S_N: Luas penampang penghantar netral (mm²).</li>
+    <li>S_L: Luas penampang penghantar fase (mm²).</li>
+    <li>Pemutusan multi-kutub: Tindakan memutus seluruh penghantar fase dan netral secara serentak.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar TN/TT tanpa harmonik tinggi: jika S_N ≥ S_L → gawai proteksi cukup dipasang pada penghantar fase L1, L2, L3 (tidak wajib di N).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: sirkuit feeder 3 fase sistem TN-S memakai kabel 4×16 mm² dengan beban penerangan resistif seimbang dan rendah harmonik. Apakah wajib memasang MCB 4P (dengan deteksi termal pada netral) atau cukup MCB 3P? Jawaban: cukup MCB 3P (dengan koneksi netral ke busbar N), karena S_N = S_L = 16 mm² dan harmonik tidak signifikan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan isolasi (*switching off for maintenance*) pada sistem TT tetap sering menuntut sakelar 4P meski deteksi arus lebih hanya di 3 kutub fase.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan perbandingan terhadap kasus penampang netral diperkecil di subbab B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sekering tunggal terpisah pada penghantar netral sehingga netral dapat putus sendiri saat fase masih bertegangan penuh.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus Penampang Netral Lebih Kecil dari Fase (SN &lt; SL)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan persyaratan wajib saat penghantar netral diperkecil agar tidak terbakar oleh arus tak seimbang maupun hubung singkat. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika S_N &lt; S_L, deteksi arus lebih pada penghantar netral wajib dipasang sesuai kemampuan hantar arus netral (IZ_N).</li>
+    <li>Deteksi tersebut wajib memutus seluruh penghantar fase terkait, namun tidak harus memutus penghantar netral itu sendiri.</li>
+    <li>Pengecualian (tanpa deteksi netral): jika netral sudah terlindung dari hubung singkat oleh gawai fase DAN arus maksimum netral normal jauh di bawah IZ_N.</li>
+    <li>Pada sirkuit daya modern berbeban elektronik, pengurangan ukuran netral umumnya dihindari demi keamanan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IZ_N: Kapasitas hantar arus kontinu penghantar netral setelah faktor koreksi pemasangan.</li>
+    <li>Deteksi arus lebih netral: Sensor/elemen termal yang memantau arus netral dan memerintahkan trip kutub fase.</li>
+    <li>Arus tak seimbang: Arus sisa yang kembali lewat netral ketika beban pada fase L1, L2, dan L3 tidak sama besar.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat pengecualian SN &lt; SL tanpa deteksi N: (I²t_gawai_fase ≤ k² × S_N²) ∧ (I_netral_maks_normal &lt; IZ_N).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah gedung kantor memasang kabel 3×95 mm² + 1×50 mm² untuk menyuplai lantai berisi ratusan komputer PC. Evaluasi risiko pada penghantar netral 50 mm². Jawaban: sangat berisiko; selain S_N &lt; S_L, harmonik orde ke-3 dari catu daya komputer saling menjumlah di netral sehingga arus netral bisa melampaui kapasitas 50 mm² dan memicu kebakaran isolasi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengizinkan penggunaan penghantar PEN dengan penampang yang diperkecil di bawah batas mekanik standar (≥ 10 mm² Cu / ≥ 16 mm² Al).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung langsung dengan analisis harmonik orde ke-3 pada subbab C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperkecil ukuran kabel netral menjadi setengah ukuran fase hanya berdasarkan asumsi lama bahwa beban gedung selalu seimbang.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Harmonik Orde ke-3 dan Pembesaran Arus Penghantar Netral</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung kenaikan arus netral akibat harmonik kelipatan tiga (*triplen harmonics*) dari beban non-linear seperti LED dan UPS. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beban non-linear 1 fase (driver LED, komputer, catu daya switching) menghasilkan harmonik orde ke-3 (150 Hz), ke-9, ke-15.</li>
+    <li>Berbeda dari arus fundamental 50 Hz yang saling meniadakan di netral pada beban seimbang, harmonik ke-3 bersifat sefase (urutan nol).</li>
+    <li>Akibatnya, arus harmonik orde ke-3 dari ketiga fase SALING MENJUMLAH di penghantar netral: I_N ≈ 3 × I_h3.</li>
+    <li>Saat kandungan THD_h3 melebihi 33%, arus netral dapat menjadi lebih besar daripada arus tiap fase sehingga kabel harus dipilih berdasarkan arus netral.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Triplen harmonics: Harmonik ganjil kelipatan tiga (orde 3, 9, 15, ...) yang bersifat urutan nol (*zero-sequence*).</li>
+    <li>Faktor reduksi kabel (Tabel 52-D1): Pengali penurunan kapasitas hantar arus kabel 4/5 inti ketika kandungan harmonik ke-3 tinggi (15–33%, 33–45%, &gt; 45%).</li>
+    <li>I_N_rms: Nilai efektif total arus penghantar netral gabungan fundamental dan harmonik.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk beban tiga fase seimbang dengan arus fase fundamental I1 dan fraksi harmonik ke-3 sebesar h3: I_N ≈ 3 × h3 × I1. (Pada h3 = 33,3%, I_N ≈ I1; pada h3 = 50%, I_N ≈ 1,5 × I1).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah sirkuit penerangan LED 3 fase seimbang menarik arus fundamental 40 A per fase dengan kandungan harmonik orde ke-3 sebesar 45%. Hitung estimasi arus harmonik yang mengalir pada penghantar netral. Jawaban: I_N ≈ 3 × 0,45 × 40 = 54 A. Arus netral (54 A) lebih tinggi 35% dari arus fundamental fase (40 A)!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan filter harmonik aktif dan transformator K-factor berada di luar ruang lingkup proteksi keselamatan Part 4-43.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan faktor koreksi harmonik tabel kabel pada Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan pengukuran tang-ampere *average-responding* biasa (bukan *True RMS*) sehingga arus netral harmonik terbaca jauh lebih rendah dari kenyataan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Proteksi Beban Lebih pada Konduktor Paralel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan syarat pembagian arus merata agar satu gawai proteksi tunggal dapat melindungi beberapa kabel paralel dengan aman. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beberapa kabel identik dalam satu fase dapat dilindungi satu gawai beban lebih tunggal jika arus terbagi rata di semua konduktor.</li>
+    <li>Syarat pembagian merata: bahan sama, penampang sama, panjang mendekati sama, tanpa pencabangan di tengah, dan susunan fisik simetris.</li>
+    <li>Jika tidak mungkin membagi arus secara merata, tiap kabel paralel wajib memiliki proteksi beban lebih tersendiri.</li>
+    <li>Kapasitas hantar arus total kelompok adalah jumlah IZ masing-masing kabel setelah memperhitungkan faktor koreksi pengelompokan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Konduktor paralel: Dua atau lebih kabel yang dihubungkan bersamaan pada kedua ujungnya untuk memperbesar kapasitas arus satu fase.</li>
+    <li>Impedansi jalur: Gabungan resistansi dan reaktansi induktif tiap kabel paralel (berpengaruh besar pada penampang besar).</li>
+    <li>Pembagian tak merata: Kondisi saat satu kabel memikul arus lebih besar dari kabel pasangannya akibat beda panjang atau posisi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk n kabel identik paralel: I_B_per_kabel = I_B_total / n; syarat beban lebih tunggal: I_B_total ≤ I_n ≤ Σ I_Z_terkoreksi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: dua kabel paralel identik berkapasitas terkoreksi masing-masing 180 A dihubungkan untuk menyuplai beban 310 A. Berapa arus tiap kabel dan apakah MCB tunggal 320 A memenuhi syarat beban lebih? Jawaban: arus tiap kabel = 310 / 2 = 155 A; total IZ = 360 A. Karena 310 ≤ 320 ≤ 360, syarat beban lebih TERPENUHI.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pada kabel berpenampang ≥ 95 mm², susunan geometris (*trefoil* vs *flat*) memengaruhi reaktansi sehingga sangat memengaruhi pembagian arus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Harus selalu diperiksa bersama proteksi hubung singkat kabel paralel pada subbab E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang dua kabel paralel dengan panjang berbeda jauh (misal 15 m dan 22 m) sehingga kabel lebih pendek mengalami beban lebih terus-menerus.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Proteksi Hubung Singkat pada Konduktor Paralel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi skenario terburuk hubung singkat di tengah satu kabel paralel dan menentukan kapan proteksi di kedua ujung diperlukan. (Sumber: [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika satu dari dua kabel paralel mengalami hubung singkat di dekat ujung beban, arus gangguan mengalir melewati satu kabel utuh lalu berbalik lewat kabel rusak.</li>
+    <li>Ketika jumlah konduktor paralel ≥ 3, arus dari dua kabel sehat bergabung menuju satu titik gangguan di kabel ketiga (terjadi pembagian arus ganda).</li>
+    <li>Pada skenario ini, satu gawai tunggal di sisi sumber mungkin gagal mendeteksi arus berlebih sebelum kabel tunggal yang terganggu melebihi batas I²t.</li>
+    <li>Solusi standar: pasang gawai proteksi hubung singkat di sisi sumber DAN sisi beban pada setiap konduktor paralel (bila risiko tak terhindarkan).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Gangguan titik tengah: Hubung singkat pada salah satu kabel paralel di posisi yang memaksimalkan arus balik melalui jalur paralel lain.</li>
+    <li>Proteksi dua ujung: Pemasangan gawai hubung singkat pada pangkal dan ujung masing-masing kabel paralel.</li>
+    <li>Arus balik gangguan: Arus hubung singkat yang disalurkan balik oleh konduktor paralel sehat menuju titik gangguan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemeriksaan termal kabel paralel tunggal: I_s_tunggal² × t ≤ k² × S_satu_kabel² (bukan S_total!), karena energi merusak terpusat di kabel yang terganggu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: tiga kabel paralel identik menyuplai gedung dari trafo utama. Terjadi hubung singkat ke bumi pada salah satu kabel di jarak 2 m dari panel beban. Bagaimana aliran arus gangguannya? Jawaban: arus mengalir dari sisi sumber langsung ke titik gangguan DAN memutar balik melalui dua kabel sehat lainnya menuju titik gangguan, sehingga pemutus sisi sumber saja tidak cukup jika ujung beban terhubung ke busbar berdaya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip Klausul 434.4 IEC 60364-4-43; analisis dinamika hubung singkat tiga fase detail dikerjakan dengan perangkat lunak jaringan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian proteksi arus lebih Part 4-43 sebelum masuk ke gangguan tegangan Part 4-44 di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai luas penampang gabungan (3 × S) pada rumus I²t ≤ k²S² untuk menilai ketahanan satu kabel paralel saat terjadi gangguan lokal.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Tegangan Lebih Sementara (TOV) menurut Part 4-44 (Klausul 442)</h2></summary>
+
+<p><strong>Catatan:</strong> IEC 60364-4-44 melindungi instalasi dari gangguan tegangan yang bukan arus lebih normal. Bab ini memfokuskan pembahasan pada Klausul 442 mengenai tegangan lebih sementara (TOV — *Temporary Overvoltage*) berfrekuensi daya 50/60 Hz akibat gangguan bumi di jaringan tegangan tinggi (HV) maupun gangguan sistem tegangan rendah (LV) seperti putusnya penghantar netral.</p>
+
+  <details>
+  <summary><h3>A. Definisi dan Sumber Tegangan Lebih Sementara (TOV)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan tegangan lebih sementara (TOV) berdurasi puluhan milidetik hingga detik dari lonjakan transien petir mikrodetik. (Sumber: [S9], [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>TOV memiliki frekuensi daya jaringan (50/60 Hz) dan berlangsung jauh lebih lama (puluhan ms hingga beberapa jam) dibandingkan transien.</li>
+    <li>Sumber eksternal HV: gangguan bumi pada sisi tegangan tinggi gardu transformator yang menaikkan potensial tanah lokal (EPR).</li>
+    <li>Sumber internal LV: putusnya penghantar netral pada sistem tiga fase empat kawat, gangguan fase-bumi pada sistem IT, atau kegagalan pengatur tegangan.</li>
+    <li>SPD konvensional berbasis varistor (MOV) dapat rusak panas atau terbakar bila dipaksa menahan TOV dalam waktu lama.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>TOV (*Temporary Overvoltage*): Kenaikan tegangan frekuensi daya berdurasi relatif lama (biasanya 0,05 s hingga beberapa menit/jam).</li>
+    <li>EPR (*Earth Potential Rise*): Kenaikan tegangan elektroda pembumian terhadap bumi referensi jauh akibat arus gangguan bumi HV.</li>
+    <li>U_f (*fault voltage*): Tegangan stres frekuensi daya yang muncul di antara penghantar aktif dan BKT instalasi LV.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan durasi bahaya: transien petir/switching ≈ 10 µs–1 ms (energi pulsa → diatasi SPD); TOV ≈ 50 ms–&gt; 5 s (tegangan efektif tinggi → diatasi isolasi, sistem pembumian, atau POP).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang teknisi memasang SPD Tipe 2 ber-rating Uc = 275 V pada jaringan rumah tangga, lalu penghantar netral tiang listrik putus sehingga tegangan menjadi 380 V selama 20 menit. Apa yang terjadi pada SPD? Jawaban: karena 380 V &gt; 275 V berlangsung dalam skala menit (TOV), varistor SPD akan terus konduksi, memanas ekstrem, dan akhirnya rusak atau diputus oleh proteksi termal internalnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip Klausul 442 di instalasi LV; desain proteksi sisi jaringan tegangan tinggi (HV) dikelola oleh perusahaan utilitas listrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat untuk memahami batas pemilihan Uc pada SPD di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan SPD Tipe 2 biasa untuk melindungi perangkat elektronik dari risiko putusnya penghantar netral jaringan utilitas.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Tegangan Stres (Uf) Akibat Gangguan Bumi Tegangan Tinggi (HV)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung kenaikan potensial bumi RE × IE yang menekan isolasi peralatan LV selama gangguan bumi di gardu distribusi. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada gardu transformator HV/LV, arus gangguan bumi HV (IE) yang mengalir melalui tahanan bumi gardu (RE) menciptakan kenaikan potensial U_EPR = RE × IE.</li>
+    <li>Jika instalasi LV memiliki sistem pembumian terpisah (misal TT) dan terhubung ke netral gardu, tegangan stres Uf muncul antara bagian aktif LV dan BKT lokal.</li>
+    <li>Batas tegangan stres aman bergantung pada durasi gangguan bumi HV: t ≤ 5 s (batas U0 + 1.200 V) vs t &gt; 5 s (batas U0 + 250 V).</li>
+    <li>Peralatan kelas tegangan rendah standar dirancang menahan tegangan stres tersebut selama durasi yang tidak melampaui Tabel 44.A.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IE: Arus gangguan bumi di sisi jaringan tegangan tinggi yang kembali melalui elektroda pembumian gardu.</li>
+    <li>RE: Resistansi elektroda pembumian gardu transformator HV/LV.</li>
+    <li>Tabel 44.A: Tabel batas maksimum tegangan stres frekuensi daya (U0 + 1.200 V / U0 + 250 V) menurut durasi pemutusan gangguan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>U_EPR = RE × IE; syarat ketahanan isolasi LV terhadap gangguan HV: jika t ≤ 5 s → Uf ≤ U0 + 1.200 V (1.430 V untuk 230 V); jika t &gt; 5 s → Uf ≤ U0 + 250 V (480 V untuk 230 V).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah gardu distribusi HV/LV memiliki RE = 4 Ω dan arus gangguan bumi sisi HV IE = 280 A yang diputus dalam waktu 0,8 s. Hitung tegangan stres U_EPR dan bandingkan dengan batas Tabel 44.A untuk sistem LV 230 V. Jawaban: U_EPR = 4 × 280 = 1.120 V. Karena t = 0,8 s ≤ 5 s, batasnya U0 + 1.200 = 1.430 V; nilai 1.120 V ≤ 1.430 V (LULUS).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai IEC 60364-4-44 Klausul 442 berlaku untuk koordinasi tegangan peralatan LV; pembumian gardu HV rinci mengikuti EN 50522 / IEC 61936-1.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menentukan keputusan apakah sistem pembumian gardu dan instalasi LV digabung atau dipisah (subbab E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas t ≤ 5 s (1.430 V) pada jaringan utilitas pedesaan yang gangguan bumi impedansi tingginya bertahan lebih dari 10 detik.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Putusnya Penghantar Netral pada Sistem Tiga Fase</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung pergeseran tegangan fase-netral yang ekstrem akibat putus netral dan memilih proteksi POP yang sesuai. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat penghantar netral putus pada sistem 3 fase 4 kawat dengan beban tak seimbang, titik netral melayang (*floating neutral*).</li>
+    <li>Fase berbeban ringan mengalami lonjakan tegangan mendekati tegangan antar-fase (hingga 400 V), sedangkan fase berbeban berat mengalami penurunan tegangan drastis.</li>
+    <li>Lonjakan tegangan dapat mencapai √3 × U0 = 1,732 × 230 ≈ 398 V (sering disebut skenario TOV 400 V).</li>
+    <li>Perangkat proteksi *Power Frequency Overvoltage Protection* (POP, EN 50550) dapat memutus pasokan secara cepat saat tegangan melampaui ambang aman (misal &gt; 275 V).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Floating neutral: Kondisi pergeseran potensial titik bintang beban dari 0 V akibat hilangnya jalur balik penghantar netral.</li>
+    <li>POP (*Power frequency Overvoltage Protective device*): Gawai pemutus khusus yang mendeteksi TOV (seperti akibat putus netral) dan membuka MCB/kontaktor.</li>
+    <li>U_max_fasa: Tegangan maksimum pada satu fase saat ketidakseimbangan beban ekstrem (mendekati 400 V AC).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas teoritis tegangan fase-netral saat putus netral (beban sangat tak seimbang): 0 V ≤ U_fasa_netral ≤ U_antar_fase (400 V pada sistem 230/400 V).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada ruko tiga fase, kabel netral utama terlepas di kotak meteran. Fase L1 hanya menyalakan 1 router internet (resistansi besar) sementara Fase L2 menyalakan 3 AC penuh (resistansi kecil). Perkirakan tegangan pada router internet. Jawaban: titik netral tertarik mendekati L2 sehingga tegangan L1-N melambung mendekati tegangan L1-L2 (≈ 380–400 V), yang seketika merusak adaptor router jika tidak ada POP.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perbaikan koneksi jaringan distribusi PLN di luar panel utama konsumen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung ke studi kasus putus netral terpadu pada Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengencangkan terminal kabel netral dengan torsi kurang pada beban harmonik tinggi lalu mengabaikan risiko melelehnya terminal netral.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Batas Durasi dan Klasifikasi Stres Tegangan LV (t ≤ 5 s vs t &gt; 5 s)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kategori stres tegangan pada isolasi LV dan perilaku gawai proteksi berdasarkan durasi kejadian TOV. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gangguan singkat (t ≤ 5 s): umumnya berasal dari gangguan bumi HV yang cepat dibersihkan pemutus gardu.</li>
+    <li>Gangguan panjang (t &gt; 5 s): dapat berasal dari gangguan bumi berkelanjutan pada sistem IT atau gangguan HV di jaringan berpentanahan tinggi.</li>
+    <li>Pada sistem IT 230/400 V, gangguan bumi pada satu fase menaikkan tegangan dua fase sehat ke bumi dari 230 V menjadi 400 V selama gangguan berlangsung.</li>
+    <li>Oleh karena itu, isolasi komponen dan pemilihan SPD pada sistem IT wajib disesuaikan dengan tegangan 400 V, bukan 230 V.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Tegangan tahan frekuensi daya: Kemampuan isolasi peralatan menahan tegangan efektif AC 50/60 Hz selama durasi tertentu tanpa tembus.</li>
+    <li>Sistem IT 230/400 V: Saat 1 fase menyentuh bumi, potensial fase sehat terhadap bumi naik menjadi tegangan antar-fase (400 V).</li>
+    <li>Uc (SPD): Tegangan operasi kontinu maksimum yang boleh diterapkan pada SPD tanpa merusak elemen non-linearnya.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan Uc SPD pada gangguan TOV sistem TN/TT vs IT: TN/TT 230 V → minimal Uc ≥ 275 V (sering dipilih 320 V untuk margin); IT 230/400 V → minimal Uc ≥ 400–440 V.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan pemilihan: sebuah instalasi sistem IT 230/400 V mengalami gangguan bumi pada fase L1 yang bertahan selama 2 jam sebelum diperbaiki. Berapa tegangan fase L2 ke bumi selama 2 jam tersebut, dan apakah SPD Uc = 275 V aman? Jawaban: tegangan L2-bumi menjadi 400 V AC. SPD Uc = 275 V akan langsung hancur/terbakar; wajib memakai SPD dengan Uc ≥ 440 V AC.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan rinci kurva koordinasi isolasi dielektrik peralatan elektronik mengacu pada IEC 60664-1.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan krusial dari Klausul 442 (TOV) ke Klausul 443 (pemilihan SPD) di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD standar TN (Uc = 275 V) pada panel sistem IT 230/400 V.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Konfigurasi Pembumian Terpisah vs Terpadu untuk Mitigasi TOV</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih strategi pengikatan elektroda bumi gardu HV dan instalasi LV guna menekan tegangan stres TOV. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembumian terpadu (interkoneksi): menyatukan elektroda bumi gardu dan bangunan (umum pada sistem TN) sehingga tidak ada beda potensial lokal berbahaya saat gangguan HV.</li>
+    <li>Pembumian terpisah: digunakan bila sistem LV berupa TT di luar zona pengaruh elektroda gardu HV (menghindari transfer tegangan EPR ke BKT pelanggan).</li>
+    <li>Pada sistem TN bangunan industri dengan gardu sendiri, ikatan ekuipotensial lantai beton dan struktur baja menyamakan potensial di seluruh area.</li>
+    <li>Penggunaan trafo pemisah lokal atau kabel serat optik untuk melindungi jalur komunikasi/data dari perbedaan potensial bumi antar gedung.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Zona pengaruh elektroda: Area tanah di sekitar batang bumi tempat gradien tegangan EPR masih signifikan saat gangguan bumi HV.</li>
+    <li>Pembumian terpadu (*global/interconnected earthing*): Penyatuan elektroda bumi HV dan LV guna menekan tegangan sentuh internal.</li>
+    <li>Transfer potensial: Penyaluran kenaikan tegangan bumi dari satu area bangunan ke area lain lewat konduktor logam atau perisai kabel.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan praktis: gedung memiliki gardu sendiri atau jaringan TN urban padat → pembumian terpadu (U_sentuh internal ≈ 0); instalasi terpencil TT → pembumian terpisah di luar zona pengaruh EPR gardu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah pabrik dengan gardu trafo pribadi di dalam gedung mempertimbangkan memisahkan batang tanah panel utama dari batang tanah gardu. Apa risikonya jika keduanya hanya berjarak 4 meter? Jawaban: karena jarak 4 m masih di dalam zona pengaruh tanah, saat terjadi gangguan HV kedua batang tanah memiliki beda potensial ribuan volt yang dapat memicu loncatan busur di dalam panel. Lebih aman menyatukannya dalam jaringan pembumian terpadu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tata cara konstruksi fisik grid pembumian dan pengujian *fall-of-potential* dibahas di Buku 27 / IEC 60364-5-54.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar pembumian bagi jaringan ekuipotensial EMC pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan dua batang elektroda bumi yang diklaim "terpisah" pada jarak kurang dari 10–20 m lalu menarik kabel sinyal antar keduanya.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Tegangan Lebih Transien, Penilaian Risiko CRL, dan SPD (Klausul 443)</h2></summary>
+
+<p><strong>Catatan:</strong> Lonjakan tegangan transien berdurasi mikrodetik akibat sambaran petir maupun penyakelaran induktif dapat menembus isolasi peralatan elektronik modern seketika. Bab ini membahas asal transien, kategori tegangan lebih (OVC I–IV) dan tegangan tahan impuls Uw, metode penilaian risiko terkalkulasi CRL (ambang 1.000), prinsip SPD Tipe 1/2/3, pemilihan level proteksi Up ≤ Uw, serta koordinasi jarak dan panjang kabel penghubung SPD.</p>
+
+  <details>
+  <summary><h3>A. Asal Tegangan Lebih Transien: Atmosfer (Petir) dan Penyakelaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan mekanisme masuknya lonjakan petir langsung/tidak langsung dari transien penyakelaran internal instalasi. (Sumber: [S9], [S11])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transien atmosfer (petir): sambaran langsung ke gedung/saluran udara (energi sangat tinggi) serta induksi elektromagnetik sambaran jarak dekat.</li>
+    <li>Transien penyakelaran (*switching*): operasi pemutusan beban induktif besar (motor, trafo, kapasitor bank) atau pemutusan sekering.</li>
+    <li>Karakteristik bentuk gelombang uji standar: 10/350 µs untuk simulasi arus petir langsung dan 8/20 µs untuk simulasi lonjakan tidak langsung/penyakelaran.</li>
+    <li>Pengecualian Klausul 443: tidak mencakup struktur berisiko ledakan atau emisi lingkungan berbahaya (merujuk IEC 62305).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Tegangan lebih transien: Lonjakan tegangan durasi sangat singkat (mikrodetik hingga milidetik) dengan nilai puncak hingga ribuan volt.</li>
+    <li>Pulsa 10/350 µs: Gelombang arus uji petir langsung dengan waktu naik 10 µs dan waktu turun ke setengah nilai 350 µs.</li>
+    <li>Pulsa 8/20 µs: Gelombang arus uji surja induksi/penyakelaran dengan energi jauh lebih kecil dibanding 10/350 µs.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan energi relatif: untuk arus puncak sama, pulsa 10/350 µs membawa energi muatan sekitar 15–20 kali lipat lebih besar dibandingkan pulsa 8/20 µs.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah gedung perkantoran memiliki sistem penangkal petir eksternal (LPS) dan terletak di area padat sambaran petir. Gelombang arus uji mana yang wajib diperhitungkan untuk SPD di panel utama? Jawaban: gelombang arus petir langsung 10/350 µs (SPD Tipe 1 atau kombinasi Tipe 1+2), karena sambaran langsung pada LPS dapat menginjeksikan sebagian arus petir ke jaringan daya LV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas proteksi lonjakan di dalam instalasi LV (Klausul 443); desain penangkal petir eksternal batang Franklin/Sangkar Faraday diatur dalam IEC 62305.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pembeda pemilihan SPD Tipe 1 vs Tipe 2 pada subbab D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD Tipe 2 (uji 8/20 µs) saja pada panel utama bangunan yang memiliki penangkal petir eksternal (LPS).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kategori Tegangan Lebih (OVC I–IV) dan Tegangan Tahan Impuls Uw</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan nilai tegangan tahan impuls pengenal (Uw) peralatan berdasarkan posisinya dalam hierarki distribusi daya gedung. (Sumber: [S9], [S11])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kategori IV (OVC IV — titik asal instalasi/meteran/gardu): Uw = 6 kV (untuk sistem 230/400 V).</li>
+    <li>Kategori III (OVC III — panel distribusi utama dan sub-panel/wiring tetap): Uw = 4 kV.</li>
+    <li>Kategori II (OVC II — peralatan pengguna/stopkontak seperti komputer, kulkas): Uw = 2,5 kV.</li>
+    <li>Kategori I (OVC I — perangkat elektronik sangat sensitif dengan proteksi internal): Uw = 1,5 kV.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Uw (*rated impulse withstand voltage*): Kemampuan dielektrik maksimum isolasi peralatan menahan gelombang impuls tegangan standar 1,2/50 µs.</li>
+    <li>OVC (*Overvoltage Category*): Klasifikasi ketahanan impuls menurut lokasi peralatan di instalasi (IEC 60664-1).</li>
+    <li>Koordinasi isolasi: Penurunan bertahap puncak tegangan lonjakan dari 6 kV di gerbang masuk hingga ≤ 1,5 kV di dekat beban sensitif.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar sistem 230/400 V (IEC 60364-4-44): OVC IV = 6 kV; OVC III = 4 kV; OVC II = 2,5 kV; OVC I = 1,5 kV. (Untuk sistem 120/240 V: masing-masing 4 / 2,5 / 1,5 / 0,8 kV).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan pemetaan: tentukan nilai Uw yang wajib dipenuhi pada (a) panel utama di pintu masuk gedung 230/400 V, (b) mesin industri tetap di sub-panel lantai, dan (c) server TI berstandar elektronik sensitif. Jawaban: (a) 6 kV (OVC IV), (b) 4 kV (OVC III), (c) 1,5 kV (OVC I) sehingga memerlukan koordinasi SPD hingga mendekati beban.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai Uw mengacu pada isolasi fase-ke-PE pada sistem 230/400 V standar; peralatan khusus tegangan tinggi memiliki kelas tersendiri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi angka acuan wajib saat mengevaluasi level proteksi tegangan Up SPD pada subbab E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap peralatan elektronik TI (Uw = 1,5 kV) otomatis aman hanya karena dilindungi satu SPD besar dengan Up = 2,5 kV di panel induk.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Metode Penilaian Risiko Terkalkulasi CRL (Ambang 1.000)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung indeks risiko CRL menurut Klausul 443 untuk menentukan apakah pemasangan SPD wajib atau tidak pada instalasi umum. (Sumber: [S9])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>SPD wajib dipasang tanpa hitung jika konsekuensi lonjakan menyangkut jiwa manusia (rumah sakit, sistem keselamatan), layanan publik, atau aktivitas komersial/industri besar.</li>
+    <li>Untuk lokasi lain (misal rumah tinggal tunggal), dilakukan penilaian risiko terhitung: CRL = f_env / (L_P × N_g).</li>
+    <li>Ambang keputusan resmi: jika CRL &lt; 1.000 → SPD WAJIB dipasang; jika CRL ≥ 1.000 → SPD tidak wajib secara normatif.</li>
+    <li>Faktor lingkungan f_env bernilai 85 × F untuk pedesaan (*rural*) dan 850 × F untuk perkotaan (*urban*), dengan koefisien F = 1 (default).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>CRL (*Calculated Risk Level*): Nilai indikator risiko lonjakan petir terhadap instalasi listrik berdasarkan panjang saluran dan kerapatan petir.</li>
+    <li>Ng: Kerapatan sambaran petir ke tanah (*lightning ground flash density*, kilatan/km²/tahun) lokasi proyek.</li>
+    <li>LP: Panjang ekuivalen saluran daya yang menyuplai struktur (m), mencakup saluran udara dan bawah tanah.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>CRL = f_env / (L_P × N_g), dengan f_env = 850 (perkotaan, F = 1) atau 85 (pedesaan, F = 1). Wajib SPD bila CRL &lt; 1.000.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah rumah tinggal di area pedesaan (f_env = 85) disuplai saluran udara sepanjang LP = 0,2 km (200 m → faktor formula dalam km: LP = 0,2) dengan kerapatan petir Ng = 3 kilatan/km²/tahun. Hitung CRL dan tentukan kewajiban SPD. Jawaban: CRL = 85 / (0,2 × 3) = 85 / 0,6 = 141,7. Karena 141,7 &lt; 1.000, pemasangan SPD WAJIB!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jika bangunan berada di wilayah tropis berkerapatan petir tinggi (misal Ng &gt; 10 seperti banyak daerah di Indonesia), nilai CRL hampir selalu &lt; 1.000.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menentukan keputusan awal apakah proyek memerlukan investasi sistem SPD Tipe 1/2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kerapatan petir lokal Ng yang tinggi dan langsung berasumsi rumah di area perkotaan tidak pernah membutuhkan SPD.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Prinsip Kerja SPD Tipe 1, Tipe 2, dan Tipe 3</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih tipe Surge Protective Device (SPD) sesuai lokasi pemasangan dan bentuk gelombang energi yang harus dialihkan. (Sumber: [S11], [S9])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>SPD Tipe 1 (Kelas uji I, pulsa 10/350 µs): dipasang di panel utama (titik masuk) untuk gedung dengan penangkal petir eksternal (LPS) atau saluran udara langsung.</li>
+    <li>SPD Tipe 2 (Kelas uji II, pulsa 8/20 µs): dipasang di panel distribusi utama (tanpa LPS) maupun sub-panel lantai untuk membatasi surja induksi/switching.</li>
+    <li>SPD Tipe 3 (Kelas uji III, gelombang kombinasi): dipasang sangat dekat dengan peralatan sensitif akhir (stopkontak/rak server) untuk perlindungan halus.</li>
+    <li>SPD gabungan Tipe 1+2 mengintegrasikan pelepasan arus petir besar sekaligus tegangan sisa (*residual voltage*) rendah dalam satu perangkat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>SPD (*Surge Protective Device*): Perangkat non-linear yang membatasi tegangan surja dan mengalihkan arus surja ke bumi secara aman.</li>
+    <li>I_imp: Arus impuls puncak gelombang 10/350 µs yang menjadi parameter utama SPD Tipe 1.</li>
+    <li>I_n / I_max: Arus pelepasan nominal dan maksimum gelombang 8/20 µs untuk SPD Tipe 2.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan penempatan bertingkat: Zona 0→1 (pintu masuk) = Tipe 1 / 1+2; Zona 1→2 (sub-panel) = Tipe 2; Zona 2→3 (beban sensitif) = Tipe 3.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: rumah sakit modern memiliki sistem penangkal petir eksternal di atap, sub-panel tiap lantai, dan mesin MRI sensitif. Petakan penempatan SPD yang ideal. Jawaban: panel utama = SPD Tipe 1+2 (menahan 10/350 µs); sub-panel lantai = SPD Tipe 2 (8/20 µs); tepat di suplai panel kendali MRI = SPD Tipe 3 untuk menjaga tegangan sisa di bawah 1,5 kV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan fisik komponen internal varistor (MOV) vs spark gap dijelaskan ringkas; standar pengujian produk berada di IEC 61643-11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung ke perhitungan panjang kabel penghubung dan Up pada subbab E dan F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD Tipe 3 kecil langsung di panel utama induk tanpa Tipe 1/2 di hulu sehingga langsung hancur saat surja pertama datang.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Level Proteksi Tegangan (Up) dan Aturan Panjang Kabel (≤ 0,5 m)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung dampak induktansi kabel penghubung SPD terhadap kenaikan tegangan sisa aktual di terminal peralatan yang dilindungi. (Sumber: [S9], [S11])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat dasar Klausul 443: level proteksi tegangan SPD (Up) tidak boleh melebihi tegangan tahan impuls peralatan (Up ≤ Uw).</li>
+    <li>Kabel penghubung (dari busbar ke SPD dan dari SPD ke PE) memiliki induktansi parasitik sekitar 1 µH/meter.</li>
+    <li>Saat arus surja curam melewatinya, muncul jatuh tegangan tambahan U_L = L × (di/dt) yang menaikkan tegangan aktual di beban (sekitar 1 kV per meter panjang kabel!).</li>
+    <li>Oleh karena itu, total panjang kabel koneksi (a + b + c) wajib dijaga sependek mungkin, idealnya ≤ 0,5 m (metode sambungan V/*Kelvin*).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Up (*voltage protection level*): Tegangan sisa maksimum di terminal SPD saat mengalihkan arus uji nominal.</li>
+    <li>Panjang lead (a + b + c): Total panjang kawat dari terminal fase ke SPD (a), dari SPD ke PE (b), dan sambungan ke busbar (c).</li>
+    <li>Koneksi V (Kelvin): Topologi pengawatan di mana arus beban masuk langsung ke terminal SPD lalu keluar ke beban untuk meniadakan efek kawat cabang.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tegangan aktual di terminal beban ≈ Up + ΔU_induktif; pendekatan cepat: ΔU_induktif ≈ 1 kV/m × L_total (dengan L_total = a + b + c). Target aman: L_total ≤ 0,5 m.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah SPD Tipe 2 memiliki rating Up = 1,2 kV untuk melindungi panel OVC II (Uw = 2,5 kV). Teknisi memasangnya dengan total panjang kabel penghubung a + b + c = 1,6 m. Evaluasi keamanannya. Jawaban: ΔU_induktif ≈ 1,6 × 1 kV = 1,6 kV. Tegangan puncak aktual = 1,2 + 1,6 = 2,8 kV &gt; Uw (2,5 kV) → GAGAL! Pendekkan kabel hingga ≤ 0,5 m agar total ≈ 1,7 kV ≤ 2,5 kV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan 1 kV/m merupakan estimasi konservatif praktis IEC untuk laju kenaikan arus surja tipikal 1 kA/µs.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa pemasangan rapi di dalam panel sangat menentukan sukses atau gagalnya proteksi surja.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD di pojok bawah panel dengan kabel penghubung berbelok-belok sepanjang 1,5 meter padahal label SPD tertulis Up = 1,2 kV.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Koordinasi Jarak Antar Tingkat SPD dan Proteksi Cadangan (Backup)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan koordinasi energi antara SPD Tipe 1 dan Tipe 2 serta kewajiban pemutus cadangan saat SPD rusak hubung singkat. (Sumber: [S11])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat memasang SPD Tipe 1 dan Tipe 2 secara terpisah dalam satu sistem, diperlukan impedansi induktif (biasanya jarak kabel ≥ 10 m) di antara keduanya agar arus besar terbuang di Tipe 1.</li>
+    <li>Jika jarak fisik &lt; 10 m, diperlukan koil dekopling atau pemilihan SPD kombinasi Tipe 1+2 yang sudah terkoordinasi pabrik.</li>
+    <li>Karena SPD menua dan dapat gagal menjadi hubung singkat permanen, diperlukan gawai proteksi arus lebih cadangan (*backup OCPD*) sesuai panduan pabrikan.</li>
+    <li>Dalam konfigurasi dengan RCD di hulu, SPD dipasang sebelum RCD (atau memakai RCD Tipe S / tahan surja) agar tidak memicu *nuisance tripping* saat membuang petir.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Jarak dekopling: Panjang minimum penghantar antar dua tingkat SPD (tipikal ≥ 10 m) untuk membagi energi lonjakan secara benar.</li>
+    <li>Backup OCPD: Sekering atau MCB khusus seri dengan SPD untuk memutus arus hubung singkat bila SPD jebol.</li>
+    <li>Status indikator SPD: Jendela warna mekanis (hijau = sehat, merah = gagal/harus diganti) atau kontak bantu alarm jarak jauh.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan jarak dua tingkat SPD: jika d_kabel ≥ 10 m → koordinasi alami aktif; jika d_kabel &lt; 10 m → gunakan unit Tipe 1+2 terintegrasi atau koil dekopling pabrikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang kontraktor memasang SPD Tipe 1 di panel utama lalu hanya 2 meter kabel kemudian memasang SPD Tipe 2 di sub-panel sebelah tanpa dekopling. Saat petir datang, Tipe 2 meledak lebih dulu. Mengapa? Jawaban: karena tegangan respons Tipe 2 lebih rendah dan tidak ada jarak induktansi 10 m untuk menahan arus petir utama tetap dibuang lewat Tipe 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip koordinasi sistem SPD sesuai IEC 60364-4-44 dan 5-53; rincian pemasangan fisik dibahas pada Buku 27.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan masalah *nuisance tripping* RCD pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD tepat di belakang RCD 30 mA instan tanpa menyadari bahwa pembuangan arus petir ke PE langsung membuat RCD tersebut trip.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Gangguan Elektromagnetik (EMI/EMC) dan Tegangan Kurang (Klausul 444 &amp; 445)</h2></summary>
+
+<p><strong>Catatan:</strong> Bangunan modern dipenuhi perangkat elektronik sensitif, inverter, VFD, dan jaringan data berkecepatan tinggi. Bab ini mengulas Klausul 444 IEC 60364-4-44:2024 mengenai mitigasi gangguan elektromagnetik (EMI) melalui jaringan ikatan ekuipotensial, pemisahan kabel daya dan sinyal, keunggulan TN-S dibanding TN-C, serta Klausul 445 tentang proteksi tegangan kurang guna mencegah bahaya pengasutan ulang tak terduga.</p>
+
+  <details>
+  <summary><h3>A. Sumber Gangguan Elektromagnetik (EMI) pada Instalasi Bangunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi jalur kopling gangguan elektromagnetik antara sirkuit daya besar dan sistem sinyal/data sensitif. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumber utama EMI: VFD (inverter motor), penyearah daya, lampu LED switching, lift, peralatan las, dan transien petir.</li>
+    <li>Mekanisme kopling: konduktif (lewat kabel bersama/PE), induktif (medan magnet dari loop arus), kapasitif (medan listrik kabel paralel), dan radiasi.</li>
+    <li>Dampak gangguan: kehilangan data komunikasi, pembacaan palsu sensor analog, *reset* mendadak PLC, hingga panas berlebih akibat harmonik.</li>
+    <li>Tujuan Klausul 444: mendesain instalasi listrik yang meminimalkan efek interferensi tanpa mengganggu fungsi keselamatan pembumian.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>EMI (*Electromagnetic Interference*): Gangguan sinyal elektromagnetik tak diinginkan yang menurunkan kinerja peralatan elektronik.</li>
+    <li>EMC (*Electromagnetic Compatibility*): Kemampuan peralatan beroperasi normal di lingkungan elektromagnetik tanpa memancarkan gangguan berlebih.</li>
+    <li>Impedansi bersama (*common impedance*): Jalur logam yang dipakai bersama oleh arus daya besar dan arus referensi sinyal.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tegangan gangguan induksi kopling magnetik: U_ind = M × (dI/dt), di mana M adalah induktansi mutual (dipengaruhi jarak dan luas loop kabel).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sinyal sensor suhu 4–20 mA di pabrik sering melompat liar setiap kali motor konveyor dengan inverter 30 kW mulai berjalan. Sebutkan dua kemungkinan mekanisme kopling EMI utamanya. Jawaban: kopling induktif/kapasitif karena kabel sensor diletakkan sejajar berhimpitan dengan kabel motor inverter, atau kopling konduktif karena memakai referensi bumi bersama dengan arus bocor inverter.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Klausul 444 mengatur desain instalasi bangunan; uji emisi laboratorium tiap produk individu diatur seri standar EMC produk (CISPR/IEC 61000).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar bagi solusi ikatan ekuipotensial (subbab B) dan pemisahan kabel (subbab C).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memisahkan tanah peralatan elektronik dari sistem PE keselamatan utama demi "menghilangkan noise" sehingga justru menciptakan bahaya sengatan mematikan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Jaringan Ikatan Ekuipotensial: Topologi Bintang vs Mesh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih arsitektur jaringan ekuipotensial dan pembumian yang efektif baik untuk frekuensi rendah (50 Hz) maupun frekuensi tinggi (MHz). (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Topologi bintang (*star / single-point*): meminimalkan loop arus frekuensi rendah (50 Hz), namun memiliki impedansi tinggi di frekuensi tinggi (MHz) karena panjang kabel.</li>
+    <li>Topologi *mesh* (jaringan kotak-kotak, *common bonding network* / CBN): sangat efektif meredam gangguan frekuensi tinggi dan petir pada ruang server/data center.</li>
+    <li>Standar IEC 60364-4-44 menganjurkan CBN berpola *mesh* dengan jarak kisi rapat (misal 2–4 m) untuk fasilitas TI modern.</li>
+    <li>Semua kabel sinyal yang menghubungkan dua titik berbeda di dalam jaringan *mesh* diuntungkan oleh rendahnya beda potensial antar rak.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>CBN (*Common Bonding Network*): Jaringan ikatan ekuipotensial utama berbentuk kisi/mesh yang menyatukan seluruh struktur logam dan rak peralatan.</li>
+    <li>Loop tanah (*ground loop*): Lintasan tertutup logam yang dapat menangkap medan magnet eksternal dan membangkitkan arus interferensi.</li>
+    <li>Impedansi frekuensi tinggi: Dominasi reaktansi induktif (X_L = 2πfL) pada konduktor panjang di frekuensi kilohertz hingga megahertz.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Reaktansi induktif kawat lurus (≈ 1 µH/m): pada 50 Hz = 0,0003 Ω/m (diabaikan); pada 1 MHz = 6,28 Ω/m (sangat besar! Memerlukan banyak jalur paralel berpola mesh).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan banding: sebuah pusat data berkecepatan 10 Gbps ingin merancang jaringan ikatan lantai bawah (*raised floor*). Pilih antara topologi bintang kabel panjang vs kisi *mesh* grid setiap 2 m dan jelaskan alasannya. Jawaban: pilih *mesh* (CBN), karena pada frekuensi sinyal tinggi (MHz–GHz) kabel bintang tunggal memiliki impedansi induktif besar yang gagal menyamakan potensial antar rak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas desain fisik struktur lantai panggung baja atau tata cara pengelasan eksotermis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan konsep pembumian terpadu mitigasi TOV di Bab 12 subbab E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat satu titik bintang pembumian tunggal dengan kabel 25 meter di gedung bertingkat tinggi untuk keperluan ruang server modern.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pemisahan dan Manajemen Kabel Daya vs Kabel Sinyal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan jarak pisah dan penataan tray logam agar induksi dari kabel daya tidak merusak sinyal komunikasi. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kabel daya arus besar (terutama keluaran VFD) dan kabel data/sinyal (Ethernet, RS-485, 4–20 mA) wajib ditarik pada jalur atau kompartemen terpisah.</li>
+    <li>Penggunaan tray logam berpelat kontinu yang diikat ke ekuipotensial di kedua ujung memberi efek sangkar perisai (*shielding*).</li>
+    <li>Jika kabel daya dan sinyal terpaksa bersilangan, buatlah persilangan tegak lurus 90° untuk meminimalkan kopling magnetik.</li>
+    <li>Pasangkan kabel fase dan netral (*live + return*) sedekat mungkin agar luas loop pembangkit medan magnet saling meniadakan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Segregasi kabel: Pemisahan fisik dan jarak aman antara kabel berpotensi gangguan tinggi (daya) dan kabel sensitif (sinyal).</li>
+    <li>Perisai kabel (*cable screen/shield*): Lapisan anyaman atau foil logam untuk menyerap dan mengalihkan gangguan elektromagnetik.</li>
+    <li>Persilangan 90°: Sudut perpotongan tegak lurus untuk menekan induktansi mutual M menuju nol.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan praktis jarak pisah paralel (referensi tray tanpa sekat logam): kabel daya umum vs kabel data tanpa pelindung ≈ ≥ 200 mm (atau lebih rapat bila menggunakan sekat pembatas baja kontinu).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang teknisi menaruh kabel data Modbus berpelindung di dalam saluran plastik (*trunking PVC*) yang sama berdampingan dengan kabel daya motor 15 kW sejauh 35 meter. Apa dua perbaikan paling efektif menurut Klausul 444? Jawaban: pindahkan kabel data ke jalur terpisah dengan jarak pisah memadai (atau pakai sekat logam dibumikan) dan pastikan pelindung kabel diikat 360° di kedua ujung bila dalam jaringan CBN.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan rinci kelas segregasi EN 50174-2 untuk pusat data khusus menjadi acuan lanjutan di luar IEC 60364-4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan pemilihan aksesori tray dan konduit pada Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kabel data dan kabel daya paralel menempel rapat sepanjang puluhan meter lalu hanya mengandalkan software *retry* komunikasi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pilihan Sistem TN-S dibandingkan TN-C untuk Mitigasi EMI</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan fundamental mengapa sistem TN-C tidak dianjurkan untuk gedung modern penuh perangkat TI. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada sistem TN-C, arus beban balik dan harmonik mengalir pada penghantar PEN yang juga terhubung ke bodi logam peralatan dan rangka gedung.</li>
+    <li>Akibatnya, sebagian arus balik daya "menjelajah" lewat struktur baja, pipa air, dan perisai kabel data (*stray/vagabond currents*).</li>
+    <li>Arus liar tersebut menimbulkan korosi logam, medan magnet 50/150 Hz kuat, serta tegangan gangguan pada sistem komunikasi.</li>
+    <li>IEC 60364-4-44 Klausul 444 sangat merekomendasikan pemakaian sistem TN-S murni sejak titik awal instalasi pada bangunan berbeban TI tinggi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Arus liar (*stray current*): Arus beban balik yang menyimpang keluar dari kabel netral menuju jalur logam struktur bangunan.</li>
+    <li>TN-S: Sistem pembumian dengan penghantar N dan PE terpisah sempurna sejak titik transformator hingga beban.</li>
+    <li>Korosi elektrokimia: Kerusakan bertahap pipa logam bawah tanah akibat aliran arus bocor/liar.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan EMC bangunan baru: TN-S (N dan PE terpisah penuh) menghasilkan I_stray ≈ 0; TN-C (PEN gabungan) menyebabkan I_stray signifikan pada jalur paralel logam gedung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: gedung perkantoran 10 lantai mengalami *flicker* layar monitor dan gangguan jaringan LAN parah saat beban lampu/AC naik. Investigasi menemukan sistem gedung masih TN-C penuh antar lantai. Apa solusi arsitekturalnya? Jawaban: pisahkan PEN menjadi PE dan N murni di panel utama lantai dasar (konversi ke TN-C-S dengan TN-S murni di seluruh distribusi gedung) dan pastikan tidak ada ikatan balik N-PE di sub-panel lantai.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mewajibkan pembongkaran paksa instalasi TN-C lama yang sudah sesuai aturan lama bila tidak ada beban TI sensitif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan alasan pelarangan RCD pada TN-C di Bab 4 subbab F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat ikatan N-to-PE ganda di setiap panel distribusi lantai dengan niat "memperkuat pembumian", padahal itu mengubah TN-S kembali menjadi TN-C berbahaya.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Proteksi Tegangan Kurang (Klausul 445)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bahaya pengasutan ulang tak terduga (*unexpected restart*) saat tegangan pulih serta penerapan gawai tegangan kurang. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Klausul 445 membahas pencegahan kerusakan peralatan maupun bahaya cedera akibat penurunan atau hilangnya tegangan suplai.</li>
+    <li>Bahaya utama: mesin gergaji, konveyor, atau perkakas berputar yang berhenti saat listrik padam dapat hidup sendiri mendadak saat listrik kembali menyala.</li>
+    <li>Penerapan koil *undervoltage release* (UVR) pada pemutus daya atau kontaktor penahan diri (*latching*) yang mewajibkan tombol *start* ditekan ulang.</li>
+    <li>Gawai tunda waktu (*time-delay*) dapat dipakai agar penurunan tegangan sesaat (&lt; 0,2 s akibat *voltage dip*) tidak menghentikan proses industri yang aman.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Tegangan kurang (*undervoltage*): Penurunan tegangan efektif jaringan di bawah ambang operasi aman peralatan (biasanya &lt; 70–85% Un).</li>
+    <li>UVR (*Undervoltage Release*): Aksesori kumparan pemutus yang otomatis membuka kontak bila tegangan kontrol hilang/turun.</li>
+    <li>Pengasutan ulang tak terduga (*unexpected restart*): Berputarnya kembali mesin otomatis saat tegangan listrik pulih tanpa perintah operator.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan keselamatan mesin (Klausul 445): jika hilangnya tegangan menimbulkan bahaya cedera saat pulih → wajib proteksi UVR tanpa *auto-restart* (reset manual wajib).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang operator bengkel sedang membersihkan mata pisau mesin pemotong kayu saat listrik PLN padam. Listrik menyala kembali 10 menit kemudian. Bagaimana proteksi Klausul 445 menyelamatkannya? Jawaban: sirkuit mesin dilengkapi kontaktor/sakelar ber-UVR sehingga saat listrik pulih, mesin tetap mati total sampai operator sengaja menekan tombol hijau *start*.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas sistem catu daya cadangan UPS atau ATS untuk menjaga kontinuitas beban kritis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi perlindungan gangguan tegangan Bagian 4-44 sebelum masuk ke topik utama RCD di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sakelar mekanis pengunci (*toggle switch* biasa) pada mesin perkakas bengkel tanpa perlindungan tegangan kurang (UVR).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Klasifikasi dan Pemilihan Tipe RCD Berdasarkan Bentuk Gelombang</h2></summary>
+
+<p><strong>Catatan:</strong> Dua RCD yang sama-sama bertuliskan 30 mA dapat memiliki perilaku yang bertolak belakang pada instalasi modern penuh elektronika daya. Bab ini mengulas prinsip sensor transformator arus inti toroidal, kegagalan RCD Tipe AC terhadap komponen DC, kemampuan Tipe A, Tipe F, dan Tipe B menurut IEC 62423, serta peran perangkat deteksi arus DC halus 6 mA (RDC-DD, IEC 62955) pada pengisi daya kendaraan listrik.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Kerja Transformator Arus Inti Toroidal pada RCD</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bagaimana RCD menjumlahkan fluks magnet arus fase dan netral serta bagaimana komponen DC dapat membutakan inti besi. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seluruh penghantar aktif (L1, L2, L3, dan N) dilewatkan bersama melalui satu inti toroidal sensor.</li>
+    <li>Pada kondisi sehat, jumlah vektor arus nol sehingga fluks magnetik saling meniadakan dan kumparan deteksi tidak menghasilkan tegangan.</li>
+    <li>Saat terjadi arus bocor ke bumi, fluks tak nol menginduksikan arus di kumparan sekunder untuk menggerakkan mekanisme trip.</li>
+    <li>Ancaman kejenuhan magnetik: arus bocor DC halus (*smooth DC*) membiaskan titik kerja magnet inti besi (*DC blinding*) sehingga inti tak lagi sensitif terhadap arus AC.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Inti toroidal: Cincin magnetik berbahan feromagnetik tempat penghantar aktif dililitkan sebagai kumparan primer.</li>
+    <li>DC blinding (pembutaan DC): Kondisi jenuhnya inti magnet RCD oleh arus bocor searah sehingga gagal trip pada gangguan AC berbahaya.</li>
+    <li>I_Δ (arus sisa): Selisih vektor instan antara arus yang berangkat melalui fase dan arus yang kembali melalui netral.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kondisi seimbang normal: ∑ I = I_L1 + I_L2 + I_L3 + I_N = 0; kondisi trip: |I_Δ| ≥ I_Δn (pada rentang kerja 0,5 × I_Δn s.d. 1,0 × I_Δn).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan diagnosis: mengapa menekan tombol uji 'T' pada RCD masih berhasil trip meskipun beban di bawahnya membocorkan arus DC halus 10 mA yang membutakan inti? Jawaban: karena tombol 'T' melewatkan arus uji besar (biasanya &gt; 2–3 × I_Δn) melalui resistor internal sesaat untuk tes mekanisme pegas, bukan menjamin sensitivitas terhadap gangguan 30 mA sejati di bawah pengaruh bias DC.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip fisik sensor RCD elektromekanik standar; rincian pengujian rangkaian elektronik internal RCD tipe B mengacu IEC 62423.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penjelasan fisik mengapa Tipe AC, A, F, dan B memiliki batasan bentuk gelombang berbeda pada subbab B–E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap RCD pasti sehat 100% mendeteksi gelombang DC hanya karena lolos uji tombol tekan 'T'.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. RCD Tipe AC: Sinusoidal Murni dan Keterbatasannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan batas sempit penggunaan RCD Tipe AC dan mengenali beban modern yang membuat Tipe AC tidak lagi memadai. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>RCD Tipe AC hanya dirancang mendeteksi arus sisa AC sinusoidal murni (50/60 Hz).</li>
+    <li>Tidak diuji untuk mendeteksi arus sisa DC berdenyut (*pulsating DC*) maupun frekuensi majemuk.</li>
+    <li>Satu perangkat elektronik sederhana (driver LED, dimmer, charger ponsel, penyearah setengah gelombang) mampu menurunkan kepekaan atau membutakan Tipe AC.</li>
+    <li>Banyak regulasi nasional mutakhir telah melarang atau membatasi ketat Tipe AC hanya untuk sirkuit murni resistif tanpa elektronika sama sekali.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD Tipe AC: RCD dasar (IEC 61008/61009) yang diuji khusus untuk gelombang arus sisa sinusoidal murni.</li>
+    <li>Sinusoidal murni: Gelombang AC simetris 50/60 Hz tanpa distorsi penyearah maupun komponen searah.</li>
+    <li>Simbol Tipe AC: Kotak kecil berisi gambar satu gelombang sinus murni.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemilihan aman: gunakan Tipe AC HANYA bila beban hilir 100% bebas penyearah/inverter (contoh: pemanas resistif sederhana tanpa kontrol elektronik).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah panel rumah modern memasang RCD Tipe AC 30 mA untuk melindungi stopkontak ruang kerja yang menyuplai PC desktop, monitor LED, dan charger laptop. Evaluasi keamanannya. Jawaban: tidak disarankan/berisiko gagal proteksi; beban tersebut memiliki penyearah daya yang dapat memunculkan arus bocor DC berdenyut sehingga minimal wajib menggunakan RCD Tipe A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan larangan resmi Tipe AC bervariasi tiap regulasi nasional; mengacu pada IEC 60364-5-53 pemilihan tetap harus sesuai bentuk gelombang beban.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi titik pembanding dasar sebelum beralih ke Tipe A (subbab C).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih RCD Tipe AC pada proyek gedung baru semata-mata karena harganya paling murah di katalog.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. RCD Tipe A: Standar Modern untuk Beban Elektronik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami kemampuan RCD Tipe A mendeteksi gelombang AC sinusoidal sekaligus arus bocor DC berdenyut hingga bias 6 mA. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mencakup seluruh kemampuan Tipe AC ditambah deteksi arus sisa DC berdenyut (*pulsating DC* dari penyearah gelombang setengah/penuh).</li>
+    <li>Tetap mampu trip meskipun arus bocor DC berdenyut tersebut menumpang di atas arus DC halus (*smooth DC*) hingga maksimum 6 mA.</li>
+    <li>Sangat ideal sebagai standar minimum untuk stopkontak umum, peralatan IT Kelas I, kompor induksi, mesin cuci standar, dan driver LED.</li>
+    <li>Tidak dirancang untuk menangani arus bocor DC halus &gt; 6 mA dari inverter tiga fase atau charger EV tanpa pengaman tambahan RDC-DD.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD Tipe A: RCD yang teruji untuk arus sisa AC sinusoidal dan DC berdenyut (IEC 61008/61009).</li>
+    <li>Pulsating DC: Arus searah yang nilainya berdenyut turun ke nol setiap setengah siklus akibat rangkaian dioda penyearah.</li>
+    <li>Batas toleransi DC halus Tipe A: Maksimum 6 mA DC tanpa kehilangan kemampuan trip AC/berdenyut.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rentang deteksi Tipe A: (AC 50/60 Hz) ∪ (pulsating DC) + toleransi bias DC halus ≤ 6 mA.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sirkuit dapur rumah modern menyuplai kompor induksi 1 fase, oven listrik, dan mesin pencuci piring. Tipe RCD apa yang paling tepat dipilih sebagai minimum? Jawaban: RCD Tipe A (30 mA), karena beban dapur modern memakai penyearah dan kontrol daya elektronik yang dapat menghasilkan kebocoran DC berdenyut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencukupi bila beban berupa penggerak frekuensi variabel (VFD) tiga fase atau EV charger tanpa proteksi RDC-DD 6 mA.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar acuan utama yang ditingkatkan oleh Tipe F (subbab D) dan Tipe B (subbab E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCD Tipe A polos tanpa RDC-DD pada wallbox EV charger tiga fase yang dapat membocorkan &gt; 6 mA DC halus.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. RCD Tipe F: Frekuensi Campuran Konverter Satu Fase (IEC 62423)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kapan RCD Tipe F dibutuhkan untuk melindungi peralatan berkecepatan variabel satu fase sesuai IEC 62423. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mencakup seluruh kemampuan Tipe A ditambah deteksi arus sisa komposit/frekuensi campuran dari inverter 1 fase (antara fase-netral).</li>
+    <li>Dirancang tahan terhadap arus inrush filter EMC berdurasi singkat (≤ 10 ms) untuk mencegah *nuisance tripping*.</li>
+    <li>Mampu mempertahankan operasi pada arus DC berdenyut yang ditumpangi arus DC halus hingga 10 mA.</li>
+    <li>Aplikasi khas: AC inverter 1 fase, mesin cuci/pengering berkecepatan variabel, pompa panas (*heat pump*) 1 fase, dan perkakas motor elektronik.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD Tipe F: RCD khusus (IEC 62423) untuk sirkuit konverter frekuensi satu fase dengan spektrum arus bocor majemuk.</li>
+    <li>Arus frekuensi campuran: Gabungan arus bocor 50 Hz, frekuensi tinggi PWM (kHz), dan frekuensi motor rendah (misal 10 Hz).</li>
+    <li>Batas toleransi DC halus Tipe F: Maksimum 10 mA DC (lebih tinggi dari Tipe A yang 6 mA).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rentang deteksi Tipe F: (Tipe A) ∪ (komposit multi-frekuensi 1 fase) + toleransi DC halus ≤ 10 mA; BUKAN pengganti Tipe B untuk DC halus!</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah gedung villa memasang unit pompa panas kolam renang 1 fase berpenggerak inverter variabel yang sering memutus RCD Tipe A standar saat start. Tipe RCD apa yang lebih tepat? Jawaban: RCD Tipe F (30 mA), karena dirancang khusus untuk gelombang frekuensi majemuk inverter 1 fase dan lebih kebal terhadap arus lonjakan filter EMC.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tipe F bukan pengganti Tipe B pada inverter tiga fase atau beban yang dapat menghasilkan arus bocor DC halus &gt; 10 mA.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani gap antara Tipe A dan Tipe B untuk aplikasi hunian modern ber-inverter.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih RCD Tipe F sebagai "pengganti murah Tipe B" untuk menggerakkan mesin industri inverter 3 fase.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. RCD Tipe B: DC Halus dan Frekuensi Hingga 1 kHz (IEC 62423)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan cakupan penuh RCD Tipe B sebagai proteksi arus sisa tertinggi untuk peralatan konverter tiga fase dan sistem PV/UPS. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mencakup seluruh kemampuan Tipe F dan Tipe A secara penuh.</li>
+    <li>Menambahkan deteksi: arus sisa AC sinusoidal hingga 1.000 Hz, DC berdenyut dari penyearah multi-fase, serta arus DC halus (*smooth DC*) bebas polaritas.</li>
+    <li>Mampu trip meski arus sisa AC atau DC berdenyut menumpang di atas arus DC halus besar.</li>
+    <li>Aplikasi khas: inverter 3 fase (VFD industri), lift/eskalator, sistem PV surya tanpa trafo, UPS 3 fase, peralatan las, dan pengisi daya EV tanpa RDC-DD.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD Tipe B: RCD komprehensif menurut IEC 62423 yang mendeteksi gelombang AC, multi-frekuensi hingga 1 kHz, dan DC halus.</li>
+    <li>Smooth DC: Arus searah bebas riak (*ripple-free*) yang timbul dari kerusakan pada bus DC rectifier tiga fase atau baterai.</li>
+    <li>Inverter tiga fase: Pengubah daya DC-ke-AC/AC-ke-DC dengan jembatan 6-pulsa yang dapat membocorkan DC halus saat terjadi gangguan isolasi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hierarki kapabilitas lengkap RCD: Tipe AC ⊂ Tipe A ⊂ Tipe F ⊂ Tipe B (Tipe B melindungi seluruh profil gelombang yang dapat terjadi pada jaringan LV modern).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah bengkel manufaktur memiliki mesin CNC dengan VFD 3 fase dan sebuah sistem UPS 3 fase untuk server. Jenis RCD apa yang wajib dipilih bila proteksi RCD dibutuhkan pada kedua sirkuit tersebut? Jawaban: RCD Tipe B, karena jembatan penyearah 3 fase dapat menghasilkan arus gangguan DC halus dan frekuensi tinggi hingga 1 kHz yang membutakan Tipe A maupun Tipe F.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tipe B tetap memiliki rating arus nominal, tegangan, dan kapasitas hubung singkat tertentu sehingga wajib dikoordinasikan dengan MCB/MCCB.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan perbandingan terhadap solusi Tipe A + RDC-DD 6 mA pada subbab F.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCD Tipe B di belakang (hilir) RCD Tipe A atau AC di panel utama, karena saat bocor DC halus terjadi, RCD Tipe A di hulu akan tetap buta.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. RDC-DD 6 mA (IEC 62955) vs RCD Tipe B untuk Pengisi Daya EV</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi dua arsitektur resmi proteksi arus DC halus pada stasiun pengisian kendaraan listrik (EV charger). (Sumber: [S15], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Opsi 1: Memasang RCD Tipe B (30 mA) secara mandiri di panel distribusi sirkuit pengisian EV.</li>
+    <li>Opsi 2: Memasang RCD Tipe A (atau Tipe F bila didukung EVSE) di panel yang dipadukan dengan RDC-DD 6 mA terintegrasi di dalam EV charger.</li>
+    <li>Fungsi RDC-DD (IEC 62955): mendeteksi kebocoran DC halus dan memutus suplai sebelum mencapai 6 mA sehingga RCD Tipe A di hulu tidak mengalami *DC blinding*.</li>
+    <li>Pastikan sertifikat kepatuhan IEC 62955 tercantum eksplisit pada lembar data model EV charger sebelum memilih opsi Tipe A.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RDC-DD (*Residual Direct Current Detecting Device*): Perangkat deteksi arus sisa searah (ambang 6 mA) menurut IEC 62955.</li>
+    <li>EVSE (*Electric Vehicle Supply Equipment*): Unit pengisi daya kendaraan listrik (misal *wallbox* Mode 3).</li>
+    <li>Arsitektur proteksi hulu-hilir: Keselarasan tipe RCD di panel utama terhadap fitur proteksi internal yang sudah ada di dalam beban.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan keputusan EV charger (IEC 60364-7-722): jika EVSE bersertifikat RDC-DD 6 mA (IEC 62955) → boleh pakai Tipe A (atau Tipe F); jika TIDAK ada bukti RDC-DD → WAJIB Tipe B.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang pemilik rumah memasang *wallbox* 11 kW 3 fase yang manualnya menyatakan tegas "built-in 6 mA DC leakage detection compliant with IEC 62955". Apakah ia wajib membeli RCBO Tipe B mahal? Jawaban: tidak wajib; sesuai IEC 60364-7-722 dan IEC 62955, instalasi cukup memakai RCBO Tipe A (30 mA) khusus pada sirkuit mandiri EV tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jika satu panel membagi suplai ke beberapa charger tanpa kepastian RDC-DD, wajib memakai perlindungan individual terpisah atau Tipe B.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan langsung pada studi kasus desain rumah modern dengan EV charger di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan istilah pemasaran umum "ada proteksi DC" tanpa memverifikasi dokumen deklarasi resmi kepatuhan IEC 62955.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Selektivitas, Waktu Tunda, dan Pencegahan Tripping Tak Diinginkan pada RCD</h2></summary>
+
+<p><strong>Catatan:</strong> Memasang beberapa RCD secara berurutan tanpa koordinasi waktu akan membuat seluruh gedung padam hanya karena satu gangguan kecil di stopkontak. Bab ini menjelaskan mengapa perbedaan sensitivitas mA saja tidak menjamin selektivitas, penggunaan RCD Tipe S (waktu tunda) di sisi hulu, penyebab *nuisance tripping*, dan strategi pemisahan grup sirkuit akhir.</p>
+
+  <details>
+  <summary><h3>A. Mengapa Beda Rating mA Saja Tidak Menjamin Selektivitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami kegagalan selektivitas vertikal ketika dua RCD instan dipasang seri meski memiliki nilai IΔn berbeda (misal 300 mA dan 30 mA). (Sumber: [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Misconception umum: menganggap RCD 300 mA di hulu pasti membiarkan RCD 30 mA di hilir trip duluan.</li>
+    <li>Kenyataan fisika: pada gangguan bumi besar (misal 500 mA atau 5 A), baik RCD 30 mA maupun RCD 300 mA tipe instan mendeteksinya bersamaan dalam hitungan milidetik.</li>
+    <li>Karena keduanya sama-sama tidak memiliki waktu tunda, RCD 300 mA instan dapat trip lebih dulu atau serentak dengan RCD 30 mA.</li>
+    <li>Akibatnya, seluruh gedung ikut padam meski gangguan hanya terjadi pada satu peralatan kecil.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Selektivitas vertikal (*discrimination*): Kemampuan gawai proteksi di sisi hilir memutus gangguan terlebih dahulu tanpa memicu trip gawai di sisi hulu.</li>
+    <li>RCD instan (*general type*): RCD tanpa penundaan waktu sengaja yang beroperasi sangat cepat (&lt; 40 ms pada arus gangguan tinggi).</li>
+    <li>Arus gangguan tinggi: Arus bocor bumi yang nilainya jauh melampaui I_Δn kedua RCD secara bersamaan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat selektivitas vertikal RCD: (waktu non-trip minimum hulu &gt; waktu trip total maksimum hilir) DAN (I_Δn_hulu ≥ 3 × I_Δn_hilir).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada panel rumah dipasang RCCB 300 mA tipe instan di hulu dan RCCB 30 mA tipe instan di hilir. Saat elemen pemanas air bocor ke bumi sebesar 2 A, kedua RCCB tersebut trip bersamaan. Mengapa? Jawaban: arus 2 A berada jauh di atas ambang kedua RCD sekaligus dan keduanya tidak memiliki pembeda waktu tunda (*time delay*).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan ini berlaku untuk proteksi arus sisa (RCD); koordinasi selektivitas hubung singkat antar MCB/MCCB dibahas pada kurva arus-waktu pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar langsung mengapa RCD Tipe S (waktu tunda) wajib dipakai di subbab B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun RCD 100 mA instan di atas RCD 30 mA instan dan menjanjikan kepada klien bahwa sistem sudah selektif.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. RCD Tipe S (Waktu Tunda) untuk Selektivitas Hulu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang koordinasi selektivitas penuh menggunakan RCD Tipe S di sisi hulu bersama RCD instan 30 mA di sisi hilir. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>RCD Tipe S (Selektif) memiliki penundaan waktu sengaja bawaan sehingga tidak langsung bereaksi pada pulsa gangguan sangat singkat.</li>
+    <li>Pada arus gangguan 5 × I_Δn, RCD instan hilir memutus ≤ 40 ms, sedangkan RCD Tipe S hulu menahan diri minimal 50 ms (non-actuating) dan memutus ≤ 150 ms.</li>
+    <li>Memadukan RCD Tipe S 100 mA atau 300 mA di hulu dengan RCD instan 30 mA di hilir menghasilkan selektivitas total arus sisa.</li>
+    <li>Ingat batas keselamatan: RCD Tipe S TIDAK BOLEH digunakan sebagai proteksi tambahan sengatan langsung karena waktu tripnya &gt; 40 ms.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>RCD Tipe S: RCD selektif berpenunda waktu dengan simbol huruf 'S' di dalam kotak pada bodi perangkat.</li>
+    <li>Non-actuating time: Waktu minimum di mana RCD Tipe S dijamin tidak akan trip agar gawai hilir sempat memutus gangguan.</li>
+    <li>Selektivitas penuh arus sisa: Kondisi di mana segala nilai arus bocor bumi di sirkuit akhir hanya memutus RCD hilir.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pasangan selektif baku: I_Δn_hulu (Tipe S) ≥ 3 × I_Δn_hilir (instan). Contoh: 100 mA (S) atau 300 mA (S) di hulu dari 30 mA instan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: panel distribusi gedung menggunakan RCD 300 mA Tipe S di hulu dan RCBO 30 mA instan di masing-masing kamar. Terjadi gangguan bumi 1 A di stopkontak kamar. Jelaskan urutan waktunya. Jawaban: RCBO 30 mA instan memutus gangguan dalam ≤ 40 ms; RCD 300 mA Tipe S menahan diri minimal 50–150 ms sehingga tetap tertutup dan kamar lain tidak padam.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pada sistem TT, pastikan waktu pemutusan maksimum RCD Tipe S masih memenuhi batas Tabel 41.1 distribusi (≤ 1 s).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan konsep koordinasi sistem TT di Bab 5 subbab B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCD 30 mA Tipe S pada sirkuit stopkontak langsung untuk menggantikan fungsi proteksi tambahan 30 mA instan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Koordinasi Vertikal RCD dengan MCB dan RCBO</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan koordinasi arus dan waktu antara RCD dengan gawai pemutus arus lebih (MCB/MCCB) berjalan aman tanpa merusak RCD. (Sumber: [S12], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Karena RCCB tidak memiliki pemutus arus lebih internal, arus pengenal In RCCB wajib ≥ arus desain beban (atau In MCB hulu yang melindunginya).</li>
+    <li>Arus hubung singkat bersyarat (*conditional short-circuit current* Inc) RCCB wajib dicocokkan dengan gawai cadangan (sekering/MCB) sesuai data pabrikan.</li>
+    <li>Saat menggunakan RCBO per sirkuit akhir, proteksi arus lebih dan arus sisa berada dalam satu modul sehingga menghemat ruang dan mengisolasi gangguan.</li>
+    <li>Pastikan arus trip RCD selalu konsisten dengan kurva beban lebih jika digunakan dalam panel distribusi bertingkat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>In (RCCB): Arus beban kontinu maksimum yang dapat dilewatkan kontak RCCB tanpa panas berlebih.</li>
+    <li>Inc (*conditional short-circuit rating*): Kapasitas hubung singkat maksimum RCCB ketika dilindungi oleh MCB/sekering spesifik di sisi hulu.</li>
+    <li>Koordinasi arus lebih: Aturan bahwa RCCB tidak boleh dibebani melampaui nilai pengenalnya oleh jumlah beberapa MCB hilir.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan aman RCCB (tanpa MCB tunggal di hulu): I_n_RCCB ≥ ∑ I_n_MCB_hilir (atau bila ada MCB utama di hulu: I_n_RCCB ≥ I_n_MCB_utama).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah RCCB 40 A menyuplai tiga MCB hilir ber-rating 20 A, 16 A, dan 16 A (total 52 A) tanpa MCB utama 40 A di hulunya. Evaluasi keamanannya. Jawaban: BERBAHAYA; jika ketiga sirkuit bekerja mendekati beban penuh (misal 48 A), RCCB 40 A akan mengalami panas berlebih dan rusak karena tidak memiliki proteksi beban lebih sendiri. Wajib naikkan RCCB ke 63 A atau pasang MCB utama ≤ 40 A di hulu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas tata cara pengawatan mekanis sisir busbar (*comb busbar*) di dalam kotak MCB (lihat Buku 27).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung dengan prinsip arus beban lebih Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang satu RCCB 25 A untuk menyuplai empat sirkuit MCB 16 A sekaligus dengan anggapan "rata-rata pemakaian listrik rumah jarang penuh".</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Penyebab Nuisance Tripping: Arus Bocor Kapasitif, Filter EMC, dan Transien</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis penyebab trip palsu RCD tanpa adanya gangguan nyata serta memilih tipe RCD tahan lonjakan (*super-immunized* / SI). (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arus bocor fungsional kumulatif: setiap komputer, UPS, dan driver LED memiliki filter kapasitor EMC yang membocorkan 0,5–3,5 mA ke PE dalam operasi normal.</li>
+    <li>Bila 10 komputer (masing-masing bocor 2 mA) digabung di satu RCD 30 mA, arus bocor normal sudah mencapai 20 mA (melampaui batas non-trip 0,5 × I_Δn = 15 mA!).</li>
+    <li>Lonjakan transien petir atau penyakelaran kapasitor dapat menyebabkan arus puncak sesaat melewati kapasitas inti sensor sehingga RCD instan salah trip.</li>
+    <li>Solusi: gunakan RCD tahan gangguan (*high immunity* / SI / Tipe F / Tipe B) dan batasi jumlah beban berfilter EMC per satu RCD 30 mA.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Nuisance tripping: Pemutusan tidak diinginkan RCD akibat arus bocor normal kumulatif atau transien jaringan, bukan gangguan berbahaya.</li>
+    <li>Arus bocor fungsional (I_PE): Arus kecil yang sengaja mengalir ke PE melalui kapasitor filter EMI perangkat elektronik.</li>
+    <li>Batas desain 30%: Praktik teknik terbaik membatasi arus bocor normal akumulatif ≤ 30% × I_Δn (≤ 9 mA untuk RCD 30 mA).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pencegahan trip palsu: I_bocor_kumulatif ≤ 0,3 × I_Δn (maksimal 9 mA per RCD 30 mA); jumlah perangkat = 9 mA / I_bocor_per_alat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah ruang komputer memakai deretan PC yang masing-masing memiliki arus bocor fungsional 1,8 mA. Berapa jumlah maksimum PC yang aman disuplai oleh satu RCD 30 mA menggunakan batas desain 30% (9 mA)? Jawaban: N_maks = 9 / 1,8 = 5 unit PC per satu RCD 30 mA (jika dipaksa 15 unit, kebocoran 27 mA langsung memicu *nuisance tripping*!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas modifikasi internal filter EMC perangkat TI yang akan membatalkan sertifikasi pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung ke studi kasus evaluasi *nuisance tripping* sistem UPS/LED pada Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencabut kawat pembumian PE dari kabel power komputer demi menghentikan *nuisance tripping* RCD.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pemisahan Grup Sirkuit Akhir untuk Keandalan Pasokan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun pembagian panel dalam beberapa grup RCD/RCBO agar gangguan tunggal tidak melumpuhkan seluruh hunian atau kantor. (Sumber: [S3], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>IEC 60364-3 (prinsip pembagian instalasi) mendorong pemisahan instalasi menjadi beberapa sirkuit agar satu gangguan tidak menghilangkan seluruh penerangan atau daya.</li>
+    <li>Memisahkan penerangan dari stopkontak dan menempatkannya di bawah grup RCD berbeda mencegah gelap total saat peralatan dapur rusak.</li>
+    <li>Sirkuit kritis seperti kulkas, freezer, sistem alarm keamanan, atau server sebaiknya menggunakan RCBO tersendiri.</li>
+    <li>Penggunaan RCBO individual per sirkuit akhir memberikan lokalisasi gangguan paling rapi sekaligus meminimalkan penumpukan arus bocor kumulatif.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Segmentasi sirkuit: Pembagian total beban instalasi ke dalam beberapa grup proteksi independen.</li>
+    <li>Kegagalan titik tunggal (*single point of failure*): Arsitektur buruk di mana satu RCD 30 mA melayani seluruh bangunan sehingga satu gangguan memadamkan semuanya.</li>
+    <li>RCBO per sirkuit: Pendekatan modular modern di mana tiap sirkuit memiliki pemutus arus lebih dan arus sisa mandiri.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan segmentasi minimal: minimal 2 grup RCD terpisah untuk hunian kecil; idealnya RCBO mandiri untuk sirkuit kritis, luar ruang, dan beban elektronik tinggi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada sebuah rumah 2 lantai, seluruh lampu, stopkontak, AC, dan lampu taman digabung di belakang satu RCCB 30 mA tunggal. Saat lampu taman kemasukan air hujan, seluruh rumah termasuk kulkas menjadi gelap gulita semalaman. Bagaimana desain perbaikannya? Jawaban: pisahkan sirkuit lampu luar ruang ke RCBO 30 mA tersendiri, serta bagi lampu dan stopkontak lantai 1 dan 2 ke minimal dua grup RCD terpisah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tata letak fisik rel DIN dan ruang cadangan panel (*spare space*) dibahas pada pemilihan peralatan di Buku 27.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup materi inti teori Bagian 4 &amp; RCD sebelum memasuki studi kasus desain terpadu Bab 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan penerangan jalur keluar dan peralatan basah luar ruang pada satu RCD 30 mA yang sama.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Arsitektur Proteksi Terpadu dan Studi Kasus Desain Hunian &amp; Komersial</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh aturan Bagian 4-41 hingga 4-44 serta pemilihan RCD ke dalam skenario desain nyata lintas tipe bangunan. Pembahasan mencakup panel rumah tinggal modern dengan EV charger, gedung kantor komersial multi-lantai, fasilitas industri dengan penggerak frekuensi variabel (VFD), verifikasi batas koordinasi lintas tingkat, serta daftar periksa konsistensi desain.</p>
+
+  <details>
+  <summary><h3>A. Studi Kasus 1: Panel Utama Rumah Modern 230 V TN-C-S dengan EV Charger</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang skema proteksi lengkap untuk hunian modern berbeban elektronik, kompor induksi, dan wallbox EV charger 7,4 kW. (Sumber: [S3], [S8], [S9], [S15])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan penghantar PEN menjadi PE dan N di terminal masuk panel utama sebelum gawai RCD apa pun dipasang.</li>
+    <li>Pemasangan SPD Tipe 2 (atau 1+2 bila ada LPS) di sisi masuk panel dengan panjang kabel koneksi a + b + c ≤ 0,5 m.</li>
+    <li>Pembagian sirkuit penerangan dan stopkontak ke minimal dua RCBO/RCD 30 mA Tipe A terpisah agar rumah tidak padam total saat satu gangguan terjadi.</li>
+    <li>Sirkuit mandiri EV charger 32 A: gunakan RCBO Tipe A 30 mA bila wallbox bersertifikat RDC-DD 6 mA (IEC 62955), atau RCBO/RCCB Tipe B bila tidak ada bukti RDC-DD.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Sirkuit mandiri (*dedicated circuit*): Sirkuit akhir tunggal yang hanya melayani satu peralatan berdaya besar (seperti EV charger atau kompor induksi).</li>
+    <li>Pemisahan PEN: Titik transisi sistem TN-C dari jaringan jalan menjadi TN-S murni di dalam rumah.</li>
+    <li>Batas rumah modern: Kebutuhan pemenuhan proteksi tambahan 30 mA pada stopkontak sekaligus penerangan sesuai 4-41+AMD1:2017.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemeriksaan sirkuit EV 7,4 kW (230 V, 1 fase): I_B = 7.400 / 230 = 32,2 A (umumnya disetel 32 A kontinu) → pilih RCBO 32 A atau 40 A (bila rating aktual ≤ 32 A), kabel dengan I_Z ≥ I_n (misal 6 mm² Cu).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: pemilik rumah memasang wallbox 7,4 kW (I_B = 32 A) pada sistem TN-C-S dengan RCBO Tipe A 32 A / 30 mA tipe B dan kabel 6 mm² (IZ = 41 A). Jika Zs di ujung wallbox terukur 0,95 Ω, periksa syarat arus lebih dan ADS. Jawaban: 32 ≤ 32 ≤ 41 (lulus 4-43); RCBO 30 mA langsung memenuhi ADS (lulus 4-41) selama wallbox dilengkapi sertifikat RDC-DD 6 mA (IEC 62955).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup manajemen daya dinamis (*load balancing*) antara EV charger dan beban rumah maupun pemasangan fisik soket Type 2.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 4 (TN-C-S), Bab 6 (30 mA), Bab 9 (IB≤In≤IZ), Bab 13 (SPD), dan Bab 15 (EV RCD).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan suplai wallbox EV charger dengan sirkuit stopkontak garasi atau memakai RCD Tipe AC di panel utama rumah.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Studi Kasus 2: Kantor Komersial Multi-Lantai (TN-S, Beban IT, Filter EMC)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun strategi proteksi anti-trip palsu dan EMC pada gedung perkantoran berbeban komputer, server, dan lampu LED tinggi. (Sumber: [S10], [S13], [S16])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan arsitektur distribusi TN-S murni antar lantai guna menghilangkan arus liar (*stray currents*) pada struktur baja dan kabel LAN.</li>
+    <li>Pembatasan jumlah workstation/PC per satu RCD 30 mA Tipe A/SI (aturan bocor kumulatif ≤ 9 mA per RCD).</li>
+    <li>Pemisahan jalur tray kabel daya dari kabel data UTP/fiber serta ikatan ekuipotensial rak server berpola *mesh* (CBN).</li>
+    <li>Pemeriksaan beban harmonik orde ke-3 pada penghantar netral panel penerangan LED dan UPS lantai.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Arus bocor kumulatif: Jumlah total arus bocor fungsional semua perangkat elektronik di bawah satu RCD yang sama.</li>
+    <li>Tipe SI (*super-immunized*): Varian RCD yang diperkuat ketahanannya terhadap arus bocor frekuensi tinggi dan lonjakan sesaat.</li>
+    <li>Lantai multi-tenant: Gedung dengan banyak panel distribusi lantai terpisah yang membutuhkan selektivitas vertikal.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemeriksaan kapasitas RCD lantai: jika 1 lantai berisi 25 PC dengan bocor 1,6 mA/PC → total I_bocor = 40 mA → jumlah minimum sirkuit RCD 30 mA = ceil(40 / 9) = 5 sirkuit RCD terpisah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang perancang menempatkan 25 PC (bocor 1,6 mA/PC) pada dua buah RCCB 30 mA (masing-masing ~12–13 PC = 19,2–20,8 mA). Prediksi apa yang akan terjadi? Jawaban: keduanya berada di atas batas non-trip 15 mA (0,5 × I_Δn) sehingga akan sering mengalami *nuisance tripping* saat PC dinyalakan bersamaan. Bagi menjadi minimal 5 grup RCD (maksimal 5 PC per RCD → 8 mA ≤ 9 mA).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sistem manajemen gedung pintar (BMS) maupun perancangan pendingin presisi ruang server.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 11 (harmonik netral), Bab 14 (EMI/TN-S), dan Bab 16 (pencegahan nuisance tripping).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sistem TN-C antar lantai di gedung kantor modern dengan dalih menghemat satu penghantar tembaga netral.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Studi Kasus 3: Fasilitas Industri dengan Penggerak Frekuensi Variabel (VFD)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang proteksi terkoordinasi pada lini industri yang penuh inverter 3 fase, arus hubung singkat tinggi, dan motor besar. (Sumber: [S8], [S10], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan MCCB/ACB ber-rating Icu ≥ Isc_maks panel LVMDP yang dekat dengan transformator daya pabrik.</li>
+    <li>Pada sirkuit feeder VFD 3 fase yang membutuhkan proteksi arus sisa (misal sistem TT atau risiko kebakaran BE2), wajib menggunakan RCD Tipe B (100 mA atau 300 mA).</li>
+    <li>Pemilihan kabel daya keluaran VFD berpelindung (*shielded*) yang diikat 360° untuk meredam emisi EMI pada sensor produksi.</li>
+    <li>Penerapan proteksi tegangan kurang (UVR) pada sirkuit kendali mesin agar konveyor dan pemotong tidak menyala sendiri setelah listrik pulih.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>VFD (*Variable Frequency Drive*): Pengendali kecepatan motor AC berbasis penyearah dan inverter PWM tiga fase.</li>
+    <li>Isc_maks LVMDP: Arus hubung singkat tertinggi di panel distribusi utama tegangan rendah.</li>
+    <li>Kabel berpelindung 360°: Terminasi *cable gland* logam yang mengikat seluruh keliling anyaman perisai kabel ke dinding panel.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan arus bocor VFD: kabel motor panjang berpelindung memiliki kapasitansi bocor tinggi → gunakan RCD 300 mA Tipe B untuk proteksi kebakaran/gangguan TT, dan hindari 30 mA kecuali diwajibkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pabrik pengemasan memiliki mesin konveyor 15 kW yang dikendalikan VFD 3 fase. Saat listrik PLN sempat padam 2 menit lalu pulih, mesin langsung bergerak sendiri dan hampir melukai operator. Proteksi apa yang hilang? Jawaban: proteksi tegangan kurang (Klausul 445 Part 4-44); wajib menambahkan kontaktor *self-holding* atau koil UVR dengan tombol *reset/start* manual.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penalaan parameter internal PID/PWM di dalam unit inverter VFD.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 10 (Icu), Bab 14 (EMI &amp; UVR), dan Bab 15 (RCD Tipe B).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang RCD 30 mA Tipe A pada suplai inverter 3 fase industri yang memiliki filter EMI besar.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Verifikasi Batas Koordinasi IB ≤ In ≤ IZ dan Zs Lintas Tingkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melakukan pemeriksaan silang sistematis dari panel utama (LVMDP) hingga stopkontak terjauh agar tidak ada satu pun mata rantai lemah. (Sumber: [S4], [S8])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tingkat 1 (LVMDP): cek Icu ≥ Isc_maks, koordinasi SPD Tipe 1/1+2, serta batas waktu pemutusan distribusi (TN ≤ 5 s; TT ≤ 1 s).</li>
+    <li>Tingkat 2 (Sub-panel): cek selektivitas arus sisa (Tipe S hulu) dan arus lebih terhadap panel utama.</li>
+    <li>Tingkat 3 (Sirkuit akhir): cek IB ≤ In ≤ IZ, I2 ≤ 1,45 × IZ, Zs_ukur ≤ 0,8 × Zs_desain, serta proteksi tambahan RCD 30 mA.</li>
+    <li>Verifikasi bahwa konduktor PE di setiap tingkat memenuhi rumus adiabatik I²t ≤ k²S².</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Rantai proteksi: Susunan seri gawai proteksi dari sumber transformator hingga titik beban akhir.</li>
+    <li>Mata rantai lemah (*weakest link*): Satu parameter gagal (misal Zs terlalu besar di satu sirkuit cabang) yang membatalkan keamanan seluruh rantai.</li>
+    <li>Audit lintas tingkat: Peninjauan terpadu seluruh tabel koordinasi tanpa melihat setiap panel secara terisolasi.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist matematis lulus tingkat akhir: (IB ≤ In ≤ IZ) ∧ (I2 ≤ 1,45 × IZ) ∧ (Zs_ukur ≤ 0,8 × c_min × U0 / Ia) ∧ (I²t ≤ k²S²).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan audit: sirkuit stopkontak 230 V TN-S memiliki IB = 14 A, MCB C16 (Ia = 160 A, Icu = 6 kA di panel dengan Isc = 4 kA), kabel PVC 2,5 mm² (IZ = 20 A), dan Zs ukur dingin = 1,05 Ω. Periksa 4 syarat utama. Jawaban: 1) IB ≤ In ≤ IZ: 14 ≤ 16 ≤ 20 (LULUS); 2) Icn ≥ Isc: 6 ≥ 4 kA (LULUS); 3) Zs_desain = 0,95×230/160 = 1,37 Ω, batas dingin 0,8×1,37 = 1,09 Ω → 1,05 ≤ 1,09 (LULUS); 4) bila ada proteksi tambahan RCD 30 mA (LULUS 415.1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Contoh ini berfokus pada verifikasi desain; bukti kelayakan akhir di lapangan harus didukung sertifikat uji instrumen IEC 60364-6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi latihan pemanasan sebelum studi kasus perhitungan penuh di Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa IB ≤ In ≤ IZ dengan teliti namun lupa memeriksa kapasitas pemutusan Icn MCB di sub-panel yang dekat dengan sumber besar.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar Periksa Konsistensi Part 4-41 hingga 4-44</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari benturan antar aturan keselamatan (misal antara pemasangan SPD, RCD, dan kebutuhan pembumian). (Sumber: [S3], [S7], [S8], [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Benturan 1 (SPD vs RCD): SPD dipasang di sisi hulu RCD (atau pakai RCD tahan surja/Tipe S) agar pembuangan petir tidak memutus daya.</li>
+    <li>Benturan 2 (TN-C vs RCD): jangan pernah memasang RCD pada sirkuit sebelum penghantar PEN dipisahkan menjadi PE dan N.</li>
+    <li>Benturan 3 (EMC vs Keselamatan): jangan pernah memutus hubungan PE perangkat elektronik demi mengatasi gangguan *ground loop*.</li>
+    <li>Benturan 4 (Selektivitas vs Waktu Trip): pastikan penggunaan RCD Tipe S di sisi hulu tidak mengorbankan batas waktu 0,2 s/0,4 s di sirkuit akhir.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Konflik desain: Situasi di mana penerapan satu ukuran proteksi tanpa koordinasi justru melemahkan ukuran proteksi lainnya.</li>
+    <li>Tinjauan holistik: Verifikasi interaksi antar Bagian 4-41, 4-42, 4-43, dan 4-44 secara serempak.</li>
+    <li>Tindakan kompensasi: Rekayasa tambahan (seperti pemisahan grup atau tipe S) untuk menyelesaikan konflik tanpa melanggar standar.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan penyelesaian konflik: Keselamatan jiwa (4-41 &amp; 4-42) dan ketahanan hubung singkat (4-43) selalu memprioritaskan di atas optimasi noise EMC (4-44).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang insinyur TI menyarankan mencabut koneksi PE pada meja kerja server karena menyebabkan *hum* audio, sementara insinyur listrik menolak keras. Bagaimana solusi kompromi yang patuh IEC 60364-4? Jawaban: koneksi PE WAJIB dipertahankan demi proteksi 4-41; hilangkan *hum* dengan menggunakan *isolation transformer* sinyal audio, kabel optik, atau penataan CBN *mesh* (Klausul 444).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas prosedur penyelesaian sengketa kontrak antara konsultan dan kontraktor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pedoman pengendalian mutu sebelum masuk ke perhitungan mendalam Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan setiap sub-disiplin (petir, proteksi daya, jaringan data) merancang secara terpisah tanpa rapat sinkronisasi.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Terpadu Arus Gangguan, Termal, dan Koordinasi Surja</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyajikan lima studi kasus kalkulasi dan analisis kegagalan terpadu yang menantang pembaca menerapkan rumus IEC 60364-4 secara utuh: rantai proteksi hubung singkat kabel dan PE, mitigasi kebakaran area BE2, koordinasi SPD gedung rawan petir, diagnosis *nuisance tripping* UPS/LED, serta evaluasi skenario putus netral.</p>
+
+  <details>
+  <summary><h3>A. Perhitungan Lengkap Rantai Hubung Singkat: MCB + Kabel + PE</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melakukan perhitungan terpadu penampang minimum fase dan PE menggunakan batas adiabatik I²t ≤ k²S² dan verifikasi Isc. (Sumber: [S8], [S16])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung arus hubung singkat maksimum di awal sirkuit untuk memverifikasi rating Icn/Icu gawai.</li>
+    <li>Menghitung ketahanan termal kabel fase (I²t ≤ k²S²) berdasarkan energi *let-through* aktual gawai proteksi.</li>
+    <li>Menghitung penampang minimum penghantar PE menggunakan rumus S_PE = √(I²t) / k.</li>
+    <li>Membandingkan hasil adiabatik PE terhadap aturan tabel sederhana (S_PE = S_L untuk S_L ≤ 16 mm²).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>S_PE: Luas penampang minimum penghantar pelindung pembumian (mm²).</li>
+    <li>Aturan tabel sederhana: Shortcut konservatif IEC 60364-5-54 (≤ 16 mm² → S_PE = S_L; 16–35 mm² → 16 mm²; &gt; 35 mm² → S_L/2).</li>
+    <li>Energi let-through: Nilai integral I²t yang diberikan kurva pembatas energi pabrikan pada arus gangguan spesifik.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>S_min_adiabatik = √(I² × t) / k (dengan k = 115 untuk tembaga PVC, k = 143 untuk tembaga XLPE).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan terpadu: sebuah sirkuit cabang memakai kabel tembaga XLPE (k = 143) berpenampang 10 mm² yang dilindungi MCB pembatas arus dengan energi I²t = 90.000 A²s pada gangguan Isc = 6 kA. Hitung penampang minimum PE secara adiabatik dan periksa ketahanan kabel fase. Jawaban: ketahanan kabel fase k²S² = 143² × 10² = 2.044.900 A²s &gt;&gt; 90.000 A²s (SANGAT AMAN). Penampang PE minimum = √(90.000) / 143 = 300 / 143 = 2,10 mm² (namun secara mekanis praktis dipakai minimal 2,5 mm² atau 4–10 mm² sesuai aturan tabel).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Verifikasi penampang akhir tetap harus memeriksa syarat jatuh tegangan dan impedansi loop gangguan bumi Zs.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 4 (Zs), Bab 10 (I²t), dan referensi silang IEC 60364-5-54.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai energi I²t tanpa batas pemutusan (full 50 Hz wave) padahal MCB modern membatasi puncak arus secara signifikan, atau sebaliknya mengabaikan I²t saat arus gangguan sangat besar.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Koordinasi Proteksi Kebakaran dan AFDD di Area Risiko Tinggi (BE2)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang kombinasi RCD ≤ 300 mA, AFDD, dan pembatasan rambat api pada fasilitas industri tekstil/kayu (BE2). (Sumber: [S6], [S7])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengidentifikasi tiga pemicu kebakaran listrik utama: arus beban lebih, arus bocor bumi impedansi tinggi, dan busur seri/paralel fase-netral.</li>
+    <li>Menempatkan RCD ≤ 300 mA di sisi distribusi sebagai pelaksana Klausul 425 untuk menghentikan bara api akibat kebocoran ke bumi.</li>
+    <li>Menambahkan AFDD (IEC 62606) pada sirkuit akhir yang rentan gesekan mekanis atau getaran mesin untuk memutus busur seri.</li>
+    <li>Memastikan seluruh selungkup panel berperingkat kedap debu memadai (IP4X/IP5X) dan berada di luar zona penumpukan serat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Pemicu tripel kebakaran: Kombinasi termal beban lebih, gangguan bumi resistansi tinggi, dan busur listrik lokal.</li>
+    <li>Serat mudah terbakar: Partikel debu kayu/tekstil yang mudah tersulut percikan listrik kecil sekalipun.</li>
+    <li>Sirkuit terawasi penuh: Sirkuit akhir yang dilengkapi proteksi gabungan MCB + RCD + AFDD.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lapisan proteksi kebakaran BE2 = (MCB: beban lebih/hubung singkat) + (RCD ≤ 300 mA: arus bocor bumi) + (AFDD: busur seri/paralel).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: sebuah pabrik furnitur kayu (BE2) mengalami dua kebakaran kecil dalam setahun akibat sambungan kabel mesin amplas kendor yang memercikkan api. Mengapa MCB 20 A dan RCD 300 mA di panel utama gagal mencegahnya? Jawaban: sambungan kendor menciptakan busur seri fase-ke-fase/netral yang arusnya &lt; 20 A dan tidak mengalir ke bumi; solusinya adalah memasang AFDD + RCBO pada sirkuit akhir mesin dan jadwal pengencangan torsi terminal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan kewajiban sistem deteksi asap dini dan pemadam kebakaran mekanik di gedung industri BE2.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 7 dan Bab 8 (IEC 60364-4-42:2024).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira satu RCD 300 mA saja sudah kebal terhadap segala jenis kebakaran kabel listrik di pabrik kayu.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Simulasi Pemilihan SPD Tipe 1+2 pada Gedung Rawan Petir</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung risiko CRL, menentukan tipe dan rating Uc/Up SPD, serta memverifikasi panjang kabel sambungan pada gedung berisiko tinggi. (Sumber: [S9], [S11])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: Hitung CRL (atau langsung wajibkan SPD karena fungsi layanan publik / keberadaan LPS eksternal).</li>
+    <li>Langkah 2: Tentukan Uc sesuai sistem pembumian (TN/TT 230 V → minimal 275–320 V; IT 230/400 V → ≥ 440 V).</li>
+    <li>Langkah 3: Pilih Tipe 1+2 dengan rating I_imp yang mencukupi (tipikal ≥ 12,5 kA atau 25 kA per kutub sesuai kelas LPS).</li>
+    <li>Langkah 4: Pastikan Up ≤ Uw (misal ≤ 1,5 kV) dan total panjang kabel sambungan a + b + c ≤ 0,5 m.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>I_imp (10/350 µs): Kapasitas arus petir langsung yang sanggup dialihkan SPD Tipe 1 ke sistem pembumian.</li>
+    <li>Koneksi V: Skema pengawatan seri-masuk-keluar lewat terminal SPD untuk meminimalkan induktansi lead.</li>
+    <li>Koordinasi LPS: Sinkronisasi kemampuan SPD terhadap arus parsial petir yang membagi masuk dari sistem penangkal petir eksternal.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek kelayakan SPD gedung LPS: (I_imp ≥ kebutuhan kelas LPS) ∧ (Uc ≥ 1,1 × U_maks_TOV_normal) ∧ (Up + ΔU_lead ≤ Uw).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan hitung: sebuah sekolah di wilayah tropis (sistem TN-S 230/400 V dengan LPS eksternal, Ng = 12, f_env = 850, LP = 0,15 km). Hitung CRL dan tentukan parameter SPD panel utama. Jawaban: CRL = 850 / (0,15 × 12) = 472,2 &lt; 1.000 (dan punya LPS) → WAJIB SPD Tipe 1+2; Uc = 320 V AC; I_imp ≥ 12,5 kA/kutub (10/350 µs); Up ≤ 1,5 kV; panjang total lead wajib ≤ 0,5 m.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembagian arus petir detail antar pipa air/gas dan jaringan listrik mengacu perhitungan penuh IEC 62305-4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh alur Klausul 443 di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih SPD hanya berdasarkan rating arus terbesar di brosur tanpa memeriksa apakah panjang kabel sambungannya di panel melebihi 0,5 m.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Evaluasi Kegagalan Nuisance Tripping pada Sistem UPS dan LED</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis dan menyelesaikan kasus pemutusan acak RCD pada instalasi yang berisi banyak driver LED dan unit UPS. (Sumber: [S13], [S14])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lakukan pengukuran arus bocor bumi aktual menggunakan tang-ampere bocor (*earth leakage clamp meter*) beresolusi 0,1 mA pada saat beban penuh.</li>
+    <li>Identifikasi apakah trip disebabkan oleh jumlah arus bocor fungsional yang mendekati ambang 15–20 mA, transien saat UPS menyala, atau harmonik/DC.</li>
+    <li>Tinjau pemisahan grup sirkuit agar tiap RCD 30 mA hanya melayani ≤ 9 mA arus bocor normal.</li>
+    <li>Ganti RCD Tipe AC/A biasa dengan Tipe F/SI (tahan transien) atau Tipe B (bila ada UPS 3 fase dengan kemungkinan bocor DC halus).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Earth leakage clamp meter: Tang-ampere khusus presisi tinggi untuk mengukur arus sisa kecil (mA) yang melingkupi kabel fase dan netral sekaligus.</li>
+    <li>Inrush filter kapasitif: Lonjakan arus bocor singkat saat banyak power supply elektronik dinyalakan serentak.</li>
+    <li>Audit beban bocor: Pengukuran sistematis arus bocor tiap sirkuit cabang sebelum mengubah spesifikasi RCD.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan diagnostik: jika I_bocor_stabil &gt; 0,5 × I_Δn → wajib pecah sirkuit menjadi lebih banyak grup RCD; jika I_bocor_stabil &lt; 9 mA tetapi tetap sering trip saat switching → ganti ke tipe tahan gangguan (SI/Tipe F).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: satu sirkuit penerangan lantai berisi 60 driver LED (masing-masing bocor 0,3 mA) yang semuanya dinyalakan lewat satu sakelar kontaktor di bawah 1 RCD Tipe AC 30 mA. Mengapa RCD langsung trip setiap pagi? Jawaban: arus bocor stabil mencapai 60 × 0,3 = 18 mA (&gt; 15 mA ambang non-trip!) ditambah lonjakan *inrush* serentak. Bagi beban ke 3 grup RCBO Tipe A/SI (masing-masing 20 LED = 6 mA ≤ 9 mA).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengizinkan menaikkan RCD sirkuit stopkontak umum dari 30 mA ke 100 mA hanya untuk menyembunyikan masalah *nuisance tripping*.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan aturan Bab 15 dan Bab 16 pada kasus nyata di lapangan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan RCD sama sekali atau menggantinya dengan MCB polos karena kesal mengalami trip palsu berulang kali.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Analisis Skenario Putus Netral dan Mitigasi POP</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan konsekuensi lonjakan tegangan TOV akibat putus penghantar netral serta memilih kombinasi proteksi yang efektif. (Sumber: [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario putus netral di sisi hulu panel utama menyebabkan pergeseran titik netral hingga tegangan fase-netral mendekati 400 V pada beban ringan.</li>
+    <li>Penyebab utama: korosi sambungan di tiang/kotak meter, torsi baut kurang, atau peleburan terminal netral akibat arus harmonik orde ke-3.</li>
+    <li>Mitigasi pencegahan: inspeksi torsi berkala, pemeriksaan termografi inframerah, dan pemilihan penampang netral penuh (S_N ≥ S_L).</li>
+    <li>Mitigasi protektif: pemasangan perangkat pemutus tegangan lebih frekuensi daya (POP, EN 50550) yang membuka pemutus utama saat tegangan &gt; 275 V.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Termografi inframerah: Metode inspeksi non-kontak untuk mendeteksi titik panas (*hot spot*) pada terminal netral sebelum meleleh.</li>
+    <li>POP: Gawai pengaman khusus terhadap tegangan lebih sementara frekuensi daya 50 Hz.</li>
+    <li>Batas aman peralatan 230 V: Umumnya mulai rusak di atas 265–275 V AC jika bertahan lebih dari beberapa detik.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemicu POP standar: memutus sirkuit utama bila U_LN ≥ 275 V (dalam kurun waktu sesuai kurva EN 50550, biasanya &lt; 1–5 s) untuk mencegah ledakan peralatan elektronik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: pada sebuah kantor 3 fase tanpa POP, terminal netral di busbar panel utama kendor dan terbakar putus pada jam istirahat. Perangkat UPS 1 fase di Fase L1 langsung terbakar sementara AC 1 fase di Fase L2 mati redup. Jelaskan urutan pencegahannya. Jawaban: pasang gawai POP pada incoming panel utama (trip jika &gt; 275 V), lakukan pemeliharaan torsi/termografi tahunan, dan pastikan sambungan netral tidak memikul harmonik melampaui kapasitasnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>SPD Tipe 2 tidak dirancang menggantikan fungsi pemutusan POP pada skenario putus netral durasi panjang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan pembahasan TOV pada Bab 12 subbab C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang SPD baru berkali-kali setelah terbakar akibat putus netral tanpa memperbaiki sambungan netral yang longgar atau memasang POP.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Checklist Kepatuhan, Dokumentasi Desain, dan Transisi ke Bagian 5</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh persyaratan IEC 60364 Bagian 4 menjadi instrumen audit yang siap pakai bagi perancang dan pemeriksa instalasi. Pembahasan meliputi daftar periksa kepatuhan 4-41 sampai 4-44, format dokumentasi kalkulasi teknis, daftar kesalahan fatal perancangan tanpa kurva pabrikan, verifikasi parameter pra-komisioning, serta peta transisi menuju Buku 27 (pemilihan dan pemasangan peralatan).</p>
+
+  <details>
+  <summary><h3>A. Checklist Audit Kepatuhan IEC 60364-4-41 s.d. 4-44</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyediakan daftar periksa akhir terstruktur untuk memverifikasi kelengkapan seluruh aspek proteksi keselamatan sebelum gambar kerja diterbitkan. (Sumber: [S1], [S3], [S7], [S8], [S10])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 4-41: tipe sistem pembumian jelas (TN/TT/IT), proteksi dasar ≥ IP2X/IP4X, waktu ADS terpenuhi, dan RCD 30 mA terpasang pada sirkuit wajib.</li>
+    <li>Cek 4-42: pengaruh eksternal BE2/BD2–BD4 ditangani, risiko kebakaran arus gangguan (RCD ≤ 300 mA / Klausul 425) dan busur (Klausul 427/AFDD) ditinjau.</li>
+    <li>Cek 4-43: IB ≤ In ≤ IZ, I2 ≤ 1,45 × IZ, Icn/Icu ≥ Isc_maks, Isc_min ujung sirkuit terverifikasi, dan I²t ≤ k²S² untuk fase/PE.</li>
+    <li>Cek 4-44 &amp; RCD: penilaian CRL/SPD tuntas, lead SPD ≤ 0,5 m, segregasi EMI terjaga, UVR pada mesin berbahaya, serta tipe RCD (AC/A/F/B) tepat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Gerbang persetujuan desain (*design gate*): Titik pemeriksaan wajib sebelum dokumen proyek diserahkan untuk pengadaan dan konstruksi.</li>
+    <li>Status kepatuhan: Penilaian biner (Lulus / Gagal / Perlu Klarifikasi) terhadap setiap klausul Bagian 4.</li>
+    <li>Ketertelusuran: Kemampuan melacak setiap angka pilihan komponen pada diagram satu garis kembali ke klausul standar dan perhitungan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan lulus audit akhir: 100% butir wajib pada keempat domain (4-41, 4-42, 4-43, 4-44) harus berstatus Lulus tanpa catatan merah terbuka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan audit ringkas: periksa paket gambar proyek gedung perkantoran baru sebelum tender. Temukan apakah ada kekurangan bila ditemukan keterangan: "Semua stopkontak 16 A memakai RCD Tipe AC 30 mA, tanpa data Zs, dan panel utama tanpa perhitungan Isc". Jawaban: GAGAL di 3 titik — tipe RCD salah untuk beban komputer (minimal Tipe A), Zs belum diverifikasi terhadap batas ADS, dan rating Icu MCB belum terbukti aman terhadap Isc_maks.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Checklist ini memeriksa kepatuhan tahap desain; inspeksi fisik dan pengujian lapangan diatur oleh IEC 60364-6.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis seluruh Bab 1 hingga Bab 18 menjadi satu lembar kendali mutu praktis.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menandatangani persetujuan gambar kerja listrik hanya dengan melihat estetika diagram tanpa memverifikasi perhitungan proteksi Bagian 4.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Format Dokumentasi Kalkulasi: Zs, I²t, CRL, dan Jadwal RCD</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun berkas kalkulasi standar yang mudah diaudit oleh konsultan pengawas, pemilik gedung, maupun inspektor keselamatan. (Sumber: [S4], [S8], [S9], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lembar jadwal beban &amp; arus lebih: memuat kolom IB, In/Ir, jenis kurva, IZ terkoreksi, Icn/Icu, Isc_maks, dan status lulus.</li>
+    <li>Lembar verifikasi ADS &amp; hubung singkat: memuat Zs_desain, Zs_batas_dingin (0,8×), Isc_min ujung, dan verifikasi S_PE adiabatik.</li>
+    <li>Lembar evaluasi tegangan &amp; SPD: memuat perhitungan CRL, kelas LPS, nilai Uc, Up, I_imp/I_n, serta spesifikasi panjang kabel koneksi.</li>
+    <li>Jadwal RCD: merinci I_Δn, tipe gelombang (A/F/B/S), estimasi arus bocor fungsional kumulatif, dan bukti RDC-DD (bila sirkuit EV).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Jadwal RCD (*RCD schedule*): Tabel terstruktur yang mendokumentasikan jenis, sensitivitas, dan peruntukan setiap RCD dalam panel.</li>
+    <li>Sirkuit kritis (*critical circuit*): Sirkuit yang wajib menyertakan bukti perhitungan margin keselamatan dan selektivitas.</li>
+    <li>Arsip desain (*design dossier*): Paket dokumen perhitungan resmi yang menjadi dasar pemeriksaan berkala seumur hidup bangunan.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Standar minimal kolom kalkulasi per sirkuit akhir: (ID, Beban, IB, Kabel, IZ, Gawai, In, I2, Icu, Zs_maks, Tipe RCD, I_Δn).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: seorang inspektor lapangan meminta bukti mengapa sirkuit EV charger di basement memakai RCBO Tipe A dan bukan Tipe B. Dokumen apa yang harus langsung ditunjukkan? Jawaban: Jadwal RCD beserta lampiran deklarasi resmi pabrikan EVSE bahwa unit tersebut memiliki RDC-DD 6 mA internal sesuai IEC 62955.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menetapkan format perangkat lunak berbayar tertentu; dapat disusun dalam lembar kerja spreadsheet maupun aplikasi kalkulasi teknik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambung ke berkas verifikasi serah terima (*handover documentation*) pada IEC 60364-6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan seluruh angka perhitungan di dalam catatan acak tanpa menautkan nomor referensi sirkuit pada diagram satu garis (*single-line diagram*).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan Umum: Merancang Tanpa Memperhatikan Kurva Pabrikan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi risiko ketika perancang hanya mengandalkan angka rumus umum tanpa mencocokkan kurva trip dan energi let-through pabrikan. (Sumber: [S8], [S13])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai I²t aktual MCB/MCCB bervariasi antar merek dan model pada arus gangguan yang sama.</li>
+    <li>Koordinasi selektivitas (*discrimination*) dan *cascading/backup* hanya sah apabila didukung tabel uji resmi pabrikan kombinasi tersebut.</li>
+    <li>Ambang trip magnetik dan faktor koreksi suhu sekitar panel (misal 40 °C atau 50 °C di dalam panel tertutup) memengaruhi kurva aktual pemutus.</li>
+    <li>Mengganti merek MCB saat konstruksi (*value engineering*) tanpa memeriksa ulang tabel koordinasi dapat merusak selektivitas seluruh gedung.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Kurva waktu-arus (*time-current curve*): Grafik logaritmik yang menunjukkan hubungan waktu trip gawai terhadap kelipatan arus pengenal.</li>
+    <li>Tabel koordinasi pabrikan: Matriks resmi hasil uji laboratorium untuk *cascading* dan selektivitas antar seri produk tertentu.</li>
+    <li>Value engineering: Praktik penggantian spesifikasi perangkat demi efisiensi biaya yang tetap wajib lolos verifikasi teknis ulang.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan validasi substitusi perangkat: penggantian merek/tipe gawai proteksi wajib diverifikasi ulang terhadap (Icn/Icu, I²t, kurva trip, dan tabel selektivitas pabrikan).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: selama fase konstruksi, kontraktor mengganti MCB merek A dengan merek B ber-rating 16 A Tipe C yang lebih murah tanpa menyerahkan tabel *cascading* dengan MCCB hulu merek A. Apa risikonya? Jawaban: koordinasi *backup protection* antara dua merek berbeda belum pernah diuji sehingga saat terjadi hubung singkat besar, MCB hilir bisa meledak meski rating nominalnya sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mempromosikan atau membandingkan merek komersial tertentu; fokus pada prinsip verifikasi berbasis data pabrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menekankan pentingnya sinkronisasi antara Bagian 4 (performa) dan Bagian 5 (pemilihan produk di Buku 27).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur dua merek pemutus berbeda di satu jalur *cascading* dengan asumsi semua MCB Tipe C di pasaran identik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Verifikasi Parameter Lapangan yang Dibutuhkan Sebelum Komisioning</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan parameter uji wajib yang harus diukur di lapangan untuk membuktikan desain Bagian 4 benar-benar tercapai. (Sumber: [S4], [S16])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengukuran resistansi elektroda pembumian (RA) terutama pada sistem TT dan gedung berpenangkal petir.</li>
+    <li>Pengukuran impedansi loop gangguan bumi (Zs) pada sirkuit akhir terjauh untuk dibandingkan terhadap aturan dingin 0,8 × Zs_desain.</li>
+    <li>Pengujian fungsi waktu dan arus trip RCD (0,5×, 1×, dan 5× I_Δn) menggunakan alat uji khusus *RCD tester*.</li>
+    <li>Pemeriksaan visual menyeluruh: IP selungkup, pemisahan N/PE, panjang kabel SPD ≤ 0,5 m, dan torsi sambungan terminal.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>Komisioning: Serangkaian inspeksi dan pengujian sebelum instalasi diberi tegangan penuh dan diserahterimakan.</li>
+    <li>Loop tester: Alat ukur impedansi loop gangguan bumi (fase-PE) pada instalasi hidup.</li>
+    <li>Kontinuitas PE: Verifikasi resistansi sangat rendah sepanjang penghantar pelindung dari MET hingga BKT terjauh.</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Parameter lulus cepat lapangan: R_isolasi ≥ 1,0 MΩ (sirkuit LV standar), Zs_ukur ≤ 0,8 × Zs_desain, t_trip(RCD 30 mA pada 150 mA) ≤ 40 ms.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan verifikasi: pada uji komisioning sirkuit stopkontak TN-S MCB B16 (Zs_desain = 2,73 Ω), alat loop tester menunjukkan angka 2,40 Ω pada suhu ruang 22 °C. Apakah lulus uji aturan dingin? Jawaban: batas dingin 0,8 × 2,73 = 2,18 Ω. Karena 2,40 Ω &gt; 2,18 Ω, hasil tersebut GAGAL margin suhu panas (periksa kekencangan sambungan PE atau perbesar penampang kabel).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur detail urutan pengujian resmi (kontinuitas, polaritas, urutan fase, isolasi) dibahas mendalam pada IEC 60364-6 (Buku 23).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani buku desain Bagian 4 ini dengan praktik verifikasi lapangan di akhir proyek.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyalakan sakelar utama (*energize*) dan melihat lampu menyala sebagai satu-satunya kriteria penerimaan proyek.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Transisi Menuju IEC 60364-5: Pemilihan dan Pemasangan Peralatan (Buku 27)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan seluruh parameter keluaran desain Bagian 4 menuju masukan teknis pemilihan perangkat keras pada Buku 27. (Sumber: [S1], [S12])</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil desain 4-41 (waktu ADS, I_Δn, tipe IP) diterjemahkan ke pemilihan sakelar/RCD/isolasi fisik di Bagian 5-53.</li>
+    <li>Hasil desain 4-42 (risiko termal, BE2, BD4) diterjemahkan ke pemilihan jenis kabel tahan api dan saluran kabel di Bagian 5-52.</li>
+    <li>Hasil desain 4-43 (IZ, I²t, Icu) diterjemahkan ke penentuan ukuran penampang kabel tabel dan kurva faktor koreksi di Bagian 5-52.</li>
+    <li>Hasil desain 4-44 (SPD, CBN, segregasi) diterjemahkan ke tata letak pembumian fisik (5-54) dan tata ruang pengawatan panel.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <ul>
+    <li>IEC 60364-5: Bagian seri IEC yang mengatur pemilihan dan pemasangan fisik peralatan listrik (*Selection and Erection*).</li>
+    <li>Buku 27: Volume lanjutan tepat setelah buku ini dalam rumpun Kode dan Standar Instalasi Listrik: NEC dan IEC 60364.</li>
+    <li>Handover parameter: Proses memindahkan angka batas keselamatan menjadi spesifikasi barang pada dokumen pembelian (BOQ).</li>
+  </ul>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur estafet Bagian 4 → Bagian 5: Batas kinerja (Buku 26) → Pemilihan katalog, faktor derating kabel, dan perakitan fisik (Buku 27).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Studi kasus: dari desain Buku 26 ditetapkan syarat "kabel butuh IZ ≥ 24 A, tahan rambat api BE2, dan gawai RCBO Tipe A 30 mA". Di bagian mana spesifikasi produk fisiknya dicari? Jawaban: kapasitas hantar arus dan faktor *derating* kabel dicari di IEC 60364-5-52 (Buku 27), sedangkan aturan pemasangan mekanik dan isolasi RCBO dicari di IEC 60364-5-53 (Buku 27).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Buku 26 berakhir pada penetapan syarat proteksi dan koordinasi keselamatan; seluruh panduan instalasi fisik peralatan dibahas penuh pada Buku 27.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh 19 bab Buku 26 sekaligus membuka gerbang yang bersih menuju Buku 27.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan pembelian material kabel dan panel berdasarkan kebiasaan lama sebelum parameter proteksi Bagian 4 selesai dikunci.</p>
+  </details>
+
+</details>
+
+<h2>Daftar Sumber dan Rujukan Teknis</h2>
+<ul>
+  <li><strong>[S1]</strong> IEC 60364-1:2025 (Ed. 6.0) — Low-voltage electrical installations: Fundamental principles, assessment of general characteristics, definitions — <a href="https://cdn.standards.iteh.ai/samples/iec/iec-60364-1-2025/ffae7e02fdb6437ba484b2c1e702b7f8/iec-60364-1-2025.pdf">https://cdn.standards.iteh.ai/samples/iec/iec-60364-1-2025/ffae7e02fdb6437ba484b2c1e702b7f8/iec-60364-1-2025.pdf</a>. Rujukan prinsip dasar, cakupan LV (≤ 1.000 V AC / ≤ 1.500 V DC), prosumer, dan penomoran klausul mutakhir.</li>
+  <li><strong>[S2]</strong> IEC 60364-1:2005 (Ed. 5.0) — Electrical installations of buildings: Fundamental principles — <a href="https://www.yilkomer.com/wp-content/uploads/2015/11/iec-60364.pdf">https://www.yilkomer.com/wp-content/uploads/2015/11/iec-60364.pdf</a>. Pembanding struktur klasik dan definisi dasar sistem TN, TT, IT.</li>
+  <li><strong>[S3]</strong> IEC 60364-4-41:2005+AMD1:2017 — Protection against electric shock (panduan Tiza Group) — <a href="https://tizagrp.com/en/guides/indirect-contact-protection-low-voltage/">https://tizagrp.com/en/guides/indirect-contact-protection-low-voltage/</a>. Proteksi dasar, proteksi gangguan, ADS, SELV/PELV, isolasi ganda, dan RCD ≤ 30 mA.</li>
+  <li><strong>[S4]</strong> Zumatic — Earth fault loop impedance and protective conductor (IEC 60364-4-41) — <a href="https://zumatic.co.id/insights/earth-fault-loop-impedance-protective-conductor-iec-60364/">https://zumatic.co.id/insights/earth-fault-loop-impedance-protective-conductor-iec-60364/</a>. Tabel waktu pemutusan TN (0,4 s / 0,2 s / 5 s) dan persamaan Zs × Ia ≤ U0.</li>
+  <li><strong>[S5]</strong> Fournais-Bender — Technical Aspects of IT Systems (IEC 60364-4-41 &amp; IEC 60479-1) — <a href="https://fournais-bender.dk/storage/TechnAspects-IT-systems.pdf">https://fournais-bender.dk/storage/TechnAspects-IT-systems.pdf</a>. Zona arus fisiologis AC-1 s.d. AC-4, sistem IT, IMD, dan gangguan bumi ganda.</li>
+  <li><strong>[S6]</strong> IEC 60364-4-42:2024 (Ed. 4.0) — Protection against thermal effects (preview iTeh) — <a href="https://cdn.standards.iteh.ai/samples/103257/d2c317e6a50d421eb942aae22cdcc7ae/IEC-60364-4-42-2024.pdf">https://cdn.standards.iteh.ai/samples/103257/d2c317e6a50d421eb942aae22cdcc7ae/IEC-60364-4-42-2024.pdf</a>. Definisi kebakaran, proteksi efek termal, cairan mudah terbakar &gt; 25 L, dan ketahanan selungkup.</li>
+  <li><strong>[S7]</strong> IEC 60364-4-42:2024 — Ringkasan katalog standar iTeh — <a href="https://standards.iteh.ai/catalog/standards/iec/bcb64276-7768-4315-b2b7-1b62082b8e44/iec-60364-4-42-2024">https://standards.iteh.ai/catalog/standards/iec/bcb64276-7768-4315-b2b7-1b62082b8e44/iec-60364-4-42-2024</a>. Pembaruan BE2, Klausul 425 (kebakaran akibat arus gangguan), dan Klausul 427 (busur internal rakitan).</li>
+  <li><strong>[S8]</strong> IEC 60364-4-43:2008 — Protection against overcurrent (preview iTeh) — <a href="https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf">https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf</a>. Koordinasi beban lebih IB ≤ In ≤ IZ, I2 ≤ 1,45 × IZ, dan hubung singkat I²t ≤ k²S².</li>
+  <li><strong>[S9]</strong> IEC 60364-4-44:2007/AMD1:2015 — Protection against voltage disturbances (preview iTeh) — <a href="https://cdn.standards.iteh.ai/samples/19248/93bc85b1469144ebbfb684a1b8d7ddd9/IEC-60364-4-44-2007-AMD1-2015.pdf">https://cdn.standards.iteh.ai/samples/19248/93bc85b1469144ebbfb684a1b8d7ddd9/IEC-60364-4-44-2007-AMD1-2015.pdf</a>. Klausul 443 transien, tegangan tahan impuls Uw, metode risiko CRL (ambang 1.000), dan SPD.</li>
+  <li><strong>[S10]</strong> IEC 60364-4-44:2024 (Ed. 3.0) — Voltage disturbances and electromagnetic disturbances (katalog iTeh) — <a href="https://standards.iteh.ai/catalog/standards/iec/7d52256a-9ddd-4f47-92fe-f6d98717b5c6/iec-60364-4-44-2024">https://standards.iteh.ai/catalog/standards/iec/7d52256a-9ddd-4f47-92fe-f6d98717b5c6/iec-60364-4-44-2024</a>. TOV (Klausul 442), mitigasi EMI/kabel &amp; pembumian (Klausul 444), dan proteksi tegangan kurang (Klausul 445).</li>
+  <li><strong>[S11]</strong> Siemens — Overvoltage protection devices (Fibel USS) — <a href="https://assets.new.siemens.com/siemens/assets/api/uuid:c59db0dc-8273-4ac0-a500-8ff4f02d489f/fibel-uss-en-2018-06-201911041555194438.pdf">https://assets.new.siemens.com/siemens/assets/api/uuid:c59db0dc-8273-4ac0-a500-8ff4f02d489f/fibel-uss-en-2018-06-201911041555194438.pdf</a>. Pulsa uji petir 10/350 µs Tipe 1, kategori tegangan lebih, dan proteksi bertingkat SPD.</li>
+  <li><strong>[S12]</strong> IEC 60364-5-53:2019 — Selection and erection: protection, isolation, switching, control (preview iTeh) — <a href="https://cdn.standards.iteh.ai/samples/102397/7b3f2c3cf9794d3f95b6b47772b2b587/IEC-60364-5-53-2019.pdf">https://cdn.standards.iteh.ai/samples/102397/7b3f2c3cf9794d3f95b6b47772b2b587/IEC-60364-5-53-2019.pdf</a>. Dasar pemilihan gawai proteksi, isolasi, dan persyaratan RCD.</li>
+  <li><strong>[S13]</strong> IET Electrical — Which RCD Type? (Wiring Matters Issue 77) — <a href="https://electrical.theiet.org/wiring-matters/years/2019/77-september-2019/which-rcd-type/">https://electrical.theiet.org/wiring-matters/years/2019/77-september-2019/which-rcd-type/</a>. Perbedaan RCD Tipe AC/A/F/B, batas 30 mA tambahan, 300 mA kebakaran, dan selektivitas Tipe S.</li>
+  <li><strong>[S14]</strong> IEC 62423:2009 — Type F and type B RCDs (preview iTeh) — <a href="https://cdn.standards.iteh.ai/samples/17241/6a63eebb1f404f68be40249aa3f59aba/IEC-62423-2009.pdf">https://cdn.standards.iteh.ai/samples/17241/6a63eebb1f404f68be40249aa3f59aba/IEC-62423-2009.pdf</a>. Karakteristik gelombang majemuk Tipe F dan DC halus serta frekuensi hingga 1 kHz pada Tipe B.</li>
+  <li><strong>[S15]</strong> VIOX Electric — RCCB for EV Charger: Type A + 6 mA DC vs Type B — <a href="https://viox.com/rccb-ev-charging-type-b-vs-type-f-vs-type-ev/">https://viox.com/rccb-ev-charging-type-b-vs-type-f-vs-type-ev/</a>. Penerapan RDC-DD 6 mA (IEC 62955) vs RCD Tipe B pada sirkuit pengisian kendaraan listrik.</li>
+  <li><strong>[S16]</strong> Electrical Installation Guide (Schneider) — Sizing of protective earthing conductor (IEC 60364-5-54) — <a href="https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor">https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor</a>. Perhitungan penampang penghantar PE adiabatik S = √(I²t)/k.</li>
+</ul>
