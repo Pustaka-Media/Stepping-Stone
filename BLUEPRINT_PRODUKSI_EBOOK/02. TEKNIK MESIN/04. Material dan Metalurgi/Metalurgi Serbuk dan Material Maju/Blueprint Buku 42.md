@@ -154,7 +154,7 @@
   <p><strong>Catatan:</strong> Risiko oksidasi permukaan saat pemanasan dan tempa titanium di udara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme terbentuknya alpha-case dan metode pencegahannya.</p>
-  <h4>Poin bahasan</h4><p>Di atas ~550–600 °C, oksigen dari udara berdifusi cepat ke permukaan titanium membentuk lapisan kaya oksigen yang keras dan getas (alpha-case). Lapisan ini memicu awal retak fatik dan menurunkan umur pakai secara drastis jika tidak dihilangkan (ISO, 2016, 5832-3).</p>
+  <h4>Poin bahasan</h4><p>Di atas ~550–600 °C, oksigen dari udara berdifusi cepat ke permukaan titanium membentuk lapisan kaya oksigen yang keras dan getas (alpha-case). Lapisan ini memicu awal retak fatik dan menurunkan umur pakai secara drastis jika tidak dihilangkan (Kalpakjian &amp; Schmid, 2021, Bab 14–16).</p>
   <h4>Definisi &amp; notasi</h4><p>Alpha-case (lapisan α kaya oksigen); chemical milling; atmosfer inert vakum/argon.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kendalikan atmosfer pemanasan di atas 550 °C memakai vakum atau argon. 2. Periksa penampang melintang mikro pascaproses panas. 3. Hilangkan alpha-case dengan pemesinan atau chemical milling.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Komponen tempa Ti-6Al-4V yang dipanaskan di udara terbuka 1 jam pada 950 °C membentuk alpha-case setebal puluhan hingga ratusan mikrometer sehingga wajib dibersihkan sebelum layanan fatik. Latihan: Mengapa implan Ti-6Al-4V dilarang menyisakan lapisan alpha-case?</p>
@@ -227,7 +227,7 @@
   <h4>Poin bahasan</h4><p>Titanium membentuk film pasif TiO₂ nanometer yang sangat stabil di udara, air laut, dan cairan tubuh. Namun Ti-6Al-4V rentan terhadap asam pereduksi kuat panas (HCl/H₂SO₄ tanpa inhibitor), fluorida (HF), serta risiko ignition pada oksigen bertekanan tinggi bila tergesek (Callister & Rethwisch, 2018, §17.7).</p>
   <h4>Definisi &amp; notasi</h4><p>Film pasif TiO₂; ignition oksigen murni; kerentanan asam fluorida (HF).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi ketiadaan HF, metanol anhidrat, dan oksigen tekanan tinggi. 2. Gunakan paduan lain bila kontak dengan asam klorida panas. 3. Rancang isolasi korosi galvanik bagi logam pasangannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baut Ti-6Al-4V yang dipasang langsung pada pelat aluminium di air laut sangat tahan sendiri tetapi bertindak sebagai katoda mulia sehingga mempercepat korosi aluminium di sekitarnya. Latihan: Mengapa Ti-6Al-4V unggul untuk implan namun berisiko jika dipasang tanpa isolasi di kapal aluminium?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem perpipaan oksigen bertekanan tinggi atau larutan asam fluorida (HF), film pasif TiO₂ dapat tertembus sehingga titanium mengalami korosi cepat atau risiko <em>ignition</em> bila tergesek segar; untuk skenario pasangan galvanik baut Ti–pelat Al, lihat Bab 10D. Latihan: Sebutkan dua lingkungan kimia yang dapat merusak lapisan pasif TiO₂ pada suhu ruang atau menengah.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kurva Evans korosi galvanik kuantitatif (dirujuk ke Buku 20).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keunggulan pasivasi TiO₂ (Bab 3E) dengan desain implan medis Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap titanium kebal terhadap semua bahan kimia termasuk asam fluorida atau oksigen murni bertekanan.</p>
@@ -478,7 +478,7 @@
   <p><strong>Catatan:</strong> Mengapa fasa pelat T₁ (Al₂CuLi) menjadi penguat dominan Al-Li generasi ketiga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan peran presipitat δ' (Al₃Li) dan T₁ (Al₂CuLi) pada kekuatan dan anisotropi Al-Li.</p>
-  <h4>Poin bahasan</h4><p>Pada Al-Li lama, partikel δ' (Al₃Li) mudah terpotong dislokasi sehingga keuletan rendah. Generasi ketiga (2195, 2099) menambah Cu dan Mg serta peregangan dingin (T8) agar presipitasi didominasi pelat tipis T₁ (Al₂CuLi) yang lebih tangguh.</p>
+  <h4>Poin bahasan</h4><p>Pada Al-Li lama, partikel δ' (Al₃Li) mudah terpotong dislokasi sehingga keuletan rendah. Generasi ketiga (2195, 2099) menambah Cu dan Mg serta peregangan dingin (T8) agar presipitasi didominasi pelat tipis T₁ (Al₂CuLi) yang lebih tangguh (Callister &amp; Rethwisch, 2018, §11.3; §11.9).</p>
   <h4>Definisi &amp; notasi</h4><p>Fasa δ' (Al₃Li); fasa pelat T₁ (Al₂CuLi); peregangan dingin pra-aging (temper T8).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan solutionizing dan quenching. 2. Berikan peregangan dingin (~2–5%) untuk menyediakan dislokasi nukleasi pelat T₁. 3. Lakukan artificial aging agar densitas T₁ tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Al-Li 2195-T8 mencapai σ_UTS >550 MPa dengan ketangguhan jauh lebih baik daripada generasi pertama berkat pelat T₁ padat. Latihan: Apa fungsi utama peregangan dingin sebelum aging pada temper T8 Al-Li?</p>
@@ -815,7 +815,7 @@
   <p><strong>Catatan:</strong> Mengapa modulus ~114 GPa Ti-6Al-4V masih jauh lebih kaku dibanding tulang kortikal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rasio kekakuan tulang terhadap logam implan dan strategi penurunannya.</p>
-  <h4>Poin bahasan</h4><p>Tulang kortikal manusia memiliki E ≈ 10–30 GPa. Baja 316L (~200 GPa) terlalu kaku sehingga memicu resorpsi tulang (stress shielding). Ti-6Al-4V (~114 GPa) memangkas efek hampir separuhnya, dan struktur lattice berpori menurunkannya lebih dekat ke tulang (ISO, 2016, 5832-3).</p>
+  <h4>Poin bahasan</h4><p>Tulang kortikal manusia memiliki E ≈ 10–30 GPa. Baja 316L (~200 GPa) terlalu kaku sehingga memicu resorpsi tulang (stress shielding). Ti-6Al-4V (~114 GPa) memangkas efek hampir separuhnya, dan struktur lattice berpori menurunkannya lebih dekat ke tulang (Ashby, 2016, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Stress shielding; modulus tulang kortikal (10–30 GPa); struktur lattice berpori.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan E_implan terhadap E_tulang (~20 GPa). 2. Rancang struktur lattice 3D guna menurunkan kekakuan efektif. 3. Pastikan tegangan luluh lokal lattice tetap aman.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rasio kekakuan terhadap tulang (20 GPa) untuk 316L adalah 10× sedangkan Ti-6Al-4V padat adalah 5,7×; porositas LPBF dapat menurunkannya hingga ~20–30 GPa. Latihan: Apa yang terjadi secara biologis pada tulang yang mengalami stress shielding lama?</p>
@@ -828,7 +828,7 @@
   <p><strong>Catatan:</strong> Motivasi riset substitusi unsur vanadium pada generasi implan masa depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali keunggulan paduan alternatif Ti-6Al-7Nb dan Ti-13Nb-13Zr.</p>
-  <h4>Poin bahasan</h4><p>Keausan gesek berulang pada sendi dapat melepaskan ion Al dan V dari Ti-6Al-4V, mendorong munculnya Ti-6Al-7Nb dan paduan β bermodulus rendah (~55–80 GPa) seperti Ti-13Nb-13Zr. Titanium polos juga memiliki sifat gesek (galling) buruk (ISO, 2016, 5832-3).</p>
+  <h4>Poin bahasan</h4><p>Keausan gesek berulang pada sendi dapat melepaskan ion Al dan V dari Ti-6Al-4V, mendorong munculnya Ti-6Al-7Nb dan paduan β bermodulus rendah (~55–80 GPa) seperti Ti-13Nb-13Zr. Titanium polos juga memiliki sifat gesek (galling) buruk (Ashby, 2016, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Ion Al dan V; paduan bebas vanadium; modulus rendah; keausan galling.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bedakan beban statis (pelat tulang) vs gesek dinamis (kepala sendi). 2. Gunakan keramik atau CoCrMo + UHMWPE untuk permukaan artikulasi. 3. Hindari kontak gesek logam-logam Ti polos.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kepala bola sendi pinggul memakai keramik atau CoCrMo melawan liner UHMWPE, bukan Ti-6Al-4V bergesek langsung. Latihan: Mengapa Ti-6Al-4V unggul untuk stem namun kurang ideal sebagai permukaan gesek kepala sendi?</p>
@@ -841,7 +841,7 @@
   <p><strong>Catatan:</strong> Mengapa umur implan beban tubuh menuntut standar fatik sangat ketat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkirakan beban siklus jalan kaki manusia dan implikasinya terhadap mutu permukaan.</p>
-  <h4>Poin bahasan</h4><p>Pasien aktif melangkah ~1–2 juta siklus/tahun sehingga implan pinggul harus tahan puluhan juta siklus dalam cairan tubuh. Penandaan laser dalam, goresan bedah, atau fretting modular taper memicu patah fatik (ISO, 2016, 5832-3).</p>
+  <h4>Poin bahasan</h4><p>Pasien aktif melangkah ~1–2 juta siklus/tahun sehingga implan pinggul harus tahan puluhan juta siklus dalam cairan tubuh. Penandaan laser dalam, goresan bedah, atau fretting modular taper memicu patah fatik (Callister &amp; Rethwisch, 2018, §8.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Modular taper fretting; beban siklik fisiologis (~1–2×10⁶ siklus/tahun).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Terapkan radius besar pada transisi leher stem. 2. Hindari laser etching di area tarik maksimum. 3. Pastikan permukaan kritis polos bebas takik (Ra &lt; 0,4 μm).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Selama 15 tahun × 1,5 juta siklus/tahun, implan menerima 22,5 juta siklus beban sehingga kekasaran leher stem dijaga ketat. Latihan: Mengapa nomor seri implan tidak boleh diukir di titik tegangan lentur maksimum?</p>
@@ -1238,7 +1238,7 @@
   <h4>Poin bahasan</h4><p>Indeks batang tarik ringan = σ_y/ρ; panel lentur elastik = E^(1/3)/ρ; kolom tekuk langsing = E^(1/2)/ρ. Pada panel lentur kaku, aluminium maju sering mengalahkan titanium (Ashby, 2016, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Indeks σ_y/ρ; E^(1/3)/ρ; E^(1/2)/ρ.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi geometri dan batasan desain dominan. 2. Hitung nilai indeks tiap kandidat lolos screening. 3. Bandingkan terhadap penalti biaya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel lentur datar (E^(1/3)/ρ), Al-Li (77^(1/3)/2,71 ≈ 1,57) dan Al 7075 (71,7^(1/3)/2,81 ≈ 1,48) mengalahkan Ti-6Al-4V (114^(1/3)/4,43 ≈ 1,09). Latihan: Hitung indeks kolom tekuk E^(1/2)/ρ untuk Ti-6Al-4V vs Al 7075-T6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kolom tekuk langsing (indeks E^(1/2)/ρ, sedangkan contoh pelat lentur E^(1/3)/ρ telah dihitung di Bab 8A): Ti-6Al-4V (√114 / 4,43 ≈ 2,41), Al 7075-T6 (√71,7 / 2,81 ≈ 3,01), dan Al-Li 2195-T8 (√77 / 2,71 ≈ 3,24) — Al-Li kembali unggul untuk elemen tekan langsing. Latihan: Bandingkan ketiga material memakai indeks batang tarik murni σ_y/ρ.</p>
   <h4>Batas Cakupan</h4><p>Asumsi ketebalan bebas; bila ruang dibatasi ketat gunakan σ_y atau E absolut.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan keunggulan seleksi kuantitatif dibanding intuisi semata.</p>
   <h4>Kesalahan umum</h4><p>Memakai titanium mahal untuk pelat lebar kaku suhu ruang.</p>
@@ -1302,10 +1302,11 @@
   <li><strong>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018).</strong> <em>Materials Science and Engineering: An Introduction</em> (10th ed.). Hoboken, NJ: John Wiley &amp; Sons. ISBN <code>978-1-119-40549-8</code>. <a href="https://www.wiley.com/en-us/shop/general-introductory-materials-science/materials-science-and-engineering-an-introduction-10th-edition-p-9781119405498">https://www.wiley.com/en-us/shop/general-introductory-materials-science/materials-science-and-engineering-an-introduction-10th-edition-p-9781119405498</a></li>
   <li><strong>Ashby, M. F. (2016).</strong> <em>Materials Selection in Mechanical Design</em> (5th ed.). Oxford: Butterworth-Heinemann. ISBN <code>978-0-08-100599-6</code>. <a href="https://shop.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6">https://shop.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6</a></li>
   <li><strong>International Organization for Standardization. (2016).</strong> <em>ISO 5832-3:2016: Implants for surgery — Metallic materials — Part 3: Wrought titanium 6-aluminium 4-vanadium alloy</em>. Geneva: ISO. <a href="https://www.iso.org/standard/66637.html">https://www.iso.org/standard/66637.html</a></li>
-  <li><strong>ASTM International. (2023).</strong> <em>ASTM B348/B348M &amp; ASTM F136: Titanium and Titanium Alloy Standards</em>. West Conshohocken, PA: ASTM. <a href="https://www.astm.org/">https://www.astm.org/</a></li>
+  <li><strong>ASTM International. (2023).</strong> <em>ASTM B348/B348M: Standard Specification for Titanium and Titanium Alloy Bars and Billets</em>. West Conshohocken, PA: ASTM. <a href="https://www.astm.org/b0348_b0348m-23.html">https://www.astm.org/b0348_b0348m-23.html</a></li>
+  <li><strong>ASTM International. (2021).</strong> <em>ASTM F136-13(2021)e1: Standard Specification for Wrought Titanium-6Aluminum-4Vanadium ELI (Extra Low Interstitial) Alloy for Surgical Implant Applications</em>. West Conshohocken, PA: ASTM. <a href="https://www.astm.org/f0136-13r21e01.html">https://www.astm.org/f0136-13r21e01.html</a></li>
   <li><strong>Kalpakjian, S., &amp; Schmid, S. R. (2021).</strong> <em>Manufacturing Engineering and Technology</em> (8th ed.). Hoboken, NJ: Pearson. ISBN <code>978-0-13-521142-7</code>. <a href="https://www.pearson.com/en-us/subject-catalog/p/manufacturing-engineering-and-technology/P200000003217/9780135211427">https://www.pearson.com/en-us/subject-catalog/p/manufacturing-engineering-and-technology/P200000003217/9780135211427</a></li>
   <li><strong>Gibson, I., Rosen, D., Stucker, B., &amp; Khorasani, M. (2021).</strong> <em>Additive Manufacturing Technologies</em> (3rd ed.). Cham: Springer. ISBN <code>978-3-030-56126-0</code>. <a href="https://doi.org/10.1007/978-3-030-56127-7">https://doi.org/10.1007/978-3-030-56127-7</a></li>
   <li><strong>National Fire Protection Association. (2022).</strong> <em>NFPA 484: Standard for Combustible Metals</em>. Quincy, MA: NFPA. ISBN <code>978-1-4559-2799-9</code>. <a href="https://www.nfpa.org/product/nfpa-484-standard/p0484code">https://www.nfpa.org/product/nfpa-484-standard/p0484code</a></li>
   <li><strong>ASTM International. (2021).</strong> <em>ASTM F3001-14(2021): Standard Specification for Additive Manufacturing Titanium-6 Aluminum-4 Vanadium ELI (Extra Low Interstitial) with Powder Bed Fusion</em>. West Conshohocken, PA: ASTM. <a href="https://doi.org/10.1520/F3001-14R21">https://doi.org/10.1520/F3001-14R21</a></li>
-  <li><strong>SAE International. (2016).</strong> <em>AMS 2658: Hardness and Conductivity Inspection of Wrought Aluminum Alloy Parts</em>. Warrendale, PA: SAE International. <a href="https://www.nasa.gov/wp-content/uploads/2026/11/prc-2002-rev-j-for-signature.pdf">https://www.nasa.gov/wp-content/uploads/2026/11/prc-2002-rev-j-for-signature.pdf</a></li>
+  <li><strong>SAE International. (2016).</strong> <em>AMS 2658: Hardness and Conductivity Inspection of Wrought Aluminum Alloy Parts</em>. Warrendale, PA: SAE International. <a href="https://www.sae.org/standards/content/ams2658/">https://www.sae.org/standards/content/ams2658/</a></li>
 </ol>
