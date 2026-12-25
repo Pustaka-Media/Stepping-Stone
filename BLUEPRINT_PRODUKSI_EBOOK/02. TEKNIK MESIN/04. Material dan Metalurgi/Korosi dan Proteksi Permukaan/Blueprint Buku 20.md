@@ -142,7 +142,7 @@
   <p><strong>Catatan:</strong> Fakta klasik mengejutkan: di atas 60 °C, seng justru berubah menjadi lebih mulia daripada baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan risiko pembalikan polaritas potensial seng terhadap baja pada air tawar bersuhu di atas ~60 °C.</p>
-  <h4>Poin bahasan</h4><p>Pada kondisi tertentu di dalam air tawar panas (sekitar 60–70 °C) dengan kimia air bikarbonat/oksigen tertentu, potensial pasangan seng–baja dapat berbalik sehingga lapisan seng tidak lagi menjadi anoda korban melainkan menjadi katoda yang memicu korosi pitting tajam pada baja yang terbuka (Callister &amp; Rethwisch, 2018, §17.7).</p>
+  <h4>Poin bahasan</h4><p>Pada kondisi tertentu di dalam air tawar panas (sekitar 60–70 °C) dengan kimia air bikarbonat/oksigen tertentu, potensial pasangan seng–baja dapat berbalik sehingga lapisan seng tidak lagi menjadi anoda korban melainkan menjadi katoda yang memicu korosi pitting tajam pada baja yang terbuka (Callister &amp; Rethwisch, 2018, §17,7).</p>
   <h4>Definisi &amp; notasi</h4><p>Pembalikan polaritas (polarity reversal) ~60 °C; batas suhu tangki air panas galvanis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hindari memakai pipa atau tangki galvanis tanpa pelapis internal untuk sirkulasi air panas kontinu di atas 60 °C. 2. Alihkan ke tembaga, baja tahan karat (316/444), atau tangki ber-enamel/cat epoksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa air panas domestik berbahan baja galvanis sering mengalami kebocoran pitting lebih cepat daripada pipa air dinginnya akibat pembalikan polaritas seng. Latihan: Sebutkan satu alternatif material pipa yang lebih aman untuk jalur air panas kontinu 75 °C.</p>
@@ -969,7 +969,7 @@
   <p><strong>Catatan:</strong> Logam struktural paling ringan namun paling mudah mengalami korosi galvanik ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan tantangan pelapisan magnesium dan peran konversi bebas krom serta anodizing PEO/MAO.</p>
-  <h4>Poin bahasan</h4><p>Magnesium memiliki potensial paling negatif di antara logam struktural rekayasa sehingga sangat rentan terhadap korosi cepat bila terkena air garam atau menyentuh logam lain. Perlindungannya mengandalkan konversi kimia khusus atau oksidasi elektrolitik plasma (PEO/MAO) diikuti lapisan cat penyegel (Callister &amp; Rethwisch, 2018, §17.7).</p>
+  <h4>Poin bahasan</h4><p>Magnesium memiliki potensial paling negatif di antara logam struktural rekayasa sehingga sangat rentan terhadap korosi cepat bila terkena air garam atau menyentuh logam lain. Perlindungannya mengandalkan konversi kimia khusus atau oksidasi elektrolitik plasma (PEO/MAO) diikuti lapisan cat penyegel (Callister &amp; Rethwisch, 2018, §17,7).</p>
   <h4>Definisi &amp; notasi</h4><p>Oksidasi elektrolitik plasma (PEO/MAO); isolasi galvanik ketat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jangan membiarkan magnesium telanjang bersentuhan dengan baut baja atau aluminium di area lembap. 2. Selalu tutup lapisan konversi/PEO dengan cat organik pelindung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rangka bodi kamera dan komponen ringan kendaraan dari paduan magnesium selalu dilapisi konversi/PEO lalu dicat agar tahan terhadap keringat tangan dan kelembapan. Latihan: Mengapa baut baja biasa yang dipasang langsung pada blok mesin magnesium berisiko memicu korosi parah di sekitar lubang baut?</p>
@@ -1135,8 +1135,8 @@
   <p><strong>Catatan:</strong> Menghindari tragedi patah getas hidrogen sekaligus menjaga ketahanan karat 10 tahun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pilihan zinc-flake, mechanical plating, dan zinc electroplating + baking untuk baut berkekuatan tinggi.</p>
-  <h4>Poin bahasan</h4><p>Baut kelas 10.9 dan 12.9 sangat peka terhadap penggetasan hidrogen. Pilihan paling andal adalah zinc-flake dip-spin (bebas hidrogen, tahan garam tinggi) atau mechanical plating. Jika electroplating tetap dipilih untuk kelas 8.8/10.9, baking segera 190–220 °C wajib dicatat dan diverifikasi pada sertifikat pengiriman (Callister &amp; Rethwisch, 2018, §17.9).</p>
-  <h4>Definisi &amp; notasi</h4><p>Baut kelas 8.8, 10.9, 12.9; bebas hidrogen.</p>
+  <h4>Poin bahasan</h4><p>Baut kelas 10.9 dan 12.9 sangat peka terhadap penggetasan hidrogen. Pilihan paling andal adalah zinc-flake dip-spin (bebas hidrogen, tahan garam tinggi) atau mechanical plating. Jika electroplating tetap dipilih untuk kelas 8,8/10.9, baking segera 190–220 °C wajib dicatat dan diverifikasi pada sertifikat pengiriman (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Definisi &amp; notasi</h4><p>Baut kelas 8,8, 10.9, 12.9; bebas hidrogen.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cek kelas kekuatan baut pada spesifikasi proyek. 2. Hindari electroplating tanpa baking untuk baut ≥ 10.9.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Produsen otomotif global mewajibkan lapisan zinc-flake dengan topcoat pengatur gesekan pada baut suspensi agar torsi pengencangan seragam dan bebas patah hidrogen. Latihan: Mengapa kontrol koefisien gesek ulir juga penting pada pelapisan baut struktural?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar torsi pengencangan baut EN 14399.</p>
