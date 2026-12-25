@@ -161,7 +161,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Buku ini menutup trilogi Material Maju (Buku 39 MIM, Buku 40 Paduan Keras, Buku 41 Superalloy Nikel) dengan fokus penuh pada pencapaian tertinggi metalurgi suhu ekstrem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalur belajar: <code>Mikrostruktur (2-4)</code> -> <code>Mekanisme &amp; Proses (5-8)</code> -> <code>Proteksi &amp; Aplikasi (9-12)</code> -> <code>Mutu &amp; Hitung (13-18)</code>.</p>
+  <p>Jalur belajar: <code>Mikrostruktur (2-3)</code> -> <code>Mekanisme &amp; Proses (4-7)</code> -> <code>Proteksi &amp; Aplikasi (8-11)</code> -> <code>Mutu &amp; Hitung (12-18)</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Setelah menguasai peta jalan ini, pembaca akan memahami setiap rahasia desain di balik sebuah bilah turbin kecil yang mampu bernilai ribuan dolar. Latihan: di bab mana dibahas evolusi dari kristal ekuiksal ke kristal tunggal (SX)? Jawaban: Bab 5.</p>
   <h4>Batas Cakupan</h4>
@@ -333,7 +333,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas termodinamika terner Ni-Al-Ta.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pembacaan komposisi paduan di Bab 11. [Rujukan: Reed (2006), Bab 2; Donachie & Donachie (2002), Bab 2]</p>
+  <p>Menjadi dasar pembacaan komposisi paduan di Bab 10. [Rujukan: Reed (2006), Bab 2; Donachie & Donachie (2002), Bab 2]</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan terlalu banyak Al+Ti tanpa memperhatikan menyempitnya jendela <em>heat treatment</em> (selisih <em>solvus</em> ke <em>solidus</em>).</p>
 </details>
@@ -647,7 +647,7 @@
     <li>Kadar C, B, Zr ditekan mendekati nol -> suhu <em>heat treat</em> bisa dinaikkan mendekati larut total $\gamma'$.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu bilah turbin kristal tunggal modern secara harfiah adalah satu molekul kristal raksasa yang sempurna, menghilangkan titik terlemah logam suhu tinggi yaitu batas butir.</p>
+  <p>Satu bilah turbin kristal tunggal modern secara harfiah adalah satu butir kristal utuh tanpa batas butir, menghilangkan titik terlemah logam suhu tinggi yaitu batas butir.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap evolusi 3: <code>SX (1 kristal [001])</code> -> nol batas butir -> lompatan kekuatan mulur tertinggi.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1418,7 +1418,7 @@
 </details>
 <details>
 <summary><h3>B. Perbaikan Ujung Bilah Aus (Tip Repair) Menggunakan Laser Cladding</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Mempelajari teknik modern menambah kembali ujung bilah turbin yang tergerus gesekan tanpa melelehkan substrat kristal tunggal secara kasar. Batas: Membatasi konsep <em>tip repair</em>; proses LPBF dibahas pada Bab 15.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Mempelajari teknik modern menambah kembali ujung bilah turbin yang tergerus gesekan tanpa melelehkan substrat kristal tunggal secara kasar. Batas: Membatasi konsep <em>tip repair</em>; proses LPBF dibahas pada Bab 14.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mempelajari teknik modern menambah kembali ujung bilah turbin yang tergerus gesekan tanpa melelehkan substrat kristal tunggal secara kasar.</p>
@@ -1436,7 +1436,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Fasilitas MRO (<em>Maintenance, Repair, and Overhaul</em>) turbin gas memulihkan ujung bilah bernilai tinggi menggunakan robot laser otomatis di dalam kotak gas argon. Latihan: mengapa <em>laser cladding</em> lebih disukai daripada las TIG biasa untuk memperbaiki ujung bilah SX? Jawaban: karena masukan panasnya sangat kecil dan terlokalisasi sehingga menekan distorsi, retak, dan <em>stray grain</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membatasi konsep <em>tip repair</em>; proses LPBF dibahas pada Bab 15.</p>
+  <p>Membatasi konsep <em>tip repair</em>; proses LPBF dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4>
   <p>Menunjukkan sinergi teknologi laser dengan pelestarian aset mahal turbin. [Rujukan: Reed (2006), Bab 3; Donachie & Donachie (2002), Bab 6]</p>
   <h4>Kesalahan umum</h4>
