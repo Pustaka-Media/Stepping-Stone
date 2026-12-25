@@ -1,1368 +1,1451 @@
 <h1>Gaya Lorentz dan Gerak Muatan: Lintasan di dalam Medan</h1>
 
-<p><strong>Bidang:</strong> 03. FISIKA &nbsp;|&nbsp; <strong>Cabang:</strong> 02. Elektromagnetisme &nbsp;|&nbsp; <strong>Rumpun:</strong> Elektrodinamika Klasik dan Relativistik &nbsp;|&nbsp; <strong>Buku:</strong> 04</p>
-<p><strong>Status Kurikulum:</strong> 18 bab, 91 subbab (5 subbab pada Bab 1–12 &amp; 14–18; 6 subbab pada Bab 13), 91 Brief lengkap dengan standar 8 label berurutan dan rujukan primer terverifikasi (SI pasca-revisi 2019 &amp; CODATA 2022).</p>
-<p><strong>Sasaran Pembaca &amp; Prasyarat:</strong> Mahasiswa fisika/teknik semester awal serta pembaca mandiri tingkat lanjut yang telah mengenal vektor 3D, kalkulus dasar, hukum Newton, dan peta konseptual Elektrodinamika (Buku 01).</p>
+<p><strong>Identitas Buku:</strong> Bidang <code>03. FISIKA</code> · Cabang <code>02. Elektromagnetisme</code> · Rumpun <code>Elektrodinamika Klasik dan Relativistik</code> · Nomor <code>04</code> (Master Tracker Baris 66, No 59) · Bahasa: Bahasa Indonesia baku · Konvensi satuan: SI 2019 / CODATA 2022.</p>
+
+<p><strong>Batas Cakupan:</strong> Gaya Lorentz $\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$; penyederhanaan satu dimensi (1D) dan lintasan parabola dua dimensi (2D) di medan listrik homogen; gerak melingkar seragam, jari-jari Larmor, dan frekuensi siklotron; gerakan heliks tiga dimensi; medan silang $\mathbf{E} \times \mathbf{B}$, selektor kecepatan Wien, sikloida, dan trokoida; efek Hall klasik; aplikasi tabung sinar katoda (CRT), spektrograf massa pengantar (Thomson, Dempster, Bainbridge), serta prinsip siklotron klasik dan batas nonrelativistiknya; pengantar drift gradien/kelengkungan, cermin magnetik dasar, dan simulasi numerik lintasan (Euler, Boris, RK4). <strong>TIDAK</strong> membahas penurunan hukum Maxwell (milik Buku 02), teori potensial/<em>gauge</em> (milik Buku 03), radiasi Liénard–Wiechert dan radiasi dipol (milik Buku 05–06), kovariansi relativistik penuh (milik Buku 07), mekanika klasik rinci (milik cabang Mekanika Klasik), maupun desain partikel berenergi tinggi, betatron, synchrotron, dan akselerator modern (milik Buku 08).</p>
+
+<p><strong>Konstanta Acuan Utama (CODATA 2022 / NIST SP 959, Mei 2024):</strong> Muatan elementer $e = 1{,}602176634\times 10^{-19}\,\mathrm{C}$ (eksak); laju cahaya $c = 299792458\,\mathrm{m\,s^{-1}}$ (eksak); massa elektron $m_e = 9{,}1093837139(28)\times 10^{-31}\,\mathrm{kg}$ ($0{,}51099895069\,\mathrm{MeV}/c^2$); massa proton $m_p = 1{,}67262192595(52)\times 10^{-27}\,\mathrm{kg}$ ($938{,}272089\,\mathrm{MeV}/c^2$); satuan massa atom terpadu $u = 1{,}66053906892(52)\times 10^{-27}\,\mathrm{kg}$ ($931{,}49410372\,\mathrm{MeV}/c^2$); permitivitas vakum $\varepsilon_0 = 8{,}8541878188(14)\times 10^{-12}\,\mathrm{F\,m^{-1}}$; permeabilitas vakum $\mu_0 = 1{,}25663706127(20)\times 10^{-6}\,\mathrm{N\,A^{-2}}$.</p>
 
 <h2>Daftar Bab Buku 04</h2>
 
-<p><strong>Batas Cakupan:</strong> Gaya Lorentz F = q(E + v × B); gerak muatan dalam medan listrik dan magnet; siklotron dan cyclotron frequency; pembelokan dalam spektrograf massa pengantar; gerakan heliks; contoh aplikasi (CRT, spektrometer); penyederhanaan one-dimensional. TIDAK membahas mekanika klasik secara detail (milik cabang Mekanika Klasik), dan tidak membahas partikel berenergi tinggi dan akselerator (milik Buku 08 (Elektromagnetisme)). Penurunan persamaan Maxwell diserahkan ke Buku 02, potensial skalar/vektor dan gauge ke Buku 03, radiasi Liénard–Wiechert ke Buku 05, serta transformasi relativistik penuh ke Buku 07.</p>
-
 <details>
-<summary><h2>Daftar Pustaka Kunci</h2></summary>
-<ul>
-  <li>Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245</li>
-  <li>Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070</li>
-  <li>Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004</li>
-  <li>Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19</li>
-  <li>Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</li>
-  <li>NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme</li>
-  <li>NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</li>
-</ul>
+<summary><h2>Bab 1: Peta Gaya Lorentz dan Kedudukan Dinamika Muatan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan bentuk hukum gaya Lorentz dalam satuan SI, konvensi vektor dan kerangka acuan inersia, pembedaan gaya listrik terhadap gaya magnetik, serta batas cakupan Buku 04 terhadap buku-buku tetangga pada rumpun Elektrodinamika Klasik dan Relativistik.</p>
+
+  <details>
+  <summary><h3>A. Bentuk Vektor Hukum Gaya Lorentz dalam Satuan SI</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan gaya Lorentz total dan menegaskan makna fisik tiap variabelnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menuliskan hukum gaya Lorentz total dalam bentuk vektor dan skalar per komponen, serta mengidentifikasi satuan SI setiap besaran tanpa kekeliruan konvensi.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi gaya Lorentz menjadi kontribusi medan listrik dan magnetik; sifat linearitas terhadap muatan uji $q$; prinsip superposisi gaya dari sumber medan eksternal; konvensi tangan kanan untuk hasil kali silang $\mathbf{v} \times \mathbf{B}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya Lorentz $\mathbf{F}$ ($\mathrm{N}$), muatan uji $q$ ($\mathrm{C}$), medan listrik $\mathbf{E}$ ($\mathrm{V\,m^{-1}}$ atau $\mathrm{N\,C^{-1}}$), kecepatan partikel $\mathbf{v}$ ($\mathrm{m\,s^{-1}}$), dan rapat fluks magnetik $\mathbf{B}$ ($\mathrm{T} = \mathrm{N\,s\,C^{-1}\,m^{-1}}$). Rujukan konvensi: Griffiths (2023, Bab 5) dan CODATA 2022. Rujukan: Griffiths (2023, Bab 5); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan dasar: $\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$. Komponen Kartesius: $F_x = q(E_x + v_y B_z - v_z B_y)$, $F_y = q(E_y + v_z B_x - v_x B_z)$, $F_z = q(E_z + v_x B_y - v_y B_x)$. Langkah analisis: (1) tetapkan sistem sumbu tangan kanan, (2) tentukan tanda $q$, (3) evaluasi $\mathbf{v} \times \mathbf{B}$ dengan determinan $3\times 3$, (4) jumlahkan dengan $q\mathbf{E}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion bermuatan $q = +2e = 3{,}204\times 10^{-19}\,\mathrm{C}$ bergerak dengan $\mathbf{v} = (1{,}5\hat{\mathbf{i}} - 0{,}8\hat{\mathbf{j}})\times 10^5\,\mathrm{m\,s^{-1}}$ dalam $\mathbf{E} = 400\hat{\mathbf{k}}\,\mathrm{V\,m^{-1}}$ dan $\mathbf{B} = 0{,}05\hat{\mathbf{k}}\,\mathrm{T}$. Hasil $\mathbf{v}\times\mathbf{B} = (-4{,}0\hat{\mathbf{i}} - 7{,}5\hat{\mathbf{j}})\times 10^3\,\mathrm{V\,m^{-1}}$, sehingga $\mathbf{F} = (-1{,}28\hat{\mathbf{i}} - 2{,}40\hat{\mathbf{j}} + 0{,}128\hat{\mathbf{k}})\times 10^{-15}\,\mathrm{N}$. Latihan: Ulangi untuk elektron ($q = -e$) dengan arah $\mathbf{v}$ dibalik dan periksa perubahan tanda tiap komponen.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada partikel titik uji dalam medan eksternal yang diketahui; belum memasukkan gaya balik radiasi maupun derivasi hukum Maxwell sumber medan (milik Buku 02).</p>
+  <h4>Keterkaitan</h4><p>Berlandaskan peta sejarah pada Buku 01 dan menjadi persamaan gerak utama bagi seluruh Bab 2–18 Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Menukar urutan $\mathbf{v} \times \mathbf{B}$ menjadi $\mathbf{B} \times \mathbf{v}$ sehingga tanda komponen magnetik terbalik, atau mengabaikan tanda negatif muatan elektron.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan Skala Gaya Listrik dan Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan besar kontribusi $q\mathbf{E}$ dan $q\mathbf{v}\times\mathbf{B}$ pada berbagai rezim kecepatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta didik mampu memperkirakan dominasi gaya listrik atau magnetik menggunakan rasio tak berdimensi $vB/E$ dan konstanta CODATA 2022.</p>
+  <h4>Poin bahasan</h4><p>Analisis dimensi gaya Lorentz; perbandingan $F_e = |q|E$ dan $F_m = |q|vB\sin\theta$; peran laju cahaya $c$ sebagai skala pembanding dalam satuan SI ($E/B$ berdimensi kecepatan); dominasi magnetik pada plasma dan spektrometer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio gaya $\eta = F_m/F_e = (vB\sin\theta)/E$ (tak berdimensi); kecepatan karakteristik $v_c = E/B$ ($\mathrm{m\,s^{-1}}$); muatan elementer eksak $e = 1{,}602176634\times 10^{-19}\,\mathrm{C}$ (NIST SP 959, CODATA 2022). Rujukan: Griffiths (2023, Bab 5); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: (1) hitung $F_e = |q|E$, (2) hitung $F_m = |q|vB\sin\theta$, (3) tentukan $\eta = F_m/F_e$. Bila $\eta \ll 1$, medan listrik mendominasi; bila $\eta \gg 1$, lintasan dikendalikan oleh medan magnetik; bila $\eta = 1$ dan $\mathbf{E} \perp \mathbf{B}$, keduanya dapat saling meniadakan (dibahas di Bab 7).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron bergerak tegak lurus terhadap $B = 4{,}0\,\mathrm{mT}$ dan $E = 2500\,\mathrm{V\,m^{-1}}$ pada laju $v = 3{,}0\times 10^6\,\mathrm{m\,s^{-1}}$. Diperoleh $F_e = 4{,}005\times 10^{-16}\,\mathrm{N}$ dan $F_m = 1{,}923\times 10^{-15}\,\mathrm{N}$, sehingga $\eta = 4{,}80$ (gaya magnetik mendominasi hampir lima kali lipat). Latihan: Tentukan laju minimum elektron agar $F_m$ menyamai $F_e$ bila sudut antara $\mathbf{v}$ dan $\mathbf{B}$ adalah $30^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas transformasi Lorentz antar-pengamat yang mengubah $E$ menjadi $B$ (cakupan Buku 07).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Subbab 1A menuju pemisahan kasus listrik murni (Bab 2–3), magnetik murni (Bab 4–6), dan medan silang (Bab 7–8).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan gaya magnetik selalu lebih kecil daripada gaya listrik tanpa menghitung rasio $vB/E$ terlebih dahulu.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Dari Hukum Gaya Ampère dan Lorentz (1895) ke Paradigma Muatan Uji</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri asal-usul historis konsep gaya pada muatan bergerak dalam kerangka elektrodinamika klasik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca dapat menjelaskan transisi konseptual dari gaya pada kawat berarus menuju gaya Lorentz pada pembawa muatan mikroskopis.</p>
+  <h4>Poin bahasan</h4><p>Peran eksperimen Oersted dan Ampère (1820-an); sintesis Hendrik Antoon Lorentz (1895) tentang gaya pada elektron bermuatan bergerak; eksperimen sinar katoda J. J. Thomson (1897) yang mengukur rasio $e/m_e$; konsistensi gaya kawat $I\mathbf{L}\times\mathbf{B}$ sebagai jumlah gaya Lorentz mikroskopis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rapat arus $\mathbf{J} = nq\mathbf{v}_d$ ($\mathrm{A\,m^{-2}}$), rapat muatan $\rho = nq$ ($\mathrm{C\,m^{-3}}$), kerapatan gaya Lorentz $\mathbf{f} = \rho\mathbf{E} + \mathbf{J}\times\mathbf{B}$ ($\mathrm{N\,m^{-3}}$). Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunan jembatan makroskopik-mikroskopik: untuk $n$ pembawa per satuan volume dengan kecepatan hanyut $\mathbf{v}_d$ pada segmen kawat berpenampang $A$ dan panjang $L$, $N = nAL$ dan $\mathbf{F} = N q\mathbf{v}_d\times\mathbf{B} = (nqv_d A) L\,\hat{\mathbf{v}}_d\times\mathbf{B} = I\mathbf{L}\times\mathbf{B}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat tembaga ($n = 8{,}49\times 10^{28}\,\mathrm{m^{-3}}$) berpenampang $A = 2{,}0\,\mathrm{mm^2}$ mengalirkan arus $I = 4{,}0\,\mathrm{A}$. Kecepatan hanyut elektron $v_d = I/(neA) = 1{,}47\times 10^{-4}\,\mathrm{m\,s^{-1}}$. Gaya magnetik per elektron pada $B = 0{,}50\,\mathrm{T}$ tegak lurus kawat hanya $1{,}18\times 10^{-23}\,\mathrm{N}$, namun terakumulasi pada $nA = 1{,}70\times 10^{23}\,\mathrm{m^{-1}}$ elektron menjadi $2{,}00\,\mathrm{N\,m^{-1}}$. Latihan: Hitung gaya per meter kawat untuk $I = 10\,\mathrm{A}$ dan sudut $60^\circ$ terhadap $\mathbf{B} = 0{,}30\,\mathrm{T}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara panjang kronologi sejarah Maxwell sebelum 1895 (sudah dibahas di Buku 01).</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan mikroskopis bagi pembahasan efek Hall pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengacaukan kecepatan hanyut elektron ($\sim 10^{-4}\,\mathrm{m\,s^{-1}}$) dengan kecepatan termal Fermi ($\sim 10^6\,\mathrm{m\,s^{-1}}$) atau laju rambat sinyal listrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Asumsi Partikel Uji, Syarat Nonrelativistik, dan Konsekuensi Energi</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa batas validitas persamaan gerak Newton–Lorentz bagi partikel bermuatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menguji kapan pendekatan nonrelativistik ($v \ll c$) dan pengabaian radiasi serta gaya diri masih sah secara kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Asumsi medan latar tidak terganggu oleh muatan uji; kriteria nonrelativistik berdasarkan faktor Lorentz $\gamma = (1 - v^2/c^2)^{-1/2}$; ambang energi kinetik untuk elektron ($m_e c^2 = 0{,}511\,\mathrm{MeV}$) versus proton ($m_p c^2 = 938{,}3\,\mathrm{MeV}$); pengabaian gaya gravitasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi diam $m c^2$ ($\mathrm{J}$ atau $\mathrm{MeV}$), faktor Lorentz $\gamma$, galat relatif momentum nonrelativistik $\delta p / p \approx v^2/(2c^2) \approx K/(mc^2)$. Data massa: CODATA 2022 ($m_e = 9{,}1093837139\times 10^{-31}\,\mathrm{kg}$, $m_p = 1{,}67262192595\times 10^{-27}\,\mathrm{kg}$). Rujukan: Griffiths (2023, Bab 5); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kelayakan: (1) hitung $\beta = v/c$ dari $K = \frac{1}{2}mv^2$, (2) periksa $\beta^2/2 \lt  0{,}01$ untuk galat kinematik $\lt 1\%$, (3) bandingkan $|q|E$ terhadap $mg$ untuk memastikan gravitasi dapat diabaikan. Untuk elektron, batas $\beta = 0{,}14$ bersesuaian dengan $K \approx 5\,\mathrm{keV}$; untuk proton, $K \approx 9{,}4\,\mathrm{MeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron pada tabung sinar katoda dipercepat oleh $V_a = 1200\,\mathrm{V}$ memiliki $v = 2{,}055\times 10^7\,\mathrm{m\,s^{-1}}$, sehingga $\beta = 0{,}0685$ dan $\gamma = 1{,}00236$ (galat nonrelativistik hanya $0{,}24\%$). Rasio $eE/(m_e g)$ untuk $E = 100\,\mathrm{V\,m^{-1}}$ adalah $1{,}79\times 10^{12}$. Latihan: Tentukan tegangan pemercepat maksimum bagi elektron agar $\gamma \le 1{,}01$.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi penuh relativistik untuk gerak bermuatan dibahas secara khusus pada batas siklotron (Bab 14) dan kovariansi penuh diserahkan ke Buku 07.</p>
+  <h4>Keterkaitan</h4><p>Dipakai kembali pada Bab 10 (CRT) dan Bab 14 (batas nonrelativistik siklotron).</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus nonrelativistik $v = \sqrt{2eV/m_e}$ untuk elektron berenergi ratusan keV atau MeV yang sudah mendekati $c$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas Cakupan Buku 04 dalam Peta Rumpun Elektrodinamika</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi Buku 04 relatif terhadap Buku 01–09 agar tidak terjadi tumpang tindih bahasan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih buku yang tepat dalam rumpun Elektrodinamika Klasik dan Relativistik sesuai pertanyaan fisis yang dihadapi.</p>
+  <h4>Poin bahasan</h4><p>Pembedaan ranah: formulasi hukum medan (Buku 02), potensial skalar/vektor dan gauge (Buku 03), dinamika lintasan partikel uji (Buku 04), radiasi muatan dipercepat dan potensial Liénard–Wiechert (Buku 05), radiasi dipol (Buku 06), transformasi relativistik medan (Buku 07), betatron/synchrotron/akselerator (Buku 08), serta desain antena (Buku 09).</p>
+  <h4>Definisi &amp; notasi</h4><p>Alur konseptual: Sumber $(\rho,\mathbf{J}) \xrightarrow{\text{Buku 02–03}} (\mathbf{E},\mathbf{B}) \xrightarrow{\text{Buku 04}} \mathbf{r}(t) \xrightarrow{\text{Buku 05–06}} P_{\text{rad}}$. Rujukan: Griffiths (2023, Bab 5); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur seleksi masalah: (1) bila medan diberikan dan yang dicari lintasan $\mathbf{r}(t)$ pada $v \ll c$, gunakan Buku 04; (2) bila yang dicari medan dari sumber bergerak, pindah ke Buku 05; (3) bila sistem berupa akselerator cincin berenergi tinggi, pindah ke Buku 08.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kasus penentuan diameter berkas ion $^{20}\mathrm{Ne}^+$ pada spektrograf Bainbridge diselesaikan tuntas di Buku 04 (Bab 12), sedangkan perhitungan rugi radiasi siklotron elektron $50\,\mathrm{MeV}$ pada cincin penyimpanan diarahkan ke Buku 05 dan Buku 08. Latihan: Klasifikasikan empat persoalan (gaya pada elektron CRT, energi foton radiasi dipol, transformasi medan muatan bergerak konstan, dan pemfokusan kuat synchrotron) ke buku yang tepat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan kembali penurunan hukum Gauss/Faraday/Ampère–Maxwell maupun rancangan teknis magnet akselerator modern.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 sekaligus membuka urutan teknis dari gerak 1D (Bab 2) sampai simulasi numerik (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan pembahasan rugi radiasi Larmor secara mendalam ke dalam masalah lintasan dasar nonradiatif.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 1: Peta Gaya Lorentz dan Kedudukan Lintasan Muatan</h2></summary>
-<p><strong>Catatan:</strong> Membuka buku dengan menempatkan gaya Lorentz sebagai penghubung antara medan elektromagnetik dan gerak mekanis partikel bermuatan, lengkap dengan peta skala, satuan SI, dan batas cakupan.</p>
+<summary><h2>Bab 2: Penyederhanaan Satu Dimensi di Medan Listrik Homogen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkaji gerak partikel bermuatan ketika medan magnetik nol dan kecepatan awal sejajar dengan medan listrik seragam, mencakup kinematika GLBB muatan, hubungan energi-potensial, waktu tempuh, dan batas praktis elektroda pelat sejajar.</p>
+
   <details>
-  <summary><h3>A. Mengapa Gaya Lorentz Menjadi Jembatan Medan ke Gerak</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan peran sentral gaya Lorentz sebagai hukum penggerak partikel di dalam medan listrik dan magnet.</p>
+  <summary><h3>A. Persamaan Gerak 1D untuk Muatan dalam Medan Listrik Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan percepatan konstan $a_x = qE_x/m$ dan fungsi posisi-kecepatan 1D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu merumuskan mengapa persamaan Maxwell tanpa hukum gaya Lorentz belum cukup untuk memprediksi lintasan muatan nyata.</p>
-  <h4>Poin bahasan</h4><p>Dua pilar elektrodinamika klasik: persamaan Maxwell menentukan medan E dan B dari sumber muatan/arus, sedangkan gaya Lorentz menentukan percepatan muatan uji q yang berada di dalam medan tersebut; sejarah penggabungan kontribusi Coulomb, Ampère, dan Lorentz (1892/1895).</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Gaya Lorentz</strong> <strong>F</strong> adalah gaya total elektromagnetik pada muatan titik <em>q</em> [C] yang bergerak dengan kecepatan sesaat <strong>v</strong> [m/s] di dalam medan listrik <strong>E</strong> [V/m] dan medan magnet <strong>B</strong> [T].</p>
-  <h4>Rumus &amp; prosedur</h4><p><strong>F</strong> = <em>q</em>(<strong>E</strong> + <strong>v</strong> × <strong>B</strong>) dan <strong>F</strong> = m <strong>a</strong> (batas non-relativistik). Prosedur: (1) identifikasi sumber medan luar; (2) tetapkan besar dan tanda <em>q</em>; (3) hitung gaya listrik <em>q</em><strong>E</strong> dan gaya magnetik <em>q</em>(<strong>v</strong> × <strong>B</strong>); (4) terapkan hukum Newton II.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah ion litium Li⁺ (<em>q</em> = +<em>e</em>) masuk ke ruang pemisah bermedan <strong>E</strong> dan <strong>B</strong>. Tanpa hukum gaya Lorentz, kita hanya tahu peta medan di ruang tersebut tetapi tidak dapat menghitung di mana ion akan menumbuk detektor. Latihan: sebutkan besaran fisis yang menghubungkan peta medan luar dengan percepatan ion bermuatan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan persamaan Maxwell (milik Buku 02) ataupun detail kalkulus Lagrangian/Hamiltonian (milik cabang Mekanika Klasik).</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi seluruh bab lintasan (Bab 2–17). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap medan magnet langsung menggerakkan muatan yang diam; untuk <strong>v</strong> = 0, kontribusi <em>q</em>(<strong>v</strong> × <strong>B</strong>) bernilai nol.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyelesaikan persamaan gerak 1D untuk muatan positif maupun negatif dengan syarat awal $x_0$ dan $v_{0x}$ sembarang.</p>
+  <h4>Poin bahasan</h4><p>Hukum II Newton dengan $\mathbf{F} = qE_x\hat{\mathbf{i}}$; percepatan konstan terhadap waktu; ketergantungan tanda percepatan terhadap hasil kali $qE_x$; contoh pemercepatan ion positif vs perlambatan elektron.</p>
+  <h4>Definisi &amp; notasi</h4><p>Percepatan $a_x$ ($\mathrm{m\,s^{-2}}$), posisi $x(t)$ ($\mathrm{m}$), kecepatan $v_x(t)$ ($\mathrm{m\,s^{-1}}$), medan seragam $E_x$ ($\mathrm{V\,m^{-1}}$), massa partikel $m$ ($\mathrm{kg}$). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah solusi: (1) $m\,\ddot{x} = qE_x \implies a_x = qE_x/m$, (2) integrasi pertama $v_x(t) = v_{0x} + a_x t$, (3) integrasi kedua $x(t) = x_0 + v_{0x}t + \frac{1}{2}a_x t^2$, (4) eliminasi waktu $v_x^2 = v_{0x}^2 + 2a_x(x - x_0)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dipercepat dari keadaan diam di antara dua pelat sejajar berjarak $d = 0{,}040\,\mathrm{m}$ dengan $E = 5000\,\mathrm{V\,m^{-1}}$. Diperoleh $a_p = 4{,}789\times 10^{11}\,\mathrm{m\,s^{-2}}$, kelajuan akhir $v_p = 1{,}957\times 10^5\,\mathrm{m\,s^{-1}}$, dan waktu tempuh $t_p = 4{,}087\times 10^{-7}\,\mathrm{s}$ ($409\,\mathrm{ns}$). Latihan: Hitung waktu tempuh elektron pada jarak dan medan yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi medan homogen tanpa efek tepi (<em>fringing field</em>); belum membahas gerak 2D atau variasi medan terhadap waktu.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kasus paling sederhana dari Bab 1 dan dasar bagi penembak elektron CRT (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasukkan tanda negatif $q$ ketika menghitung arah percepatan elektron terhadap arah vektor $\mathbf{E}$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Perbandingan Skala Gaya Elektromagnetik terhadap Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjustifikasi secara kuantitatif mengapa gaya gravitasi hampir selalu diabaikan saat menganalisis lintasan elektron dan ion di laboratorium.</p>
+  <summary><h3>B. Teorema Usaha-Energi dan Satuan Elektronvolt (eV)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan usaha medan listrik dengan beda potensial dan perubahan energi kinetik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung rasio gaya listrik terhadap gaya gravitasi pada dua partikel subatomik dan menentukan kapan berat partikel harus diperhitungkan.</p>
-  <h4>Poin bahasan</h4><p>Konstanta Coulomb <em>k</em><sub>e</sub>, konstanta gravitasi <em>G</em>, perbandingan massa proton/elektron, dan syarat pengabaian gaya berat <em>mg</em> pada tabung hampa maupun spektrometer.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio tak berdimensi <em>R</em><sub>eg</sub> = |<strong>F</strong><sub>e</sub>|/|<strong>F</strong><sub>g</sub>| untuk dua muatan serupa pada jarak <em>r</em> yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>R</em><sub>eg</sub> = (<em>k</em><sub>e</sub> <em>e</em>²)/(<em>G m</em><sub>p</sub>²). Prosedur: (1) tulis gaya Coulomb dan gravitasi; (2) coret faktor 1/<em>r</em>²; (3) evaluasi numerik dalam satuan SI; (4) bandingkan <em>qE</em> terhadap <em>mg</em> untuk kasus medan luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk dua proton pada jarak berapa pun: <em>F</em><sub>e</sub>/<em>F</em><sub>g</sub> = (8,99 × 10⁹ × (1,602 × 10⁻¹⁹)²) / (6,674 × 10⁻¹¹ × (1,673 × 10⁻²⁷)²) ≈ <strong>1,24 × 10³⁶</strong>! Itulah sebabnya berat proton <em>m</em><sub>p</sub><em>g</em> ≈ 1,64 × 10⁻²⁶ N diabaikan total dibanding gaya medan listrik 1 V/m (1,60 × 10⁻¹⁹ N). Latihan: hitung rasio yang sama untuk dua elektron.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada partikel mikroskopis; pada tetesan minyak bermuatan seperti eksperimen Millikan, gaya berat <em>mg</em> kembali sebanding dengan <em>qE</em>.</p>
-  <h4>Keterkaitan</h4><p>Menyambung Bab 1A ke penyederhanaan model gerak 1D (Bab 3) dan 2D (Bab 4). Sumber: NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menyamaratakan pengabaian gravitasi untuk benda makroskopis bermuatan seperti debu bermuatan atau tetes air hujan.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menggunakan satuan elektronvolt secara luwes untuk menghitung energi kinetik akhir dan mengonversinya ke joule maupun kelajuan SI.</p>
+  <h4>Poin bahasan</h4><p>Definisi usaha $W = q\int \mathbf{E}\cdot d\mathbf{l} = q\Delta V$; konservasi energi mekanik $K + qV = \text{konstan}$; efisiensi satuan $\mathrm{eV}$, $\mathrm{keV}$, dan $\mathrm{MeV}$ dalam fisika atom dan partikel; batas nonrelativistik konversi energi ke kelajuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kinetik $K$ ($\mathrm{J}$ atau $\mathrm{eV}$), beda potensial $V_a = |\Delta V|$ ($\mathrm{V}$), konversi eksak $1\,\mathrm{eV} = 1{,}602176634\times 10^{-19}\,\mathrm{J}$ (CODATA 2022). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan utama: $\Delta K = |q| V_a$. Jika mulai dari diam: $v = \sqrt{2|q|V_a/m}$. Untuk ion bermuatan $Z e$ dan massa $A u$, rasio $v$ terhadap proton pada tegangan yang sama adalah $\sqrt{Z/A}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton pada Subbab 2A melewati beda potensial $V_a = Ed = 200\,\mathrm{V}$, langsung menghasilkan $K = 200\,\mathrm{eV} = 3{,}204\times 10^{-17}\,\mathrm{J}$ tanpa menghitung percepatan dan waktu. Latihan: Sebuah ion $\mathrm{He}^{2+}$ dipercepat oleh $V_a = 1500\,\mathrm{V}$; hitung $K$ dalam $\mathrm{keV}$ dan kelajuan akhirnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan formal potensial listrik dari rapat muatan (dibahas di Buku 03).</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung pada Bab 10 (tegangan anoda CRT) dan Bab 11–12 (sumber ion spektrograf).</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan massa dengan $e$ saat mengonversi $\mathrm{eV}$ ke $\mathrm{J}$ alih-alih menggunakan $1\,\mathrm{eV} = 1{,}602\times 10^{-19}\,\mathrm{J}$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Satuan SI, Analisis Dimensi, dan Konstanta Kunci</h3></summary>
-  <p><strong>Catatan:</strong> Menyeragamkan satuan SI dan konstanta fundamental agar seluruh hitungan lintasan di buku konsisten dan bebas galat konversi.</p>
+  <summary><h3>C. Pengereman Elektrostatik, Titik Balik, dan Daya Tembus</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis partikel yang masuk melawan arah gaya listrik hingga berhenti sementara lalu berbalik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memverifikasi dimensi setiap suku dalam persamaan gaya Lorentz serta mengonversi eV ke Joule dengan tepat.</p>
-  <h4>Poin bahasan</h4><p>Definisi tesla (T = N/(A·m) = kg/(C·s)), newton per coulomb (N/C = V/m), elektronvolt (1 eV = 1,602176634 × 10⁻¹⁹ J), serta konstanta CODATA 2022 untuk <em>e</em>, <em>m</em><sub>e</sub>, <em>m</em><sub>p</sub>, dan <em>e</em>/<em>m</em><sub>e</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dimensi gaya [<strong>F</strong>] = M L T⁻², muatan [<em>q</em>] = I T, medan listrik [<strong>E</strong>] = M L T⁻³ I⁻¹, medan magnet [<strong>B</strong>] = M T⁻² I⁻¹.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji homogenitas dimensi: [<em>q</em><strong>E</strong>] = (I T)(M L T⁻³ I⁻¹) = M L T⁻² dan [<em>q</em><strong>v</strong>×<strong>B</strong>] = (I T)(L T⁻¹)(M T⁻² I⁻¹) = M L T⁻². Prosedur: (1) urai satuan turunan ke satuan dasar SI; (2) pastikan semua suku penjumlahan berdimensi identik; (3) konversi eV ke J sebelum memakai rumus <em>K</em> = ½<em>mv</em>².</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek dimensi <em>E</em>/<em>B</em>: (V/m) / (V·s/m²) = m/s, tepat sama dengan dimensi kelajuan! Jika seorang mahasiswa menuliskan kelajuan selektor sebagai <em>B</em>/<em>E</em>, satuannya menjadi s/m sehingga langsung ketahuan terbalik. Latihan: buktikan satuan dari <em>m</em>/(|<em>q</em>|<em>B</em>) adalah sekon (s).</p>
-  <h4>Batas Cakupan</h4><p>Buku ini konsisten memakai sistem SI pasca-revisi 2019; tidak menggunakan satuan Gauss/CGS dalam contoh utama.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat wajib sebelum seluruh perhitungan kuantitatif di Bab 2–17. Sumber: NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan energi dalam satuan keV atau MeV langsung ke dalam rumus <em>v</em> = √(2<em>K</em>/<em>m</em>) tanpa dikalikan 1,602 × 10⁻¹⁹ J/eV.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan jarak henti, waktu hingga titik balik, dan energi ambang untuk menembus penghalang potensial.</p>
+  <h4>Poin bahasan</h4><p>Gerak perlambatan $qE_x v_{0x} \lt  0$; syarat titik balik $v_x(t_b) = 0$; analogi potensial penghalang elektrostatik; prinsip kerja elektroda <em>retarding field analyzer</em> (RFA).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak henti $x_h = m v_{0x}^2/(2|qE_x|)$ ($\mathrm{m}$), waktu balik $t_b = m|v_{0x}|/(|qE_x|)$ ($\mathrm{s}$), potensial henti $V_h = K_0/|q|$ ($\mathrm{V}$). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) periksa tanda kerja gaya listrik $W = qE_x\Delta x$, (2) samakan $K_0 = |q|E_x x_h$ untuk jarak henti, (3) bandingkan $x_h$ dengan jarak elektroda $d$: partikel menembus bila $x_h > d$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron berenergi $K_0 = 80\,\mathrm{eV}$ masuk melawan medan penahan $E = 2000\,\mathrm{V\,m^{-1}}$ di antara dua kisi berjarak $d = 0{,}050\,\mathrm{m}$. Jarak henti $x_h = 80/2000 = 0{,}040\,\mathrm{m} \lt  d$, sehingga elektron berbalik sebelum mencapai kisi kedua. Latihan: Tentukan medan maksimum yang masih memungkinkan elektron $80\,\mathrm{eV}$ menembus celah $0{,}050\,\mathrm{m}$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada model penghalang klasik; tidak membahas penerowongan kuantum.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan simetri waktu pada lintasan 1D dan menjadi bekal analisis penyaringan energi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan bahwa setelah berhenti sesaat di $x_h$, partikel mengalami percepatan balik dan kembali ke posisi masuk dengan laju awal.</p>
   </details>
 
   <details>
-  <summary><h3>D. Peta Rezim Gerak: Statis, Kuasi-Mekanis, dan Non-Radiatif</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun peta klasifikasi masalah gerak muatan berdasarkan konfigurasi medan dan kelajuan partikel.</p>
+  <summary><h3>D. Ruang Muatan Sederhana dan Batas Validitas Medan Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kapan medan antarpelat tidak lagi seragam akibat muatan berkas itu sendiri (efek <em>space charge</em>).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memilih pendekatan analisis yang tepat (1D, parabola 2D, lingkaran, heliks, atau medan silang) dari spesifikasi soal.</p>
-  <h4>Poin bahasan</h4><p>Empat rezim utama: (1) <strong>E</strong> murni (1D &amp; parabola 2D); (2) <strong>B</strong> murni (lingkaran &amp; heliks); (3) <strong>E</strong> dan <strong>B</strong> silang (selektor kecepatan &amp; sikloid); (4) medan tak seragam/frekuensi tinggi (siklotron &amp; cermin magnetik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kelajuan ternormalisasi <em>β</em> = <em>v</em>/<em>c</em> dan rasio medan karakteristik <em>E</em>/<em>B</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan model: (1) cek apakah <em>v</em> ≪ <em>c</em> (mis. <em>β</em> &lt; 0,1 → klasik cukup); (2) cek keberadaan komponen <strong>E</strong> dan <strong>B</strong>; (3) tentukan sudut antara <strong>v</strong><sub>0</sub>, <strong>E</strong>, dan <strong>B</strong>; (4) pilih bentuk lintasan baku yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk elektron berenergi kinetik 1 keV, <em>v</em> ≈ 1,88 × 10⁷ m/s sehingga <em>β</em> ≈ 0,063 (koreksi massa relativistik &lt; 0,2%), jadi model non-relativistik masih sangat akurat. Namun untuk elektron 1 MeV, <em>β</em> ≈ 0,94 sehingga model klasik gagal total. Latihan: klasifikasikan kasus proton 10 keV dalam medan magnet 0,5 T.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan radiasi akibat percepatan muatan (rumus Larmor) hanya dicatat sebagai batas asumsi dan diserahkan ke Buku 05.</p>
-  <h4>Keterkaitan</h4><p>Berfungsi sebagai daftar navigasi menuju Bab 3 sampai Bab 16. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Memakai rumus kecepatan klasik <em>v</em> = √(2<em>qV</em>/<em>m</em>) untuk elektron yang dipercepat tegangan 500 kV hingga menghasilkan <em>v</em> &gt; <em>c</em>.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi kondisi kerapatan arus di mana asumsi medan luar konstan gagal dalam celah elektroda.</p>
+  <h4>Poin bahasan</h4><p>Konsep muatan ruang pada berkas padat; bentuk kualitatif hukum Child–Langmuir untuk arus maksimum terbatas muatan ruang; distorsi potensial linear $V(x)$ menjadi cekung; kriteria arus rendah bagi aproksimasi partikel uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rapat arus batas $J_{\mathrm{CL}} = \frac{4}{9}\varepsilon_0 \sqrt{\frac{2e}{m}} \frac{V_a^{3/2}}{d^2}$ ($\mathrm{A\,m^{-2}}$), permitivitas vakum $\varepsilon_0 = 8{,}8541878188\times 10^{-12}\,\mathrm{F\,m^{-1}}$ (CODATA 2022). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji: hitung $J_{\mathrm{CL}}$ untuk geometri celah $(d, V_a)$ dan bandingkan dengan rapat arus operasional $J = I/A$. Aproksimasi partikel uji sah bila $J \ll J_{\mathrm{CL}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektroda elektron dengan $V_a = 1000\,\mathrm{V}$ dan $d = 0{,}010\,\mathrm{m}$ memiliki $J_{\mathrm{CL}} = 7{,}38\times 10^2\,\mathrm{A\,m^{-2}}$. Berkas CRT berarus $0{,}5\,\mathrm{mA}$ berluas $1\,\mathrm{mm^2}$ ($J = 500\,\mathrm{A\,m^{-2}}$) mulai merasakan efek muatan ruang di dekat katoda. Latihan: Hitung $J_{\mathrm{CL}}$ bila jarak elektroda digandakan menjadi $0{,}020\,\mathrm{m}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai uji batas validitas; tidak menurunkan solusi persamaan Poisson–Vlasov lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menguji batasan nyata dari asumsi medan eksternal seragam yang dikenalkan pada Subbab 1D dan 2A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap persamaan GLBB tetap berlaku tepat pada berkas elektron arus sangat tinggi di dekat katoda termionik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Cakupan terhadap Buku Tetangga dan Mekanika Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan garis demarkasi yang jelas agar buku tetap fokus pada lintasan muatan dasar dan tidak tumpang tindih dengan seri lain.</p>
+  <summary><h3>E. Medan Listrik Berubah terhadap Waktu secara 1D</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas model 1D ke medan listrik harmonik $E_x(t) = E_0\sin(\omega t + \phi_0)$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami topik apa yang diselesaikan tuntas di buku ini dan ke buku mana harus melanjutkan untuk teori lanjutan.</p>
-  <h4>Poin bahasan</h4><p>Peta hubungan seri: Buku 03 membahas potensial skalar/vektor dan <em>gauge</em>; Buku 04 (buku ini) membahas gaya Lorentz dan lintasan muatan dalam medan luar; Buku 05 membahas radiasi Liénard–Wiechert; Buku 07 membahas transformasi medan relativistik; Buku 08 membahas akselerator berenergi tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Asumsi <strong>medan luar terberi</strong> (<em>external field approximation</em>): muatan uji tidak mengubah medan luar <strong>E</strong> dan <strong>B</strong> secara berarti.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan cakupan: (1) pastikan sumber medan luar dianggap tetap; (2) abaikan gaya reaksi radiasi untuk skala laboratorium dasar; (3) serahkan formalisme Lagrangian/Hamiltonian penuh ke cabang Mekanika Klasik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat menganalisis satu elektron tunggal dalam CRT, medan magnet dan listrik yang ditimbulkan elektron itu sendiri sangat kecil dibandingkan medan pelat defleksi, sehingga asumsi medan luar sangat sah. Sebaliknya, pada berkas arus sangat kuat di akselerator besar (Buku 08), efek muatan ruang harus diperhitungkan. Latihan: petakan mengapa studi siklotron medis termasuk di buku ini sementara LHC termasuk di Buku 08.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika plasma kolektif penuh, persamaan Vlasov, atau optika berkas akselerator lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Menjaga batas cakupan konsisten dengan Buku 03 dan Buku 05. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lintasan partikel bermuatan di dunia nyata selalu sepenuhnya terpisah dari radiasi elektromagnetik pada percepatan sangat ekstrem.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengintegralkan percepatan sinusoidal dan menjelaskan perbedaan fase antara medan, kecepatan, dan posisi.</p>
+  <h4>Poin bahasan</h4><p>Integrasi langsung $\ddot{x} = (qE_0/m)\sin(\omega t + \phi_0)$; osilasi harmonik terpaksa tanpa redaman; syarat fase awal agar tidak terjadi drift sekuler; energi kinetik rata-rata (energi ponderomotif dasar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Amplitudo medan $E_0$ ($\mathrm{V\,m^{-1}}$), frekuensi sudut $\omega$ ($\mathrm{rad\,s^{-1}}$), fase awal $\phi_0$ ($\mathrm{rad}$), amplitudo simpangan $x_m = |q|E_0/(m\omega^2)$ ($\mathrm{m}$). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Solusi umum: $v_x(t) = v_{0x} + \frac{qE_0}{m\omega}[\cos\phi_0 - \cos(\omega t + \phi_0)]$. Energi osilasi rata-rata (ponderomotif): $U_p = q^2 E_0^2 / (4m\omega^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron dalam medan RF $E_0 = 1000\,\mathrm{V\,m^{-1}}$ pada frekuensi $f = 100\,\mathrm{MHz}$ ($\omega = 6{,}283\times 10^8\,\mathrm{rad\,s^{-1}}$) memiliki amplitudo simpangan $x_m = 0{,}446\,\mathrm{mm}$. Latihan: Hitung energi ponderomotif $U_p$ dalam satuan $\mathrm{eV}$ pada parameter yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perambatan gelombang elektromagnetik spasial (Buku 02/06) ataupun medan RF dalam rongga akselerator (Buku 08).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi medan bolak-balik yang diperlukan pada celah dee siklotron (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan suku konstanta $\cos\phi_0$ dalam kecepatan sehingga luput memprediksi hanyutan (<em>drift</em>) linear partikel.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Studi Kasus Mini: Pengukuran Rasio Waktu Tempuh Ion (TOF) 1D</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan kinematika 1D pada prinsip spektrometer massa waktu tempuh (<em>Time-of-Flight</em>) sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menentukan massa ion dari waktu tempuh di zona bebas medan setelah dipercepat oleh tegangan $V_a$.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan ion ringan dan berat oleh beda waktu tiba; hubungan $t = L\sqrt{m/(2qV_a)}$; keuntungan TOF untuk molekul berat; batas resolusi akibat sebaran energi awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang tabung drift $L$ ($\mathrm{m}$), waktu tempuh $t$ ($\mathrm{s}$), resolusi massa $m/\Delta m = t/(2\Delta t)$ (tak berdimensi). Rujukan: Purcell & Morin (2013, Bab 2–3); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung kecepatan akhir dari $V_a$, (2) tentukan waktu tempuh di ruang bebas medan sepanjang $L$, (3) hitung selisih $\Delta t$ antar-isotop dengan $\Delta t/t \approx \Delta m/(2m)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion $\mathrm{Na}^+$ ($22{,}99\,u$) dan $\mathrm{K}^+$ ($39{,}10\,u$) dipercepat oleh $V_a = 2000\,\mathrm{V}$ ke tabung $L = 1{,}00\,\mathrm{m}$. Diperoleh $t_{\mathrm{Na}} = 7{,}72\,\mu\mathrm{s}$ dan $t_{\mathrm{K}} = 10{,}07\,\mu\mathrm{s}$ (selisih $2{,}35\,\mu\mathrm{s}$). Latihan: Hitung selisih waktu tiba bagi ion $^{12}\mathrm{C}^+$ dan $^{13}\mathrm{C}^+$ pada alat yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup geometri TOF linear 1D ideal tanpa reflektron atau koreksi medan tunda.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan metode spektrometri sebelum masuk ke spektrograf magnetik (Bab 11–12).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan faktor linear $m$ alih-alih akar $\sqrt{m}$ saat membandingkan waktu tempuh dua ion bermuatan sama.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Anatomi Vektor Gaya Lorentz F = q(E + v × B)</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan sifat geometris dan energitik dari suku listrik serta suku magnetik pada gaya Lorentz secara presisi.</p>
+<summary><h2>Bab 3: Pembelokan Dua Dimensi dan Kinematika Parabola</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas gerak dalam medan listrik seragam ke dua dimensi ketika kecepatan awal tegak lurus atau miring terhadap medan, menghasilkan lintasan parabola yang menjadi inti pembelokan elektrostatik.</p>
+
   <details>
-  <summary><h3>A. Komponen Listrik versus Komponen Magnetik</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan secara langsung ketergantungan arah, kelajuan, dan besar antara gaya listrik dan gaya magnetik.</p>
+  <summary><h3>A. Lintasan Parabola Muatan di Medan Listrik Transversal</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan persamaan lintasan $y(x)$ untuk partikel yang ditembakkan tegak lurus terhadap medan $\mathbf{E} = E_y\hat{\mathbf{j}}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menguraikan gaya Lorentz total menjadi komponen listrik sejajar medan dan komponen magnetik tegak lurus kecepatan serta medan magnet.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan fisis fundamental: gaya listrik <strong>F</strong><sub>E</sub> = <em>q</em><strong>E</strong> bekerja bahkan saat partikel diam (<strong>v</strong> = 0) dan sejajar/antisejajar <strong>E</strong>; gaya magnetik <strong>F</strong><sub>B</sub> = <em>q</em>(<strong>v</strong> × <strong>B</strong>) bergantung linear pada kelajuan dan selalu tegak lurus terhadap bidang yang dibentuk <strong>v</strong> dan <strong>B</strong>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>F</strong><sub>E</sub> = <em>q</em><strong>E</strong> [N]; <strong>F</strong><sub>B</sub> = <em>q</em>(<strong>v</strong> × <strong>B</strong>) [N]; sudut <em>θ</em> antara <strong>v</strong> dan <strong>B</strong> sehingga |<strong>F</strong><sub>B</sub>| = |<em>q</em>|<em>vB</em> sin <em>θ</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur dekomposisi: (1) tulis komponen vektor <strong>E</strong>, <strong>B</strong>, dan <strong>v</strong> dalam basis Kartesius kanan (x̂, ŷ, ẑ); (2) hitung determinan 3×3 untuk <strong>v</strong> × <strong>B</strong>; (3) kalikan dengan <em>q</em>; (4) jumlahkan komponen per sumbu dengan <em>q</em><strong>E</strong>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika partikel bermuatan <em>q</em> = +1 μC bergerak dengan <strong>v</strong> = 2 × 10⁴ x̂ m/s melewati <strong>E</strong> = 500 ŷ V/m dan <strong>B</strong> = 0,05 ẑ T, maka <strong>v</strong> × <strong>B</strong> = 1.000 (x̂ × ẑ) = −1.000 ŷ T·m/s. Jadi <strong>F</strong><sub>E</sub> = +5 × 10⁻⁴ ŷ N dan <strong>F</strong><sub>B</sub> = −1 × 10⁻³ ŷ N, sehingga gaya total <strong>F</strong> = −5 × 10⁻⁴ ŷ N. Latihan: ulangi hitungan untuk muatan negatif <em>q</em> = −1 μC.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada medan elektromagnetik makroskopik klasik tanpa interaksi spin/momen magnetik intrinsik.</p>
-  <h4>Keterkaitan</h4><p>Dasar vektor bagi seluruh analisis gerak Bab 3 sampai Bab 9. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan besar gaya magnetik sebagai |<em>q</em>|<em>vB</em> cos <em>θ</em> atau mengira gaya magnetik dapat sejajar dengan garis medan <strong>B</strong>.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan bahwa lintasan di dalam zona pelat defleksi berbentuk parabola dan menghitung simpangan serta sudut keluarnya.</p>
+  <h4>Poin bahasan</h4><p>Superposisi gerak lurus beraturan ($x$) dan GLBB ($y$); parameter waktu transit $t = x/v_0$; sudut pembelokan $\alpha$ di tepi keluar pelat; titik potong garis singgung keluar pada pusat pelat ($x = L/2$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan awal $v_0$ ($\mathrm{m\,s^{-1}}$), panjang pelat $L$ ($\mathrm{m}$), jarak antarpelat $d$ ($\mathrm{m}$), simpangan vertikal $y$ ($\mathrm{m}$), sudut belok $\alpha$ ($\mathrm{rad}$ atau derajat). Rujukan: Griffiths (2023, Bab 2 & 5); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan lintasan: $y(x) = \frac{qE_y}{2m v_0^2} x^2$. Kemiringan di ujung pelat: $\tan\alpha = \left.\frac{dy}{dx}\right|_{x=L} = \frac{qE_y L}{m v_0^2} = \frac{2y(L)}{L}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron ($K_0 = 1000\,\mathrm{eV}$, $v_0 = 1{,}876\times 10^7\,\mathrm{m\,s^{-1}}$) melewati pelat sepanjang $L = 0{,}040\,\mathrm{m}$ dengan $E_y = 5000\,\mathrm{V\,m^{-1}}$. Simpangan saat keluar adalah $y(L) = 2{,}00\,\mathrm{mm}$ dan sudut keluar $\alpha = 5{,}71^\circ$. Latihan: Hitung besar $E_y$ agar elektron tersebut menyentuh tepi pelat atas jika $d = 10\,\mathrm{mm}$.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan efek tepi medan listrik di sekitar $x = 0$ dan $x = L$.</p>
+  <h4>Keterkaitan</h4><p>Merupakan perluasan langsung dari Bab 2A menuju geometri pelat defleksi CRT pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $y(L) = \frac{1}{2}a t^2$ dengan $t = L/v_0$ lalu lupa mengganti $v_0^2$ saat menyatakan hasil dalam tegangan pemercepat $V_a$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Aturan Tangan Kanan dan Ketergantungan Tanda Muatan</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah kesalahan tanda arah pada perkalian silang dalam sistem koordinat tangan kanan standar.</p>
+  <summary><h3>B. Simpangan Total pada Layar Bebas Medan</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan fase parabola dalam pelat dengan gerak lurus seragam menuju layar pengamatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan arah gaya magnetik secara konsisten untuk muatan positif maupun negatif menggunakan perkalian silang vektor satuan maupun aturan tangan kanan.</p>
-  <h4>Poin bahasan</h4><p>Relasi siklik basis Kartesius kanan: x̂ × ŷ = ẑ, ŷ × ẑ = x̂, ẑ × x̂ = ŷ (dan arah sebaliknya bertanda negatif); pembalikan tanda gaya 180° saat muatan negatif (mis. elektron <em>q</em> = −<em>e</em>) digunakan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hasil perkalian silang anti-komutatif: <strong>v</strong> × <strong>B</strong> = −(<strong>B</strong> × <strong>v</strong>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur anti-salah: (1) tetapkan sistem koordinat kanan (mis. +<em>x</em> timur, +<em>y</em> utara, +<em>z</em> atas); (2) hitung arah <strong>v</strong> × <strong>B</strong> untuk muatan positif; (3) jika muatan negatif, balikkan hasil arahnya; (4) verifikasi dengan sifat tegak lurus <strong>F</strong><sub>B</sub> · <strong>v</strong> = 0 dan <strong>F</strong><sub>B</sub> · <strong>B</strong> = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah partikel alfa (<em>q</em> = +2<em>e</em>) bergerak ke timur (+x̂) dengan <strong>v</strong> = 3 × 10⁵ x̂ m/s dalam medan magnet ke utara (<strong>B</strong> = 0,4 ŷ T). Karena x̂ × ŷ = +ẑ, gaya magnetiknya menunjuk lurus ke atas: <strong>F</strong><sub>B</sub> = (2 × 1,602 × 10⁻¹⁹)(3 × 10⁵)(0,4) ẑ = <strong>3,84 × 10⁻¹⁴ ẑ N</strong>. Untuk elektron dengan kecepatan sama, arahnya berbalik ke bawah (−ẑ). Latihan: tentukan arah gaya jika proton bergerak ke atas (+ẑ) dalam medan ke barat (−x̂).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggunakan konvensi koordinat tangan kiri.</p>
-  <h4>Keterkaitan</h4><p>Dipakai langsung untuk menentukan arah belok berkas di Bab 5, Bab 10 (Efek Hall), dan Bab 11 (Thomson). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Lupa membalik arah tangan kanan ketika soal menyebut elektron atau ion negatif.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menurunkan rumus simpangan total $Y$ di layar sebagai fungsi $V_d, V_a, L, d$, dan jarak layar $D$.</p>
+  <h4>Poin bahasan</h4><p>Kontinuitas posisi dan kecepatan di $x = L$; gerak lurus pada zona drift sepanjang $D$; sensitivitas defleksi elektrostatik $S_E = Y/V_d$; independensi simpangan terhadap rasio $q/m$ pada defleksi elektrostatik murni.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan defleksi $V_d = E_y d$ ($\mathrm{V}$), tegangan pemercepat $V_a$ ($\mathrm{V}$), jarak dari ujung pelat ke layar $D$ ($\mathrm{m}$), sensitivitas defleksi $S_E$ ($\mathrm{m\,V^{-1}}$). Rujukan: Griffiths (2023, Bab 2 & 5); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus total: $Y = \frac{V_d L}{2 d V_a}\left(\frac{L}{2} + D\right)$. Faktor $q/m$ saling meniadakan karena $v_0^2 = 2qV_a/m$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $V_a = 2000\,\mathrm{V}$, $L = 0{,}030\,\mathrm{m}$, $d = 0{,}010\,\mathrm{m}$, dan $D = 0{,}200\,\mathrm{m}$, sensitivitas defleksi adalah $S_E = 1{,}613\times 10^{-4}\,\mathrm{m\,V^{-1}}$ ($0{,}161\,\mathrm{mm\,V^{-1}}$). Latihan: Hitung tegangan $V_d$ yang diperlukan untuk menggeser titik di layar sejauh $2{,}5\,\mathrm{cm}$.</p>
+  <h4>Batas Cakupan</h4><p>Belum memasukkan efek pembelokan akibat medan magnetik bumi maupun fokus berkas.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan secara spesifik pada tabung sinar katoda (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur $D$ dari pusat pelat tetapi tetap menambahkan suku $L/2$ ke dalam tanda kurung (penghitungan ganda).</p>
   </details>
 
   <details>
-  <summary><h3>C. Kerja oleh Medan Listrik versus Kerja Nol oleh Medan Magnet</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan teorema fundamental bahwa medan magnet statis tidak pernah melakukan usaha mekanis pada muatan titik.</p>
+  <summary><h3>C. Sudut Tembak Miring dan Pembentukan Jangkauan Maksimum</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis gerak parabola muatan dengan sudut elevasi awal $\theta_0$ terhadap sumbu pelat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan d<em>W</em><sub>B</sub> = 0 dan memanfaatkannya untuk menyimpulkan kekekalan kelajuan partikel dalam medan magnet murni.</p>
-  <h4>Poin bahasan</h4><p>Teorema usaha–energi kinetik; bukti vektor <strong>F</strong><sub>B</sub> · <strong>v</strong> = <em>q</em>(<strong>v</strong> × <strong>B</strong>) · <strong>v</strong> = 0; peran daya <em>P</em> = <strong>F</strong> · <strong>v</strong> = <em>q</em><strong>E</strong> · <strong>v</strong>; klarifikasi bahwa pada motor listrik atau derek magnet, kerja sebenarnya berasal dari sumber gaya luar atau medan listrik induksi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya sesaat <em>P</em> = d<em>K</em>/d<em>t</em> = <strong>F</strong> · <strong>v</strong> [W]; usaha infinitesimal d<em>W</em> = <strong>F</strong> · d<strong>r</strong> = <strong>F</strong> · <strong>v</strong> d<em>t</em> [J].</p>
-  <h4>Rumus &amp; prosedur</h4><p>d<em>W</em><sub>B</sub> = <em>q</em>(<strong>v</strong> × <strong>B</strong>) · <strong>v</strong> d<em>t</em> = 0 ⇒ d<em>K</em>/d<em>t</em> = <em>q</em><strong>E</strong> · <strong>v</strong>. Prosedur: (1) jika <strong>E</strong> = 0, langsung nyatakan <em>v</em> = konstan; (2) jika <strong>E</strong> ≠ 0, hitung perubahan energi kinetik hanya dari integral lintasan medan listrik <em>q</em> ∫ <strong>E</strong> · d<strong>r</strong>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah elektron berenergi 500 eV masuk ke dalam ruang magnet homogen 0,2 T tanpa medan listrik. Setelah menempuh tiga setengah putaran, energi kinetiknya tetap persis <strong>500 eV</strong>; hanya arah vektor kecepatannya yang berputar. Latihan: jelaskan mengapa medan magnet tetap dapat mengubah <em>momentum</em> partikel walau tidak mengubah energi kinetiknya.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk gaya magnetik Lorentz pada muatan titik bebas tanpa momen dipol magnetik intrinsik (gaya Stern–Gerlach di luar cakupan).</p>
-  <h4>Keterkaitan</h4><p>Kunci utama untuk menyelesaikan gerak melingkar (Bab 5), heliks (Bab 6), dan siklotron (Bab 14). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira energi kinetik partikel meningkat saat melengkung di dalam magnet spektrometer massa atau siklotron (di siklotron, energi hanya naik saat melintasi celah listrik RF!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan tinggi maksimum, jangkauan horizontal, dan kondisi optimum untuk pendaratan ion pada detektor elektrostatik.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi vektor awal $(v_0\cos\theta_0, v_0\sin\theta_0)$; persamaan lintasan umum; analogi gerak peluru gravitasi dengan penggantian $g \to |qE|/m$; pemfokusan sudut orde pertama pada penganalisis pelat sejajar $45^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut peluncuran $\theta_0$ ($\mathrm{rad}$), jangkauan $R = (m v_0^2 \sin 2\theta_0)/|qE|$ ($\mathrm{m}$), tinggi puncak $h_{\max} = (m v_0^2 \sin^2\theta_0)/(2|qE|)$ ($\mathrm{m}$). Rujukan: Griffiths (2023, Bab 2 & 5); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) periksa arah gaya terhadap $v_{0y}$, (2) hitung waktu kembali ke $y=0$: $t_R = 2v_0\sin\theta_0/|a_y|$, (3) substitusi ke $x = v_0\cos\theta_0\,t_R$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion proton ($K_0 = 500\,\mathrm{eV}$) ditembakkan pada $\theta_0 = 45^\circ$ ke dalam medan retarding $E = 2500\,\mathrm{V\,m^{-1}}$. Jangkauan maksimumnya $R = 2K_0/E = 0{,}400\,\mathrm{m}$ dan tinggi maksimum $h_{\max} = 0{,}100\,\mathrm{m}$. Latihan: Tunjukkan bahwa pada $\theta_0 = 45^\circ$, turunan pertama $dR/d\theta_0 = 0$ (dasar pemfokusan sudut spektrometer elektrostatik).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi medan tepi maupun ruang muatan pada celah masuk.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani intuisi mekanika 2D ke desain penganalisis energi elektrostatik.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus $R = v_0^2\sin 2\theta_0/g$ dengan lupa menyertakan faktor $m/|q|$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Proyeksi Paralel dan Tegak Lurus terhadap Garis Medan</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan persamaan gerak 3D menjadi sub-persamaan yang jauh lebih sederhana berdasarkan sumbu medan magnet.</p>
+  <summary><h3>D. Energi Kinetik dan Perubahan Kelajuan di Sepanjang Parabola</h3></summary>
+  <p><strong>Catatan:</strong> Melacak variasi laju total $v(x)$ akibat kerja medan listrik sepanjang lintasan 2D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memproyeksikan kecepatan dan percepatan ke arah sejajar (∥) dan tegak lurus (⊥) garis medan <strong>B</strong>.</p>
-  <h4>Poin bahasan</h4><p>Dekomposisi vektor <strong>v</strong> = <strong>v</strong><sub>∥</sub> + <strong>v</strong><sub>⊥</sub>; sifat bahwa <strong>v</strong><sub>∥</sub> × <strong>B</strong> = 0 sehingga hanya komponen <strong>v</strong><sub>⊥</sub> yang merasakan gaya magnetik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Vektor satuan arah medan b̂ = <strong>B</strong>/<em>B</em>; <em>v</em><sub>∥</sub> = <strong>v</strong> · b̂; <strong>v</strong><sub>⊥</sub> = <strong>v</strong> − <em>v</em><sub>∥</sub> b̂.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur proyeksi: (1) pilih sumbu <em>z</em> sejajar <strong>B</strong>; (2) pisahkan persamaan Newton menjadi sumbu <em>z</em> (m d<em>v</em><sub>z</sub>/d<em>t</em> = <em>qE</em><sub>z</sub>) dan bidang <em>xy</em>; (3) selesaikan masing-masing sumbu secara terpisah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika <strong>B</strong> = <em>B</em> ẑ dan <strong>E</strong> = 0, maka d<em>v</em><sub>z</sub>/d<em>t</em> = 0 sehingga <em>v</em><sub>z</sub>(<em>t</em>) = <em>v</em><sub>z0</sub> konstan selamanya, sementara di bidang <em>xy</em> berlaku d<em>v</em><sub>x</sub>/d<em>t</em> = (<em>qB</em>/<em>m</em>)<em>v</em><sub>y</sub> dan d<em>v</em><sub>y</sub>/d<em>t</em> = −(<em>qB</em>/<em>m</em>)<em>v</em><sub>x</sub>. Latihan: tuliskan syarat agar proyeksi bidang <em>xy</em> menghasilkan gerak lurus.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada medan <strong>B</strong> homogen yang arahnya tetap di seluruh ruang lintasan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi teknik dasar bagi gerak heliks (Bab 6) dan medan miring (Bab 9). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kelajuan total <em>v</em> alih-alih komponen tegak lurus <em>v</em><sub>⊥</sub> saat menghitung jari-jari kelengkungan gerak heliks.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu memverifikasi konsistensi antara perhitungan komponen kecepatan dan teorema usaha-energi.</p>
+  <h4>Poin bahasan</h4><p>Kekekalan komponen $v_x = v_0$; pertumbuhan $|v_y|$; pertambahan energi kinetik total sama dengan kerja $|qE_y y|$; ketidakkekalan momentum total partikel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju total $v = \sqrt{v_x^2 + v_y^2}$ ($\mathrm{m\,s^{-1}}$), pertambahan energi $\Delta K = \frac{1}{2}m v_y^2 = q E_y y$ ($\mathrm{J}$). Rujukan: Griffiths (2023, Bab 2 & 5); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi silang: (1) hitung $v_y = a_y t$, (2) hitung $\frac{1}{2}m v_y^2$, (3) bandingkan dengan $q E_y y(L)$; kedua nilai harus identik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada contoh Subbab 3A ($K_0 = 1000\,\mathrm{eV}$, $E_y = 5000\,\mathrm{V\,m^{-1}}$, $y(L) = 2{,}00\,\mathrm{mm}$), pertambahan energi elektron adalah $\Delta K = e E_y y = 10{,}0\,\mathrm{eV}$, sehingga $K_{\text{akhir}} = 1010\,\mathrm{eV}$. Latihan: Hitung besar sudut belok menggunakan rasio $\sqrt{\Delta K / K_0}$ dan cocokkan dengan $\tan\alpha$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku hanya pada medan listrik elektrostatik konservatif.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas kontras terhadap gaya magnetik yang tidak mengubah $K$ (Bab 4).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap laju elektron tetap sama saat dibelokkan oleh pelat elektrostatik sebagaimana halnya dibelokkan oleh magnet.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kesetaraan Kerangka Acuan Non-Relativistik (Transformasi Galilei)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan secara intuitif bahwa pemisahan gaya listrik dan magnet bergantung pada gerak pengamat pada kelajuan rendah.</p>
+  <summary><h3>E. Efek Tepi Pelat dan Batas Aproksimasi Hard-Edge</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kesalahan dari model kotak ideal (<em>hard-edge</em>) di ujung pelat defleksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami bagaimana perpindahan ke kerangka bergerak berkecepatan <strong>u</strong> ≪ <em>c</em> memunculkan medan listrik efektif <strong>E</strong>′ ≈ <strong>E</strong> + <strong>u</strong> × <strong>B</strong>.</p>
-  <h4>Poin bahasan</h4><p>Konsep medan listrik efektif dalam kerangka bergerak Galilei; kaitannya dengan gaya Lorentz yang harus sama di dua kerangka inersia lambat; pengantar konseptual mengapa listrik dan magnet sebenarnya satu kesatuan (detail penuh transformasi Lorentz diserahkan ke Buku 07).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan relatif <strong>v</strong>′ = <strong>v</strong> − <strong>u</strong>; medan efektif batas rendah <strong>E</strong>′ ≈ <strong>E</strong> + <strong>u</strong> × <strong>B</strong> (untuk <em>u</em> ≪ <em>c</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tulis <strong>F</strong> = <em>q</em>(<strong>E</strong> + <strong>v</strong> × <strong>B</strong>); (2) substitusi <strong>v</strong> = <strong>v</strong>′ + <strong>u</strong>; (3) kelompokkan <strong>F</strong> = <em>q</em>[(<strong>E</strong> + <strong>u</strong> × <strong>B</strong>) + <strong>v</strong>′ × <strong>B</strong>].</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah muatan yang bergerak lurus dengan kecepatan konstan <strong>v</strong> = <strong>v</strong><sub>d</sub> di dalam medan silang sehingga <strong>E</strong> + <strong>v</strong><sub>d</sub> × <strong>B</strong> = 0 terlihat diam di kerangka yang ikut bergerak bersama <strong>v</strong><sub>d</sub>, di mana medan listrik efektifnya tepat lenyap (<strong>E</strong>′ = 0)! Latihan: jelaskan mengapa kawat berarus netral bisa tampak menghasilkan medan listrik lemah bagi pengamat yang bergerak sejajar arus.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku hingga orde pertama dalam <em>u</em>/<em>c</em>; transformasi medan relativistik eksak dibahas di Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Memberi intuisi elegan bagi hanyutan <strong>E</strong> × <strong>B</strong> pada Bab 8 dan Bab 9. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan transformasi Galilei secara literal pada partikel mendekati kelajuan cahaya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara kuantitatif mengapa panjang efektif pelat $L_{\mathrm{eff}}$ sedikit lebih besar daripada panjang fisik $L$.</p>
+  <h4>Poin bahasan</h4><p>Distribusi medan listrik di sekitar tepi pelat sejajar (efek <em>fringing</em>); konsep panjang efektif $L_{\mathrm{eff}} = L + \Delta L$; syarat geometri $d \ll L$ agar efek tepi kecil; metode koreksi orde pertama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio aspek $d/L$ (tak berdimensi), panjang efektif $L_{\mathrm{eff}} \approx L + c_f d$ dengan $c_f$ bergantung pada geometri pelindung (umumnya orde $0{,}5$–$1$). Rujukan: Griffiths (2023, Bab 2 & 5); Purcell & Morin (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi: bila $d/L > 0{,}15$, gunakan nilai $L_{\mathrm{eff}}$ hasil pemetaan medan numerik (atau aproksimasi Schwarz–Christoffel) dalam rumus Subbab 3B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat dengan $L = 30\,\mathrm{mm}$ dan $d = 10\,\mathrm{mm}$ ($d/L = 0{,}33$) memiliki koreksi tepi yang dapat meningkatkan simpangan layar hingga $10\%$–$15\%$ dibanding rumus <em>hard-edge</em>. Latihan: Hitung rasio aspek maksimum agar koreksi kasar $d/(2L)$ tetap di bawah $5\%$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan pemetaan konformal Schwarz–Christoffel lengkap.</p>
+  <h4>Keterkaitan</h4><p>Memberi peringatan rekayasa praktis bagi pengukuran CRT (Bab 10) dan spektrometer (Bab 11–12).</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan akurasi sub-persen dari rumus pelat ideal ketika celah $d$ sebanding dengan panjang pelat $L$.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 3: Penyederhanaan Satu Dimensi: Gerak Sejajar Medan Listrik</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis kasus paling sederhana—ketika medan magnet nol atau sejajar kecepatan dan muatan bergerak sepanjang satu garis lurus di dalam medan listrik homogen.</p>
+<summary><h2>Bab 4: Gaya Magnetik Murni dan Invariansi Energi Kinetik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengisolasi kontribusi magnetik $\mathbf{F}_m = q\mathbf{v}\times\mathbf{B}$ untuk membuktikan sifat nol-usaha, kekekalan kelajuan, dan arah kelengkungan lintasan tiga dimensi tanpa perubahan energi kinetik.</p>
+
   <details>
-  <summary><h3>A. Percepatan Konstan dalam Medan Listrik Homogen 1D</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan kinematika 1D bagi partikel bermuatan di dalam medan listrik seragam.</p>
+  <summary><h3>A. Sifat Tegak Lurus dan Pembuktian Nol-Usaha Gaya Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara aljabar vektor bahwa gaya magnetik tidak pernah melakukan usaha pada muatan bebas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung percepatan, posisi, dan kecepatan partikel bermuatan yang bergerak sejajar garis medan listrik homogen.</p>
-  <h4>Poin bahasan</h4><p>Analogi langsung dengan gerak jatuh bebas gravitasi; penggantian percepatan <em>g</em> menjadi <em>a</em> = <em>qE</em>/<em>m</em>; pengaruh polaritas muatan terhadap arah percepatan.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>a</em><sub>x</sub> = <em>qE</em><sub>x</sub>/<em>m</em> [m/s²]; <em>E</em><sub>x</sub> konstan [V/m].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>v</em><sub>x</sub>(<em>t</em>) = <em>v</em><sub>x0</sub> + (<em>qE</em><sub>x</sub>/<em>m</em>)<em>t</em>; <em>x</em>(<em>t</em>) = <em>x</em><sub>0</sub> + <em>v</em><sub>x0</sub><em>t</em> + ½(<em>qE</em><sub>x</sub>/<em>m</em>)<em>t</em>²; <em>v</em><sub>x</sub>² = <em>v</em><sub>x0</sub>² + 2(<em>qE</em><sub>x</sub>/<em>m</em>)Δ<em>x</em>. Prosedur: (1) tetapkan sumbu +<em>x</em> searah <strong>E</strong>; (2) masukkan tanda <em>q</em>; (3) pilih persamaan kinematika tanpa variabel tak diketahui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah elektron (<em>q</em>/<em>m</em> = −1,76 × 10¹¹ C/kg) dilepas dari diam di dalam medan listrik seragam <em>E</em><sub>x</sub> = +500 V/m. Percepatannya adalah <em>a</em><sub>x</sub> = −8,80 × 10¹³ m/s² (arah −<em>x</em>, berlawanan dengan <strong>E</strong>). Setelah 1,0 ns, kecepatannya mencapai −8,80 × 10⁴ m/s dan berpindah sejauh −4,4 × 10⁻⁵ m (44 μm). Latihan: bandingkan percepatan proton dalam medan 500 V/m yang sama.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku jika medan listrik seragam dan efek batas tepi pelat sejajar diabaikan.</p>
-  <h4>Keterkaitan</h4><p>Langkah pertama menuju pemercepat pelat dan pistol elektron CRT (Bab 12). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap elektron bergerak searah garis medan listrik <strong>E</strong> padahal muatannya negatif.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan $dK/dt = 0$ langsung dari hukum gaya Lorentz ketika $\mathbf{E} = 0$.</p>
+  <h4>Poin bahasan</h4><p>Identitas hasil kali tripel skalar $\mathbf{v}\cdot(\mathbf{v}\times\mathbf{B}) = 0$; daya sesaat $P = \mathbf{F}_m\cdot\mathbf{v} = 0$; kekekalan laju $v = |\mathbf{v}|$ dan energi kinetik $K$ bahkan untuk medan $\mathbf{B}(\mathbf{r})$ tidak seragam statis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya mekanik $P = dK/dt$ ($\mathrm{W}$), kelajuan $v$ ($\mathrm{m\,s^{-1}}$), gaya magnetik $\mathbf{F}_m = q\mathbf{v}\times\mathbf{B}$ ($\mathrm{N}$). Rujukan: Griffiths (2023, Bab 5); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti: $\frac{dK}{dt} = \frac{d}{dt}\left(\frac{1}{2}m\mathbf{v}\cdot\mathbf{v}\right) = m\mathbf{v}\cdot\mathbf{a} = \mathbf{v}\cdot(q\mathbf{v}\times\mathbf{B}) = 0$. Konsekuensi: $|\mathbf{v}(t)| = v_0$ untuk semua $t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton bergerak dengan laju $4{,}0\times 10^6\,\mathrm{m\,s^{-1}}$ memasuki medan magnetik tidak seragam tetapi statis. Meskipun arah gerak berbelok tajam, energi kinetiknya tetap persis $K = 83{,}6\,\mathrm{keV}$. Latihan: Buktikan bahwa gaya magnetik tidak dapat mengubah energi kinetik dalam kerangka acuan yang sama sekalipun $\mathbf{B}(\mathbf{r})$ bervariasi secara spasial.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku ketika $\mathbf{E} = 0$ (tidak ada medan listrik terinduksi; bila $\partial\mathbf{B}/\partial t \ne 0$, timbul $\mathbf{E}$ induksi yang dibahas di Buku 02 dan Buku 08).</p>
+  <h4>Keterkaitan</h4><p>Membedakan secara tajam sifat gaya magnetik dari Bab 2–3 dan mendasari Bab 5–6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya magnetik pada magnet mengangkat paku melakukan usaha secara langsung, padahal yang mengubah energi adalah medan listrik atau gaya mekanik penggerak.</p>
   </details>
 
   <details>
-  <summary><h3>B. Hubungan Tegangan Pemercepat K = qV dan Elektronvolt</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan beda potensial antarelektrode dengan energi kinetik akhir partikel bermuatan.</p>
+  <summary><h3>B. Aturan Tangan Kanan, Orientasi Kelengkungan, dan Tanda Muatan</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan penentuan arah belok untuk muatan positif dan negatif pada ruang tiga dimensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung kelajuan keluar partikel bermuatan dari selisih tegangan pemercepat tanpa perlu mengetahui jarak antarpelat secara eksplisit.</p>
-  <h4>Poin bahasan</h4><p>Kekekalan energi mekanik <em>K</em><sub>akhir</sub> − <em>K</em><sub>awal</sub> = <em>q</em>Δ<em>V</em>; independensi energi kinetik akhir terhadap jarak <em>d</em> pada medan homogen; kepraktisan satuan elektronvolt (eV).</p>
-  <h4>Definisi &amp; notasi</h4><p>Beda tegangan <em>V</em> = |Δ<em>V</em>| [V]; energi kinetik <em>K</em> = |<em>q</em>|<em>V</em> [J] atau [eV].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>v</em> = √(2|<em>q</em>|<em>V</em>/<em>m</em>). Prosedur: (1) hitung energi kinetik dalam eV (<em>K</em> = |<em>q</em>/<em>e</em>| · <em>V</em>); (2) ubah ke Joule dengan mengalikan <em>e</em> = 1,602 × 10⁻¹⁹ J/eV; (3) hitung <em>v</em> dan periksa syarat <em>v</em> ≪ <em>c</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah elektron dipercepat dari diam melewati beda potensial <em>V</em> = 1.000 V. Energi kinetik akhirnya tepat 1.000 eV = 1,602 × 10⁻¹⁶ J. Kelajuan keluarnya adalah <em>v</em> = √(2 × 1,6022 × 10⁻¹⁶ / 9,1094 × 10⁻³¹) ≈ <strong>1,88 × 10⁷ m/s</strong> (sekitar 6,3% kelajuan cahaya). Latihan: berapa tegangan yang dibutuhkan agar proton mencapai kelajuan yang sama?</p>
-  <h4>Batas Cakupan</h4><p>Asumsi partikel bermula dari diam dan seluruh jatuh tegangan terjadi di ruang vakum tanpa tumbukan gas.</p>
-  <h4>Keterkaitan</h4><p>Digunakan di Bab 4, 5, 11 (Thomson), 12 (CRT), dan 13 (spektrometer massa). Sumber: NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa memperkecil jarak pelat <em>d</em> pada tegangan <em>V</em> tetap akan menaikkan energi kinetik akhir partikel (padahal <em>E</em> naik, tetapi jarak tempuh berkurang sehingga <em>qEd</em> = <em>qV</em> tetap!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu memprediksi arah vektor $\mathbf{F}_m$ secara tepat menggunakan determinan matriks maupun aturan tangan kanan.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi determinan $3\times 3$; efek pembalikan tanda untuk $q \lt  0$; deteksi identitas muatan dari arah lengkung jejak di kamar kabut/kamar gelembung; pembedaan rotasi searah vs berlawanan jarum jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Basis ortonormal kanan $(\hat{\mathbf{i}}, \hat{\mathbf{j}}, \hat{\mathbf{k}})$; aturan $\hat{\mathbf{i}}\times\hat{\mathbf{j}} = \hat{\mathbf{k}}$; tanda $\mathrm{sgn}(q) \in \{+1, -1\}$. Rujukan: Griffiths (2023, Bab 5); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tulis komponen $\mathbf{v}$ dan $\mathbf{B}$, (2) hitung $\mathbf{w} = \mathbf{v}\times\mathbf{B}$, (3) kalikan dengan tanda $q$ untuk memperoleh arah $\mathbf{a}_m$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $\mathbf{B} = B\hat{\mathbf{k}}$ (keluar bidang halaman) dan elektron ($q=-e$) memasuki bidang dengan $\mathbf{v} = v\hat{\mathbf{i}}$ (ke kanan), maka $\mathbf{v}\times\mathbf{B} = -vB\hat{\mathbf{j}}$, sehingga $\mathbf{F}_m = +evB\hat{\mathbf{j}}$ (membelok ke atas, berlawanan arah jarum jam). Latihan: Tentukan arah belok positron ($q=+e$) yang masuk ke bawah ($-\hat{\mathbf{j}}$) dalam medan masuk bidang ($-\hat{\mathbf{k}}$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis statistik pelacakan lintasan partikel fisika energi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Digunakan berulang kali dalam geometri siklotron (Bab 13) dan spektrograf massa (Bab 11–12).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tangan kiri secara keliru untuk muatan positif atau lupa membalik hasil tangan kanan bagi elektron.</p>
   </details>
 
   <details>
-  <summary><h3>C. Dinamika Ruang Hampa 1D dan Waktu Tempuh</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung waktu transit antarpelat sejajar dan pengaruh massa partikel terhadap kelincahan respons.</p>
+  <summary><h3>C. Dekomposisi Kecepatan Paralel dan Tegak Lurus terhadap Medan</h3></summary>
+  <p><strong>Catatan:</strong> Memecah gerak magnetik 3D menjadi komponen sejajar dan tegak lurus $\mathbf{B}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan dan menghitung waktu tempuh <em>t</em><sub>transit</sub> partikel di antara dua pelat sejajar terpisah jarak <em>d</em>.</p>
-  <h4>Poin bahasan</h4><p>Hubungan <em>E</em> = <em>V</em>/<em>d</em>; waktu tempuh dari diam <em>t</em> = <em>d</em> √(2<em>m</em>/|<em>q</em>|<em>V</em>); konsekuensi rasio massa <em>m</em><sub>p</sub>/<em>m</em><sub>e</sub> ≈ 1.836 pada kecepatan dan waktu transit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak pelat <em>d</em> [m]; waktu tempuh <em>t</em><sub>tr</sub> [s].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dari <em>d</em> = ½<em>at</em>² dan <em>a</em> = |<em>q</em>|<em>V</em>/(<em>md</em>), diperoleh <em>t</em><sub>tr</sub> = <em>d</em> √(2<em>m</em>/(|<em>q</em>|<em>V</em>)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua pelat berjarak <em>d</em> = 2,0 cm dengan tegangan <em>V</em> = 400 V: elektron menempuh jarak itu dalam <em>t</em><sub>tr</sub> ≈ 3,37 ns, sedangkan proton memerlukan waktu √1.836 ≈ 42,8 kali lebih lama (≈ 144 ns)! Latihan: bagaimana waktu transit berubah jika tegangan <em>V</em> dinaikkan 4 kali lipat?</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan efek muatan ruang (hukum Child–Langmuir) pada rapat arus yang sangat tinggi.</p>
-  <h4>Keterkaitan</h4><p>Penting saat merancang frekuensi pulsa RF agar tidak terlalu cepat atau lambat dibanding waktu transit ion. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kecepatan akhir <em>v</em> untuk membagi jarak <em>d</em> sehingga lupa faktor rata-rata <em>v</em>/2 (waktu tempuh jadi meleset faktor 2).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memisahkan persamaan gerak menjadi gerak bebas sepanjang $\mathbf{B}$ dan rotasi di bidang tegak lurus $\mathbf{B}$.</p>
+  <h4>Poin bahasan</h4><p>Proyeksi vektor $\mathbf{v}_\parallel$ dan $\mathbf{v}_\perp$; bukti $\mathbf{a}_\parallel = 0$ dalam medan seragam; sudut angguk (<em>pitch angle</em>) $\alpha$; invariansi $v_\parallel$ dan $v_\perp$ terpisah ketika $\mathbf{B}$ seragam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut angguk $\alpha = \arccos(v_\parallel / v)$ ($\mathrm{rad}$), komponen $\mathbf{v}_\parallel = (\mathbf{v}\cdot\hat{\mathbf{b}})\hat{\mathbf{b}}$, komponen $\mathbf{v}_\perp = \mathbf{v} - \mathbf{v}_\parallel$. Rujukan: Griffiths (2023, Bab 5); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) definisikan vektor satuan $\hat{\mathbf{b}} = \mathbf{B}/B$, (2) hitung $v_\parallel = \mathbf{v}\cdot\hat{\mathbf{b}}$, (3) peroleh $v_\perp = |\mathbf{v} - v_\parallel\hat{\mathbf{b}}|$, (4) selesaikan $\dot{\mathbf{v}}_\parallel = 0$ dan $m\dot{\mathbf{v}}_\perp = q\mathbf{v}_\perp\times\mathbf{B}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion memiliki $\mathbf{v} = (3\hat{\mathbf{i}} + 4\hat{\mathbf{j}} + 5\hat{\mathbf{k}})\times 10^5\,\mathrm{m\,s^{-1}}$ dalam $\mathbf{B} = 0{,}2\hat{\mathbf{k}}\,\mathrm{T}$. Didapat $v_\parallel = 5{,}0\times 10^5\,\mathrm{m\,s^{-1}}$, $v_\perp = 5{,}0\times 10^5\,\mathrm{m\,s^{-1}}$, dan sudut angguk $\alpha = 45{,}0^\circ$. Latihan: Tentukan $v_\parallel$, $v_\perp$, dan $\alpha$ untuk $\mathbf{B} = 0{,}2\hat{\mathbf{i}}\,\mathrm{T}$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku tepat untuk $\mathbf{B}$ konstan dalam ruang dan waktu.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung dari Bab 4 ke Bab 5 ($v_\parallel = 0$) dan Bab 6 ($v_\parallel \ne 0$).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan laju total $v$ sebagai pengganti $v_\perp$ saat menghitung radius kelengkungan lintasan heliks.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembalikan Arah Muatan dan Titik Balik</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis partikel yang ditembakkan melawan gaya listrik hingga berhenti sesaat lalu berbalik arah.</p>
+  <summary><h3>D. Kekekalan Momentum Sudut Kanonik pada Medan Aksisimetris</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan besaran kekekalan kedua selain energi pada medan magnetik seragam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jarak henti maksimum dan waktu hingga titik balik ketika muatan melawan medan listrik.</p>
-  <h4>Poin bahasan</h4><p>Analogi lemparan vertikal ke atas dalam gravitasi; syarat energi potensial sama dengan energi kinetik awal; simetri lintasan pergi dan pulang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak henti <em>x</em><sub>maks</sub> [m]; waktu balik <em>t</em><sub>balik</sub> [s].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>x</em><sub>maks</sub> = <em>m v</em><sub>0</sub>² / (2|<em>q</em>|<em>E</em>) = <em>K</em><sub>0</sub> / (|<em>q</em>|<em>E</em>); <em>t</em><sub>balik</sub> = <em>m v</em><sub>0</sub> / (|<em>q</em>|<em>E</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Proton berenergi kinetik 2,0 keV ditembakkan melawan medan listrik penghambat <em>E</em> = 100 kV/m (1,0 × 10⁵ V/m). Jarak hentinya adalah <em>x</em><sub>maks</sub> = 2.000 eV / (10⁵ eV/m) = <strong>0,020 m = 2,0 cm</strong>, tanpa perlu mengonversi Joule sama sekali! Latihan: berapa beda tegangan penghambat minimal untuk menghentikan elektron 5 keV?</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan tumbukan dengan dinding atau gas sisa sebelum titik balik tercapai.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar kerja lensa elektrostatik sederhana dan reflektor ion (<em>reflectron</em>) pada spektrometer waktu tempuh. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa kecepatan di titik balik bernilai nol tetapi percepatannya tetap tak nol (<em>a</em> = <em>qE</em>/<em>m</em>).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan kekekalan komponen $z$ momentum sudut kanonik $L_{z,\mathrm{can}}$.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan momentum mekanik $\mathbf{p} = m\mathbf{v}$ dan momentum kanonik $\mathbf{P} = m\mathbf{v} + q\mathbf{A}$; potensial vektor simetris $\mathbf{A} = \frac{1}{2}\mathbf{B}\times\mathbf{r}$; makna fisis $L_{z,\mathrm{can}}$ sebagai invarian yang berkaitan dengan fluks magnetik dilingkupi orbit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Momentum sudut kanonik $L_{z,\mathrm{can}} = m(x v_y - y v_x) + \frac{1}{2}q B(x^2 + y^2)$ ($\mathrm{kg\,m^2\,s^{-1}}$). Rujukan: Griffiths (2023, Bab 5); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti: dengan menggunakan persamaan gerak $\ddot{x} = \omega_c v_y$ dan $\ddot{y} = -\omega_c v_x$, hitung $\frac{d}{dt}[m(xv_y - yv_x) + \frac{1}{2}qB(x^2+y^2)] = 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah elektron bergerak melingkar berpusat di titik asal dengan radius $r_L$ sehingga $v_\phi = -\omega_c r_L$. Substitusi memberikan $L_{z,\mathrm{can}} = +\frac{1}{2}qBr_L^2$ yang berbeda tanda/besar dari momentum sudut mekanik $-qBr_L^2$. Latihan: Verifikasi bahwa turunan waktu dari $L_{z,\mathrm{can}}$ lenyap untuk lintasan sembarang di bidang $xy$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara mendalam transformasi <em>gauge</em> potensial vektor (milik Buku 03).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar teori invarian adiabatik pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan momentum sudut mekanik $\mathbf{r}\times m\mathbf{v}$ dengan besaran kekekalan Noether pada kehadiran medan magnetik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Klasik Saat Kelajuan Mendekati Cahaya</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan batas tegangan pemercepat di mana rumus non-relativistik 1D tidak lagi memadai.</p>
+  <summary><h3>E. Gaya Magnetik sebagai Gaya Sentripetal Murni vs Gaya Normal</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis konsekuensi kinematik gaya yang selalu tegak lurus lintasan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung ambang tegangan di mana energi kinetik <em>qV</em> mencapai beberapa persen energi diam <em>mc</em>².</p>
-  <h4>Poin bahasan</h4><p>Perbandingan energi kinetik <em>K</em> terhadap energi diam <em>m</em><sub>e</sub><em>c</em>² ≈ 0,511 MeV dan <em>m</em><sub>p</sub><em>c</em>² ≈ 938 MeV; konsekuensi bahwa kecepatan tak pernah melampaui <em>c</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio <em>K</em>/(<em>mc</em>²); kelajuan klasik <em>v</em><sub>kl</sub> = √(2<em>K</em>/<em>m</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan praktis batas klasik ~1% ketelitian energi/massa: <em>K</em> ≲ 0,02 <em>mc</em>² (atau <em>v</em> ≲ 0,2<em>c</em>). Prosedur: (1) hitung <em>K</em> dalam eV; (2) bagi dengan <em>mc</em>² (0,511 MeV untuk elektron, 938 MeV untuk proton); (3) jika &gt; 0,02, beri catatan perlunya koreksi relativistik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tegangan 10 kV, elektron memiliki <em>K</em>/(<em>m</em><sub>e</sub><em>c</em>²) ≈ 0,02 (sekitar 2%), sehingga rumus klasik masih cukup baik untuk perkiraan kasar. Pada 255 kV, rumus klasik akan menebak kelajuan elektron sama dengan <em>c</em>—jelas keliru! Latihan: pada tegangan berapa proton baru mencapai <em>K</em> = 2% dari energi diamnya?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan dinamika relativistik penuh 4-vektor (dibahas pada Buku 07 dan 08).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas klasik 1D dengan batas klasik siklotron (Bab 15). Sumber: NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menganggap batas tegangan klasik untuk elektron dan proton sama besar (perbedaannya hampir 2.000 kali lipat!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung radius kelengkungan sesaat $\rho_k$ untuk lintasan muatan pada medan $\mathbf{B}(\mathbf{r})$ tidak seragam.</p>
+  <h4>Poin bahasan</h4><p>Percepatan normal $a_n = v^2/\rho_k$; hubungan langsung $\rho_k = mv/(|q|B_\perp)$; pembedaan radius kelengkungan lokal dari pusat orbit tetap; peranan komponen gaya sepanjang lintasan ($a_t = 0$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius kelengkungan $\rho_k$ ($\mathrm{m}$), percepatan tangensial $a_t$ ($\mathrm{m\,s^{-2}}$), percepatan normal $a_n$ ($\mathrm{m\,s^{-2}}$). Rujukan: Griffiths (2023, Bab 5); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tentukan $B_\perp$ komponen medan yang tegak lurus terhadap $\mathbf{v}$, (2) hitung $a_n = |q|v B_\perp/m$, (3) peroleh $\rho_k = v^2/a_n = mv/(|q|B_\perp)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron ($v = 1{,}0\times 10^7\,\mathrm{m\,s^{-1}}$) melintas di titik di mana komponen medan tegak lurus adalah $B_\perp = 2{,}0\,\mathrm{mT}$. Radius kelengkungan lokalnya adalah $\rho_k = 28{,}4\,\mathrm{mm}$. Latihan: Jika medan bertambah menjadi $4{,}0\,\mathrm{mT}$ di titik berikutnya, jelaskan perubahan $\rho_k$ dan laju elektron.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menjelaskan sifat geometris sesaat; gerak drift medan tidak seragam dirinci pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan penurunan gerak melingkar seragam di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan lintasan berbelok dengan radius konstan pada daerah yang nilai $B(\mathbf{r})$ berubah.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 4: Proyektil Muatan dalam Medan Listrik Tegak Lurus</h2></summary>
-<p><strong>Catatan:</strong> Memperluas gerak ke dua dimensi ketika partikel masuk tegak lurus di antara dua pelat sejajar bermuatan listrik seragam.</p>
+<summary><h2>Bab 5: Gerak Melingkar Seragam dan Frekuensi Siklotron</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkhususkan kasus $\mathbf{E} = 0$ dan $\mathbf{v} \perp \mathbf{B}$ untuk menurunkan jari-jari Larmor, frekuensi siklotron, sifat isokronisme nonrelativistik, dan kalibrasi pengukuran $q/m$.</p>
+
   <details>
-  <summary><h3>A. Persamaan Lintasan Parabolik Dua Dimensi</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan bentuk parabola lintasan muatan di dalam pelat defleksi elektrostatik.</p>
+  <summary><h3>A. Penurunan Jari-Jari Larmor (Giroradius) Nonrelativistik</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan hubungan antara jari-jari lintasan, momentum, muatan, dan medan magnetik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan <em>y</em>(<em>x</em>) untuk partikel yang masuk sejajar pelat dengan kecepatan <em>v</em><sub>0</sub>.</p>
-  <h4>Poin bahasan</h4><p>Independensi gerak sumbu <em>x</em> (kecepatan konstan <em>v</em><sub>0</sub>) dan sumbu <em>y</em> (percepatan konstan <em>qE</em>/<em>m</em>); penghapusan variabel waktu <em>t</em> = <em>x</em>/<em>v</em><sub>0</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang pelat <em>L</em> [m]; jarak antarpelat <em>d</em> [m]; tegangan pelat <em>V</em><sub>p</sub> [V] sehingga <em>E</em><sub>y</sub> = <em>V</em><sub>p</sub>/<em>d</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>y</em>(<em>x</em>) = (<em>q E</em><sub>y</sub>) / (2 <em>m v</em><sub>0</sub>²) · <em>x</em>² selama 0 ≤ <em>x</em> ≤ <em>L</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah elektron masuk pada <em>v</em><sub>x</sub> = 2,0 × 10⁷ m/s ke pelat sepanjang <em>L</em> = 5,0 cm bermedan <em>E</em><sub>y</sub> = 2,0 × 10⁴ V/m. Percepatannya <em>a</em><sub>y</sub> = 1,76 × 10¹¹ × 2,0 × 10⁴ = 3,52 × 10¹⁵ m/s², waktu di dalam pelat <em>t</em> = 2,5 ns, dan simpangan saat keluar pelat <em>y</em>(<em>L</em>) = ½(3,52 × 10¹⁵)(2,5 × 10⁻⁹)² ≈ <strong>1,1 cm</strong>! Latihan: periksa apakah elektron menabrak pelat jika jarak pemisahnya <em>d</em> = 2,0 cm (berkas masuk di tengah).</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan jarak pemisah pelat cukup lebar agar partikel tidak menabrak pelat sebelum keluar.</p>
-  <h4>Keterkaitan</h4><p>Pola aljabar ini dipakai langsung pada tahap elektrostatik eksperimen Thomson (Bab 11) dan CRT (Bab 12). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lintasan masih berbentuk parabola setelah partikel keluar dari area pelat (di luar pelat, lintasan kembali menjadi garis lurus!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jari-jari orbit melingkar $r_L$ dalam besaran kecepatan $v$ maupun energi kinetik $K$.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan gaya sentripetal $mv^2/r_L = |q|vB$; bentuk momentum $r_L = p/(|q|B)$ (kekakuan magnetik / <em>magnetic rigidity</em>); bentuk energi kinetik $r_L = \sqrt{2mK}/(|q|B)$; ketergantungan massa pada energi yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari Larmor $r_L$ ($\mathrm{m}$), momentum $p = mv$ ($\mathrm{kg\,m\,s^{-1}}$), kekakuan magnetik $B\rho = p/|q|$ ($\mathrm{T\,m}$). Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan $\mathbf{v}\perp\mathbf{B}$, (2) hitung $v = \sqrt{2K/m}$ bila $K$ diketahui, (3) substitusikan ke $r_L = mv/(|q|B)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron berenergi $K = 500\,\mathrm{eV}$ ($v = 1{,}326\times 10^7\,\mathrm{m\,s^{-1}}$) bergerak tegak lurus dalam $B = 0{,}015\,\mathrm{T}$. Jari-jari Larmornya adalah $r_L = 5{,}027\,\mathrm{mm}$ dengan frekuensi siklotron $f_c = 419{,}9\,\mathrm{MHz}$. Latihan: Hitung jari-jari orbit proton pada energi kinetik dan medan magnet yang persis sama.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada rezim nonrelativistik ($v \ll c$).</p>
+  <h4>Keterkaitan</h4><p>Menjadi rumus kerja utama bagi spektrograf Dempster/Bainbridge (Bab 11–12) dan siklotron (Bab 13).</p>
+  <h4>Kesalahan umum</h4><p>Lupa menggandakan nilai jari-jari menjadi diameter ($2r_L$) saat menghitung jarak titik tumbukan detektor.</p>
   </details>
 
   <details>
-  <summary><h3>B. Sudut Defleksi dan Penyimpangan Total pada Layar</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung pergeseran total berkas setelah menempuh daerah bebas medan sejauh <em>D</em> menuju layar fluoresen.</p>
+  <summary><h3>B. Frekuensi Siklotron dan Sifat Isokronisme</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan independensi periode dan frekuensi orbit terhadap jari-jari maupun laju partikel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjumlahkan simpangan di dalam pelat <em>y</em><sub>1</sub> dan simpangan tambahan di ruang bebas <em>y</em><sub>2</sub> = <em>D</em> tan <em>θ</em>.</p>
-  <h4>Poin bahasan</h4><p>Garis lurus singgung keluar pelat tampak seolah berasal dari titik tengah pelat (<em>x</em> = <em>L</em>/2); rumus praktis total simpangan <em>Y</em> = <em>y</em><sub>1</sub>(1 + 2<em>D</em>/<em>L</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak ujung pelat ke layar <em>D</em> [m]; sudut defleksi keluar <em>θ</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>tan <em>θ</em> = <em>v</em><sub>y</sub>(<em>L</em>)/<em>v</em><sub>0</sub> = (<em>q E</em><sub>y</sub> <em>L</em>)/(<em>m v</em><sub>0</sub>²); <em>Y</em> = [<em>q E</em><sub>y</sub> <em>L</em> / (<em>m v</em><sub>0</sub>²)] · (<em>L</em>/2 + <em>D</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 4A (<em>y</em><sub>1</sub> = 1,1 cm, <em>L</em> = 5,0 cm): tan <em>θ</em> = (3,52 × 10¹⁵)(2,5 × 10⁻⁹) / (2,0 × 10⁷) = 0,44 (<em>θ</em> ≈ 23,7°). Jika layar terletak <em>D</em> = 10 cm di depan ujung pelat, tambahan simpangan adalah <em>y</em><sub>2</sub> = 4,4 cm sehingga total simpangan <em>Y</em> = <strong>5,5 cm</strong>. Latihan: buktikan bahwa menarik garis lurus dari titik (<em>L</em>/2, 0) dengan kemiringan tan <em>θ</em> menghasilkan <em>Y</em> yang persis sama.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada ruang bebas medan di antara pelat dan layar (terisolasi dari medan magnet Bumi/luar).</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung untuk membaca pergeseran bintik cahaya pada layar CRT (Bab 12). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak <em>D</em> dari tengah pelat lalu tetap menambahkan <em>y</em><sub>1</sub> secara ganda.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menjelaskan makna fisis isokronisme dan menghitung frekuensi siklotron elektron serta ion.</p>
+  <h4>Poin bahasan</h4><p>Frekuensi sudut siklotron $\omega_c = |q|B/m$; frekuensi linear $f_c = |q|B/(2\pi m)$; periode $T_c = 2\pi m/(|q|B)$; rasio $f_{c,e}/f_{c,p} = m_p/m_e \approx 1836{,}15$ (CODATA 2022).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut $\omega_c$ ($\mathrm{rad\,s^{-1}}$), frekuensi siklotron $f_c$ ($\mathrm{Hz}$), periode orbit $T_c$ ($\mathrm{s}$). Nilai acuan: $f_{c,e}/B \approx 27{,}992\,\mathrm{GHz\,T^{-1}}$, $f_{c,p}/B \approx 15{,}245\,\mathrm{MHz\,T^{-1}}$. Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari $v = \omega_c r_L$ dan $r_L = mv/(|q|B)$ diperoleh $\omega_c = |q|B/m$, bebas dari $v$ dan $r_L$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton berada di dalam medan $B = 1{,}20\,\mathrm{T}$. Frekuensi siklotronnya $f_c = 18{,}294\,\mathrm{MHz}$ dan periodenya $T_c = 54{,}662\,\mathrm{ns}$, berlaku sama baik untuk proton $10\,\mathrm{keV}$ maupun $1\,\mathrm{MeV}$. Latihan: Hitung frekuensi siklotron ion $^{12}\mathrm{C}^+$ dalam $B = 0{,}80\,\mathrm{T}$.</p>
+  <h4>Batas Cakupan</h4><p>Sifat isokronisme gugur saat energi mulai mendekati energi diam $mc^2$ (dibahas di Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Merupakan prinsip kunci yang memungkinkan siklotron klasik (Bab 13) menggunakan sumber RF berfrekuensi tetap.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap partikel lebih cepat membutuhkan waktu tempuh satu putaran lebih singkat dalam medan magnetik seragam.</p>
   </details>
 
   <details>
-  <summary><h3>C. Analogi dengan Proyektil Gravitasi dan Perbedaannya</h3></summary>
-  <p><strong>Catatan:</strong> Mempertajam intuisi dengan membandingkan parabola listrik terhadap lemparan bola horizontal di medan gravitasi.</p>
+  <summary><h3>C. Solusi Persamaan Diferensial Terkopel di Bidang Transversal</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan sistem ODE terkopel $\ddot{x} = \omega_c\dot{y}$ dan $\ddot{y} = -\omega_c\dot{x}$ secara analitik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi persamaan matematis keduanya serta satu perbedaan fisik krusial terkait rasio <em>q</em>/<em>m</em>.</p>
-  <h4>Poin bahasan</h4><p>Dalam gravitasi semua benda jatuh dengan percepatan <em>g</em> yang sama tanpa memandang massa (prinsip ekivalensi); dalam medan listrik percepatan <em>a</em> = (<em>q</em>/<em>m</em>)<em>E</em> memisahkan partikel menurut rasio muatan terhadap massa!</p>
-  <h4>Definisi &amp; notasi</h4><p><em>a</em><sub>grav</sub> = <em>g</em> (independen massa) vs <em>a</em><sub>listrik</sub> = (<em>q</em>/<em>m</em>)<em>E</em> (bergantung <em>q</em>/<em>m</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: tulis persamaan <em>y</em>(<em>x</em>) keduanya berdampingan, lalu substitusi <em>K</em><sub>0</sub> = ½<em>mv</em><sub>0</sub>² untuk melihat peran unik tegangan pemercepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika elektron dan proton masuk dengan <strong>kecepatan</strong> <em>v</em><sub>0</sub> sama, elektron menyimpang 1.836 kali lebih jauh karena <em>e</em>/<em>m</em><sub>e</sub> jauh lebih besar. Namun jika keduanya dipercepat dari diam oleh <strong>tegangan</strong> <em>V</em><sub>acc</sub> yang sama terlebih dahulu, <em>mv</em><sub>0</sub>² = 2<em>qV</em><sub>acc</sub> membuat <em>q</em> dan <em>m</em> saling meniadakan sehingga defleksi keduanya <strong>persis sama</strong>! Latihan: buktikan penyederhanaan aljabar <em>Y</em> saat <em>v</em><sub>0</sub>² = 2<em>qV</em><sub>acc</sub>/<em>m</em>.</p>
-  <h4>Batas Cakupan</h4><p>Pengecualian untuk isotop berbeda hanya terjadi bila digunakan seleksi kecepatan, bukan tegangan pemercepat tunggal.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan mengapa spektrometer massa memerlukan medan magnet atau selektor kecepatan tambahan (Bab 13). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira pelat defleksi listrik saja sudah dapat memisahkan isotop yang dipercepat tegangan <em>V</em><sub>acc</sub> sama.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memperoleh fungsi posisi $(x(t), y(t))$ lengkap untuk posisi awal $(x_0, y_0)$ dan kecepatan awal $(v_{0x}, v_{0y})$ sembarang.</p>
+  <h4>Poin bahasan</h4><p>Metode diferensiasi ulang menjadi osilator harmonik sederhana; metode variabel kompleks $\tilde{v} = v_x + iv_y$; identifikasi koordinat pusat pemandu (<em>guiding center</em>) $(X_c, Y_c)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel kompleks $\tilde{v}(t) = v_0 e^{-i\omega_c t + i\phi_0}$; pusat pemandu $X_c = x_0 - v_{0y}/\omega_c$, $Y_c = y_0 + v_{0x}/\omega_c$ (untuk $q > 0$, $\mathbf{B} = B\hat{\mathbf{k}}$). Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) gabungkan persamaan menjadi $\dot{\tilde{v}} = -i\omega_c\tilde{v}$, (2) integralkan untuk $\tilde{v}(t)$, (3) integralkan sekali lagi untuk $\tilde{z}(t) = x(t) + iy(t)$, (4) pisahkan bagian real dan imajiner.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton ($\omega_c = 1{,}0\times 10^8\,\mathrm{rad\,s^{-1}}$) mulai dari $(0,0)$ dengan $(v_{0x}, v_{0y}) = (0, 2{,}0\times 10^6)\,\mathrm{m\,s^{-1}}$ dalam $\mathbf{B} = B\hat{\mathbf{k}}$. Pusat orbit berada di $(X_c, Y_c) = (-0{,}020\,\mathrm{m}, 0)$ dan lintasan adalah lingkaran berjari-jari $2{,}0\,\mathrm{cm}$. Latihan: Cari koordinat pusat orbit bila partikel adalah elektron dengan syarat awal yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada medan seragam konstan; tidak memasukkan suku $\mathbf{E}$ (dibahas di Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan aljabar kompleks untuk gerak sikloida (Bab 8) dan validasi integrator numerik (Bab 17).</p>
+  <h4>Kesalahan umum</h4><p>Salah menempatkan tanda pusat pemandu sehingga lingkaran hasil analitik tidak melalui posisi awal $(x_0, y_0)$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sensitivitas terhadap Rasio q/m dan Tegangan Defleksi</h3></summary>
-  <p><strong>Catatan:</strong> Mengkaji bagaimana perubahan tegangan pemercepat dan tegangan pelat mengendalikan sensitivitas alat defleksi.</p>
+  <summary><h3>D. Kekakuan Magnetik dan Seleksi Momentum pada Pengukuran $q/m$</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan geometri orbit setengah lingkaran terhadap penentuan massa atau momentum.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung sensitivitas defleksi <em>S</em> = <em>Y</em>/<em>V</em><sub>p</sub> dalam satuan mm/V atau cm/V.</p>
-  <h4>Poin bahasan</h4><p>Hubungan terbalik terhadap tegangan pemercepat: <em>S</em> ∝ 1/<em>V</em><sub>acc</sub> (semakin lambat elektron, semakin mudah dibelokkan, tetapi bintik layar meredup); kompromi kecerahan vs sensitivitas pada osiloskop klasik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sensitivitas defleksi elektrostatik <em>S</em> = <em>Y</em>/<em>V</em><sub>p</sub> = [<em>L</em>(<em>L</em>/2 + <em>D</em>)] / (2 <em>d V</em><sub>acc</sub>) [m/V].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) masukkan geometri pelat <em>L</em>, <em>d</em>, <em>D</em>; (2) bagi dengan 2<em>V</em><sub>acc</sub>; (3) nyatakan dalam cm/V agar mudah dibaca teknisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk pelat <em>L</em> = 4 cm, <em>d</em> = 1 cm, <em>D</em> = 16 cm, dan <em>V</em><sub>acc</sub> = 1.000 V, maka <em>S</em> = (0,04 × 0,18) / (2 × 0,01 × 1.000) = 0,00036 m/V = <strong>0,36 mm/V</strong>. Untuk menggeser berkas 3,6 cm, diperlukan tegangan pelat 100 V. Latihan: berapa sensitivitas baru jika <em>V</em><sub>acc</sub> diturunkan menjadi 500 V?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada sudut defleksi kecil di mana partikel tidak menyentuh tepi pelat.</p>
-  <h4>Keterkaitan</h4><p>Menjadi spesifikasi desain langsung pada tabung CRT (Bab 12). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengonversi satuan sentimeter ke meter secara konsisten saat menghitung rasio <em>S</em>.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan ketidakpastian penentuan $q/m$ dari galat ukur diameter $D$ dan medan $B$.</p>
+  <h4>Poin bahasan</h4><p>Definisi kekakuan magnetik $B\rho = p/|q|$; propagasi ralat eksperimen $\delta(q/m)/(q/m)$; keterbatasan sumber partikel yang memiliki sebaran kecepatan; alasan perlunya selektor kecepatan (Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter lintasan $D = 2r_L$ ($\mathrm{m}$), ketidakpastian relatif $\delta(q/m)/(q/m) = \sqrt{(2\delta v/v)^2 + (2\delta B/B)^2 + (2\delta D/D)^2}$. Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: nyatakan $q/m = 2v/(BD)$ (atau $q/m = 8V_a/(B^2 D^2)$ bila dipercepat oleh $V_a$), lalu turunkan ralat logaritmik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Eksperimen $e/m$ Thomson dengan tabung Helmholtz ($B = 1{,}50\pm 0{,}02\,\mathrm{mT}$, $V_a = 200\pm 2\,\mathrm{V}$, $D = 6{,}35\pm 0{,}10\,\mathrm{cm}$) menghasilkan $e/m_e \approx 1{,}76\times 10^{11}\,\mathrm{C\,kg^{-1}}$ dengan galat relatif utama dari $D$ dan $B$ sekitar $4{,}2\%$. Latihan: Hitung kontribusi persentase masing-masing parameter terhadap varians total.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain kumparan Helmholtz secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka analisis galat untuk spektrograf massa pada Bab 11–12.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan ketidakpastian secara aljabar sederhana alih-alih kuadratur ketika sumber galat saling bebas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Efek Medan Tepi (Fringing Field) secara Kualitatif</h3></summary>
-  <p><strong>Catatan:</strong> Mengenalkan penyimpangan model ideal pelat paralel akibat kebocoran garis medan listrik di ujung pelat.</p>
+  <summary><h3>E. Aplikasi Laboratorium: Penentuan $e/m_e$ dengan Kumparan Helmholtz</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan model orbit melingkar pada praktikum fisika dasar penentuan rasio muatan terhadap massa elektron.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa panjang efektif pelat <em>L</em><sub>eff</sub> sedikit lebih besar daripada panjang fisik <em>L</em>.</p>
-  <h4>Poin bahasan</h4><p>Bentuk lengkung garis medan listrik di dekat pintu masuk dan keluar pelat; konsep panjang efektif <em>L</em><sub>eff</sub> ≈ <em>L</em> + Δ<em>L</em>; cara eksperimental meminimalkan galat (<em>d</em> ≪ <em>L</em> atau memasang pelat pelindung).</p>
-  <h4>Definisi &amp; notasi</h4><p><em>L</em><sub>eff</sub> &gt; <em>L</em> [m]; rasio aspek geometri <em>L</em>/<em>d</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi kualitatif: (1) ukur <em>L</em> dan <em>d</em>; (2) jika <em>L</em>/<em>d</em> &lt; 5, tandai hasil model ideal sebagai batas bawah defleksi; (3) di laboratorium, kalibrasi <em>L</em><sub>eff</sub> dengan berkas acuan diketahui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Thomson 1897, rasio jarak antarpelat terhadap panjang pelat membuat medan tepi tidak dapat diabaikan sepenuhnya, sehingga panjang pelat efektif perlu dikoreksi secara grafis agar nilai <em>e</em>/<em>m</em> tidak melenceng. Latihan: mengapa memperkecil celah <em>d</em> memperbaiki keseragaman medan listrik?</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan numerik eksak medan tepi (transformasi konformal Schwarz–Christoffel atau metode elemen hingga) berada di luar cakupan buku pengantar.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis sumber galat eksperimen Thomson pada Bab 11E. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira medan listrik jatuh mendadak dari nilai <em>V</em>/<em>d</em> menjadi tepat nol di batas ujung pelat.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu merancang tabel pengamatan dan regresi linear $B^{-2}$ terhadap $D^2$ untuk mengekstrak $e/m_e$.</p>
+  <h4>Poin bahasan</h4><p>Susunan geometri tabung berisi gas helium/neon bertekanan rendah; jejak eksitasi fluoresen melingkar; linearisasi persamaan $D^2 = \frac{8V_a}{e/m_e} B^{-2}$; koreksi medan magnet bumi ($\sim 50\,\mu\mathrm{T}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus kumparan $I_H$ ($\mathrm{A}$), jari-jari kumparan $R_H$ ($\mathrm{m}$), jumlah lilitan $N$, medan $B = (4/5)^{3/2}\mu_0 N I_H / R_H$ ($\mathrm{T}$). Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur $D$ untuk beberapa nilai $I_H$ pada $V_a$ tetap, (2) hitung $B$, (3) plot $D^2$ vs $1/B^2$, (4) ekstrak $e/m_e = 8V_a / \text{gradien}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $V_a = 250\,\mathrm{V}$ dan gradien linear $D^2$ vs $B^{-2}$ sebesar $1{,}137\times 10^{-8}\,\mathrm{m^2\,T^2}$, diperoleh $e/m_e = 1{,}759\times 10^{11}\,\mathrm{C\,kg^{-1}}$ (sesuai nilai CODATA 2022 $1{,}758820\times 10^{11}\,\mathrm{C\,kg^{-1}}$). Latihan: Estimasi persentase bias bila medan magnet bumi $45\,\mu\mathrm{T}$ sejajar $B = 1{,}0\,\mathrm{mT}$ diabaikan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses tumbukan elektron-gas secara kuantum.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan validasi eksperimen langsung dari teori Bab 5A–5D.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan orientasi sumbu kumparan terhadap komponen vertikal medan magnet bumi.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 5: Gerak Melingkar Seragam dalam Medan Magnet Homogen</h2></summary>
-<p><strong>Catatan:</strong> Membahas lintasan fundamental ketika partikel bermuatan masuk tegak lurus ke dalam medan magnet seragam tanpa medan listrik.</p>
+<summary><h2>Bab 6: Gerak Heliks di Medan Magnet Seragam</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggabungkan gerak melingkar transversal dengan translasi uniform sejajar medan untuk menganalisis geometri heliks tiga dimensi, jarak angguk (<em>pitch</em>), pemfokusan magnetik longitudinal, dan lintasan heliks pada berkas nyata.</p>
+
   <details>
-  <summary><h3>A. Gaya Sentripetal Magnetik dan Jari-Jari Siklotron (Larmor)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus jari-jari orbit lingkaran <em>r</em> = <em>mv</em>/(|<em>q</em>|<em>B</em>) dari hukum Newton II.</p>
+  <summary><h3>A. Persamaan Parametrik dan Geometri Lintasan Heliks 3D</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan koordinat parametrik $(x(t), y(t), z(t))$ untuk partikel dengan $v_\parallel \ne 0$ dan $v_\perp \ne 0$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jari-jari kelengkungan orbit lingkaran partikel bermuatan di dalam medan magnet homogen.</p>
-  <h4>Poin bahasan</h4><p>Peran gaya Lorentz magnetik sebagai gaya sentripetal murni; proporsionalitas langsung terhadap momentum linear <em>mv</em> dan berbanding terbalik terhadap |<em>q</em>|<em>B</em>; istilah jari-jari Larmor/girasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jari-jari siklotron/Larmor <em>r</em> [m]; kelajuan tegak lurus <em>v</em> [m/s]; kuat medan <em>B</em> [T].</p>
-  <h4>Rumus &amp; prosedur</h4><p>|<em>q</em>|<em>vB</em> = <em>mv</em>²/<em>r</em> ⇒ <em>r</em> = <em>mv</em>/(|<em>q</em>|<em>B</em>). Prosedur: (1) pastikan <strong>v</strong> ⊥ <strong>B</strong>; (2) masukkan nilai mutlak |<em>q</em>| agar <em>r</em> selalu positif; (3) gunakan konstanta SI eksak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah proton bergerak dengan kelajuan 1,0 × 10⁷ m/s tegak lurus terhadap medan magnet seragam <em>B</em> = 1,5 T. Jari-jari lintasannya adalah <em>r</em> = (1,6726 × 10⁻²⁷ × 1,0 × 10⁷) / (1,6022 × 10⁻¹⁹ × 1,5) ≈ <strong>0,0696 m = 6,96 cm</strong>. Latihan: berapa jari-jari lintasan partikel alfa (<em>m</em> ≈ 4<em>m</em><sub>p</sub>, <em>q</em> = +2<em>e</em>) pada kecepatan dan medan magnet yang sama?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada limit non-relativistik dan medan magnet seragam.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung dalam spektrometer massa (Bab 13), siklotron (Bab 14), dan perangkap magnetik (Bab 16). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan jari-jari dengan nilai negatif saat muatannya negatif (tanda muatan hanya menentukan arah putar searah/berlawanan jarum jam!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jari-jari heliks, periode putaran, dan jarak angguk (<em>pitch</em>) dari kecepatan awal dan sudut angguk $\alpha$.</p>
+  <h4>Poin bahasan</h4><p>Superposisi rotasi bidang $xy$ dan translasi sumbu $z$; hubungan $r_h = mv\sin\alpha/(|q|B)$; jarak angguk $p_h = v_\parallel T_c = 2\pi m v\cos\alpha/(|q|B)$; proyeksi lintasan di bidang $xy$ dan $xz$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari heliks $r_h$ ($\mathrm{m}$), jarak angguk (<em>pitch</em>) $p_h$ ($\mathrm{m}$), sudut angguk $\alpha$ ($\mathrm{rad}$ atau derajat), kelengkungan $\kappa$ ($\mathrm{m^{-1}}$), torsi $\tau$ ($\mathrm{m^{-1}}$). Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan parametrik (pusat di $(0,0)$, $q>0$): $x(t) = r_h\cos(\omega_c t)$, $y(t) = -r_h\sin(\omega_c t)$, $z(t) = z_0 + v_\parallel t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton bergerak dengan $v = 2{,}0\times 10^6\,\mathrm{m\,s^{-1}}$ pada sudut $\alpha = 35^\circ$ terhadap $\mathbf{B} = 0{,}50\,\mathrm{T}$. Diperoleh $r_h = 2{,}395\,\mathrm{cm}$, $T_c = 131{,}2\,\mathrm{ns}$, dan <em>pitch</em> $p_h = 21{,}49\,\mathrm{cm}$. Latihan: Tentukan sudut $\alpha$ agar nilai <em>pitch</em> tepat sama dengan keliling penampang heliks $2\pi r_h$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada $\mathbf{B}$ seragam; variasi medan yang menyebabkan perubahan $\alpha$ dibahas di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 5 ke ruang 3D menggunakan dekomposisi Subbab 4C.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar menggunakan $\sin\alpha$ untuk <em>pitch</em> dan $\cos\alpha$ untuk jari-jari heliks.</p>
   </details>
 
   <details>
-  <summary><h3>B. Periode dan Frekuensi Siklotron yang Independen Kelajuan</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan hasil istimewa bahwa frekuensi putar muatan dalam medan magnet homogen tidak bergantung pada kelajuan maupun jari-jari orbit.</p>
+  <summary><h3>B. Jarak Angguk (Pitch) dan Invariansi Periode Lintasan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis ketergantungan <em>pitch</em> terhadap sudut $\alpha$ dan kecepatan awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan dan menghitung <em>ω</em><sub>c</sub>, <em>f</em><sub>c</sub>, dan periode <em>T</em><sub>c</sub> untuk elektron maupun ion ringan.</p>
-  <h4>Poin bahasan</h4><p>Pengurangan variabel <em>v</em> antara <em>T</em> = 2π<em>r</em>/<em>v</em> dan <em>r</em> = <em>mv</em>/(|<em>q</em>|<em>B</em>); alasan fisis mengapa ini menjadi jantung penemuan siklotron oleh Lawrence dan Livingston (1932).</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut siklotron <em>ω</em><sub>c</sub> = |<em>q</em>|<em>B</em>/<em>m</em> [rad/s]; frekuensi siklotron <em>f</em><sub>c</sub> = |<em>q</em>|<em>B</em>/(2π<em>m</em>) [Hz]; periode <em>T</em><sub>c</sub> = 2π<em>m</em>/(|<em>q</em>|<em>B</em>) [s].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung rasio |<em>q</em>|/<em>m</em> partikel; (2) kalikan dengan <em>B</em> untuk mendapatkan <em>ω</em><sub>c</sub>; (3) bagi 2π untuk frekuensi RF dalam Hz.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk proton pada medan magnet <em>B</em> = 1,5 T (lanjutan Bab 5A): <em>ω</em><sub>c</sub> = 1,437 × 10⁸ rad/s, sehingga <em>f</em><sub>c</sub> = <strong>22,87 MHz</strong> dan periode satu putaran penuh <em>T</em><sub>c</sub> ≈ 43,7 ns—tidak peduli proton itu melaju 10⁶ m/s atau 10⁷ m/s! Latihan: hitung frekuensi siklotron elektron pada medan <em>B</em> = 0,10 T (dalam satuan GHz).</p>
-  <h4>Batas Cakupan</h4><p>Kemandirian terhadap kelajuan runtuh saat kecepatan menjadi relativistik (dibahas pada Bab 15A).</p>
-  <h4>Keterkaitan</h4><p>Landasan langsung mekanisme resonansi RF pada siklotron (Bab 14C). Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira partikel yang lebih cepat membutuhkan waktu lebih singkat untuk menyelesaikan satu lingkaran penuh dalam medan magnet seragam.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membedakan perilaku $r_h$, $p_h$, dan $T_c$ saat sudut angguk atau medan magnet diubah.</p>
+  <h4>Poin bahasan</h4><p>Analisis limit $\alpha \to 0^\circ$ (gerak lurus) dan $\alpha \to 90^\circ$ (lingkaran murni); bukti bahwa $p_h \propto m/q$; perbandingan <em>pitch</em> elektron dan proton pada laju serta sudut yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio aspek heliks $p_h/(2\pi r_h) = \cot\alpha$ (tak berdimensi); rasio <em>pitch</em> $p_{h,p}/p_{h,e} = m_p/m_e$ pada $v,\alpha,B$ tetap. Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji rasio: untuk partikel dengan rasio $(m/q)$ berbeda, pada $B$ dan $v_\parallel$ sama berlaku $p_{h,1}/p_{h,2} = (m_1/|q_1|)/(m_2/|q_2|)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada parameter Subbab 6A, jika proton diganti elektron dengan laju dan sudut yang sama, $r_h$ menyusut menjadi $13{,}0\,\mu\mathrm{m}$ dan <em>pitch</em> menyusut menjadi $0{,}117\,\mathrm{mm}$. Latihan: Hitung nilai <em>pitch</em> proton jika energi kinetik tetap tetapi $B$ digandakan menjadi $1{,}0\,\mathrm{T}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas radiasi siklotron/synchrotron yang dapat meluruhkan $v_\perp$ (Buku 05/08).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemahaman pemfokusan heliks pada Subbab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak angguk heliks sama untuk semua partikel dengan kecepatan paralel yang sama tanpa memperhitungkan periode $T_c$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kekekalan Kelajuan dan Energi Kinetik Orbit</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan bentuk lintasan melingkar dengan teorema usaha nol dari Bab 2C.</p>
+  <summary><h3>C. Pemfokusan Heliks Longitudinal (Solenoid Focusing)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana berkas divergen berenergi sama kembali bertemu di sumbu setelah menempuh satu <em>pitch</em>.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memverifikasi perubahan momentum versus energi kinetik antara dua titik berseberangan pada orbit.</p>
-  <h4>Poin bahasan</h4><p>Kelajuan <em>v</em> konstan sepanjang orbit; besar perubahan vektor momentum |Δ<strong>p</strong>| = 2<em>mv</em> pada setengah putaran walaupun Δ<em>K</em> = 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perubahan momentum Δ<strong>p</strong> = <strong>p</strong><sub>akhir</sub> − <strong>p</strong><sub>awal</sub> [kg·m/s]; gaya impulsif rata-rata.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada setengah putaran (Δ<em>t</em> = <em>T</em><sub>c</sub>/2): |Δ<strong>p</strong>| = 2<em>mv</em>, dan besar gaya rata-rata |<strong>F</strong><sub>rata</sub>| = 2<em>mv</em>/(<em>T</em><sub>c</sub>/2) = (2/π)|<em>q</em>|<em>vB</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Elektron bergerak melingkar dalam medan magnet homogen selama setengah periode. Energi kinetiknya tetap 100%, tetapi vektor kecepatannya berbalik 180°, menghasilkan perubahan momentum sebesar 2<em>mv</em>. Latihan: hitung besar perubahan vektor momentum setelah tepat seperempat putaran.</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan kehilangan energi amat kecil akibat radiasi siklotron pada kelajuan non-relativistik.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat Bab 2C dan menjadi tolok ukur validasi simulasi numerik pada Bab 17D. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengatakan momentum partikel kekal di dalam medan magnet hanya karena kelajuannya konstan.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan syarat fokus longitudinal bagi berkas elektron berenergi seragam dengan sudut sebaran kecil.</p>
+  <h4>Poin bahasan</h4><p>Aproksimasi paraksial $\cos\alpha \approx 1 - \alpha^2/2$; konvergensi kembali ke titik sumbu pada $z_n = n\,p_h$ untuk semua partikel sudut kecil; prinsip dasar pengukuran $e/m$ metode Busch (1922).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak fokus pertama $L_f = 2\pi m v / (|q|B)$ ($\mathrm{m}$), sebaran posisi longitudinal $\Delta z_f / L_f \approx \alpha^2 / 2$. Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah desain: (1) tentukan laju aksial $v \approx \sqrt{2|q|V_a/m}$, (2) hitung medan fokus $B_f = 2\pi m v / (|q|L_f)$, (3) taksir aberasi sferis akibat sudut sebaran maksimum $\alpha_{\max}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron dipercepat $V_a = 1000\,\mathrm{V}$ ($v = 1{,}876\times 10^7\,\mathrm{m\,s^{-1}}$) ingin difokuskan ulang pada jarak $L_f = 0{,}250\,\mathrm{m}$. Diperlukan medan aksial $B_f = 2{,}68\,\mathrm{mT}$. Latihan: Jika sudut sebaran berkas $\alpha_{\max} = 5^\circ$, hitung pergeseran titik fokus longitudinal $\Delta z_f$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada medan solenoid panjang ideal; tidak membahas lensa magnetik pendek tipis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metode Helmholtz (Bab 5E) sebagai alternatif penentuan $e/m_e$ dan terhubung ke kontrol berkas CRT (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pemfokusan tetap tajam meskipun sudut divergensi berkas $\alpha$ besar tanpa koreksi $\cos\alpha$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kekakuan Magnetik dan Hubungan Momentum p = |q|Br</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan besaran praktis fisika eksperimen <em>Bρ</em> (<em>magnetic rigidity</em>) yang langsung menghubungkan momentum partikel dengan jari-jari lengkungnya.</p>
+  <summary><h3>D. Momen Magnetik Orbital dan Sifat Diamagnetik Heliks</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung arus ekuivalen lingkaran girasi dan momen dipol magnetik orbit muatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan momentum partikel dari pengukuran jari-jari jejak dan medan magnet <em>B</em>.</p>
-  <h4>Poin bahasan</h4><p>Penulisan <em>p</em> = |<em>q</em>|<em>Br</em>; kegunaan praktis untuk partikel tunggal bermuatan ±<em>e</em>; bentuk praktis dalam satuan MeV/<em>c</em> (1 T·m ≈ 300 MeV/<em>c</em> untuk muatan tunggal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kekakuan magnetik <em>Bρ</em> = <em>p</em>/|<em>q</em>| [T·m].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>p</em> = |<em>q</em>|<em>Br</em>. Prosedur: (1) ukur kelengkungan lintasan <em>r</em>; (2) kalikan dengan <em>B</em> untuk mendapatkan <em>Bρ</em>; (3) kalikan dengan |<em>q</em>| untuk momentum dalam kg·m/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah partikel bermuatan tunggal (+<em>e</em>) membentuk busur berjari-jari <em>r</em> = 0,50 m dalam medan magnet <em>B</em> = 0,80 T. Momentumnya adalah <em>p</em> = (1,602 × 10⁻¹⁹)(0,80)(0,50) ≈ <strong>6,41 × 10⁻²⁰ kg·m/s</strong> (setara ≈ 120 MeV/<em>c</em>). Latihan: hitung berapa jari-jari lengkung proton berenergi kinetik 50 MeV (klasik) dalam medan magnet 1,0 T.</p>
-  <h4>Batas Cakupan</h4><p>Hubungan <em>p</em> = |<em>q</em>|<em>Br</em> luar biasa tangguh karena tetap sah pada rezim relativistik (hanya rumus <em>p</em> = <em>mv</em> yang berganti menjadi <em>γmv</em>!).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri lintasan dengan spektrograf massa (Bab 13) dan jejak kamar gelembung (Bab 17A). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap <em>p</em> = |<em>q</em>|<em>Br</em> hanya berlaku untuk kecepatan rendah (padahal rumus momentum-kekakuan ini eksak secara relativistik!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menurunkan rumus momen magnetik $\mu = K_\perp / B$ dan membuktikan arahnya selalu berlawanan dengan $\mathbf{B}$.</p>
+  <h4>Poin bahasan</h4><p>Arus orbit $I = |q|/T_c = |q|\omega_c/(2\pi)$; luas orbit $A = \pi r_h^2$; momen dipol $\boldsymbol{\mu} = I\mathbf{A}$; sifat diamagnetisme intrinsik partikel bermuatan dalam medan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Momen magnetik orbital $\mu = \frac{mv_\perp^2}{2B} = \frac{K_\perp}{B}$ ($\mathrm{A\,m^2}$ atau $\mathrm{J\,T^{-1}}$); arah $\hat{\boldsymbol{\mu}} = -\hat{\mathbf{b}}$. Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunan: $\mu = I A = \frac{|q|\omega_c}{2\pi}\pi r_h^2 = \frac{|q|}{2}\left(\frac{|q|B}{m}\right)\left(\frac{mv_\perp}{|q|B}\right)^2 = \frac{mv_\perp^2}{2B}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton pada contoh Subbab 6A ($v_\perp = 1{,}147\times 10^6\,\mathrm{m\,s^{-1}}$, $B = 0{,}50\,\mathrm{T}$) memiliki energi transversal $K_\perp = 6{,}87\,\mathrm{keV}$ dan momen magnetik orbital $\mu = 2{,}20\times 10^{-15}\,\mathrm{J\,T^{-1}}$. Latihan: Hitung fluks magnetik $\Phi_B = B\pi r_h^2$ yang dilingkupi satu putaran orbit tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas momen magnetik spin kuantum ataupun sifat magnetik bahan (milik cabang elektrodinamika bahan).</p>
+  <h4>Keterkaitan</h4><p>Merupakan besaran invarian adiabatik pertama yang menjadi inti Bab 16 (cermin magnetik).</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan arah $\boldsymbol{\mu}$ searah dengan $\mathbf{B}$, padahal menurut aturan tangan kanan orbit muatan selalu menghasilkan medan dalam yang melawan $\mathbf{B}$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Penentuan Tanda Muatan dari Arah Kelengkungan Jejak</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan aturan tangan kanan terbalik untuk mengidentifikasi muatan positif atau negatif dari foto lintasan partikel.</p>
+  <summary><h3>E. Kelengkungan dan Torsi Diferensial Geometri pada Kurva Heliks</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan parameter fisika lintasan dengan konsep geometri diferensial kurva ruang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membaca foto lintasan melengkung dalam ruang awan/kamar gelembung ketika arah <strong>B</strong> dan arah masuk partikel diketahui.</p>
-  <h4>Poin bahasan</h4><p>Aturan pusat lengkungan: vektor gaya <strong>F</strong><sub>B</sub> = <em>q</em>(<strong>v</strong> × <strong>B</strong>) selalu menunjuk ke arah pusat lingkaran orbit; pembacaan arah putar searah (CW) vs berlawanan arah jarum jam (CCW).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konvensi gambar: ⊗ (medan <strong>B</strong> masuk bidang kertas, −ẑ) dan ⊙ (medan <strong>B</strong> keluar bidang kertas, +ẑ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tandai vektor <strong>v</strong> di titik masuk; (2) tentukan vektor ke pusat lingkaran (arah <strong>F</strong><sub>B</sub>); (3) hitung arah <strong>v</strong> × <strong>B</strong>; (4) jika searah pusat → muatan positif, jika berlawanan → muatan negatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Medan magnet menunjuk masuk bidang kertas (⊗, −ẑ). Sebuah partikel masuk dari bawah ke atas (+ŷ) lalu melengkung ke kanan (+x̂). Karena ŷ × (−ẑ) = −x̂ (ke kiri), sedangkan gaya menunjuk ke kanan (+x̂), maka partikel tersebut pasti bermuatan <strong>negatif</strong> (mis. elektron!). Latihan: jika partikel itu melengkung ke kiri dengan arah <strong>B</strong> dibalik menjadi ⊙, apakah muatannya positif atau negatif?</p>
-  <h4>Batas Cakupan</h4><p>Arah masuk/keluar partikel harus diketahui pasti; jika tidak diketahui, elektron bergerak maju tampak identik dengan positron bergerak mundur.</p>
-  <h4>Keterkaitan</h4><p>Digunakan pada analisis jejak detektor di Bab 17A. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Lupa memastikan ujung mana yang merupakan titik masuk partikel ketika membaca foto jejak spiral (pada kehilangan energi, partikel selalu berputar menuju jari-jari yang semakin kecil!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung kelengkungan $\kappa$ dan torsi $\tau$ heliks sebagai fungsi jari-jari $r_h$ dan <em>pitch</em> $p_h$.</p>
+  <h4>Poin bahasan</h4><p>Trihedral Frenet–Serret $(\hat{\mathbf{T}}, \hat{\mathbf{N}}, \hat{\mathbf{B}}_F)$; rumus $\kappa = r_h/(r_h^2 + c_h^2)$ dengan $c_h = p_h/(2\pi)$; bukti $\tau = c_h/(r_h^2 + c_h^2)$; konstansi kedua besaran sepanjang lintasan seragam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter aksial $c_h = v_\parallel/\omega_c$ ($\mathrm{m}$); kelengkungan $\kappa$ ($\mathrm{m^{-1}}$); torsi $\tau$ ($\mathrm{m^{-1}}$). Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $r_h = v_\perp/\omega_c$ dan $c_h = v_\parallel/\omega_c$, (2) substitusikan ke $\kappa = r_h/(r_h^2 + c_h^2)$ dan $\tau = c_h/(r_h^2 + c_h^2)$, (3) verifikasi $\kappa^2 + \tau^2 = 1/(r_h^2 + c_h^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk heliks proton Subbab 6A ($r_h = 2{,}395\,\mathrm{cm}$, $c_h = 3{,}421\,\mathrm{cm}$), didapat $\kappa = 13{,}74\,\mathrm{m^{-1}}$ dan $\tau = 19{,}62\,\mathrm{m^{-1}}$. Latihan: Tunjukkan bahwa $\tau/\kappa = \cot\alpha$ untuk semua sudut angguk.</p>
+  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai pengayaan analitis geometri lintasan 3D.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya representasi geometris Subbab 6A dan mempermudah verifikasi plot 3D numerik di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira radius kelengkungan kurva heliks $1/\kappa$ sama dengan jari-jari silinder heliks $r_h$.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Contoh Nyata: Jejak Elektron Berenergi Rendah dalam Tabung Solenoid</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan parameter $r_h$, $p_h$, dan visualisasi 3D untuk interpretasi eksperimen kamar jejak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Peserta didik mampu merekonstruksi nilai $v_\parallel, v_\perp$, dan sudut angguk dari foto proyeksi jejak heliks.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran panjang <em>pitch</em> dan diameter silinder dari dua kamera ortogonal; koreksi perspektif dasar; identifikasi kehilangan energi bila diameter heliks mengecil bertahap (indikasi hamburan gas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter silinder $d_h = 2r_h$ ($\mathrm{m}$), laju awal $v = \frac{|q|B}{m}\sqrt{r_h^2 + (p_h/2\pi)^2}$ ($\mathrm{m\,s^{-1}}$). Rujukan: Zangwill (2013, Bab 10); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah rekonstruksi: (1) ukur $r_h$ dan $p_h$, (2) hitung $\omega_c = |q|B/m$, (3) peroleh $v_\perp = \omega_c r_h$ dan $v_\parallel = \omega_c p_h/(2\pi)$, (4) hitung $K = \frac{1}{2}m(v_\perp^2 + v_\parallel^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam $B = 0{,}010\,\mathrm{T}$, jejak elektron terukur memiliki $d_h = 4{,}0\,\mathrm{mm}$ ($r_h = 2{,}0\,\mathrm{mm}$) dan $p_h = 2{,}5\,\mathrm{cm}$. Rekonstruksi menghasilkan $v_\perp = 3{,}52\times 10^6\,\mathrm{m\,s^{-1}}$, $v_\parallel = 7{,}00\times 10^6\,\mathrm{m\,s^{-1}}$, dan $K = 174{,}5\,\mathrm{eV}$. Latihan: Tentukan sudut angguk elektron tersebut dan apakah energi itu sah diperlakukan nonrelativistik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rumus kehilangan energi Bethe–Bloch secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok magnetik murni (Bab 4–6) sebelum memperkenalkan medan silang $\mathbf{E}\times\mathbf{B}$ di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor $2\pi$ saat mengubah <em>pitch</em> menjadi komponen kecepatan sejajar $v_\parallel$.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 6: Gerak Heliks Tiga Dimensi: Superposisi Sejajar dan Tegak Lurus</h2></summary>
-<p><strong>Catatan:</strong> Menggabungkan gerak lurus beraturan sejajar medan magnet dengan gerak melingkar seragam tegak lurus medan untuk menghasilkan lintasan spiral 3D (heliks).</p>
+<summary><h2>Bab 7: Medan Silang E × B dan Selektor Kecepatan Wien</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mulai menggabungkan medan listrik dan magnetik yang saling tegak lurus ($\mathbf{E}\perp\mathbf{B}$), menurunkan kondisi kesetimbangan gaya pada filter kecepatan Wien, serta mengkaji resolusi dan batas bukaannya.</p>
+
   <details>
-  <summary><h3>A. Dekomposisi Kecepatan v = v∥ + v⊥</h3></summary>
-  <p><strong>Catatan:</strong> Memecah kecepatan awal miring menjadi dua komponen bebas yang tidak saling mengganggu.</p>
+  <summary><h3>A. Syarat Keseimbangan Gaya dan Kecepatan Seleksi v = E/B</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan kondisi $\mathbf{F} = 0$ dalam konfigurasi medan silang ortogonal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung <em>v</em><sub>∥</sub> dan <em>v</em><sub>⊥</sub> dari kelajuan total <em>v</em> dan sudut masuk <em>α</em> terhadap arah <strong>B</strong>.</p>
-  <h4>Poin bahasan</h4><p>Alasan matematis mengapa komponen sejajar tidak mengalami gaya magnetik; prinsip superposisi kinematika 3D.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut <em>pitch</em> <em>α</em> = sudut antara vektor <strong>v</strong> dan <strong>B</strong>; <em>v</em><sub>∥</sub> = <em>v</em> cos <em>α</em>; <em>v</em><sub>⊥</sub> = <em>v</em> sin <em>α</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tetapkan sumbu <em>z</em> sejajar <strong>B</strong>; (2) hitung <em>v</em><sub>z</sub> = <em>v</em> cos <em>α</em> dan <em>v</em><sub>⊥</sub> = <em>v</em> sin <em>α</em>; (3) periksa <em>v</em><sub>∥</sub>² + <em>v</em><sub>⊥</sub>² = <em>v</em>².</p>
-  <h4>Contoh &amp; latihan</h4><p>Elektron ditembakkan dengan kelajuan 5,0 × 10⁶ m/s membentuk sudut 30° terhadap medan magnet homogen <em>B</em> = 0,010 T (10 mT). Komponen sejajarnya <em>v</em><sub>∥</sub> = 4,33 × 10⁶ m/s dan komponen tegak lurusnya <em>v</em><sub>⊥</sub> = 2,50 × 10⁶ m/s. Latihan: tentukan nilai <em>v</em><sub>∥</sub> dan <em>v</em><sub>⊥</sub> jika sudut tembak diubah menjadi 60°.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada medan magnet seragam tanpa medan listrik maupun gaya hambat gas.</p>
-  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 2D dan Bab 5A. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menukar fungsi cos dan sin saat sudut soal diukur terhadap bidang tegak lurus <strong>B</strong>, bukan terhadap garis <strong>B</strong>.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan orientasi ketiga vektor $(\mathbf{v}, \mathbf{E}, \mathbf{B})$ dan menghitung kecepatan lolos $v_s = E/B$.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan $q\mathbf{E} + q\mathbf{v}\times\mathbf{B} = 0$; independensi kondisi seleksi terhadap tanda muatan $q$ dan massa $m$; penolakan partikel dengan $v > E/B$ maupun $v \lt  E/B$; arah simpangan relatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan seleksi $v_s = E/B$ ($\mathrm{m\,s^{-1}}$); orientasi kanonik: $\mathbf{E} = E\hat{\mathbf{j}}$, $\mathbf{B} = B\hat{\mathbf{k}}$, $\mathbf{v}_s = (E/B)\hat{\mathbf{i}}$ sehingga $\mathbf{v}_s\times\mathbf{B} = -E\hat{\mathbf{j}}$. Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan $\mathbf{E}\perp\mathbf{B}$ dan $\mathbf{v}$ tegak lurus keduanya, (2) periksa arah $\mathbf{v}\times\mathbf{B}$ berlawanan dengan $\mathbf{E}$, (3) hitung $v_s = E/B$ dan uji $v_s \lt  c$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Filter Wien memakai $E = 4{,}0\times 10^4\,\mathrm{V\,m^{-1}}$ dan $B = 0{,}080\,\mathrm{T}$. Semua ion yang bergerak lurus tepat memiliki laju $v_s = 5{,}0\times 10^5\,\mathrm{m\,s^{-1}}$, baik itu $\mathrm{H}^+$, $\mathrm{He}^{2+}$, maupun $\mathrm{O}^-$. Latihan: Tentukan arah simpangan proton yang masuk dengan laju $6{,}0\times 10^5\,\mathrm{m\,s^{-1}}$ jika $\mathbf{E} = +E\hat{\mathbf{j}}$ dan $\mathbf{B} = +B\hat{\mathbf{k}}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku tepat untuk $\mathbf{v}\perp\mathbf{E}$ dan $\mathbf{v}\perp\mathbf{B}$; lintasan partikel yang tidak lolos ($v \ne v_s$) dianalisis di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjadi komponen gerbang masuk bagi spektrograf massa Bainbridge (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menentukan arah $\mathbf{E}$ searah dengan $\mathbf{v}\times\mathbf{B}$ sehingga kedua gaya justru saling menguatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Jari-Jari Heliks dan Sudut Pitch</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa hanya komponen kecepatan tegak lurus yang menentukan jari-jari silinder pembungkus heliks.</p>
+  <summary><h3>B. Independensi Muatan-Massa dan Persiapan Berkas Monokinetik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keuntungan filter kecepatan dibanding selektor energi elektrostatik untuk berkas multi-spesies.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jari-jari heliks <em>r</em> = <em>m v</em><sub>⊥</sub> / (|<em>q</em>|<em>B</em>) dan mengaitkannya dengan sudut <em>pitch</em>.</p>
-  <h4>Poin bahasan</h4><p>Persamaan silinder pembungkus <em>x</em>(<em>t</em>)² + <em>y</em>(<em>t</em>)² = <em>r</em>² (atau berpusat di titik pusat pemandu/<em>guiding center</em>); batas kasus <em>α</em> = 0° (garis lurus) dan <em>α</em> = 90° (lingkaran datar).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jari-jari heliks <em>r</em> [m]; pusat pemandu (<em>guiding center</em>) (<em>x</em><sub>c</sub>, <em>y</em><sub>c</sub>).</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>r</em> = (<em>mv</em> sin <em>α</em>) / (|<em>q</em>|<em>B</em>). Prosedur: (1) pastikan sudut <em>α</em> terhadap garis <strong>B</strong>; (2) hitung <em>r</em> memakai <em>v</em><sub>⊥</sub>; (3) periksa apakah <em>r</em> mengecil ke nol saat <em>α</em> → 0°.</p>
-  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 6A (elektron <em>v</em><sub>⊥</sub> = 2,50 × 10⁶ m/s dalam <em>B</em> = 0,010 T): dengan <em>e</em>/<em>m</em><sub>e</sub> = 1,759 × 10¹¹ C/kg, jari-jari heliksnya adalah <em>r</em> = (2,50 × 10⁶) / (1,759 × 10¹¹ × 0,010) ≈ <strong>1,42 mm</strong>. Latihan: hitung jari-jari heliks untuk sudut <em>α</em> = 15° dengan kelajuan sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup perubahan jari-jari akibat gradien medan magnet (dibahas pada cermin magnetik Bab 16A).</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi perangkap botol magnetik di Bab 16. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kelajuan total <em>v</em> pada rumus jari-jari sehingga hasil <em>r</em> selalu terlalu besar untuk sudut <em>α</em> &lt; 90°.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membandingkan keluaran filter Wien terhadap celah pemercepat tegangan tetap $V_a$.</p>
+  <h4>Poin bahasan</h4><p>Pada sumber tegangan tetap $V_a$, semua ion memiliki $K/q$ sama tetapi $v$ berbeda; pada filter Wien, semua ion memiliki $v$ sama tetapi $K$ sebanding dengan massa; kombinasi keduanya memungkinkan isolasi rasio $m/q$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan energi kinetik ion terseleksi $K = \frac{1}{2}m(E/B)^2$ ($\mathrm{J}$); perbandingan terhadap $K = qV_a$. Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) jika partikel sebelumnya dipercepat oleh $V_a$, samakan $\sqrt{2qV_a/m} = E/B$, (2) selesaikan untuk rasio $q/m = E^2/(2V_a B^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion $^{20}\mathrm{Ne}^+$ dan $^{22}\mathrm{Ne}^+$ yang lolos filter Wien $v_s = 2{,}40\times 10^5\,\mathrm{m\,s^{-1}}$ memiliki energi kinetik berbeda: $K_{20} = 5{,}99\,\mathrm{keV}$ dan $K_{22} = 6{,}59\,\mathrm{keV}$. Latihan: Hitung tegangan pemercepat $V_a$ yang dibutuhkan agar ion $^{12}\mathrm{C}^+$ tepat lolos pada filter $E = 60\,\mathrm{kV\,m^{-1}}$ dan $B = 0{,}25\,\mathrm{T}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sumber ion plasma atau teknik ekstraksi kimia.</p>
+  <h4>Keterkaitan</h4><p>Mendasari alasan Bainbridge (1933) memasang filter Wien di depan ruang magnet setengah lingkaran (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Mengira filter Wien memisahkan isotop berdasarkan perbedaan massa secara langsung tanpa tahap pembelokan magnetik lanjutan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Jarak Pitch dan Pemetaan Posisi 3D Partikel</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan jarak langkah heliks (<em>pitch</em>) yaitu jarak sepanjang sumbu <strong>B</strong> yang ditempuh dalam satu putaran penuh.</p>
+  <summary><h3>C. Resolusi Kecepatan dan Lebar Celah Keluar</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan pita kecepatan $\Delta v$ yang masih dapat lolos akibat lebar bukaan celah $w$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jarak <em>pitch</em> <em>P</em> dan meramalkan koordinat (<em>x</em>, <em>y</em>, <em>z</em>) partikel setelah <em>N</em> putaran.</p>
-  <h4>Poin bahasan</h4><p>Sifat bahwa periode putar <em>T</em><sub>c</sub> tetap independen terhadap <em>v</em><sub>∥</sub> dan <em>v</em><sub>⊥</sub>; alasan mengapa semua partikel sejenis berkecepatan sejajar sama akan kembali fokus ke satu titik setelah jarak <em>P</em> (prinsip pemfokusan magnetik Busch).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak <em>pitch</em> <em>P</em> = <em>v</em><sub>∥</sub> <em>T</em><sub>c</sub> = 2π<em>m v</em> cos <em>α</em> / (|<em>q</em>|<em>B</em>) [m].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung periode <em>T</em><sub>c</sub> = 2π<em>m</em>/(|<em>q</em>|<em>B</em>); (2) kalikan dengan <em>v</em><sub>∥</sub> untuk mendapatkan <em>P</em>; (3) setelah waktu <em>t</em> = <em>N T</em><sub>c</sub>, partikel kembali ke (<em>x</em><sub>0</sub>, <em>y</em><sub>0</sub>, <em>z</em><sub>0</sub> + <em>N P</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk elektron pada Bab 6A–6B: <em>ω</em><sub>c</sub> = 1,759 × 10⁹ rad/s sehingga <em>T</em><sub>c</sub> ≈ 3,57 ns. Dengan <em>v</em><sub>∥</sub> = 4,33 × 10⁶ m/s, jarak <em>pitch</em>-nya adalah <em>P</em> = 4,33 × 10⁶ × 3,57 × 10⁻⁹ ≈ <strong>1,55 cm</strong>. Artinya, setiap maju 1,55 cm sepanjang garis medan, elektron tepat melengkapi satu lilitan penuh! Latihan: berapa kali lipat <em>P</em> berubah jika medan magnet <em>B</em> digandakan?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada medan homogen ideal; ketidakseragaman medan menggeser titik fokus.</p>
-  <h4>Keterkaitan</h4><p>Menjadi konsep inti bagi eksperimen pengukuran <em>e</em>/<em>m</em> metode pemfokusan heliks dan lensa magnetik. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira jarak <em>pitch</em> adalah keliling lingkaran 2π<em>r</em>, padahal <em>pitch</em> adalah pergeseran aksial sejajar <strong>B</strong>.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memperkirakan simpangan linier partikel dengan laju $v_s + \Delta v$ di ujung pelat sepanjang $L$.</p>
+  <h4>Poin bahasan</h4><p>Aproksimasi gaya sisa $\Delta F_y \approx q\Delta v B$; percepatan transversal kecil $a_y \approx (qB/m)\Delta v$; waktu transit $t = L/v_s$; syarat lolos $|y(L)| \le w/2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resolusi kecepatan relatif $\Delta v / v_s = \frac{w m v_s^2}{q E L^2} = \frac{w m E}{q B^3 L^2}$ (tak berdimensi, dalam orde pertama $|\Delta v| \ll v_s$). Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\Delta a_y = q B \Delta v / m$, (2) gunakan $y(L) = \frac{1}{2}\Delta a_y (L/v_s)^2$, (3) setarakan $y(L) = w/2$ untuk memperoleh batas $\Delta v$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Filter sepanjang $L = 0{,}150\,\mathrm{m}$ dengan $E = 6{,}0\times 10^4\,\mathrm{V\,m^{-1}}$, $B = 0{,}25\,\mathrm{T}$, dan celah $w = 1{,}0\,\mathrm{mm}$ meloloskan proton ($m = m_p$) dengan toleransi $\Delta v / v_s \approx 2{,}8\%$. Latihan: Hitung pengaruh peningkatan panjang pelat menjadi $0{,}300\,\mathrm{m}$ terhadap resolusi kecepatan.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada pendekatan simpangan kecil dan mengabaikan divergensi sudut awal berkas.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan keterbatasan praktis filter Wien sebelum digunakan pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan ketergantungan resolusi terhadap massa $m$: ion berat mengalami simpangan lebih kecil sehingga pita $\Delta v/v_s$-nya lebih lebar.</p>
   </details>
 
   <details>
-  <summary><h3>D. Orientasi Sumbu Heliks dan Arah Ulir Kanan/Kiri</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan arah putar ulir (<em>handedness</em>) lintasan heliks berdasarkan tanda muatan dan arah medan.</p>
+  <summary><h3>D. Kecepatan Drift Relatif dan Kondisi E < cB vs E > cB</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan rezim medan silang berdasarkan perbandingan $E/B$ terhadap laju cahaya $c$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan heliks ulir kanan dan ulir kiri untuk ion positif versus elektron.</p>
-  <h4>Poin bahasan</h4><p>Proyeksi melingkar pada bidang tegak lurus <strong>B</strong> selalu mengikuti arah yang ditetapkan oleh aturan tangan kanan: muatan positif memiliki arah putar melingkar yang berlawanan antara muatan positif dan negatif ketika dipandang sepanjang arah +<strong>B</strong>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Arah kecepatan sudut vektor <strong>Ω</strong> = −(<em>q</em>/<em>m</em>)<strong>B</strong>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pandang sepanjang arah +<strong>B</strong> menjauhi mata; (2) tentukan apakah <strong>v</strong><sub>⊥</sub> dibelokkan CW atau CCW; (3) gabungkan dengan arah <em>v</em><sub>∥</sub> untuk menentukan sifat ulir kanan atau kiri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Proton yang bergerak ke arah +<strong>B</strong> akan berputar searah jarum jam bila dilihat dari arah +ẑ (karena jika <strong>v</strong><sub>⊥</sub> = x̂ dan <strong>B</strong> = ẑ, maka <strong>v</strong><sub>⊥</sub> × <strong>B</strong> = −ŷ sehingga lintasan melengkung searah jarum jam bila dilihat dari sisi +ẑ). Sebaliknya, elektron berputar berlawanan jarum jam saat dilihat dari atas +ẑ. Latihan: cek ulang orientasi untuk proton yang bergerak berlawanan arah <strong>B</strong> (<em>v</em><sub>∥</sub> &lt; 0).</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan sumbu koordinat Kartesius kanan baku.</p>
-  <h4>Keterkaitan</h4><p>Membantu visualisasi 3D pada bab simulasi numerik (Bab 17C). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara arah putar saat dipandang dari +<em>z</em> (keluar kertas) dibandingkan dari −<em>z</em>.</p>
+  <h4>Tujuan</h4><p>Pembaca memahami mengapa tidak ada partikel bermassa yang dapat memenuhi $v_s = E/B$ bila $E \ge cB$.</p>
+  <h4>Poin bahasan</h4><p>Batas fisis $v_s \lt  c$; rezim dominan magnetik ($E \lt  cB$, dapat ditransformasikan ke kerangka dengan $\mathbf{E}' = 0$); rezim dominan listrik ($E > cB$, dapat ditransformasikan ke kerangka dengan $\mathbf{B}' = 0$); invarian Lorentz $E^2 - c^2 B^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Invarian medan $I_1 = E^2 - c^2 B^2$ ($\mathrm{V^2\,m^{-2}}$). Bila $I_1 \lt  0$, medan bersifat magnetik (<em>magnetic-like</em>); bila $I_1 > 0$, bersifat listrik (<em>electric-like</em>). Rujukan: Griffiths (2023, Bab 5); Thomson (1897, Phil. Mag. 44, 293–316).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji cepat: bandingkan $E/B$ dengan $c = 2{,}998\times 10^8\,\mathrm{m\,s^{-1}}$. Untuk hampir semua spektrometer laboratorium, $E/B \ll c$ sehingga selalu berada di rezim magnetik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $B = 0{,}10\,\mathrm{T}$, batas kritis medan listrik adalah $E_c = cB = 3{,}00\times 10^7\,\mathrm{V\,m^{-1}}$ (jauh di atas ambang tembus listrik udara/vakum biasa). Latihan: Klasifikasikan dua pasang medan: ($E=10^7\,\mathrm{V\,m^{-1}}, B=0{,}02\,\mathrm{T}$) dan ($E=10^7\,\mathrm{V\,m^{-1}}, B=0{,}2\,\mathrm{T}$).</p>
+  <h4>Batas Cakupan</h4><p>Transformasi eksplisit antar-kerangka inersia diserahkan ke Buku 07.</p>
+  <h4>Keterkaitan</h4><p>Menjaga konsistensi relativistik dari persamaan klasik Bab 7A.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan hasil $E/B > c$ sebagai partikel bergerak lebih cepat dari cahaya alih-alih mengenali kegagalan kondisi keseimbangan gaya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Visualisasi Proyeksi Bidang xy, xz, dan yz</h3></summary>
-  <p><strong>Catatan:</strong> Melatih keterampilan membaca kurva 3D heliks melalui tiga proyeksi ortogonal dua dimensi.</p>
+  <summary><h3>E. Contoh Sistem: Pengukur Kecepatan Sinar Katoda J. J. Thomson (1897)</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan kombinasi defleksi listrik dan magnetik silang untuk merekonstruksi eksperimen historis Thomson.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menggambar sketsa proyeksi lingkaran (bidang <em>xy</em>) dan gelombang sinusoidal (bidang <em>xz</em> dan <em>yz</em>) dari persamaan parametrik heliks.</p>
-  <h4>Poin bahasan</h4><p>Persamaan parametrik: <em>x</em>(<em>t</em>) = <em>r</em> cos(<em>ω</em><sub>c</sub><em>t</em>), <em>y</em>(<em>t</em>) = ∓<em>r</em> sin(<em>ω</em><sub>c</sub><em>t</em>), <em>z</em>(<em>t</em>) = <em>v</em><sub>∥</sub><em>t</em>; bentuk sinusoidal pada proyeksi samping dengan panjang gelombang sama persis dengan jarak <em>pitch</em> <em>P</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Amplitudo proyeksi samping = <em>r</em>; periode spasial proyeksi samping = <em>P</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tulis (<em>x</em>(<em>t</em>), <em>y</em>(<em>t</em>), <em>z</em>(<em>t</em>)) dengan syarat awal benar; (2) plot <em>y</em> vs <em>x</em> (lingkaran jari-jari <em>r</em>); (3) plot <em>x</em> vs <em>z</em> (kosinus) dan <em>y</em> vs <em>z</em> (sinus).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kasus <em>r</em> = 1,42 mm dan <em>P</em> = 1,55 cm (Bab 6B–6C), tampak depan (bidang <em>xy</em>) berupa lingkaran berdiameter 2,84 mm, sedangkan tampak samping (bidang <em>xz</em>) berupa kurva kosinus memanjang beramplitudo 1,42 mm dengan jarak puncak ke puncak 1,55 cm. Latihan: apa yang terjadi pada proyeksi <em>xz</em> saat <em>α</em> mendekati 90°?</p>
-  <h4>Batas Cakupan</h4><p>Digunakan sebagai panduan ilustrasi figur statis maupun keluaran skrip plot Python 3D.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Bab 6 ke pembacaan grafik sikloid (Bab 8) dan validasi simulasi (Bab 17). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggambar tampak samping heliks sebagai garis lurus miring alih-alih kurva sinusoidal.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengikuti alur dua langkah eksperimen Thomson untuk mengukur $v$ terlebih dahulu lalu $e/m_e$.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: menyeimbangkan $\mathbf{E}$ dan $\mathbf{B}$ hingga bintik layar tidak bergeser ($v = E/B$); Tahap 2: mematikan $\mathbf{B}$ untuk mengukur simpangan elektrostatik murni; signifikansi hasil $e/m_e \approx 10^{11}\,\mathrm{C\,kg^{-1}}$ dibanding ion hidrogen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio $e/m_e = 2 y E / (B^2 L^2)$ pada simpangan kecil dalam pelat sepanjang $L$ saat $B$ dimatikan. Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat $(E, B)$ pada kondisi tanpa simpangan, (2) hitung $v = E/B$, (3) ukur simpangan elektrostatik $y$ saat $B$ dimatikan, (4) hitung $e/m_e = 2yE/(B^2 L^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $E = 2{,}0\times 10^4\,\mathrm{V\,m^{-1}}$, $B = 1{,}0\,\mathrm{mT}$ menyeimbangkan berkas ($v = 2{,}0\times 10^7\,\mathrm{m\,s^{-1}}$), maka saat $B$ dimatikan elektron mengalami simpangan $y = 4{,}40\,\mathrm{mm}$ pada pelat sepanjang $L = 0{,}050\,\mathrm{m}$. Latihan: Verifikasi nilai $e/m_e$ dari data tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan koreksi kebergantungan gas sisa dalam tabung awal Thomson.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan langsung Bab 3 (parabola) dan Bab 7 (medan silang) ke salah satu eksperimen terpenting fisika modern.</p>
+  <h4>Kesalahan umum</h4><p>Mengira Thomson langsung mengukur muatan $e$ dan massa $m_e$ secara terpisah (pengukuran $e$ tersendiri dilakukan oleh Millikan).</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 7: Medan Silang E ⊥ B dan Selektor Kecepatan</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis konfigurasi medan listrik dan magnet yang saling tegak lurus untuk menyeleksi partikel berdasarkan satu kecepatan tepat tanpa memandang massa atau muatan.</p>
+<summary><h2>Bab 8: Sikloida, Trokoida, dan Drift E × B</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyelesaikan gerak penuh partikel dalam medan silang seragam ($\mathbf{E}\perp\mathbf{B}$) untuk syarat awal sembarang, mengungkapkan hanyutan $\mathbf{v}_d = \mathbf{E}\times\mathbf{B}/B^2$ dan keluarga kurva sikloida serta trokoida.</p>
+
   <details>
-  <summary><h3>A. Kondisi Kesetimbangan Gaya Lorentz E = vB</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan syarat agar gaya listrik dan gaya magnetik tepat saling meniadakan sehingga lintasan partikel lurus sempurna.</p>
+  <summary><h3>A. Penurunan Kecepatan Drift E × B</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan vektor drift yang menghilangkan kontribusi medan listrik di kerangka bergerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memilih orientasi vektor <strong>E</strong>, <strong>B</strong>, dan <strong>v</strong> serta menghitung kelajuan lolos <em>v</em> = <em>E</em>/<em>B</em>.</p>
-  <h4>Poin bahasan</h4><p>Tiga vektor saling ortogonal: <strong>E</strong> ⊥ <strong>B</strong>, <strong>v</strong> ⊥ <strong>E</strong>, dan <strong>v</strong> ⊥ <strong>B</strong>; alasan mengapa gaya listrik dan magnet harus berlawanan arah tepat 180°.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan keseimbangan <em>v</em><sub>s</sub> = <em>E</em>/<em>B</em> [m/s].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>q</em><strong>E</strong> + <em>q</em>(<strong>v</strong> × <strong>B</strong>) = 0 ⇒ <strong>E</strong> = −(<strong>v</strong> × <strong>B</strong>) ⇒ <em>v</em><sub>s</sub> = <em>E</em>/<em>B</em> (untuk <strong>v</strong> ⊥ <strong>B</strong>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Misalkan <strong>E</strong> = +4,0 × 10⁴ ŷ V/m dan <strong>B</strong> = +0,20 ẑ T. Agar muatan positif bergerak lurus sepanjang +x̂, diperlukan gaya magnetik ke arah −ŷ. Cek: x̂ × ẑ = −ŷ, tepat berlawanan dengan +ŷ! Jadi kelajuan lolosnya adalah <em>v</em><sub>s</sub> = (4,0 × 10⁴)/0,20 = <strong>2,0 × 10⁵ m/s</strong>. Latihan: apakah kelajuan lolos ini berubah bila ion diganti dari H⁺ menjadi U⁺ atau elektron?</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk berkas partikel yang masuk tegak lurus bidang <strong>E</strong>–<strong>B</strong>.</p>
-  <h4>Keterkaitan</h4><p>Komponen wajib sebelum penganalisis magnetik spektrometer massa (Bab 13) dan tahap kompensasi Thomson (Bab 11C). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Memasang arah <strong>E</strong> dan <strong>B</strong> sehingga gaya listrik dan magnetik justru searah (menjumlah bukan meniadakan).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan kecepatan drift $\mathbf{v}_d$ dan membuktikan sifatnya yang bebas dari tanda muatan dan massa.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi $\mathbf{v} = \mathbf{v}_d + \mathbf{u}$; pemilihan $\mathbf{v}_d$ agar $\mathbf{E} + \mathbf{v}_d\times\mathbf{B} = 0$; pembuktian bahwa elektron dan ion hanyut ke arah yang sama; implikasi dalam fisika plasma.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan drift $\mathbf{v}_d = (\mathbf{E}\times\mathbf{B})/B^2$ ($\mathrm{m\,s^{-1}}$). Untuk $\mathbf{E} = E\hat{\mathbf{j}}$ dan $\mathbf{B} = B\hat{\mathbf{k}}$, didapat $\mathbf{v}_d = (E/B)\hat{\mathbf{i}}$. Rujukan: Griffiths (2023, Bab 5); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti: substitusi $\mathbf{v} = \mathbf{v}_d + \mathbf{u}$ ke $m\dot{\mathbf{v}} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ menghasilkan $m\dot{\mathbf{u}} = q\mathbf{u}\times\mathbf{B}$ jika dan hanya jika $\mathbf{E} + \mathbf{v}_d\times\mathbf{B} = 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di ionosfer atau plasma laboratorium dengan $E = 200\,\mathrm{V\,m^{-1}}$ dan $B = 0{,}050\,\mathrm{T}$, baik elektron maupun ion $\mathrm{Ar}^+$ mengalami drift $\mathbf{E}\times\mathbf{B}$ bersama dengan laju $4{,}0\times 10^3\,\mathrm{m\,s^{-1}}$. Latihan: Tunjukkan bahwa perkalian silang $\mathbf{v}_d\times\mathbf{B}$ tepat menghasilkan $-\mathbf{E}$ apabila $\mathbf{E}\perp\mathbf{B}$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada rezim $E \lt  cB$ dan tidak menghasilkan arus listrik bersih bila seluruh spesies bergerak dengan $\mathbf{v}_d$ tanpa tumbukan.</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi kecepatan seleksi Bab 7 menjadi gerak penuh pada semua syarat awal.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ion positif dan elektron hanyut berlawanan arah dalam drift $\mathbf{E}\times\mathbf{B}$ (sebenarnya arah putaran girasinya berlawanan, tetapi arah drift pusat pemandunya sama).</p>
   </details>
 
   <details>
-  <summary><h3>B. Independensi terhadap Massa dan Besar/Tanda Muatan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa selektor kecepatan meloloskan proton, elektron, maupun ion berat secara identik bila kecepatannya sama.</p>
+  <summary><h3>B. Lintasan Sikloida dari Keadaan Diam</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan gerak partikel yang dilepas dari keadaan diam ($\mathbf{v}_0 = 0$) dalam medan silang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan bahwa besaran <em>q</em> tercoret dan massa <em>m</em> sama sekali tidak muncul dalam syarat keseimbangan.</p>
-  <h4>Poin bahasan</h4><p>Bukti aljabar <em>q</em>(<em>E</em> − <em>vB</em>) = 0 (untuk <em>q</em> ≠ 0); perilaku muatan negatif yang tetap meluncur lurus karena baik gaya listrik maupun magnetik sama-sama berbalik 180°.</p>
-  <h4>Definisi &amp; notasi</h4><p>Independensi muatan–massa: <em>v</em><sub>s</sub>(<em>q</em>, <em>m</em>) = <em>E</em>/<em>B</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) periksa kasus <em>q</em> &gt; 0 dan <em>q</em> &lt; 0 secara terpisah; (2) tunjukkan pembalikan tanda serentak kedua suku; (3) simpulkan alat ini menyaring <em>kecepatan</em>, bukan massa maupun energi kinetik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ion karbon ¹²C⁺ dan ¹⁴C⁺ yang keduanya bergerak tepat 2,0 × 10⁵ m/s akan sama-sama lolos lurus melewati celah keluar selektor medan silang 4,0 × 10⁴ V/m dan 0,20 T, meski energi kinetiknya berbeda (rasio 12:14). Latihan: mengapa selektor kecepatan tidak dapat memisahkan elektron dari proton bila keduanya memiliki kecepatan sama?</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku bagi partikel bermuatan (<em>q</em> ≠ 0); partikel netral seperti neutron juga meluncur lurus karena tidak merasakan kedua gaya.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan perbedaan fungsi selektor kecepatan (filter <em>v</em>) dengan penganalisis magnetik (filter <em>m</em>/<em>q</em>). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira muatan negatif akan membelok ke arah berlawanan saat masuk dengan kelajuan tepat <em>v</em> = <em>E</em>/<em>B</em>.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menurunkan persamaan parametrik sikloida serta menghitung tinggi puncak dan panjang satu lengkungan.</p>
+  <h4>Poin bahasan</h4><p>Superposisi rotasi lingkaran berjari-jari $R_c = v_d/\omega_c$ dan translasi seragam $v_d t$; nilai maksimum kecepatan di puncak ($2v_d$); kecepatan nol di setiap titik henti (<em>cusp</em>); kekekalan energi $K = qEy$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari roda pembangkit $R_c = mE/(|q|B^2)$ ($\mathrm{m}$); tinggi puncak $y_{\max} = 2R_c$ ($\mathrm{m}$); jarak antar-<em>cusp</em> $x_p = 2\pi R_c$ ($\mathrm{m}$). Rujukan: Griffiths (2023, Bab 5); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan (untuk $q>0$, $\mathbf{E}=E\hat{\mathbf{j}}$, $\mathbf{B}=B\hat{\mathbf{k}}$): $x(t) = R_c(\omega_c t - \sin\omega_c t)$, $y(t) = R_c(1 - \cos\omega_c t)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dilepas dari diam di dalam $E = 1000\,\mathrm{V\,m^{-1}}$ dan $B = 0{,}10\,\mathrm{T}$. Diperoleh $v_d = 1{,}0\times 10^4\,\mathrm{m\,s^{-1}}$, $R_c = 1{,}044\,\mathrm{mm}$, tinggi puncak $y_{\max} = 2{,}089\,\mathrm{mm}$, dan jarak antar-<em>cusp</em> $6{,}56\,\mathrm{mm}$. Latihan: Verifikasi energi kinetik di puncak ($2v_d$) tepat sama dengan $e E y_{\max}$.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan tumbukan dengan gas latar maupun gravitasi.</p>
+  <h4>Keterkaitan</h4><p>Merupakan kasus spesial penting dari solusi umum Bab 8A.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung tinggi puncak sebagai $R_c$ alih-alih $2R_c$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Deviasi untuk Partikel Terlalu Lambat (v < E/B) dan Terlalu Cepat (v > E/B)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis arah belok partikel yang gagal memenuhi syarat keseimbangan.</p>
+  <summary><h3>C. Keluarga Kurva Trokoida: Kurtat dan Prolat</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji bentuk lintasan ketika kecepatan awal $\mathbf{v}_0 \ne 0$ menghasilkan rasio amplitudo rotasi berbeda dari $v_d$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu meramalkan ke sisi mana partikel berkecepatan <em>v</em> &lt; <em>E</em>/<em>B</em> atau <em>v</em> &gt; <em>E</em>/<em>B</em> akan menyimpang.</p>
-  <h4>Poin bahasan</h4><p>Dominasi gaya listrik pada kelajuan rendah (<em>qE</em> &gt; <em>qvB</em>); dominasi gaya magnetik pada kelajuan tinggi (<em>qvB</em> &gt; <em>qE</em>); konsekuensi pembalikan sisi belok untuk muatan negatif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih kelajuan Δ<em>v</em> = <em>v</em> − <em>E</em>/<em>B</em>; gaya neto awal <em>F</em><sub>y</sub> = <em>q</em>(<em>E</em> − <em>vB</em>) pada orientasi Bab 7A.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung rasio <em>v</em><sub>s</sub> = <em>E</em>/<em>B</em>; (2) bandingkan <em>v</em> terhadap <em>v</em><sub>s</sub>; (3) jika <em>v</em> &lt; <em>v</em><sub>s</sub>, ikuti arah <em>q</em><strong>E</strong>; jika <em>v</em> &gt; <em>v</em><sub>s</sub>, ikuti arah <em>q</em>(<strong>v</strong> × <strong>B</strong>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada selektor Bab 7A (<em>v</em><sub>s</sub> = 2,0 × 10⁵ m/s): ion positif berkelajuan 1,0 × 10⁵ m/s mengalami gaya listrik lebih kuat sehingga menyimpang ke arah +ŷ (pelat negatif). Sebaliknya, ion positif berkelajuan 3,0 × 10⁵ m/s didominasi gaya magnetik sehingga menyimpang ke arah −ŷ (pelat positif). Latihan: ke arah mana elektron berkelajuan 3,0 × 10⁵ m/s menyimpang pada alat yang sama?</p>
-  <h4>Batas Cakupan</h4><p>Analisis awal hanya menyatakan arah belok pertama; lintasan lengkap setelah penyimpangan besar berupa trokoid (Bab 8).</p>
-  <h4>Keterkaitan</h4><p>Menjembatani kondisi lurus (Bab 7) ke gerak sikloid/trokoid (Bab 8). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan partikel cepat selalu menyimpang ke arah <strong>E</strong> karena mengira gaya listrik selalu lebih besar.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan lintasan lurus (selektor Wien), trokoida kurtat (bergelombang), sikloida (bertitik henti), dan trokoida prolat (berimpul/loop).</p>
+  <h4>Poin bahasan</h4><p>Definisi parameter kecepatan relatif $u_0 = |\mathbf{v}_0 - \mathbf{v}_d|$; rasio $\xi = u_0 / v_d$: $\xi = 0$ (garis lurus), $0 \lt  \xi \lt  1$ (kurtat), $\xi = 1$ (sikloida), $\xi > 1$ (prolat/loop).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari girasi relatif $R_u = u_0/\omega_c$ ($\mathrm{m}$), rasio bentuk $\xi = u_0/v_d$ (tak berdimensi). Rujukan: Griffiths (2023, Bab 5); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah klasifikasi: (1) hitung $\mathbf{v}_d = (\mathbf{E}\times\mathbf{B})/B^2$, (2) hitung $\mathbf{u}_0 = \mathbf{v}_0 - \mathbf{v}_d$, (3) bandingkan $|\mathbf{u}_0|$ terhadap $|\mathbf{v}_d|$ untuk menentukan jenis kurva.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam $E = 2000\,\mathrm{V\,m^{-1}}$ dan $B = 0{,}050\,\mathrm{T}$ ($v_d = 4{,}0\times 10^4\,\mathrm{m\,s^{-1}}$), partikel berkecepatan awal $\mathbf{v}_0 = (1{,}0\times 10^5)\hat{\mathbf{i}}\,\mathrm{m\,s^{-1}}$ memiliki $u_0 = 6{,}0\times 10^4\,\mathrm{m\,s^{-1}}$ ($\xi = 1{,}5 > 1$), sehingga membentuk trokoida prolat dengan simpul balik. Latihan: Tentukan jenis kurva untuk $\mathbf{v}_0 = (2{,}5\times 10^4)\hat{\mathbf{i}}\,\mathrm{m\,s^{-1}}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kestabilan medan kolektif pada magnetron ruang silinder.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 7A ($\xi=0$) dan Bab 8B ($\xi=1$) ke dalam satu peta parameter kontinu.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan partikel selalu berputar membentuk simpul balik padahal simpul hanya muncul saat $|\mathbf{v}_0 - \mathbf{v}_d| > v_d$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Geometri Celah Kolimator dan Resolusi Kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan lebar celah keluar dan panjang pelat dengan lebar pita kecepatan Δ<em>v</em> yang ikut lolos.</p>
+  <summary><h3>D. Energi Kinetik Maksimum-Minimum Sepanjang Drift</h3></summary>
+  <p><strong>Catatan:</strong> Melacak fluktuasi energi kinetik periodik saat partikel bergerak sepanjang medan $\mathbf{E}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memperkirakan resolusi relatif Δ<em>v</em>/<em>v</em><sub>s</sub> pada selektor kecepatan nyata.</p>
-  <h4>Poin bahasan</h4><p>Efek celah selebar <em>w</em> pada ujung pelat sepanjang <em>L</em>; kompromi antara intensitas berkas (celah lebar) dan kemurnian kecepatan (celah sempit).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lebar celah keluar <em>w</em> [m]; panjang daerah medan <em>L</em> [m]; dispersi kecepatan Δ<em>v</em>/<em>v</em><sub>s</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pendekatan simpangan kecil: <em>y</em>(<em>L</em>) ≈ ½ [<em>q</em>(<em>E</em> − <em>vB</em>)/<em>m</em>](<em>L</em>/<em>v</em>)² ≤ <em>w</em>/2 ⇒ |Δ<em>v</em>/<em>v</em><sub>s</sub>| ≲ (<em>m w v</em><sub>s</sub>²) / (|<em>q</em>| <em>E L</em>²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Memperpanjang daerah medan <em>L</em> sebanyak 2 kali lipat (dengan <em>E</em>, <em>B</em>, <em>w</em> tetap) akan mempersempit pita kecepatan yang lolos sebesar faktor <strong>4 kali</strong> (karena bergantung pada 1/<em>L</em>²)! Latihan: sebutkan dampak praktis jika celah <em>w</em> dipersempit hingga mendekati ukuran berkas.</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan difraksi gelombang de Broglie partikel (skala kuantum jauh lebih kecil dari celah makroskopik μm–mm).</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan analisis daya pisah spektrometer massa pada Bab 13D. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira celah keluar selektor hanya meloloskan satu nilai kecepatan eksak tanpa lebar pita Δ<em>v</em> sama sekali.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menghubungkan selisih energi puncak-lembah dengan beda potensial listrik yang dilalui lintasan sikloida/trokoida.</p>
+  <h4>Poin bahasan</h4><p>Energi berasal dari pergeseran searah $q\mathbf{E}$; energi bersih rata-rata per periode konstan ($\Delta K_{\mathrm{periode}} = 0$); pemanfaatan analisis gerak trokoida untuk memahami energi elektron pada magnetron pengantar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kinetik sesaat $K(t) = \frac{1}{2}m(v_d^2 + u_0^2 + 2v_d u_0\cos\phi(t))$ ($\mathrm{J}$); variasi $\Delta K = 2mv_d u_0$ ($\mathrm{J}$). Rujukan: Griffiths (2023, Bab 5); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi: periksa $2mv_d u_0 = 2qE R_u$, yang tepat sama dengan perubahan energi potensial listrik $qE(2R_u)$ antara titik terendah dan tertinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada proton Subbab 8B ($R_c = 1{,}044\,\mathrm{mm}$, $E = 1000\,\mathrm{V\,m^{-1}}$), energi kinetik berosilasi periodik antara $0\,\mathrm{eV}$ dan $2{,}089\,\mathrm{eV}$ setiap periode $T_c = 656\,\mathrm{ns}$. Latihan: Hitung energi maksimum dan minimum bagi kasus trokoida prolat Subbab 8C (untuk proton).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perpindahan energi elektron ke gelombang mikro dalam magnetron (Buku 08/09).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat konsistensi teorema usaha-energi pada kasus gabungan $\mathbf{E}$ dan $\mathbf{B}$.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perpindahan drift searah $\mathbf{E}\times\mathbf{B}$ mengubah energi kinetik rata-rata partikel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Aplikasi Filter Wien dalam Mikroskopi dan Spektrometri</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan penggunaan nyata selektor medan silang sebagai filter Wien pada instrumen ilmiah modern.</p>
+  <summary><h3>E. Contoh Sistem: Efek Cut-Off Magnetron Planar Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan tinggi puncak sikloida sebagai model pengantar kondisi <em>cut-off</em> pada dioda bermagnet planar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menyebutkan dua aplikasi nyata filter Wien beserta rentang energi partikelnya.</p>
-  <h4>Poin bahasan</h4><p>Filter Wien untuk sumber ion/elektron terkolimasi, pemisahan berkas isotop pra-spektrometer, dan monokromator energi elektron (EELS) pada mikroskop elektron transmisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Istilah <em>Wien filter</em> (Wilhelm Wien, 1898) sebagai nama instrumen untuk konfigurasi <strong>E</strong> ⊥ <strong>B</strong>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasional instrumen: (1) tetapkan tegangan pelat dan arus koil; (2) ukur intensitas berkas di belakang celah; (3) pindai <em>E</em> atau <em>B</em> untuk memetakan spektrum kecepatan berkas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada filter Wien di mikroskop elektron (energi ~100 keV, <em>v</em> ≈ 1,64 × 10⁸ m/s), medan <strong>E</strong> dan <strong>B</strong> diatur presisi untuk membuang elektron terhambur inelastis sebelum berkas mengenai sampel/detektor sehingga citra jauh lebih tajam. Latihan: mengapa filter Wien harus ditempatkan di ruang vakum tinggi?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada prinsip gaya Lorentz; optika elektron lanjutan dan aberasi kromatik di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 sebelum menganalisis gerak umum melengkung di medan silang (Bab 8). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan filter Wien dengan penganalisis energi elektrostatik murni yang tidak memakai medan magnet.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan syarat medan magnet kritis $B_c$ yang mencegah elektron mencapai anoda berjarak $d$.</p>
+  <h4>Poin bahasan</h4><p>Geometri dua pelat sejajar berjarak $d$ dengan beda potensial $V_0$; syarat <em>cut-off</em> $y_{\max} = 2R_c \lt  d$; hubungan $B_c = \sqrt{2m_e V_0/(e d^2)}$; perbedaan dengan batas arus ruang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Medan magnet kritis (Hull <em>cut-off</em>) $B_c = \sqrt{2m_e V_0 / (e d^2)}$ ($\mathrm{T}$); jika $B > B_c$, arus anoda jatuh menuju nol (ideal). Rujukan: Griffiths (2023, Bab 5); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) substitusi $E = V_0/d$ ke $y_{\max} = 2m_e E/(eB^2)$, (2) tetapkan $y_{\max} = d$, (3) selesaikan untuk $B_c$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dioda planar berjarak $d = 5{,}0\,\mathrm{mm}$ dengan tegangan anoda $V_0 = 400\,\mathrm{V}$ memiliki medan <em>cut-off</em> $B_c = 13{,}5\,\mathrm{mT}$. Pada $B = 15\,\mathrm{mT}$, tinggi puncak sikloida hanya $4{,}05\,\mathrm{mm} \lt  d$. Latihan: Hitung perubahan $B_c$ jika tegangan anoda dinaikkan empat kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada geometri planar tanpa ruang muatan; magnetron rongga resonan penuh tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dengan aplikasi langsung tinggi puncak sikloida sebelum beralih ke pembawa muatan dalam konduktor (Bab 9).</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan $E = V_0/d$ tetapi lupa mengganti $y_{\max} = 2R_c$ menjadi $d$ sehingga nilai $B_c$ meleset faktor $\sqrt{2}$.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Gerak Sikloid dan Hanyutan E × B</h2></summary>
-<p><strong>Catatan:</strong> Menyelesaikan secara eksak persamaan gerak partikel bermuatan di dalam medan listrik dan magnet homogen yang saling tegak lurus untuk syarat awal sembarang.</p>
+<summary><h2>Bab 9: Efek Hall Klasik dan Pengukuran Pembawa Muatan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan keseimbangan gaya Lorentz $\mathbf{E}_H + \mathbf{v}_d\times\mathbf{B} = 0$ di dalam pita konduktor dan semikonduktor untuk menentukan jenis, kerapatan, dan mobilitas pembawa muatan.</p>
+
   <details>
-  <summary><h3>A. Penurunan Eksak Lintasan Sikloid dari Diam</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan persamaan parametrik sikloid bagi muatan yang dilepas dari keadaan diam di dalam medan silang <strong>E</strong> ⊥ <strong>B</strong>.</p>
+  <summary><h3>A. Mekanisme Akumulasi Muatan dan Medan Hall Transversal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan terbentuknya beda potensial transversal ketika arus listrik melintasi medan magnet tegak lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan <em>x</em>(<em>t</em>) dan <em>y</em>(<em>t</em>) serta menggambarkan bentuk lengkungan sikloid berulang.</p>
-  <h4>Poin bahasan</h4><p>Medan <strong>E</strong> = <em>E</em> ŷ dan <strong>B</strong> = <em>B</em> ẑ; sistem persamaan diferensial terkopel untuk <em>v</em><sub>x</sub> dan <em>v</em><sub>y</sub>; solusi dari diam menghasilkan sikloid dengan puncak tinggi maksimum <em>y</em><sub>maks</sub> = 2<em>mE</em>/(<em>qB</em>²).</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi siklotron <em>ω</em><sub>c</sub> = <em>qB</em>/<em>m</em>; radius pembangkit <em>R</em> = <em>E</em>/(<em>B ω</em><sub>c</sub>) = <em>mE</em>/(<em>qB</em>²).</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>x</em>(<em>t</em>) = <em>R</em>(<em>ω</em><sub>c</sub><em>t</em> − sin <em>ω</em><sub>c</sub><em>t</em>); <em>y</em>(<em>t</em>) = <em>R</em>(1 − cos <em>ω</em><sub>c</sub><em>t</em>). Prosedur: (1) substitusi solusi harmonik <em>v</em><sub>y</sub> = <em>A</em> sin <em>ω</em><sub>c</sub><em>t</em>; (2) integralkan terhadap waktu; (3) terapkan syarat awal <em>x</em>(0) = <em>y</em>(0) = <em>v</em><sub>x</sub>(0) = <em>v</em><sub>y</sub>(0) = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika proton (<em>q</em>/<em>m</em> = 9,58 × 10⁷ C/kg) dilepas dari diam di dalam <em>E</em> = 500 ŷ V/m dan <em>B</em> = 0,020 ẑ T: <em>ω</em><sub>c</sub> = 1,92 × 10⁶ rad/s, <em>R</em> = 500 / (0,020 × 1,92 × 10⁶) ≈ 1,30 cm. Proton naik hingga tinggi maksimum 2<em>R</em> = <strong>2,60 cm</strong> lalu kembali menyentuh <em>y</em> = 0 sambil melompat maju sejauh 2π<em>R</em> ≈ 8,19 cm! Latihan: hitung kecepatan sesaat proton di puncak sikloid (<em>ω</em><sub>c</sub><em>t</em> = π).</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada medan homogen tak terbatas (dinding elektrode jauh dari 2<em>R</em>).</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi kasus khusus selektor kecepatan Bab 7 (ketika <em>v</em><sub>0</sub> = <em>E</em>/<em>B</em>). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira muatan yang dilepas dari diam di medan silang akan meluncur terus searah <strong>E</strong> (padahal ia hanya mencapai tinggi maksimum 2<em>R</em> lalu melengkung ke arah <strong>E</strong> × <strong>B</strong>!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan tegangan Hall $V_H = IB/(n|q|t)$ dan menjelaskan tanda polaritas untuk pembawa positif maupun negatif.</p>
+  <h4>Poin bahasan</h4><p>Gaya Lorentz membelokkan pembawa ke satu tepi pita; penumpukan muatan membentuk medan transversal $\mathbf{E}_H$; kesetimbangan tunak $q(\mathbf{E}_H + \mathbf{v}_d\times\mathbf{B}) = 0$; sejarah penemuan Edwin H. Hall (1879).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan Hall $V_H$ ($\mathrm{V}$), arus $I$ ($\mathrm{A}$), rapat pembawa $n$ ($\mathrm{m^{-3}}$), ketebalan pita $t$ ($\mathrm{m}$), lebar pita $w$ ($\mathrm{m}$). Rujukan: Hall (1879, Am. J. Math. 2, 287–292); Purcell &amp; Morin (2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) $E_H = v_d B$, (2) substitusi $v_d = I/(n|q|wt)$, (3) kalikan dengan lebar $w$ untuk memperoleh $V_H = E_H w = IB/(n|q|t)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita tembaga ($n = 8{,}49\times 10^{28}\,\mathrm{m^{-3}}$, $t = 0{,}50\,\mathrm{mm}$) dialiri arus $I = 5{,}0\,\mathrm{A}$ dalam $B = 0{,}60\,\mathrm{T}$. Tegangan Hall yang timbul hanya $V_H = 0{,}441\,\mu\mathrm{V}$. Latihan: Hitung tegangan Hall bila tembaga diganti semikonduktor tipe-$n$ dengan $n = 1{,}0\times 10^{22}\,\mathrm{m^{-3}}$ pada $I = 10\,\mathrm{mA}$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada model pembawa tunggal klasik (Drude); belum membahas efek Hall kuantum.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan gaya Lorentz mikroskopis (Bab 1C) dan keseimbangan medan silang (Bab 7A) ke pengukuran material nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tegangan Hall bergantung pada lebar pita $w$ (sebenarnya $w$ saling meniadakan; hanya ketebalan $t$ sejajar $\mathbf{B}$ yang muncul).</p>
   </details>
 
   <details>
-  <summary><h3>B. Kecepatan Hanyutan E × B: v_d = (E × B)/B²</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan kecepatan hanyutan rata-rata (<em>drift velocity</em>) tegak lurus terhadap baik <strong>E</strong> maupun <strong>B</strong>.</p>
+  <summary><h3>B. Koefisien Hall dan Identifikasi Tanda Pembawa Muatan</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan koefisien Hall $R_H$ untuk membedakan konduksi elektron (tipe-$n$) dan lubang (tipe-$p$).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung besar dan arah vektor kecepatan hanyutan <strong>v</strong><sub>d</sub> secara langsung dari perkalian silang.</p>
-  <h4>Poin bahasan</h4><p>Rumus umum <strong>v</strong><sub>d</sub> = (<strong>E</strong> × <strong>B</strong>)/<em>B</em>²; dekomposisi gerak menjadi putaran lingkaran murni di sekitar pusat pemandu yang melaju konstan dengan kecepatan <strong>v</strong><sub>d</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan hanyutan <strong>v</strong><sub>d</sub> [m/s]; besar <em>v</em><sub>d</sub> = <em>E</em>/<em>B</em> (saat <strong>E</strong> ⊥ <strong>B</strong>).</p>
-  <h4>Rumus &amp; prosedur</h4><p><strong>v</strong><sub>d</sub> = (<strong>E</strong> × <strong>B</strong>) / <em>B</em>². Prosedur: (1) pastikan satuan <em>E</em> [V/m] dan <em>B</em> [T]; (2) hitung arah <strong>E</strong> × <strong>B</strong>; (3) bagi dengan kuadrat besar medan <em>B</em>².</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk <strong>E</strong> = 500 ŷ V/m dan <strong>B</strong> = 0,020 ẑ T: <strong>E</strong> × <strong>B</strong> = (500 × 0,020)(ŷ × ẑ) = +10 x̂ V·T/m. Dibagi <em>B</em>² = 4,0 × 10⁻⁴ T², diperoleh <strong>v</strong><sub>d</sub> = <strong>+2,5 × 10⁴ x̂ m/s</strong>. Cek: <em>E</em>/<em>B</em> = 500/0,020 = 2,5 × 10⁴ m/s! Latihan: tentukan arah hanyutan jika arah <strong>B</strong> dibalik menjadi −ẑ.</p>
-  <h4>Batas Cakupan</h4><p>Rumus hanyutan non-relativistik ini menuntut syarat fisis <em>E</em> &lt; <em>cB</em> (sehingga <em>v</em><sub>d</sub> &lt; <em>c</em>).</p>
-  <h4>Keterkaitan</h4><p>Dasar dari fenomena hanyutan plasma dan magnetron sederhana. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menulis rumus hanyutan sebagai (<strong>B</strong> × <strong>E</strong>)/<em>B</em>² sehingga arahnya terbalik 180°.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menafsirkan tanda $R_H$ secara fisis dan menghitung konsentrasi pembawa $n$ atau $p$.</p>
+  <h4>Poin bahasan</h4><p>Definisi $R_H = E_y / (J_x B_z) = 1/(nq)$; tanda negatif untuk elektron ($q=-e$) dan positif untuk <em>hole</em> ($q=+e$); anomali tanda positif pada logam tertentu (mis. seng, kadmium) sebagai batas model elektron bebas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien Hall $R_H$ ($\mathrm{m^3\,C^{-1}}$ atau $\mathrm{\Omega\,m\,T^{-1}}$); hubungan dengan tegangan: $R_H = V_H t / (I B)$. Rujukan: Hall (1879, Am. J. Math. 2, 287–292); Purcell & Morin (2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: ukur $V_H$ pada beberapa nilai $I$ dan $B$, lakukan regresi linear $V_H$ terhadap $IB$, lalu tentukan $R_H = t\times \text{gradien}$ dan $n = 1/(e|R_H|)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel silikon setebal $t = 0{,}20\,\mathrm{mm}$ memberi $V_H = +12{,}5\,\mathrm{mV}$ pada $I = 2{,}0\,\mathrm{mA}$ dan $B = 0{,}40\,\mathrm{T}$. Diperoleh $R_H = +3{,}125\times 10^{-3}\,\mathrm{m^3\,C^{-1}}$ (tipe-$p$) dan $p = 2{,}00\times 10^{21}\,\mathrm{m^{-3}}$. Latihan: Jelaskan perubahan polaritas $V_H$ jika arah arus $I$ dan arah medan $B$ keduanya dibalik bersamaan.</p>
+  <h4>Batas Cakupan</h4><p>Model satu pita; tidak menurunkan rumus Hall dua pembawa ($\sigma_e, \sigma_h$) secara panjang.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Subbab 9A menjadi teknik karakterisasi semikonduktor standar.</p>
+  <h4>Kesalahan umum</h4><p>Salah menafsirkan anomali Hall positif pada logam sebagai bukti adanya positron bebas dalam kristal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Sifat Hanyutan E × B yang Independen Muatan dan Massa</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan keunikan fisis hanyutan <strong>E</strong> × <strong>B</strong> dibandingkan jenis hanyutan magnetik lainnya.</p>
+  <summary><h3>C. Sudut Hall, Mobilitas Pembawa, dan Model Drude</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan gaya Lorentz dengan hamburan tumbukan rata-rata $\tau$ untuk menghitung sudut Hall.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa ion positif dan elektron hanyut ke arah yang sama persis dengan kecepatan rata-rata sama.</p>
-  <h4>Poin bahasan</h4><p>Tidak adanya <em>q</em> dan <em>m</em> pada <strong>v</strong><sub>d</sub>; alasan geometris bahwa elektron berputar dengan arah dan jari-jari berbeda tetapi pusat pemandunya bergeser searah proton.</p>
-  <h4>Definisi &amp; notasi</h4><p>Arah arus neto hanyutan <strong>E</strong> × <strong>B</strong> pada plasma netral: <strong>J</strong> = <em>n q</em> (<strong>v</strong><sub>d+</sub> − <strong>v</strong><sub>d−</sub>) = 0!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: tulis persamaan gerak sikloid untuk +<em>e</em> dan −<em>e</em>, lalu ambil nilai rata-rata satu periode ⟨<strong>v</strong>⟩ untuk membuktikan keduanya menghasilkan (<strong>E</strong> × <strong>B</strong>)/<em>B</em>².</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam medan <strong>E</strong> = 500 ŷ V/m dan <strong>B</strong> = 0,020 ẑ T, baik proton maupun elektron sama-sama hanyut ke arah +x̂ pada laju rata-rata 2,5 × 10⁴ m/s! Bedanya, tinggi lompatan sikloid elektron (2<em>R</em><sub>e</sub> ≈ 14,2 μm) jauh lebih kecil dibanding proton (2<em>R</em><sub>p</sub> ≈ 2,60 cm). Latihan: mengapa plasma netral tetap bergerak bersama-sama tanpa memisahkan muatan saat mengalami hanyutan <strong>E</strong> × <strong>B</strong>?</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku tanpa tumbukan gas; tumbukan akan menghentikan elektron dan memicu arus melintang.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat konsep invariansi kerangka acuan Galilei (Bab 2E). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira ion positif hanyut ke +x̂ sedangkan elektron hanyut ke −x̂ di dalam medan silang tanpa tumbukan.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan $\tan\theta_H = \mu_H B = \omega_c\tau$ dan menghubungkan mobilitas ke konduktivitas.</p>
+  <h4>Poin bahasan</h4><p>Gaya gesek efektif $-m\mathbf{v}_d/\tau$; medan listrik total miring terhadap arah arus $\mathbf{J}$; mobilitas Hall $\mu_H = |q|\tau/m = |R_H|\sigma$; kondisi medan lemah ($\mu_H B \ll 1$) vs medan kuat ($\mu_H B \gg 1$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Mobilitas $\mu_H$ ($\mathrm{m^2\,V^{-1}\,s^{-1}}$), sudut Hall $\theta_H$ ($\mathrm{rad}$), waktu relaksasi $\tau$ ($\mathrm{s}$), konduktivitas $\sigma$ ($\mathrm{S\,m^{-1}}$). Rujukan: Hall (1879, Am. J. Math. 2, 287–292); Purcell & Morin (2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur resistivitas $\rho = 1/\sigma$ dan $R_H$, (2) hitung $\mu_H = |R_H|/\rho$, (3) hitung sudut Hall dari $\tan\theta_H = \mu_H B$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel InSb memiliki $\mu_H = 7{,}7\,\mathrm{m^2\,V^{-1}\,s^{-1}}$. Dalam medan $B = 0{,}50\,\mathrm{T}$, nilai $\omega_c\tau = \mu_H B = 3{,}85$ sehingga $\theta_H = 75{,}4^\circ$ (rezim medan kuat). Latihan: Bandingkan dengan tembaga ($\mu \approx 0{,}0043\,\mathrm{m^2\,V^{-1}\,s^{-1}}$) pada medan yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan faktor hamburan $r_H$ (rasio mobilitas Hall terhadap mobilitas <em>drift</em>) yang mendekati $1$.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan transisi antara hamburan dominan (konduktor) dan gerak siklotron bebas (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus $\sigma = ne\mu$ tanpa memastikan kesesuaian satuan $\mathrm{cm^2\,V^{-1}\,s^{-1}}$ vs $\mathrm{m^2\,V^{-1}\,s^{-1}}$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kasus Kecepatan Awal Tak Nol: Trokoid Memendek dan Memanjang</h3></summary>
-  <p><strong>Catatan:</strong> Menggeneralisasi solusi sikloid ketika partikel sudah memiliki kecepatan awal <strong>v</strong><sub>0</sub> saat masuk medan silang.</p>
+  <summary><h3>D. Sumber Galat Pengukuran: Tegangan Offset dan Efek Termoelektrik</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi gangguan eksperimental utama dalam pengukuran tegangan Hall laboratorium.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu mengklasifikasikan tiga bentuk trokoid berdasarkan rasio <em>v</em><sub>x0</sub> terhadap <em>v</em><sub>d</sub> = <em>E</em>/<em>B</em>.</p>
-  <h4>Poin bahasan</h4><p>Trokoid berpuncak tajam/sikloid (<em>v</em><sub>0</sub> = 0); garis lurus (<em>v</em><sub>x0</sub> = <em>v</em><sub>d</sub>); trokoid bergelombang/<em>curtate</em> (0 &lt; <em>v</em><sub>x0</sub> &lt; 2<em>v</em><sub>d</sub>); trokoid bersimpul/<em>prolate</em> (<em>v</em><sub>x0</sub> &lt; 0 atau &gt; 2<em>v</em><sub>d</sub>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan putar relatif <em>u</em> = |<strong>v</strong><sub>0</sub> − <strong>v</strong><sub>d</sub>|; jari-jari putar <em>r</em> = <em>mu</em>/(|<em>q</em>|<em>B</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pindah ke kerangka bergerak pada <strong>v</strong><sub>d</sub>; (2) hitung <strong>v</strong><sub>0</sub>′ = <strong>v</strong><sub>0</sub> − <strong>v</strong><sub>d</sub>; (3) tulis orbit lingkaran berjari-jari <em>r</em> = <em>m</em>|<strong>v</strong><sub>0</sub>′|/(|<em>q</em>|<em>B</em>); (4) tambahkan kembali translasi <strong>v</strong><sub>d</sub><em>t</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk <em>v</em><sub>d</sub> = 2,5 × 10⁴ m/s, jika partikel masuk searah +x̂ dengan <em>v</em><sub>0</sub> = 2,5 × 10⁴ m/s, <em>u</em> = 0 sehingga lintasannya lurus sempurna. Jika <em>v</em><sub>0</sub> = 1,0 × 10⁴ m/s, <em>u</em> = 1,5 × 10⁴ m/s sehingga membentuk gelombang halus tanpa simpul. Jika <em>v</em><sub>0</sub> = −1,0 × 10⁴ m/s, <em>u</em> = 3,5 × 10⁴ m/s &gt; <em>v</em><sub>d</sub> sehingga membentuk simpul berputar mundur! Latihan: berapa <em>v</em><sub>0</sub> agar lintasan tepat membentuk sikloid biasa tanpa melompat mundur?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada bidang <em>xy</em> tegak lurus <strong>B</strong>.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan Bab 7 (selektor kecepatan) dan Bab 8A (sikloid) dalam satu gambar besar. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lintasan sikloid hanya bisa berbentuk lengkungan setengah-roda yang menyentuh sumbu <em>x</em>.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu merancang prosedur pembalikan arus-medan 4-kuadran untuk mengisolasi $V_H$ murni.</p>
+  <h4>Poin bahasan</h4><p>Ketidaksejajaran posisi probe kontak (menyebabkan komponen resistif $V_{\mathrm{off}} \propto I$); efek Nernst dan Ettingshausen; prosedur rata-rata 4 kombinasi $(+I,+B), (+I,-B), (-I,+B), (-I,-B)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan Hall bersih: $V_H = \frac{1}{4}[V(+I,+B) - V(+I,-B) - V(-I,+B) + V(-I,-B)]$ ($\mathrm{V}$). Rujukan: Hall (1879, Am. J. Math. 2, 287–292); Purcell & Morin (2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: ambil empat pembacaan tegangan dengan jeda stabilisasi termal singkat, lalu terapkan kombinasi tanda di atas untuk menghilangkan offset resistif dan termoelektrik konstan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika data terukur adalah $V(+,+)=14{,}2\,\mathrm{mV}$, $V(+,-)=-10{,}8\,\mathrm{mV}$, $V(-,+)=-14{,}0\,\mathrm{mV}$, $V(-,-)=10{,}6\,\mathrm{mV}$, maka $V_H = 12{,}40\,\mathrm{mV}$ dan offset resistifnya sekitar $1{,}7\,\mathrm{mV}$. Latihan: Periksa apakah ada offset termoelektrik bebas-arus dalam data tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas geometri Van der Pauw secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan ketelitian eksperimen penentuan $R_H$ dari Subbab 9B.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur $V_H$ hanya pada satu arah arus dan medan sehingga offset <em>misalignment</em> terbaca sebagai tegangan Hall.</p>
   </details>
 
   <details>
-  <summary><h3>E. Intuisi Fisis Percepatan dan Perlambatan Tiap Setengah Siklus</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara kualitatif mengapa jari-jari kelengkungan di puncak sikloid lebih besar daripada di lembah.</p>
+  <summary><h3>E. Aplikasi: Sensor Efek Hall dan Pengukuran Medan Magnet</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan penggunaan efek Hall terbalik untuk mengukur kerapatan fluks magnetik $B$ dan arus tanpa kontak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menerangkan mekanisme hanyutan <strong>E</strong> × <strong>B</strong> tanpa memakai penurunan persamaan diferensial.</p>
-  <h4>Poin bahasan</h4><p>Ketika partikel bergerak naik searah <strong>E</strong>, energi kinetiknya bertambah sehingga kelajuan <em>v</em> dan jari-jari kelengkungan lokal <em>r</em> = <em>mv</em>/(<em>qB</em>) membesar; saat bergerak turun melawan <strong>E</strong>, ia melambat sehingga kelengkungannya kembali menajam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kaitan kualitatif <em>r</em><sub>lokal</sub> ∝ <em>v</em> dan <em>K</em> = <em>qE y</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penjelasan fisis: (1) lacak perubahan energi kinetik terhadap tinggi <em>y</em>; (2) hubungkan laju tinggi di puncak dengan jari-jari lengkung lebar; (3) hubungkan laju rendah di dasar dengan lengkungan tajam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di titik dasar sikloid (<em>y</em> = 0), kecepatan proton tepat nol sehingga kelengkungannya membentuk sudut lancip (<em>cusp</em>). Di puncak (<em>y</em> = 2<em>R</em>), lajunya mencapai maksimum 2<em>E</em>/<em>B</em> sehingga lintasan melebar ke samping (+x̂). Asimetri jari-jari inilah yang menyeret partikel terus maju ke samping! Latihan: jelaskan dengan argumen yang sama mengapa elektron (bermuatan negatif) tetap hanyut ke arah +x̂.</p>
-  <h4>Batas Cakupan</h4><p>Penjelasan kualitatif mendampingi pembuktian analitis Bab 8A.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan pemahaman intuitif gerak muatan pada medan tak seragam (Bab 16). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kelajuan partikel konstan sepanjang lintasan sikloid seperti halnya pada gerak melingkar murni.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih bahan sensor Hall (mis. GaAs, InSb) dan menjelaskan prinsip pengukur arus <em>clamp</em> DC.</p>
+  <h4>Poin bahasan</h4><p>Sensitivitas magnetik $S_B = V_H/B = I|R_H|/t$; kebutuhan arus eksitasi konstan; kompensasi temperatur; pemakaian pada tachometer, sensor posisi <em>brushless</em> DC, dan teslameter/gaussmeter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas sensor $S_B$ ($\mathrm{V\,T^{-1}}$ atau $\mathrm{mV\,mT^{-1}}$); linearitas rentang pengukuran. Rujukan: Hall (1879, Am. J. Math. 2, 287–292); Purcell & Morin (2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan arus kendali $I$, (2) kalibrasi $S_B$ pada medan referensi standar, (3) ukur $B = V_H / S_B$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Probe Hall GaAs memiliki sensitivitas $S_B = 100\,\mathrm{mV\,T^{-1}}$. Tegangan terukur $37{,}5\,\mathrm{mV}$ menunjukkan medan magnet $B = 0{,}375\,\mathrm{T}$. Latihan: Hitung sensitivitas $S_B$ sebuah probe InSb jika $R_H = -3{,}8\times 10^{-4}\,\mathrm{m^3\,C^{-1}}$, $t = 50\,\mu\mathrm{m}$, dan $I = 10\,\mathrm{mA}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian penguat diferensial CMOS dan koreksi drift elektronik penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok medan silang dalam bahan (Bab 9) sebelum beralih ke aplikasi instrumen ruang hampa (Bab 10–13).</p>
+  <h4>Kesalahan umum</h4><p>Memakai teslameter Hall tanpa memperhatikan orientasi normal permukaan probe terhadap garis medan $\mathbf{B}$.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 9: Medan Listrik dan Magnet Umum (E ∥ B serta Sudut Sembarang)</h2></summary>
-<p><strong>Catatan:</strong> Menyelesaikan kasus medan homogen dengan orientasi sudut sembarang antara E dan B melalui teknik dekomposisi paralel dan tegak lurus.</p>
+<summary><h2>Bab 10: Tabung Sinar Katoda (CRT) dan Defleksi Elektrostatik-Magnetik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan pemercepatan 1D (Bab 2), lintasan parabola 2D (Bab 3), dan kelengkungan magnetik (Bab 5) pada tabung sinar katoda (CRT) klasik beserta perbandingan defleksi elektrostatik terhadap defleksi magnetik.</p>
+
   <details>
-  <summary><h3>A. Gerak dalam Medan Sejajar E ∥ B: Heliks Pitch Membesar</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis partikel yang masuk miring ke dalam ruang bermedan listrik dan magnet yang searah.</p>
+  <summary><h3>A. Arsitektur Penembak Elektron dan Pemercepatan Anoda</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan komponen fungsional dari katoda termionik hingga berkas elektron terkolimasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menulis posisi <em>z</em>(<em>t</em>) yang dipercepat konstan sembari proyeksi bidang <em>xy</em> tetap melingkar seragam.</p>
-  <h4>Poin bahasan</h4><p>Kemandirian gerak sejajar (<em>a</em><sub>z</sub> = <em>qE</em>/<em>m</em>) terhadap gerak melingkar tegak lurus (<em>ω</em><sub>c</sub> = |<em>q</em>|<em>B</em>/<em>m</em>); jarak antar-lilitan heliks makin renggang setiap siklus.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>z</em>(<em>t</em>) = <em>z</em><sub>0</sub> + <em>v</em><sub>z0</sub><em>t</em> + ½(<em>qE</em>/<em>m</em>)<em>t</em>²; <em>P</em><sub>n</sub> = <em>z</em>(<em>nT</em><sub>c</sub>) − <em>z</em>((<em>n</em>−1)<em>T</em><sub>c</sub>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tetapkan sumbu <em>z</em> sejajar <strong>B</strong> dan <strong>E</strong>; (2) selesaikan gerak melingkar bidang <em>xy</em>; (3) selesaikan GLBB sumbu <em>z</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah ion bermuatan +<em>e</em> masuk pada bidang <em>xy</em> (<em>v</em><sub>z0</sub> = 0) dengan <em>v</em><sub>⊥</sub> ≠ 0 ke dalam medan sejajar <strong>E</strong> = <em>E</em> ẑ dan <strong>B</strong> = <em>B</em> ẑ. Pada putaran pertama ia maju sejauh <em>P</em><sub>1</sub> = ½<em>a</em><sub>z</sub><em>T</em><sub>c</sub>², sedangkan pada putaran kedua maju sejauh <em>P</em><sub>2</sub> = 3<em>P</em><sub>1</sub>, dan putaran ketiga <em>P</em><sub>3</sub> = 5<em>P</em><sub>1</sub> (deret bilangan ganjil Galileo!). Latihan: apakah jari-jari silinder heliks ikut membesar seiring waktu?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada rezim non-relativistik; bila <em>v</em><sub>z</sub> mendekati <em>c</em>, massa relativistik naik sehingga <em>ω</em><sub>c</sub> ikut menurun.</p>
-  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 3A dan Bab 6C. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira medan listrik sejajar <strong>B</strong> memperbesar jari-jari lingkaran heliks.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung laju keluaran elektron dari tegangan anoda $V_a$ dan memeriksa kelayakan rezim nonrelativistik.</p>
+  <h4>Poin bahasan</h4><p>Emisi termionik katoda; kisi kendali (Wehnelt) untuk modulasi intensitas; anoda pemercepat dan pemfokus; kolimasi celah; konversi $v_x = \sqrt{2eV_a/m_e}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan anoda $V_a$ ($\mathrm{V}$), laju aksial $v_x$ ($\mathrm{m\,s^{-1}}$), arus berkas $I_b$ ($\mathrm{A}$), daya tumbukan layar $P = I_b V_a$ ($\mathrm{W}$). Rujukan: Purcell & Morin (2013, Bab 6); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $K = e V_a$, (2) periksa $K \ll m_e c^2 = 511\,\mathrm{keV}$, (3) hitung $v_x = \sqrt{2eV_a/m_e}$, (4) hitung daya termal di fosfor layar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: CRT osiloskop bekerja pada $V_a = 2500\,\mathrm{V}$ dan $I_b = 0{,}40\,\mathrm{mA}$. Laju elektron adalah $v_x = 2{,}965\times 10^7\,\mathrm{m\,s^{-1}}$ ($\beta = 0{,}0989$, $\gamma = 1{,}0049$) dan daya berkas di layar $P = 1{,}00\,\mathrm{W}$. Latihan: Hitung kelajuan dan faktor $\gamma$ untuk tabung TV lama bertegangan $V_a = 25\,\mathrm{kV}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika pendaran fosfor atau emisi sinar-X sekunder secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 2B pada sistem instrumen vakum nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek relativistik pada CRT bertegangan sangat tinggi ($\ge 25\,\mathrm{kV}$) ketika $\gamma$ melampaui $1{,}05$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Dekomposisi Komponen E∥ dan E⊥ pada Sudut Sembarang</h3></summary>
-  <p><strong>Catatan:</strong> Memecah vektor medan listrik umum menjadi dua komponen ortogonal terhadap garis medan magnet <strong>B</strong>.</p>
+  <summary><h3>B. Pelat Defleksi Elektrostatik X-Y pada Osiloskop CRT</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan rumus simpangan parabola dua pasang pelat ortogonal untuk melukis gelombang di layar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memetakan soal sudut sembarang <em>φ</em> antara <strong>E</strong> dan <strong>B</strong> menjadi gabungan kasus Bab 8 dan Bab 9A.</p>
-  <h4>Poin bahasan</h4><p><strong>E</strong> = <strong>E</strong><sub>∥</sub> + <strong>E</strong><sub>⊥</sub>; <strong>E</strong><sub>∥</sub> menghasilkan percepatan konstan sepanjang <strong>B</strong>, sedangkan <strong>E</strong><sub>⊥</sub> menghasilkan hanyutan <strong>E</strong><sub>⊥</sub> × <strong>B</strong>/<em>B</em>².</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut <em>φ</em> antara <strong>E</strong> dan <strong>B</strong>; <em>E</em><sub>∥</sub> = <em>E</em> cos <em>φ</em>; <em>E</em><sub>⊥</sub> = <em>E</em> sin <em>φ</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) sejajarkan sumbu <em>z</em> dengan <strong>B</strong>; (2) letakkan bidang <strong>E</strong>–<strong>B</strong> pada bidang <em>yz</em> sehingga <strong>E</strong> = (0, <em>E</em><sub>y</sub>, <em>E</em><sub>z</sub>); (3) pisahkan persamaan sumbu <em>z</em> dari bidang <em>xy</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika <strong>B</strong> = 0,10 ẑ T dan <strong>E</strong> membentuk sudut 60° terhadap <strong>B</strong> dengan besar 1.000 V/m, maka <em>E</em><sub>∥</sub> = 500 V/m (mempercepat partikel di sumbu <em>z</em>) dan <em>E</em><sub>⊥</sub> = 866 V/m (mendorong hanyutan ke arah +x̂ sebesar 8.660 m/s). Latihan: hitung besar kecepatan hanyutan bila sudut <em>φ</em> = 30°.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada medan homogen seragam dan <em>E</em><sub>⊥</sub> &lt; <em>cB</em>.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh kasus medan konstan dari Bab 3 sampai Bab 9A. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan besar total <em>E</em> alih-alih <em>E</em><sub>⊥</sub> saat menghitung kecepatan hanyutan <strong>E</strong> × <strong>B</strong>.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menghitung simpangan layar $Y$ dan sensitivitas osiloskop terhadap perubahan $V_d$ maupun $V_a$.</p>
+  <h4>Poin bahasan</h4><p>Pasangan pelat vertikal dan horizontal; <em>trade-off</em> antara kecerahan layar ($V_a$ besar) dan sensitivitas defleksi ($S_E \propto 1/V_a$); konsep <em>post-deflection acceleration</em> (PDA).</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang pelat $L$ ($\mathrm{m}$), jarak pelat $d$ ($\mathrm{m}$), jarak ke layar $D$ ($\mathrm{m}$), simpangan $Y = \frac{V_d L}{2dV_a}\left(\frac{L}{2}+D\right)$ ($\mathrm{m}$). Rujukan: Purcell & Morin (2013, Bab 6); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan $y_{\mathrm{exit}} = V_d L^2/(4dV_a) \lt  d/2$, (2) hitung simpangan total $Y$ di layar, (3) tentukan faktor defleksi $1/S_E$ ($\mathrm{V\,cm^{-1}}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CRT Subbab 10A ($V_a = 2500\,\mathrm{V}$) dengan $L = 0{,}030\,\mathrm{m}$, $d = 0{,}012\,\mathrm{m}$, $D = 0{,}220\,\mathrm{m}$, dan $V_d = 180\,\mathrm{V}$, didapat $y_{\mathrm{exit}} = 1{,}350\,\mathrm{mm} \lt  6{,}0\,\mathrm{mm}$ dan $Y = 2{,}115\,\mathrm{cm}$. Latihan: Hitung tegangan maksimum $V_d$ sebelum berkas menyerempet tepi pelat.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan efek tepi pelat (dirujuk ke Bab 3E).</p>
+  <h4>Keterkaitan</h4><p>Merupakan aplikasi terpadu dari Bab 3A–3B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecek syarat $y_{\mathrm{exit}} \lt  d/2$ sehingga memperoleh simpangan teoretis yang mustahil lolos dari pelat.</p>
   </details>
 
   <details>
-  <summary><h3>C. Superposisi Hanyutan E × B dan Percepatan Paralel</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan tiga gerakan independen dalam ruang 3D: putaran siklotron, hanyutan melintang, dan percepatan aksial.</p>
+  <summary><h3>C. Defleksi Magnetik dengan Kumparan Yoke (CRT Layar Lebar)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pembelokan sudut lebar menggunakan medan magnetik transversal dari kumparan <em>yoke</em>.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menuliskan posisi lengkap <strong>r</strong>(<em>t</em>) partikel untuk medan homogen umum.</p>
-  <h4>Poin bahasan</h4><p>Penjumlahan vektor <strong>v</strong>(<em>t</em>) = <strong>v</strong><sub>c</sub>(<em>t</em>) + <strong>v</strong><sub>d</sub> + <strong>v</strong><sub>∥</sub>(<em>t</em>); tidak adanya saling-ganggu antar ketiga komponen dalam mekanika non-relativistik.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>v</strong><sub>d</sub> = (<strong>E</strong><sub>⊥</sub> × <strong>B</strong>)/<em>B</em>² = (<strong>E</strong> × <strong>B</strong>)/<em>B</em>² (identik karena <strong>E</strong><sub>∥</sub> × <strong>B</strong> = 0!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur sintesis: (1) hitung <strong>v</strong><sub>d</sub> langsung dari <strong>E</strong> × <strong>B</strong>/<em>B</em>²; (2) hitung posisi sumbu <em>z</em> dari GLBB <em>E</em><sub>∥</sub>; (3) tambahkan gerak melingkar relatif berfrekuensi <em>ω</em><sub>c</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Perhatikan betapa rapi rumus vektornya: bahkan ketika <strong>E</strong> tidak tegak lurus <strong>B</strong>, rumus (<strong>E</strong> × <strong>B</strong>)/<em>B</em>² secara otomatis hanya mengambil komponen tegak lurusnya! Latihan: verifikasi bahwa (<em>E</em><sub>∥</sub> b̂ + <strong>E</strong><sub>⊥</sub>) × <strong>B</strong> tepat sama dengan <strong>E</strong><sub>⊥</sub> × <strong>B</strong>.</p>
-  <h4>Batas Cakupan</h4><p>Batas validitas sama seperti Bab 9B.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pemikiran dalam menyusun kode integrator 3D pada Bab 17C. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Berusaha menghitung komponen <em>x</em>, <em>y</em>, <em>z</em> secara campur-aduk tanpa memanfaatkan basis sumbu <strong>B</strong>.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan simpangan layar untuk defleksi magnetik dan membandingkan penskalaan $V_a^{-1/2}$ terhadap $V_a^{-1}$.</p>
+  <h4>Poin bahasan</h4><p>Busur lingkaran berjari-jari $R = m_e v_x/(eB)$ dalam zona magnet sepanjang $L_m$; sudut keluar $\sin\theta_m = L_m/R$; keunggulan sudut defleksi besar dan ketergantungan lebih lemah pada $V_a$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang efektif yoke $L_m$ ($\mathrm{m}$), medan transversal $B$ ($\mathrm{T}$), simpangan kecil $Y_m \approx \frac{e B L_m}{m_e v_x}\left(\frac{L_m}{2} + D\right)$ ($\mathrm{m}$). Rujukan: Purcell & Morin (2013, Bab 6); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $R = \sqrt{2m_e V_a/e}/B$, (2) hitung $\theta_m = \arcsin(L_m/R)$, (3) hitung posisi layar eksak $Y_m = R(1 - \cos\theta_m) + D\tan\theta_m$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron $V_a = 10\,\mathrm{kV}$ ($v_x = 5{,}93\times 10^7\,\mathrm{m\,s^{-1}}$) melewati yoke $L_m = 0{,}040\,\mathrm{m}$ dengan $B = 2{,}0\,\mathrm{mT}$ menuju layar $D = 0{,}250\,\mathrm{m}$. Diperoleh $R = 0{,}169\,\mathrm{m}$, $\theta_m = 13{,}7^\circ$, dan $Y_m = 6{,}57\,\mathrm{cm}$. Latihan: Bandingkan perubahan simpangan jika $V_a$ dinaikkan $4\times$ pada defleksi magnetik vs elektrostatik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian pembangkit arus gigi gergaji induktif untuk yoke televisi.</p>
+  <h4>Keterkaitan</h4><p>Mengontraskan mekanisme Bab 3B (listrik) dan Bab 5A (magnetik) pada satu perangkat nyata.</p>
+  <h4>Kesalahan umum</h4><p>Memakai aproksimasi sudut kecil $\tan\theta \approx \theta$ ketika sudut defleksi yoke TV mencapai $45^\circ$–$55^\circ$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Invariansi Lintasan terhadap Translasi Sejajar v_d</h3></summary>
-  <p><strong>Catatan:</strong> Memperjelas struktur geometris lintasan umum dengan mengubah kerangka pengamat ke kecepatan hanyutan.</p>
+  <summary><h3>D. Batas Frekuensi dan Waktu Transit pada Defleksi Sinyal Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menilai distorsi fase dan pelemahan amplitudo ketika periode sinyal $V_d(t)$ mendekati waktu transit elektron.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami mengapa lintasan paling rumit di medan homogen selalu tampak sederhana dari kerangka bergerak.</p>
-  <h4>Poin bahasan</h4><p>Transformasi ke kerangka <em>S</em>′ yang bergerak pada <strong>v</strong><sub>d</sub> menghapus seluruh komponen medan listrik tegak lurus <strong>E</strong><sub>⊥</sub>′, menyisakan kasus heliks pitch membesar (Bab 9A).</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>E</strong>′ ≈ <strong>E</strong> + <strong>v</strong><sub>d</sub> × <strong>B</strong> = <strong>E</strong><sub>∥</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: substitusi <strong>v</strong> = <strong>v</strong>′ + <strong>v</strong><sub>d</sub> ke dalam persamaan gaya Lorentz untuk menghilangkan <strong>E</strong><sub>⊥</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam kerangka <em>S</em>′, partikel hanya merasakan medan sejajar <strong>E</strong><sub>∥</sub> dan <strong>B</strong>. Seluruh bentuk trokoid dan simpul rumit di laboratorium hanyalah proyeksi dari heliks dipercepat yang bergeser ke samping! Latihan: tuliskan syarat agar <strong>E</strong><sub>⊥</sub>′ tepat nol.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan Galilei untuk <em>v</em><sub>d</sub> ≪ <em>c</em>; transformasi eksak dibahas di Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Bab 2E dengan bukti aljabar yang utuh. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap perubahan kerangka acuan mengubah besar percepatan partikel di rezim Galilei.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menghitung waktu transit $\tau_t = L/v_x$ dan batas frekuensi osiloskop CRT sederhana.</p>
+  <h4>Poin bahasan</h4><p>Waktu transit elektron melintasi pelat; faktor penurunan sensitivitas $\mathrm{sinc}(\omega\tau_t/2)$; prinsip pelat defleksi gelombang berjalan (<em>traveling-wave deflection</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu transit $\tau_t = L/v_x$ ($\mathrm{s}$); sudut transit $\theta_t = \omega\tau_t$ ($\mathrm{rad}$); faktor redaman $|\sin(\theta_t/2)/(\theta_t/2)|$. Rujukan: Purcell & Morin (2013, Bab 6); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\tau_t = L/v_x$, (2) tentukan frekuensi saat sensitivitas turun ke $-3\,\mathrm{dB}$: $f_{-3\,\mathrm{dB}} \approx 0{,}443/\tau_t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada CRT Subbab 10A–10B ($L = 0{,}030\,\mathrm{m}$, $v_x = 2{,}965\times 10^7\,\mathrm{m\,s^{-1}}$), $\tau_t = 1{,}012\,\mathrm{ns}$ dan $f_{-3\,\mathrm{dB}} \approx 438\,\mathrm{MHz}$. Latihan: Hitung sensitivitas relatif tepat pada frekuensi $f = 1/\tau_t$.</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan kapasitansi parasitik rangkaian penggerak pelat.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep medan listrik berubah waktu (Bab 2E) ke batas kinerja instrumen CRT.</p>
+  <h4>Kesalahan umum</h4><p>Mengira layar CRT mampu melukis sinyal RF beberapa GHz secara akurat tanpa koreksi waktu transit.</p>
   </details>
 
   <details>
-  <summary><h3>E. Syarat Validitas Tanpa Radiasi Elektromagnetik</h3></summary>
-  <p><strong>Catatan:</strong> Menandai batas fisis di mana percepatan akibat gaya Lorentz mulai memancarkan energi gelombang EM.</p>
+  <summary><h3>E. Perisai Magnetik Mu-Metal dan Pengaruh Medan Bumi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pergeseran nol berkas elektron akibat medan magnetik bumi di sepanjang lintasan CRT.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mengetahui bahwa muatan yang dipercepat sebenarnya memancarkan daya radiasi amat kecil pada skala laboratorium dasar.</p>
-  <h4>Poin bahasan</h4><p>Penyebutan konseptual rumus Larmor (<em>P</em> ∝ <em>q</em>²<em>a</em>²) tanpa penurunan; verifikasi mengapa pada tegangan kV dan medan ~1 T, energi hilang per putaran elektron/proton dapat diabaikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Asumsi <strong>non-radiatif</strong>: energi hilang per siklus Δ<em>E</em><sub>rad</sub> ≪ <em>K</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan kualitatif: periksa apakah partikel berkecepatan mendekati cahaya dalam medan magnet sangat kuat; jika ya, rujuk Buku 05 dan Buku 08.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada siklotron proton berenergi rendah (~10 MeV), kehilangan energi akibat radiasi per putaran jauh di bawah 1 eV—sepenuhnya dapat diabaikan dibandingkan kenaikan energi puluhan keV dari celah RF! Latihan: mengapa radiasi menjadi jauh lebih penting bagi elektron daripada proton pada energi sama?</p>
-  <h4>Batas Cakupan</h4><p>Penurunan rumus Larmor dan potensial Liénard–Wiechert sepenuhnya milik Buku 05.</p>
-  <h4>Keterkaitan</h4><p>Jembatan langsung batas cakupan menuju Buku 05. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap hukum kekekalan energi mekanik tetap eksak tanpa syarat pada percepatan muatan ekstrem.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memperkirakan simpangan parasitik oleh medan $B_{\mathrm{bumi}} \approx 50\,\mu\mathrm{T}$ pada tabung tanpa perisai.</p>
+  <h4>Poin bahasan</h4><p>Gaya Lorentz kecil sepanjang seluruh tabung ($D \sim 0{,}30\,\mathrm{m}$); estimasi radius kelengkungan akibat $B_{\mathrm{bumi}}$; fungsi perisai paduan permeabilitas tinggi (mu-metal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpangan parasitik $Y_b \approx \frac{e B_{\mathrm{bumi}} L_{\mathrm{tab}}^2}{2 m_e v_x}$ ($\mathrm{m}$). Rujukan: Purcell & Morin (2013, Bab 6); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: hitung $Y_b$ untuk orientasi terburuk ($\mathbf{B}_{\mathrm{bumi}}\perp\mathbf{v}_x$) dan bandingkan terhadap resolusi garis layar ($\sim 0{,}5\,\mathrm{mm}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron $V_a = 1500\,\mathrm{V}$ ($v_x = 2{,}30\times 10^7\,\mathrm{m\,s^{-1}}$) menempuh panjang tabung $L_{\mathrm{tab}} = 0{,}30\,\mathrm{m}$ di medan $B_{\mathrm{bumi}} = 50\,\mu\mathrm{T}$. Pergeseran mencapai $Y_b = 1{,}72\,\mathrm{cm}$ tanpa perisai. Latihan: Hitung pergeseran jika tegangan anoda dinaikkan ke $15\,\mathrm{kV}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori magnetisasi domain bahan feromagnetik mu-metal.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan kesadaran kalibrasi laboratorium sebelum beralih ke spektrograf massa (Bab 11–12).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan pengaruh medan magnet latar kecil ketika panjang lintasan bebas partikel ringan sangat besar.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 10: Efek Hall dan Gerak Pembawa Muatan dalam Konduktor</h2></summary>
-<p><strong>Catatan:</strong> Membawa konsep medan silang dan keseimbangan gaya Lorentz dari ruang vakum ke dalam kawat logam dan semikonduktor nyata.</p>
+<summary><h2>Bab 11: Spektrograf Massa Pengantar: Thomson dan Dempster</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas dua arsitektur spektrograf massa perintis: metode parabola J. J. Thomson (1913) untuk ion bermassa-kecepatan beragam dan spektrograf magnetik 180° A. J. Dempster (1918).</p>
+
   <details>
-  <summary><h3>A. Eksperimen Lembaran Emas Edwin Hall (1879)</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri sejarah penemuan bahwa medan magnet mendorong pembawa muatan di dalam konduktor ke salah satu tepi pita logam.</p>
+  <summary><h3>A. Spektrograf Parabola Thomson (1913): Medan E dan B Sejajar</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan persamaan parabola $(z^2 \propto (q/m)y)$ yang memisahkan isotop sekaligus menghilangkan variasi kecepatan awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan setup eksperimen Hall 1879 dan alasan historis mengapa eksperimen ini membuktikan sifat gaya Lorentz pada arus listrik.</p>
-  <h4>Poin bahasan</h4><p>Kajian Edwin H. Hall di Johns Hopkins University (Oktober 1879) menggunakan pita lembaran emas di atas kaca; perdebatan dengan teks Maxwell apakah magnet menarik kawatnya atau arusnya; pengamatan defleksi galvanometer mantap yang berbalik ketika medan magnet dibalik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Arah arus konvensional <em>I</em> [A]; lebar pita <em>w</em> [m]; tebal pita <em>t</em> [m]; tegangan melintang Hall <em>V</em><sub>H</sub> [V].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksperimen klasik: (1) alirkan arus DC mantap sepanjang pita tipis; (2) tempatkan medan magnet tegak lurus permukaan pita; (3) ukur beda potensial di antara dua titik seberang yang awalnya sepotensial; (4) balik arah <strong>B</strong> untuk memverifikasi tanda tegangan ikut berbalik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hall berhasil mencatat simpangan galvanometer permanen menggunakan lembaran emas selebar ~2 cm dan panjang ~9 cm di antara kutub magnet—membuktikan secara langsung bahwa gaya magnetik bekerja pada <em>pembawa muatan</em> yang bergerak, bukan semata-mata pada kisi atom logam! Latihan: mengapa Hall memilih lembaran emas yang sangat tipis (ketebalan <em>t</em> amat kecil)?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada efek Hall klasik; efek Hall kuantum (von Klitzing 1980) berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keseimbangan medan silang vakum (Bab 7A) ke dalam benda padat. Sumber: Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245</p>
-  <h4>Kesalahan umum</h4><p>Mengira tegangan Hall merupakan arus induksi sementara akibat menyalakan magnet (padahal tegangan Hall bersifat mantap selama <em>I</em> dan <strong>B</strong> aktif!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan bahwa ion dengan $q/m$ sama namun kecepatan berbeda jatuh pada satu kurva parabola unik.</p>
+  <h4>Poin bahasan</h4><p>Konfigurasi medan $\mathbf{E} \parallel \mathbf{B}$ tegak lurus terhadap arah berkas awal $\mathbf{v}_0 = v_0\hat{\mathbf{i}}$; eliminasi $v_0$; penemuan isotop neon ($^{20}\mathrm{Ne}$ dan $^{22}\mathrm{Ne}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpangan listrik $y = \frac{qEL}{mv_0^2}(L/2 + D)$ ($\mathrm{m}$); simpangan magnetik $z = \frac{qBL}{mv_0}(L/2 + D)$ ($\mathrm{m}$). Sumber: Thomson (1897, Phil. Mag. 44, 293–316); Zangwill (2013, Bab 10); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Eliminasi $v_0$: dari $z$ diperoleh $v_0 = \frac{qBL}{mz}(L/2+D)$, substitusi ke $y$ menghasilkan $z^2 = \frac{q}{m}\frac{B^2 L(L/2+D)}{E} y$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua ion bermuatan tunggal jatuh pada $y = 1{,}00\,\mathrm{cm}$ dengan $z_{20} = 2{,}10\,\mathrm{cm}$ dan $z_{22} = 2{,}00\,\mathrm{cm}$, sehingga $m_{22}/m_{20} = (z_{20}/z_{22})^2 = 1{,}1025$. Latihan: Jelaskan mengapa pada kurva parabola Thomson tidak ada titik di pusat koordinat $(0,0)$.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada pendekatan simpangan kecil dan medan seragam koeksisten.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 3 (defleksi listrik) dan Bab 5 (defleksi magnetik) secara simultan dengan orientasi sejajar.</p>
+  <h4>Kesalahan umum</h4><p>Mengacaukan konfigurasi Thomson ($\mathbf{E}\parallel\mathbf{B}$) dengan filter kecepatan Wien ($\mathbf{E}\perp\mathbf{B}$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Keseimbangan Gaya Lorentz Melintang dan Tegangan Hall</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus tegangan Hall <em>V</em><sub>H</sub> = <em>IB</em>/(<em>net</em>) dari keseimbangan gaya listrik melintang terhadap gaya magnetik.</p>
+  <summary><h3>B. Spektrograf Magnetik 180° Dempster (1918)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pemisahan ion monokinetik hasil pemercepatan tegangan $V_a$ melalui lintasan setengah lingkaran magnetik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung besar tegangan Hall pada pita logam maupun semikonduktor dari data arus, medan, ketebalan, dan rapat pembawa.</p>
-  <h4>Poin bahasan</h4><p>Kecepatan hanyut <em>v</em><sub>d</sub> = <em>I</em>/(<em>n</em>|<em>q</em>|<em>wt</em>); kondisi setimbang <em>E</em><sub>H</sub> = <em>v</em><sub>d</sub><em>B</em>; substitusi <em>V</em><sub>H</sub> = <em>E</em><sub>H</sub><em>w</em> yang secara rapi menghilangkan lebar pita <em>w</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rapat pembawa muatan <em>n</em> [m⁻³]; tebal pita <em>t</em> [m]; muatan elementer <em>e</em> = 1,602 × 10⁻¹⁹ C.</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>V</em><sub>H</sub> = <em>I B</em> / (<em>n</em> |<em>q</em>| <em>t</em>). Prosedur: (1) pastikan ketebalan <em>t</em> sejajar garis medan <strong>B</strong>; (2) masukkan <em>I</em>, <em>B</em>, <em>n</em>, <em>t</em> dalam SI; (3) perhatikan bahwa <em>w</em> tidak memengaruhi besar <em>V</em><sub>H</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah pita tembaga (<em>n</em> ≈ 8,49 × 10²⁸ m⁻³) bertebal <em>t</em> = 1,0 mm dialiri arus <em>I</em> = 10 A di dalam medan magnet <em>B</em> = 0,50 T. Tegangan Hall yang timbul adalah <em>V</em><sub>H</sub> = (10 × 0,50) / (8,49 × 10²⁸ × 1,602 × 10⁻¹⁹ × 1,0 × 10⁻³) ≈ <strong>0,37 μV</strong>! Karena amat kecil di logam, sensor praktis dibuat dari semikonduktor (mis. GaAs/InSb) dengan <em>n</em> jutaan kali lebih kecil. Latihan: berapa <em>V</em><sub>H</sub> jika pita diganti semikonduktor dengan <em>n</em> = 10²² m⁻³ pada arus 1 mA?</p>
-  <h4>Batas Cakupan</h4><p>Model satu jenis pembawa muatan isotropik (Drude sederhana).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung dari rumus kesetimbangan <em>E</em> = <em>vB</em> (Bab 7A). Sumber: Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Memakai lebar pita <em>w</em> alih-alih ketebalan pita <em>t</em> (sisi sejajar <strong>B</strong>) dalam penyebut rumus <em>V</em><sub>H</sub>.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menurunkan diameter tumbukan $D_i = \frac{2}{B}\sqrt{\frac{2mV_a}{q}}$ dan jarak pisah antar-isotop.</p>
+  <h4>Poin bahasan</h4><p>Pemercepatan ion melalui celah $V_a$; pembelokan $180^\circ$ dalam medan $\mathbf{B}$ seragam; hubungan $m \propto D_i^2$; penyapuan $V_a$ atau $B$ untuk kolektor celah tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter orbit $D_i = 2r_L = \frac{2}{B}\sqrt{\frac{2mV_a}{q}}$ ($\mathrm{m}$); dispersi massa $\Delta D_i / \Delta m \approx D_i/(2m)$. Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $v = \sqrt{2qV_a/m}$, (2) substitusi ke $D_i = 2mv/(qB)$, (3) selisih posisi $\Delta D = D_2 - D_1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion $^{6}\mathrm{Li}^+$ dan $^{7}\mathrm{Li}^+$ dipercepat oleh $V_a = 1500\,\mathrm{V}$ ke dalam $B = 0{,}20\,\mathrm{T}$. Diperoleh $D_6 = 13{,}64\,\mathrm{cm}$ dan $D_7 = 14{,}74\,\mathrm{cm}$ (terpisah $1{,}10\,\mathrm{cm}$). Latihan: Hitung tegangan $V_a$ baru yang menggeser posisi $^{7}\mathrm{Li}^+$ tepat ke lokasi awal $^{6}\mathrm{Li}^+$.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan sebaran energi termal awal ion dari sumber filamen.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung hasil Bab 2B dan Bab 5A ke instrumen spektroskopi isotop.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan jari-jari $r_L$ alih-alih diameter $2r_L$ untuk jarak antara celah masuk dan pelat detektor.</p>
   </details>
 
   <details>
-  <summary><h3>C. Koefisien Hall dan Penentuan Tanda Pembawa Muatan</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana polaritas tegangan Hall membedakan pembawa muatan negatif dari pembawa muatan positif.</p>
+  <summary><h3>C. Sifat Pemfokusan Arah Orde Pertama pada Sudut 180°</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa berkas ion sedikit divergen tetap memfokus kembali setelah menempuh sudut $180^\circ$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan tanda muatan pembawa berdasarkan arah arus konvensional, arah medan magnet, dan sisi pita yang bermuatan lebih tinggi.</p>
-  <h4>Poin bahasan</h4><p>Definisi koefisien Hall <em>R</em><sub>H</sub> = 1/(<em>nq</em>) = <em>E</em><sub>y</sub>/(<em>J</em><sub>x</sub><em>B</em><sub>z</sub>); elektron bergerak berlawanan arah arus konvensional namun terdorong ke <strong>sisi pita yang sama</strong> dengan muatan positif, sehingga polaritas tegangannya tepat terbalik!</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien Hall <em>R</em><sub>H</sub> [m³·C⁻¹]; rapat arus <em>J</em><sub>x</sub> = <em>I</em>/(<em>wt</em>) [A/m²].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) jika pembawa positif bergerak ke +x̂ dalam <strong>B</strong> = +ẑ, gaya ke −ŷ → tepi −ŷ bermuatan positif; (2) jika elektron bergerak ke −x̂ dalam <strong>B</strong> = +ẑ, gaya <em>q</em>(<strong>v</strong> × <strong>B</strong>) = (−<em>e</em>)(−x̂ × ẑ) = −ŷ → tepi −ŷ bermuatan <em>negatif</em>!; (3) ukur voltmeter untuk membedakan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sebagian besar logam (tembaga, emas, natrium), koefisien Hall bernilai negatif, membuktikan elektron bebas sebagai pembawa muatan utama. Anehnya, pada seng dan berilium, <em>R</em><sub>H</sub> bernilai positif (tanda konduksi <em>hole</em> yang baru dipahami lewat teori pita kuantum!). Latihan: jika pita tembaga dialiri arus ke kanan (+x̂) dan <strong>B</strong> menunjuk keluar kertas (+ẑ), tepi atas atau tepi bawah yang berpotensial lebih tinggi?</p>
-  <h4>Batas Cakupan</h4><p>Interpretasi tanda positif pada logam menuntut teori pita zat padat (di luar cakupan elektrodinamika klasik).</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan konsep arah gaya muatan negatif dari Bab 2B. Sumber: Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap elektron dan pembawa positif terdorong ke tepi pita yang berlawanan (keduanya terdorong ke tepi yang <em>sama</em>, hanya tanda muatan terkumpulnya yang berbeda!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung pelebaran garis detektor $\Delta D_a \approx r_L\alpha_d^2$ akibat sudut masuk $\alpha_d$.</p>
+  <h4>Poin bahasan</h4><p>Geometri tali busur lingkaran berdiameter $2r_L\cos\alpha_d$; ketiadaan suku linier $\mathcal{O}(\alpha_d)$; peran lebar celah masuk dan sudut divergensi maksimum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut divergensi masuk $\alpha_d$ ($\mathrm{rad}$); aberasi sudut orde kedua $\Delta D_a = 2r_L(1 - \cos\alpha_d) \approx r_L\alpha_d^2$ ($\mathrm{m}$). Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti: ion bersudut $\pm\alpha_d$ memotong garis detektor di $x = 2r_L\cos\alpha_d \approx 2r_L - r_L\alpha_d^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $r_L = 10{,}0\,\mathrm{cm}$ dan $\alpha_d = 3{,}0^\circ = 0{,}0524\,\mathrm{rad}$, lebar bayangan fokus hanya $\Delta D_a = 0{,}274\,\mathrm{mm}$. Latihan: Hitung sudut divergensi maksimum agar $\Delta D_a \le 0{,}10\,\mathrm{mm}$ pada $r_L = 15\,\mathrm{cm}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup pemfokusan bidang equatorial (radial).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan keunggulan arsitektur setengah lingkaran Dempster dan Bainbridge.</p>
+  <h4>Kesalahan umum</h4><p>Mengira divergensi sudut kecil memperlebar garis secara linier terhadap $\alpha_d$ di semua sudut sektor magnetik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbedaan Respons Elektron versus Hole di Semikonduktor</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan secara ringkas perilaku semikonduktor tipe-<em>n</em> dan tipe-<em>p</em> di dalam sensor Hall.</p>
+  <summary><h3>D. Sensitivitas terhadap Sebaran Energi dan Kebutuhan Vakum</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis faktor pengganggu berupa energi awal $\Delta K$ dan tumbukan gas sisa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa semikonduktor doped menghasilkan tegangan Hall jauh lebih besar daripada logam.</p>
-  <h4>Poin bahasan</h4><p>Rapat pembawa <em>n</em> di semikonduktor ~10²⁰–10²³ m⁻³ (bandingkan logam ~10²⁸ m⁻³); ketergantungan sensitivitas sensor pada 1/(<em>nt</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Semikonduktor tipe-<em>n</em> (<em>R</em><sub>H</sub> &lt; 0) dan tipe-<em>p</em> (<em>R</em><sub>H</sub> &gt; 0).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: hitung rasio <em>V</em><sub>H,semi</sub> / <em>V</em><sub>H,logam</sub> = <em>n</em><sub>logam</sub> / <em>n</em><sub>semi</sub> untuk arus, tebal, dan medan yang sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan mengurangi rapat pembawa dari ~10²⁹ m⁻³ (logam) menjadi ~10²² m⁻³ (semikonduktor), tegangan Hall melonjak hingga sekitar 10⁷ kali lipat, dari mikrovolt yang sulit dibaca menjadi puluhan milivolt hingga volt! Latihan: sebutkan mengapa suhu memengaruhi hasil pembacaan sensor Hall semikonduktor.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fisika sambungan <em>p–n</em> maupun dinamika mobilitas pembawa campuran secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan konsep fisika dasar ke perangkat ukur medan magnet (Bab 17B). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap nilai <em>n</em> pada semikonduktor selalu konstan terhadap perubahan suhu.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membandingkan pelebaran garis akibat $\Delta V_a/V_a$ terhadap jarak pisah dua isotop berdekatan.</p>
+  <h4>Poin bahasan</h4><p>Propagasi $\Delta D_E / D = \Delta V_a / (2V_a)$; syarat pemisahan $\Delta m / m > \Delta V_a / V_a$; kebutuhan jalur bebas rata-rata $\lambda_{\mathrm{mfp}} \gg \pi r_L$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat pemisahan energi: $\Delta V_a / V_a \lt  \Delta m / m$ (mengabaikan lebar celah). Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\Delta m/m$ target, (2) bandingkan dengan stabilitas catu daya $\Delta V_a/V_a$ plus sebaran energi awal, (3) pastikan vakum memadai ($\sim 10^{-4}\,\mathrm{Pa}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk memisahkan massa $100\,u$ dan $101\,u$ ($\Delta m/m = 1\%$), fluktuasi tegangan total wajib jauh di bawah $1\%$ (mis. $\lt 0{,}1\%$). Latihan: Tentukan batas $\Delta V_a$ dalam volt jika $V_a = 2000\,\mathrm{V}$ dan $\Delta m/m = 0{,}005$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain pompa turbomolekuler atau vakum ultra-tinggi (UHV).</p>
+  <h4>Keterkaitan</h4><p>Menjadi motivasi langsung bagi selektor kecepatan Wien pada spektrograf Bainbridge (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan sebaran energi awal ion pada sumber pelepasan gas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Aplikasi Sensor Hall Modern (Gaussmeter hingga Otomotif)</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan berbagai pemanfaatan praktis efek Hall dalam pengukuran medan magnet dan deteksi posisi tanpa kontak.</p>
+  <summary><h3>E. Perbandingan Arsitektur Thomson vs Dempster</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kelebihan, keterbatasan, dan keluaran data antara spektrograf parabola dan magnetik $180^\circ$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan prinsip kerja probe Gaussmeter dan sakelar posisi Hall.</p>
-  <h4>Poin bahasan</h4><p>Gaussmeter (pengukuran linear <em>V</em><sub>H</sub> ∝ <em>B</em>); sensor kecepatan roda/poros engkol otomotif; deteksi tutup layar laptop; sakelar tanpa keausan mekanis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sensitivitas magnetik sensor Hall [mV/T] atau [V/T].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penggunaan Gaussmeter: (1) lakukan <em>zeroing</em> jauh dari magnet; (2) arahkan permukaan probe tegak lurus garis medan <strong>B</strong> agar pembacaan maksimum; (3) catat polaritas untuk mengetahui kutub utara/selatan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat memeriksa kuat medan magnet pada gap spektrometer massa atau magnet permanen neodimium, teknisi memutar probe Hall hingga nilai tegangan mencapai puncak maksimum; sudut di mana pembacaan tepat nol menunjukkan garis medan sejajar permukaan probe. Latihan: mengapa probe Hall harus tipis dan kecil untuk memetakan medan magnet yang tidak homogen?</p>
-  <h4>Batas Cakupan</h4><p>Kalibrasi non-linear dan kompensasi suhu pabrik tidak dibahas secara rinci.</p>
-  <h4>Keterkaitan</h4><p>Dipakai sebagai alat ukur pendukung pada laboratorium Bab 17B. Sumber: Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira probe Hall membaca besar total medan magnet terlepas dari sudut kemiringannya terhadap garis medan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih arsitektur yang paling sesuai untuk identifikasi rasio $q/m$ kualitatif maupun kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Skala linear vs kuadratik terhadap $m$; sensitivitas terhadap distribusi kecepatan sumber; pelat foto vs kolektor Faraday cup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter evaluasi: orientasi medan, dispersi posisi terhadap massa, syarat sumber ion, dan rezim pemakaian. Rujukan: Thomson (1897, Phil. Mag. 44, 293–316); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: periksa jenis sumber ion (polikinetik vs monokinetik), kebutuhan linearitas skala, dan efisiensi kolektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk sumber lucutan gas berkecepatan lebar, metode Thomson tetap menghasilkan parabola tajam, sementara Dempster memerlukan sumber monokinetik. Latihan: Susun matriks keputusan untuk memisahkan isotop lithium dari sumber ionisasi permukaan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas spektrometer massa kuadrupol RF maupun trap ion Fourier (FT-ICR).</p>
+  <h4>Keterkaitan</h4><p>Menghantar langsung ke spektrograf Bainbridge (Bab 12).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan metode Thomson selalu lebih rendah nilainya dibanding Dempster tanpa memperhitungkan toleransinya terhadap sebaran kecepatan.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 11: Eksperimen Klasik J. J. Thomson (1897): Mengukur e/m Elektron</h2></summary>
-<p><strong>Catatan:</strong> Merekonstruksi salah satu eksperimen paling monumental dalam fisika yang menggabungkan Bab 4 (defleksi listrik) dan Bab 7 (medan silang) untuk menyingkap identitas elektron.</p>
+<summary><h2>Bab 12: Spektrograf Massa Bainbridge, Resolusi, dan Isotop</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan filter kecepatan Wien (Bab 7) di depan ruang pembelokan magnetik 180° (Bab 11) menjadi spektrograf massa Bainbridge (1933) dengan skala massa linear terhadap posisi detektor.</p>
+
   <details>
-  <summary><h3>A. Latar Sinar Katode dan Tabung Vakum Thomson</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konteks sejarah perdebatan apakah sinar katode berupa gelombang eter atau berkas partikel bermuatan.</p>
+  <summary><h3>A. Arsitektur Gabungan Selektor Wien dan Magnet 180°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan hubungan linear antara posisi tumbukan $D = 2r_L$ dan rasio massa-muatan $m/q$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami mengapa tingkat kevakuman tinggi menjadi kunci keberhasilan Thomson pada 1897 setelah peneliti sebelumnya gagal melihat defleksi listrik.</p>
-  <h4>Poin bahasan</h4><p>Struktur tabung sinar katode Thomson: katode pemancar, anode berkolimator celah ganda, ruang pelat defleksi sejajar (dikombinasikan kumparan magnet luar), dan layar berpendar dengan skala ukur; efek gas sisa yang mengionisasi dan menetralkan medan pelat pada percobaan Hertz sebelumnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tekanan vakum rendah [Pa]; beda potensial pemercepat <em>V</em><sub>acc</sub> [V]; panjang pelat <em>L</em> [m].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksperimen dua tahap: (1) evakuasi tabung hingga vakum tinggi; (2) tembakkan berkas terkolimasi melewati pelat listrik dan kumparan magnet.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada vakum buruk, ion-ion gas sisa berkumpul di pelat elektrode dan menyaring medan listrik eksternal sehingga sinar katode tampak tidak membelok oleh listrik. Dengan pompa vakum lebih baik pada 1897, Thomson akhirnya mengamati defleksi elektrostatik yang jelas dan konsisten! Latihan: mengapa kolom anode berlubang dua diperlukan sebelum berkas masuk ke pelat?</p>
-  <h4>Batas Cakupan</h4><p>Analisis mengabaikan efek termal emisi filamen dan fokus lensa elektrostatik modern.</p>
-  <h4>Keterkaitan</h4><p>Menjadi aplikasi nyata terpadu dari Bab 3, Bab 4, dan Bab 7. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070</p>
-  <h4>Kesalahan umum</h4><p>Mengira Thomson mengukur muatan elektron <em>e</em> dan massa elektron <em>m</em><sub>e</sub> secara terpisah (Thomson hanya mengukur <em>rasio</em> <em>e</em>/<em>m</em><sub>e</sub>; muatan <em>e</em> baru diukur terpisah oleh Millikan!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung diameter lintasan dan jarak pisah antar-isotop secara eksak pada spektrograf Bainbridge.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1 selektor kecepatan $v_s = E/B_1$; Tahap 2 ruang magnet $B_2$ membelokkan ion menjadi setengah lingkaran berdiameter $D = 2mv_s/(|q|B_2)$; kasus $B_1 = B_2 = B$ memberi $D = 2mE/(|q|B^2)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter tumbukan $D = \frac{2 m E}{|q| B_1 B_2}$ ($\mathrm{m}$); CODATA 2022: $u = 1{,}66053906892\times 10^{-27}\,\mathrm{kg}$. Rujukan: Bainbridge & Jordan (1936, Phys. Rev. 50, 282).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $v_s = E/B_1$, (2) hitung $D_1$ dan $D_2$, (3) selisih posisi $\Delta D = \frac{2(m_2 - m_1)v_s}{|q|B_2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ion $^{20}\mathrm{Ne}^+$ dan $^{22}\mathrm{Ne}^+$ pada $E = 6{,}0\times 10^4\,\mathrm{V\,m^{-1}}$, $B_1 = B_2 = 0{,}25\,\mathrm{T}$ ($v_s = 2{,}40\times 10^5\,\mathrm{m\,s^{-1}}$) menghasilkan $D_{20} = 39{,}80\,\mathrm{cm}$, $D_{22} = 43{,}78\,\mathrm{cm}$, dan $\Delta D = 3{,}980\,\mathrm{cm}$. Latihan: Hitung jarak pisah untuk ion $^{35}\mathrm{Cl}^+$ dan $^{37}\mathrm{Cl}^+$ pada alat yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi ion bermuatan tunggal ($q = +e$); kasus bermuatan ganda dibahas pada Subbab 12D.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan secara utuh Bab 7A dan Bab 11B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus kuadratik Dempster ($D \propto \sqrt{m}$) untuk spektrograf Bainbridge yang sebenarnya linear ($D \propto m$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Tahap 1: Defleksi Elektrostatik Murni</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan kembali persamaan gerak parabola Bab 4 untuk memperoleh satu persamaan yang mengandung <em>e</em>/<em>m</em> dan kelajuan <em>v</em>.</p>
+  <summary><h3>B. Daya Pisah (Resolving Power) dan Lebar Celah Detektor</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus daya pisah massa $R_m = m/\Delta m_{\min}$ dari geometri celah dan dispersi linear.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan sudut defleksi <em>θ</em> ≈ (<em>e E L</em>)/(<em>m v</em>²) dan simpangan layar <em>Y</em> dari geometri tabung.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran sudut <em>θ</em> pada layar; fakta bahwa satu pengukuran defleksi listrik saja menyisakan dua variabel tak diketahui (<em>e</em>/<em>m</em> dan <em>v</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang pelat <em>L</em> [m]; jarak ke layar <em>D</em> [m]; simpangan <em>Y</em> [m].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>e</em>/<em>m</em> = (<em>Y v</em>²) / [<em>E L</em> (<em>L</em>/2 + <em>D</em>)].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika berkas hanya dibelokkan oleh medan listrik, kita tahu arah muatannya negatif tetapi belum tahu apakah berkas itu amat ringan (<em>m</em> kecil) atau amat lambat (<em>v</em> kecil). Diperlukan tahap kedua untuk menentukan <em>v</em> secara independen! Latihan: tuliskan besaran apa saja yang harus diukur langsung menggunakan mistar dan voltmeter.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada pendekatan sudut kecil tan <em>θ</em> ≈ <em>θ</em>.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung hasil Bab 4B. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070</p>
-  <h4>Kesalahan umum</h4><p>Menghitung <em>e</em>/<em>m</em> hanya dari defleksi listrik menggunakan tebakan kecepatan sembarang.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menentukan lebar celah maksimum agar dua isotop berdekatan atau isobar masih terpisah jelas.</p>
+  <h4>Poin bahasan</h4><p>Kriteria pemisahan puncak dasar-ke-dasar; hubungan $R_m = D / (2s)$ untuk celah selebar $s$; kontribusi pita kecepatan $\Delta v/v_s$ dari filter Wien.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya pisah massa $R_m = m/\Delta m$ (tak berdimensi); dispersi massa linear $dD/dm = D/m$. Rujukan: Bainbridge & Jordan (1936, Phys. Rev. 50, 282); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\Delta D = D(\Delta m/m)$, (2) bandingkan dengan $\Delta D_{\mathrm{tot}} = s_e + s_d + r_L\alpha_d^2 + D(\Delta v/v_s)$, (3) puncak terpisah bila $\Delta D > \Delta D_{\mathrm{tot}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $D = 40{,}0\,\mathrm{cm}$ dan lebar profil puncak efektif $0{,}40\,\mathrm{mm}$, maka $R_m = 400 / 0{,}40 = 1000$. Latihan: Hitung $R_m$ minimum untuk memisahkan doublet isobar $^{14}\mathrm{N}_2^+$ ($28{,}0061\,u$) dan $^{12}\mathrm{C}^{16}\mathrm{O}^+$ ($27{,}9949\,u$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optika ion pemfokusan ganda (Mattauch–Herzog) secara terperinci.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung dari analisis resolusi filter Wien (Bab 7C) dan aberasi sudut (Bab 11C).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lebar berkas akibat pita kecepatan sisa $\Delta v/v_s$ yang keluar dari filter Wien.</p>
   </details>
 
   <details>
-  <summary><h3>C. Tahap 2: Kompensasi Medan Silang v = E/B</h3></summary>
-  <p><strong>Catatan:</strong> Menyalakan medan magnet tegak lurus untuk mengembalikan bintik cahaya ke posisi awal tepat di tengah layar.</p>
+  <summary><h3>C. Spektrograf Sektor Magnetik dan Pemfokusan Barber</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas geometri $180^\circ$ ke sektor magnetik sudut $\Phi_m$ (mis. $60^\circ$ atau $90^\circ$) yang lebih ringkas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menggabungkan syarat lurus <em>v</em> = <em>E</em>/<em>B</em> ke dalam persamaan tahap 1 untuk mengisolasi rasio |<em>e</em>|/<em>m</em><sub>e</sub>.</p>
-  <h4>Poin bahasan</h4><p>Kelebihan metode titik nol (<em>null method</em>): kita tidak perlu mengukur simpangan magnetik terpisah selama posisi bintik kembali tepat ke titik nol awal; penentuan kelajuan sinar katode yang ternyata sekitar sepersepuluh kecepatan cahaya!</p>
-  <h4>Definisi &amp; notasi</h4><p>Medan penyeimbang <em>B</em> [T]; kecepatan terukur <em>v</em> = <em>E</em>/<em>B</em> [m/s].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Substitusi <em>v</em> = <em>E</em>/<em>B</em> ke rumus tahap 1: |<em>e</em>|/<em>m</em><sub>e</sub> = (<em>Y E</em>) / [<em>B</em>² <em>L</em> (<em>L</em>/2 + <em>D</em>)], atau bila <em>V</em><sub>acc</sub> diketahui: |<em>e</em>|/<em>m</em><sub>e</sub> = <em>E</em>² / (2 <em>V</em><sub>acc</sub> <em>B</em>²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan tegangan pemercepat <em>V</em><sub>acc</sub> = 2.000 V, medan listrik <em>E</em> = 2,0 × 10⁴ V/m, dan medan magnet penyeimbang <em>B</em> = 7,5 × 10⁻⁴ T: diperoleh <em>v</em> = <em>E</em>/<em>B</em> ≈ <strong>2,67 × 10⁷ m/s</strong> (~8,9% kecepatan cahaya) dan rasio |<em>e</em>|/<em>m</em><sub>e</sub> = (2,67 × 10⁷)² / (2 × 2.000) ≈ <strong>1,78 × 10¹¹ C/kg</strong>! Latihan: hitung persen selisih hasil ini terhadap nilai CODATA 2022.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan koreksi relativistik (pada 2 kV, koreksinya &lt; 0,4%).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi gabungan langsung Bab 3B, Bab 4B, dan Bab 7A. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme</p>
-  <h4>Kesalahan umum</h4><p>Lupa menguadratkan nilai <em>B</em> dalam rumus |<em>e</em>|/<em>m</em><sub>e</sub> = <em>E</em>²/(2<em>V</em><sub>acc</sub><em>B</em>²).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan aturan pemfokusan geometris Barber untuk penempatan sumber dan detektor di luar magnet.</p>
+  <h4>Poin bahasan</h4><p>Aturan garis lurus Barber: sumber, pusat kelengkungan magnet, dan detektor segaris; keunggulan sektor $60^\circ$ yang jauh lebih ringkas dan ekonomis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut sektor magnet $\Phi_m$ ($\mathrm{rad}$); jarak objek-citra simetris $l_1 = l_2 = r_L \cot(\Phi_m/2)$. Rujukan: Bainbridge & Jordan (1936, Phys. Rev. 50, 282); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pilih sudut sektor $\Phi_m$, (2) hitung $l = r_L\cot(\Phi_m/2)$, (3) tempatkan sumber dan detektor pada jarak $l$ dari batas kutub.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada magnet sektor simetris $60^\circ$ dengan $r_L = 20{,}0\,\mathrm{cm}$, jarak sumber dan detektor adalah $l = 20\cot(30^\circ) = 34{,}64\,\mathrm{cm}$. Latihan: Verifikasi bahwa pada $\Phi_m = 180^\circ$ diperoleh $l = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menyajikan aturan geometris orde pertama untuk batas kutub tegak lurus berkas.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan evolusi praktis dari desain klasik $180^\circ$ ke spektrometer laboratorium modern.</p>
+  <h4>Kesalahan umum</h4><p>Meletakkan detektor terlalu dekat dengan tepi kutub magnet $60^\circ$ tanpa mengikuti aturan Barber.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan Hasil 1897 terhadap Nilai CODATA 2022</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan angka historis Thomson (1897) dengan nilai acuan mutakhir NIST/CODATA 2022 untuk memahami kemajuan metrologi.</p>
+  <summary><h3>D. Gangguan Ion Bermuatan Ganda dan Fragmen Molekul</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis munculnya sinyal pada posisi massa efektif $m/2$ akibat ion bermuatan ganda ($Z \ge 2$).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung selisih relatif antara hasil eksperimen klasik dan standar modern serta mengartikan mengapa |<em>e</em>|/<em>m</em><sub>e</sub> ~ 1.836 kali lebih besar daripada ion hidrogen.</p>
-  <h4>Poin bahasan</h4><p>Nilai historis Thomson (<em>m</em>/<em>e</em> ≈ 10⁻⁷ g/emu, setara <em>e</em>/<em>m</em> ≈ 0,8–1,0 × 10¹¹ C/kg, masih meleset hampir faktor 2 akibat keterbatasan alat) versus nilai NIST/CODATA 2022 (−<em>e</em>/<em>m</em><sub>e</sub> = −1,75882000838(55) × 10¹¹ C·kg⁻¹); kesimpulan radikal Thomson bahwa korpuskula (elektron) ribuan kali lebih ringan dari atom hidrogen!</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif = |nilai ukur − nilai acuan| / nilai acuan × 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) samakan satuan ke C/kg; (2) hitung rasio terhadap <em>e</em>/<em>m</em><sub>p</sub> ≈ 9,58 × 10⁷ C/kg; (3) tafsirkan bahwa partikel penyusun atom bersifat universal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rasio (<em>e</em>/<em>m</em><sub>e</sub>)/(<em>e</em>/<em>m</em><sub>p</sub>) = (1,7588 × 10¹¹)/(9,5788 × 10⁷) ≈ <strong>1.836</strong>. Hasil luar biasa ini membuktikan bahwa bahan katode logam apa pun (aluminium, besi, platina) memancarkan partikel fundamental yang sama persis! Latihan: sebutkan mengapa Thomson awalnya mengira rasio yang besar mungkin juga berasal dari muatan <em>e</em> yang amat besar.</p>
-  <h4>Batas Cakupan</h4><p>Perlu verifikasi eksperimen Millikan (1909–1913) untuk memastikan muatan elektron sama besar dengan muatan ion hidrogen.</p>
-  <h4>Keterkaitan</h4><p>Menutup rangkaian eksperimen klasik sebelum beralih ke aplikasi CRT (Bab 12). Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme</p>
-  <h4>Kesalahan umum</h4><p>Menyangka nilai <em>e</em>/<em>m</em><sub>e</sub> yang diperoleh Thomson 1897 langsung akurat sampai tiga angka signifikan seperti buku teks modern.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membedakan isotop sejati dari artefak ion bermuatan ganda berdasarkan rasio $m/Z$.</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan diameter terhadap $m/q$; tumpang tindih $^{16}\mathrm{O}_2^+$ ($32$) vs $^{16}\mathrm{O}^+$ ($16$) dan $^{20}\mathrm{Ne}^{2+}$ ($10$); deteksi puncak setengah-bilangan bulat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Posisi efektif $D(m, Z) = \frac{2 m v_s}{Z e B_2}$; rasio massa terhadap muatan $m/Z$ ($\mathrm{u\,e^{-1}}$). Rujukan: Bainbridge & Jordan (1936, Phys. Rev. 50, 282); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: periksa keberadaan pasangan puncak pada $m/2$ dan cari puncak setengah-bilangan bulat (seperti $m/Z = 10{,}5$) sebagai penanda ion bermuatan ganda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada alat Bainbridge Subbab 12A ($D_{20} = 39{,}80\,\mathrm{cm}$), ion $^{22}\mathrm{Ne}^{2+}$ muncul di $D = 21{,}89\,\mathrm{cm}$ (setara posisi massa $11$). Latihan: Tentukan posisi tumbukan ion $^{14}\mathrm{N}^{2+}$ dan $^{12}\mathrm{C}^+$ serta nilai $m/Z$ masing-masing.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fragmentasi kimia organik (MS/MS).</p>
+  <h4>Keterkaitan</h4><p>Menjaga ketelitian pembacaan spektrum nyata dari rumus Bainbridge Subbab 12A.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan setiap garis pada detektor pasti mewakili ion bermuatan tunggal ($Z=+1$).</p>
   </details>
 
   <details>
-  <summary><h3>E. Sumber Galat Eksperimen Klasik dan Mitigasinya</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis sumber ketidakpastian nyata dalam tabung praktikum pengukuran <em>e</em>/<em>m</em>.</p>
+  <summary><h3>E. Kalibrasi Massa Presisi dan Defek Massa Nuklir</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kemampuan pemisahan doublet massa Bainbridge terhadap pengukuran energi ikat inti.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memetakan minimal empat sumber galat sistematis pada alat ukur <em>e</em>/<em>m</em> dan cara menguranginya.</p>
-  <h4>Poin bahasan</h4><p>Medan magnet Bumi (~30–60 μT yang sebanding dengan ~5–10% dari medan kumparan lemah!); medan tepi pelat listrik; ketidakseragaman medan magnet koil Helmholtz; kesalahan paralaks saat membaca skala layar fluoresen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Medan magnet bersih <strong>B</strong><sub>net</sub> = <strong>B</strong><sub>koil</sub> + <strong>B</strong><sub>Bumi</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur mitigasi: (1) orientasikan sumbu tabung agar medan Bumi sejajar atau mudah dikompensasi; (2) lakukan pengukuran dengan membalik arus kumparan (+<em>I</em> dan −<em>I</em>) lalu ambil rata-ratanya; (3) periksa panjang efektif pelat <em>L</em><sub>eff</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika medan koil uji hanya 0,75 mT (750 μT) dan medan magnet Bumi tegak lurus berkas sebesar 45 μT, galat medan saja sudah mencapai 45/750 = <strong>6%</strong>—yang karena masuk kuadrat (<em>B</em>²) dapat menggeser nilai <em>e</em>/<em>m</em> hingga ~12%! Latihan: bagaimana membalik arah <strong>B</strong> dan <strong>E</strong> secara serentak membantu menghilangkan bias posisi nol?</p>
-  <h4>Batas Cakupan</h4><p>Membantu analisis praktikum fisika dasar tingkat universitas.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis ketidakpastian umum pada Bab 17B. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan medan magnet Bumi saat menghitung <em>e</em>/<em>m</em> dengan kumparan lemah di bawah 1 mT.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung defek massa $\Delta m$ dan energi ikat dari selisih posisi garis tipis.</p>
+  <h4>Poin bahasan</h4><p>Presisi tinggi Bainbridge & Jordan (1936) dalam menguji $E = mc^2$; pemisahan doublet isobar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi massa CODATA 2022: $1\,u\,c^2 = 931{,}49410372\,\mathrm{MeV}$. Rujukan: Bainbridge & Jordan (1936, Phys. Rev. 50, 282); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur $\Delta D$ terhadap garis standar $^{12}\mathrm{C}^+$ ($12{,}000000\,u$), (2) hitung $\Delta m = m_{\mathrm{ref}}(\Delta D/D_{\mathrm{ref}})$, (3) konversi ke $\mathrm{MeV}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Selisih massa antara $^2\mathrm{H}_2^+$ ($4{,}028204\,u$) dan $^4\mathrm{He}^+$ ($4{,}002603\,u$) adalah $\Delta m = 0{,}025601\,u$, setara $23{,}85\,\mathrm{MeV}$. Latihan: Jika $D(^4\mathrm{He}^+) = 20{,}00\,\mathrm{cm}$, hitung jarak pisah fisik kedua garis doublet dalam $\mathrm{mm}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori reaksi fusi inti (milik cabang Fisika Nuklir dan Partikel).</p>
+  <h4>Keterkaitan</h4><p>Menutup blok spektrograf massa (Bab 11–12) dengan jembatan ke fisika inti eksperimental.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan massa isotop ke bilangan bulat $A$ saat menghitung energi ikat inti.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 12: Tabung Sinar Katode (CRT) dan Kendali Berkas Elektron</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan seluruh prinsip percepatan 1D (Bab 3) dan defleksi 2D (Bab 4 &amp; Bab 5) pada perangkat ikonik abad ke-20: osiloskop dan layar CRT.</p>
+<summary><h2>Bab 13: Prinsip Siklotron Klasik: Dee, Resonansi, dan Ekstraksi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan sifat isokronisme nonrelativistik (Bab 5B) dan medan listrik bolak-balik (Bab 2E) pada desain siklotron klasik Ernest O. Lawrence dan M. Stanley Livingston (1932).</p>
+
   <details>
-  <summary><h3>A. Pistol Elektron dan Percepatan Termionik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana berkas elektron padat dan terfokus dibentuk dari filamen panas sebelum masuk ke pelat defleksi.</p>
+  <summary><h3>A. Geometri Dua Elektroda Dee dan Mekanisme Resonansi RF</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana sumber tegangan bolak-balik berfrekuensi tetap mempercepat ion secara berulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menguraikan fungsi katode, kisi kendali (Wehnelt), anode fokus, dan anode pemercepat.</p>
-  <h4>Poin bahasan</h4><p>Emisi termionik filamen tungsten berlapis oksida; pengaturan kecerahan melalui tegangan kisi negatif; perhitungan kecepatan elektron keluar anode pemercepat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tegangan anode pemercepat <em>V</em><sub>acc</sub> [V]; arus berkas <em>I</em><sub>b</sub> [μA–mA].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>v</em><sub>x</sub> = √(2<em>e V</em><sub>acc</sub> / <em>m</em><sub>e</sub>). Prosedur: (1) pastikan <em>V</em><sub>acc</sub> tidak masuk rezim relativistik kuat; (2) hitung daya berkas <em>P</em> = <em>V</em><sub>acc</sub> · <em>I</em><sub>b</sub> yang berubah menjadi cahaya dan panas di layar fosfor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada osiloskop analog dengan <em>V</em><sub>acc</sub> = 2.000 V dan arus berkas 0,1 mA: kelajuan elektron keluar pistol adalah <em>v</em><sub>x</sub> ≈ 2,65 × 10⁷ m/s, dan daya yang mengenai layar hanya 0,2 W. Pada tabung TV berwarna (<em>V</em><sub>acc</sub> ≈ 25 kV), elektron mendekati ~30% kecepatan cahaya sehingga membutuhkan sedikit koreksi relativistik dan kaca depan bertimbal untuk meredam sinar-X lemah! Latihan: mengapa seluruh bagian dalam CRT harus divakumkan?</p>
-  <h4>Batas Cakupan</h4><p>Optika lensa fokus elektrostatik (lensa Einzel) hanya dibahas secara kualitatif.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung percepatan 1D Bab 3B. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap perubahan tegangan kisi kendali (kecerahan) mengubah kecepatan berkas elektron secara drastis (kecerahan diatur oleh <em>jumlah</em> elektron per detik, bukan energinya!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan kondisi resonansi $f_{\mathrm{RF}} = f_c$ dan melacak pertambahan jari-jari orbit.</p>
+  <h4>Poin bahasan</h4><p>Sangkar Faraday di dalam tiap dee ($\mathbf{E} = 0$); medan RF hanya di celah antar-dee; percepatan dua kali tiap putaran penuh ($2|q|V_{\mathrm{dee}}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi RF $f_{\mathrm{RF}}$ ($\mathrm{Hz}$), tegangan puncak dee $V_{\mathrm{dee}}$ ($\mathrm{V}$), pertambahan energi per putaran $\Delta K_1 = 2|q|V_{\mathrm{dee}}$ ($\mathrm{J}$). Rujukan: Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan $f_{\mathrm{RF}} = |q|B/(2\pi m)$, (2) pada tumbukan celah ke-$k$, $K_k = k|q|V_{\mathrm{dee}}$, (3) $r_k = \sqrt{2mK_k}/(|q|B) \propto \sqrt{k}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Siklotron proton dengan $B = 1{,}50\,\mathrm{T}$ memerlukan $f_{\mathrm{RF}} = 22{,}868\,\mathrm{MHz}$. Jika $V_{\mathrm{dee}} = 40\,\mathrm{kV}$, ion memperoleh $80\,\mathrm{keV}$ tiap putaran. Latihan: Hitung perbandingan jarak celah lintasan antara putaran ke-1–2 vs putaran ke-99–100.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada siklotron klasik nonrelativistik; tidak membahas synchrotron (milik Buku 08).</p>
+  <h4>Keterkaitan</h4><p>Memadukan sifat isokronisme Bab 5B dengan osilasi tegangan Bab 2E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kecepatan ion bertambah di dalam rongga dee (di dalam dee, ion hanya dibelokkan oleh $\mathbf{B}$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Pelat Defleksi Elektrostatik Vertikal dan Horizontal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan susunan dua pasang pelat tegak lurus pada osiloskop analog untuk menggambar grafik <em>V</em>(<em>t</em>).</p>
+  <summary><h3>B. Energi Kinetik Maksimum dan Jumlah Putaran Ekstraksi</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan energi keluar maksimum $K_{\max}$ yang sepenuhnya ditentukan oleh $B$ dan jari-jari kutub $R$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung simpangan vertikal <em>Y</em> dari tegangan sinyal input dan geometri pelat CRT.</p>
-  <h4>Poin bahasan</h4><p>Pasangan pelat vertikal (<em>y</em>) menggeser berkas sesuai tegangan sinyal ukur; pasangan pelat horizontal (<em>x</em>) digerakkan tegangan gigi gergaji (<em>time base</em>); mengapa pelat vertikal dipasang lebih dekat ke pistol (sensitivitas lebih besar karena <em>D</em> lebih panjang!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sensitivitas defleksi <em>S</em> = [<em>L</em>(<em>L</em>/2 + <em>D</em>)] / (2 <em>d V</em><sub>acc</sub>) [m/V].</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>Y</em> = <em>S</em> · <em>V</em><sub>p</sub>. Prosedur: (1) identifikasi jarak pusat pelat ke layar (<em>L</em>/2 + <em>D</em>); (2) pastikan <em>V</em><sub>p</sub> tidak membelokkan berkas hingga menabrak tepi pelat; (3) jumlahkan sumbu <em>x</em> dan <em>y</em> secara independen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada CRT osiloskop dengan <em>V</em><sub>acc</sub> = 2.000 V, <em>L</em> = 3,0 cm, <em>d</em> = 0,80 cm, <em>D</em> = 25 cm, dan tegangan pelat <em>V</em><sub>p</sub> = 40 V: simpangan pada layar adalah <em>Y</em> = (0,03 × 40 × 0,265) / (2 × 0,008 × 2.000) ≈ <strong>9,94 mm ≈ 1,0 cm</strong>! Latihan: mengapa sinyal listrik yang disapu pelat horizontal berbentuk gigi gergaji?</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada sudut defleksi kecil (osiloskop tabung panjang).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung Bab 4B dan Bab 4D. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira kedua pasang pelat defleksi memiliki sensitivitas sama persis (padahal jarak <em>D</em> ke layar berbeda).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membuktikan $K_{\max}$ bebas dari $V_{\mathrm{dee}}$, sedangkan jumlah putaran berbanding terbalik dengannya.</p>
+  <h4>Poin bahasan</h4><p>Batas ekstraksi $r_k = R$; rumus $K_{\max} = q^2 B^2 R^2 / (2m)$; <em>trade-off</em> tegangan dee tinggi vs rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari maksimum dee $R$ ($\mathrm{m}$), energi maksimum $K_{\max}$ ($\mathrm{MeV}$), jumlah putaran $N = K_{\max}/(2|q|V_{\mathrm{dee}})$. Rujukan: Lawrence & Livingston (1932, Phys. Rev. 40, 19–35); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $K_{\max} = q^2 B^2 R^2 / (2m)$, (2) konversi ke $\mathrm{MeV}$, (3) hitung $N = K_{\max}/(2|q|V_{\mathrm{dee}})$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton pada $B = 1{,}50\,\mathrm{T}$, $R = 0{,}450\,\mathrm{m}$, dan $V_{\mathrm{dee}} = 40\,\mathrm{kV}$ mencapai $K_{\max} = 21{,}822\,\mathrm{MeV}$ setelah $N \approx 273$ putaran. Latihan: Hitung $K_{\max}$ untuk deuteron ($^2\mathrm{H}^+$) dan alfa ($^4\mathrm{He}^{2+}$) pada magnet yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan koreksi relativistik yang mulai signifikan sekitar $20\,\mathrm{MeV}$ (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menjadi parameter desain dasar yang diuji batas validitasnya pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menggandakan $V_{\mathrm{dee}}$ menggandakan $K_{\max}$ (padahal hanya memangkas jumlah putaran menjadi separuhnya).</p>
   </details>
 
   <details>
-  <summary><h3>C. Koil Defleksi Magnetik pada Tabung Televisi Lama</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kelebihan defleksi magnetik terhadap defleksi elektrostatik untuk layar lebar bersudut besar.</p>
+  <summary><h3>C. Pemfokusan Lemah (Weak Focusing) oleh Medan Sedikit Melengkung</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa garis medan magnet yang sedikit cembung ke luar menjaga ion di bidang tengah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung sudut belok magnetik berkas elektron yang melewati kumparan <em>yoke</em> sepanjang <em>L</em><sub>m</sub>.</p>
-  <h4>Poin bahasan</h4><p>Pada TV CRT lebar (sudut belok hingga 90°–110°), pelat listrik akan membutuhkan tegangan sangat besar dan tabung sangat panjang; koil magnetik memungkinkan sudut defleksi besar dengan tabung pendek.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang efektif koil <em>L</em><sub>m</sub> [m]; jari-jari lengkung lokal <em>r</em> = <em>mv</em>/(<em>eB</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pendekatan sudut kecil: sin <em>θ</em> ≈ <em>L</em><sub>m</sub>/<em>r</em> = <em>e B L</em><sub>m</sub> / (<em>m v</em>) = <em>B L</em><sub>m</sub> √(<em>e</em>/(2<em>mV</em><sub>acc</sub>)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Perhatikan ketergantungan pada tegangan pemercepat: defleksi magnetik hanya melemah seperti 1/√<em>V</em><sub>acc</sub>, jauh lebih lambat dibanding defleksi listrik yang melemah seperti 1/<em>V</em><sub>acc</sub>! Itulah sebabnya tabung TV bertegangan tinggi (25 kV) selalu memilih koil magnetik. Latihan: mengapa osiloskop frekuensi tinggi (MHz) tetap lebih menyukai pelat elektrostatik dibanding koil magnetik?</p>
-  <h4>Batas Cakupan</h4><p>Koreksi geometri layar datar (<em>pincushion distortion</em>) di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5A (orbit magnetik) ke rekayasa layar historis. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira koil magnetik selalu lebih unggul dari pelat listrik (induktansi koil menghambat perubahan arus cepat di frekuensi MHz!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menafsirkan tanda gaya pemulih vertikal $F_z$ ketika medan $B$ sedikit melemah ke arah jari-jari besar.</p>
+  <h4>Poin bahasan</h4><p>Komponen radial $B_r \ne 0$ di luar $z = 0$; gaya $q v_\phi B_r$ mengarahkan ion kembali ke $z = 0$; indeks medan $0 \lt  n_f \lt  1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks medan $n_f = -\frac{r}{B}\frac{\partial B}{\partial r}$ (tak berdimensi); frekuensi osilasi vertikal $\nu_z = \sqrt{n_f}$. Rujukan: Lawrence & Livingston (1932, Phys. Rev. 40, 19–35); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: pastikan $\partial B/\partial r \lt  0$ ($n_f > 0$) untuk fokus vertikal dan $n_f \lt  1$ untuk fokus radial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $B$ turun $2\%$ saat $r$ naik dari $0{,}20\,\mathrm{m}$ ke $0{,}40\,\mathrm{m}$, maka $n_f \approx 0{,}02$, menghasilkan gaya pemulih vertikal halus. Latihan: Jelaskan mengapa medan yang meningkat ke luar ($dB/dr > 0$) bersifat defokus vertikal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemfokusan kuat kuadrupol (Buku 08).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi dinamika 3D siklotron di luar bidang datar 2D ideal.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan medan magnet siklotron nyata dibuat $100\%$ seragam tanpa gradien radial kecil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Jarak Tempuh Bebas Elektron dan Masalah Vakum</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara fisika mengapa tabung CRT tidak boleh kemasukan udara meski hanya sedikit.</p>
+  <summary><h3>D. Deflektor Elektrostatik untuk Ekstraksi Berkas</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pemisahan berkas keluar dari orbit terakhir menuju tabung target eksperimen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu mengaitkan panjang lintasan elektron <em>L</em><sub>tabung</sub> dengan konsep jarak tempuh bebas rata-rata (<em>mean free path</em>).</p>
-  <h4>Poin bahasan</h4><p>Tumbukan elektron dengan molekul nitrogen/oksigen menyebarkan berkas (bintik kabur), menurunkan intensitas, dan dapat merusak filamen panas melalui oksidasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak tempuh bebas rata-rata <em>λ</em><sub>mfp</sub> [m] berbanding terbalik terhadap tekanan gas <em>p</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat operasional CRT: <em>λ</em><sub>mfp</sub> ≫ <em>L</em><sub>tabung</sub> (tekanan biasanya &lt; 10⁻⁴ Pa pada tabung CRT tertutup).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tekanan atmosfer (10⁵ Pa), elektron hanya melaju sub-mikrometer sebelum menabrak molekul udara! Dengan menurunkan tekanan hingga 10⁻⁴ Pa (satu per miliar atmosfer), jarak tempuh bebasnya melompat menjadi puluhan meter—jauh melampaui panjang tabung ~0,4 m. Latihan: apa gejala visual pada layar CRT bila kerapatan vakumnya mulai bocor?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika gas kuantitatif secara penuh (ranah Termodinamika &amp; Fisika Statistik).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali dengan kegagalan vakum sebelum Thomson 1897 (Bab 11A). Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070</p>
-  <h4>Kesalahan umum</h4><p>Mengira tujuan vakum di CRT hanya untuk mencegah suara bising atau korosi kaca.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menghitung besar medan listrik deflektor untuk meluruskan berkas pada radius $R$.</p>
+  <h4>Poin bahasan</h4><p>Pembatalan sebagian gaya magnetik di celah ekstraksi; pelat septum tipis bertegangan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Medan ekstraksi karakteristik $E_{\mathrm{ext}} \sim 0{,}1\text{–}0{,}15\,v_{\max} B$ ($\mathrm{V\,m^{-1}}$). Rujukan: Lawrence & Livingston (1932, Phys. Rev. 40, 19–35); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $v_{\max} = qBR/m$, (2) tentukan fraksi pembatalan gaya sentripetal agar berkas keluar melewati septum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton $21{,}82\,\mathrm{MeV}$ ($v_{\max} = 6{,}46\times 10^7\,\mathrm{m\,s^{-1}}$) dalam $B = 1{,}50\,\mathrm{T}$ memiliki $v_{\max}B = 9{,}70\times 10^7\,\mathrm{V\,m^{-1}}$; deflektor praktis memakai $\sim 1{,}0\text{–}1{,}5\times 10^7\,\mathrm{V\,m^{-1}}$. Latihan: Hitung jarak pisah antar-putaran terakhir pada siklotron Subbab 13B.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ekstraksi <em>stripping foil</em> ion negatif $\mathrm{H}^-$.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus penuh operasi siklotron klasik dari injeksi sampai ekstraksi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap deflektor elektrostatik harus membalik $100\%$ gaya magnetik secara seketika.</p>
   </details>
 
   <details>
-  <summary><h3>E. Peralihan Sejarah dari CRT ke Layar Datar Modern</h3></summary>
-  <p><strong>Catatan:</strong> Menutup bab CRT dengan perspektif teknologi yang jujur dan menempatkan peran historisnya dalam fisika.</p>
+  <summary><h3>E. Mengapa Elektron Tidak Dapat Dipercepat dengan Siklotron Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan melalui perbandingan massa diam mengapa siklotron klasik gagal untuk elektron.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami alasan teknis mengapa LCD/OLED menggantikan CRT sekaligus mengapa fisika kendali berkas tetap hidup di mikroskop elektron dan mesin litografi.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan ukuran/bobot, konsumsi daya, radiasi sinar-X bremsstrahlung lemah pada tegangan tinggi, serta warisan teknik defleksi berkas di instrumen laboratorium (SEM, TEM, penulisan berkas elektron).</p>
-  <h4>Definisi &amp; notasi</h4><p>Radiasi <em>bremsstrahlung</em> saat elektron cepat dihentikan tiba-tiba oleh layar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi teknologi: bandingkan volume, tegangan operasi, efisiensi daya, dan keselamatan terhadap aplikasi spesifik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Walaupun layar televisi CRT telah punah di rumah tangga, teknologi pistol elektron dan koil defleksi magnetik yang persis sama masih menjadi jantung dari mikroskop elektron pemindai (SEM) untuk melihat permukaan nanometer! Latihan: sebutkan dua keuntungan teknis layar LCD/OLED dibandingkan CRT.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas cara kerja semikonduktor OLED/LCD (ranah Fisika Zat Padat dan Elektronika).</p>
-  <h4>Keterkaitan</h4><p>Menutup bab aplikasi elektron menuju aplikasi ion berat (spektrometer massa Bab 13). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira seluruh materi fisika defleksi berkas elektron menjadi usang setelah TV tabung tidak diproduksi lagi.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menunjukkan pada energi berapa elektron mengalami pergeseran frekuensi siklotron sebesar $5\%$.</p>
+  <h4>Poin bahasan</h4><p>Energi diam elektron ($0{,}511\,\mathrm{MeV}$) yang $1836\times$ lebih kecil dari proton ($938{,}3\,\mathrm{MeV}$); kenaikan cepat faktor $\gamma$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang energi pada galat $\Delta f / f = \delta$: $K = mc^2\left(\frac{1}{1-\delta} - 1\right)$ ($\mathrm{MeV}$). Rujukan: Lawrence & Livingston (1932, Phys. Rev. 40, 19–35); Griffiths (2023, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: substitusikan $\delta = 0{,}05$ ($\gamma = 1{,}0526$) untuk elektron dan proton lalu bandingkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penurunan frekuensi $5\%$ dicapai elektron pada $K = 26{,}9\,\mathrm{keV}$, sedangkan proton baru pada $K = 49{,}4\,\mathrm{MeV}$. Latihan: Hitung energi proton pada penurunan frekuensi sebesar $1\%$.</p>
+  <h4>Batas Cakupan</h4><p>Solusi bagi elektron (betatron, synchrotron) diarahkan ke Buku 08.</p>
+  <h4>Keterkaitan</h4><p>Menjadi penghubung langsung menuju analisis defasing relativistik pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan elektron gagal dipercepat karena muatannya kecil, padahal penyebabnya adalah massa diamnya yang kecil.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 13: Spektrograf dan Spektrometer Massa Pengantar</h2></summary>
-<p><strong>Catatan:</strong> Menggabungkan percepatan listrik (Bab 3), selektor kecepatan (Bab 7), dan lintasan setengah lingkaran magnetik (Bab 5) untuk memisahkan atom dan isotop berdasarkan rasio massa terhadap muatan.</p>
+<summary><h2>Bab 14: Batas Nonrelativistik dan Defasing pada Siklotron</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi kapan isokronisme Bab 5B dan siklotron Bab 13 runtuh akibat peningkatan $\gamma m$, menghitung akumulasi pergeseran fase per putaran, dan menunjuk arah solusinya tanpa merambah desain akselerator lanjut (Buku 08).</p>
+
   <details>
-  <summary><h3>A. Sejarah Spektrograf Massa Aston (1919) dan Dempster (1918)</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri bagaimana gaya Lorentz membuka pintu penemuan isotop stabil di awal abad ke-20.</p>
+  <summary><h3>A. Frekuensi Siklotron Relativistik</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ketergantungan energi terhadap frekuensi orbit dari $d(\gamma m\mathbf{v})/dt = q\mathbf{v}\times\mathbf{B}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami lompatan dari parabola sinar positif Thomson menuju pemfokusan massa tajam pada spektrograf Aston 1919.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan berkas sinar positif oleh F. W. Aston di Cavendish Laboratory (1919) yang menghasilkan garis fokus tajam hanya bergantung pada rasio <em>m</em>/<em>q</em>; penemuan isotop neon (²⁰Ne dan ²²Ne) serta aturan bilangan bulat massa atom.</p>
-  <h4>Definisi &amp; notasi</h4><p>Isotop: atom unsur sama (<em>Z</em> sama) dengan jumlah neutron dan massa atom berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur historis: (1) ionisasi gas di tabung lucutan; (2) kolimasi berkas lewat celah sempit; (3) pembelokan terfokus berdasarkan <em>m</em>/<em>q</em> pada pelat fotografis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada makalahnya tahun 1919, Aston menunjukkan bahwa spektrograf sinar positifnya mampu memisahkan massa atom hingga ketelitian sekitar 0,1% (satu bagian dalam seribu), membuktikan bahwa massa atom neon 20,2 bukanlah satu jenis atom melainkan campuran dua isotop bermassa ~20 u dan ~22 u! Latihan: mengapa reaksi kimia biasa tidak dapat memisahkan ²⁰Ne dan ²²Ne secara mudah?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada prinsip fisika pemisah magnetik pengantar; tidak membahas spektrometri massa Orbitrap atau FT-ICR modern.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan metode pengukuran <em>e</em>/<em>m</em> Thomson (Bab 11) menuju pengukuran massa atom/ion. Sumber: Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004</p>
-  <h4>Kesalahan umum</h4><p>Mengira spektrometer massa memisahkan atom berdasarkan sifat kimia atau jari-jari atomnya, bukan berdasarkan rasio <em>m</em>/<em>q</em>.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung faktor $\gamma$ dan penurunan persentase frekuensi untuk proton puluhan MeV.</p>
+  <h4>Poin bahasan</h4><p>Kekekalan kelajuan dan $\gamma$ dalam $\mathbf{B}$ murni; $r_L = \gamma mv/(|q|B) = p/(|q|B)$; penurunan $\omega_{\mathrm{rel}} = \omega_0/\gamma$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor Lorentz $\gamma = 1 + K/(mc^2)$; pergeseran frekuensi $\Delta f/f_0 = 1/\gamma - 1 \approx -K/(mc^2)$. Rujukan: Zangwill (2013, Bab 22); Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\gamma = 1 + K/(mc^2)$, (2) hitung $f_{\mathrm{rel}} = f_0/\gamma$, (3) tentukan $\Delta f$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton Subbab 13B ($K_{\max} = 21{,}82\,\mathrm{MeV}$) memiliki $\gamma = 1{,}02326$, sehingga frekuensi turun $2{,}27\%$ (dari $22{,}868\,\mathrm{MHz}$ ke $22{,}348\,\mathrm{MHz}$). Latihan: Hitung penurunan frekuensi deuteron ($mc^2 = 1875{,}6\,\mathrm{MeV}$) pada $K = 21{,}82\,\mathrm{MeV}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan kovariansi tensor medan $F^{\mu\nu}$ (milik Buku 07).</p>
+  <h4>Keterkaitan</h4><p>Mengkuantifikasi ambang $\gamma$ dari Bab 1D dan 13E.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\gamma = (1 - 2K/mc^2)^{-1/2}$ alih-alih $\gamma = 1 + K/(mc^2)$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Rangkaian Empat Tahap: Ionisasi, Akselerasi, Seleksi, Analisis</h3></summary>
-  <p><strong>Catatan:</strong> Membedah arsitektur blok instrumen spektrometer massa sektor magnetik klasik (Bainbridge).</p>
+  <summary><h3>B. Akumulasi Pergeseran Fase (Phase Slip) Lintas Celah Dee</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lag fase $\Delta\phi$ yang menumpuk ketika $f_{\mathrm{RF}}$ tetap sementara $f_{\mathrm{rel}}$ turun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menggambar blok fungsional instrumen dan menuliskan rumus gerak yang berlaku di tiap tahap.</p>
-  <h4>Poin bahasan</h4><p>Tahap 1: sumber ion (tumbukan elektron/laser) membentuk ion bermuatan +<em>q</em>; Tahap 2: pelat pemercepat <em>V</em><sub>acc</sub>; Tahap 3: selektor kecepatan medan silang <em>v</em> = <em>E</em>/<em>B</em><sub>1</sub>; Tahap 4: ruang penganalisis magnetik homogen <em>B</em><sub>2</sub> membentuk setengah lingkaran berdiameter <em>D</em> = 2<em>r</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diameter orbit detektor <em>D</em> = 2<em>r</em> [m]; medan selektor <em>B</em><sub>1</sub> [T]; medan penganalisis <em>B</em><sub>2</sub> [T].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tipe Bainbridge (dengan selektor): <em>m</em>/<em>q</em> = (<em>B</em><sub>1</sub> <em>B</em><sub>2</sub> <em>D</em>) / (2 <em>E</em>). Tipe Dempster (tanpa selektor, hanya <em>V</em><sub>acc</sub>): <em>m</em>/<em>q</em> = (<em>B</em><sub>2</sub>² <em>D</em>²) / (8 <em>V</em><sub>acc</sub>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Perhatikan perbedaan skala yang mencolok: pada spektrometer tipe Bainbridge, posisi tumbukan <em>D</em> berbanding <strong>linear</strong> terhadap massa <em>m</em> (jarak antar-isotop seragam!). Pada tipe Dempster, <em>D</em> berbanding lurus terhadap <strong>√<em>m</em></strong>. Latihan: turunkan rumus tipe Dempster dengan menyamakan <em>K</em> = <em>qV</em><sub>acc</sub> dan <em>r</em> = <em>D</em>/2.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada ion bermuatan tunggal atau diketahui tingkat ionisasinya (ion bermuatan +2<em>e</em> jatuh di posisi yang sama dengan ion bermassa setengahnya yang bermuatan +<em>e</em>!).</p>
-  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 3B, Bab 5A, dan Bab 7A. Sumber: Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan tegangan <em>V</em><sub>acc</sub> dan selektor kecepatan dengan nilai yang bertentangan secara tidak konsisten saat menghitung posisi detektor.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu memodelkan pergeseran fase kuadratik terhadap jumlah putaran $N$.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran per putaran $\delta\phi \approx 2\pi(\gamma - 1)$; akumulasi $\Delta\phi \propto N^2$; batas pengereman $\Delta\phi = \pi/2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fase total $\Delta\phi(N) \approx \pi N^2 \frac{\Delta K_1}{mc^2}$ ($\mathrm{rad}$); batas putaran $N_{\max} = \sqrt{mc^2/(2\Delta K_1)}$. Rujukan: Zangwill (2013, Bab 22); Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: tetapkan $\Delta\phi(N_{\max}) = \pi/2$ dan hitung energi batas $K_{\mathrm{lim}} \approx \sqrt{mc^2\Delta K_1/2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dengan $\Delta K_1 = 80\,\mathrm{keV}$/putaran mencapai batas $\pi/2$ setelah $N_{\max} \approx 77$ putaran ($K_{\mathrm{lim}} \approx 6{,}1\,\mathrm{MeV}$ tanpa kompensasi frekuensi). Latihan: Hitung kenaikan $K_{\mathrm{lim}}$ bila $V_{\mathrm{dee}}$ dinaikkan menjadi $160\,\mathrm{kV}$.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi kontinu tanpa kompensasi awal frekuensi RF.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa tegangan dee tinggi memperbesar batas energi siklotron klasik.</p>
+  <h4>Kesalahan umum</h4><p>Mengira defasing tumbuh linear terhadap $N$ padahal akumulasinya kuadratik terhadap $N$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pemisahan Isotop dan Perhitungan Jarak Detektor</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung secara presisi jarak spasial antar-puncak isotop pada pelat detektor spektrometer massa.</p>
+  <summary><h3>C. Optimasi Frekuensi RF terhadap Batas Energi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan trik mengatur $f_{\mathrm{RF}}$ sedikit di bawah $f_0$ untuk memperluas rentang energi efektif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung <em>r</em><sub>1</sub>, <em>r</em><sub>2</sub>, dan selisih posisi tumbukan Δ<em>x</em> = 2(<em>r</em><sub>2</sub> − <em>r</em><sub>1</sub>).</p>
-  <h4>Poin bahasan</h4><p>Nilai konstanta massa atom terpadu 1 u = 1,66053906892 × 10⁻²⁷ kg (CODATA 2022); pemisahan isotop karbon ¹²C⁺ vs ¹⁴C⁺ (penanggalan radiokarbon) atau uranium ²³⁵UF₆⁺ vs ²³⁸UF₆⁺.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih jarak detektor Δ<em>x</em> = 2(<em>r</em><sub>2</sub> − <em>r</em><sub>1</sub>) [m].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk tipe Bainbridge (<em>v</em> = <em>E</em>/<em>B</em><sub>1</sub>): Δ<em>x</em> = [2 <em>v</em> / (<em>q B</em><sub>2</sub>)] · (<em>m</em><sub>2</sub> − <em>m</em><sub>1</sub>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Ion ¹²C⁺ dan ¹⁴C⁺ (<em>q</em> = +<em>e</em>) lolos dari selektor dengan kelajuan <em>v</em> = 2,0 × 10⁵ m/s dan masuk medan penganalisis <em>B</em><sub>2</sub> = 0,20 T. Jari-jari orbitnya: <em>r</em><sub>12</sub> = (12 × 1,6605 × 10⁻²⁷ × 2,0 × 10⁵) / (1,6022 × 10⁻¹⁹ × 0,20) ≈ <strong>12,44 cm</strong> dan <em>r</em><sub>14</sub> ≈ <strong>14,51 cm</strong>. Selisih jarak keduanya di detektor tepat Δ<em>x</em> = 2(14,51 − 12,44) = <strong>4,15 cm</strong>—amat mudah dipisahkan! Latihan: hitung Δ<em>x</em> jika medan <em>B</em><sub>2</sub> dinaikkan menjadi 0,40 T.</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan perbedaan massa amat kecil akibat energi ikat nuklir (defek massa) untuk perhitungan pengantar.</p>
-  <h4>Keterkaitan</h4><p>Contoh terhitung langsung untuk analisis radiokarbon dan pemisahan isotop. Sumber: NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf; Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004</p>
-  <h4>Kesalahan umum</h4><p>Lupa faktor 2 (mengambil Δ<em>x</em> = <em>r</em><sub>2</sub> − <em>r</em><sub>1</sub> alih-alih selisih <em>diameter</em> 2(<em>r</em><sub>2</sub> − <em>r</em><sub>1</sub>)) saat ion menempuh setengah lingkaran!</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung selisih energi saat pergeseran fase berayun dari $-\pi/2$ melewati $0$ hingga $+\pi/2$.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran awal $\Delta f/f_0 \approx -K_{\max}/(2mc^2)$ agar sinkronisasi terbaik terjadi di tengah rentang energi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak energi efektif $K_{\mathrm{opt}} \approx \sqrt{2}\,K_{\mathrm{lim}}$ (orde pertama). Rujukan: Zangwill (2013, Bab 22); Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: hitung deviasi rata-rata dan geser $f_{\mathrm{RF}}$ sebesar separuh penurunan frekuensi maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada siklotron Subbab 13B ($K_{\max} = 21{,}82\,\mathrm{MeV}$), pergeseran $f_{\mathrm{RF}}$ sebesar $-1{,}14\%$ memangkas deviasi maksimum menjadi setengahnya. Latihan: Tentukan berapa banyak putaran yang dihemat dari penyetelan ulang tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kontrol umpan balik RF waktu nyata.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 14B dengan strategi praktis eksperimen siklotron historis.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel $f_{\mathrm{RF}}$ persis sama dengan $f_0$ sehingga seluruh deviasi fase menumpuk ke satu arah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Daya Pisah (Resolving Power) Spektrometer Massa</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan tolok ukur kemampuan spektrometer dalam membedakan dua puncak massa yang sangat berdekatan.</p>
+  <summary><h3>D. Energi Kinetik vs Momentum Relativistik dalam Penentuan Radius</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal saat menghitung $r_L$ menggunakan rumus klasik pada energi menengah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung daya pisah <em>R</em> = <em>m</em>/Δ<em>m</em> minimum yang dibutuhkan untuk memisahkan dua spesies ion isobaric.</p>
-  <h4>Poin bahasan</h4><p>Definisi daya pisah <em>R</em> = <em>m</em>/Δ<em>m</em>; pengaruh lebar berkas awal dan celah detektor terhadap lebar puncak; mengapa ion ²³⁵U dan ²³⁸U membutuhkan <em>R</em> jauh lebih kecil dibanding pemisahan molekul CO⁺ (27,9949 u) vs N₂⁺ (28,0061 u).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya pisah <em>R</em> = <em>m</em> / Δ<em>m</em> (tak berdimensi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung massa rata-rata <em>m</em> dan selisih massa Δ<em>m</em>; (2) bagi <em>m</em>/Δ<em>m</em> untuk mendapatkan <em>R</em> minimum; (3) bandingkan terhadap resolusi celah alat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk memisahkan ²³⁵U dan ²³⁸U (Δ<em>m</em> = 3 u), diperlukan <em>R</em> ≈ 236/3 ≈ <strong>79</strong> (mudah dicapai spektrometer dasar). Namun untuk membedakan CO⁺ (27,9949 u) dari N₂⁺ (28,0061 u, Δ<em>m</em> = 0,0112 u), dibutuhkan <em>R</em> ≈ 28/0,0112 ≈ <strong>2.500</strong>! Latihan: hitung <em>R</em> minimum yang diperlukan untuk memisahkan ¹²C⁺ dari ¹³C⁺.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan kriteria puncak terpisah terbatas pada definisi dasar (tanpa analisis statistik derau sinyal).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi analisis lebar celah kolimator Bab 7D. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap <em>R</em> kecil berarti lebih tajam (semakin <em>besar</em> nilai <em>R</em>, semakin tajam kemampuan pisah alat!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu membandingkan $r_L$ eksak relativistik $p/(|q|B)$ terhadap rumus klasik $\sqrt{2mK}/(|q|B)$.</p>
+  <h4>Poin bahasan</h4><p>Hubungan $pc = \sqrt{K^2 + 2Kmc^2}$; rasio $r_{\mathrm{rel}}/r_{\mathrm{klas}} = \sqrt{1 + K/(2mc^2)}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan magnetik relativistik $B\rho = \frac{\sqrt{K^2 + 2Kmc^2}}{|q|c}$ ($\mathrm{T\,m}$). Rujukan: Zangwill (2013, Bab 22); Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: pakai rumus relativistik kapan pun $K/(mc^2) > 0{,}01$ agar galat posisi di bawah $0{,}5\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron $K = 0{,}50\,\mathrm{MeV}$ memiliki $r_{\mathrm{rel}}/r_{\mathrm{klas}} = 1{,}220$ (galat klasik $22\%$); proton $21{,}82\,\mathrm{MeV}$ memiliki rasio $1{,}0058$. Latihan: Hitung $r_L$ elektron $1{,}0\,\mathrm{MeV}$ dalam $B = 0{,}10\,\mathrm{T}$ secara eksak.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas lintasan tumbukan fisika energi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Mengoreksi rumus jari-jari Bab 5A pada rezim energi menengah.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $r_L = \gamma m \sqrt{2K/m}/(|q|B)$ dengan menggabungkan $\gamma$ ke rumus $v$ nonrelativistik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kalibrasi Spektrum Massa dan Contoh Identifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana grafik intensitas versus <em>m</em>/<em>q</em> dibaca di laboratorium kimia/fisika.</p>
+  <summary><h3>E. Peta Arah Solusi Lanjut (Rujukan ke Buku 08)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum secara konseptual tiga jalan keluar mengatasi batas energi siklotron klasik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menafsirkan posisi puncak dan rasio tinggi puncak untuk menentukan kelimpahan isotop relatif.</p>
-  <h4>Poin bahasan</h4><p>Kalibrasi posisi <em>B</em> menggunakan standar massa diketahui (mis. ¹²C = 12,0000 u persis); pembacaan puncak muatan ganda (<em>m</em>/2<em>e</em>); perhitungan massa atom rata-rata tertimbang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu datar spektrum: rasio massa terhadap muatan <em>m</em>/<em>z</em> (dalam satuan u/<em>e</em> atau Thomson).</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>m</em><sub>rata</sub> = Σ (fraksi kelimpahan<sub>i</sub> × <em>m</em><sub>i</sub>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika spektrum neon menampilkan puncak tajam pada <em>m</em>/<em>z</em> = 20 (90,5%), 21 (0,3%), dan 22 (9,2%), maka massa atom rata-rata neon adalah 0,905(20) + 0,003(21) + 0,092(22) ≈ <strong>20,19 u</strong>—cocok dengan angka tabel periodik! Latihan: di posisi <em>m</em>/<em>z</em> mana ion bermuatan ganda ⁴⁰Ar²⁺ akan muncul pada spektrum?</p>
-  <h4>Batas Cakupan</h4><p>Interpretasi pola fragmentasi molekul kompleks (kimia organik) berada di luar cakupan Fisika Dasar.</p>
-  <h4>Keterkaitan</h4><p>Menutup bab instrumen pemisah massa menuju akselerator siklotron (Bab 14). Sumber: Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Mengira setiap puncak pada spektrum massa pasti berasal dari ion bermuatan tunggal (+1<em>e</em>).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan prinsip sinkrosiklotron, siklotron isokron, dan synchrotron sebagai tindak lanjut Buku 08.</p>
+  <h4>Poin bahasan</h4><p>Sinkrosiklotron (modulasi $f_{\mathrm{RF}}(t)$); siklotron isokron/AVF ($B(r) \propto \gamma$); synchrotron ($B(t)$ dan $f_{\mathrm{RF}}(t)$ pada $r$ tetap).</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter berubah ($f$, $B$, $r$) pada ketiga kelas akselerator. Rujukan: Zangwill (2013, Bab 22); Lawrence & Livingston (1932, Phys. Rev. 40, 19–35).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: gunakan peta ini sebagai rujukan transisi ke Buku 08.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Siklotron medis proton modern $230\,\mathrm{MeV}$ memakai desain isokron AVF untuk berkas kontinu. Latihan: Identifikasi parameter konstan pada masing-masing ketiga mesin tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi tingkat konseptual agar tidak tumpang tindih dengan Buku 08.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok siklotron (Bab 13–14) menuju medan tidak seragam (Bab 15–16).</p>
+  <h4>Kesalahan umum</h4><p>Menguraikan perancangan rongga RF atau fokus kuat kuadrupol di dalam Buku 04.</p>
   </details>
 
-  <details>
-  <summary><h3>F. Aplikasi AMS dalam Penanggalan Radiokarbon dan Analisis Medis</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan penerapan nyata spektrometer massa pemercepat (<em>Accelerator Mass Spectrometry</em>) pengantar pada arkeologi dan biomedis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan alasan mengapa AMS menghitung atom ¹⁴C secara langsung jauh lebih peka daripada pencacah peluruhan radioaktif biasa.</p>
-  <h4>Poin bahasan</h4><p>Rasio kelimpahan alami ¹⁴C/¹²C ≈ 10⁻¹²; keunggulan menghitung atom langsung pada medan magnet pemisah dibanding menunggu peluruhan (waktu paruh 5.730 tahun); contoh singkat pemantauan jejak isotop stabil pada penelitian nutrisi/metabolisme.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio kelimpahan isotop <em>R</em><sub>14/12</sub> = <em>N</em>(¹⁴C)/<em>N</em>(¹²C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konseptual: (1) ionisasi sampel karbon; (2) buang pengotor bermassa sama (seperti ¹⁴N); (3) hitung arus ¹²C dan cacah ion ¹⁴C secara terpisah di belakang sektor magnet.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sampel arkeologi berisi hanya ~1 mg karbon, hanya sekitar 10⁵–10⁷ atom ¹⁴C yang perlu dideteksi. Dengan pencacah peluruhan beta konvensional butuh waktu berjam-jam karena mayoritas atom belum meluruh, sedangkan spektrometer massa memisahkan ¹⁴C dari ¹²C dalam milidetik berdasarkan jari-jari orbitnya! Latihan: mengapa ion pengotor ¹⁴N⁻ tidak stabil sehingga membantu pemisahan terhadap ¹⁴C⁻ pada metode AMS?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan berhenti pada prinsip pemisahan magnetik pengantar; bagian akselerator tandem MeV di AMS modern berada di ranah Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Memperkaya aplikasi Bab 13C tanpa mengulang perhitungan diameter detektor. Sumber: Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Mengira spektrometer massa penanggalan radiokarbon mengukur radiasi beta yang dipancarkan sampel.</p>
-  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Prinsip Dasar Siklotron Klasik (Lawrence & Livingston, 1932)</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan pemercepat partikel melingkar pertama yang memadukan medan magnet pemandu dan medan listrik bolak-balik RF secara resonan.</p>
+<summary><h2>Bab 15: Medan Tidak Seragam Dasar: Drift Gradien dan Kelengkungan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas aproksimasi pusat pemandu (<em>guiding center</em>) ketika $\mathbf{B}(\mathbf{r})$ berubah perlahan dalam ruang ($r_L \ll L_B$), mencakup drift gaya umum, drift gradien-B, dan drift kelengkungan.</p>
+
   <details>
-  <summary><h3>A. Kelemahan Pemercepat Tegangan DC Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan motivasi fisika di balik penciptaan siklotron oleh Ernest O. Lawrence dan M. Stanley Livingston.</p>
+  <summary><h3>A. Kriteria Variasi Spasial Lambat dan Pendekatan Guiding Center</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan parameter kecil $\epsilon = r_L |\nabla B|/B$ yang mendasari pemisahan gerak cepat dan drift lambat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menguraikan mengapa mencapai energi proton puluhan MeV dengan pelat DC tunggal tidak praktis di laboratorium.</p>
-  <h4>Poin bahasan</h4><p>Batas loncatan bunga api udara/isolator pada tegangan ekstrem (MV); ukuran raksasa tabung tegangan tinggi; ide brilian menggunakan tegangan relatif kecil (puluhan kV) secara <em>berulang-ulang</em> ratusan kali.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tegangan puncak celah RF <em>V</em><sub>0</sub> [V]; jumlah penyeberangan celah <em>N</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Energi akhir: <em>K</em> = <em>N</em> · |<em>q</em>| <em>V</em><sub>0</sub> (saat partikel tiba tepat di puncak fase tegangan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk mempercepat proton hingga energi 10 MeV dengan satu pasang pelat DC dibutuhkan beda potensial 10 juta volt (rentan petir lucutan!). Dengan siklotron bertegangan celah hanya 50 kV, proton cukup melintasi celah sebanyak 200 kali (100 putaran penuh) untuk mencapai 10 MeV yang persis sama! Latihan: mengapa ide ini tidak memerlukan medan magnet yang berubah terhadap waktu?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada siklotron klasik non-relativistik; pemercepat linear modern (LINAC) dibahas di Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Membuka aplikasi dinamis gabungan Bab 3B dan Bab 5B. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19</p>
-  <h4>Kesalahan umum</h4><p>Mengira energi proton di siklotron disuntikkan oleh medan magnetnya, padahal seluruh energi berasal dari celah listrik RF!</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memeriksa sah-tidaknya aproksimasi pusat pemandu pada suatu geometri magnetik.</p>
+  <h4>Poin bahasan</h4><p>Skala panjang variasi medan $L_B = B/|\nabla B|$; pemisahan girasi cepat ($\omega_c$) terhadap hanyutan lambat ($v_d \ll v_\perp$); batas di dekat titik nol magnetik ($B = 0$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter adiabatik $\epsilon = r_L / L_B = r_L |\nabla B|/B$ (tak berdimensi); syarat $\epsilon \ll 1$. Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji: (1) hitung $r_L = mv_\perp/(|q|B)$, (2) estimasi $L_B = B/|\nabla B|$, (3) pastikan $\epsilon \lt  0{,}1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton $10\,\mathrm{keV}$ ($v_\perp = 1{,}38\times 10^6\,\mathrm{m\,s^{-1}}$) di $B = 30\,\mu\mathrm{T}$ memiliki $r_L = 480\,\mathrm{m}$. Dengan $L_B \approx 2100\,\mathrm{km}$, $\epsilon = 2{,}3\times 10^{-4} \ll 1$. Latihan: Evaluasi $\epsilon$ bagi elektron dengan energi kinetik dan medan sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ekspansi Hamiltonian orde tinggi atau teori plasma kinetik Vlasov.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat matematis bagi Bab 15 dan cermin magnetik Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus drift pusat pemandu di daerah di mana $r_L$ sebanding dengan ukuran magnet.</p>
   </details>
 
   <details>
-  <summary><h3>B. Geometri Dua Elektrode Dee dan Celah RF</h3></summary>
-  <p><strong>Catatan:</strong> Menggambarkan bagian mekanis utama siklotron klasik: dua kotak logam berbentuk huruf D (<em>dee</em>) di dalam ruang vakum di antara kutub magnet.</p>
+  <summary><h3>B. Drift Gaya Umum</h3></summary>
+  <p><strong>Catatan:</strong> Menggeneralisasi drift $\mathbf{E}\times\mathbf{B}$ menjadi drift akibat gaya konstan sembarang $\mathbf{F}$ yang tegak lurus $\mathbf{B}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami fungsi perisai Faraday di dalam masing-masing <em>dee</em> dan fungsi celah di antara keduanya.</p>
-  <h4>Poin bahasan</h4><p>Di dalam logam berongga <em>dee</em>, medan listrik tepat nol (<strong>E</strong> = 0) sehingga partikel hanya merasakan medan magnet <strong>B</strong> dan menempuh setengah lingkaran seragam; di celah sempit antar-<em>dee</em>, medan listrik bolak-balik mempercepat partikel tiap melintas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jari-jari maksimum <em>dee</em> <em>R</em><sub>maks</sub> [m]; frekuensi osilator RF <em>f</em><sub>RF</sub> [Hz].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan satu siklus penuh: (1) sumber ion di pusat; (2) percepatan pertama di celah; (3) setengah lingkaran di <em>dee</em> 1; (4) pembalikan polaritas RF tepat saat keluar; (5) percepatan kedua di celah menuju <em>dee</em> 2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam siklotron pertama Lawrence dan Livingston (1932) yang berdiameter hanya ~28 cm (11 inci), tegangan osilator hanya beberapa ribu volt sudah cukup menghasilkan proton berenergi melampaui <strong>1 MeV</strong>! Latihan: apa yang terjadi bila polaritas tegangan RF tidak berbalik selama proton berada di dalam <em>dee</em>?</p>
-  <h4>Batas Cakupan</h4><p>Geometri detail sistem vakum, sumber ion, dan pelat deflektor ekstraksi diabaikan pada tingkat pengantar.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sifat ruang bebas medan listrik dengan hukum melingkar Bab 5A. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19</p>
-  <h4>Kesalahan umum</h4><p>Mengira di dalam rongga <em>dee</em> tetap ada medan listrik besar yang mendorong partikel berputar.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menurunkan $\mathbf{v}_F = (\mathbf{F}\times\mathbf{B})/(qB^2)$ dan membedakan drift bergantung-muatan dari drift listrik.</p>
+  <h4>Poin bahasan</h4><p>Substitusi $\mathbf{E} \to \mathbf{F}/q$ pada Bab 8A; arah drift gravitasi berlawanan untuk ion positif dan elektron sehingga menimbulkan arus listrik bersih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan drift gaya $\mathbf{v}_F = (\mathbf{F}\times\mathbf{B})/(qB^2)$ ($\mathrm{m\,s^{-1}}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) identifikasi gaya non-magnetik $\mathbf{F}$, (2) ambil komponen tegak lurus $\mathbf{B}$, (3) evaluasi $(\mathbf{F}\times\mathbf{B})/(qB^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dalam medan horizontal $B = 0{,}10\,\mathrm{T}$ mengalami drift gravitasi $v_g = mg/(eB) = 1{,}02\times 10^{-6}\,\mathrm{m\,s^{-1}}$. Latihan: Tunjukkan bahwa besar drift akibat gaya sentrifugal $m v_\parallel^2/R_c$ sebanding dengan energi paralel.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku bila gaya $\mathbf{F}$ bervariasi sangat lambat terhadap periode girasi $T_c$.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8A ke penurunan drift kelengkungan pada Subbab 15D.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan semua drift magnetik bebas dari tanda muatan $q$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kondisi Resonansi Frekuensi Siklotron</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan hasil istimewa Bab 5B dengan syarat sinkronisasi osilator RF pada siklotron.</p>
+  <summary><h3>C. Drift Gradien-B dan Perubahan Giroradius Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus kecepatan drift akibat medan yang semakin kuat ke satu sisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung frekuensi osilator RF <em>f</em><sub>RF</sub> yang wajib dipasang untuk mempercepat ion tertentu di medan magnet <em>B</em>.</p>
-  <h4>Poin bahasan</h4><p>Syarat resonansi: <em>f</em><sub>RF</sub> = <em>f</em><sub>c</sub> = |<em>q</em>|<em>B</em> / (2π<em>m</em>); mengapa kenaikan kelajuan dan kenaikan jari-jari tepat saling meniadakan sehingga waktu setengah putaran selalu tetap konstan!</p>
-  <h4>Definisi &amp; notasi</h4><p><em>f</em><sub>RF</sub> = |<em>q</em>|<em>B</em> / (2π<em>m</em>) [Hz].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tentukan rasio |<em>q</em>|/<em>m</em> ion target (mis. proton, deuteron, alfa); (2) hitung <em>f</em><sub>c</sub> pada medan <em>B</em>; (3) atur frekuensi pemancar RF tepat sama dengan <em>f</em><sub>c</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada medan magnet <em>B</em> = 1,5 T, proton memiliki <em>f</em><sub>c</sub> = 22,87 MHz (pita radio gelombang pendek). Jika siklotron yang sama dipakai untuk mempercepat deuteron (<em>q</em> = +<em>e</em>, <em>m</em> ≈ 2<em>m</em><sub>p</sub>), frekuensi RF harus diturunkan tepat setengahnya menjadi ≈ 11,44 MHz! Latihan: bagaimana cara mengubah frekuensi resonansi untuk partikel alfa (+2<em>e</em>, ≈4<em>m</em><sub>p</sub>) tanpa mengganti osilator?</p>
-  <h4>Batas Cakupan</h4><p>Hanya eksak pada limit klasik non-relativistik.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung Bab 5B. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira frekuensi RF harus terus dinaikkan setiap putaran agar mampu mengejar proton yang semakin cepat.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung besar dan arah $\mathbf{v}_{\nabla B}$ untuk partikel bermuatan positif dan negatif.</p>
+  <h4>Poin bahasan</h4><p>Kelengkungan lebih tajam di sisi $B$ kuat dan lebih lebar di sisi $B$ lemah; perataan gaya menghasilkan $\mathbf{v}_{\nabla B} = \frac{mv_\perp^2}{2qB^3}(\mathbf{B}\times\nabla B)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan drift gradien: $\mathbf{v}_{\nabla B} = \frac{K_\perp}{qB^3}(\mathbf{B}\times\nabla B)$ ($\mathrm{m\,s^{-1}}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tentukan $\nabla B$, (2) hitung $\mathbf{B}\times\nabla B$, (3) kalikan dengan $K_\perp/(qB^3)$ dengan memperhatikan tanda $q$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dengan $K_\perp = 1{,}0\,\mathrm{keV}$ di $B = 0{,}20\,\mathrm{T}$ dan $|\nabla B| = 0{,}050\,\mathrm{T\,m^{-1}}$ ($\perp\mathbf{B}$) memiliki $v_{\nabla B} = 1{,}25\times 10^3\,\mathrm{m\,s^{-1}}$. Latihan: Hitung arah dan besar drift jika proton diganti elektron dengan energi transversal sama.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan suku orde kedua $\mathcal{O}(\epsilon^2)$.</p>
+  <h4>Keterkaitan</h4><p>Pasangan utama drift kelengkungan (Subbab 15D) pada medan vakum melengkung.</p>
+  <h4>Kesalahan umum</h4><p>Menukar urutan $\mathbf{B}\times\nabla B$ menjadi $\nabla B\times\mathbf{B}$ sehingga arah hanyutan terbalik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Lintasan Spiral dan Pertambahan Energi Tiap Setengah Putaran</h3></summary>
-  <p><strong>Catatan:</strong> Melacak pertumbuhan bertahap jari-jari orbit <em>r</em><sub>n</sub> dan energi kinetik <em>K</em><sub>n</sub> setelah <em>n</em> kali penyeberangan celah.</p>
+  <summary><h3>D. Drift Kelengkungan dan Drift Total Medan Vakum</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan drift akibat gaya sentrifugal saat partikel mengikuti garis medan melengkung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung jari-jari ke-<em>n</em> serta menunjukkan bahwa jarak antar-lintasan spiral semakin rapat di bagian tepi.</p>
-  <h4>Poin bahasan</h4><p>Energi naik secara linear (<em>K</em><sub>n</sub> = <em>n q V</em><sub>0</sub>), sedangkan jari-jari naik sebanding dengan akar kuadrat (<em>r</em><sub>n</sub> ∝ √<em>n</em>); konsekuensi selisih Δ<em>r</em> makin sempit dekat <em>R</em><sub>maks</sub>.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>r</em><sub>n</sub> = √(2 <em>m n q V</em><sub>0</sub>) / (|<em>q</em>|<em>B</em>) = <em>r</em><sub>1</sub> √<em>n</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung jumlah penyeberangan <em>N</em> = <em>K</em><sub>akhir</sub> / (|<em>q</em>|<em>V</em><sub>0</sub>); (2) hitung jumlah putaran penuh <em>N</em><sub>put</sub> = <em>N</em>/2; (3) evaluasi jarak celah terakhir Δ<em>r</em> = <em>r</em><sub>N</sub> − <em>r</em><sub>N−1</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Proton yang dipercepat dengan <em>V</em><sub>0</sub> = 50 kV hingga 10 MeV membutuhkan 200 kali lintas celah (100 putaran). Pada lintasan awal jari-jari naik 41% dari <em>n</em> = 1 ke <em>n</em> = 2, tetapi menjelang putaran terakhir dari <em>n</em> = 199 ke <em>n</em> = 200 kenaikannya tinggal ≈ 0,25%! Latihan: berapa total waktu yang dihabiskan proton di dalam siklotron <em>B</em> = 1,5 T untuk mencapai 100 putaran?</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan lebar celah fisik sehingga waktu lintas celah dianggap sangat singkat dibanding <em>T</em><sub>c</sub>/2.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan perhitungan energi ekstraksi maksimum di Bab 14E. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggambar lintasan spiral siklotron dengan jarak antar-lilitan yang seragam (spiral Archimedes).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menggabungkan drift gradien dan kelengkungan pada medan vakum ($\nabla\times\mathbf{B} = 0$).</p>
+  <h4>Poin bahasan</h4><p>Gaya sentrifugal $\mathbf{F}_c = m v_\parallel^2 \mathbf{R}_c / R_c^2$; $\mathbf{v}_R = \frac{mv_\parallel^2}{qR_c^2 B^2}(\mathbf{R}_c\times\mathbf{B})$; pada medan vakum $\nabla B/B = -\mathbf{R}_c/R_c^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Drift total medan vakum: $\mathbf{v}_{\mathrm{tot}} = \frac{m}{qB^3}\left(v_\parallel^2 + \frac{1}{2}v_\perp^2\right)(\mathbf{B}\times\nabla B)$ ($\mathrm{m\,s^{-1}}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: pada daerah bebas arus ($\mathbf{J} = 0$), kedua drift searah dan dijumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton ($K_\parallel = K_\perp = 1{,}0\,\mathrm{keV}$) pada garis medan $R_c = 1{,}0\,\mathrm{m}$, $B = 0{,}20\,\mathrm{T}$ memiliki $v_R = 1{,}00\times 10^4\,\mathrm{m\,s^{-1}}$ dan $v_{\nabla B} = 5{,}00\times 10^3\,\mathrm{m\,s^{-1}}$ sehingga $v_{\mathrm{tot}} = 1{,}50\times 10^4\,\mathrm{m\,s^{-1}}$. Latihan: Jelaskan mengapa untuk plasma isotropik ($v_\perp^2 = 2v_\parallel^2$), $v_{\nabla B} = v_R$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ketidakstabilan MHD dalam tokamak.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan arus cincin (<em>ring current</em>) yang mengelilingi bumi pada sabuk Van Allen (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan faktor $1/2$ di depan $v_\perp^2$ pada rumus gabungan medan vakum.</p>
   </details>
 
   <details>
-  <summary><h3>E. Jari-Jari Ekstraksi Maksimum dan Energi Kinetik Klasik</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus energi akhir maksimum siklotron yang hanya bergantung pada kuat medan magnet dan ukuran fisik magnet.</p>
+  <summary><h3>E. Contoh Kontekstual: Drift Longitudinal di Magnetosfer Bumi</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan drift gradien dan kelengkungan pada partikel terjebak di magnetosfer bumi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung <em>K</em><sub>maks</sub> = (<em>q</em>²<em>B</em>²<em>R</em><sub>maks</sub>²)/(2<em>m</em>) dan menyadari bahwa tegangan celah <em>V</em><sub>0</sub> <em>tidak</em> menentukan energi akhir!</p>
-  <h4>Poin bahasan</h4><p>Mengapa menaikkan <em>V</em><sub>0</sub> hanya memperkecil jumlah putaran tanpa mengubah energi akhir (selama <em>B</em> dan <em>R</em><sub>maks</sub> tetap); peran pelat deflektor elektrostatik di tepi <em>dee</em> untuk mengeluarkan berkas.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>K</em><sub>maks</sub> = (<em>q B R</em><sub>maks</sub>)² / (2 <em>m</em>) [J] atau dibagi <em>e</em> untuk [eV].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan <em>R</em><sub>maks</sub> dalam meter dan <em>B</em> dalam tesla; (2) hitung <em>K</em><sub>maks</sub> dalam Joule lalu konversi ke MeV; (3) periksa rasio <em>K</em><sub>maks</sub>/(<em>mc</em>²) untuk memastikan validitas klasik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah siklotron medis dengan <em>B</em> = 1,5 T dan jari-jari <em>dee</em> <em>R</em><sub>maks</sub> = 0,50 m mempercepat proton hingga energi kinetik klasik <em>K</em><sub>maks</sub> = (1,602 × 10⁻¹⁹ × 1,5 × 0,50)² / (2 × 1,673 × 10⁻²⁷) ≈ 4,32 × 10⁻¹² J ≈ <strong>26,9 MeV</strong> (sekitar 2,9% energi diam proton—ideal untuk produksi radioisotop PET!). Latihan: berapa energi maksimum deuteron pada siklotron yang sama?</p>
-  <h4>Batas Cakupan</h4><p>Untuk energi ratusan MeV atau GeV, batas relativistik wajib diterapkan (Bab 15).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi gabungan puncak dari Bab 5A–5D dan Bab 14A–14D. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Mengira menggandakan tegangan RF <em>V</em><sub>0</sub> akan menggandakan energi kinetik maksimum keluar siklotron.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memprediksi arah drift longitudinal elektron dan proton di sekitar ekuator bumi.</p>
+  <h4>Poin bahasan</h4><p>Orientasi medan bumi (selatan ke utara di ekuator, $\nabla B$ ke pusat bumi); proton hanyut ke barat dan elektron ke timur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi skala drift di jarak $L_d R_E$: $v_d \sim \frac{3K}{q B_E R_E} L_d^2$ ($\mathrm{m\,s^{-1}}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: gunakan aturan tangan kanan pada $\mathbf{B}\times\nabla B$ di ekuator (utara $\times$ masuk ke bumi = barat) untuk $q > 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $4\,R_E$ ($B \approx 4{,}8\times 10^{-7}\,\mathrm{T}$), proton $100\,\mathrm{keV}$ hanyut ke barat mengelilingi bumi dalam orde puluhan menit. Latihan: Tentukan arah drift elektron pada ketinggian sama.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar skala orde; model penuh magnetosfer tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menghantar langsung ke pantulan cermin magnetik pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengira proton dan elektron hanyut ke arah barat bersama-sama.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Batas Klasik Siklotron dan Konsep Pemfokus Dasar</h2></summary>
-<p><strong>Catatan:</strong> Menjelaskan keterbatasan intrinsik siklotron klasik ketika partikel bertambah cepat dan memberi jembatan pengantar menuju akselerator modern di Buku 08.</p>
+<summary><h2>Bab 16: Cermin Magnetik Dasar dan Invarian Adiabatik Pertama</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkaji gerak partikel di medan magnet yang membesar perlahan sepanjang garis medan ($\partial B/\partial z > 0$), membuktikan kekekalan momen magnetik orbital $\mu = mv_\perp^2/(2B)$, serta menurunkan syarat pantulan cermin magnetik dan kerucut lolos (<em>loss cone</em>).</p>
+
   <details>
-  <summary><h3>A. Ketidaksinkronan Fase Akibat Kenaikan Massa Relativistik</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa frekuensi siklotron sebenarnya menurun seiring bertambahnya energi kinetik.</p>
+  <summary><h3>A. Gaya Cermin Longitudinal dari Hukum Tanpa Monopol Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan gaya penahan aksial $F_z = -\mu (\partial B/\partial z)$ menuju daerah medan kuat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung penurunan frekuensi relatif Δ<em>f</em>/<em>f</em><sub>0</sub> akibat faktor Lorentz <em>γ</em>.</p>
-  <h4>Poin bahasan</h4><p>Bentuk relativistik frekuensi siklotron <em>f</em><sub>c</sub> = |<em>q</em>|<em>B</em> / (2π<em>γm</em>); partikel makin tertinggal fase hingga akhirnya tiba di celah saat medan RF berbalik <em>menghambat</em> (batas energi siklotron klasik!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor Lorentz <em>γ</em> = 1 + <em>K</em>/(<em>mc</em>²).</p>
-  <h4>Rumus &amp; prosedur</h4><p><em>f</em><sub>c</sub>(<em>K</em>) = <em>f</em><sub>0</sub> / <em>γ</em>. Prosedur: (1) hitung <em>K</em>/(<em>mc</em>²); (2) tentukan <em>γ</em>; (3) bandingkan pergeseran fase tiap putaran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada siklotron proton 26,9 MeV (Bab 14E), <em>γ</em> = 1 + 26,9/938,3 ≈ <strong>1,0287</strong> sehingga frekuensi putar proton turun hampir 2,9% dibanding saat mulai di pusat! Pada ratusan putaran, keterlambatan itu menumpuk hingga proton keluar fase dari tegangan RF. Latihan: mengapa siklotron klasik hampir tidak mungkin dipakai untuk mempercepat elektron hingga 1 MeV?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan dinamika ruang fase sinkrotron secara formal (milik Buku 08).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi batas klasik Bab 3E dan Bab 14E. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menganggap elektron di siklotron klasik dapat dipercepat semudah proton pada frekuensi RF tetap.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan keberadaan $B_r$ dari $\nabla\cdot\mathbf{B} = 0$ dan menghitung gaya aksial pada orbit.</p>
+  <h4>Poin bahasan</h4><p>Dalam koordinat silinder, $B_r \approx -\frac{r}{2}\frac{\partial B_z}{\partial z}$; perataan $F_z = -qv_\phi B_r$ menghasilkan $F_z = -\mu(\partial B/\partial z)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya cermin $F_z = -\mu \frac{\partial B}{\partial z}$ ($\mathrm{N}$), momen magnetik $\mu = \frac{mv_\perp^2}{2B}$ ($\mathrm{J\,T^{-1}}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti: dengan $r = r_L$ dan $v_\phi = -\mathrm{sgn}(q) v_\perp$, diperoleh $\langle F_z \rangle = -\mu\frac{\partial B}{\partial z}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Proton dengan $\mu = 2{,}0\times 10^{-15}\,\mathrm{J\,T^{-1}}$ pada $\partial B/\partial z = 0{,}50\,\mathrm{T\,m^{-1}}$ merasakan $F_z = -1{,}0\times 10^{-15}\,\mathrm{N}$ ($a_z = -5{,}98\times 10^{11}\,\mathrm{m\,s^{-2}}$). Latihan: Jelaskan arah $F_z$ ketika partikel bergerak menjauhi daerah medan kuat.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi paraksial ($r_L \ll L_B$) dekat sumbu simetri.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan hasil momen magnetik orbital Bab 6D dan $\nabla\cdot\mathbf{B} = 0$ dari Buku 02.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya magnetik cermin melakukan usaha bersih (sebenarnya hanya mentransfer $K_\parallel \leftrightarrow K_\perp$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Perkiraan Energi Ambang Batas Proton versus Elektron</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan secara kuantitatif batas praktis energi siklotron klasik untuk partikel ringan dan berat.</p>
+  <summary><h3>B. Bukti Kekekalan Momen Magnetik Orbital</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $d\mu/dt = 0$ selama variasi medan sepanjang lintasan berlangsung adiabatik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu mengaitkan ambang energi klasik ~1–2% energi diam terhadap tabel massa partikel.</p>
-  <h4>Poin bahasan</h4><p>Energi diam proton <em>m</em><sub>p</sub><em>c</em>² ≈ 938 MeV (batas siklotron klasik ~15–25 MeV); energi diam elektron <em>m</em><sub>e</sub><em>c</em>² ≈ 0,511 MeV (batas hanya ~10 keV!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ambang praktis siklotron klasik: <em>K</em><sub>batas</sub> ≈ 0,02 <em>m c</em>².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) kalikan energi diam partikel dengan 0,02; (2) bandingkan hasil untuk elektron, proton, dan ion berat seperti ¹²C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ambang klasik proton (~19 MeV) sekitar <strong>1.836 kali lebih tinggi</strong> daripada ambang klasik elektron (~10 keV)! Itulah sebabnya siklotron medis komersial di rumah sakit hampir selalu mempercepat proton/ion H⁻ atau deuteron, bukan elektron. Latihan: perkirakan ambang batas energi klasik untuk partikel alfa (<em>mc</em>² ≈ 3.727 MeV).</p>
-  <h4>Batas Cakupan</h4><p>Nilai 2% merupakan aturan praktis desain; siklotron aktual bergantung pada besar <em>V</em><sub>0</sub> dan sedikit penurunan radial <em>B</em>.</p>
-  <h4>Keterkaitan</h4><p>Memberi alasan kuat mengapa elektron menggunakan akselerator linear atau sinkrotron (Buku 08). Sumber: NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan aturan batas energi absolut (MeV) yang sama untuk proton dan elektron.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu menggabungkan kekekalan $K$ dengan gaya cermin untuk membuktikan $\mu = \text{konstan}$.</p>
+  <h4>Poin bahasan</h4><p>$dK_\parallel/dt = -\mu dB/dt$; karena $dK_\perp/dt = -dK_\parallel/dt$, diperoleh $d(\mu B)/dt = \mu dB/dt \implies d\mu/dt = 0$; keterkaitan dengan fluks $\Phi_B = 2\pi m\mu/q^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Invarian adiabatik pertama: $\mu = \frac{K_\perp}{B} = \frac{K\sin^2\alpha}{B} = \text{konstan}$. Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: gunakan $\frac{\sin^2\alpha(z)}{B(z)} = \frac{\sin^2\alpha_0}{B_0}$; pantulan terjadi saat $\sin\alpha = 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Partikel mulai di $B_0 = 0{,}10\,\mathrm{T}$, $\alpha_0 = 30^\circ$. Di $B = 0{,}20\,\mathrm{T}$, $\sin^2\alpha = 0{,}50 \implies \alpha = 45^\circ$. Latihan: Hitung fraksi $K_\perp/K$ di titik tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas invarian adiabatik kedua ($J$) maupun ketiga ($\Phi$).</p>
+  <h4>Keterkaitan</h4><p>Teorema inti seluruh perhitungan cermin magnetik (Subbab 16C–16F).</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan $\mu$ tetap kekal eksak pada lonjakan medan mendadak ($r_L \ge L_B$).</p>
   </details>
 
   <details>
-  <summary><h3>C. Konsep Dasar Pemfokusan Vertikal Medan Tepi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara kualitatif bagaimana sedikit lengkungan garis medan magnet mencegah berkas partikel menyebar menabrak atap/lantai <em>dee</em>.</p>
+  <summary><h3>C. Rasio Cermin, Titik Balik, dan Sudut Kerucut Lolos</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan syarat perangkap partikel di dalam botol magnetik berdasarkan $R_m = B_{\max}/B_0$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami arah gaya pemulih vertikal akibat komponen radial <em>B</em><sub>r</sub> dari medan magnet yang sedikit melemah ke arah tepi.</p>
-  <h4>Poin bahasan</h4><p>Garis medan magnet melengkung keluar di tepi kutub (<em>B</em> melemah seiring <em>r</em>); komponen radial <em>B</em><sub>r</sub> berinteraksi dengan kecepatan azimut <em>v</em><sub>θ</sub> melalui gaya Lorentz <em>q</em>(<strong>v</strong><sub>θ</sub> × <strong>B</strong><sub>r</sub>) yang selalu mendorong partikel kembali ke bidang tengah (<em>z</em> = 0)!</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks medan magnet kualitatif; gaya pemulih <em>F</em><sub>z</sub> menuju bidang median.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur visual: (1) gambar garis medan sedikit cembung ke luar; (2) di atas bidang tengah (<em>z</em> &gt; 0), identifikasi arah <strong>B</strong><sub>r</sub> menunjuk keluar; (3) terapkan tangan kanan <em>q</em>(<strong>v</strong> × <strong>B</strong><sub>r</sub>) untuk membuktikan gaya mengarah turun (−ẑ) kembali ke bidang tengah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tanpa medan melengkung lemah ini, ion yang awalnya meleset hanya 0,1° dari bidang horizontal akan terus naik hingga menghantam langit-langit kotak <em>dee</em> dalam hitungan puluhan putaran! Ironisnya, pelemahan <em>B</em> ke tepi ini justru memperparah masalah penurunan <em>f</em><sub>c</sub> pada Bab 15A. Latihan: periksa arah gaya vertikal <em>F</em><sub>z</sub> saat ion berada di <em>bawah</em> bidang tengah (<em>z</em> &lt; 0).</p>
-  <h4>Batas Cakupan</h4><p>Analisis kestabilan betatron (osilasi vertikal dan radial) berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan peran praktis gaya Lorentz 3D dalam menjaga berkas partikel nyata. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19</p>
-  <h4>Kesalahan umum</h4><p>Mengira medan magnet siklotron harus dibuat rata sempurna tanpa komponen radial sedikit pun.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung sudut kerucut lolos $\alpha_c$ dan fraksi partikel isotropik yang lolos.</p>
+  <h4>Poin bahasan</h4><p>Rasio cermin $R_m = B_{\max}/B_0$; syarat lolos $\alpha_0 \lt  \alpha_c$; syarat pantul $\alpha_0 > \alpha_c$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio cermin $R_m = B_{\max}/B_0$; sudut kritis $\alpha_c = \arcsin(1/\sqrt{R_m})$; fraksi lolos isotropik $1 - \sqrt{1 - 1/R_m}$. Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: hitung $R_m$, lalu $\alpha_c = \arcsin(1/\sqrt{R_m})$, lalu bandingkan $\alpha_0$ terhadap $\alpha_c$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $B_0 = 0{,}20\,\mathrm{T}$ dan $B_{\max} = 0{,}80\,\mathrm{T}$ ($R_m = 4$), $\alpha_c = 30{,}0^\circ$ dan fraksi lolos dari kedua ujung $13{,}4\%$. Latihan: Tentukan $R_m$ agar $\alpha_c = 15^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan hamburan tumbukan yang mengisi ulang kerucut lolos.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan kekekalan $\mu$ dari Subbab 16B pada desain perangkap magnetik.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menaikkan $K$ membuat partikel lebih mudah lolos (syarat pantulan bergantung pada $\alpha_0$, bukan $K$ selama $\epsilon \ll 1$).</p>
   </details>
 
   <details>
-  <summary><h3>D. Gambaran Singkat Menuju Sinkrosiklotron dan Isokron</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan dua solusi rekayasa cerdas untuk menembus batas siklotron klasik tanpa masuk ke detail desain akselerator.</p>
+  <summary><h3>D. Energi Paralel-Transversal Sepanjang Pantulan</h3></summary>
+  <p><strong>Catatan:</strong> Melacak pertukaran energi antara gerak maju dan gerak rotasi tanpa mengubah total $K$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan prinsip sinkrosiklotron (memodulasi <em>f</em><sub>RF</sub>) dari siklotron isokron (memodulasi profil <strong>B</strong>(<em>r</em>)).</p>
-  <h4>Poin bahasan</h4><p>Sinkrosiklotron (menurunkan <em>f</em><sub>RF</sub> secara berdenyut agar sinkron dengan <em>γ</em>); siklotron isokron (menaikkan rata-rata <em>B</em>(<em>r</em>) proporsional terhadap <em>γ</em> sambil memakai sektor bukit–lembah untuk menjaga fokus vertikal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat isokron: <em>B</em>(<em>r</em>) = <em>γ</em>(<em>r</em>) <em>B</em><sub>0</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan: susun tabel tiga baris membandingkan siklotron klasik, sinkrosiklotron, dan siklotron isokron berdasarkan variabel yang diubah (<em>f</em><sub>RF</sub> vs <em>B</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan menjaga produk <em>B</em>(<em>r</em>)/<em>γ</em>(<em>r</em>) konstan, siklotron isokron modern seperti di laboratorium TRIUMF atau PSI mampu mempercepat proton terus-menerus (berkas kontinu, bukan berdenyut) hingga ratusan MeV! Latihan: mengapa siklotron isokron butuh variasi medan azimut (<em>sector focusing</em>) alih-alih medan simetris bulat biasa?</p>
-  <h4>Batas Cakupan</h4><p>Detail rekayasa magnet sektor spiral dan dinamika berkas berenergi GeV sepenuhnya milik Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Menutup bab siklotron dengan transisi bersih ke Buku 08. Sumber: Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan sinkrosiklotron (frekuensi berubah, berkas berdenyut) dengan sinkrotron (jari-jari orbit tetap di dalam cincin!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu memodelkan potensial efektif 1D $U_{\mathrm{eff}}(z) = \mu B(z)$.</p>
+  <h4>Poin bahasan</h4><p>Konservasi $K = \frac{1}{2}mv_\parallel^2 + \mu B(z)$; titik balik $B_m = K/\mu$; osilasi pantul harmonik pada profil parabolik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Potensial efektif $U_{\mathrm{eff}}(z) = \mu B(z)$ ($\mathrm{J}$); $v_\parallel(z) = \pm\sqrt{\frac{2}{m}[K - \mu B(z)]}$. Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: hitung $\mu$, susun $U_{\mathrm{eff}}(z)$, cari akar $U_{\mathrm{eff}}(z_m) = K$ untuk titik pantul.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $B(z) = B_0(1 + z^2/L_m^2)$ dengan $L_m = 0{,}50\,\mathrm{m}$ dan $\alpha_0 = 45^\circ$, titik balik terjadi di $z_m = \pm 0{,}50\,\mathrm{m}$. Latihan: Tentukan frekuensi osilasi pantul bagi proton $10\,\mathrm{keV}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk medan statis; pemanasan adiabatik waktu tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani intuisi mekanika ke simulasi pantulan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada $v_\parallel(z)$ setelah titik balik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Cakupan Menuju Akselerator Berenergi Tinggi (Buku 08)</h3></summary>
-  <p><strong>Catatan:</strong> Menyatakan secara eksplisit mengapa mesin seperti LHC, LINAC, dan sinkrotron dibahas pada buku terpisah.</p>
+  <summary><h3>E. Jari-Jari Larmor di Dekat Titik Balik</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana ukuran orbit berubah saat partikel mendekati daerah medan kuat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mengetahui topik akselerator lanjutan yang perlu dipelajari setelah menguasai lintasan dasar.</p>
-  <h4>Poin bahasan</h4><p>Daftar batas: relativitas penuh, pemfokusan kuat (<em>alternating gradient</em> kuadrupol), rongga gelombang berjalan RF, radiasi sinkrotron, dan tumbukan berkas collider.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas topik: <em>K</em> ≲ beberapa puluh MeV untuk proton/ion dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan lanjutan: arahkan pembaca ke Buku 07 untuk elektrodinamika kovarian relativistik, lalu ke Buku 08 untuk akselerator energi tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mesin raksasa seperti LHC di CERN menggunakan cincin keliling 27 km dengan medan magnet superkonduktor berubah terhadap waktu agar orbit proton 6,8 TeV tetap berada di dalam pipa berdiameter beberapa sentimeter—jauh di luar model medan homogen konstan buku ini. Latihan: sebutkan dua perbedaan paling mencolok antara siklotron klasik dan sinkrotron.</p>
-  <h4>Batas Cakupan</h4><p>Menjaga buku tidak meluber ke ruang lingkup Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Mengunci batas cakupan dokumen sesuai daftar isi seri. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah siklotron (spiral, medan tetap) dengan sinkrotron (lingkaran tetap, medan naik).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan $r_L(z) = r_{L0}\sqrt{B_0/B(z)}$ menyusut saat mendekati cermin.</p>
+  <h4>Poin bahasan</h4><p>Karena $v_\perp \propto \sqrt{B}$, radius menyusut $\propto 1/\sqrt{B}$; fluks $\Phi_B = B\pi r_L^2$ tetap konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum penskalaan giroradius: $r_L(z) = \sqrt{2m\mu/(q^2 B(z))}$ ($\mathrm{m}$). Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi: kalikan $B(z)\pi r_L^2(z)$ dan cocokkan dengan $B_0\pi r_{L0}^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada cermin $R_m = 4$ (Subbab 16C), partikel yang berbalik di $B_{\max}$ memiliki $v_\perp$ dua kali lebih besar namun $r_L$ menyusut menjadi $0{,}5\,r_{L0}$. Latihan: Hitung rasio keliling orbit antara titik tengah dan titik balik.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada rezim adiabatik nonrelativistik.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas geometri visual tabung fluks tempat partikel terkurung.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bertambahnya $v_\perp$ memperbesar jari-jari orbit saat mendekati leher magnet.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Aplikasi Konseptual: Sabuk Radiasi Van Allen dan Aurora</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan model cermin magnetik pada terjebaknya partikel matahari di magnetosfer bumi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghubungkan rasio cermin kutub-ekuator terhadap terbentuknya aurora di lintang tinggi.</p>
+  <h4>Poin bahasan</h4><p>Dipol bumi sebagai botol magnetik raksasa; tiga skala waktu ($T_c \ll T_{\mathrm{bounce}} \ll T_{\mathrm{drift}}$); partikel di kerucut lolos menumbuk atmosfer atas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi rasio cermin dipol pada garis $L_d$: $R_m \approx L_d^3\sqrt{4 - 3/L_d}$. Rujukan: Chen (2016, Bab 2); Zangwill (2013, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: pisahkan gerak girasi cepat, pantul utara-selatan, dan drift longitudinal timur-barat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $L_d = 4\,R_E$, rasio cermin besar membuat kerucut lolos hanya beberapa derajat; hanya partikel hampir sejajar garis medan yang memicu aurora. Latihan: Jelaskan mengapa aurora jarang muncul di ekuator.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual; tidak membahas interaksi gelombang whistler.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok medan tidak seragam (Bab 15–16) sebelum pemodelan numerik Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap elektron aurora datang langsung menuju ekuator dari matahari.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Perangkap Muatan dan Cermin Magnetik Pengantar</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan bagaimana gaya Lorentz pada medan magnet tak seragam dapat memantulkan dan mengurung partikel bermuatan di ruang terbuka tanpa dinding fisik.</p>
+<summary><h2>Bab 17: Pemodelan Numerik Lintasan Muatan (Euler, Boris, RK4)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mentransformasikan persamaan gerak Lorentz menjadi algoritma komputasi yang stabil untuk memvalidasi solusi analitik Bab 2–16 serta menangani medan tidak seragam sebarang.</p>
+
   <details>
-  <summary><h3>A. Prinsip Botol/Cermin Magnetik dan Momen Magnetik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara kualitatif–kuantitatif dasar mengapa partikel heliks yang bergerak menuju daerah medan magnet lebih kuat mengalami perlambatan aksial dan berbalik arah.</p>
+  <summary><h3>A. Diskretisasi dan Kegagalan Metode Euler Eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa Euler maju gagal melestarikan energi kinetik dalam medan magnetik murni.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menggunakan kekekalan momen magnetik orbit <em>μ</em><sub>m</sub> = <em>K</em><sub>⊥</sub>/<em>B</em> untuk meramalkan kapan partikel terpantul.</p>
-  <h4>Poin bahasan</h4><p>Kekerapan lilitan rapat di leher botol (<em>B</em> membesar); komponen radial <strong>B</strong><sub>r</sub> pada garis medan menguncup menghasilkan gaya Lorentz aksial <em>F</em><sub>z</sub> yang mendorong partikel menjauhi leher magnet; invariansi adiabatik <em>μ</em><sub>m</sub> = <em>m v</em><sub>⊥</sub>² / (2<em>B</em>) = konstan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Momen magnetik orbit <em>μ</em><sub>m</sub> = <em>K</em><sub>⊥</sub>/<em>B</em> [J/T = A·m²].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kekekalan ganda: (1) energi kinetik total <em>K</em> = <em>K</em><sub>∥</sub> + <em>K</em><sub>⊥</sub> = konstan; (2) <em>K</em><sub>⊥</sub>/<em>B</em> ≈ konstan ⇒ saat <em>B</em> naik, <em>K</em><sub>⊥</sub> naik sehingga <em>K</em><sub>∥</sub> turun hingga nol (titik pantul!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika partikel bergerak dari pusat botol (<em>B</em><sub>0</sub> = 0,2 T) ke arah leher (<em>B</em> = 0,8 T), energi gerak tegak lurusnya <em>K</em><sub>⊥</sub> harus melonjak <strong>4 kali lipat</strong>! Jika energi totalnya lebih kecil dari 4<em>K</em><sub>⊥0</sub>, partikel pasti kehabisan gerak maju (<em>K</em><sub>∥</sub> = 0) lalu memantul balik ke tengah botol. Latihan: mengapa prinsip ini hanya berlaku bila perubahan medan <strong>B</strong> lambat dibanding ukuran satu jari-jari heliks?</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan pusat pemandu (<em>guiding center</em>) tingkat pengantar; teori plasma fusi penuh berada di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung gerak heliks Bab 6 pada medan yang sedikit tak seragam. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira partikel terpantul karena menabrak gaya tolak listrik di leher magnet (gaya pantul murni berasal dari gaya magnetik <em>q</em>(<strong>v</strong><sub>⊥</sub> × <strong>B</strong><sub>r</sub>)!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan pertumbuhan palsu $\|v^{n+1}\|^2 = (1 + \theta_c^2)\|v^n\|^2$ pada metode Euler eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Sistem ODE orde satu $(\dot{\mathbf{r}}, \dot{\mathbf{v}})$; penguatan energi per langkah $1 + (\omega_c\Delta t)^2$; spiral ke luar palsu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Langkah waktu $\Delta t$ ($\mathrm{s}$), parameter $\theta_c = \omega_c\Delta t$ ($\mathrm{rad}$). Rujukan: Birdsall & Langdon (2004, Bab 4); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah uji: jalankan $100$ langkah dengan $\theta_c = 0{,}2$; Euler memberi penguatan $(1{,}04)^{100} \approx 50{,}5\times$ alih-alih $1{,}000$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\omega_c\Delta t = 0{,}10$, hanya dalam satu putaran penuh ($63$ langkah), energi Euler membengkak $87\%$. Latihan: Tentukan $\Delta t$ maksimum agar galat energi Euler dalam $10$ putaran $\lt  1\%$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori stabilitas metode implisit umum.</p>
+  <h4>Keterkaitan</h4><p>Memotivasi perlunya integrator pelestari energi Boris (Subbab 17B).</p>
+  <h4>Kesalahan umum</h4><p>Menyalahkan kesalahan fisika saat lintasan melingkar spiral ke luar akibat metode Euler.</p>
   </details>
 
   <details>
-  <summary><h3>B. Sudut Kerucut Hilang (Loss Cone)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan batas sudut <em>pitch</em> kritis di pusat botol yang menentukan apakah partikel terkurung atau lolos keluar.</p>
+  <summary><h3>B. Algoritma Boris (Leapfrog) Pelestari Energi Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan 5 langkah standar pemisah listrik-magnetik pada algoritma Boris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung sudut kerucut hilang <em>α</em><sub>c</sub> dari rasio cermin <em>R</em><sub>m</sub> = <em>B</em><sub>maks</sub>/<em>B</em><sub>0</sub>.</p>
-  <h4>Poin bahasan</h4><p>Definisi rasio cermin <em>R</em><sub>m</sub> = <em>B</em><sub>maks</sub>/<em>B</em><sub>0</sub>; hubungan sin² <em>α</em><sub>c</sub> = <em>B</em><sub>0</sub>/<em>B</em><sub>maks</sub> = 1/<em>R</em><sub>m</sub>; partikel dengan sudut <em>pitch</em> awal <em>α</em> &lt; <em>α</em><sub>c</sub> langsung kabur melewati leher botol.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio cermin <em>R</em><sub>m</sub> = <em>B</em><sub>maks</sub>/<em>B</em><sub>0</sub>; sudut kritis <em>α</em><sub>c</sub> = arcsin(1/√<em>R</em><sub>m</sub>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) ukur <em>B</em><sub>0</sub> di tengah dan <em>B</em><sub>maks</sub> di leher; (2) hitung <em>R</em><sub>m</sub>; (3) tentukan <em>α</em><sub>c</sub>; (4) bandingkan sudut masuk partikel terhadap <em>α</em><sub>c</sub>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah botol magnetik memiliki medan tengah <em>B</em><sub>0</sub> = 0,25 T dan medan leher <em>B</em><sub>maks</sub> = 1,00 T, sehingga rasio cerminnya <em>R</em><sub>m</sub> = 4. Sudut kerucut hilangnya adalah sin <em>α</em><sub>c</sub> = 1/√4 = 0,5 ⇒ <strong><em>α</em><sub>c</sub> = 30°</strong>. Setiap partikel bermuatan dengan sudut masuk di bawah 30° akan lolos keluar dari leher magnet! Latihan: berapa rasio cermin yang diperlukan agar sudut kerucut hilang menyempit hingga 15°?</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan tumbukan antar-partikel yang dapat menghamburkan sudut <em>pitch</em> masuk ke dalam kerucut hilang.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sudut <em>pitch</em> Bab 6A dengan efisiensi pengurungan magnetik. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira partikel dengan kecepatan lebih besar lebih mudah kabur (syarat pantul murni bergantung pada <em>sudut</em> <em>α</em>, bukan kelajuan!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu mengimplementasikan Boris dan membuktikan $|\mathbf{v}^+| = |\mathbf{v}^-|$ eksak saat $\mathbf{E} = 0$.</p>
+  <h4>Poin bahasan</h4><p>Setengah dorongan listrik, rotasi magnetik murni, setengah dorongan listrik akhir; simetri-waktu dan stabilitas jangka panjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Vektor $\mathbf{t} = \frac{q\mathbf{B}}{m}\frac{\Delta t}{2}$ dan $\mathbf{s} = \frac{2\mathbf{t}}{1 + |\mathbf{t}|^2}$; pergeseran fase $\theta_B = 2\arctan|\mathbf{t}|$. Rujukan: Birdsall & Langdon (2004, Bab 4); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) $\mathbf{v}^- = \mathbf{v}^{n-1/2} + \frac{q\mathbf{E}}{m}\frac{\Delta t}{2}$, (2) $\mathbf{v}' = \mathbf{v}^- + \mathbf{v}^-\times\mathbf{t}$, (3) $\mathbf{v}^+ = \mathbf{v}^- + \mathbf{v}'\times\mathbf{s}$, (4) $\mathbf{v}^{n+1/2} = \mathbf{v}^+ + \frac{q\mathbf{E}}{m}\frac{\Delta t}{2}$, (5) $\mathbf{r}^{n+1} = \mathbf{r}^n + \mathbf{v}^{n+1/2}\Delta t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\omega_c\Delta t = 0{,}20$ ($|\mathbf{t}| = 0{,}10$), Boris menjaga $|\mathbf{v}|$ tetap eksak hingga presisi titik-mengambang selama jutaan putaran dengan galat fase $\lt 0{,}33\%$ per langkah. Latihan: Buktikan $|\mathbf{v}^+|^2 = |\mathbf{v}^-|^2$.</p>
+  <h4>Batas Cakupan</h4><p>Versi nonrelativistik; versi relativistik dengan $\mathbf{u} = \gamma\mathbf{v}$ dirujuk sebagai pengayaan.</p>
+  <h4>Keterkaitan</h4><p>Tulang punggung verifikasi lintasan heliks (Bab 6), drift (Bab 8, 15), dan cermin magnetik (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan penempatan awal kecepatan pada setengah langkah waktu ($t = -\Delta t/2$).</p>
   </details>
 
   <details>
-  <summary><h3>C. Sabuk Radiasi Van Allen dan Fenomena Aurora</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan botol magnetik alami raksasa di sekitar planet Bumi.</p>
+  <summary><h3>C. Runge–Kutta Orde Empat (RK4) vs Boris</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan akurasi fase jangka pendek RK4 terhadap kestabilan energi jangka panjang Boris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menggambarkan tiga gerakan partikel angin surya yang terperangkap di medan magnet dipol Bumi.</p>
-  <h4>Poin bahasan</h4><p>Medan magnet Bumi yang kuat di dekat kutub utara/selatan dan lemah di atas khatulistiwa; tiga gerak gabungan: girasi heliks cepat, pantulan bolak-balik antar-kutub, dan hanyutan keliling khatulistiwa; partikel yang masuk kerucut hilang menghantam atmosfer atas memicu aurora.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sabuk radiasi Van Allen (ditemukan 1958).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur kualitatif: (1) identifikasi daerah khatulistiwa sebagai pusat botol (<em>B</em><sub>0</sub> lemah) dan kutub sebagai leher cermin (<em>B</em><sub>maks</sub> kuat); (2) jelaskan mengapa satelit harus melintasi sabuk ini secara hati-hati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Proton dan elektron dari angin surya memantul berulang kali di antara belahan Bumi utara dan selatan dalam hitungan detik sampai puluhan detik—sebuah cermin magnetik skala puluhan ribu kilometer yang menjaga permukaan Bumi dari badai radiasi antariksa! Latihan: mengapa aurora hampir selalu muncul di cincin sekitar kutub magnet dan jarang sekali di khatulistiwa?</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fisika atmosfer kuantum pembentukan warna emisi oksigen/nitrogen aurora.</p>
-  <h4>Keterkaitan</h4><p>Memberi contoh kosmis nyata dari Bab 16A–16B. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira partikel yang terperangkap di medan magnet Bumi berhenti di atas kutub tanpa memantul kembali.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu memilih antara RK4 dan Boris berdasarkan durasi simulasi.</p>
+  <h4>Poin bahasan</h4><p>Galat global RK4 $\mathcal{O}(\Delta t^4)$; drift energi kecil namun monoton pada RK4 untuk simulasi panjang; 4 evaluasi medan vs 1 evaluasi Boris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metrik evaluasi: galat posisi $\delta r/r_L$, galat energi $|K(t)-K_0|/K_0$, dan biaya evaluasi medan. Rujukan: Birdsall & Langdon (2004, Bab 4); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: gunakan RK4 ($\Delta t \le T_c/50$) untuk lintasan transit pendek presisi tinggi, atau Boris untuk ratusan-ribuan putaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $1000$ putaran dalam cermin magnetik, Boris ($20$ langkah/putaran) hanya memakai $2\times 10^4$ evaluasi medan tanpa drift energi, vs $8\times 10^4$ evaluasi pada RK4. Latihan: Bandingkan biaya komputasi untuk $10^5$ langkah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode simplektik implisit tingkat tinggi.</p>
+  <h4>Keterkaitan</h4><p>Panduan pemilihan solver bagi tugas proyek komputasi.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan orde akurasi lebih tinggi (RK4) selalu lebih baik daripada pelestari struktur (Boris) pada durasi sangat panjang.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pengantar Kualitatif Perangkap Penning</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan bagaimana kombinasi medan magnet aksial dan medan listrik kuadrupol mampu mengurung satu elektron tunggal selama berbulan-bulan.</p>
+  <summary><h3>D. Validasi Numerik dan Uji Konvergensi</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun protokol pengujian kode menggunakan benchmark analitik Bab 2–16.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami mengapa medan magnet saja tidak cukup mengurung partikel ke arah aksial dan bagaimana medan listrik statis menutup kebocoran tersebut.</p>
-  <h4>Poin bahasan</h4><p>Medan magnet homogen <strong>B</strong> = <em>B</em><sub>0</sub> ẑ mengurung gerak radial (bidang <em>xy</em>); medan listrik kuadrupol statis dari dua elektrode tutup (<em>endcap</em>) dan satu cincin mengurung gerak aksial (<em>z</em>); aplikasi presisi tinggi untuk mengukur massa dan faktor-<em>g</em> elektron/proton (basis nilai CODATA 2022!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga frekuensi eigen kualitatif: siklotron termodifikasi, aksial, dan magnetron (hanyutan <strong>E</strong> × <strong>B</strong> lambat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemahaman: (1) identifikasi gaya penahan radial oleh <strong>B</strong>; (2) identifikasi sumur potensial aksial oleh elektrode tutup bermuatan sama tanda dengan partikel; (3) catat mengapa elektrode cincin memunculkan hanyutan <strong>E</strong> × <strong>B</strong> melingkar lambat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengukuran konstanta rasio muatan terhadap massa elektron maupun perbandingan massa partikel subatomik mutakhir di NIST/CODATA 2022 memanfaatkan perangkap Penning yang dapat menahan satu ion tunggal hampir tanpa henti dalam vakum ultra-tinggi! Latihan: mengapa perangkap Penning tidak bisa mengurung partikel dengan medan listrik statis saja tanpa medan magnet (teorema Earnshaw)?</p>
-  <h4>Batas Cakupan</h4><p>Analisis kestabilan persamaan Mathieu untuk perangkap Paul (RF) dan Hamiltonian perangkap Penning penuh berada di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan langsung Bab 2, Bab 8 (hanyutan <strong>E</strong> × <strong>B</strong>), dan standar CODATA 2022. Sumber: NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme; Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira perangkap Penning memakai medan magnet berubah waktu untuk menahan partikel sepanjang sumbu <em>z</em>.</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu melakukan uji konvergensi orde-2 (Boris) dan orde-4 (RK4) dengan memvariasikan $\Delta t$.</p>
+  <h4>Poin bahasan</h4><p>Empat benchmark wajib: parabola listrik (Bab 3A), lingkaran Larmor (Bab 5A), sikloida (Bab 8B), dan pantulan cermin (Bab 16C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Orde konvergensi empiris $p = \log_2(\mathrm{Err}(\Delta t)/\mathrm{Err}(\Delta t/2))$. Rujukan: Birdsall & Langdon (2004, Bab 4); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: jalankan kode pada $(\Delta t, \Delta t/2, \Delta t/4)$, hitung galat maksimum, lalu periksa kemiringan log-log.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika galat posisi RK4 turun dari $1{,}6\times 10^{-5}\,\mathrm{m}$ ke $1{,}0\times 10^{-6}\,\mathrm{m}$ saat $\Delta t$ dibelah dua, rasio $16$ mengonfirmasi orde $p = 4$. Latihan: Tulis uji batas $|K - K_0|/K_0 \lt  10^{-10}$ untuk Boris pada $\mathbf{E} = 0$.</p>
+  <h4>Batas Cakupan</h4><p>Agnostik bahasa pemrograman (Python/C++/Julia).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan seluruh solusi tertutup Bab 2–16 sebagai tolok ukur verifikasi perangkat lunak.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mensimulasikan medan rumit sebelum lulus uji benchmark lingkaran dan sikloida.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Analisis Stabilitas Perangkap Muatan</h3></summary>
-  <p><strong>Catatan:</strong> Menutup bab perangkap dengan batasan yang jelas antara fisika satu partikel dan plasma rapat.</p>
+  <summary><h3>E. Studi Kasus Simulasi: Defasing Siklotron dan Pantulan Cermin</h3></summary>
+  <p><strong>Catatan:</strong> Merancang eksperimen numerik mini untuk memvisualisasikan dua fenomena non-trivial dari Bab 14 dan 16.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa menyadari bahwa efek tolak-menolak antar-muatan (muatan ruang) dan tumbukan membatasi kerapatan maksimum partikel yang bisa dikurung.</p>
-  <h4>Poin bahasan</h4><p>Batas Brillouin kualitatif; tumbukan partikel mendorong difusi keluar kerucut hilang; perlunya transisi ke fisika plasma dan magnetohidrodinamika untuk reaktor fusi tokamak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas asumsi: <strong>muatan uji tunggal</strong> atau rapat sangat rendah (<em>space charge</em> dapat diabaikan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: sebelum menerapkan rumus botol/Penning pada kumpulan ion, periksa apakah rapat partikel cukup rendah agar gaya Coulomb antar-ion lebih kecil daripada gaya medan luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Di dalam perangkap Penning presisi tinggi, eksperimen sengaja dijalankan dengan hanya <strong>satu</strong> partikel tunggal agar tidak ada gaya tolak-menolak yang menggeser frekuensi ukurnya. Latihan: sebutkan dua gangguan yang dapat membuat ion kabur dari perangkap magnetik nyata.</p>
-  <h4>Batas Cakupan</h4><p>Menghindari tumpang tindih dengan rumpun Fisika Plasma.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke asumsi medan luar Bab 1E. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menganggap botol magnetik sederhana dapat mengurung plasma fusi panas selamanya tanpa kebocoran.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu merancang parameter input dan diagnostik untuk mengamati pergeseran fase siklotron maupun kerucut lolos cermin.</p>
+  <h4>Poin bahasan</h4><p>Kasus 1: spiral proton siklotron dengan koreksi $\gamma$; Kasus 2: dua partikel pada $R_m = 4$ dengan $\alpha_0 = 28^\circ$ (lolos) dan $\alpha_0 = 32^\circ$ (terpantul).</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagnostik utama: grafik $K(t)$, fase RF $\phi(t)$, serta $z(t)$ dan $\mu(t)/\mu_0$. Rujukan: Birdsall & Langdon (2004, Bab 4); Chen (2016, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: gunakan Boris dengan $\Delta t = T_c/40$ lokal di daerah $B_{\max}$ agar tidak melanggar resolusi putaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada profil $R_m = 4$, partikel $\alpha_0 = 32^\circ$ berbalik sebelum puncak $B_{\max}$, sementara $\alpha_0 = 28^\circ$ menembus leher dengan $\mu(t)/\mu_0$ konstan dalam $\pm 1\%$. Latihan: Tambahkan gradien tajam di leher cermin dan amati pelanggaran $\mu$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup simulasi banyak partikel (PIC).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan kompetensi fisika dan numerik Buku 04 dalam satu proyek.</p>
+  <h4>Kesalahan umum</h4><p>Memilih $\Delta t$ tanpa memeriksa $T_c$ lokal terpendek di daerah $B_{\max}$.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Dinamika Gaya Lorentz dalam Laboratorium dan Simulasi Numerik</h2></summary>
-<p><strong>Catatan:</strong> Membekali pembaca dengan keterampilan praktis: membaca jejak eksperimen nyata, mengendalikan galat ukur, dan memprogram integrator lintasan 3D yang benar secara fisis.</p>
+<summary><h2>Bab 18: Sintesis Aplikasi, Validasi Eksperimen, dan Batas ke Buku Lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum matriks klasifikasi gerak muatan, protokol verifikasi dimensi, studi kasus desain spektrometer meja terpadu, serta jembatan menuju Buku 05–08.</p>
+
   <details>
-  <summary><h3>A. Metode Pemetaan Jejak pada Ruang Awan dan Kamar Gelembung</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana foto jejak lintasan melengkung di dalam medan magnet digunakan untuk mengidentifikasi partikel.</p>
+  <summary><h3>A. Matriks Klasifikasi Lintasan Muatan dalam Medan E dan B</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh kasus gerak partikel uji Buku 04 ke dalam satu peta keputusan analitik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menginterpretasikan lintasan spiral menyempit akibat kehilangan energi ionisasi di dalam detektor gas/cair.</p>
-  <h4>Poin bahasan</h4><p>Prinsip tetes kondensasi/gelembung sepanjang lintasan ionisasi; hubungan jari-jari lokal <em>r</em> = <em>p</em>/(|<em>q</em>|<em>B</em>) terhadap kehilangan energi; mengapa elektron berputar spiral masuk menuju pusat dengan kelengkungan makin tajam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kehilangan energi per satuan panjang −d<em>E</em>/d<em>x</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembacaan foto jejak: (1) identifikasi arah medan <strong>B</strong> (⊗ atau ⊙); (2) cari ujung berjari-jari <em>terbesar</em> sebagai titik awal masuk (energi tertinggi); (3) terapkan tangan kanan Bab 5E untuk menentukan tanda muatan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ketika sinar gamma tak bermuatan masuk ke kamar gelembung bermedan <strong>B</strong> dan menghasilkan pasangan elektron–positron (<em>pair production</em>), muncul jejak berbentuk huruf 'V' atau dua spiral kembar yang melengkung ke arah <strong>berlawanan</strong>! Pasangan ini tampak lahir dari ruang kosong karena foton netral tidak meninggalkan jejak ionisasi. Latihan: mengapa jejak proton jauh lebih lurus dan tebal dibandingkan jejak elektron berenergi sama?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan berhenti pada pembacaan kinematika jejak; rumus Bethe–Bloch penuh berada di Fisika Nuklir/Partikel.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 5D dan Bab 5E pada data eksperimen autentik. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Membaca arah gerak spiral dari ujung berjari-jari kecil ke besar (padahal partikel selalu kehilangan energi sehingga jari-jarinya makin <em>kecil</em>!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali bentuk lintasan, besaran kekekalan, dan metode solusi hanya dari inspeksi $(\mathbf{E}, \mathbf{B}, \mathbf{v}_0)$.</p>
+  <h4>Poin bahasan</h4><p>Rangkuman sistematis: 1D listrik, 2D parabola, lingkaran, heliks, selektor/sikloida/trokoida, parabola Thomson, serta drift dan cermin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kunci pemilah: nol-tidaknya $\mathbf{E}$ dan $\mathbf{B}$, sudut relatif, $\beta = v/c$, dan $\epsilon = r_L/L_B$. Rujukan: Griffiths (2023); Zangwill (2013); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: uji $\beta \ll 1$ dan $\epsilon \ll 1$, periksa geometri $(\mathbf{E}, \mathbf{B}, \mathbf{v}_0)$, lalu pilih metode analitik/numerik yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Berkas ion yang dipercepat $V_a$, disaring $\mathbf{E}\perp\mathbf{B}$, dan dibelokkan $180^\circ$ oleh $B_2$ terurai ke Bab 2B $\to$ Bab 7A $\to$ Bab 11B/12A. Latihan: Petakan skenario elektron CRT dan proton sabuk Van Allen ke matriks tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Hanya merangkum model nonradiatif partikel titik uji.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan benang merah dari Bab 1 sampai Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan penskalaan defleksi elektrostatik ($Y \propto 1/V_a$) dengan magnetik ($Y \propto 1/\sqrt{V_a}$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Ketidakpastian Ukur Medan B, Tegangan V, dan Geometri</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun prosedur propagasi ralat dasar untuk eksperimen lintasan muatan di laboratorium fisika.</p>
+  <summary><h3>B. Protokol Verifikasi Dimensi, Tanda Vektor, dan Batas Validitas</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan daftar periksa mutu fisik setiap kali menyelesaikan soal dinamika muatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung ketidakpastian relatif pada hasil <em>q</em>/<em>m</em> akibat ketidakpastian pengukuran <em>V</em>, <em>B</em>, dan <em>r</em>.</p>
-  <h4>Poin bahasan</h4><p>Rumus perambatan galat kuadratis pada <em>q</em>/<em>m</em> = 2<em>V</em>/(<em>B</em>²<em>r</em>²): karena <em>B</em> dan <em>r</em> berpangkat dua, galat 1% pada pengukuran <em>B</em> atau <em>r</em> menyumbang galat <strong>2%</strong> pada hasil <em>q</em>/<em>m</em>!</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif σ<sub>X</sub>/<em>X</em> untuk hasil kali/pangkat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>σ(<em>q/m</em>)/(<em>q/m</em>) = √[ (σ<sub>V</sub>/<em>V</em>)² + (2 σ<sub>B</sub>/<em>B</em>)² + (2 σ<sub>r</sub>/<em>r</em>)² ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika eksperimen praktikum <em>e</em>/<em>m</em> (koil Helmholtz) memiliki ketidakpastian tegangan Δ<em>V</em>/<em>V</em> = 1%, kuat medan Δ<em>B</em>/<em>B</em> = 1%, dan pembacaan jari-jari lingkaran Δ<em>r</em>/<em>r</em> = 2%, maka ketidakpastian relatif totalnya adalah √(1² + 2² + 4²) = √21 ≈ <strong>4,6%</strong>—didominasi kuat oleh ketelitian membaca jari-jari <em>r</em>! Latihan: besaran mana yang sebaiknya diperbaiki alat ukurnya terlebih dahulu agar galat turun paling drastis?</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan galat antar-besaran saling bebas (tidak berkorelasi).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi analisis galat historis Bab 11E dan penggunaan Gaussmeter Bab 10E. Sumber: Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; NIST/CODATA (2022), electron charge to mass quotient −e/mₑ = −1,75882000838(55)×10¹¹ C·kg⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?esme</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan persen galat dari <em>B</em>² hanya sekali (lupa faktor pengali 2 dari eksponen kuadrat!).</p>
+  <h4>Tujuan</h4><p>Peserta didik mampu mendeteksi kesalahan aljabar, tanda muatan, atau satuan SI sebelum menerima hasil numerik.</p>
+  <h4>Poin bahasan</h4><p>Lima uji cepat: satuan SI, aturan tangan kanan & tanda $q$, konservasi energi, batas $v \ll c$, serta batas geometri alat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas dimensi: $[E/B] = \mathrm{L\,T^{-1}}$, $[mv/(|q|B)] = \mathrm{L}$, $[|q|B/m] = \mathrm{T^{-1}}$, $[K/|q|] = \mathrm{V}$. Rujukan: Griffiths (2023); Zangwill (2013); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: terapkan kelima uji pada setiap jawaban akhir analitik maupun keluaran simulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hasil $10{,}6\,\mathrm{m}$ untuk radius elektron $1\,\mathrm{keV}$ di $B = 0{,}01\,\mathrm{T}$ langsung terdeteksi keliru faktor $10^3$ (nilai benar $10{,}7\,\mathrm{mm}$). Latihan: Terapkan kelima uji pada hasil latihan Anda di Bab 12A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan analisis ketidakpastian statistik eksperimen penuh.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat standar ketelitian perhitungan seluruh Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui angka kalkulator tanpa uji orde besaran dan batas fisik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Integrasi Numerik: Metode Euler versus Algoritma Boris</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan metode langkah waktu sederhana Euler terhadap algoritma Boris standar industri untuk mensimulasikan gaya Lorentz.</p>
+  <summary><h3>C. Studi Kasus Terpadu: Mendesain Meja Uji Spektrometer Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pemercepat, filter Wien, sektor magnetik, dan detektor dalam satu rancangan terpadu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa metode Euler gagal melestarikan energi dalam medan magnet murni sementara algoritma Boris melestarikan kelajuan secara eksak.</p>
-  <h4>Poin bahasan</h4><p>Kelemahan Euler eksplisit (setiap langkah memanjang sepanjang garis singgung sehingga orbit melingkar selalu <em>memuai keluar</em> secara artifisial!); ide brilian algoritma Boris (<em>leapfrog</em>): membagi langkah menjadi ½ dorongan listrik, 1 rotasi magnetik murni yang menjaga |<strong>v</strong>|, lalu ½ dorongan listrik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Langkah waktu Δ<em>t</em> [s]; syarat kestabilan fase <em>ω</em><sub>c</sub> Δ<em>t</em> ≪ 1 (biasanya Δ<em>t</em> ≤ <em>T</em><sub>c</sub>/20).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur Boris satu langkah: (1) <strong>v</strong>⁻ = <strong>v</strong><sup>n−½</sup> + (<em>q</em>Δ<em>t</em>/2<em>m</em>)<strong>E</strong>; (2) rotasikan <strong>v</strong>⁻ terhadap <strong>B</strong> memakai vektor <strong>t</strong> = (<em>q</em>Δ<em>t</em>/2<em>m</em>)<strong>B</strong> dan <strong>s</strong> = 2<strong>t</strong>/(1 + <em>t</em>²) menjadi <strong>v</strong>⁺; (3) <strong>v</strong><sup>n+½</sup> = <strong>v</strong>⁺ + (<em>q</em>Δ<em>t</em>/2<em>m</em>)<strong>E</strong>; (4) <strong>r</strong><sup>n+1</sup> = <strong>r</strong><sup>n</sup> + Δ<em>t</em> <strong>v</strong><sup>n+½</sup>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada simulasi orbit lingkaran elektron (<em>B</em> = 0,01 T, <em>T</em><sub>c</sub> = 3,57 ns) dengan Δ<em>t</em> = <em>T</em><sub>c</sub>/20 selama 100 putaran: metode Euler eksplisit akan membuat jari-jari meledak membesar secara tidak fisis, sedangkan algoritma Boris mempertahankan jari-jari dan energi kinetik tetap <strong>konstan hingga presisi mesin</strong>! Latihan: mengapa algoritma Boris tetap menjaga |<strong>v</strong>⁺| = |<strong>v</strong>⁻| berapa pun besar Δ<em>t</em>?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan konseptual dan pseudokode ringkas; tidak membahas optimasi GPU/MPI berskala besar.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan seluruh persamaan analitis Bab 5–9 ke dalam eksperimen numerik mandiri. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan metode Euler sederhana untuk simulasi ribuan putaran partikel dalam botol magnetik lalu mengira partikel bocor karena fisika (padahal akibat galat numerik!).</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menurunkan spesifikasi lengkap ($V_a, E, B, L, w$) untuk memisahkan dua isotop target.</p>
+  <h4>Poin bahasan</h4><p>Penentuan bertahap: tegangan pemercepat, filter Wien, magnet pembelok $B_2$, lebar celah, batas vakum, dan verifikasi numerik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter target: massa $m_1, m_2$, resolusi minimum $R_m$, batas dimensi $D_{\max}$. Rujukan: Griffiths (2023); Zangwill (2013); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan $D_{\max}$ dan $B_2$, (2) pilih $v_s$, (3) hitung $E = v_s B_1$, (4) hitung lebar celah $s$ dan $\Delta v/v_s$, (5) verifikasi dengan Bab 17.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Desain spektrograf meja $^{6}\mathrm{Li}^+$ dan $^{7}\mathrm{Li}^+$ ($B_1 = B_2 = 0{,}30\,\mathrm{T}$, $D_7 \le 25\,\mathrm{cm}$) menghasilkan $v_s \approx 5{,}1\times 10^5\,\mathrm{m\,s^{-1}}$, $E \approx 153\,\mathrm{kV\,m^{-1}}$ (celah $5\,\mathrm{mm}$ pada $765\,\mathrm{V}$), dan jarak pisah $3{,}57\,\mathrm{cm}$. Latihan: Evaluasi ulang medan bila tegangan pelat dibatasi $500\,\mathrm{V}$.</p>
+  <h4>Batas Cakupan</h4><p>Skala desain konseptual pendidikan; detail mekanik flensa vakum tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Puncak integrasi praktis Bab 2, 7, 11, 12, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Memilih medan listrik $E$ melebihi batas tembus ruang hampa praktis.</p>
   </details>
 
   <details>
-  <summary><h3>D. Verifikasi Kekekalan Kelajuan dan Invariansi dalam Medan B Murni</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan uji tolok ukur (<em>benchmark</em>) wajib untuk membuktikan bahwa program simulasi lintasan bebas bug.</p>
+  <summary><h3>D. Jembatan Konseptual Menuju Buku 05, 06, 07, dan 08</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan asumsi mana di Buku 04 yang dilepas pada buku-buku lanjutan rumpun ini.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu merancang tiga uji kuantitatif otomatis sebelum mempercayai hasil simulasi pada medan rumit.</p>
-  <h4>Poin bahasan</h4><p>Uji 1 (<strong>E</strong> = 0): simpangan energi |<em>K</em>(<em>t</em>) − <em>K</em><sub>0</sub>|/<em>K</em><sub>0</sub> mendekati nol; Uji 2: cocokkan periode <em>T</em><sub>c</sub> dan jari-jari <em>r</em> simulasi terhadap rumus analitis Bab 5; Uji 3: cocokkan kecepatan hanyutan <strong>E</strong> × <strong>B</strong> terhadap Bab 8B.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat energi relatif ε<sub>E</sub> = |<em>K</em>(<em>t</em>) − <em>K</em><sub>0</sub>| / <em>K</em><sub>0</sub>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji: (1) jalankan kode pada kasus yang punya solusi eksak; (2) plot ε<sub>E</sub> terhadap waktu; (3) periksa konvergensi galat posisi saat Δ<em>t</em> diperkecil separuhnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika kode simulasi diuji dengan <strong>E</strong> = 500 ŷ V/m, <strong>B</strong> = 0,020 ẑ T, dan kecepatan awal <strong>v</strong><sub>0</sub> = +2,5 × 10⁴ x̂ m/s, maka partikel harus tetap berada di garis lurus <em>y</em> = 0 sampai ketelitian komputer! Sedikit saja salah tanda perkalian silang pada kode akan langsung membuat lintasan melengkung liar. Latihan: tuliskan uji verifikasi untuk kasus gerak heliks Bab 6.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku sebagai standar pengujian perangkat lunak ilmiah sederhana.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan solusi eksak Bab 5, 6, 7, dan 8 sebagai alat validasi numerik. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Langsung menjalankan simulasi pada medan 3D rumit tanpa memverifikasi kasus sederhana <strong>B</strong> homogen terlebih dahulu.</p>
+  <h4>Tujuan</h4><p>Pembaca memahami alasan fisis memperluas model partikel uji nonradiatif-nonrelativistik.</p>
+  <h4>Poin bahasan</h4><p>Radiasi muatan dipercepat $\to$ <strong>Buku 05</strong> &amp; <strong>06</strong>; transformasi relativistik $\to$ <strong>Buku 07</strong>; betatron, synchrotron, dan akselerator $\to$ <strong>Buku 08</strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala transisi: $\beta \gtrsim 0{,}1$ (Buku 07), daya Larmor $P_L = \frac{q^2 a^2}{6\pi\varepsilon_0 c^3}$ (Buku 05), $K \gtrsim 20\,\mathrm{MeV}$ proton (Buku 08). Rujukan: Griffiths (2023); Zangwill (2013); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: gunakan batas validitas Buku 04 sebagai pemicu eksplisit kapan beralih ke buku lanjutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elektron $10\,\mathrm{MeV}$ memerlukan transformasi Buku 07, rugi radiasi Buku 05, dan arsitektur cincin Buku 08. Latihan: Taksir $P_L$ kasar untuk elektron pada $B = 1\,\mathrm{T}$ dan $v = 0{,}9c$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya sebagai penunjuk arah; tidak menurunkan Liénard–Wiechert atau tensor medan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga integrasi kurikulum seri <em>Elektrodinamika Klasik dan Relativistik</em>.</p>
+  <h4>Kesalahan umum</h4><p>Mengakhiri buku tanpa memberi batasan eksplisit mengenai kegagalan model klasik pada energi tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Langkah Validasi Kode Simulasi 3D dan Visualisasi</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum alur kerja reproduksibel dari spesifikasi soal hingga grafik lintasan 3D yang siap dianalisis.</p>
+  <summary><h3>E. Peta Sumber Primer, Buku Teks Acuan, dan Pembaruan Konstanta</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan bibliografis terverifikasi bagi penyusun naskah dan pembaca lanjutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan alur pemodelan komputasi lengkap untuk satu skenario gerak muatan pilihan.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan satuan SI murni di dalam kode (atau satuan ternormalisasi <em>ω</em><sub>c</sub><em>t</em> dan <em>r</em>/<em>r</em><sub>L</sub>); pelaporan Δ<em>t</em>, jumlah langkah, dan toleransi galat; pembuatan plot proyeksi <em>xy</em>, <em>xz</em>, dan grafik <em>K</em>(<em>t</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Parameter tak berdimensi τ = <em>ω</em><sub>c</sub><em>t</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur 5 langkah: (1) definisikan fungsi <strong>E</strong>(<strong>r</strong>, <em>t</em>) dan <strong>B</strong>(<strong>r</strong>, <em>t</em>); (2) normalisasi atau gunakan SI eksak; (3) integrasikan dengan Boris; (4) verifikasi kekekalan energi/momentum; (5) plot tiga proyeksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menggunakan satuan ternormalisasi menghindari galat pembulatan angka amat kecil seperti <em>m</em><sub>e</sub> ~ 10⁻³¹ kg dan <em>e</em> ~ 10⁻¹⁹ C sehingga simulasi menjadi jauh lebih rapi dan bebas risiko <em>underflow</em>. Latihan: rancang parameter uji untuk memvisualisasikan pantulan partikel di dalam botol magnetik sederhana (Bab 16A).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengharuskan pustaka pemrograman tertentu; prinsipnya berlaku untuk Python/NumPy, MATLAB, maupun Julia.</p>
-  <h4>Keterkaitan</h4><p>Menutup bab komputasi menuju sintesis akhir (Bab 18). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mencampur satuan cm, gauss, dan eV di dalam persamaan yang mengharapkan meter, tesla, dan joule.</p>
+  <h4>Tujuan</h4><p>Penyusun naskah mampu melacak setiap konsep, rumus, dan konstanta ke sumber otoritatifnya.</p>
+  <h4>Poin bahasan</h4><p>Karya primer: Hall (1879), Thomson (1897), Lawrence &amp; Livingston (1932), Bainbridge &amp; Jordan (1936); konstanta: CODATA 2022 (NIST SP 959, Mei 2024); buku teks: Griffiths (ed. 5, 2023), Purcell &amp; Morin (ed. 3, 2013), Zangwill (2013), Jackson (ed. 3, 1999).</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar sitasi dan satuan SI 2019 / CODATA 2022 yang wajib konsisten selama penulisan naskah penuh. Rujukan: Griffiths (2023); Zangwill (2013); NIST SP 959 (CODATA 2022).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: gunakan seluruh nilai massa, muatan elementer, dan permitivitas dari CODATA 2022 dan verifikasi rujukan terhadap Daftar Pustaka Utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gunakan rasio CODATA 2022 $e/m_e = 1{,}758820008\times 10^{11}\,\mathrm{C\,kg^{-1}}$ alih-alih pembulatan lama tanpa sumber. Latihan: Cocokkan urutan Bab 5 Griffiths (2023) terhadap Bab 1–6 blueprint ini.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencantumkan referensi fiktif atau tautan tak terverifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menautkan seluruh teks Blueprint Buku 04 ke Daftar Pustaka Utama di akhir berkas.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan satuan Gaussian (cgs) edisi lama dengan persamaan SI.</p>
   </details>
+
 </details>
 
-<details>
-<summary><h2>Bab 18: Sintesis Lintasan, Peta Pilihan Model, dan Transisi Lanjutan</h2></summary>
-<p><strong>Catatan:</strong> Merangkum seluruh katalog lintasan dalam satu peta keputusan terpadu dan menjembatani pembaca secara mulus ke buku lanjutan dalam seri Elektrodinamika.</p>
-  <details>
-  <summary><h3>A. Matriks Pengambilan Keputusan Model Lintasan</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan panduan cepat memilih rumus tepat dari konfigurasi medan dan kecepatan awal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu memilih model gerak yang benar (1D, parabola, lingkaran, heliks, selektor, sikloid, atau numerik) dalam hitungan detik.</p>
-  <h4>Poin bahasan</h4><p>Pohon keputusan berdasar 4 pertanyaan: (1) apakah <em>v</em> ≪ <em>c</em>?; (2) apakah medan homogen?; (3) apa sudut antara <strong>E</strong>, <strong>B</strong>, dan <strong>v</strong><sub>0</sub>?; (4) apakah ada batasan geometri/celah?</p>
-  <h4>Definisi &amp; notasi</h4><p>Kunci indeks silang ke Bab 3 sampai Bab 16.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: ikuti urutan pertanyaan pohon keputusan untuk menemukan rumus awal tanpa menghafal rumus terpisah-pisah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberi kasus partikel masuk tegak lurus ke pelat <strong>E</strong> dan <strong>B</strong> silang dengan <em>v</em><sub>0</sub> = <em>E</em>/<em>B</em> → Bab 7 (lurus); jika <em>v</em><sub>0</sub> = 0 → Bab 8 (sikloid); jika <strong>E</strong> = 0 dan sudut 0° &lt; <em>α</em> &lt; 90° → Bab 6 (heliks). Latihan: gunakan pohon keputusan untuk mengklasifikasikan gerak elektron di dalam tabung CRT osiloskop.</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan peta konsep tanpa memperkenalkan rumus baru.</p>
-  <h4>Keterkaitan</h4><p>Mengikat seluruh struktur Bab 1 sampai Bab 17. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Menghafalkan rumus kasus khusus (seperti rumus Thomson atau Dempster) tanpa mengenali struktur umum yang melahirkannya.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Ringkasan Kuantitatif Lima Sistem Utama</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan secara berdampingan lima instrumen/fenomena utama yang dibahas sepanjang buku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan tujuan fisis, kombinasi medan, besaran terukur, dan skala energi pada efek Hall, eksperimen Thomson, CRT, spektrometer massa, dan siklotron.</p>
-  <h4>Poin bahasan</h4><p>Tabel sintesis lima sistem: (1) Efek Hall (<strong>E</strong><sub>H</sub> ⊥ <strong>B</strong>, pembawa muatan zat padat); (2) Thomson 1897 (defleksi + kompensasi, <em>e</em>/<em>m</em><sub>e</sub>); (3) CRT (percepatan 1D + defleksi 2D); (4) Spektrometer massa (selektor + ½ lingkaran, <em>m</em>/<em>q</em>); (5) Siklotron (RF resonan + medan <strong>B</strong>, <em>K</em><sub>maks</sub>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Skala energi tipikal: eV–keV (Hall, Thomson, CRT, spektrometer) hingga ~10–30 MeV (siklotron klasik proton).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur tinjauan: verifikasi apakah setiap sistem memakai medan listrik untuk <em>energi/kompensasi</em> dan medan magnet untuk <em>arah/seleksi</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari lima sistem tersebut, hanya siklotron dan tahap pistol elektron CRT yang secara sengaja meningkatkan energi kinetik partikel secara besar; selektor kecepatan dan ruang magnet spektrometer murni memanfaatkan sifat pembelokannya! Latihan: sebutkan satu kesamaan paling mendasar antara efek Hall dan selektor kecepatan Wien.</p>
-  <h4>Batas Cakupan</h4><p>Rekapitulasi strategis untuk persiapan evaluasi/ujian akhir.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan Bab 10, 11, 12, 13, dan 14. Sumber: Hall, E. H. (1879), On a New Action of the Magnet on Electric Currents, American Journal of Mathematics 2(3):287–292, doi:10.2307/2369245; Thomson, J. J. (1897), XL. Cathode Rays, Philosophical Magazine Series 5, 44(269):293–316, doi:10.1080/14786449708621070; Aston, F. W. (1919), LXXIV. A positive ray spectrograph, Philosophical Magazine Series 6, 38(228):707–714, doi:10.1080/14786441208636004; Lawrence, E. O., &amp; Livingston, M. S. (1932), The Production of High Speed Light Ions Without the Use of High Voltages, Physical Review 40(1):19–35, doi:10.1103/PhysRev.40.19</p>
-  <h4>Kesalahan umum</h4><p>Tertukar antara besaran yang diukur spektrometer massa (rasio <em>m</em>/<em>q</em>) dengan massa murni <em>m</em>.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Tanda Peringatan Saat Pendekatan Klasik/Non-Radiatif Gagal</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan daftar periksa cepat kapan model gaya Lorentz dasar dalam buku ini harus dihentikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali empat pemicu batas validitas: kecepatan relativistik, percepatan radiatif ekstrem, efek kuantum (de Broglie/spin), dan muatan ruang rapat.</p>
-  <h4>Poin bahasan</h4><p>Empat lampu merah: (1) <em>K</em>/(<em>mc</em>²) &gt; 0,02 → butuh relativitas khusus; (2) radiasi sinkrotron/Larmor tak dapat diabaikan → butuh Buku 05; (3) skala panjang <em>r</em> atau celah mendekati panjang gelombang de Broglie <em>λ</em> = <em>h</em>/<em>p</em> → butuh mekanika kuantum; (4) medan diri berkas arus kuat → butuh plasma/akselerator lanjut.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang gelombang de Broglie <em>λ</em> = <em>h</em>/<em>p</em> [m]; rasio relativistik <em>β</em> = <em>v</em>/<em>c</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit validitas: sebelum melaporkan hasil akhir soal dunia nyata, jalankan cek cepat keempat lampu merah di atas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Elektron berenergi 100 eV memiliki <em>λ</em><sub>dB</sub> ≈ 0,12 nm (seukuran jarak atom kristal!) sehingga mampu berdifraksi pada kristal padat, sementara di ruang CRT 1 cm sifat gelombangnya tak teramati sama sekali. Latihan: identifikasi lampu merah mana yang menyala paling dulu pada elektron 10 MeV di medan magnet 5 T.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan koreksi kuantum maupun relativistik secara matematis.</p>
-  <h4>Keterkaitan</h4><p>Mempertegas batas cakupan keseluruhan buku. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735; NIST/CODATA (2022) &amp; Revisi SI (2019), e = 1,602176634×10⁻¹⁹ C, c = 299.792.458 m/s, https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan rumus non-relativistik tanpa mengecek rasio <em>K</em>/(<em>mc</em>²) terlebih dahulu.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Jembatan Konseptual ke Buku 05: Potensial Liénard–Wiechert &amp; Radiasi</h3></summary>
-  <p><strong>Catatan:</strong> Menyiapkan pembaca untuk memahami bahwa partikel yang dipercepat oleh gaya Lorentz sesungguhnya menjadi sumber gelombang elektromagnetik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami pertanyaan kunci yang mengantarkan ke Buku 05: ke mana energi radiasi pergi saat muatan dibelokkan oleh medan magnet atau dipercepat oleh medan listrik?</p>
-  <h4>Poin bahasan</h4><p>Transisi dari 'medan menggerakkan muatan' (Buku 04) menuju 'gerak dipercepat muatan menciptakan medan radiasi' (Buku 05); pratinjau kualitatif potensial terlambat (<em>retarded potentials</em>) dan rumus Larmor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep hubungan dua arah: medan ↔ lintasan muatan ↔ radiasi baru.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur baca lanjutan: setelah menguasai Bab 5 (percepatan sentripetal <em>a</em> = <em>v</em>²/<em>r</em>) dan Bab 14 (siklotron), lanjutkan ke Buku 05 untuk menghitung daya yang dipancarkan muatan berputar tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Percepatan sentripetal elektron yang memutar di dalam medan magnet bukan hanya mengubah arah momentumnya—percepatan itulah yang memancarkan radiasi sinkrotron di laboratorium cahaya modern! Latihan: mengapa partikel yang bergerak lurus dengan kecepatan konstan di selektor kecepatan (Bab 7) tidak memancarkan radiasi elektromagnetik?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menuliskan turunan medan Liénard–Wiechert maupun vektor Poynting radiasi.</p>
-  <h4>Keterkaitan</h4><p>Transisi eksplisit menuju Buku 05 dalam rumpun yang sama. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Mengira muatan yang dipercepat secara melingkar dengan kelajuan konstan tidak mengalami percepatan sehingga tidak memancarkan radiasi.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Jembatan ke Buku 07 dan Buku 08: Relativitas &amp; Akselerator</h3></summary>
-  <p><strong>Catatan:</strong> Menutup buku dengan peta belajar lanjutan menuju elektrodinamika kovarian relativistik dan fisika partikel berenergi tinggi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa memahami bagaimana gaya Lorentz dituliskan ulang dalam bentuk kovarian 4-vektor dan diterapkan pada akselerator modern.</p>
-  <h4>Poin bahasan</h4><p>Pratinjau konseptual tensor medan elektromagnetik <em>F</em><sup>μν</sup> (Buku 07) yang menyatukan gaya listrik dan magnet ke dalam satu persamaan tunggal, serta mesin akselerator berenergi GeV–TeV (Buku 08).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep pratinjau: gaya Minkowski <em>K</em><sup>μ</sup> = <em>q F</em><sup>μν</sup> <em>u</em><sub>ν</sub> (tanpa penurunan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur navigasi seri: (1) pastikan penguasaan Buku 01–04; (2) lanjutkan ke Buku 05 (radiasi); (3) pelajari Buku 07 (relativitas); (4) masuki Buku 08 (akselerator &amp; fisika energi tinggi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari persamaan sederhana yang dikuasai di buku ini—<strong>F</strong> = <em>q</em>(<strong>E</strong> + <strong>v</strong> × <strong>B</strong>)—lahirlah seluruh teknologi besar yang mengantar umat manusia menyingkap struktur atom, membangun peralatan pencitraan medis, dan mengendalikan berkas partikel di laboratorium fisika terbesar dunia! Latihan: susun rencana belajar 2 pekan untuk melompat dari buku ini ke Buku 05.</p>
-  <h4>Batas Cakupan</h4><p>Menjaga seluruh materi relativistik penuh tetap berada di Buku 07 dan Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Penutup resmi Blueprint Buku 04 dalam rumpun Elektrodinamika Klasik dan Relativistik. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735</p>
-  <h4>Kesalahan umum</h4><p>Berusaha melompat ke tensor relativistik sebelum intuisi vektor 3D dan geometri lintasan benar-benar matang.</p>
-  </details>
-</details>
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li>Bainbridge, K. T., &amp; Jordan, E. B. (1936). Mass Spectrum Analysis 1. The Mass Spectrograph. 2. The Existence of Isobars of Adjacent Elements. <em>Physical Review</em>, 50, 282. <a href="https://link.aps.org/doi/10.1103/PhysRev.50.282">https://link.aps.org/doi/10.1103/PhysRev.50.282</a></li>
+  <li>Birdsall, C. K., &amp; Langdon, A. B. (2004). <em>Plasma Physics via Computer Simulation</em>. CRC Press. <a href="https://doi.org/10.1201/9781315275048">https://doi.org/10.1201/9781315275048</a></li>
+  <li>Chen, F. F. (2016). <em>Introduction to Plasma Physics and Controlled Fusion</em> (3rd ed.). Springer. ISBN 978-3-319-22308-7. <a href="https://doi.org/10.1007/978-3-319-22309-4">https://doi.org/10.1007/978-3-319-22309-4</a></li>
+  <li>Griffiths, D. J. (2023). <em>Introduction to Electrodynamics</em> (5th ed.). Cambridge University Press. ISBN 978-1-009-39775-9. <a href="https://doi.org/10.1017/9781009397735">https://doi.org/10.1017/9781009397735</a></li>
+  <li>Hall, E. H. (1879). On a New Action of the Magnet on Electric Currents. <em>American Journal of Mathematics</em>, 2(3), 287–292. <a href="https://doi.org/10.2307/2369245">https://doi.org/10.2307/2369245</a></li>
+  <li>Lawrence, E. O., &amp; Livingston, M. S. (1932). The Production of High Speed Light Ions Without the Use of High Voltages. <em>Physical Review</em>, 40(1), 19–35. <a href="https://doi.org/10.1103/PhysRev.40.19">https://doi.org/10.1103/PhysRev.40.19</a></li>
+  <li>NIST (2024). <em>2022 CODATA Recommended Values of the Fundamental Constants of Physics and Chemistry</em> (NIST SP 959, May 2024). <a href="https://physics.nist.gov/cuu/pdf/wallet_2022.pdf">https://physics.nist.gov/cuu/pdf/wallet_2022.pdf</a></li>
+  <li>Purcell, E. M., &amp; Morin, D. J. (2013). <em>Electricity and Magnetism</em> (3rd ed.). Cambridge University Press. ISBN 978-1-107-01402-2. <a href="https://doi.org/10.1017/CBO9781139012973">https://doi.org/10.1017/CBO9781139012973</a></li>
+  <li>Thomson, J. J. (1897). Cathode Rays. <em>The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science</em>, Series 5, 44(269), 293–316. <a href="https://doi.org/10.1080/14786449708621070">https://doi.org/10.1080/14786449708621070</a></li>
+  <li>Zangwill, A. (2013). <em>Modern Electrodynamics</em>. Cambridge University Press. ISBN 978-0-521-89697-9. <a href="https://doi.org/10.1017/CBO9781139034777">https://doi.org/10.1017/CBO9781139034777</a></li>
+</ol>
