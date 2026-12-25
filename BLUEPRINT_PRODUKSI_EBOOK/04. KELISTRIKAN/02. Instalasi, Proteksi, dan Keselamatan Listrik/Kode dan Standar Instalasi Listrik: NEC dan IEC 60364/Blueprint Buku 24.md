@@ -172,7 +172,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan kapasitas daya layanan nominal: 200 A × 240 V = 48 kVA (AS) vs 63 A × 230 V = 14,49 kVA (1-fasa IEC) atau $\sqrt{3}\times 400\times 63 = 43,6\text{ kVA}$ (3-fasa IEC). 2. Petakan sirkuit tipikal: AS (15/20 A cabang, 30–50 A beban berat) vs IEC (6–10 A lampu, 16–20 A stopkontak, 32–40 A kompor). 3. Periksa persyaratan ruang cadangan dan proteksi sentuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah modern dengan pengisi EV 11 kW dan kompor induksi 7,2 kW umumnya memilih layanan 200 A split-phase di AS atau 3-fasa 32–40 A (22–27,7 kVA) di Eropa. Latihan: Susun diagram satu garis (SLD) sederhana berdampingan untuk beban rumah 15 kW pada sistem AS 120/240 V dan sistem IEC 230/400 V.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada arsitektur komparatif panel rumah tinggal; prosedur perhitungan beban rinci NEC Art. 220/120 dibahas di Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 100–110 &amp; IEC 60364-1/6. Menghubungkan Bab 2 dengan pemilihan pemutus sirkuit pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210–230 &amp; IEC 60364-1 / 60364-4-41. Menghubungkan Bab 2 dengan pemilihan pemutus sirkuit pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menyama-ratakan kebutuhan arus layanan rumah 200 A AS dengan MCB 200 A pada sistem 3-fasa 400 V yang kapasitas dayanya hampir tiga kali lebih besar (138,6 kVA).</p>
   </details>
 
@@ -186,7 +186,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jenis sirkuit dari kontinuitas ujung-ke-ujung ($r_1, r_n, r_2$) di panel. 2. Pada sirkuit radial, ukuran OCPD tidak boleh melebihi KHA satu segmen kabel. 3. Pada ring circuit, verifikasi penutupan loop penuh agar kabel 2,5 mm² tidak terbebani melebihi KHA akibat putus satu sisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Stopkontak dapur di Inggris memakai ring 32 A dengan kabel 2,5 mm² (KHA tunggal ~27 A), sementara di NEC memakai minimal dua sirkuit radial 20 A dengan kabel 12 AWG (small-appliance branch circuits). Latihan: Hitung arus pada masing-masing kaki cincin bila beban 24 A berada tepat di tengah loop vs pada posisi 25% dari salah satu ujung.</p>
   <h4>Batas Cakupan</h4><p>Membahas perbandingan topologi sirkuit akhir; ketentuan lengkap BS 7671 di luar lingkup perbandingan ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 100–110 &amp; IEC 60364-1/6. Melengkapi pemahaman tata letak distribusi Bab 3A sebelum masuk ke konduktor Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210–230 &amp; IEC 60364-1 / 60364-4-41. Melengkapi pemahaman tata letak distribusi Bab 3A sebelum masuk ke konduktor Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan MCB 32 A pada sirkuit radial tunggal 2,5 mm² karena keliru meniru praktik ring circuit Inggris.</p>
   </details>
 
@@ -198,9 +198,9 @@
   <h4>Poin bahasan</h4><p>Gedung komersial AS lazim menarik feeder 480 V lalu menurunkan ke 208Y/120 V memakai dry-type transformer di tiap lantai/zona; gedung IEC umumnya memakai trafo MV/LV utama ke 230/400 V langsung ke riser dan sub-DB tanpa trafo step-down tambahan; dampak rugi trafo dan arus gangguan.</p>
   <h4>Definisi &amp; notasi</h4><p>Separately derived system (NEC Art. 250.30): sistem yang dayanya berasal dari trafo/generator tanpa koneksi logam langsung ke konduktor suplai lain; riser: busbar trunking atau kabel feeder vertikal gedung.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan efisiensi dan rugi tanpa beban saat memakai banyak trafo 480–208Y/120 V vs satu sistem busbar 230/400 V. 2. Pada NEC, setiap trafo step-down menciptakan separately derived system yang wajib ikatan pembumian (bonding) baru. 3. Periksa batasan ruang listrik dan ventilasi panas trafo kering.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Menara kantor 12 lantai di AS menempatkan trafo kering 75 kVA per lantai (12 unit), sedangkan menara serupa di Eropa/Indonesia memakai satu gardu MV/LV 1000 kVA 20 kV/400 V dengan busduct 1600 A vertikal. Latihan: Bandingkan arus feeder utama untuk beban 400 kW ($\cosarphi=0,9$) pada 480 V, 400 V, dan 208 V.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menara kantor 12 lantai di AS menempatkan trafo kering 75 kVA per lantai (12 unit), sedangkan menara serupa di Eropa/Indonesia memakai satu gardu MV/LV 1000 kVA 20 kV/400 V dengan busduct 1600 A vertikal. Latihan: Bandingkan arus feeder utama untuk beban 400 kW ($\cos\varphi=0,9$) pada 480 V, 400 V, dan 208 V.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada topologi distribusi LV di dalam gedung; desain proteksi sisi tegangan menengah (MV) tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 100–110 &amp; IEC 60364-1/6. Menjadi prasyarat untuk memahami sistem pembumian separately derived system di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210–230 &amp; IEC 60364-1 / 60364-4-41. Menjadi prasyarat untuk memahami sistem pembumian separately derived system di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan netral trafo step-down ke netral panel hulu pada konfigurasi separately derived system sehingga menimbulkan arus sirkulasi.</p>
   </details>
 
@@ -214,7 +214,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung $I_{sc,3\phi}$ di bus sekunder trafo menggunakan $S_n$, $V_{L-L}$, dan impedansi $Z_{\%}$. 2. Kurangi nilai gangguan dengan impedansi kabel feeder hingga titik panel. 3. Pastikan rating pemutusan perangkat lebih besar dari $I_{sc}$ lokal atau didukung tabel kombinasi series/cascading resmi pabrikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Trafo 1000 kVA dengan $Z=5,75\%$ pada 480 V menghasilkan $I_{sc} = 1000/(1,732\times 0,48\times 0,0575) \approx 20,9\text{ kA}$; pada 400 V dengan trafo dan $Z$ yang sama, $I_{sc}$ naik menjadi $\approx 25,1\text{ kA}$. Latihan: Hitung arus hubung singkat sekunder trafo 500 kVA ($Z=4\%$) pada 400 V vs 208 V.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyajikan estimasi cepat arus hubung singkat simetris untuk komparasi rating panel; studi koordinasi penuh dan arc flash merujuk Buku 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 100–110 &amp; IEC 60364-1/6. Menjadi pengantar langsung untuk perbandingan AIC vs $I_{cu}/I_{cs}$ pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210–230 &amp; IEC 60364-1 / 60364-4-41. Menjadi pengantar langsung untuk perbandingan AIC vs $I_{cu}/I_{cs}$ pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan pemutus merek berbeda dalam skema series rating atau cascading tanpa bukti pengujian kombinasi resmi pabrikan.</p>
   </details>
 
@@ -228,7 +228,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi arus netral fundamental dari ketidakseimbangan fasa. 2. Pada beban SMPS/LED/server dengan THD tinggi, ukur atau estimasi kontribusi harmonik ke-3. 3. Hindari pengurangan ukuran netral jika kandungan harmonik ke-3 melebihi ambang 15–33% (dirinci di Bab 6C).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel 230/400 V dengan arus tiap fasa seimbang 100 A tetapi mengandung harmonik ke-3 sebesar 45%, arus netral mencapai $\approx 3 \times 45 = 135\text{ A}$ (melebihi arus fasa!). Latihan: Hitung arus netral fundamental untuk beban 3-fasa dengan $I_A=60\text{ A}$, $I_B=40\text{ A}$, dan $I_C=50\text{ A}$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada topologi beban dan perilaku netral; rumus faktor derating harmonik netral dibahas penuh pada Bab 6C.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 100–110 &amp; IEC 60364-1/6. Menutup Bab 3 dan menyiapkan pembaca untuk membandingkan sistem penampang konduktor pada Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210–230 &amp; IEC 60364-1 / 60364-4-41. Menutup Bab 3 dan menyiapkan pembaca untuk membandingkan sistem penampang konduktor pada Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Mereduksi ukuran konduktor netral menjadi setengah ukuran fasa pada panel pusat data atau gedung lampu LED modern.</p>
   </details>
 
@@ -248,7 +248,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Konversi nomor AWG ke diameter dan luas penampang mm² dengan rumus eksponensial. 2. Konversi ukuran kcmil ke mm² dengan faktor kali $0,5067$. 3. Ingat bahwa IEC 60228 mendefinisikan kelas konduktor berdasarkan **resistansi maksimum DC Ω/km**, bukan semata dimensi fisik diameter luar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel 12 AWG memiliki diameter $d = 2,053\text{ mm}$ dan luas $A = 3,31\text{ mm}^2$, terletak di antara ukuran metrik 2,5 mm² dan 4 mm². Kabel 500 kcmil setara dengan $500 \times 0,5067 = 253,4\text{ mm}^2$ (dekat dengan 240 mm²). Latihan: Hitung luas penampang mm² dari 14 AWG, 8 AWG, 4/0 AWG, dan 350 kcmil.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas geometri dan definisi penampang konduktor tembaga/aluminium; rating isolasi dan KHA dibahas pada Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 1–9 &amp; IEC 60364 Parts 1–8. Dasar bagi tabel pemetaan ukuran praktis (Bab 4B) dan perhitungan KHA (Bab 5).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 9 Table 8–9 &amp; IEC 60228. Dasar bagi tabel pemetaan ukuran praktis (Bab 4B) dan perhitungan KHA (Bab 5).</p>
   <h4>Kesalahan umum</h4><p>Menganggap 12 AWG setara 2,5 mm² (padahal 2,5 mm² lebih kecil 24,5%) atau mengira angka AWG makin besar berarti kabel makin tebal.</p>
   </details>
 
@@ -262,7 +262,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan luas penampang eksak ukuran asal. 2. Pilih dua kandidat ukuran terdekat pada sistem tujuan (di bawah dan di atas). 3. Uji keduanya terhadap KHA lokal, jatuh tegangan, dan batas kapasitas lug/terminal pemutus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengganti 4 AWG (21,2 mm²) dengan 16 mm² menurunkan luas penampang sebesar 24,5% sehingga tidak aman untuk arus desain batas atas; substitusi konservatif yang benar adalah 25 mm² (+17,9%). Latihan: Tentukan pasangan substitusi aman (round up) dari 10 AWG, 1/0 AWG, dan 300 kcmil ke deret metrik IEC 60228.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyajikan pemetaan luas penampang geometris; keputusan akhir tetap tunduk pada KHA Bab 5 dan batas arus hubung singkat.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 1–9 &amp; IEC 60364 Parts 1–8. Melanjutkan Bab 4A dan menjadi rujukan cepat saat membaca gambar ekspor/impor pada Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 9 Table 8–9 &amp; IEC 60228. Melanjutkan Bab 4A dan menjadi rujukan cepat saat membaca gambar ekspor/impor pada Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Memakai tabel konversi kasar dari brosur tanpa mengecek tanda selisih negatif (undersizing) terhadap luas penampang asli.</p>
   </details>
 
@@ -276,7 +276,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kelas stranding dari datasheet kabel dan kesesuaian label terminal (UL 486A/B atau IEC 60947-1). 2. Jika menyambung kabel fleksibel Class 5/6 ke terminal cage clamp atau sekrup langsung, pasang ferrule yang dikrimping dengan alat bersertifikat. 3. Hindari penggunaan timah solder pada ujung kabel yang dijepit sekrup.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel kontrol ekspor ke AS, kabel serabut halus Class 5 dimasukkan langsung ke blok terminal berlabel Class B saja; inspektur menolak karena risiko helai patah dan titik panas. Latihan: Klasifikasikan 4 aplikasi (pengawatan tetap conduit, kabel motor bergerak, jumper pintu panel, kabel tray utama) ke kelas stranding IEC dan ASTM.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada dampak kelas konduktor terhadap metode terminasi dan kepatuhan kode; tidak membahas metalurgi penarikan kawat.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 1–9 &amp; IEC 60364 Parts 1–8. Terkait langsung dengan suhu terminasi Bab 5C dan rakitan panel Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 9 Table 8–9 &amp; IEC 60228. Terkait langsung dengan suhu terminasi Bab 5C dan rakitan panel Bab 14D.</p>
   <h4>Kesalahan umum</h4><p>Menyambung kabel fleksibel ekstra halus ke lug kompresi standar kabel kaku sehingga mengurangi kekuatan tarik dan kontak listrik.</p>
   </details>
 
@@ -290,7 +290,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cek suhu acuan tabel (jangan membandingkan nilai 20 °C langsung dengan nilai 75 °C!). 2. Konversi nilai 20 °C ke 75 °C menggunakan faktor $1 + 0,00393\times 55 = 1,216$. 3. Konversi satuan panjang ke basis yang sama (Ω/km) sebelum melakukan komparasi atau perhitungan jatuh tegangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tembaga IEC 2,5 mm² memiliki $R_{20} \le 7,41\,\Omega/\text{km}$; pada 75 °C menjadi $7,41 \times 1,216 \approx 9,01\,\Omega/\text{km}$. Kabel 12 AWG (3,31 mm²) di NEC Ch.9 Tabel 8 (75 °C) memiliki $R \approx 2,01\,\Omega/1000\text{ ft} \approx 6,59\,\Omega/\text{km}$. Latihan: Konversi $R_{75}$ kabel 4 AWG ($0,321\,\Omega/1000\text{ ft}$) ke Ω/km pada 20 °C dan bandingkan dengan nilai maksimum IEC 25 mm² ($0,727\,\Omega/\text{km}$).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada resistansi DC; impedansi AC ($X_L$ dan efek kulit) diterapkan saat menghitung jatuh tegangan pada Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 1–9 &amp; IEC 60364 Parts 1–8. Menjadi data masukan utama bagi perhitungan jatuh tegangan (Bab 7) dan arus hubung singkat minimum.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 9 Table 8–9 &amp; IEC 60228. Menjadi data masukan utama bagi perhitungan jatuh tegangan (Bab 7) dan arus hubung singkat minimum.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan beda suhu acuan 20 °C (IEC) vs 75 °C (NEC) sehingga menghasilkan selisih perhitungan jatuh tegangan lebih dari 20%.</p>
   </details>
 
@@ -304,7 +304,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Kunci satu sistem ukuran utama pada dokumen desain (atau cantumkan keduanya secara eksplisit disertai kode warna dan batas terminasi). 2. Periksa kompatibilitas diameter luar kabel terhadap rentang seal cable gland sebelum pemesanan massal. 3. Wajibkan sertifikasi ganda pada dokumen pengadaan proyek lintas negara.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kontraktor mengganti kabel daya mesin 4 AWG (diameter luar ~9 mm) dengan kabel metrik 16 mm² (diameter luar ~7,5 mm); selain KHA turun di bawah beban penuh, seal gland NPT longgar sehingga gagal rating IP65/NEMA 4X. Latihan: Buat daftar periksa 6 poin verifikasi pengadaan saat mengonversi BOQ kabel dari AWG ke mm².</p>
   <h4>Batas Cakupan</h4><p>Fokus pada risiko teknis pengadaan dan antarmuka fisik; aspek biaya kontrak dan jadwal dibahas lebih lanjut pada Bab 19E.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 1–9 &amp; IEC 60364 Parts 1–8. Menutup Bab 4 dan mengantar ke analisis mendalam perbandingan KHA (ampacity) pada Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 9 Table 8–9 &amp; IEC 60228. Menutup Bab 4 dan mengantar ke analisis mendalam perbandingan KHA (ampacity) pada Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa luas penampang tembaga tanpa memverifikasi diameter luar isolasi untuk conduit fill dan ukuran cable gland.</p>
   </details>
 
@@ -324,7 +324,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jenis isolasi (PVC 70 °C vs XLPE/EPR 90 °C pada IEC; 60/75/90 °C pada NEC). 2. Tetapkan metode pemasangan referensi IEC yang paling dekat dengan kondisi raceway NEC. 3. Ambil nilai $I_z$ dasar sebelum faktor koreksi suhu dan pengelompokan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel tembaga 10 mm² berisolasi PVC dalam konduit (IEC B1, 2 konduktor berarus) memiliki KHA ~57 A, sedangkan bila 3 konduktor berarus turun ke ~50 A; bandingkan dengan 8 AWG (8,37 mm²) di NEC 310.16 yaitu 40 A (60 °C), 50 A (75 °C), dan 55 A (90 °C). Latihan: Bandingkan KHA dasar kabel tembaga 16 mm² (IEC Metode C vs B1) terhadap 6 AWG (NEC 75 °C dan 90 °C).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada KHA dasar pada suhu referensi; faktor koreksi pengelompokan, suhu, dan harmonik dibahas di Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Menjadi inti teknis dari perbandingan konduktor yang diawali di Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Menjadi inti teknis dari perbandingan konduktor yang diawali di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan kolom 90 °C NEC langsung dengan kolom PVC 70 °C IEC tanpa menyamakan suhu operasi dan jumlah konduktor berarus.</p>
   </details>
 
@@ -338,7 +338,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa penandaan suhu pada pemutus sirkuit dan blok terminal ($60/75\text{ °C}$ atau $75\text{ °C}$). 2. Di NEC, hitung KHA terkoreksi dari kolom 90 °C lalu bandingkan dengan batas kolom 75 °C (atau 60 °C); ambil nilai **lebih kecil**. 3. Di IEC, pastikan rating suhu terminal perangkat cocok jika kabel XLPE dioperasikan mendekati $I_z$ 90 °C.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel 6 AWG THHN (90 °C) memiliki KHA dasar 75 A; setelah derating 0,87 menghasilkan $65,25\text{ A}$, namun karena terpasang pada terminal 75 °C (batas 65 A), KHA efektif dibatasi **65 A**. Latihan: Evaluasi KHA final 4 AWG THHN (90 °C = 95 A; 75 °C = 85 A) dengan faktor derating 0,82 dan terminal 75 °C.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan aturan batas suhu terminasi terhadap KHA kabel; prosedur torsi pengencangan lug tidak dibahas rinci.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Melengkapi Bab 5A dan berkaitan erat dengan pilihan pemutus sirkuit Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Melengkapi Bab 5A dan berkaitan erat dengan pilihan pemutus sirkuit Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengambil KHA kolom 90 °C THHN langsung untuk memilih pemutus 100 A pada panel yang lug-nya hanya diberi rating 75 °C.</p>
   </details>
 
@@ -352,7 +352,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada desain NEC, cek apakah ukuran kabel termasuk 14/12/10 AWG; jika ya, terapkan batas OCPD 15/20/30 A sesuai 240.4(D). 2. Pada desain IEC, verifikasi dua pertidaksamaan: $I_b \le I_n \le I_z$ dan $I_2 \le 1,45\,I_z$. 3. Pastikan konduktor kecil tidak mengalami panas berlebih saat beban lebih ringan jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel tembaga 10 AWG THHN memiliki KHA 90 °C sebesar 40 A, tetapi NEC 240.4(D) membatasi pemutus sirkuit cabang umumnya menjadi **30 A**. Sebaliknya, kabel IEC 6 mm² metode C memiliki $I_z = 41\text{ A}$ sehingga memenuhi syarat untuk MCB $I_n = 40\text{ A}$. Latihan: Periksa kepatuhan $I_b=22\text{ A}$, MCB $I_n=25\text{ A}$, dan kabel 4 mm² ($I_z=32\text{ A}$, metode C) pada aturan IEC 60364-4-43.</p>
   <h4>Batas Cakupan</h4><p>Membahas proteksi termal konduktor cabang; pengecualian motor NEC Art. 430 tidak dibahas di subbab ini (dirujuk ke Bab 16).</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Menjembatani pembahasan KHA Bab 5 dengan pemilihan kurva dan rating MCB pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Menjembatani pembahasan KHA Bab 5 dengan pemilihan kurva dan rating MCB pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengira kabel 12 AWG THHN (KHA 90 °C = 30 A) boleh dipasang pada breaker 30 A di sirkuit stopkontak rumah tinggal AS.</p>
   </details>
 
@@ -366,7 +366,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi rating suhu kering **dan** basah isolasi (mis. THHN hanya kering, wajib ganda THHN/THWN-2 untuk lokasi basah). 2. Pada gedung publik padat/terowongan di yurisdiksi IEC, periksa syarat LSZH sesuai regulasi kebakaran setempat. 3. Pastikan kompatibilitas bahan isolasi dengan suhu lingkungan dan bahan kimia.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel XLPE 90 °C dalam kondisi pemasangan sama mampu membawa sekitar 20–25% lebih banyak arus dibanding kabel PVC 70 °C berukuran sama (mis. 16 mm²). Latihan: Buat tabel padanan karakteristik (suhu maks, ketahanan air, asap rendah, aplikasi khas) untuk THWN-2, XHHW-2, PVC IEC, XLPE IEC, dan LSZH.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan spesifikasi isolasi kabel tegangan rendah ≤1 kV; kabel tegangan menengah (MV) tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Terkait dengan metode pengawatan (Bab 15) dan faktor derating termal (Bab 6).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Terkait dengan metode pengawatan (Bab 15) dan faktor derating termal (Bab 6).</p>
   <h4>Kesalahan umum</h4><p>Memasang kabel NM-B (Romex) di luar ruangan atau dalam konduit basah, maupun memasang PVC biasa pada jalur evakuasi publik yang mensyaratkan LSZH.</p>
   </details>
 
@@ -380,22 +380,22 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Jalur NEC: kalikan 63 A × 1,25 = 78,75 A → pilih breaker 80 A (Table 240.6(A)) → pilih kabel 4 AWG Cu (85 A pada kolom 75 °C Table 310.16). 2. Jalur IEC: pilih MCB/MCCB 63 A → cek metode pemasangan (mis. B1 atau C) → pilih kabel 16 mm² (PVC atau XLPE sesuai $I_z \ge 63\text{ A}$). 3. Bandingkan hasil luas tembaga: 21,2 mm² (4 AWG) vs 16 mm².</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk beban kontinu 63 A dalam kondisi ideal (30 °C, tanpa pengelompokan), aturan 125% pada NEC mendorong ukuran ke 4 AWG (21,2 mm²) dan OCPD 80 A, sedangkan metode IEC cukup dengan OCPD 63 A dan 16 mm² (jika $I_z \ge 63\text{ A}$). Latihan: Ulangi perbandingan berdampingan ini untuk beban kontinu 100 A menggunakan terminal 75 °C NEC dan kabel XLPE Metode E IEC.</p>
   <h4>Batas Cakupan</h4><p>Asumsi contoh mengabaikan derating pengelompokan dan jatuh tegangan; kedua faktor tersebut dimasukkan secara terpadu pada Bab 6 dan Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Menutup Bab 5 dan menyiapkan skenario lebih kompleks dengan derating penuh pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Menutup Bab 5 dan menyiapkan skenario lebih kompleks dengan derating penuh pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan faktor 125% NEC pada perhitungan IEC yang sudah menggunakan MCB rating 100% sehingga menghasilkan pemborosan ukuran kabel.</p>
   </details>
 
   <details>
-  <summary><h3>F. Pembandingan Arus Gangguan Tanah dan Waktu Pemutusan Otomatis pada TN vs Artikel 250</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis hubungan antara impedansi lingkar gangguan (fault loop impedance) Zs pada IEC 60364-4-41 dengan persyaratan Effective Ground-Fault Current Path pada NEC 250.4(A)(5).</p>
+  <summary><h3>F. Perbandingan KHA Konduktor Aluminium vs Tembaga (NEC 310.16 vs IEC 60364-5-52)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kapasitas hantar arus, paduan aluminium (AA-8000 vs IEC 60228), dan persyaratan terminasi anti-oksidasi untuk konduktor aluminium dan tembaga di kedua standar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis hubungan antara impedansi lingkar gangguan (fault loop impedance) Zs pada IEC 60364-4-41 dengan persyaratan Effective Ground-Fault Current Path pada NEC 250.4(A)(5).</p>
-  <h4>Poin bahasan</h4><p>Impedansi lingkar gangguan Zs pada sistem TN; jalur arus gangguan tanah efektif (effective ground-fault current path) NEC 250.4(A)(5); batas waktu pemutusan otomatis 0,4 detik (230 V) dan 0,2 detik (400 V) pada sirkit akhir hingga 63 A sesuai IEC 60364-4-41 Tabel 41.1; serta kurva trip pemutus arus lebih.</p>
-  <h4>Definisi &amp; notasi</h4><p>Zs (ohm): impedansi total lingkar gangguan dari sumber ke titik gangguan kembali ke sumber; Uo (V): tegangan nominal fasa ke bumi; Ia (A): arus yang menjamin pemutusan otomatis dalam waktu t; EGFCP: jalur konduktif rendah impedansi tanpa bergantung pada resistansi bumi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung Zs = Ze + (R1 + R2) dengan memperhitungkan kenaikan resistansi konduktor akibat suhu operasi. 2. Bandingkan Zs terukur terhadap batas maksimum Uo / Ia pada Tabel 41.1 IEC 60364-4-41. 3. Pada desain NEC, pastikan seluruh bagian logam non-penghantar terhubung ke EGC yang diukur menurut Tabel 250.122 hingga ke bus netral/bonding utama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sirkit akhir 230 V AC menggunakan MCB 16 A tipe B (Ia = 5 x 16 A = 80 A). Batas maksimum impedansi lingkar gangguan sesuai IEC adalah Zs_max = 230 / 80 = 2,875 ohm (sebelum faktor koreksi suhu/tegangan 0,8 menjadi 2,30 ohm).</p>
-  <h4>Batas Cakupan</h4><p>Hanya membandingkan kriteria waktu dan impedansi jalur gangguan tanpa membahas perhitungan detail elektrode bumi atau ikatan ekuipotensial lokal (Buku 26).</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / 60364-5-54. Memperkuat hubungan Bab 5 dengan Bab 6 tentang pemilihan kurva pemutus sirkit UL 489 vs IEC 60898-1.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan bumi (soil resistance) sebagai jalur kembali arus gangguan tanah di sistem TN atau NEC 250.4(A)(5), sehingga pemutus arus lebih gagal trip saat hubung singkat fasa ke bodi.</p>
+  <h4>Tujuan</h4><p>Membandingkan kapasitas hantar arus, paduan aluminium (AA-8000 vs IEC 60228), dan persyaratan terminasi anti-oksidasi untuk konduktor aluminium dan tembaga di kedua standar.</p>
+  <h4>Poin bahasan</h4><p>Rasio KHA aluminium terhadap tembaga (~78% untuk penampang sama karena resistivitas Al ~0,0282 Ω·mm²/m vs Cu ~0,0172 Ω·mm²/m); kewajiban paduan AA-8000 pada NEC 310.3(B); tanda terminal AL7CU/AL9CU vs IEC 61238; serta batas penampang minimum aluminium untuk instalasi umum.</p>
+  <h4>Definisi &amp; notasi</h4><p>AA-8000: paduan aluminium seri 8000 wajib di AS untuk kabel bangunan (menggantikan AA-1350 yang rentan *creep*); AL7CU/AL9CU: penandaan lug ganda 75 °C/90 °C untuk aluminium dan tembaga; CO/ALR: sakelar/stopkontak yang diuji khusus untuk kabel aluminium kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Terapkan rasio cepat KHA $I_{z,Al} \approx 0,78 \cdot I_{z,Cu}$ untuk estimasi awal sebelum verifikasi tabel resmi. 2. Pada NEC, naikkan satu hingga dua langkah ukuran (mis. 1 AWG Cu → 2/0 AWG Al untuk feeder ~130 A). 3. Di kedua standar, wajibkan pasta penghambat oksida dan pengencangan torsi ulang pada lug aluminium bila disyaratkan pabrikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder 3-fasa 150 A @ 75 °C pada NEC Table 310.16 membutuhkan 1/0 AWG Cu (150 A) atau 3/0 AWG Al (155 A). Di IEC 60364-5-52 (Metode C, XLPE 3 konduktor berarus), 50 mm² Cu (171 A) setara pendekatan konservatif dengan 70 mm² Al (165 A). Latihan: Tentukan ukuran minimum kabel aluminium 75 °C (NEC) dan XLPE Metode C (IEC) untuk feeder 3-fasa 200 A beserta jenis penandaan terminal wajibnya.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada perbandingan KHA dan syarat terminasi Cu vs Al; teknik penyambungan mekanis press/hidrolik skala gardu induk berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310 (Table 310.16) &amp; 110.14(C) serta IEC 60364-5-52 &amp; IEC 60364-4-43. Melengkapi Bab 5A–5E mengenai KHA dasar dan batas suhu terminasi untuk desain feeder berbiaya optimal.</p>
+  <h4>Kesalahan umum</h4><p>Memasang kabel aluminium langsung ke lug bertanda 'Cu only' sehingga menimbulkan korosi galvanik, pelonggaran torsi akibat *thermal cycling*, dan panas berlebih.</p>
   </details>
 
 </details>
@@ -414,7 +414,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur atau tetapkan suhu ambien maksimum musiman di lokasi pemasangan kabel. 2. Ambil faktor $k_1$ sesuai jenis isolasi yang tepat. 3. Untuk NEC, terapkan faktor dari kolom suhu isolasi (mis. 90 °C), lalu periksa batas suhu terminasi (75 °C).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada ruang pompa bersuhu 45 °C, kabel PVC 70 °C IEC turun kapasitasnya menjadi 0,79 × $I_{z0}$ (−21%), sedangkan kabel XLPE 90 °C hanya turun menjadi 0,87 × $I_{z0}$ (−13%). Latihan: Hitung KHA terkoreksi kabel 10 mm² XLPE (63 A dasar) vs 8 AWG THHN (55 A dasar 90 °C) pada suhu ambien 45 °C.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada koreksi suhu tunak; pengaruh pemanasan radiasi matahari langsung pada atap (NEC 310.15(B)(2)) disebutkan sebagai tambahan lokal.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 489, IEC 60898-1 &amp; IEC 60947-2. Melanjutkan perhitungan KHA dasar Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310.15 &amp; IEC 60364-5-52 (Tabel B.52.14–B.52.21 &amp; Annex C/Tabel C.3). Melanjutkan perhitungan KHA dasar Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan faktor koreksi suhu 90 °C untuk kabel PVC 70 °C sehingga menghasilkan estimasi kapasitas arus yang terlalu optimis.</p>
   </details>
 
@@ -428,7 +428,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung jumlah sirkuit (IEC) atau jumlah konduktor berarus (NEC) dalam segmen terpadat. 2. Di IEC, bedakan susunan *touching* (menempel) vs *spaced* (berjarak minimal $1\times d$ atau $2\times d$). 3. Terapkan pengecualian panjang pendek NEC (≤24 in / 600 mm nipple = 60% isi tanpa derating) yang berbeda dari praktik IEC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga sirkuit 3-fasa (total 9 konduktor berarus) dipasang bersama dalam satu jalur: NEC memberi faktor **0,70** (7–9 konduktor), sedangkan IEC Tabel B.52.17 untuk 3 sirkuit dalam berkas tertutup juga memberi **0,70**. Namun untuk 6 sirkuit (18 konduktor), NEC memberi **0,50** sedangkan IEC tertutup memberi **0,57** (selisih signifikan). Latihan: Bandingkan faktor pengelompokan untuk 4 sirkuit 3-fasa (12 konduktor) pada NEC vs IEC (lapisan tunggal di baki berlubang).</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan metode tabel standar; simulasi elemen hingga termal (IEC 60287 / Neher-McGrath) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 489, IEC 60898-1 &amp; IEC 60947-2. Dipasangkan dengan faktor suhu (Bab 6A) dalam studi kasus baki kabel pada Bab 6E.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310.15 &amp; IEC 60364-5-52 (Tabel B.52.14–B.52.21 &amp; Annex C/Tabel C.3). Dipasangkan dengan faktor suhu (Bab 6A) dalam studi kasus baki kabel pada Bab 6E.</p>
   <h4>Kesalahan umum</h4><p>Menghitung 3 sirkuit 3-fasa di tabel NEC sebagai angka '3' alih-alih 9 konduktor berarus.</p>
   </details>
 
@@ -439,10 +439,10 @@
   <h4>Tujuan</h4><p>Mengontraskan penanganan faktor pengurangan harmonik pada konduktor netral menurut IEC 60364-5-52 Klausul 523.6/Tabel C.3 vs NEC 310.15(E).</p>
   <h4>Poin bahasan</h4><p>IEC 60364-5-52 Tabel C.3 (faktor harmonik orde-3: 0–15% → 1,0; 15–33% → 0,86; 33–45% → 0,86 berbasis arus netral; lebih dari 45% → 1,0 berbasis arus netral); NEC 310.15(E): netral tidak dihitung sebagai konduktor berarus kecuali bagian terbesar beban bersifat non-linier (lampu pelepasan gas, komputer, VFD).</p>
   <h4>Definisi &amp; notasi</h4><p>Third harmonic ($h_3$): komponen 150 Hz (di 50 Hz) atau 180 Hz (di 60 Hz); $I_N = 3 \cdot (h_3/100) \cdot I_L$ bila ketiga fasa seimbang sempurna.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Estimasi persentase harmonik ke-3 pada arus saluran beban. 2. Pada IEC: bila $h_3$ antara 15–33%, pilih kabel berbasis arus fasa dengan faktor 0,86; bila $h_3 lebih dari 33\%$, hitung arus netral dan gunakan netral sebagai acuan ukuran dengan faktor sesuai Tabel C.3. 3. Pada NEC: hitung netral sebagai konduktor berarus keempat bila beban non-linier dominan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Estimasi persentase harmonik ke-3 pada arus saluran beban. 2. Pada IEC: bila $h_3$ antara 15–33%, pilih kabel berbasis arus fasa dengan faktor 0,86; bila $h_3 > 33\%$, hitung arus netral dan gunakan netral sebagai acuan ukuran dengan faktor sesuai Tabel C.3. 3. Pada NEC: hitung netral sebagai konduktor berarus keempat bila beban non-linier dominan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Beban 100 A/fasa dengan 45% harmonik ke-3 menghasilkan arus netral $\approx 135\text{ A}$; pada sistem IEC 60364-5-52, ukuran kabel harus dipilih untuk arus 135 A (setelah faktor koreksi 0,86 → kebutuhan $I_z \approx 157\text{ A}$). Latihan: Tentukan apakah netral dihitung sebagai konduktor berarus pada panel 3-fasa beban LED driver 60 A dengan $h_3 = 25\%$ menurut NEC dan IEC.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada derating termal konduktor akibat harmonik ke-3; mitigasi filter harmonik aktif tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 489, IEC 60898-1 &amp; IEC 60947-2. Menindaklanjuti perilaku arus netral dari Bab 3E dan melengkapi tabel koreksi Bab 6A–6B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310.15 &amp; IEC 60364-5-52 (Tabel B.52.14–B.52.21 &amp; Annex C/Tabel C.3). Menindaklanjuti perilaku arus netral dari Bab 3E dan melengkapi tabel koreksi Bab 6A–6B.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kontribusi harmonik ke-3 pada kabel 4-inti karena menganggap netral selalu nol saat arus fasa seimbang.</p>
   </details>
 
@@ -456,7 +456,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Selalu cek satuan dan nilai acuan resistivitas termal tanah sebelum membandingkan KHA kabel tanam langsung. 2. Gunakan faktor koreksi IEC Tabel B.52.16 bila tanah di lokasi proyek lebih kering atau lebih lembap dari 2,5 K·m/W. 3. Hindari mengambil faktor koreksi tanah IEC lalu mengalikannya ke tabel dasar NEC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel daya ditanam di tanah berpasir kering ($2,5\text{ K·m/W}$): pada IEC ini sudah merupakan kondisi standar (faktor 1,00), sedangkan di NEC faktor derating dari acuan 90 °C·cm/W membuat KHA kabel turun drastis (dari ~200 A bisa mendekati ~112–130 A). Latihan: Jelaskan mengapa insinyur yang memakai tabel kabel bawah tanah NEC di daerah gurun tanpa koreksi RHO berisiko menyebabkan kegagalan isolasi.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan asumsi dasar kabel tanam langsung; perhitungan lengkap sistem saluran bawah tanah MV mengacu pada IEEE 835 / IEC 60287.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 489, IEC 60898-1 &amp; IEC 60947-2. Melengkapi analisis termal kabel sebelum masuk ke studi kasus terpadu Bab 6E.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310.15 &amp; IEC 60364-5-52 (Tabel B.52.14–B.52.21 &amp; Annex C/Tabel C.3). Melengkapi analisis termal kabel sebelum masuk ke studi kasus terpadu Bab 6E.</p>
   <h4>Kesalahan umum</h4><p>Mencampur faktor koreksi tanah dari AS/NZS atau IEC ke tabel dasar NEC tanpa menyamakan basis RHO acuan.</p>
   </details>
 
@@ -470,7 +470,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung versi NEC: $I_{\text{desain}} = 62,5\text{ A}$; 4 sirkuit 3-fasa = 12 konduktor berarus → $C_g = 0,50$ (konduit) atau lihat pengecualian tray terbuka 310.15(C); ambien 40 °C (90 °C) → $C_a = 0,91$; hitung kebutuhan tabel lalu cek batas 75 °C. 2. Hitung versi IEC Metode E (baki berlubang, 4 sirkuit satu lapis): $k_1 = 0,91$ (40 °C), $k_2 = 0,77$; $I_{z,\text{req}} = 50 / (0,91 \times 0,77) = 71,4\text{ A}$. 3. Pilih ukuran kabel final di kedua sistem dan bandingkan marginnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skenario IEC Metode E di atas, kabel 10 mm² XLPE (KHA dasar 75 A) memenuhi syarat $75 \times 0,91 \times 0,77 = 52,6\text{ A} \ge 50\text{ A}$, namun bila dipasang PVC 70 °C harus naik ke 16 mm². Latihan: Hitung ulang ukuran kabel IEC bila ke-4 sirkuit ditumpuk dalam satu berkas tertutup ($k_2 = 0,65$) pada suhu 40 °C.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus dibatasi pada perhitungan KHA terkoreksi; verifikasi jatuh tegangan diselesaikan pada Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 489, IEC 60898-1 &amp; IEC 60947-2. Menutup Bab 6 dan mengarahkan langsung ke pemeriksaan batas rugi tegangan di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 310.15 &amp; IEC 60364-5-52 (Tabel B.52.14–B.52.21 &amp; Annex C/Tabel C.3). Menutup Bab 6 dan mengarahkan langsung ke pemeriksaan batas rugi tegangan di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengambil faktor derating satu lapis berlubang ($k_2 = 0,77$) padahal di lapangan kabel ditumpuk tidak beraturan dalam beberapa lapis.</p>
   </details>
 
@@ -490,7 +490,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah yurisdiksi atau spesifikasi klien mengubah rekomendasi 3%/5% menjadi kewajiban kontrak. 2. Hitung jatuh tegangan total dari transformator/point of delivery hingga beban terjauh. 3. Pastikan tidak melanggar batas tegangan minimum operasi beban elektronik sensitif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem 120 V AS, batas 3% hanya mengizinkan jatuh tegangan 3,6 V; pada 230 V IEC mengizinkan 6,9 V; pada 400 V 3-fasa mengizinkan 12 V (3%) atau 20 V (5%). Latihan: Hitung tegangan jatuh absolut (dalam volt) untuk batas 3% dan 5% pada 120 V, 208 V, 230 V, 400 V, dan 480 V.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan batas jatuh tegangan tunak operasional; kedip tegangan transien akibat start motor langsung dibahas ringkas pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 943, UL 1699, IEC 61008/61009 &amp; IEC 62606. Menindaklanjuti verifikasi KHA pada Bab 5–6.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.19 / 215.2 / Chapter 9 Tabel 8–9 &amp; IEC 60364-5-52 (Klausul 525 &amp; Annex G). Menindaklanjuti verifikasi KHA pada Bab 5–6.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan di laporan audit bahwa batas 3%/5% selalu merupakan pasal wajib kode NEC nasional di seluruh situasi (padahal bersifat Informational Note kecuali diamandemen AHJ atau Art. 695).</p>
   </details>
 
@@ -504,7 +504,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Untuk kabel kecil ($\le 16\text{ mm}^2$ atau $\le 6\text{ AWG}$), komponen $R$ dominan sehingga metode K-factor dan $R\cos\varphi$ sangat dekat. 2. Untuk kabel besar ($\ge 50\text{ mm}^2$ atau $\ge 1/0\text{ AWG}$), selalu sertakan reaktansi induktif $X_L$ (NEC Ch.9 Tabel 9 atau datasheet IEC). 3. Verifikasi kesamaan satuan panjang satu arah vs pulang-pergi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Beban 3-fasa 400 V, 63 A, $\cos\varphi=0,85$, jarak 40 m, kabel Cu 16 mm² ($R \approx 1,40\,\Omega/\text{km}$, $X \approx 0,08\,\Omega/\text{km}$): $V_d = \sqrt{3}\times 63 \times 0,04 \times (1,40\times0,85 + 0,08\times0,527) = 5,38\text{ V}$ (1,35%). Latihan: Hitung ulang beban yang sama dengan metode K-factor untuk 4 AWG (41.740 CM, 131,2 ft) dan bandingkan persentasenya.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada rangkaian AC tegangan rendah; tidak membahas aliran daya (load flow) jaringan distribusi loop.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 943, UL 1699, IEC 61008/61009 &amp; IEC 62606. Menjadi alat ukur verifikasi panjang kritis pada Bab 7D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.19 / 215.2 / Chapter 9 Tabel 8–9 &amp; IEC 60364-5-52 (Klausul 525 &amp; Annex G). Menjadi alat ukur verifikasi panjang kritis pada Bab 7D.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan panjang jalur dengan angka 2 lagi pada rumus 3-fasa atau lupa memasukkan $X_L$ pada kabel feeder besar 185–240 mm².</p>
   </details>
 
@@ -518,7 +518,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa suhu acuan pada tabel resistansi sebelum menghitung. 2. Konversi $R_{20}$ ke suhu isolasi maksimum desain (70 °C atau 90 °C) untuk skenario konservatif (*worst-case*). 3. Untuk desain efisien, gunakan estimasi suhu operasi aktual berbasis rasio beban.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel 100 m beban penuh XLPE memiliki jatuh tegangan 3,2% bila dihitung pada 20 °C, tetapi naik menjadi $3,2\% \times 1,275 = 4,08\%$ pada 90 °C — melampaui batas 3%. Latihan: Hitung persentase kenaikan $V_d$ ketika tembaga 4 mm² berpindah dari 20 °C ke 70 °C dan dari 20 °C ke 90 °C.</p>
   <h4>Batas Cakupan</h4><p>Membahas efek suhu pada resistansi konduktor; variasi induktansi akibat suhu diabaikan karena sangat kecil.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 943, UL 1699, IEC 61008/61009 &amp; IEC 62606. Memperdalam pembahasan resistansi DC dari Bab 4D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.19 / 215.2 / Chapter 9 Tabel 8–9 &amp; IEC 60364-5-52 (Klausul 525 &amp; Annex G). Memperdalam pembahasan resistansi DC dari Bab 4D.</p>
   <h4>Kesalahan umum</h4><p>Memvalidasi kepatuhan jatuh tegangan 2,9% memakai tabel $R_{20}$ sehingga di lapangan jatuh tegangan aktual melewati 3,5%.</p>
   </details>
 
@@ -530,9 +530,9 @@
   <h4>Poin bahasan</h4><p>Rasio panjang kritis $L_{\max} \propto V_n^2$ untuk daya dan ukuran kabel konstan; konsekuensi praktis bahwa sistem 120 V AS cepat terbatas oleh jatuh tegangan dibanding 230 V IEC; perbandingan feeder 3-fasa 400 V vs 480 V.</p>
   <h4>Definisi &amp; notasi</h4><p>$L_{\max} = \frac{0,03 \cdot V_n}{b \cdot I \cdot r_{\text{eff}}}$, dengan $r_{\text{eff}}$ dalam $\Omega/\text{m}$; pada daya konstan $I \propto 1/V_n$ sehingga $L_{\max} \propto V_n^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan beban daya (W atau kW) dan ukuran kabel identik. 2. Hitung $I = P / V_n$ (atau $\sqrt{3}V_{L-L}$ untuk 3-fasa). 3. Hitung $L_{\max}$ pada batas 3% dan bandingkan rasionya antar-tegangan: $(230/120)^2 = 3,67\times$ lebih jauh; $(480/400)^2 = 1,44\times$ lebih jauh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk beban resistif 2 kW dengan kabel ~2,5 mm² ($R_{70} \approx 8,86\,\Omega/\text{km}$): pada 120 V (16,7 A), batas 3% (3,6 V) tercapai hanya di **12,2 m**; pada 230 V (8,7 A), batas 3% (6,9 V) tercapai di **44,8 m**. Latihan: Hitung panjang kritis batas 3% untuk beban 3-fasa 30 kW ($\cosarphi=0,9$) dengan kabel 16 mm² pada 400 V vs 480 V.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk beban resistif 2 kW dengan kabel ~2,5 mm² ($R_{70} \approx 8,86\,\Omega/\text{km}$): pada 120 V (16,7 A), batas 3% (3,6 V) tercapai hanya di **12,2 m**; pada 230 V (8,7 A), batas 3% (6,9 V) tercapai di **44,8 m**. Latihan: Hitung panjang kritis batas 3% untuk beban 3-fasa 30 kW ($\cos\varphi=0,9$) dengan kabel 16 mm² pada 400 V vs 480 V.</p>
   <h4>Batas Cakupan</h4><p>Menunjukkan hubungan parametrik pada beban tunak seimbang; mengabaikan efek transien.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 943, UL 1699, IEC 61008/61009 &amp; IEC 62606. Menghubungkan perbandingan tegangan Bab 2 dengan keputusan ukuran kabel Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.19 / 215.2 / Chapter 9 Tabel 8–9 &amp; IEC 60364-5-52 (Klausul 525 &amp; Annex G). Menghubungkan perbandingan tegangan Bab 2 dengan keputusan ukuran kabel Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ukuran kabel yang lolos KHA untuk jarak 10 m otomatis aman untuk jarak 80 m pada tegangan 120 V.</p>
   </details>
 
@@ -543,10 +543,10 @@
   <h4>Tujuan</h4><p>Merumuskan alur keputusan praktis ketika perhitungan jatuh tegangan menuntut ukuran kabel lebih besar daripada syarat KHA.</p>
   <h4>Poin bahasan</h4><p>Aturan desain final: $A_{\text{final}} = \max(A_{\text{KHA}}, A_{\text{VD}}, A_{\text{SC}}, A_{\text{min}})$; opsi alternatif selain memperbesar penampang (menaikkan tegangan distribusi, memindahkan panel/trafo lebih dekat beban, memasang kabel paralel); implikasi biaya modal kabel vs rugi energi sepanjang umur pakai (LCC).</p>
   <h4>Definisi &amp; notasi</h4><p>Crossover length: panjang jalur saat $A_{\text{VD}} = A_{\text{KHA}}$; rugi energi tahunan $E_{\text{loss}} = b \cdot I^2 \cdot R \cdot L \cdot h_{\text{op}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung ukuran minimum dari KHA terkoreksi ($A_{\text{KHA}}$). 2. Uji jatuh tegangan pada panjang aktual ($L$). 3. Bila $V_d lebih dari 3\%$ (cabang) atau $5\%$ (total), naikkan ukuran satu tingkat dan ulangi hingga lolos. 4. Pada ukuran $ lebih dari 120\text{ mm}^2$, evaluasi paralel 2 kabel vs naikkan ukuran tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung ukuran minimum dari KHA terkoreksi ($A_{\text{KHA}}$). 2. Uji jatuh tegangan pada panjang aktual ($L$). 3. Bila $V_d > 3\%$ (cabang) atau $5\%$ (total), naikkan ukuran satu tingkat dan ulangi hingga lolos. 4. Pada ukuran $> 120\text{ mm}^2$, evaluasi paralel 2 kabel vs naikkan ukuran tunggal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder 208 V membawa beban 80 A sepanjang 90 m; secara KHA cukup 3 AWG (75 °C), tetapi jatuh tegangan 3% memaksa penaikan ke 1/0 AWG atau mempertimbangkan pindah ke sistem 480 V. Latihan: Tentukan ukuran kabel final dan penghematan rugi daya tahunan (8.000 jam/tahun) bila kabel dinaikkan satu tingkat pada beban kontinu 50 A sepanjang 60 m.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada keputusan teknis penampang dan rugi daya aktif dasar; analisis finansial NPV tarif listrik lokal berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: UL 943, UL 1699, IEC 61008/61009 &amp; IEC 62606. Menutup Bab 7 dan menjadi bekal studi konversi proyek Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.19 / 215.2 / Chapter 9 Tabel 8–9 &amp; IEC 60364-5-52 (Klausul 525 &amp; Annex G). Menutup Bab 7 dan menjadi bekal studi konversi proyek Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menyesuaikan ukuran kabel berdasarkan jatuh tegangan saja tanpa mengecek batas kapasitas lug pemutus sirkuit yang terpasang.</p>
   </details>
 
@@ -566,7 +566,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi warna netral dan PE pada gambar *wiring* sebelum pemasangan. 2. Dilarang memakai kabel hijau-kuning untuk fungsi fasa atau netral pada kedua standar. 3. Perhatikan bahwa di NEC, **biru** adalah warna umum fasa L3 pada 208Y/120 V — sumber bahaya besar jika dicampur dengan kabel IEC!</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel mesin impor Eropa, kabel biru adalah **Netral**; teknisi AS yang terbiasa sistem 208Y/120 V (Hitam/Merah/Biru) menyambungkan kabel biru ke terminal L3 sehingga menyebabkan hubung singkat atau tegangan 208 V pada beban netral. Latihan: Susun tabel bahaya silang warna antara kabel NEC 208Y/120 V dan IEC 230/400 V.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada identifikasi warna isolasi konduktor AC; penandaan warna sirkuit DC (+/−) dan instrumentasi dibahas ringkas pada Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240/242 &amp; IEC 60364-4-43/4-44. Menghubungkan sistem tegangan Bab 2 dengan keselamatan instalasi dan inspeksi Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 110.15 / 200.6 / 200.7 / 210.5(C) / 250.119 &amp; IEC 60445 / HD 308 S2. Menghubungkan sistem tegangan Bab 2 dengan keselamatan instalasi dan inspeksi Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan warna isolasi semata saat bekerja pada panel lama tanpa menguji tegangan dengan alat ukur.</p>
   </details>
 
@@ -580,7 +580,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada instalasi NEC multi-tegangan, wajib tempel label skema warna di setiap panelboard. 2. Pada kabel IEC 5-inti, identifikasi berurutan: Hijau-Kuning (PE), Biru (N), Cokelat (L1), Hitam (L2), Abu-abu (L3). 3. Bila menggabungkan kabel lama dan baru, pasang tanda huruf L1/L2/L3/N permanen di titik sambung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Warna **hitam** bermakna fasa L1 di AS (120/208 V), fasa L2 di IEC harmonisasi (HD 308 S2), dan pernah bermakna **Netral** di Inggris sebelum 2004 serta di India lama (IS 732 lama). Latihan: Identifikasi potensi konflik makna warna hitam, biru, dan cokelat ketika teknisi lintas negara membaca kabel 4-inti tanpa label.</p>
   <h4>Batas Cakupan</h4><p>Membahas sistem warna fasa AC 3-fasa standar; penomoran kawat kontrol (angka/ferrule) pada panel mesin tidak dirinci.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240/242 &amp; IEC 60364-4-43/4-44. Melengkapi Bab 8A dan mendukung audit antarmuka panel ekspor Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 110.15 / 200.6 / 200.7 / 210.5(C) / 250.119 &amp; IEC 60445 / HD 308 S2. Melengkapi Bab 8A dan mendukung audit antarmuka panel ekspor Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan warna cokelat/oranye/kuning adalah syarat tertulis langsung dalam teks pasal NEC untuk 480 V.</p>
   </details>
 
@@ -594,7 +594,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa diagram beban: apakah membutuhkan netral (mis. beban 230 V + 400 V) atau murni 3-fasa seimbang (motor 400 V)? 2. Untuk motor 3-fasa tanpa netral, gunakan `4G`. 3. Untuk sub-panel dengan beban 1-fasa dan 3-fasa, gunakan `5G` (atau `4X` bila PE terpisah/melalui armour tersertifikasi).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kontraktor memesan kabel 4G16 mm² untuk menyuplai sub-DB 230/400 V yang melayani stopkontak 230 V; tidak ada kabel biru untuk netral sehingga pemasangan tertunda karena kabel hijau-kuning dilarang dialihfungsikan menjadi netral. Latihan: Tentukan notasi kabel IEC yang benar (3G, 4G, 4X, atau 5G) untuk 4 aplikasi berbeda.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi notasi jumlah inti kabel daya IEC; padanan kabel AS (12/2, 12/3 dengan ground telanjang) dibandingkan singkat.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240/242 &amp; IEC 60364-4-43/4-44. Memperjelas pengadaan kabel yang diawali di Bab 4E.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 110.15 / 200.6 / 200.7 / 210.5(C) / 250.119 &amp; IEC 60445 / HD 308 S2. Memperjelas pengadaan kabel yang diawali di Bab 4E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh kabel 4-inti pasti berisi 3 fasa dan 1 netral sehingga membeli 4G untuk panel penerangan.</p>
   </details>
 
@@ -608,7 +608,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi tahun konstruksi bangunan dan edisi standar asal. 2. Pada sambungan warna lama–baru, beri penandaan lengan susut (*heat-shrink*) atau pita permanen dan pasang label peringatan di pintu panel. 3. Lakukan uji polaritas dan urutan fasa sebelum menghidupkan beban motor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada bangunan industri Indonesia era 1998 yang direnovasi dengan PUIL 2020, kabel **hitam** lama adalah fasa **T (L3)**, sedangkan kabel **hitam** baru adalah fasa **S (L2)** — menyebabkan pembalikan arah putar motor jika disambung warna-ke-warna. Latihan: Buat label matriks sambungan antarmuka untuk proyek ekspansi pabrik dari warna PUIL 2000 ke PUIL 2020.</p>
   <h4>Batas Cakupan</h4><p>Hanya memetakan transisi warna utama dalam konteks perbandingan terhadap IEC 60445; detail penuh regulasi PUIL 2020 dibahas di Buku 28–31.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240/242 &amp; IEC 60364-4-43/4-44. Menghubungkan kode warna Bab 8 dengan peta adopsi global Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 110.15 / 200.6 / 200.7 / 210.5(C) / 250.119 &amp; IEC 60445 / HD 308 S2. Menghubungkan kode warna Bab 8 dengan peta adopsi global Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyambung kabel baru ke instalasi lama berdasarkan kesamaan warna isolasi tanpa memverifikasi urutan fasa.</p>
   </details>
 
@@ -622,7 +622,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada ukuran kecil ( kurang dari 4 AWG di NEC), gunakan kabel dengan warna isolasi asli pabrik untuk netral dan EGC. 2. Jangan pernah membungkus kabel hijau-kuning dengan selotip hitam/cokelat untuk dipakai sebagai fasa. 3. Pastikan penandaan ulang terlihat jelas di setiap kotak sambung, ujung terminasi, dan penelusuran panel.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi membungkus kabel PE hijau-kuning 2,5 mm² dengan pita merah untuk dipakai sebagai kawat sakelar; praktik ini melanggar **baik** NEC 250.119 maupun IEC 60445. Latihan: Tentukan sah atau tidaknya 4 skenario re-identification (4 AWG putih menjadi fasa dengan pita merah, 12 AWG putih pada switch loop kabel NM, 6 mm² hijau-kuning menjadi netral, 16 mm² hitam diberi selubung biru di kedua ujung).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada aturan keselamatan re-identification konduktor daya; penandaan pipa/konduit di luar bahasan.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240/242 &amp; IEC 60364-4-43/4-44. Menutup Bab 8 dan mengantar masuk ke perbandingan proteksi arus sisa Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 110.15 / 200.6 / 200.7 / 210.5(C) / 250.119 &amp; IEC 60445 / HD 308 S2. Menutup Bab 8 dan mengantar masuk ke perbandingan proteksi arus sisa Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap membungkus pita isolasi hijau pada kabel hitam kecil (12 AWG) sudah sah menggantikan kabel EGC pabrik.</p>
   </details>
 
@@ -642,7 +642,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami konteks: 5 mA dirancang mencegah rasa sakit/kejut tak terkendali pada satu alat di area basah, sedangkan 30 mA mencegah fibrilasi ventrikel sekaligus menghindari trip palsu akibat arus bocor normal banyak alat. 2. Hitung arus bocor kumulatif peralatan elektronik (SMPS umumnya 0,5–3,5 mA per alat) saat menempatkan RCD 30 mA untuk banyak sirkuit. 3. Dilarang mengganti GFCI wajib AS dengan RCD 30 mA.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu sirkuit kantor berisi 10 komputer dengan arus bocor rata-rata 1,5 mA per unit menghasilkan arus bocor total 15 mA; GFCI 5 mA akan terus trip seketika, sementara RCD 30 mA berada di batas 50% ambang trip (berisiko nuisance tripping saat inrush). Latihan: Bandingkan kurva waktu-arus trip maksimum UL 943 vs IEC 61008 pada arus gangguan 30 mA, 150 mA, dan 500 mA.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada komparasi proteksi personel; detail persyaratan lokasi wajib GFCI di NEC dibahas di Buku 22 dan IEC 60364-4-41 di Buku 26.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Menjadi landasan untuk menghindari jebakan terminologi pada Bab 9B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Menjadi landasan untuk menghindari jebakan terminologi pada Bab 9B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap RCD 30 mA 'enam kali kurang aman' atau sebaliknya menganggap GFCI 5 mA bisa dipasang di main incomer seluruh gedung tanpa memicu trip berulang.</p>
   </details>
 
@@ -656,7 +656,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ketika membaca spesifikasi proyek, pisahkan dua parameter: (a) ambang sensitivitas ($I_{\Delta n}$, mA) dan (b) tipe bentuk gelombang (AC/A/F/B). 2. Periksa standar uji di nameplate: UL 943 vs IEC 61008/61009. 3. Tolak substitusi langsung antara Class A GFCI dan Type A RCD tanpa evaluasi yurisdiksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dokumen lelang meminta 'proteksi Type A untuk charger/mesin'; tim pengadaan AS keliru membeli GFCI 'Class A' biasa (yang tidak selalu teruji untuk DC berdenyut industri) tanpa memeriksa standar IEC 61008 Type A/B. Latihan: Koreksi 3 kalimat spesifikasi ambigu yang mencampur istilah 'Class' dan 'Type'.</p>
   <h4>Batas Cakupan</h4><p>Membahas perbedaan klasifikasi dan penandaan; analisis internal inti toroid detektor arus sisa tidak diuraikan.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Melanjutkan Bab 9A dan menjadi prasyarat pemilihan tipe gelombang pada Bab 9E dan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Melanjutkan Bab 9A dan menjadi prasyarat pemilihan tipe gelombang pada Bab 9E dan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menulis 'GFCI Class A = RCD Type A' dalam daftar material (BOM) proyek lintas standar.</p>
   </details>
 
@@ -670,7 +670,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Jika memakai RCCB IEC, pastikan rating arus pengenal ($I_n$) RCCB $\ge$ rating MCB hulu atau jumlah MCB hilir yang terlindungi. 2. Gunakan RCBO per sirkuit untuk meningkatkan selektivitas agar gangguan satu sirkuit tidak memadamkan seluruh kelompok beban. 3. Di NEC, verifikasi polaritas sambungan LINE dan LOAD pada stopkontak GFCI.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel rumah Eropa, 1 buah RCCB 40 A/30 mA melindungi 4 MCB (16 A/16 A/10 A/10 A); total rating MCB = 52 A lebih dari 40 A sehingga wajib dibatasi MCB hulu 40 A (atau diganti 4 buah RCBO). Latihan: Rancang diagram satu garis panel 6 sirkuit menggunakan RCCB+MCB vs RCBO penuh dan bandingkan ketersediaan kontinuitas layanan.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada format perangkat dan proteksi arus lebih penyerta; prosedur uji tombol TEST dan kalibrasi waktu trip dibahas pada pemeliharaan.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Menghubungkan Bab 9 dengan arsitektur panel Bab 3A dan pemutus sirkuit Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Menghubungkan Bab 9 dengan arsitektur panel Bab 3A dan pemutus sirkuit Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memasang RCCB 40 A tanpa proteksi arus lebih hulu atau membalik kabel LINE dan LOAD pada stopkontak GFCI AS.</p>
   </details>
 
@@ -684,7 +684,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan 30 mA untuk proteksi tambahan personel. 2. Gunakan 300 mA Tipe S pada feeder utama untuk proteksi kebakaran dan menjaga selektivitas dengan 30 mA di hilir. 3. Pada layanan 480Y/277 V AS ≥1000 A, wajib verifikasi syarat GFPE NEC 230.95 (setting maks 1200 A, tunda maks 1 s pada ≥3000 A).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memasang RCD 300 mA **instan** di panel utama di atas RCD 30 mA di sub-panel menyebabkan keduanya trip bersamaan saat terjadi gangguan 500 mA; solusi yang benar adalah memakai 300 mA **Tipe S** di hulu. Latihan: Susun tabel hierarki 3 tingkat koordinasi RCD/GFPE (main feeder, sub-panel, sirkuit akhir).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada ambang proteksi kebakaran dan selektivitas; perhitungan energi busur api (arc flash) merujuk Buku 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Melengkapi pemahaman seluruh spektrum arus sisa di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Melengkapi pemahaman seluruh spektrum arus sisa di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap RCD 300 mA sudah cukup untuk proteksi sentuh langsung personel di kamar mandi atau stopkontak portabel.</p>
   </details>
 
@@ -698,22 +698,22 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Petakan beban yang terhubung pada sirkuit: resistif murni, SMPS 1-fasa, VFD 1-fasa, atau inverter/VFD 3-fasa. 2. Gunakan minimal Tipe A untuk beban elektronika 1-fasa; gunakan Tipe B (atau Tipe A + RDC-DD 6 mA DC) untuk VFD 3-fasa/EVSE tanpa isolasi galvanik. 3. Periksa batasan arus bocor DC dari manual pabrikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah VFD 3-fasa menghasilkan kebocoran DC halus 10 mA yang membutakan RCD Tipe A di hulunya; menggantinya dengan Tipe B (atau memisahkan sirkuit) mengembalikan proteksi penuh. Latihan: Tentukan tipe RCD IEC minimum (AC, A, F, atau B) untuk pemanas resistif, mesin cuci inverter 1-fasa, lampu LED komersial, dan pengisi EV 3-fasa 22 kW.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kompatibilitas bentuk gelombang arus sisa; rincian spesifik proteksi EVSE dan PV dikembangkan penuh pada Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Menjadi jembatan penting ke proteksi beban elektronika daya di Bab 16 dan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Menjadi jembatan penting ke proteksi beban elektronika daya di Bab 16 dan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Memasang RCD Tipe AC di depan mesin cuci inverter, UPS, atau charger EV karena alasan harga murah.</p>
   </details>
 
   <details>
-  <summary><h3>F. Konversi Praktis Penampang AWG/kcmil ke mm² untuk Proyek Hibrida NEC-IEC</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun prosedur konversi lintas satuan penampang konduktor antara sistem AWG/kcmil dan mm² metrik dengan mempertimbangkan kapasitas hantar arus dan terminal peralatan.</p>
+  <summary><h3>F. Uji Berkala, Imunitas Surja (Surge Immunity), dan Umur Pakai GFCI vs RCD</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keandalan jangka panjang, ketahanan terhadap trip palsu akibat surja petir/switching, serta kewajiban uji tombol TEST dan *self-test* pada GFCI (UL 943) vs RCD (IEC 61008/61009).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun prosedur konversi lintas satuan penampang konduktor antara sistem AWG/kcmil dan mm² metrik dengan mempertimbangkan kapasitas hantar arus dan terminal peralatan.</p>
-  <h4>Poin bahasan</h4><p>Konversi area geometris AWG/kcmil ke mm²; ketidaksamaan langsung antar ukuran standar (misal 12 AWG vs 4 mm², 10 AWG vs 6 mm², 4/0 AWG vs 120 mm²); kompatibilitas lug dan torsi terminal; serta penyesuaian rating suhu terminal 60/75/90 derajat Celsius.</p>
-  <h4>Definisi &amp; notasi</h4><p>AWG (American Wire Gauge): penomoran terbalik berdasarkan diameter; kcmil (circular mils x 1000): luas penampang untuk kabel besar di atas 4/0 AWG (1 kcmil sekitar 0,5067 mm²); mm²: satuan luas penampang metrik pada IEC 60228.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung luas setara: A_mm2 = kcmil x 0,5067. 2. Jangan pernah membulatkan ke bawah; pilih ukuran standar berikutnya pada IEC 60228 atau NEC Table 310.16. 3. Verifikasi ulang ampasitas terkoreksi dan batas suhu terminal peralatan (75 derajat Celsius pada NEC 110.14(C)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggantian feeder 250 kcmil (sekitar 126,7 mm²) di proyek yang diwajibkan memakai kabel IEC metrik tidak boleh menggunakan 120 mm² tanpa verifikasi ampasitas dan arus gangguan; pilihan konservatif pertama adalah 150 mm².</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada konversi lintas tabel dan kecocokan mekanis terminal; tidak mengulang penurunan rumus termal kabel IEC 60287 (Buku 27).</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Table 310.16 &amp; IEC 60364-5-52. Melengkapi Bab 9 mengenai perbedaan mendasar basis ampasitas NEC Table 310.16 dan IEC 60364-5-52.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan secara langsung 14 AWG dengan 1,5 mm² atau 12 AWG dengan 2,5 mm² tanpa memeriksa toleransi ampasitas dan drop tegangan maksimum.</p>
+  <h4>Tujuan</h4><p>Membandingkan keandalan jangka panjang, ketahanan terhadap trip palsu akibat surja petir/switching, serta kewajiban uji tombol TEST dan *self-test* pada GFCI (UL 943) vs RCD (IEC 61008/61009).</p>
+  <h4>Poin bahasan</h4><p>Fitur wajib *auto-monitoring* (self-test otomatis) pada GFCI UL 943 sejak 2015 yang mengunci mati (*end-of-life lockout*) bila rangkaian deteksi rusak; konsep *high-immunity* RCD (Tipe HI/G/KV di Eropa dengan tunda mikrodetik singkat ~10 ms dan ketahanan surja 3 kA 8/20 µs); perbedaan interval uji tombol TEST manual (bulanan UL vs 6 bulanan IEC/pabrikan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Auto-monitoring (UL 943): uji mandiri elektronik otomatis minimal tiap 3 jam dengan indikator LED/lockout; Type G / HI / KV: RCD kebal-trip-palsu untuk beban dengan arus bocor sesaat atau surja switching; 8/20 µs surge test: bentuk gelombang standar uji imunitas petir pada perangkat proteksi arus sisa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pada instalasi NEC baru, pastikan seluruh stopkontak GFCI menggunakan unit berfitur *self-test* UL 943 edisi mutakhir. 2. Pada sirkuit kritis IEC (kulkas medis, server, lampu taman), pilih RCD Tipe A/F versi *super-immunized* (HI/G) agar tidak sering trip akibat surja petir jauh. 3. Jadwalkan uji tombol TEST serta pengukuran waktu trip menggunakan *RCD tester* saat inspeksi berkala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem pompa taman di area rawan petir mengalami trip palsu RCD 30 mA standar hampir setiap hujan lebat meskipun tidak ada kebocoran isolasi; menggantinya dengan RCD Tipe A-HI (imunitas surja 3 kA) menghentikan trip palsu tanpa menurunkan perlindungan personel. Latihan: Susun protokol uji komisioning dan pemeliharaan tahunan untuk 4 perangkat (GFCI stopkontak dapur AS, RCCB Tipe AC lama, RCCB Tipe A-HI, dan RCBO 30 mA).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada aspek ketahanan surja dan protokol uji lapangan GFCI/RCD; koordinasi perangkat penangkap surja (SPD Type 1/2/3) hanya disinggung sebagai pendamping.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.8 / 230.95, UL 943, UL 1053 &amp; IEC 61008 / IEC 61009 / IEC 60364-4-41. Menutup Bab 9 dengan dimensi operasional dan keandalan jangka panjang perangkat proteksi arus sisa.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tombol TEST hanya menguji pegas mekanis (pada unit modern, tombol TEST memverifikasi rangkaian sensor) atau membiarkan unit GFCI lama yang tidak trip saat ditekan TEST tetap terpasang.</p>
   </details>
 
 </details>
@@ -732,7 +732,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa MCB hanya trip pada arus lebih, RCD hanya trip pada kebocoran tanah, sehingga **hanya** AFCI/AFDD yang mendeteksi busur seri L–N. 2. Bandingkan uji deteksi standar UL 1699 (sirkuit 120 V, arus 5 A ke atas) vs IEC 62606 (230 V, ambang arus busur uji mulai 2,5 A). 3. Periksa posisi pasang (hulu sirkuit).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sambungan sekrup stopkontak longgar pada beban lampu 300 W (2,5 A @ 120 V / 1,3 A @ 230 V) menghasilkan panas lokal lebih dari 1.000 °C tanpa membuat MCB 16 A trip; AFDD/AFCI menganalisis derau frekuensi tinggi khas busur dan memutus sirkuit. Latihan: Bedakan gangguan mana yang terdeteksi oleh MCB, RCD, dan AFCI/AFDD pada tabel matriks 5 skenario gangguan.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada busur api internal sirkuit akhir tegangan rendah; analisis energi insiden *arc flash* panel daya tinggi dibahas di Buku 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210/215 &amp; IEC 60364-5-52 Annex G. Melengkapi proteksi arus sisa pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.12, UL 1699 &amp; IEC 62606 / IEC 60364-4-42 (Klausul 421.7). Melengkapi proteksi arus sisa pada Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengira AFCI/AFDD menggantikan fungsi MCB atau RCD, atau mengira MCB biasa sudah melindungi dari kebakaran akibat terminal longgar.</p>
   </details>
 
@@ -746,7 +746,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi cakupan ruang wajib AFCI di yurisdiksi NEC 2023/2026 (termasuk apakah berlaku untuk sirkuit 20 A maupun 15 A). 2. Pada proyek IEC, periksa kode pengaruh eksternal lokasi (khususnya ruang tidur, bangunan kayu, arsip) dan amandemen nasional. 3. Rencanakan biaya dan ruang panel (ukuran modul).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pembangunan apartemen di AS, 100% sirkuit penerangan dan stopkontak 120 V di unit wajib AFCI; di Inggris (BS 7671:2018+A2), kewajiban AFDD difokuskan pada sirkuit stopkontak ≤32 A di gedung HRRB, asrama, dan panti jompo. Latihan: Tentukan wajib/rekomendasi pemasangan AFCI vs AFDD untuk 4 tipe bangunan (rumah kayu, asrama mahasiswa, gudang kertas, ruang pompa beton).</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan tingkat adopsi regulasi utama; amandemen lokal tiap negara bagian AS tidak dirinci satu per satu.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210/215 &amp; IEC 60364-5-52 Annex G. Menghubungkan Bab 10 dengan peta adopsi global Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.12, UL 1699 &amp; IEC 62606 / IEC 60364-4-42 (Klausul 421.7). Menghubungkan Bab 10 dengan peta adopsi global Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyalin kewajiban AFCI menyeluruh gaya AS ke spesifikasi tender pabrik beton di Indonesia tanpa dasar hukum nasional.</p>
   </details>
 
@@ -760,7 +760,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan AFCI/AFDD berasal dari generasi firmware mutakhir yang lolos uji beban pengganggu. 2. Identifikasi alat yang memicu trip dengan uji isolasi bertahap per stopkontak. 3. Hindari berbagi konduktor netral (*multi-wire branch circuit* / neutral sharing) pada sirkuit yang dilindungi AFCI/AFDD terpisah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang penghuni melaporkan AFCI selalu trip saat menyalakan mesin jahit atau bor tua bersikat karbon; sumber masalah adalah percikan normal komutator yang berfrekuensi mirip busur seri. Latihan: Susun alur diagnostik 5 langkah untuk membedakan trip akibat busur nyata vs trip palsu beban.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kompatibilitas operasional beban domestik dan komersial ringan; analisis spektrum EMI lanjut di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210/215 &amp; IEC 60364-5-52 Annex G. Melengkapi pemahaman deteksi Bab 10A.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.12, UL 1699 &amp; IEC 62606 / IEC 60364-4-42 (Klausul 421.7). Melengkapi pemahaman deteksi Bab 10A.</p>
   <h4>Kesalahan umum</h4><p>Mengganti breaker AFCI wajib dengan breaker biasa demi menghentikan trip palsu tanpa mencari apakah ada sambungan kabel longgar di kotak stopkontak.</p>
   </details>
 
@@ -774,7 +774,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi ruang rel DIN atau slot load center sebelum memilih kombinasi terpisah vs terpadu. 2. Pastikan integrasi AFDD+RCBO mencakup tipe RCD yang dibutuhkan (umumnya Tipe A 30 mA). 3. Periksa batasan arus nominal (umumnya hingga 20 A untuk AFCI AS dan hingga 32–40 A untuk AFDD IEC).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada dapur modern AS yang butuh proteksi arus lebih, GFCI, sekaligus AFCI, memakai DFCI breaker menghemat biaya dan menghindari konflik reset ganda antara stopkontak GFCI dan breaker AFCI. Latihan: Hitung kebutuhan ruang modul rel DIN untuk melindungi 6 sirkuit kamar dan 2 sirkuit basah memakai skema terpisah vs AFDD+RCBO.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan efisiensi arsitektur panel; data harga komersial dapat berubah sesuai pasar.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210/215 &amp; IEC 60364-5-52 Annex G. Menghubungkan Bab 9C (format perangkat) dengan ukuran panel Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.12, UL 1699 &amp; IEC 62606 / IEC 60364-4-42 (Klausul 421.7). Menghubungkan Bab 9C (format perangkat) dengan ukuran panel Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Memasang perangkat AFCI yang tidak kompatibel merek ke dalam load center AS sehingga melanggar persyaratan *listing* UL panel (NEC 110.3(B)).</p>
   </details>
 
@@ -788,7 +788,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Catat pola kedipan LED saat menyalakan ulang breaker untuk memisahkan gangguan busur vs arus sisa vs arus lebih. 2. Jalankan tombol TEST setiap bulan/kuartal sesuai petunjuk pabrikan. 3. Jangan memakai tester hubung singkat buatan sendiri yang dapat merusak komponen elektronik AFDD.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: LED berkedip 2 kali pada satu merek AFCI menandakan *arc fault* seri sedangkan 5 kali menandakan *ground fault* — mempercepat pencarian kerusakan dari hitungan jam menjadi menit. Latihan: Buat panduan kartu saku inspeksi komisioning 5 poin untuk tim pemeliharaan gedung yang menggunakan AFDD/DFCI.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada diagnostik operasional tingkat panel; inspeksi termografi lanjutan dan audit K3 mengacu pada Buku 17–20.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210/215 &amp; IEC 60364-5-52 Annex G. Menutup Bab 10 dan menyiapkan transisi ke pembahasan utama pemutus sirkuit arus lebih (Bab 11).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 210.12, UL 1699 &amp; IEC 62606 / IEC 60364-4-42 (Klausul 421.7). Menutup Bab 10 dan menyiapkan transisi ke pembahasan utama pemutus sirkuit arus lebih (Bab 11).</p>
   <h4>Kesalahan umum</h4><p>Mencoba menguji AFCI/AFDD menggunakan *RCD loop tester* biasa yang hanya menyuntikkan arus bocor tanah (tidak akan menguji sirkuit deteksi busur).</p>
   </details>
 
@@ -808,7 +808,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cek durasi beban: apakah kontinu ≥3 jam? 2. Pada NEC: kalikan beban kontinu × 1,25 lalu tambahkan beban non-kontinu × 1,00 untuk menentukan $I_n$ minimum (Table 240.6(A)). 3. Pada IEC: pilih $I_n \ge I_b$, lalu verifikasi faktor derating suhu ruang panel dari katalog pabrikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Charger EV kontinu 40 A (9,6 kW @ 240 V): di NEC wajib breaker **50 A** ($40\times1,25=50\text{ A}$); di sistem IEC untuk beban kontinu 25,5 A (15 kW @ 400 V 3-fasa, $\cos\varphi=0,85$), cukup MCB/MCCB **32 A** (rating 100%). Latihan: Tentukan ukuran breaker UL 489 (80%-rated) vs IEC 60898-1 untuk beban pemanas kontinu 32 A.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada aturan pembebanan kontinu pemutus sirkuit; ukuran konduktor penyerta dirujuk ke Bab 5E.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 200.6/250.119/210.5(C) &amp; IEC 60445 / HD 308 S2. Menghubungkan aturan beban kontinu Bab 5 dengan pemutusan hubung singkat pada Bab 11C.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240, UL 489, UL 1077 &amp; IEC 60898-1 / IEC 60947-2. Menghubungkan aturan beban kontinu Bab 5 dengan pemutusan hubung singkat pada Bab 11C.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan faktor 125% pada pemutus IEC sehingga memperbesar panel tanpa perlu, atau sebaliknya membebani breaker UL 489 standar 100% secara terus-menerus.</p>
   </details>
 
@@ -822,7 +822,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Estimasikan suhu internal panel (bukan hanya suhu ruangan luar!). 2. Bila MCB IEC 60898-1 berada di dalam DB bersuhu 45 °C, terapkan tabel derating pabrikan (umumnya turun ~0,90–0,93× $I_n$). 3. Untuk suhu panel tinggi di industri, pertimbangkan MCCB elektronik (LSI) yang tidak sensitif suhu bimetal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: MCB IEC 60898-1 berlabel 20 A (acuan 30 °C) dipasang berderet rapat di panel bersuhu internal 50 °C dapat turun kapasitas efektifnya menjadi sekitar **17–18 A**, menyebabkan nuisance tripping. Latihan: Bandingkan kapasitas efektif 3 buah pemutus 32 A (UL 489, IEC 60898-1, IEC 60947-2) saat berada di ruang panel 45 °C.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan suhu acuan kalibrasi termal; desain ventilasi atau AC panel dirujuk ke rekayasa rakitan panel IEC 61439.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 200.6/250.119/210.5(C) &amp; IEC 60445 / HD 308 S2. Melengkapi Bab 11A dan terkait dengan pemilihan enclosure Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240, UL 489, UL 1077 &amp; IEC 60898-1 / IEC 60947-2. Melengkapi Bab 11A dan terkait dengan pemilihan enclosure Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kurva trip IEC 60898-1 bersuhu 30 °C langsung untuk panel surya luar ruangan yang suhunya mencapai 55 °C.</p>
   </details>
 
@@ -834,9 +834,9 @@
   <h4>Poin bahasan</h4><p>UL 489 AIC (Ampere Interrupting Capacity): uji urutan **O–t–CO** (harus tetap layak dipakai secara terbatas, bukan rusak total); IEC 60898-1 **$I_{cn}$** (kapasitas pemutusan nominal untuk MCB, mis. 6 kA / 10 kA); IEC 60947-2 **$I_{cu}$** (ultimate, urutan O–t–CO, mungkin perlu diganti setelah gangguan penuh) dan **$I_{cs}$** (service, urutan O–t–CO–t–CO, pemutus wajib tetap berfungsi normal, lazimnya 50%/75%/100% dari $I_{cu}$).</p>
   <h4>Definisi &amp; notasi</h4><p>AIC: Ampere Interrupting Capacity; $I_{cn}$: rated short-circuit capacity (IEC 60898-1); $I_{cu}$: rated ultimate short-circuit breaking capacity; $I_{cs}$: rated service short-circuit breaking capacity.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung arus gangguan prospektif ($I_{sc}$) di terminal hulu pemutus. 2. Pada proyek kritis IEC (rumah sakit, pusat data, industri), pilih pemutus berdasarkan **$I_{cs} \ge I_{sc}$** (bukan hanya $I_{cu}$!). 3. Pada proyek NEC, wajibkan **AIC ≥ $I_{sc}$** kecuali memakai skema series rating teruji.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah MCCB memiliki $I_{cu} = 36\text{ kA}$ dan $I_{cs} = 18\text{ kA}$ (50%). Jika arus gangguan di bus panel adalah 25 kA, MCCB masih selamat memutus ($I_{cu} lebih dari 25\text{ kA}$) tetapi berisiko tidak dapat dioperasikan lagi sesudahnya karena $I_{cs} kurang dari 25\text{ kA}$. Latihan: Tentukan kelayakan MCCB 50 kA ($I_{cs}=75\%$) pada bus panel dengan $I_{sc}=35\text{ kA}$ dan $42\text{ kA}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah MCCB memiliki $I_{cu} = 36\text{ kA}$ dan $I_{cs} = 18\text{ kA}$ (50%). Jika arus gangguan di bus panel adalah 25 kA, MCCB masih selamat memutus ($I_{cu} > 25\text{ kA}$) tetapi berisiko tidak dapat dioperasikan lagi sesudahnya karena $I_{cs} < 25\text{ kA}$. Latihan: Tentukan kelayakan MCCB 50 kA ($I_{cs}=75\%$) pada bus panel dengan $I_{sc}=35\text{ kA}$ dan $42\text{ kA}$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi rating pemutusan pemutus sirkuit; perhitungan arus gangguan sistem penuh dibahas ringkas di Bab 3D.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 200.6/250.119/210.5(C) &amp; IEC 60445 / HD 308 S2. Menghubungkan Bab 3D dengan audit panel ekspor Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240, UL 489, UL 1077 &amp; IEC 60898-1 / IEC 60947-2. Menghubungkan Bab 3D dengan audit panel ekspor Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan $I_{cu}$ dengan $I_{cs}$ atau memakai rating pemutusan IEC 415 V langsung untuk instalasi AS 480 V tanpa verifikasi kurva UL.</p>
   </details>
 
@@ -850,7 +850,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi arus inrush puncak beban (mis. 8–12× FLA pada motor DOL atau 10–15× pada trafo kontrol). 2. Pilih kurva magnetik yang berada di atas inrush tetapi masih di bawah arus gangguan minimum ujung kabel ($I_{sc,\min}$). 3. Verifikasi syarat impedansi loop gangguan $Z_s \le U_0 / I_a$ pada sistem IEC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk MCB 16 A di sistem 230 V, batas atas trip magnetik Tipe B adalah $5 \times 16 = 80\text{ A}$ (butuh $Z_s \le 2,87\,\Omega$), Tipe C adalah $10 \times 16 = 160\text{ A}$ ($Z_s \le 1,44\,\Omega$), dan Tipe D adalah $20 \times 16 = 320\text{ A}$ ($Z_s \le 0,72\,\Omega$). Latihan: Pilih kurva B, C, atau D untuk pemanas ruang 3 kW, trafo kontrol 2 kVA, dan sirkuit stopkontak bengkel kecil.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan kurva MCB/MCCB tegangan rendah; koordinasi relai proteksi tegangan menengah berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 200.6/250.119/210.5(C) &amp; IEC 60445 / HD 308 S2. Terkait langsung dengan perhitungan loop gangguan pembumian Bab 12D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240, UL 489, UL 1077 &amp; IEC 60898-1 / IEC 60947-2. Terkait langsung dengan perhitungan loop gangguan pembumian Bab 12D.</p>
   <h4>Kesalahan umum</h4><p>Mengganti MCB Tipe B ke Tipe D untuk mengatasi trip motor tanpa mengecek apakah $Z_s$ cukup kecil untuk memutus gangguan hubung singkat dalam 0,4 detik.</p>
   </details>
 
@@ -864,7 +864,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa logo pada bodi MCB di dalam panel ekspor ke AS: apakah UL 489 Listed atau hanya UR UL 1077? 2. Gunakan UL 489 untuk feeder/sirkuit cabang utama yang keluar dari panel ke beban luar. 3. Hanya gunakan UL 1077 untuk proteksi cabang internal kontrol (mis. PLC, relai) yang sudah dilindungi fuse/UL 489 di hulunya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel mesin otomatis Eropa memakai deretan MCB IEC 60898-1 berlabel ganda UL 1077 untuk menyuplai motor eksternal; inspektur AS menolak karena perangkat tersebut bukan UL 489 sehingga tidak boleh menjadi proteksi sirkuit cabang. Latihan: Tentukan apakah UL 489 atau UL 1077 memadai untuk 4 posisi dalam panel kontrol CNC.</p>
   <h4>Batas Cakupan</h4><p>Membahas pemisahan fungsi proteksi sirkuit cabang vs internal; desain lengkap panel industri UL 508A dibahas pada Bab 14D.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 200.6/250.119/210.5(C) &amp; IEC 60445 / HD 308 S2. Menutup Bab 11 dan langsung menjadi fondasi studi kasus panel ekspor pada Bab 19B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 240, UL 489, UL 1077 &amp; IEC 60898-1 / IEC 60947-2. Menutup Bab 11 dan langsung menjadi fondasi studi kasus panel ekspor pada Bab 19B.</p>
   <h4>Kesalahan umum</h4><p>Membeli MCB berlogo UR (UL 1077) karena harganya lebih murah untuk menggantikan MCB UL 489 pada sirkuit cabang panel.</p>
   </details>
 
@@ -884,7 +884,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pendekatan berbasis fungsi saat membaca gambar lintas negara: identifikasi dokumen pengatur → sumber &amp; skema pembumian → jalur arus normal → jalur logam proteksi → elektroda bumi. 2. Jangan menerjemahkan kata 'ground' secara literal tanpa memeriksa konteks fungsinya. 3. Pastikan titik penyatuan N–PE hanya ada **satu** pada sistem TN-S/NEC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gambar panel AS, 'GEC' menuju batang elektroda tembaga sementara 'EGC' menuju sasis mesin; di gambar IEC keduanya sama-sama bisa diterjemahkan bebas menjadi 'kabel earth', padahal fungsinya dan aturan ukurannya sangat berbeda. Latihan: Petakan 6 istilah pembumian NEC Article 250 ke padanan tepat IEC 60050-195.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kamus dan pemisahan fungsi; rincian pasal NEC Art. 250 dibahas di Buku 22 dan IEC 60364-5-54 di Buku 27.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; IEC 60364-5-52 / IEC 61537. Menjadi prasyarat wajib untuk memahami Bab 12B–12E dan perhitungan ukuran konduktor di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / IEC 60364-5-54 / IEC 60050-195. Menjadi prasyarat wajib untuk memahami Bab 12B–12E dan perhitungan ukuran konduktor di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memasang jembatan netral-ke-ground kedua di sub-panel hilir yang menciptakan jalur arus balik paralel pada sasis dan pipa.</p>
   </details>
 
@@ -898,7 +898,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi skema pembumian dari utilitas atau trafo proyek sebelum memilih proteksi. 2. Pada sistem **TN**, jalur gangguan kembali lewat logam ke sumber (arus gangguan tinggi → MCB/MCCB cepat trip). 3. Pada sistem **TT**, tanah menjadi bagian loop gangguan (arus gangguan kecil → wajib RCD). 4. Pada sistem **IT**, gangguan pertama tidak langsung trip (butuh IMD).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah tinggal Eropa dan Indonesia pada jaringan PLN tertentu dapat memakai skema **TT** atau **TN-C-S**; sedangkan hampir seluruh rumah tinggal AS memakai satu konfigurasi layanan *solidly grounded* yang mendekati **TN-C-S** (service drop memakai neutral-ground bersama lalu dipisah di panel utama). Latihan: Terjemahkan arti teknis kode huruf TN-S, TN-C-S, TT, dan IT ke dalam skema arus gangguan masing-masing.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada perbandingan tingkat arsitektur; detail instalasi elektroda dan uji resistansi tanah dibahas di Buku 27.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; IEC 60364-5-52 / IEC 61537. Melanjutkan Bab 12A dan menjadi acuan langsung pemilihan proteksi RCD vs OCPD di Bab 12D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / IEC 60364-5-54 / IEC 60050-195. Melanjutkan Bab 12A dan menjadi acuan langsung pemilihan proteksi RCD vs OCPD di Bab 12D.</p>
   <h4>Kesalahan umum</h4><p>Menyalin skema pembumian TN-C-S ke instalasi jaringan TT utilitas tanpa izin pemasok listrik setempat.</p>
   </details>
 
@@ -912,7 +912,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi titik pemisahan PEN → PE + N (hanya terjadi di panel masuk/PME). 2. Dilarang memasang perangkat pemutus tunggal (MCB/sakelar) pada konduktor PEN. 3. Pastikan semua sub-panel hilir memakai sistem 5-kawat (L1, L2, L3, N, PE terpisah).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada instalasi lama AS dengan stopkontak pengering 3-kawat (2 fasa + netral sebagai ground bodi), NEC sejak 1996 mewajibkan 4-kawat untuk instalasi baru; di IEC sistem TN-C juga tidak boleh digunakan di belakang RCD karena arus bocor tidak dapat terdeteksi. Latihan: Jelaskan bahaya tegangan sentuh yang muncul pada sasis mesin jika konduktor PEN terputus sebelum titik pemisahan.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada batas pemisahan PEN dan larangan penggabungan ulang; perlindungan risiko *broken PEN* pada EVSE dirujuk ringkas ke Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; IEC 60364-5-52 / IEC 61537. Melengkapi pemahaman skema TN pada Bab 12B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / IEC 60364-5-54 / IEC 60050-195. Melengkapi pemahaman skema TN pada Bab 12B.</p>
   <h4>Kesalahan umum</h4><p>Memasang RCD 30 mA pada bagian instalasi TN-C yang masih memakai konduktor PEN gabungan (tidak akan bekerja sebagai proteksi kejut yang benar).</p>
   </details>
 
@@ -926,7 +926,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada proyek IEC TN, ukur/hitung $Z_s$ di titik beban terjauh: $Z_s = Z_e + (R_1 + R_2)$. 2. Bandingkan hasil dengan batas maksimum $U_0 / I_a$ (masukkan faktor suhu 0,8 bila perlu sesuai praktik BS 7671/IEC). 3. Bila $Z_s$ terlalu besar untuk MCB, pertimbangkan menaikkan ukuran PE, mengganti kurva MCB ke tipe lebih rendah, atau menambahkan RCD.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sistem TN 230 V dengan MCB 20 A Tipe C ($I_a = 10 \times 20 = 200\text{ A}$), syarat batas impedansi loop adalah $Z_s \le 230 / 200 = 1,15\,\Omega$; jika kabel terlalu panjang sehingga $Z_s = 1,6\,\Omega$, MCB tidak dijamin trip magnetik dalam 0,4 s. Latihan: Hitung $Z_{s,\max}$ untuk MCB 32 A Tipe B dan Tipe C pada sistem 230 V TN.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan logika verifikasi ADS vs NEC 250.4(A)(5); prosedur pengujian alat ukur loop tester lengkap dibahas di Buku 27 / verifikasi.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; IEC 60364-5-52 / IEC 61537. Menghubungkan Bab 11D (kurva B/C/D) dengan persyaratan ukuran PE pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / IEC 60364-5-54 / IEC 60050-195. Menghubungkan Bab 11D (kurva B/C/D) dengan persyaratan ukuran PE pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengukur resistansi batang elektroda bumi ($R_e$) padahal pada sistem TN faktor penentu pemutusan MCB adalah impedansi loop logam ($Z_s$).</p>
   </details>
 
@@ -940,7 +940,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Sebelum menyambung mesin impor, periksa label skema pembumian dan keberadaan *jumper* netral-ground internal. 2. Lepas *bonding jumper* bila peralatan berperan sebagai sub-panel atau beban di hilir titik pembumian utama. 3. Jika beban menuntut sistem IT (mis. ruang operasi medis/industri tertentu), sediakan trafo isolasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah server rack impor berdesain TN-S disambung ke panel yang salah menghubungkan N dan PE pada kedua ujung; arus netral bocor ke sasis rak menimbulkan gangguan sinyal data dan potensi bahaya sengatan pada teknisi. Latihan: Analisis risiko dan tindakan korektif bila sistem energi surya berstandar IEC TT diintegrasikan ke gedung berstandar NEC.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pencegahan kesalahan integrasi antarmuka; desain khusus ruang medis IEC 60364-7-710 dibahas di Buku 27/PUIL.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; IEC 60364-5-52 / IEC 61537. Menutup Bab 12 dan mengantar ke perhitungan ukuran konduktor proteksi pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 &amp; IEC 60364-4-41 / IEC 60364-5-54 / IEC 60050-195. Menutup Bab 12 dan mengantar ke perhitungan ukuran konduktor proteksi pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan baut *bonding* N–G pabrik tetap terpasang di dalam sub-panel atau generator transfer switch 3-kutub tanpa mengecek diagram pembumian.</p>
   </details>
 
@@ -960,7 +960,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan rating OCPD sirkuit. 2. Ambil ukuran EGC dasar dari Table 250.122. 3. Periksa apakah konduktor fasa dinaikkan untuk jatuh tegangan; jika ya, kalikan luas CM EGC dasar dengan rasio pembesaran luas CM fasa.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder 100 A memakai EGC dasar 8 AWG (16.510 CM); jika konduktor fasa dinaikkan dari 3 AWG (52.620 CM) menjadi 1/0 AWG (105.600 CM) untuk mengatasi jatuh tegangan (rasio $\approx 2,01\times$), maka EGC wajib diperbesar ke $33.180\text{ CM} \rightarrow$ **4 AWG** (41.740 CM). Latihan: Tentukan ukuran EGC NEC wajib untuk breaker 60 A dan 200 A beserta koreksi jika fasa naik 1 tingkat.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada EGC sisi beban; GEC (Grounding Electrode Conductor) dibandingkan pada Bab 13D.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NEMA 250 &amp; IEC 60529 (IP Code). Melanjutkan pemisahan fungsi pembumian Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 (Table 250.66 &amp; Table 250.122) &amp; IEC 60364-5-54 / IEC 60364-4-41. Melanjutkan pemisahan fungsi pembumian Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Melupakan kewajiban pembesaran EGC proporsional NEC 250.122(B) ketika kabel fasa diperbesar untuk jalur jarak jauh.</p>
   </details>
 
@@ -969,13 +969,13 @@
   <p><strong>Catatan:</strong> Mengontraskan dua jalur resmi IEC untuk menentukan luas penampang konduktor proteksi PE: tabel sederhana dan rumus termal hubung singkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengontraskan dua jalur resmi IEC untuk menentukan luas penampang konduktor proteksi PE: tabel sederhana dan rumus termal hubung singkat.</p>
-  <h4>Poin bahasan</h4><p>Tabel 54.2 IEC 60364-5-54 (berbasis luas konduktor fasa $S$): untuk $S \le 16\text{ mm}^2 \rightarrow PE = S$; $16 kurang dari S \le 35\text{ mm}^2 \rightarrow PE = 16\text{ mm}^2$; $S lebih dari 35\text{ mm}^2 \rightarrow PE = S/2$; metode alternatif **persamaan adiabatik**: $S_{PE} = \frac{\sqrt{I^2 \cdot t}}{k}$, dengan faktor $k$ bergantung bahan konduktor &amp; isolasi (umumnya $k=115$ untuk Cu PVC, $143$ untuk Cu XLPE).</p>
+  <h4>Poin bahasan</h4><p>Tabel 54.2 IEC 60364-5-54 (berbasis luas konduktor fasa $S$): untuk $S \le 16\text{ mm}^2 \rightarrow PE = S$; $16 < S \le 35\text{ mm}^2 \rightarrow PE = 16\text{ mm}^2$; $S > 35\text{ mm}^2 \rightarrow PE = S/2$; metode alternatif **persamaan adiabatik**: $S_{PE} = \frac{\sqrt{I^2 \cdot t}}{k}$, dengan faktor $k$ bergantung bahan konduktor &amp; isolasi (umumnya $k=115$ untuk Cu PVC, $143$ untuk Cu XLPE).</p>
   <h4>Definisi &amp; notasi</h4><p>$I$: arus gangguan rms (A); $t$: waktu pemutusan perangkat proteksi (s); $k$: konstanta termal bahan konduktor dan isolasi (IEC 60364-5-54 Tabel A.54.2–A.54.6); batas minimum mekanis PE tanpa perlindungan = 4 mm² (2,5 mm² jika terlindung).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Untuk desain cepat tanpa data $I^2t$, gunakan Tabel 54.2 ($S$, $16$, atau $S/2$). 2. Untuk optimasi ukuran kabel besar ($ lebih dari 35\text{ mm}^2$) atau verifikasi arus gangguan tinggi, hitung $S_{PE} = \sqrt{I^2 t}/k$ memakai kurva $I^2t$ *let-through* pemutus. 3. Pastikan hasilnya tidak kurang dari batas kekuatan mekanis minimum.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk desain cepat tanpa data $I^2t$, gunakan Tabel 54.2 ($S$, $16$, atau $S/2$). 2. Untuk optimasi ukuran kabel besar ($> 35\text{ mm}^2$) atau verifikasi arus gangguan tinggi, hitung $S_{PE} = \sqrt{I^2 t}/k$ memakai kurva $I^2t$ *let-through* pemutus. 3. Pastikan hasilnya tidak kurang dari batas kekuatan mekanis minimum.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Feeder 3-fasa memakai kabel fasa Cu XLPE $95\text{ mm}^2$; menurut Tabel 54.2, $PE = 95/2 = 47,5 \rightarrow$ **50 mm²**. Jika diketahui energi let-through MCCB adalah $I^2 t = 2,5 \times 10^6\text{ A}^2\text{s}$ dan $k=143$, metode adiabatik hanya menuntut $S_{PE} = \sqrt{2,5\times10^6}/143 \approx 11,1\text{ mm}^2$ (diambil 16 mm² sesuai kebutuhan praktis). Latihan: Hitung ukuran PE menurut Tabel 54.2 dan rumus adiabatik untuk kabel fasa Cu PVC 70 mm² dengan $I=6\text{ kA}$, $t=0,1\text{ s}$, $k=115$.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan penentuan ukuran PE dalam sistem tegangan rendah; pembumian gardu tegangan tinggi (IEEE 80) di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NEMA 250 &amp; IEC 60529 (IP Code). Menjadi pembanding langsung metode preskriptif NEC Bab 13A.</p>
-  <h4>Kesalahan umum</h4><p>Memakai persamaan adiabatik untuk waktu pemutusan $ lebih dari 5\text{ s}$ (kondisi tidak lagi adiabatik karena panas sudah sempat menyebar ke lingkungan).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 (Table 250.66 &amp; Table 250.122) &amp; IEC 60364-5-54 / IEC 60364-4-41. Menjadi pembanding langsung metode preskriptif NEC Bab 13A.</p>
+  <h4>Kesalahan umum</h4><p>Memakai persamaan adiabatik untuk waktu pemutusan $> 5\text{ s}$ (kondisi tidak lagi adiabatik karena panas sudah sempat menyebar ke lingkungan).</p>
   </details>
 
   <details>
@@ -988,8 +988,8 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan $I_{\Delta n}$ RCD terbesar yang melindungi instalasi (mis. 30 mA atau 300 mA). 2. Hitung batas maksimum $R_A = 50 / I_{\Delta n}$. 3. Lakukan uji resistansi elektroda tanah (metode *fall-of-potential* 3-titik atau clamp meter sesuai konteks). 4. Pastikan syarat $R_A$ juga mempertimbangkan variasi musim kemarau.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada instalasi rumah TT dengan RCD 30 mA, batas hukum $R_A \le 50/0,03 = 1.667\,\Omega$ (biasanya secara praktik ditargetkan $\le 100\,\Omega$ atau $\le 5\,\Omega$ oleh aturan lokal/penangkal petir); bila hanya ada RCD 300 mA di incomer, batasnya turun ke $166,7\,\Omega$. Latihan: Hitung batas maksimum $R_A$ untuk RCD 10 mA, 30 mA, 100 mA, 300 mA, dan 500 mA pada batas $U_L = 50\text{ V}$ dan $25\text{ V}$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada syarat tegangan sentuh sistem TT; desain penangkal petir eksternal (IEC 62305 / NFPA 780) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NEMA 250 &amp; IEC 60529 (IP Code). Melengkapi pemahaman skema TT dari Bab 12B.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap standar resistansi tanah rumah tinggal wajib $ kurang dari 5\,\Omega$ semata-mata karena angka IEC TT adalah $1.667\,\Omega$ atau angka aturan elektroda tambahan NEC adalah $25\,\Omega$.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 (Table 250.66 &amp; Table 250.122) &amp; IEC 60364-5-54 / IEC 60364-4-41. Melengkapi pemahaman skema TT dari Bab 12B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap standar resistansi tanah rumah tinggal wajib $< 5\,\Omega$ semata-mata karena angka IEC TT adalah $1.667\,\Omega$ atau angka aturan elektroda tambahan NEC adalah $25\,\Omega$.</p>
   </details>
 
   <details>
@@ -1002,7 +1002,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada NEC: ambil ukuran konduktor layanan terbesar lalu cocokkan ke Table 250.66 (perhatikan pengecualian 6 AWG Cu untuk *ground rod* tunggal). 2. Pada IEC: cek kondisi pemasangan (tertanam langsung vs terlindung korosi/mekanis) sesuai Tabel 54.1. 3. Lindungi sambungan elektroda dari korosi galvanik (mis. *exothermic weld* atau klem terverifikasi).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Layanan 400 A memakai 2 paralel 3/0 AWG (total ~170 mm²): NEC Table 250.66 meminta GEC **2 AWG Cu** (33,6 mm²) ke pipa air/baja struktur, namun bila hanya menuju *ground rod* eksternal dibatasi maksimum **6 AWG Cu** (13,3 mm²). Latihan: Tentukan ukuran minimum earthing conductor IEC untuk pemasangan ditanam langsung dalam tanah tanpa perlindungan korosi tambahan.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada ukuran konduktor pembumian instalasi LV; desain grid pembumian gardu induk tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NEMA 250 &amp; IEC 60529 (IP Code). Melengkapi Bab 13A–13B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 (Table 250.66 &amp; Table 250.122) &amp; IEC 60364-5-54 / IEC 60364-4-41. Melengkapi Bab 13A–13B.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan ukuran konduktor ke *ground rod* dengan ukuran konduktor EGC sirkuit cabang tanpa memeriksa pengecualian NEC 250.66(A).</p>
   </details>
 
@@ -1016,7 +1016,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung ukuran EGC (NEC) dan PE (IEC Tabel 54.2) berdampingan untuk arus sama. 2. Evaluasi selisih biaya tembaga pada feeder besar 400–1600 A. 3. Pada proyek IEC yang ingin efisiensi biaya tanpa mengurangi keselamatan, lakukan perhitungan adiabatik resmi (Bab 13B) menggunakan kurva $I^2t$ MCCB/ACB.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada feeder utama 400 A sepanjang 60 m, pemakaian kabel PE 120 mm² (Tabel 54.2) membutuhkan tembaga lebih dari 4 kali lipat dibanding EGC 3 AWG (26,7 mm²) di NEC; verifikasi adiabatik biasanya mampu menurunkan ukuran PE secara sah dan aman. Latihan: Hitung perbandingan berat tembaga per 100 m antara EGC NEC dan PE Tabel 54.2 untuk feeder 100 A dan 400 A (massa jenis Cu = $8,96\text{ g/cm}^3$).</p>
   <h4>Batas Cakupan</h4><p>Asumsi contoh menggunakan nilai tabel standar tanpa memperhitungkan penguatan arus gangguan ekstrem.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NEMA 250 &amp; IEC 60529 (IP Code). Menutup Bab 13 dan mengantar ke perbandingan fisik enclosure/panel pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 250 (Table 250.66 &amp; Table 250.122) &amp; IEC 60364-5-54 / IEC 60364-4-41. Menutup Bab 13 dan mengantar ke perbandingan fisik enclosure/panel pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ukuran PE 120 mm² wajib pada semua feeder 240 mm² tanpa mengetahui opsi verifikasi adiabatik yang diizinkan IEC 60364-5-54.</p>
   </details>
 
@@ -1036,7 +1036,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi bahaya lingkungan aktual: debu, hujan miring, semprotan air bertekanan, minyak industri, atau garam pantai. 2. Gunakan aturan: **NEMA → IP** boleh dipetakan secara konservatif; **IP → NEMA** wajib verifikasi uji tambahan (korosi/es/minyak). 3. Periksa posisi lubang kondensasi (*breather/drain*) pada panel luar ruangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel berlabel **IP65** tahan debu dan semprotan air, tetapi belum tentu memenuhi **NEMA 4X** karena tidak otomatis melewati uji korosi kabut garam (stainless steel 316/fiberglass) dan uji pembentukan es eksternal. Latihan: Sebutkan 3 parameter uji yang tercakup dalam NEMA 4X namun absen dari pengujian IEC 60529 IP66.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada enclosure area non-berbahaya (ordinary locations); selungkup area gas/debu mudah meledak (NEMA 7/9 vs Ex d/e) hanya dirujuk sekilas pada Bab 20C.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 500–506 &amp; IEC 60079 Series. Menghubungkan perlindungan fisik panel dengan persyaratan rakitan pada Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NEMA 250, UL 508A, UL 67, NFPA 70 Article 110.26 &amp; IEC 60529 (IP), IEC 62262 (IK), IEC 61439 Series. Menghubungkan perlindungan fisik panel dengan persyaratan rakitan pada Bab 14D.</p>
   <h4>Kesalahan umum</h4><p>Menulis 'IP66 = NEMA 4X' dalam spesifikasi pembelian panel pesisir tanpa mencantumkan syarat ketahanan korosi.</p>
   </details>
 
@@ -1050,7 +1050,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih tipe NEMA sesuai lokasi NEC (mis. 3R untuk atap gedung kering, 4X untuk pabrik makanan/pesisir). 2. Petakan ke kode IP minimum jika membeli boks standar IEC. 3. Pastikan semua komponen terpasang di pintu panel (pilot lamp, selector switch, meter, kipas filter) memiliki rating IP/NEMA **minimal sama** dengan boks utamanya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah boks NEMA 4X dilubangi untuk memasang kipas pendingin murah berating IP54; akibatnya rating keseluruhan panel jatuh menjadi IP54 dan melanggar syarat ruang cuci pabrik makanan. Latihan: Tentukan pasangan NEMA dan IP minimum untuk 4 lokasi: ruang kantor ber-AC, bengkel bubut berminyak, halaman luar gedung, dan dermaga laut.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyajikan pemetaan konservatif tipe umum; kode lingkungan ekstrem minyak/gas (Class I Div 1/2) tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 500–506 &amp; IEC 60079 Series. Melanjutkan Bab 14A dan mendukung audit panel ekspor Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NEMA 250, UL 508A, UL 67, NFPA 70 Article 110.26 &amp; IEC 60529 (IP), IEC 62262 (IK), IEC 61439 Series. Melanjutkan Bab 14A dan mendukung audit panel ekspor Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan penurunan rating enclosure akibat pemasangan aksesoris pintu panel atau *knockout* yang dibiarkan terbuka.</p>
   </details>
 
@@ -1064,7 +1064,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Untuk area rawan benturan forklift atau vandalisme publik, tentukan IK08–IK10 pada spesifikasi IEC. 2. Pada spesifikasi UL/NEMA, verifikasi ketebalan gauge pelat baja atau pernyataan uji impak UL 50E. 3. Pastikan jendela inspeksi akrilik/polikarbonat ikut memenuhi syarat energi benturan yang sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel parkir umum yang hanya memakai boks plastik ABS ringan (IK05, 0,7 J) pecah saat tersenggol troli; peningkatan ke boks polikarbonat bertulang atau baja IK10 (20 J) mencegah akses langsung ke bagian bertegangan. Latihan: Hitung tinggi jatuh bola baja 2 kg yang menghasilkan energi uji IK08 (5 J).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada spesifikasi ketahanan benturan enclosure; pengujian getaran seismik (IBC/IEEE 693) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 500–506 &amp; IEC 60079 Series. Melengkapi perbandingan kode lingkungan Bab 14A–14B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NEMA 250, UL 508A, UL 67, NFPA 70 Article 110.26 &amp; IEC 60529 (IP), IEC 62262 (IK), IEC 61439 Series. Melengkapi perbandingan kode lingkungan Bab 14A–14B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap boks berating IP66 otomatis tahan benturan tinggi (padahal IP hanya menguji debu dan air).</p>
   </details>
 
@@ -1078,7 +1078,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada proyek UL 508A, petakan seluruh komponen di jalur daya; tanpa pembatas arus (fuse Class J/CC atau kombinasi teruji), SCCR panel sama dengan komponen **terlemah** (mis. 5 kA!). 2. Pada proyek IEC 61439, pastikan produsen panel menyerahkan bukti *design verification* lengkap dan hasil *routine verification*. 3. Periksa batas kenaikan suhu internal pada beban penuh dan faktor keserempakan (RDF).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel kontrol mesin dilengkapi MCCB utama 65 kA tetapi memakai blok terminal atau fuse holder 5 kA; di bawah UL 508A, label SCCR seluruh panel jatuh ke **5 kA** sehingga ditolak di pabrik berarus gangguan 18 kA. Latihan: Identifikasi 4 perbedaan utama antara uji rutin UL 508A dan IEC 61439-1.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan kerangka standar rakitan panel; rincian uji dielektrik laboratorium tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 500–506 &amp; IEC 60079 Series. Menghubungkan Bab 1D (sertifikasi), Bab 11 (pemutus), dan Bab 19B (audit panel ekspor).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NEMA 250, UL 508A, UL 67, NFPA 70 Article 110.26 &amp; IEC 60529 (IP), IEC 62262 (IK), IEC 61439 Series. Menghubungkan Bab 1D (sertifikasi), Bab 11 (pemutus), dan Bab 19B (audit panel ekspor).</p>
   <h4>Kesalahan umum</h4><p>Menganggap SCCR panel UL otomatis sama dengan nilai kA pemutus sirkuit utamanya.</p>
   </details>
 
@@ -1092,7 +1092,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak dari muka depan panel ke dinding beton atau panel di seberangnya. 2. Pada NEC, tentukan Kondisi 1, 2, atau 3 (ingat dinding beton dianggap **terbumi** = Kondisi 2!). 3. Pastikan pintu panel terbuka minimal 90° dan tidak mengunci jalur pelarian operator.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Koridor antara dua panel 480 V yang saling berhadapan (Kondisi 3) hanya berlebar 1.000 mm; jarak ini lolos di beberapa ruang kecil IEC jika pintu geser, tetapi **gagal mutlak** menurut NEC 110.26(A)(1) yang mewajibkan 4 ft (**1.219 mm**). Latihan: Tentukan kedalaman dan lebar ruang kerja minimum NEC untuk panel 208Y/120 V menghadap dinding beton vs menghadap panel 480 V lain.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada jarak bebas instalasi tegangan rendah; batas pendekatan bahaya kejut/arc flash (NFPA 70E) dibahas di Buku 20.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 500–506 &amp; IEC 60079 Series. Menutup Bab 14 dan mengarahkan pembaca ke metode pengawatan luar panel pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NEMA 250, UL 508A, UL 67, NFPA 70 Article 110.26 &amp; IEC 60529 (IP), IEC 62262 (IK), IEC 61439 Series. Menutup Bab 14 dan mengarahkan pembaca ke metode pengawatan luar panel pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memasang pipa air bersih atau sprinkler tepat di atas panelboard AS sehingga melanggar ruang khusus (*dedicated space*) NEC 110.26(E).</p>
   </details>
 
@@ -1112,7 +1112,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi risiko mekanis dan kebutuhan perubahan jalur di masa depan. 2. Pada jalur EMT/RMC (NEC), kabel inti tunggal (THHN) ditarik belakangan setelah pipa selesai dipasang. 3. Pada jalur IEC, kabel multi-inti berjaket diletakkan langsung di baki berlubang atau tangga kabel sehingga lebih mudah ditambah tanpa menarik ulang dalam pipa.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gedung pabrik baru, metode konduit EMT AS membutuhkan waktu tenaga kerja pemasangan pipa lebih tinggi tetapi memudahkan penggantian kawat per sirkuit; metode IEC cable ladder + kabel NYY/XLPE lebih cepat dipasang di jalur lurus panjang. Latihan: Bandingkan 4 kelebihan dan 4 keterbatasan EMT + THHN terhadap cable tray + kabel multi-inti SWA/NYY.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada komparasi metode utama pengawatan LV; rincian lengkap setiap pasal NEC Art. 300–392 dibahas di Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; IEC 60947-4-1 / IEC 60364-5-55. Menghubungkan metode pemasangan referensi Bab 5A dengan praktik fisik konstruksi.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; Chapter 9 (Tabel 1, 4, 5) serta IEC 60364-5-52, IEC 61386 &amp; IEC 61537. Menghubungkan metode pemasangan referensi Bab 5A dengan praktik fisik konstruksi.</p>
   <h4>Kesalahan umum</h4><p>Memasang konduktor tunggal tanpa selubung luar ganda langsung terbuka di atas baki kabel tanpa perlindungan konduit.</p>
   </details>
 
@@ -1126,7 +1126,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung luas penampang dalam pipa ($A_{\text{pipa}}$) dari tabel pabrikan atau NEC Ch.9 Tabel 4. 2. Jumlahkan luas luar semua konduktor (termasuk EGC/PE!) dari NEC Ch.9 Tabel 5 atau datasheet IEC. 3. Pastikan rasio pengisian $\le 40\%$ (untuk ≥3 kabel) dan periksa faktor pengelompokan termal (Bab 6B) secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Empat konduktor THHN 10 AWG (luas masing-masing $0,0211\text{ in}^2$) memiliki luas total $0,0844\text{ in}^2$; pipa EMT 1/2 in memiliki batas 40% sebesar $0,122\text{ in}^2$, sehingga lolos ($27,7\%$ isi). Latihan: Hitung ukuran konduit EMT minimum untuk menarik 6 buah kabel 6 AWG THHN ($0,0507\text{ in}^2$ per kabel) dan 1 buah EGC 10 AWG.</p>
   <h4>Batas Cakupan</h4><p>Membahas rasio pengisian pipa lurus/normal; perhitungan tegangan tarik maksimum (*sidewall bearing pressure*) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; IEC 60947-4-1 / IEC 60364-5-55. Terkait langsung dengan ukuran fisik konduktor Bab 4 dan derating pengelompokan Bab 6B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; Chapter 9 (Tabel 1, 4, 5) serta IEC 60364-5-52, IEC 61386 &amp; IEC 61537. Terkait langsung dengan ukuran fisik konduktor Bab 4 dan derating pengelompokan Bab 6B.</p>
   <h4>Kesalahan umum</h4><p>Menghitung luas pengisian konduit berdasarkan luas tembaga saja (mis. 4 mm²) tanpa memasukkan ketebalan isolasi dan jaket luar.</p>
   </details>
 
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung total sudut belokan antar-kotak tarik di jalur konduit (maksimum 4 belokan 90°). 2. Pada jalur baki kabel IEC, jumlahkan berat seluruh kabel (kg/m) ditambah faktor cadangan 20–30% lalu bandingkan terhadap kurva SWL pada jarak tumpuan rencana. 3. Sediakan ruang akses di atas baki untuk penarikan kabel.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jalur kabel feeder sepanjang 18 m memiliki total 5 buah belokan 90° (450°); menurut NEC wajib dipasang *pull box* di tengah agar tidak melebihi batas 360° dan menghindari kerusakan isolasi akibat gaya tarik berlebih. Latihan: Evaluasi apakah baki kabel ber-SWL 45 kg/m (tumpuan 2 m) cukup untuk 6 kabel 4×70 mm² (berat 3,2 kg/m per kabel) + beban cadangan 25%.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada batas dukungan mekanis jalur kabel horizontal; desain penyangga seismik vertikal dibahas di rekayasa sipil/struktur.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; IEC 60947-4-1 / IEC 60364-5-55. Melengkapi perbandingan konduit Bab 15A–15B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; Chapter 9 (Tabel 1, 4, 5) serta IEC 60364-5-52, IEC 61386 &amp; IEC 61537. Melengkapi perbandingan konduit Bab 15A–15B.</p>
   <h4>Kesalahan umum</h4><p>Memasang klem konduit hanya di titik belokan atau menumpuk kabel melampaui batas SWL baki hingga gantungan melengkung.</p>
   </details>
 
@@ -1154,7 +1154,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi seluruh dinding dan lantai berperingkat tahan api (*fire-rated barrier*). 2. Gunakan sistem *firestop* teruji pabrikan (bukan busa PU biasa!) untuk setiap bukaan konduit/tray. 3. Pastikan kabel sirkuit darurat (alarm, pompa kebakaran, lampu evakuasi) dipisahkan dari kabel daya biasa dan ditopang gantungan logam (bukan klem plastik).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kontraktor menutup lubang baki kabel menembus dinding beton 2 jam memakai *expanding foam* poliuretan standar; dalam uji kebakaran nyata busa tersebut meleleh dan meneruskan asap beracun dalam hitungan menit sehingga gagal inspeksi UL 1479 maupun EN 1366-3. Latihan: Sebutkan 3 kriteria pembeda antara kabel *flame retardant* (IEC 60332) dan *fire resistant* (IEC 60331).</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan kewajiban proteksi api penetrasi jalur kabel; desain sprinkler atau sistem proteksi kebakaran aktif di luar lingkup.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; IEC 60947-4-1 / IEC 60364-5-55. Terkait dengan pemilihan isolasi tahan api/LSZH Bab 5D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; Chapter 9 (Tabel 1, 4, 5) serta IEC 60364-5-52, IEC 61386 &amp; IEC 61537. Terkait dengan pemilihan isolasi tahan api/LSZH Bab 5D.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan kabel *flame retardant* (tidak menjalar api) dengan kabel *fire resistant* (tetap menyala menghantar arus selama kebakaran).</p>
   </details>
 
@@ -1168,7 +1168,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Rancang dua baki terpisah atau satu baki dengan sekat pemisah kontinu (*metallic divider*) antara kabel daya dan data. 2. Pada persilangan wajib antara kabel daya dan data, lakukan pada sudut **90°** untuk meminimalkan kopling magnetik. 3. Pastikan kabel VFD berpelindung (*shielded*) memakai terminasi *360° EMC gland*.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel Ethernet Cat 6 ditarik bersebelahan sepanjang 25 m dengan kabel motor VFD tanpa sekat di dalam satu trunking; selain melanggar aturan pemisahan Band I/II, interferensi membuat koneksi data putus terus-menerus. Latihan: Tentukan jarak pemisahan atau persyaratan sekat saat meletakkan kabel 400 V daya berdekatan dengan kabel kontrol 24 V DC dan serat optik.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pemisahan fisik jalur pengawatan; analisis peredaman kabel serat optik dan desain EMC frekuensi radio tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; IEC 60947-4-1 / IEC 60364-5-55. Menutup Bab 15 dan menjadi bekal desain panel/pengawatan motor industri di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Chapter 3 &amp; Chapter 9 (Tabel 1, 4, 5) serta IEC 60364-5-52, IEC 61386 &amp; IEC 61537. Menutup Bab 15 dan menjadi bekal desain panel/pengawatan motor industri di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menarik kabel sensor 4–20 mA dalam konduit yang sama dengan kabel feeder motor 3-fasa hanya karena keduanya memiliki isolasi 600 V.</p>
   </details>
 
@@ -1188,7 +1188,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada proyek NEC: ukur daya HP → cari FLC di Table 430.250 → hitung kabel ≥125% FLC → pilih OCPD sesuai Table 430.52 (mis. 250% FLC inverse-time breaker) → setel OLR berdasarkan FLA pelat nama (115% atau 125% sesuai Service Factor). 2. Pada proyek IEC: gunakan arus pelat nama $I_n$ langsung untuk memilih kabel, kontaktor AC-3, dan OLR/MPCB.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 10 HP @ 460 V 3-fasa memiliki FLC tabel NEC 430.250 = **14 A** (sehingga kabel ≥17,5 A dan breaker inverse-time maks 250% = 35 A), meskipun pelat nama motor berefisiensi tinggi mungkin hanya **12,4 A**. Latihan: Hitung arus kabel minimum, batas breaker inverse-time maksimum, dan setting overload (SF 1,15) untuk motor 20 HP @ 460 V (FLC = 27 A, FLA = 24,5 A).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada motor induksi 3-fasa standar; motor arus searah, sinkron magnet permanen, dan motor pompa kebakaran (Art. 695) berada di luar lingkup bab ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 110.26 &amp; IEC 60364-6 / 60364-7. Menghubungkan ukuran kabel Bab 5 dan pemutus Bab 11 dengan praktik industri.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; 725, NFPA 79, UL 508 serta IEC 60034, IEC 60947-4-1 &amp; IEC 60204-1. Menghubungkan ukuran kabel Bab 5 dan pemutus Bab 11 dengan praktik industri.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai FLA pelat nama yang lebih kecil untuk memilih ukuran kabel motor pada inspeksi NEC (melanggar 430.6(A)).</p>
   </details>
 
@@ -1200,9 +1200,9 @@
   <h4>Poin bahasan</h4><p>AS/NEMA: satuan **HP** ($1\text{ HP} = 746\text{ W}$), kelas efisiensi **NEMA Premium**, serta faktor layanan (*Service Factor*, SF) lazim **1,15** pada motor terbuka; IEC 60034-30-1: satuan **kW**, kelas efisiensi **IE2/IE3/IE4**, umumnya didesain tanpa SF (setara SF = 1,00); implikasi perbedaan arus start (*locked-rotor current*) motor efisiensi tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>Service Factor (SF): pengali kapasitas beban kontinu aman di atas daya nominal pelat nama; IE3 (Premium Efficiency): tingkat efisiensi internasional setara NEMA Premium (regulasi UE/Indonesia wajib IE3 untuk daya tertentu).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Konversi daya dengan tepat: $P(\text{kW}) = P(\text{HP}) \times 0,746$. 2. Saat mengganti motor tua ke motor IE3/IE4, periksa arus start terkunci (*locked-rotor*) karena impedansi rendah kadang memicu trip magnetik MPCB lama. 3. Jangan membebani motor IEC 115% karena mengasumsikan semua motor punya SF 1,15.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 15 kW (setara $\approx 20\text{ HP}$) NEMA ber-SF 1,15 mampu menerima beban sementara hingga ~23 HP (dengan sedikit kenaikan suhu), sedangkan motor IEC 15 kW standar (SF 1,0) akan melebihi batas kenaikan suhu kelas F jika dibebani 115%. Latihan: Konversi 5 HP, 25 HP, dan 100 HP ke kW lalu bandingkan arus nominal 400 V IEC vs 460 V NEMA ($\cosarphi=0,85$, $\eta=0,92$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 15 kW (setara $\approx 20\text{ HP}$) NEMA ber-SF 1,15 mampu menerima beban sementara hingga ~23 HP (dengan sedikit kenaikan suhu), sedangkan motor IEC 15 kW standar (SF 1,0) akan melebihi batas kenaikan suhu kelas F jika dibebani 115%. Latihan: Konversi 5 HP, 25 HP, dan 100 HP ke kW lalu bandingkan arus nominal 400 V IEC vs 460 V NEMA ($\cos\varphi=0,85$, $\eta=0,92$).</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan parameter elektrik dan spesifikasi pelat nama; dimensi fisik rangka (NEMA frame vs IEC frame) disebutkan sebagai catatan konversi mekanis.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 110.26 &amp; IEC 60364-6 / 60364-7. Melengkapi Bab 16A dan mendukung studi konversi mesin ekspor Bab 19A.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; 725, NFPA 79, UL 508 serta IEC 60034, IEC 60947-4-1 &amp; IEC 60204-1. Melengkapi Bab 16A dan mendukung studi konversi mesin ekspor Bab 19A.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan setting overload 125% pada motor IEC berefisiensi tinggi yang tidak memiliki Service Factor di atas 1,00.</p>
   </details>
 
@@ -1216,7 +1216,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah proses industri menuntut pemulihan cepat (*downtime* mahal → wajib **Tipe 2**). 2. Gunakan tabel koordinasi resmi pabrikan (bukan memilih MPCB/MCCB dan kontaktor secara terpisah dari dua merek!). 3. Pada proyek AS, verifikasi rating SCCR seluruh *combination starter* di pintu panel.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada lini pengemasan otomatis 24/7, memakai koordinasi Tipe 1 membuat kontaktor meleleh saat terjadi hubung singkat motor dan menghentikan produksi berjam-jam; dengan Tipe 2 (kombinasi fuse/MPCB dan kontaktor lebih besar sesuai tabel), jalur dapat diaktifkan ulang dalam hitungan menit. Latihan: Susun kriteria pemilihan Tipe 1 vs Tipe 2 vs Type E UL 508 untuk 3 aplikasi industri.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada koordinasi komponen starter motor; tidak membahas desain relai proteksi diferensial motor MV.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 110.26 &amp; IEC 60364-6 / 60364-7. Menghubungkan Bab 11C ($I_{cu}/I_{cs}$) dengan desain panel UL 508A Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; 725, NFPA 79, UL 508 serta IEC 60034, IEC 60947-4-1 &amp; IEC 60204-1. Menghubungkan Bab 11C ($I_{cu}/I_{cs}$) dengan desain panel UL 508A Bab 14D.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan ukuran kontaktor semata-mata untuk memperoleh Tipe 2 tanpa memvalidasi karakteristik *cut-off* ($I^2t$) pemutus atau fuse di hulunya.</p>
   </details>
 
@@ -1230,7 +1230,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa koneksi belitan pelat nama motor sebelum merancang *star-delta* (motor 230/400 V **tidak boleh** distart $Y-\Delta$ pada jaringan 400 V!). 2. Pada aplikasi VFD, gunakan kabel VFD simetris berpelindung (*shielded*) dan verifikasi rating isolasi motor (IEC 60034-18-41 / NEMA MG 1 Part 31). 3. Perhatikan perbedaan frekuensi PWM dan kebocoran tanah terhadap RCD (Bab 9E).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 400 V/50 Hz dengan label `Δ 400 V / Y 690 V` sah menggunakan starter $Y-\Delta$ di sistem 400 V IEC, sedangkan motor `Δ 230 V / Y 400 V` hanya boleh dihubung **bintang** pada 400 V (jika dipaksa delta akan terbakar seketika). Latihan: Bandingkan arus start puncak DOL vs $Y-\Delta$ untuk motor 30 kW ($I_n = 55\text{ A}$, $I_{\text{start}}/I_n = 7$).</p>
   <h4>Batas Cakupan</h4><p>Membahas konfigurasi start dan antarmuka VFD di sistem LV; tuning parameter PID internal VFD berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 110.26 &amp; IEC 60364-6 / 60364-7. Menghubungkan Bab 2D (rasio $V/f$ 50/60 Hz) dengan studi konversi mesin Bab 19A.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; 725, NFPA 79, UL 508 serta IEC 60034, IEC 60947-4-1 &amp; IEC 60204-1. Menghubungkan Bab 2D (rasio $V/f$ 50/60 Hz) dengan studi konversi mesin Bab 19A.</p>
   <h4>Kesalahan umum</h4><p>Merancang starter $Y-\Delta$ pada motor 230/400 V yang disuplai jaringan 400 V.</p>
   </details>
 
@@ -1244,7 +1244,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kelas sumber kontrol (NEC Class 2 vs Class 1 atau IEC SELV/PELV). 2. Gunakan kawat **oranye** untuk rangkaian interlock yang menerima tegangan dari luar panel utama dan pasang label peringatan di pintu. 3. Pastikan terminal kontrol dan daya dipisahkan fisik atau diberi penghalang akrilik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel otomatis ekspor (NFPA 79 vs IEC 60204-1), kedua standar ternyata sudah sangat selaras memakai **biru** untuk DC kontrol dan **oranye** untuk sumber eksternal bertegangan — tetapi NEC tetap mensyaratkan rating tegangan isolasi kawat sama dengan tegangan tertinggi jika digabung dalam satu *wireway* tanpa sekat. Latihan: Susun daftar cek 5 poin kompatibilitas warna dan proteksi fuse trafo kontrol pada panel gabungan IEC 60204-1 dan NFPA 79.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan sirkuit kendali panel mesin; pemrograman logika PLC berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 110.26 &amp; IEC 60364-6 / 60364-7. Menutup Bab 16 dan melanjutkan ke perbandingan energi baru pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 430 &amp; 725, NFPA 79, UL 508 serta IEC 60034, IEC 60947-4-1 &amp; IEC 60204-1. Menutup Bab 16 dan melanjutkan ke perbandingan energi baru pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyatukan kabel sensor 24 V DC berisolasi 300 V dalam duct yang sama dengan kabel motor 480 V tanpa sekat pemisah.</p>
   </details>
 
@@ -1264,7 +1264,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung $V_{oc,\max}$ memakai suhu ambien terendah tercatat di lokasi proyek. 2. Di NEC, terapkan faktor ganda **$1,56 \times I_{sc}$** untuk penentuan ukuran konduktor/OCPD string PV (atau lihat pengecualian 1,25× pada kondisi tertentu). 3. Di IEC 62548, terapkan faktor $1,25 \times I_{sc}$ untuk kabel/fuse string dan cek apakah proteksi arus balik string diperlukan (jika ≥3 string paralel).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Modul surya 550 Wp dengan $V_{oc} = 49,5\text{ V}$ dan $\beta = -0,26\%/\text{°C}$ pada suhu dingin $0\text{ °C}$ menghasilkan kenaikan tegangan $1 + 0,0026\times 25 = 1,065\times$ ($52,7\text{ V}$ per modul); 12 modul seri mencapai $632,6\text{ V}$ — **melanggar** batas 600 V hunian AS namun aman untuk sistem 1000 V. Latihan: Bandingkan arus desain kabel string PV untuk modul dengan $I_{sc} = 13,8\text{ A}$ menggunakan faktor NEC ($1,56$) vs IEC ($1,25$).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada komparasi parameter desain DC PV; integrasi interkoneksi inverter ke grid (IEEE 1547 vs EN 50549) hanya disinggung ringkas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690/706/625 &amp; IEC 60364-7-712/722. Menghubungkan perbandingan konduktor Bab 5 dengan aturan energi baru.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690 / 706 / 625 &amp; IEC 60364-7-712 / 722 / 8-2. Menghubungkan perbandingan konduktor Bab 5 dengan aturan energi baru.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan koefisien suhu negatif $V_{oc}$ sehingga merancang string 990 V pada suhu 25 °C yang melonjak melewati 1050 V di pagi hari dingin.</p>
   </details>
 
@@ -1278,7 +1278,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada proyek di bawah NEC (termasuk negara pengadopsi lokal), wajib rencanakan PVRSS tingkat modul sejak fase desain atap. 2. Pada proyek IEC, periksa regulasi pemadam kebakaran nasional (mis. Jerman VDE-AR-E 2100-712 atau Indonesia) apakah menuntut *firefighter disconnect*. 3. Pasang label petunjuk lokasi inisiator shutdown di titik meter utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada instalasi surya atap gudang komersial 100 kWp di AS, semua panel wajib dilengkapi pemutus tingkat modul sehingga tegangan turun ke kurang dari 80 V dalam 30 detik; sementara di banyak proyek Eropa, string 1000 V DC masih lazim memakai sakelar pemutus terpusat di inverter. Latihan: Identifikasi dampak biaya, titik kegagalan elektronik, dan keselamatan pemadam antara arsitektur string murni vs PVRSS tingkat modul.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada syarat pemutusan darurat atap; detail uji kejut termal inverter PV berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690/706/625 &amp; IEC 60364-7-712/722. Melengkapi Bab 17A.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690 / 706 / 625 &amp; IEC 60364-7-712 / 722 / 8-2. Melengkapi Bab 17A.</p>
   <h4>Kesalahan umum</h4><p>Membangun sistem PV atap berstandar AS dengan string inverter murni tanpa modul *rapid shutdown* (gagal inspeksi AHJ).</p>
   </details>
 
@@ -1292,7 +1292,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada instalasi NEC 625, periksa apakah stopkontak NEMA 14-50 untuk charger portabel wajib GFCI 4–6 mA (risiko *nuisance trip* bila diseri dengan CCID internal charger!). 2. Pada instalasi IEC 7-722, pastikan **setiap** titik pengisian memiliki RCD 30 mA sendiri (bukan satu RCD bersama) plus proteksi DC 6 mA. 3. Periksa syarat *open PEN detection* pada charger di jaringan TN-C-S (mis. BS 7671).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah wallbox EV 22 kW 3-fasa Eropa sudah dilengkapi sensor 6 mA DC internal (IEC 62955); artinya panel distribusi cukup memasang RCBO 32 A/30 mA **Tipe A** (jauh lebih hemat dibanding Tipe B murni). Latihan: Buat matriks perbandingan proteksi arus sisa untuk charger AC 1-fasa 7 kW di AS (NEC) vs di Eropa/Indonesia (IEC/PUIL 2020).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada proteksi arus sisa pengisian AC (Mode 2/3 &amp; Level 1/2); charger cepat DC (Mode 4 / CCS / NACS) hanya dibandingkan singkat pada batas daya.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690/706/625 &amp; IEC 60364-7-712/722. Menerapkan langsung konsep Tipe A/B dan *blinding* dari Bab 9E.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690 / 706 / 625 &amp; IEC 60364-7-712 / 722 / 8-2. Menerapkan langsung konsep Tipe A/B dan *blinding* dari Bab 9E.</p>
   <h4>Kesalahan umum</h4><p>Memasang satu RCD 30 mA Tipe AC untuk melayani dua titik pengisian EVSE sekaligus di jaringan IEC.</p>
   </details>
 
@@ -1306,7 +1306,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung arus nominal per EVSE ($I_n$). 2. Di NEC: kalikan $1,25 \times I_n$ untuk kabel dan breaker; untuk multi-unit tanpa EMS tetap pakai faktor 125%. 3. Di IEC: gunakan rating 100% pemutus ($I_n \ge I_b$) dan terapkan faktor koreksi suhu/pengelompokan kabel; bila memakai manajemen beban dinamis, dokumentasikan set point arus maksimum gagal-aman (*fail-safe*).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Apartemen memasang 10 charger 7,4 kW (32 A @ 230 V / ~31 A @ 240 V); tanpa manajemen beban, kapasitas feeder mencapai ~310–320 A (NEC bahkan butuh $32 \times 1,25 \times 10 = 400\text{ A}$). Dengan sistem EMS terverifikasi, kedua standar mengizinkan feeder diturunkan sesuai batas perangkat lunak fail-safe. Latihan: Tentukan ukuran breaker dan kabel tembaga untuk EVSE 48 A kontinu (NEC) vs 3-fasa 11 kW/16 A kontinu (IEC).</p>
   <h4>Batas Cakupan</h4><p>Membahas perhitungan beban dan proteksi feeder EVSE; protokol komunikasi OCPP/ISO 15118 berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690/706/625 &amp; IEC 60364-7-712/722. Menghubungkan Bab 11A (aturan 80% vs 100%) dengan kasus aplikasi modern.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690 / 706 / 625 &amp; IEC 60364-7-712 / 722 / 8-2. Menghubungkan Bab 11A (aturan 80% vs 100%) dengan kasus aplikasi modern.</p>
   <h4>Kesalahan umum</h4><p>Memasang breaker 50 A dengan kabel 8 AWG NM-B (dibatasi 60 °C = 40 A di NEC!) untuk charger EV 40 A kontinu.</p>
   </details>
 
@@ -1320,7 +1320,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi sertifikasi keselamatan sistem (UL 9540/9540A di AS vs IEC 62619/62477 di pasar IEC). 2. Periksa kapasitas pemutusan DC pemutus/fuse terhadap arus hubung singkat baterai yang sangat tinggi dan nyaris tanpa *zero-crossing*. 3. Rencanakan pemutusan darurat dan ventilasi/deteksi gas sesuai regulasi gedung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baterai LiFePO4 48 V / 200 Ah dapat menghasilkan arus hubung singkat sesaat lebih dari 2.000 A DC; memakai MCB AC biasa untuk memutus gangguan baterai dapat menimbulkan busur api DC permanen dan kebakaran panel. Latihan: Sebutkan 4 perbedaan persyaratan keselamatan instalasi BESS rumah tinggal antara NEC 706/NFPA 855 dan IEC 60364-8-2.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada antarmuka elektrik dan komparasi standar keselamatan instalasi; kimia elektrokimia baterai tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690/706/625 &amp; IEC 60364-7-712/722. Menutup Bab 17 dan mengantar pembaca menuju peta adopsi global Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70 Article 690 / 706 / 625 &amp; IEC 60364-7-712 / 722 / 8-2. Menutup Bab 17 dan mengantar pembaca menuju peta adopsi global Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan pemutus sirkuit AC saja pada sisi baterai DC dengan alasan tegangan nominalnya 'hanya 48 V'.</p>
   </details>
 
@@ -1340,7 +1340,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi apakah negara target mengadopsi NFPA 70 murni, versi terjemahan dengan modifikasi (NOM/PEC), atau kode kerabat (CEC). 2. Periksa tegangan dan frekuensi resmi sebelum merujuk tabel kabel (mis. Filipina memakai 230 V/60 Hz meski berbasiskan NEC!). 3. Selalu unduh edisi amandemen nasional terbaru.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di Filipina, instalasi mengikuti PEC (berakar pada NEC), namun tegangan jaringan umumnya **230 V / 60 Hz** — contoh nyata mengapa insinyur tidak boleh langsung mengasumsikan 'NEC = 120 V'. Latihan: Petakan 5 negara blok NEC beserta tegangan nominal, frekuensi, dan kode nasional resminya.</p>
   <h4>Batas Cakupan</h4><p>Hanya memetakan adopsi kode instalasi listrik utama; detail amandemen kota/provinsi masing-masing negara tidak dirinci.</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Menjadi separuh pertama peta global bersama Bab 18B.</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Menjadi separuh pertama peta global bersama Bab 18B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap standar Kanada CEC identik 100% dengan NFPA 70 sehingga melewatkan perbedaan nomor pasal dan aturan ruang listrik Kanada.</p>
   </details>
 
@@ -1354,7 +1354,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi dokumen adopsi nasional (bukan hanya IEC 60364 generik). 2. Periksa *national deviations* terkait skema pembumian wajib utilitas (TN-S/TT/TN-C-S), kode warna lama/baru, dan batas jatuh tegangan. 3. Pastikan produk memenuhi skema sertifikasi lokal (mis. PSB/SAFETY Mark di Singapura atau UKCA/CE di Eropa).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jerman (DIN VDE 0100) dan Inggris (BS 7671) sama-sama turunan IEC 60364, namun Inggris masih membolehkan *ring final circuit* 32 A (kabel 2,5 mm²) yang tidak dikenal pada instalasi rumah Jerman. Latihan: Bandingkan 4 dokumen nasional berbasis IEC (BS 7671, AS/NZS 3000, SS 638, DIN VDE 0100) pada aspek tegangan nominal dan kewajiban RCD.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada identifikasi dokumen nasional dan penyimpangan utama; pembahasan mendalam tiap negara berada di luar cakupan buku.</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Melengkapi Bab 18A dan menjadi pengantar khusus posisi Indonesia di Bab 18C.</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Melengkapi Bab 18A dan menjadi pengantar khusus posisi Indonesia di Bab 18C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh negara pengadopsi IEC 60364 memiliki aturan warna kabel dan aturan sirkuit stopkontak yang seragam tanpa pengecualian.</p>
   </details>
 
@@ -1368,7 +1368,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan PUIL 2020 (SNI 0225:2020) sebagai dokumen pengikat hukum utama di Indonesia. 2. Pada proyek pabrik investor AS/Jepang di Indonesia yang membawa spesifikasi NEC/JIS, petakan seluruh perbedaan kunci menggunakan Buku 24 lalu pastikan desain akhir tetap memenuhi standar wajib PUIL 2020. 3. Dalami rincian teknisnya pada Buku 28–31.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Investor pabrik baterai asal AS meminta panel 480 V/60 Hz berstandar UL di kawasan industri Karawang; karena suplai PLN berfrekuensi 50 Hz 20 kV/400 V dan hukum Indonesia mewajibkan PUIL 2020, fasilitas wajib menyediakan penyesuaian standar tegangan/proteksi serta lolos uji SLO. Latihan: Sebutkan 3 kesamaan langsung dan 2 modifikasi nasional antara IEC 60364 dan PUIL 2020.</p>
   <h4>Batas Cakupan</h4><p>Hanya memetakan posisi regulasi Indonesia secara ringkas dalam konteks global; rincian pasal PUIL 2020 diserahkan sepenuhnya ke rumpun berikutnya (Buku 28–31).</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Menghubungkan rumpun NEC–IEC (Buku 22–27) langsung ke rumpun PUIL Indonesia (Buku 28–31).</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Menghubungkan rumpun NEC–IEC (Buku 22–27) langsung ke rumpun PUIL Indonesia (Buku 28–31).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kewajiban Permen ESDM 7/2021 dan PUIL 2020 dengan alasan kontrak induk proyek memakai spesifikasi korporasi luar negeri.</p>
   </details>
 
@@ -1382,7 +1382,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan satu standar dasar (*governing code*) untuk setiap subsistem (mis. infrastruktur gedung = IEC/PUIL, mesin proses paket = UL/NEC). 2. Gambar batas antarmuka (*battery limit*) yang jelas di diagram satu garis (SLD). 3. Bila dua kode sama-sama berlaku pada satu titik, wajibkan standar yang **lebih ketat secara keselamatan** kecuali ada dispensasi tertulis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Fasilitas LNG di Asia Tenggara menggunakan kabel daya IEC 60364-5-52, klasifikasi area gas IEC 60079 (Zone 1/2), tetapi mengadopsi kalkulasi *arc flash* IEEE 1584 dan prosedur kerja NFPA 70E. Latihan: Tulis klausul *order of precedence* singkat (4 baris) untuk proyek pabrik farmasi di Indonesia yang dibiayai korporasi AS.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pengelolaan batas dokumen lintas kode; analisis teknis rinci klasifikasi area gas dan migas di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Menjadi landasan metodologis bagi studi kasus audit dual-standard pada Bab 19C.</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Menjadi landasan metodologis bagi studi kasus audit dual-standard pada Bab 19C.</p>
   <h4>Kesalahan umum</h4><p>Mencantumkan kalimat 'desain harus mematuhi NEC dan IEC secara penuh' di dalam dokumen tender tanpa menetapkan batas *battery limit*.</p>
   </details>
 
@@ -1396,22 +1396,22 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi regulasi wajib negara tujuan terlebih dahulu. 2. Tentukan apakah komponen utama tersedia dalam versi dual-certified (UL + IEC/CE). 3. Hitung risiko waktu tunggu (*lead time*) suku cadang dan biaya *field evaluation* bila memaksakan standar asing.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik mesin di Bandung memproduksi mesin kemasan untuk pasar Jerman dan Texas; keputusan optimal adalah membangun satu desain sasis mekanis dengan dua varian BOM panel listrik (varian CE/IEC 400 V/50 Hz dan varian UL 508A 480 V/60 Hz). Latihan: Gunakan 5 penentu utama di atas untuk menentukan standar desain optimal proyek hotel internasional di Bali.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyediakan kerangka keputusan teknis; pertimbangan hukum dagang internasional dan bea masuk ekspor tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Menutup Bab 18 dan langsung diterapkan pada studi kasus konversi nyata di Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Menutup Bab 18 dan langsung diterapkan pada studi kasus konversi nyata di Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Merancang seluruh panel ekspor ke Amerika Utara memakai standar IEC murni dengan asumsi 'karena standar IEC diakui secara internasional'.</p>
   </details>
 
   <details>
-  <summary><h3>F. Checklist Kesesuaian Impor Panel Kontrol Standar UL/NEC untuk Instalasi PUIL 2020</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun daftar periksa verifikasi teknis saat mesin atau panel kontrol berbasis NEC/UL akan dioperasikan di Indonesia di bawah regulasi PUIL 2020 (SNI 0225:2020).</p>
+  <summary><h3>F. Persyaratan Regulasi Impor, Label Bahasa Indonesia, dan Kesiapan SLO (Permen ESDM 7/2021)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan alur kepatuhan hukum khusus bagi peralatan/panel berstandar UL atau IEC asing yang masuk ke Indonesia agar siap memperoleh Sertifikat Laik Operasi (SLO) di bawah Permen ESDM No. 7 Tahun 2021.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun daftar periksa verifikasi teknis saat mesin atau panel kontrol berbasis NEC/UL akan dioperasikan di Indonesia di bawah regulasi PUIL 2020 (SNI 0225:2020).</p>
-  <h4>Poin bahasan</h4><p>Audit tegangan dan frekuensi 480 V/60 Hz vs 380–400 V/50 Hz; kesesuaian kode warna konduktor netral dan PE; ketersediaan RCD 30 mA pada sirkit stopkontak; verifikasi label kapasitas pemutusan (AIC vs Icu/Ics); serta persyaratan Bahasa Indonesia pada tanda peringatan dan dokumentasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>SLF/SLO (Sertifikat Laik Operasi): bukti kelaikan instalasi listrik sesuai regulasi ESDM; PUIL 2020 (SNI 0225:2020): standar nasional instalasi listrik tegangan rendah berbasis IEC 60364.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kesesuaian nameplate tegangan/frekuensi dan faktor derating trafo/motor pada 50 Hz. 2. Identifikasi perbedaan kode warna (misal hijau-kuning wajib untuk PE). 3. Pasang tanda identifikasi ganda jika kabel internal pabrik tetap memakai warna UL. 4. Verifikasi nilai Icu/Ics atau SCCR panel terhadap arus hubung singkat prospektif di titik sambung PLN/trafo.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin pengemasan impor AS (480 V, 3 fasa, 60 Hz) dipasang di pabrik di Cikarang (400 V, 50 Hz). Solusi mencakup pemasangan trafo step-up, verifikasi kecepatan motor induksi yang turun sekitar 16,7%, dan penambahan GPAL/RCD pada sirkit utilitas luar panel.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada titik pemeriksaan teknis antarmuka impor panel UL/NEC terhadap PUIL 2020; tidak membahas prosedur administratif pengajuan SLO.</p>
-  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020) &amp; Permen ESDM No. 7 Tahun 2021. Menghubungkan Bab 18 (PUIL 2020) dengan studi kasus migrasi proyek pada Bab 19–20.</p>
-  <h4>Kesalahan umum</h4><p>Langsung menyambungkan panel kontrol impor 480 V/60 Hz atau kabel netral putih/hijau tanpa modifikasi penandaan, RCD, dan verifikasi torsi/arus hubung singkat.</p>
+  <h4>Tujuan</h4><p>Merumuskan alur kepatuhan hukum khusus bagi peralatan/panel berstandar UL atau IEC asing yang masuk ke Indonesia agar siap memperoleh Sertifikat Laik Operasi (SLO) di bawah Permen ESDM No. 7 Tahun 2021.</p>
+  <h4>Poin bahasan</h4><p>Kewajiban pemenuhan standar nasional (SNI/PUIL 2020) sebelum penyambungan ke jaringan utilitas; persyaratan tanda peringatan keselamatan dan diagram satu garis dalam Bahasa Indonesia; kewenangan Lembaga Inspeksi Teknik (LIT) dalam verifikasi kelaikan; perbedaan status *component certification* (CE/UL) terhadap kepatuhan instalasi penuh di lokasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>LIT (Lembaga Inspeksi Teknik): badan terakreditasi penerbit SLO instalasi listrik di Indonesia; CoC (Certificate of Conformity): bukti sertifikasi pabrik komponen; SLD as-built: diagram satu garis terpasang sesuai kondisi akhir lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kumpulkan seluruh dokumen sertifikat uji (UL/CB/CE report) dan *nameplate* peralatan asing sejak tahap pengapalan. 2. Siapkan dokumen terjemahan atau dwibahasa (Indonesia–Inggris) untuk SLD, daftar beban, manual operasi, dan label bahaya panel. 3. Koordinasikan *pre-inspection* dengan LIT setempat guna mengidentifikasi modifikasi minimum (mis. proteksi RCD, pembumian, penandaan warna PE) sebelum jadwal penyambungan daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah lini produksi impor yang telah bersertifikat CE Eropa tetap ditunda penerbitan SLO-nya karena diagram panel, label peringatan tegangan tinggi, dan prosedur *lockout* hanya tersedia dalam Bahasa Jerman; penambahan label dwibahasa serta verifikasi ulang impedansi lingkar gangguan menyelesaikan temuan dalam 3 hari kerja. Latihan: Susun daftar 7 dokumen administratif dan teknis yang wajib disiapkan pemilik pabrik di Indonesia sebelum mengundang LIT untuk inspeksi SLO panel impor.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada aspek kepatuhan regulasi impor dan dokumentasi SLO di Indonesia; rincian teknis modifikasi panel fisik dan konversi frekuensi sudah dibahas di Bab 19A–19C.</p>
+  <h4>Keterkaitan</h4><p>Sumber: SNI 0225:2020 (PUIL 2020), Permen ESDM No. 7 Tahun 2021, CEC, BS 7671 &amp; AS/NZS 3000. Memperdalam aspek regulatif Bab 18C (posisi PUIL 2020) sebelum pembaca beralih ke rumpun buku PUIL Indonesia (Buku 28–31).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan tanda CE atau UL otomatis menggantikan kewajiban pemeriksaan SLO oleh Lembaga Inspeksi Teknik di Indonesia.</p>
   </details>
 
 </details>
@@ -1430,7 +1430,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Inventaris seluruh beban: motor, pemanas resistif, koil kontaktor, kipas pendingin, dan SMPS. 2. Uji kelayakan motor terhadap 480 V/60 Hz (tambahkan VFD bila beban berupa pompa/kipas berkecepatan tetap!). 3. Sesuaikan pemanas 230 V (bila diberi 277 V tanpa trafo, daya naik $(277/230)^2 = 1,45\times$ dan berisiko terbakar!). 4. Verifikasi koil kontaktor 50 Hz pada 60 Hz.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pemanas kartrid 230 V / 12 kW jika langsung disambung ke fasa-netral sistem 480Y/277 V AS akan menarik daya $12 \times (277/230)^2 = 17,4\text{ kW}$ (+45%) dan merusak elemen dalam hitungan menit; solusinya adalah mengganti elemen ke 277 V atau memasang trafo kontrol 480–240 V 15 kVA. Latihan: Evaluasi ulang semua komponen mesin 400 V/50 Hz jika dipasangkan ke jaringan komersial AS 208Y/120 V.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada konversi kelistrikan utama mesin; re-sertifikasi mekanis/hidrolik tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; SNI 0225:2020. Mengintegrasikan Bab 2B, 2D, dan Bab 16A–16D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL 508A &amp; SNI 0225:2020. Mengintegrasikan Bab 2B, 2D, dan Bab 16A–16D.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengganti steker atau pemutus utama tanpa memverifikasi kenaikan daya pemanas resistif dan hukum afinitas pompa pada 60 Hz.</p>
   </details>
 
@@ -1444,7 +1444,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Audit BOM panel untuk memastikan seluruh komponen di jalur daya bertanda UL Listed/Recognized yang sah. 2. Hitung ulang SCCR rakitan menggunakan metode Supplement SB UL 508A. 3. Pastikan semua terminasi kawat serabut memakai ferrule/lug bersertifikat dan spasi *clearance/creepage* memenuhi Tabel 10.1/10.2 UL 508A.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel mesin IEC 61439 memakai MCB 10 kA (berlabel UL 1077) dan kabel H07V-K 2,5 mm² biru untuk netral. Untuk ekspor ke AS, MCB diganti UL 489 Listed, kabel diganti 12 AWG MTW putih, dan fuse Class J 30 A dipasang di hulu untuk mengangkat SCCR panel menjadi 65 kA. Latihan: Susun daftar 8 item modifikasi BOM wajib saat mengubah panel 400 V IEC 61439 menjadi 480 V UL 508A.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada modifikasi kepatuhan panel UL 508A; proses peninjauan pabrik UL (Follow-Up Services) tidak dirinci.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; SNI 0225:2020. Mengintegrasikan Bab 1D, 4E, 8A, 11E, dan Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL 508A &amp; SNI 0225:2020. Mengintegrasikan Bab 1D, 4E, 8A, 11E, dan Bab 14D.</p>
   <h4>Kesalahan umum</h4><p>Mengecat atau membungkus pita isolasi putih pada kabel biru metrik kecil di seluruh panel alih-alih menggantinya dengan kabel putih UL.</p>
   </details>
 
@@ -1458,7 +1458,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gambar batas merah *battery limit* antara kontraktor gedung (IEC) dan vendor paket (NEC/UL). 2. Lakukan audit matriks 6 parameter (V/f, N–PE, konektor, ukuran kabel, OCPD/RCD, kode warna) di setiap titik batas. 3. Pastikan alat ukur dan label peringatan bahaya terpasang jelas di kedua sisi antarmuka.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pusat data di Jakarta, panel MDP dan busduct gedung memakai standar PUIL 2020/IEC (230/400 V TN-S), sedangkan PDU rak bawaan vendor AS membawa stopkontak NEMA L6-30R; audit mencegah kesalahan pemasangan transformator dan memverifikasi bahwa PDU telah memakai kabel dan pemutus teruji untuk 230 V/50 Hz. Latihan: Identifikasi 4 risiko kegagalan pada titik antarmuka *dual-standard* di fasilitas kilang minyak.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada audit batas antarmuka elektrik; arsitektur Tier Uptime Institute dan pendinginan HVAC di luar lingkup.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; SNI 0225:2020. Menerapkan prinsip *order of precedence* dari Bab 18D.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL 508A &amp; SNI 0225:2020. Menerapkan prinsip *order of precedence* dari Bab 18D.</p>
   <h4>Kesalahan umum</h4><p>Melakukan uji komisioning secara terpisah oleh masing-masing vendor tanpa menguji interaksi proteksi di titik sambung utama.</p>
   </details>
 
@@ -1472,7 +1472,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan *pre-inspection walkthrough* 1–2 minggu sebelum jadwal inspeksi resmi. 2. Gunakan daftar periksa sesuai rezim pengatur (NEC vs IEC/SLO). 3. Dokumentasikan foto bukti perbaikan, laporan uji $Z_s$/isolasi/RCD, dan sertifikat produk (*datasheet &amp; CoC*) dalam satu map serah terima.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Proyek gudang logistik gagal inspeksi pertama AHJ hanya karena 2 stopkontak servis atap tidak dipasang GFCI *weather-resistant* dan jarak bebas satu panel 480 V kurang 8 cm dari rak baja. Latihan: Susun daftar periksa *pre-inspection* gabungan berisi 10 poin kritis (5 khas NEC, 5 khas IEC).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada temuan umum inspeksi instalasi LV; tata cara administrasi hukum pengajuan SLO Indonesia dibahas di Buku 28–31.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; SNI 0225:2020. Mengintegrasikan seluruh poin kesalahan umum dari Bab 2–17.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL 508A &amp; SNI 0225:2020. Mengintegrasikan seluruh poin kesalahan umum dari Bab 2–17.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh dokumen *datasheet* PDF brosur pemasaran cukup menggantikan lembar sertifikat uji/listing asli saat inspeksi.</p>
   </details>
 
@@ -1486,7 +1486,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan *Standards Alignment Workshop* antara pemilik, konsultan, kontraktor, dan vendor paket **sebelum** menerbitkan PO peralatan utama. 2. Lampirkan *Crosswalk Checklist* Buku 24 dalam dokumen RFQ/tender. 3. Kunci satu standar hukum utama serta estimasikan biaya komponen bersertifikasi ganda jika fleksibilitas ekspor dibutuhkan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada proyek pabrik bernilai USD 5 juta, kelalaian mencantumkan UL 508A pada RFQ panel seharga USD 80.000 berujung pada biaya evaluasi lapangan darurat, penggantian breaker/kabel, dan penundaan start-up 6 minggu senilai total lebih dari USD 150.000. Latihan: Hitung persentase selisih biaya pencegahan di fase FEED (review 2 hari insinyur) dibanding biaya rework saat pengiriman panel di pelabuhan.</p>
   <h4>Batas Cakupan</h4><p>Menyajikan analisis konsekuensi teknis-manajerial; angka biaya hanya ilustrasi edukatif dan bergantung pasar/negara.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; SNI 0225:2020. Menutup Bab 19 dan menyiapkan sintesis menyeluruh di Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL 508A &amp; SNI 0225:2020. Menutup Bab 19 dan menyiapkan sintesis menyeluruh di Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Menunda klarifikasi standar kelistrikan hingga peralatan sudah tiba di lokasi proyek karena menganggap 'nanti mudah disesuaikan di lapangan'.</p>
   </details>
 
@@ -1506,7 +1506,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan matriks 12 dimensi saat memulai tinjauan gambar atau spesifikasi asing. 2. Tandai setiap baris yang memiliki konflik langsung dengan yurisdiksi proyek (merah = konflik hukum/keselamatan, kuning = perlu verifikasi hitungan, hijau = selaras). 3. Tindak lanjuti baris merah dan kuning ke bab teknis terkait.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada audit awal paket mesin asing, 3 baris langsung menyala merah: (7) biru = N vs L3, (8) Type A vs Class A, dan (10) UL 1077 vs UL 489 — mencegah kesalahan besar sejak hari pertama. Latihan: Isi sendiri ringkasan 1 kalimat untuk tiap dari 12 dimensi matriks beserta nomor bab rujukannya di Buku 24.</p>
   <h4>Batas Cakupan</h4><p>Berfungsi sebagai indeks sintesis ringkas; seluruh rumus dan angka detail tetap merujuk bab sumber masing-masing (Bab 1–19).</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL/IEC Harmonization Guides. Menyatukan keseluruhan isi Buku 24 sebelum mengulas peta konvergensi masa depan.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; Panduan Harmonisasi UL/IEC. Menyatukan keseluruhan isi Buku 24 sebelum mengulas peta konvergensi masa depan.</p>
   <h4>Kesalahan umum</h4><p>Menjadikan tabel ringkasan satu baris sebagai pengganti verifikasi teks pasal asli standar pada keputusan berisiko tinggi.</p>
   </details>
 
@@ -1520,7 +1520,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Catat kode edisi penuh pada setiap lembar hitungan (mis. `NFPA 70-2023` atau `SNI 0225-5-54:2020`). 2. Jika beralih dari NEC 2023 ke 2026, periksa pemetaan pasal yang bergeser agar sitasi tetap valid. 3. Pastikan standar produk pendukung (UL/IEC) ikut diperbarui.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Laporan desain lama mengutip `NEC Article 220` untuk perhitungan beban; pada NEC 2026 materinya bergeser ke `Article 120`, sehingga auditor perlu menyertakan pemetaan lintas edisi saat mereview proyek jangka panjang. Latihan: Buat catatan kaki standar yang mencantumkan edisi tepat untuk 5 rujukan utama (NEC, IEC 60364-5-52, IEC 60038, IEC 60445, PUIL 2020).</p>
   <h4>Batas Cakupan</h4><p>Hanya memetakan nomor edisi utama yang aktif digunakan pada perbandingan; arsip edisi historis pra-2010 tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL/IEC Harmonization Guides. Melanjutkan Bab 1B dan Bab 18C.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; Panduan Harmonisasi UL/IEC. Melanjutkan Bab 1B dan Bab 18C.</p>
   <h4>Kesalahan umum</h4><p>Menulis rujukan hanya 'menurut NEC' atau 'menurut IEC' tanpa menyebutkan tahun edisi maupun nomor bagian/pasal spesifik.</p>
   </details>
 
@@ -1534,7 +1534,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pada proyek klasifikasi area berbahaya, evaluasi apakah memakai metode Zone (IEC 60079 / NEC 505) lebih efisien dibanding Division (NEC 500). 2. Untuk desain *microgrid* DC dan *prosumer* modern, ikuti pembaruan terbaru kedua lembaga karena konvergensi terjadi cepat setiap siklus revisi. 3. Pastikan komponen mendukung interoperabilitas global.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Instalasi kilang baru di AS kini semakin sering mengadopsi NEC Article 505 (Zone 0/1/2) sehingga lebih mudah terhubung dengan peralatan listrik bersertifikasi IECEx dan ATEX dari Eropa/Asia. Latihan: Bandingkan tingkat keselarasan NEC vs IEC pada 3 topik lama (tegangan rumah, ukuran kabel, kode warna) dibanding 3 topik baru (Zone Ex, LVDC, BESS/EVSE).</p>
   <h4>Batas Cakupan</h4><p>Membahas tren konvergensi utama tingkat kode instalasi; rincian teknis Ex d/e/i berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL/IEC Harmonization Guides. Menghubungkan Bab 17 dengan proyeksi perkembangan jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; Panduan Harmonisasi UL/IEC. Menghubungkan Bab 17 dengan proyeksi perkembangan jangka panjang.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa karena sistem Zone sudah masuk NEC 505, seluruh peralatan IECEx otomatis sah dipasang di AS tanpa listing NRTL.</p>
   </details>
 
@@ -1548,7 +1548,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Terima bahwa *koeksistensi dan interoperabilitas* adalah tujuan realistis, bukan penyatuan tunggal. 2. Rancang dokumentasi proyek lintas negara agar transparan secara *crosswalk* sejak awal. 3. Hindari membuat asumsi penyeragaman pada proyek yang mencakup jaringan utilitas publik eksisting.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengubah tegangan listrik perumahan Amerika Serikat dari 120/240 V 60 Hz ke 230/400 V 50 Hz akan membutuhkan penggantian miliaran peralatan rumah tangga, transformator, dan kabel — mustahil secara ekonomi. Latihan: Analisis 2 faktor teknis dan 2 faktor kelembagaan yang paling sulit disatukan antara blok NEC dan blok IEC.</p>
   <h4>Batas Cakupan</h4><p>Analisis bersifat konseptual dan berbasis struktur industri/regulasi aktual; tidak membahas kebijakan perdagangan politik antar-negara.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL/IEC Harmonization Guides. Menyeimbangkan optimisme konvergensi Bab 20C dengan realitas lapangan.</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; Panduan Harmonisasi UL/IEC. Menyeimbangkan optimisme konvergensi Bab 20C dengan realitas lapangan.</p>
   <h4>Kesalahan umum</h4><p>Merancang peta jalan perusahaan dengan asumsi bahwa dalam 5–10 tahun NEC dan IEC akan melebur menjadi satu kode tunggal.</p>
   </details>
 
@@ -1562,7 +1562,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan lembar kerja *crosswalk* terstandar setiap kali menangani proyek lintas negara. 2. Ikuti pembaruan siklus 3 tahunan NFPA 70 dan revisi berkala seri IEC 60364 / PUIL 2020. 3. Terapkan prinsip kehati-hatian konservatif: bila ragu atau terdapat ambiguitas di batas antarmuka, verifikasi ke otoritas/standar primer sebelum konstruksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang insinyur senior di proyek EPC Asia Tenggara yang menguasai kedua kode mampu memeriksa gambar vendor AS (UL 508A, 480 V) di pagi hari dan memvalidasi panel MDP PUIL 2020 (IEC 61439, 400 V) di sore hari tanpa mencampur tabel ataupun warna kabel. Latihan: Evaluasi tingkat kesiapan diri (1–5) pada 5 pilar kompetensi lintas kode dan tetapkan 1 rencana belajar lanjutan menuju Buku 25–27 (IEC 60364 mendalam) atau Buku 28–31 (PUIL 2020).</p>
   <h4>Batas Cakupan</h4><p>Menyajikan sintesis kompetensi profesional lintas kode; skema sertifikasi lisensi nasional (PE AS / SKK Indonesia) dibahas terpisah sesuai yurisdiksi.</p>
-  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364, UL/IEC Harmonization Guides. Menutup seluruh rangkaian Buku 24 dan menjadi jembatan transisi langsung menuju pendalaman IEC 60364-1 (Buku 25) dan PUIL 2020 (Buku 28–31).</p>
+  <h4>Keterkaitan</h4><p>Sumber: NFPA 70, IEC 60364 &amp; Panduan Harmonisasi UL/IEC. Menutup seluruh rangkaian Buku 24 dan menjadi jembatan transisi langsung menuju pendalaman IEC 60364-1 (Buku 25) dan PUIL 2020 (Buku 28–31).</p>
   <h4>Kesalahan umum</h4><p>Merasa sudah menguasai kode internasional hanya karena hafal satu kode lokal tanpa pernah melatih disiplin pemeriksaan asumsi lintas standar.</p>
   </details>
 
