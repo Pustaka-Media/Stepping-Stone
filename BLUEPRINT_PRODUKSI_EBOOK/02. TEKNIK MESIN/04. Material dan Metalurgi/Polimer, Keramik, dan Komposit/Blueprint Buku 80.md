@@ -2,9 +2,9 @@
 
 <h2>Daftar Bab Buku 80</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini mencakup pengantar MMC dan CMC melampaui batas suhu polimer, sistem matriks logam dan penguat partikel/serat, mekanisme penguatan dan ketidaksesuaian CTE, proses manufaktur MMC (stir/squeeze casting, metalurgi serbuk, spray deposition, pemesinan PCD), aplikasi otomotif/elektronik/dirgantara MMC, sistem CMC non-oksida (SiC/SiC, C/SiC) dan oksida/oksida, rekayasa antarmuka lemah (weak interphase BN/PyC), fabrikasi CMC (CVI, MI/LSI, PIP, slurry), pengujian ASTM C1275/C1359 dan rayapan, oksidasi/uap air/EBC/CMAS, penyambungan dan aplikasi turbin/rem, perbandingan PMC-MMC-CMC-superalloy, inspeksi awal, dasar desain PLS, K3/daur ulang, inovasi aditif/self-healing/UHTC, serta studi kasus terpadu. Dasar serat-matriks dibahas pada Buku 78; CFRP/GFRP/sandwich dibahas pada Buku 79; keramik monolitik dibahas pada Buku 77.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini mencakup pengantar MMC dan CMC melampaui batas suhu polimer, sistem matriks logam dan penguat partikel/serat, mekanisme penguatan dan ketidaksesuaian CTE, proses manufaktur MMC (stir/squeeze casting, metalurgi serbuk, spray deposition, pemesinan PCD), aplikasi otomotif/elektronik/dirgantara MMC, sistem CMC non-oksida (SiC/SiC, C/SiC) dan oksida/oksida, rekayasa antarmuka lemah (weak interphase BN/PyC), fabrikasi CMC (CVI, MI/LSI, PIP, slurry), pengujian ASTM C1275-18/C1359-18 dan rayapan, oksidasi/uap air/EBC/CMAS, penyambungan dan aplikasi turbin/rem, perbandingan PMC-MMC-CMC-superalloy, inspeksi awal, dasar desain PLS, K3/daur ulang, inovasi aditif/self-healing/UHTC, serta studi kasus terpadu. Dasar serat-matriks dibahas pada Buku 78; CFRP/GFRP/sandwich dibahas pada Buku 79; keramik monolitik dibahas pada Buku 77.</p>
 
-<p><strong>Rujukan Utama:</strong> Chawla, K. K. (2012) Composite Materials: Science and Engineering (3rd ed., Springer); Clyne, T. W. & Withers, P. J. (1993) An Introduction to Metal Matrix Composites (Cambridge University Press); Bansal, N. P. & Lamon, J. (Eds., 2015) Ceramic Matrix Composites (Wiley); ASTM C1275-18 & CMH-17 Vol. 5.</p>
+<p><strong>Rujukan Utama:</strong> Chawla, K. K. (2012) Composite Materials: Science and Engineering (3rd ed., Springer); Clyne, T. W. & Withers, P. J. (1993) An Introduction to Metal Matrix Composites (Cambridge University Press); Bansal, N. P. & Lamon, J. (Eds., 2015) Ceramic Matrix Composites (Wiley); ASTM C1275-18, ASTM C1359-18, & CMH-17 Vol. 5.</p>
 
 <details>
 <summary><h2>Bab 1: Pengantar komposit matriks logam (MMC) dan keramik (CMC)</h2></summary>
@@ -21,7 +21,7 @@
   <p>Pembaca mampu memahami mengapa logam dan keramik dipilih sebagai matriks untuk lingkungan ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Komposit matriks polimer (PMC) umumnya terbatas di bawah $250$–$300^\circ\text{C}$, sedangkan MMC mampu bekerja hingga $400$–$600^\circ\text{C}$ (berbasis Al/Ti) dan CMC bertahan melampaui $1200$–$1400^\circ\text{C}$ pada atmosfer oksidatif.</li><li>Langkah analisis utama: tetapkan suhu layanan kontinu dan lingkungan kimia komponen.</li><li>Titik kendali dan verifikasi: beralih ke MMC atau CMC saat kekakuan suhu tinggi dan ketahanan aus diperlukan.</li></ul>
+  <ul><li>Ruang lingkup konsep posisi mmc dan cmc melampaui batas suhu polimer serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Komposit matriks polimer (PMC) umumnya terbatas di bawah $250$–$300^\circ\text{C}$, sedangkan MMC mampu bekerja hingga $400$–$600^\circ\text{C}$ (berbasis Al/Ti) dan CMC bertahan melampaui $1200$–$1400^\circ\text{C}$ pada atmosfer oksidatif.</p>
@@ -53,7 +53,7 @@
   <p>Pembaca mampu membedakan geometri penguat terhadap anisotropi dan biaya manufaktur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penguat partikel menghasilkan sifat mendekati isotropik dengan biaya terendah, whisker dan serat pendek meningkatkan kekakuan terarah sedang, sedangkan serat kontinu memberikan ketangguhan retak dan kekuatan tertinggi.</li><li>Langkah analisis utama: pilih partikel (SiC/Al2O3) untuk komponen tahan aus bervolume tinggi.</li><li>Titik kendali dan verifikasi: gunakan serat kontinu hanya pada aplikasi kritis bernilai tambah tinggi.</li></ul>
+  <ul><li>Ruang lingkup konsep klasifikasi penguat: partikel, whisker, serat pendek, dan serat kontinu serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penguat partikel menghasilkan sifat mendekati isotropik dengan biaya terendah, whisker dan serat pendek meningkatkan kekakuan terarah sedang, sedangkan serat kontinu memberikan ketangguhan retak dan kekuatan tertinggi.</p>
@@ -85,7 +85,7 @@
   <p>Pembaca mampu mengevaluasi keunggulan fungsional MMC dan CMC terhadap superalloy.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penambahan partikel SiC pada aluminium menaikkan modulus elastisitas dan menurunkan koefisien ekspansi termal (CTE), sedangkan CMC SiC/SiC memiliki massa jenis sekitar sepertiga superalloy nikel ($\approx 2{,}5\text{ g/cm}^3$ vs $8{,}2\text{ g/cm}^3$).</li><li>Langkah analisis utama: bandingkan modulus spesifik ($E/\rho$) dan kekuatan spesifik ($\sigma/\rho$).</li><li>Titik kendali dan verifikasi: hitung penghematan massa total sistem berputar.</li></ul>
+  <ul><li>Ruang lingkup konsep perbandingan kekakuan spesifik, konduktivitas termal, dan massa jenis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penambahan partikel SiC pada aluminium menaikkan modulus elastisitas dan menurunkan koefisien ekspansi termal (CTE), sedangkan CMC SiC/SiC memiliki massa jenis sekitar sepertiga superalloy nikel ($\approx 2{,}5\text{ g/cm}^3$ vs $8{,}2\text{ g/cm}^3$).</p>
@@ -117,7 +117,7 @@
   <p>Pembaca mampu memahami peran antarmuka kuat pada MMC versus antarmuka lemah pada CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: MMC menuntut ikatan antarmuka kuat agar beban berpindah dari matriks logam ulet ke penguat kaku, sedangkan CMC justru membutuhkan antarmuka lemah (weak interphase) agar retak membelok dan tidak memutus serat secara getas.</li><li>Langkah analisis utama: verifikasi kecocokan kimia serat-matriks sebelum fabrikasi.</li><li>Titik kendali dan verifikasi: pada CMC, terapkan pelapisan tipis seperti BN atau karbon pirolitik (PyC) untuk mengendalikan pelekatan.</li></ul>
+  <ul><li>Ruang lingkup konsep perbedaan fundamental mekanisme penguatan mmc vs cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>MMC menuntut ikatan antarmuka kuat agar beban berpindah dari matriks logam ulet ke penguat kaku, sedangkan CMC justru membutuhkan antarmuka lemah (weak interphase) agar retak membelok dan tidak memutus serat secara getas.</p>
@@ -149,7 +149,7 @@
   <p>Pembaca mampu menjelaskan mengapa ketangguhan retak ($K_{IC}$) yang rendah menghalangi keramik polos pada struktur beban tarik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Keramik monolitik seperti SiC atau Al2O3 tahan panas tetapi gagal seketika begitu cacat mikro melampaui ambang Griffith; CMC mengatasi kerapuhan ini lewat jembatan serat (fiber bridging) dan tarik-keluar serat (pull-out).</li><li>Langkah analisis utama: identifikasi risiko kegagalan getas katastrofik pada desain komponen panas.</li><li>Titik kendali dan verifikasi: pilih CMC bila toleransi kerusakan mutlak diperlukan.</li></ul>
+  <ul><li>Ruang lingkup konsep batas penggunaan keramik monolitik vs alasan lahirnya cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Keramik monolitik seperti SiC atau Al2O3 tahan panas tetapi gagal seketika begitu cacat mikro melampaui ambang Griffith; CMC mengatasi kerapuhan ini lewat jembatan serat (fiber bridging) dan tarik-keluar serat (pull-out).</p>
@@ -188,7 +188,7 @@
   <p>Pembaca mampu memilih paduan logam induk berdasarkan suhu kerja dan densitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Paduan Al (seri 2xxx, 6xxx, 356) dominan karena biaya rendah dan titik leleh moderat; Mg menawarkan bobot teringan untuk aplikasi elektronik; Ti (seperti Ti-6Al-4V) dipilih untuk komponen dirgantara bersuhu $400$–$600^\circ\text{C}$.</li><li>Langkah analisis utama: cocokkan suhu kerja maksimum dengan suhu penuaan paduan (aging temperature).</li><li>Titik kendali dan verifikasi: pertimbangkan ketahanan korosi di lingkungan operasi.</li></ul>
+  <ul><li>Ruang lingkup konsep matriks aluminium (al), magnesium (mg), dan titanium (ti) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Paduan Al (seri 2xxx, 6xxx, 356) dominan karena biaya rendah dan titik leleh moderat; Mg menawarkan bobot teringan untuk aplikasi elektronik; Ti (seperti Ti-6Al-4V) dipilih untuk komponen dirgantara bersuhu $400$–$600^\circ\text{C}$.</p>
@@ -220,16 +220,16 @@
   <p>Pembaca mampu membandingkan kekerasan, densitas, dan biaya partikel keramik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: SiC unggul dalam konduktivitas termal dan kekerasan namun rentan bereaksi membentuk $\text{Al}_4\text{C}_3$ pada lelehan Al tanpa silikon; $\text{Al}_2\text{O}_3$ lebih stabil secara kimia; $\text{B}_4\text{C}$ paling ringan untuk proteksi balistik dan penyerapan neutron.</li><li>Langkah analisis utama: tambahkan unsur Si (7–12%) pada matriks Al cor untuk menekan pembentukan $\text{Al}_4\text{C}_3$.</li><li>Titik kendali dan verifikasi: evaluasi ukuran partikel ($5$–$50\,\mu\text{m}$) agar terdispersi merata.</li></ul>
+  <ul><li>Ruang lingkup konsep penguat partikel sic, al2o3, dan b4c serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>SiC unggul dalam konduktivitas termal dan kekerasan namun rentan bereaksi membentuk $\text{Al}_4\text{C}_3$ pada lelehan Al tanpa silikon; $\text{Al}_2\text{O}_3$ lebih stabil secara kimia; $\text{B}_4\text{C}$ paling ringan untuk proteksi balistik dan penyerapan neutron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tambahkan unsur Si (7–12%) pada matriks Al cor untuk menekan pembentukan $\text{Al}_4\text{C}_3$; 2. Pilih $\text{Al}_2\text{O}_3$ bila kompatibilitas lelehan menjadi syarat utama; 3. Evaluasi ukuran partikel ($5$–$50\,\mu\text{m}$) agar terdispersi merata.</p>
+  <p>1. Hitung massa jenis teoretis dengan $\rho_c = (1 - V_p)\rho_m + V_p \rho_p$; 2. Tambahkan unsur Si (7–12%) pada matriks Al cor bila memakai SiC untuk menekan $\text{Al}_4\text{C}_3$; 3. Evaluasi ukuran partikel ($5$–$50\,\mu\text{m}$) agar terdispersi merata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika paduan Al-10Si dicampur 20% volume partikel SiC ($\rho = 3{,}21\text{ g/cm}^3$) dengan $\rho_{Al} = 2{,}70\text{ g/cm}^3$, berapa massa jenis teoretisnya? <em>Kunci singkat:</em> $0{,}80(2{,}70) + 0{,}20(3{,}21) = 2{,}16 + 0{,}642 = 2{,}802\text{ g/cm}^3$.</p>
+  <p>Dua MMC aluminium ($\rho_{Al} = 2{,}70\text{ g/cm}^3$) masing-masing memakai 20% volume $\text{B}_4\text{C}$ ($\rho = 2{,}52\text{ g/cm}^3$) dan $\text{Al}_2\text{O}_3$ ($\rho = 3{,}95\text{ g/cm}^3$). Berapa selisih densitas keduanya? <em>Kunci singkat:</em> $\text{Al-B}_4\text{C} = 0{,}8(2{,}70)+0{,}2(2{,}52) = 2{,}664\text{ g/cm}^3$; $\text{Al-Al}_2\text{O}_3 = 0{,}8(2{,}70)+0{,}2(3{,}95) = 2{,}950\text{ g/cm}^3$; selisih $0{,}286\text{ g/cm}^3$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik sintesis partikel nano keramik berbiaya tinggi.</p>
@@ -252,7 +252,7 @@
   <p>Pembaca mampu mengatasi sudut kontak besar agar penguat tidak menggumpal atau terapung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kebanyakan logam cair tidak membasahi permukaan keramik (sudut kontak $\theta > 90^\circ$) karena lapisan oksida permukaan, sehingga diperlukan tambahan elemen paduan seperti magnesium, pengadukan kuat, atau pelapisan logam pada partikel.</li><li>Langkah analisis utama: tambahkan 1–2% Mg ke lelehan Al untuk mereduksi oksida permukaan.</li><li>Titik kendali dan verifikasi: jaga atmosfer pelindung gas argon selama pencampuran.</li></ul>
+  <ul><li>Ruang lingkup konsep pembasahan (wettability) antara logam cair dan penguat keramik serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kebanyakan logam cair tidak membasahi permukaan keramik (sudut kontak $\theta > 90^\circ$) karena lapisan oksida permukaan, sehingga diperlukan tambahan elemen paduan seperti magnesium, pengadukan kuat, atau pelapisan logam pada partikel.</p>
@@ -284,7 +284,7 @@
   <p>Pembaca mampu menjaga kestabilan jangka panjang MMC Al-SiC di lingkungan lembap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Reaksi $4\text{Al} + 3\text{SiC} \rightarrow \text{Al}_4\text{C}_3 + 3\text{Si}$ membentuk fase $\text{Al}_4\text{C}_3$ yang getas dan mudah bereaksi dengan air menghasilkan gas metana yang merusak komponen.</li><li>Langkah analisis utama: batasi suhu peleburan dan waktu tahan (holding time) seminimal mungkin.</li><li>Titik kendali dan verifikasi: periksa antarmuka menggunakan SEM/XRD pada sampel produksi.</li></ul>
+  <ul><li>Ruang lingkup konsep pencegahan reaksi antarmuka yang merusak (al4c3) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Reaksi $4\text{Al} + 3\text{SiC} \rightarrow \text{Al}_4\text{C}_3 + 3\text{Si}$ membentuk fase $\text{Al}_4\text{C}_3$ yang getas dan mudah bereaksi dengan air menghasilkan gas metana yang merusak komponen.</p>
@@ -316,7 +316,7 @@
   <p>Pembaca mampu memahami aplikasi khusus kekakuan ultra-tinggi serta tantangan galvanik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Serat karbon bermodulus tinggi pada matriks Al atau Mg menghasilkan ekspansi termal mendekati nol untuk struktur satelit, namun sangat rawan korosi galvanik bila terkena kelembapan tanpa pelapisan permukaan.</li><li>Langkah analisis utama: terapkan pelapisan pelindung nikel atau titanium tipis pada serat sebelum infiltrasi.</li><li>Titik kendali dan verifikasi: hindari kontak air laut atau garam tanpa lapisan barrier.</li></ul>
+  <ul><li>Ruang lingkup konsep penguat serat karbon dan boron dalam matriks logam serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat karbon bermodulus tinggi pada matriks Al atau Mg menghasilkan ekspansi termal mendekati nol untuk struktur satelit, namun sangat rawan korosi galvanik bila terkena kelembapan tanpa pelapisan permukaan.</p>
@@ -355,7 +355,7 @@
   <p>Pembaca mampu menghitung kenaikan modulus dan tegangan luluh akibat penguat kaku.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada MMC partikel dan serat pendek, beban dipindahkan dari matriks lunak menuju penguat kaku melalui tegangan geser antarmuka; semakin tinggi rasio aspek dan fraksi volume, semakin efisien penguatannya.</li><li>Langkah analisis utama: estimasi modulus komposit memakai model Halpin-Tsai atau rule of mixtures modifikasi.</li><li>Titik kendali dan verifikasi: validasi dengan uji tarik aksial.</li></ul>
+  <ul><li>Ruang lingkup konsep transfer beban geser (shear-lag) dan penguatan partikel serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada MMC partikel dan serat pendek, beban dipindahkan dari matriks lunak menuju penguat kaku melalui tegangan geser antarmuka; semakin tinggi rasio aspek dan fraksi volume, semakin efisien penguatannya.</p>
@@ -387,7 +387,7 @@
   <p>Pembaca mampu memahami peran partikel halus dalam menghambat pergerakan dislokasi matriks.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Saat MMC mendingin dari suhu pemrosesan, perbedaan besar CTE antara matriks logam dan partikel keramik memicu regangan plastis lokal yang menciptakan dislokasi berkerapatan tinggi di sekitar partikel.</li><li>Langkah analisis utama: hitung selisih CTE ($\Delta\alpha$) dan perubahan suhu ($\Delta T$).</li><li>Titik kendali dan verifikasi: sesuaikan siklus perlakuan panas T6 untuk matriks Al.</li></ul>
+  <ul><li>Ruang lingkup konsep penguatan dislokasi orowan dan kepadatan dislokasi termal serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Saat MMC mendingin dari suhu pemrosesan, perbedaan besar CTE antara matriks logam dan partikel keramik memicu regangan plastis lokal yang menciptakan dislokasi berkerapatan tinggi di sekitar partikel.</p>
@@ -419,13 +419,13 @@
   <p>Pembaca mampu mengantisipasi tegangan tarik matriks yang dapat mempercepat retak lelah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Karena matriks logam menyusut jauh lebih besar dibanding partikel keramik saat pendinginan, partikel mengalami tegangan tekan sisa sedangkan matriks di sekitarnya mengalami tegangan tarik sisa.</li><li>Langkah analisis utama: terapkan pendinginan terkendali untuk mengurangi gradien termal.</li><li>Titik kendali dan verifikasi: perhitungkan tegangan sisa saat merancang komponen berbeban siklik.</li></ul>
+  <ul><li>Ruang lingkup konsep tegangan sisa termal akibat pendinginan pasca-fabrikasi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena matriks logam menyusut jauh lebih besar dibanding partikel keramik saat pendinginan, partikel mengalami tegangan tekan sisa sedangkan matriks di sekitarnya mengalami tegangan tarik sisa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Terapkan pendinginan terkendali untuk mengurangi gradien termal; 2. Pertimbangkan perlakuan panas penghilang tegangan (stress relief) bila diizinkan; 3. Perhitungkan tegangan sisa saat merancang komponen berbeban siklik.</p>
+  <p>1. Hitung regangan misfit termal memakai $\varepsilon_T = \Delta\alpha \cdot \Delta T$; 2. Terapkan pendinginan terkendali guna menekan gradien termal; 3. Evaluasi tegangan sisa pada komponen berbeban siklik.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Perubahan suhu pendinginan dari $500^\circ\text{C}$ ke $25^\circ\text{C}$ menghasilkan $\Delta T = 475^\circ\text{C}$. Dengan $\Delta\alpha = 19\times 10^{-6}/^\circ\text{C}$, berapa regangan misfit termal? <em>Kunci singkat:</em> $\varepsilon_T = 19\times 10^{-6} \times 475 \approx 0{,}0090$ ($0{,}90\%$).</p>
@@ -451,7 +451,7 @@
   <p>Pembaca mampu menilai ketahanan komponen terhadap pemanasan dan pendinginan berulang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada aplikasi otomotif seperti cakram rem atau piston, siklus suhu berulang menimbulkan regangan bolak-balik di antarmuka partikel-matriks yang dapat memicu rongga mikro (void nucleation).</li><li>Langkah analisis utama: batasi rentang suhu operasi maksimum di bawah ambang creep matriks.</li><li>Titik kendali dan verifikasi: jalankan uji siklus termal yang mewakili umur layanan.</li></ul>
+  <ul><li>Ruang lingkup konsep perilaku kelelahan termal (thermal cycling fatigue) mmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada aplikasi otomotif seperti cakram rem atau piston, siklus suhu berulang menimbulkan regangan bolak-balik di antarmuka partikel-matriks yang dapat memicu rongga mikro (void nucleation).</p>
@@ -483,7 +483,7 @@
   <p>Pembaca mampu menyeimbangkan kenaikan kekuatan luluh dengan penurunan elongasi patah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Partikel yang terlalu besar ($> 20$–$30\,\mu\text{m}$) lebih mudah retak di tengah selama penarikan sehingga menurunkan keuletan total, sedangkan partikel terlalu halus cenderung menggumpal saat proses cor.</li><li>Langkah analisis utama: gunakan distribusi ukuran partikel seragam pada rentang $5$–$15\,\mu\text{m}$ untuk MMC struktural.</li><li>Titik kendali dan verifikasi: uji nilai elongasi patah dan ketangguhan impak.</li></ul>
+  <ul><li>Ruang lingkup konsep pengaruh ukuran partikel terhadap transisi patah ulet-getas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Partikel yang terlalu besar ($> 20$–$30\,\mu\text{m}$) lebih mudah retak di tengah selama penarikan sehingga menurunkan keuletan total, sedangkan partikel terlalu halus cenderung menggumpal saat proses cor.</p>
@@ -522,7 +522,7 @@
   <p>Pembaca mampu memahami metode produksi massal paling ekonomis untuk MMC partikel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada stir casting, partikel keramik dimasukkan ke pusaran (vortex) logam cair yang diaduk secara mekanik, lalu dituang ke cetakan; tantangan utamanya adalah menjamin distribusi merata dan mencegah gelembung gas masuk.</li><li>Langkah analisis utama: atur kecepatan putar pengaduk agar membentuk pusaran stabil tanpa menarik udara berlebih.</li><li>Titik kendali dan verifikasi: tuang segera atau aduk lembut agar partikel berat tidak mengendap.</li></ul>
+  <ul><li>Ruang lingkup konsep stir casting (pengecoran aduk) dan pengendalian porositas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada stir casting, partikel keramik dimasukkan ke pusaran (vortex) logam cair yang diaduk secara mekanik, lalu dituang ke cetakan; tantangan utamanya adalah menjamin distribusi merata dan mencegah gelembung gas masuk.</p>
@@ -554,7 +554,7 @@
   <p>Pembaca mampu memadatkan logam cair ke dalam preform keramik bebas rongga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Logam cair ditekan pada tekanan tinggi ($50$–$150\text{ MPa}$) ke dalam cetakan berisi preform serat atau partikel berpori sehingga seluruh rongga terisi cepat dan menghasilkan mikrostruktur rapat berbutir halus.</li><li>Langkah analisis utama: panaskan preform keramik sebelum penuangan untuk mencegah pembekuan dini.</li><li>Titik kendali dan verifikasi: inspeksi keseragaman penetrasi logam di bagian tengah komponen.</li></ul>
+  <ul><li>Ruang lingkup konsep squeeze casting dan infiltrasi bertekanan (pressure infiltration) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Logam cair ditekan pada tekanan tinggi ($50$–$150\text{ MPa}$) ke dalam cetakan berisi preform serat atau partikel berpori sehingga seluruh rongga terisi cepat dan menghasilkan mikrostruktur rapat berbutir halus.</p>
@@ -586,7 +586,7 @@
   <p>Pembaca mampu menghasilkan MMC berkadar partikel tinggi tanpa reaksi lelehan merusak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Serbuk logam dan keramik dicampur kering, dipadatkan (compaction), lalu disinter di bawah titik leleh logam (solid-state) sehingga bebas pemisahan densitas dan reaksi antarmuka berlebih.</li><li>Langkah analisis utama: campur serbuk di ball mill dengan rasio bola-ke-serbuk terkendali.</li><li>Titik kendali dan verifikasi: sinter dalam vakum atau gas inert lalu ekstrusi panas untuk kepadatan penuh.</li></ul>
+  <ul><li>Ruang lingkup konsep metalurgi serbuk (powder metallurgy) untuk dispersi homogen serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serbuk logam dan keramik dicampur kering, dipadatkan (compaction), lalu disinter di bawah titik leleh logam (solid-state) sehingga bebas pemisahan densitas dan reaksi antarmuka berlebih.</p>
@@ -618,7 +618,7 @@
   <p>Pembaca mampu menghasilkan billet MMC berstruktur halus dengan segregasi minimal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Aliran logam cair diatomisasi gas inert sembari disemprotkan bersama partikel keramik ke atas kolektor, menghasilkan pendinginan sangat cepat yang membatasi reaksi antarmuka dan pertumbuhan butir.</li><li>Langkah analisis utama: jaga laju aliran massa logam dan injeksi partikel secara sinkron.</li><li>Titik kendali dan verifikasi: lakukan pemrosesan sekunder (rolling atau forging) untuk menutup porositas mikro tersisa.</li></ul>
+  <ul><li>Ruang lingkup konsep spray deposition (osprey) dan proses semi-padat serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aliran logam cair diatomisasi gas inert sembari disemprotkan bersama partikel keramik ke atas kolektor, menghasilkan pendinginan sangat cepat yang membatasi reaksi antarmuka dan pertumbuhan butir.</p>
@@ -650,7 +650,7 @@
   <p>Pembaca mampu mencegah keausan pahat ekstrem saat memotong komponen Al-SiC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Partikel SiC jauh lebih keras daripada baja perkakas HSS maupun karbida biasa sehingga memicu keausan abrasif sangat cepat; pahat intan polikristalin (PCD) wajib dipakai untuk produksi stabil.</li><li>Langkah analisis utama: gunakan pahat PCD dengan radius ujung memadai dan pendinginan membanjir (flood coolant).</li><li>Titik kendali dan verifikasi: pantau kekasaran permukaan secara berkala.</li></ul>
+  <ul><li>Ruang lingkup konsep tantangan pemesinan (machining) mmc karena partikel abrasif serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Partikel SiC jauh lebih keras daripada baja perkakas HSS maupun karbida biasa sehingga memicu keausan abrasif sangat cepat; pahat intan polikristalin (PCD) wajib dipakai untuk produksi stabil.</p>
@@ -689,7 +689,7 @@
   <p>Pembaca mampu memanfaatkan ketahanan aus dan bobot ringan pada sistem gerak kendaraan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Cakram rem Al-SiC mampu memangkas bobot tak terpegas (unsprung mass) hingga 50% dibanding besi cor sembari menjaga konduktivitas termal tinggi, meski suhu kerjanya terbatas di bawah titik lunak paduan aluminium.</li><li>Langkah analisis utama: pasangkan kampas rem khusus yang kompatibel dengan permukaan Al-SiC.</li><li>Titik kendali dan verifikasi: verifikasi ketahanan aus setelah ribuan siklus pengereman.</li></ul>
+  <ul><li>Ruang lingkup konsep cakram rem dan liner silinder otomotif berbasis al-sic serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cakram rem Al-SiC mampu memangkas bobot tak terpegas (unsprung mass) hingga 50% dibanding besi cor sembari menjaga konduktivitas termal tinggi, meski suhu kerjanya terbatas di bawah titik lunak paduan aluminium.</p>
@@ -721,7 +721,7 @@
   <p>Pembaca mampu menempatkan penguat keramik hanya di zona kritis beban panas dan aus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penguatan lokal memakai preform serat alumina-silika pada alur ring piston (ring groove) dan mahkota piston meningkatkan ketahanan terhadap keausan gesek dan retak termal tanpa menaikkan biaya seluruh komponen.</li><li>Langkah analisis utama: sisipkan preform berpori hanya pada cetakan area beban puncak.</li><li>Titik kendali dan verifikasi: inspeksi batas transisi terhadap potensi retak.</li></ul>
+  <ul><li>Ruang lingkup konsep piston mesin dan batang penggerak berpenguat selektif serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penguatan lokal memakai preform serat alumina-silika pada alur ring piston (ring groove) dan mahkota piston meningkatkan ketahanan terhadap keausan gesek dan retak termal tanpa menaikkan biaya seluruh komponen.</p>
@@ -753,7 +753,7 @@
   <p>Pembaca mampu menyesuaikan CTE pelat pendingin dengan chip semikonduktor daya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Modul daya IGBT membutuhkan pelat dasar (baseplate) berkonduktivitas termal tinggi namun ber-CTE rendah mendekati silikon ($\approx 4\times 10^{-6}/^\circ\text{C}$) agar solder tidak retak saat siklus daya; Al-SiC berkadar SiC 60–70% memenuhi syarat ini.</li><li>Langkah analisis utama: atur fraksi volume SiC untuk menyetel CTE pelat ke rentang $6$–$8\times 10^{-6}/^\circ\text{C}$.</li><li>Titik kendali dan verifikasi: uji siklus suhu operasional modul.</li></ul>
+  <ul><li>Ruang lingkup konsep manajemen termal elektronik: pelat dasar al-sic dan cu-w serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Modul daya IGBT membutuhkan pelat dasar (baseplate) berkonduktivitas termal tinggi namun ber-CTE rendah mendekati silikon ($\approx 4\times 10^{-6}/^\circ\text{C}$) agar solder tidak retak saat siklus daya; Al-SiC berkadar SiC 60–70% memenuhi syarat ini.</p>
@@ -785,13 +785,13 @@
   <p>Pembaca mampu mengeksploitasi kekakuan spesifik tinggi untuk menaikkan kecepatan kritis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada poros putar panjang, rasio modulus terhadap massa jenis ($E/\rho$) menentukan frekuensi alami getaran lentur sehingga poros MMC memungkinkan putaran lebih tinggi tanpa beresonansi.</li><li>Langkah analisis utama: hitung kecepatan putar kritis pertama dari parameter $E$, $\rho$, dan panjang poros.</li><li>Titik kendali dan verifikasi: pastikan sambungan ujung (yoke) bebas konsentrasi tegangan.</li></ul>
+  <ul><li>Ruang lingkup konsep poros penggerak (driveshaft) dan komponen struktural pesawat serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada poros putar panjang, rasio modulus terhadap massa jenis ($E/\rho$) menentukan frekuensi alami getaran lentur sehingga poros MMC memungkinkan putaran lebih tinggi tanpa beresonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung kecepatan putar kritis pertama dari parameter $E$, $\rho$, dan panjang poros; 2. Bandingkan kinerja poros MMC terhadap tabung aluminium murni dan CFRP; 3. Pastikan sambungan ujung (yoke) bebas konsentrasi tegangan.</p>
+  <p>1. Gunakan hubungan kecepatan kritis pertama $\omega_{cr} \propto \sqrt{E/\rho}$; 2. Bandingkan kinerja poros MMC terhadap tabung aluminium murni dan CFRP; 3. Pastikan sambungan ujung (yoke) bebas konsentrasi tegangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika nilai $E/\rho$ naik sebesar $44\%$ dengan geometri identik, berapa persen kenaikan kecepatan kritis ($\propto \sqrt{E/\rho}$)? <em>Kunci singkat:</em> $(\sqrt{1{,}44} - 1)\times 100\% = 20\%$.</p>
@@ -817,7 +817,7 @@
   <p>Pembaca mampu membandingkan kenaikan harga bahan baku terhadap manfaat umur pakai dan bobot.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Walaupun MMC memberikan kinerja teknis unggul, harga preform, pengendalian proses ketat, dan mahalnya pahat PCD membatasi adopsi massal kecuali nilai penghematan massa atau umur komponen mampu menutup selisih biaya.</li><li>Langkah analisis utama: hitung biaya total kepemilikan (material + pemesinan + penggantian berkala).</li><li>Titik kendali dan verifikasi: tetapkan spesifikasi hanya pada komponen bernilai tambah jelas.</li></ul>
+  <ul><li>Ruang lingkup konsep evaluasi nilai ekonomis dan adopsi pasar mmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Walaupun MMC memberikan kinerja teknis unggul, harga preform, pengendalian proses ketat, dan mahalnya pahat PCD membatasi adopsi massal kecuali nilai penghematan massa atau umur komponen mampu menutup selisih biaya.</p>
@@ -856,7 +856,7 @@
   <p>Pembaca mampu memilih serat penguat berdasarkan batas suhu dan lingkungan oksidasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Serat SiC non-oksida memiliki kekuatan dan ketahanan rayapan unggul hingga $>1200^\circ\text{C}$, sedangkan serat oksida seperti alumina-silika ($\text{Al}_2\text{O}_3$/mullite) lebih stabil di udara oksidatif namun mulai merayap lebih rendah.</li><li>Langkah analisis utama: evaluasi kandungan oksigen sisa pada serat SiC (generasi ke-3 rendah oksigen lebih tahan panas).</li><li>Titik kendali dan verifikasi: simpan gulungan serat di ruang kering.</li></ul>
+  <ul><li>Ruang lingkup konsep jenis serat keramik kontinu: sic (nicalon, tyranno) dan oksida (nextel) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat SiC non-oksida memiliki kekuatan dan ketahanan rayapan unggul hingga $>1200^\circ\text{C}$, sedangkan serat oksida seperti alumina-silika ($\text{Al}_2\text{O}_3$/mullite) lebih stabil di udara oksidatif namun mulai merayap lebih rendah.</p>
@@ -888,7 +888,7 @@
   <p>Pembaca mampu memahami keunggulan massa ringan serta kelemahan oksidasi serat karbon.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Serat karbon mempertahankan kekuatannya melampaui $2000^\circ\text{C}$ di atmosfer bebas oksigen, namun langsung teroksidasi menjadi $\text{CO}/\text{CO}_2$ mulai $450$–$500^\circ\text{C}$ di udara terbuka tanpa pelindung rapat.</li><li>Langkah analisis utama: gunakan C/SiC untuk aplikasi durasi pendek-menengah atau rem suhu tinggi.</li><li>Titik kendali dan verifikasi: hindari retak matriks terbuka pada kondisi kerja udara panas.</li></ul>
+  <ul><li>Ruang lingkup konsep serat karbon dalam matriks keramik (c/sic dan c/c) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat karbon mempertahankan kekuatannya melampaui $2000^\circ\text{C}$ di atmosfer bebas oksigen, namun langsung teroksidasi menjadi $\text{CO}/\text{CO}_2$ mulai $450$–$500^\circ\text{C}$ di udara terbuka tanpa pelindung rapat.</p>
@@ -920,7 +920,7 @@
   <p>Pembaca mampu membandingkan ketahanan panas puncak, massa, dan biaya pembuatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: SiC/SiC menawarkan batas suhu tertinggi ($\approx 1300^\circ\text{C}$) dan konduktivitas termal baik namun proses fabrikasinya mahal dan butuh lapisan anti-oksidasi (EBC); oksida/oksida lebih murah dan tahan oksidasi tetapi lebih berat dan sensitif rayapan.</li><li>Langkah analisis utama: pilih SiC/SiC untuk bagian terpanas mesin jet dan reaktor nuklir.</li><li>Titik kendali dan verifikasi: evaluasi kebutuhan lapisan pelindung tambahan.</li></ul>
+  <ul><li>Ruang lingkup konsep sistem cmc non-oksida (sic/sic) vs cmc oksida/oksida serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>SiC/SiC menawarkan batas suhu tertinggi ($\approx 1300^\circ\text{C}$) dan konduktivitas termal baik namun proses fabrikasinya mahal dan butuh lapisan anti-oksidasi (EBC); oksida/oksida lebih murah dan tahan oksidasi tetapi lebih berat dan sensitif rayapan.</p>
@@ -952,7 +952,7 @@
   <p>Pembaca mampu mengendalikan kekuatan antar-lapis (delaminasi) pada struktur CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kain tenunan 2D (plain/satin weave) mudah dibentuk untuk komponen tipis, namun lemah terhadap beban tarik ketebalan (interlaminar); tenunan 3D mengikat serat pada arah ketebalan (Z) sehingga tahan delaminasi ekstrem.</li><li>Langkah analisis utama: gunakan 2D satin weave untuk lekukan kompleks dengan kerutan minim.</li><li>Titik kendali dan verifikasi: pertimbangkan kemudahan infiltrasi matriks pada pori tenunan rapat.</li></ul>
+  <ul><li>Ruang lingkup konsep peran arsitektur tenunan 2d plain weave, satin, dan 3d serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kain tenunan 2D (plain/satin weave) mudah dibentuk untuk komponen tipis, namun lemah terhadap beban tarik ketebalan (interlaminar); tenunan 3D mengikat serat pada arah ketebalan (Z) sehingga tahan delaminasi ekstrem.</p>
@@ -967,7 +967,7 @@
   <p>Tidak membahas pemrograman mesin tenun Jacquard 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sistem CMC non-oksida (SiC/SiC) vs CMC oksida/oksida</em>, subbab ini menjadi fondasi langsung untuk <em>Perilaku kejut termal (thermal shock) pada CMC</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Sistem CMC non-oksida (SiC/SiC) vs CMC oksida/oksida</em>, subbab ini menjadi fondasi langsung untuk <em>Perilaku kejut termal (thermal shock) pada CMC</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat tenunan 2D terlalu rapat hingga prekursor gas atau lelehan silikon sulit masuk mengisi pori tengah.</p>
@@ -984,7 +984,7 @@
   <p>Pembaca mampu menjelaskan mengapa CMC tahan perubahan suhu mendadak jauh di atas keramik polos.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kandungan serat yang menjembatani retak mencegah perambatan retak katastrofik saat komponen panas tiba-tiba tersiram atau terkena hembusan udara dingin, sehingga nilai sisa kekuatannya tetap tinggi.</li><li>Langkah analisis utama: evaluasi gradien suhu maksimum selama start-up dan shut-down mesin.</li><li>Titik kendali dan verifikasi: jalankan uji quench berulang untuk memvalidasi ketahanan.</li></ul>
+  <ul><li>Ruang lingkup konsep perilaku kejut termal (thermal shock) pada cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kandungan serat yang menjembatani retak mencegah perambatan retak katastrofik saat komponen panas tiba-tiba tersiram atau terkena hembusan udara dingin, sehingga nilai sisa kekuatannya tetap tinggi.</p>
@@ -1023,7 +1023,7 @@
   <p>Pembaca mampu memahami mekanisme inti di balik ketangguhan pseudo-duktil CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Saat retak bermula di matriks getas dan menyentuh lapisan antarmuka lemah (energi patah rendah), retak akan berbelok menyusuri permukaan serat alih-alih memotong serat sehingga serat tetap utuh memikul beban.</li><li>Langkah analisis utama: rancang rasio energi patah antarmuka terhadap serat kurang dari seperempat ($G_i/G_f \le 0{,}25$).</li><li>Titik kendali dan verifikasi: periksa kelengkungan pembelokan retak pada uji mikrografi.</li></ul>
+  <ul><li>Ruang lingkup konsep fungsi lapisan antarmuka tipis untuk pembelokan retak (crack deflection) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Saat retak bermula di matriks getas dan menyentuh lapisan antarmuka lemah (energi patah rendah), retak akan berbelok menyusuri permukaan serat alih-alih memotong serat sehingga serat tetap utuh memikul beban.</p>
@@ -1055,7 +1055,7 @@
   <p>Pembaca mampu memilih material interphase berdasarkan ketahanan oksidasi lingkungan kerja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Karbon pirolitik (PyC) mudah diendapkan dan berfungsi mekanis sangat baik, namun mudah teroksidasi di udara panas mulai $500^\circ\text{C}$; boron nitrida (BN) lebih tahan oksidasi hingga $\approx 850$–$900^\circ\text{C}$ untuk aplikasi mesin turbin.</li><li>Langkah analisis utama: gunakan PyC hanya untuk sistem tertutup atau aplikasi durasi singkat.</li><li>Titik kendali dan verifikasi: kendalikan suhu deposisi uap agar kristalinitas lapisan optimal.</li></ul>
+  <ul><li>Ruang lingkup konsep lapisan karbon pirolitik (pyc) vs boron nitrida (bn) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karbon pirolitik (PyC) mudah diendapkan dan berfungsi mekanis sangat baik, namun mudah teroksidasi di udara panas mulai $500^\circ\text{C}$; boron nitrida (BN) lebih tahan oksidasi hingga $\approx 850$–$900^\circ\text{C}$ untuk aplikasi mesin turbin.</p>
@@ -1087,7 +1087,7 @@
   <p>Pembaca mampu mencari jendela ketebalan optimum antara pembelokan retak dan kekakuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Lapisan terlalu tipis ($< 0{,}05\,\mu\text{m}$) gagal membelokkan retak akibat cacat jembatan kimia, sedangkan lapisan terlalu tebal ($> 1\,\mu\text{m}$) melemahkan geser antarmuka dan membuat kekuatan tekan serta ketahanan oksidasi memburuk.</li><li>Langkah analisis utama: targetkan ketebalan tipikal pada rentang $0{,}1$–$0{,}5\,\mu\text{m}$ menggunakan proses CVI.</li><li>Titik kendali dan verifikasi: hindari penumpukan berlebih di bagian luar kain.</li></ul>
+  <ul><li>Ruang lingkup konsep pengaruh ketebalan lapisan interphase terhadap transfer beban serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lapisan terlalu tipis ($< 0{,}05\,\mu\text{m}$) gagal membelokkan retak akibat cacat jembatan kimia, sedangkan lapisan terlalu tebal ($> 1\,\mu\text{m}$) melemahkan geser antarmuka dan membuat kekuatan tekan serta ketahanan oksidasi memburuk.</p>
@@ -1119,7 +1119,7 @@
   <p>Pembaca mampu menjelaskan mengapa kurva tarik CMC menyerupai kurva logam elastis-plastis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Setelah retak matriks mencapai serat, serat merentang menjembatani celah lalu tercabut perlahan (pull-out) melawan gesekan antarmuka, menghasilkan disipasi energi besar dan perilaku patah bertahap.</li><li>Langkah analisis utama: amati panjang serat mencuat pada permukaan patahan menggunakan SEM.</li><li>Titik kendali dan verifikasi: optimalkan keseimbangan antara kekuatan puncak dan panjang tarik-keluar.</li></ul>
+  <ul><li>Ruang lingkup konsep mekanisme fiber pull-out dan penyerapan energi patah serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah retak matriks mencapai serat, serat merentang menjembatani celah lalu tercabut perlahan (pull-out) melawan gesekan antarmuka, menghasilkan disipasi energi besar dan perilaku patah bertahap.</p>
@@ -1151,7 +1151,7 @@
   <p>Pembaca mampu mengenali kerapuhan tak terduga CMC SiC/SiC di suhu $600$–$900^\circ\text{C}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada suhu menengah ketika retak matriks terbuka, oksigen masuk membakar interphase PyC/BN lalu membentuk kaca silika ($\text{SiO}_2$) yang merekatkan serat kembali secara kaku sehingga sifat pseudo-duktil hilang.</li><li>Langkah analisis utama: pertimbangkan desain self-healing matriks berlapis boron karbida ($\text{B}_4\text{C}$) untuk menutup retak dini.</li><li>Titik kendali dan verifikasi: uji tahan lama pada suhu menengah kritis.</li></ul>
+  <ul><li>Ruang lingkup konsep fenomena pest oxidation (embrittlement suhu menengah) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada suhu menengah ketika retak matriks terbuka, oksigen masuk membakar interphase PyC/BN lalu membentuk kaca silika ($\text{SiO}_2$) yang merekatkan serat kembali secara kaku sehingga sifat pseudo-duktil hilang.</p>
@@ -1190,7 +1190,7 @@
   <p>Pembaca mampu memahami proses pembentukan matriks suhu rendah bebas kerusakan serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada CVI, gas prekursor (seperti metiltriklorosilan untuk SiC) berdifusi ke dalam preform serat panas lalu terurai membentuk matriks padat; keunggulannya adalah kemurnian tinggi namun membutuhkan waktu berminggu-minggu dan menyisakan porositas $10$–$15\%$.</li><li>Langkah analisis utama: gunakan suhu dan tekanan rendah agar gas mampu menembus bagian dalam preform.</li><li>Titik kendali dan verifikasi: verifikasi densitas akhir sebelum uji mekanis.</li></ul>
+  <ul><li>Ruang lingkup konsep chemical vapor infiltration (cvi) dan kontrol porositas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada CVI, gas prekursor (seperti metiltriklorosilan untuk SiC) berdifusi ke dalam preform serat panas lalu terurai membentuk matriks padat; keunggulannya adalah kemurnian tinggi namun membutuhkan waktu berminggu-minggu dan menyisakan porositas $10$–$15\%$.</p>
@@ -1222,7 +1222,7 @@
   <p>Pembaca mampu menghasilkan matriks sangat rapat dalam waktu singkat untuk skala industri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Preform serat berkarbon diinfiltrasi silikon cair pada suhu $>1410^\circ\text{C}$ yang langsung bereaksi membentuk matriks SiC padat berporositas rendah ($< 5\%$) dalam hitungan jam, namun berisiko menyisakan silikon bebas.</li><li>Langkah analisis utama: kendalikan fraksi karbon bebas agar bereaksi habis dengan silikon.</li><li>Titik kendali dan verifikasi: pastikan lapisan interphase cukup tahan terhadap serangan silikon cair.</li></ul>
+  <ul><li>Ruang lingkup konsep melt infiltration (mi) / liquid silicon infiltration (lsi) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Preform serat berkarbon diinfiltrasi silikon cair pada suhu $>1410^\circ\text{C}$ yang langsung bereaksi membentuk matriks SiC padat berporositas rendah ($< 5\%$) dalam hitungan jam, namun berisiko menyisakan silikon bebas.</p>
@@ -1254,7 +1254,7 @@
   <p>Pembaca mampu memanfaatkan kemudahan cetak polimer untuk menghasilkan komponen bentuk rumit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Preform direndam polimer pra-keramik cair lalu dipirolisis pada suhu $900$–$1200^\circ\text{C}$ menjadi keramik; karena penyusutan volume tinggi selama konversi, siklus perendaman dan pirolisis wajib diulang 6–10 kali.</li><li>Langkah analisis utama: pilih polimer dengan hasil keramik (ceramic yield) setinggi mungkin (tipikal $60$–$80\%$).</li><li>Titik kendali dan verifikasi: hindari pemanasan terlalu cepat yang melepuhkan gas.</li></ul>
+  <ul><li>Ruang lingkup konsep polymer infiltration and pyrolysis (pip) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Preform direndam polimer pra-keramik cair lalu dipirolisis pada suhu $900$–$1200^\circ\text{C}$ menjadi keramik; karena penyusutan volume tinggi selama konversi, siklus perendaman dan pirolisis wajib diulang 6–10 kali.</p>
@@ -1286,7 +1286,7 @@
   <p>Pembaca mampu memilih rute manufaktur CMC sesuai target kinerja dan volume produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: CVI paling unggul pada kemurnian dan suhu kerja namun paling lambat; MI paling cepat dan rapat untuk cakram rem serta komponen turbin tertentu; PIP paling fleksibel membentuk geometri kompleks namun memerlukan banyak siklus ulang.</li><li>Langkah analisis utama: gunakan MI bila kerapatan tinggi dan waktu siklus pendek menjadi kunci.</li><li>Titik kendali dan verifikasi: terapkan PIP bila cetakan bentuk rumit berukuran besar diperlukan.</li></ul>
+  <ul><li>Ruang lingkup konsep perbandingan kecepatan, porositas, dan biaya antara cvi, mi, dan pip serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>CVI paling unggul pada kemurnian dan suhu kerja namun paling lambat; MI paling cepat dan rapat untuk cakram rem serta komponen turbin tertentu; PIP paling fleksibel membentuk geometri kompleks namun memerlukan banyak siklus ulang.</p>
@@ -1318,7 +1318,7 @@
   <p>Pembaca mampu memahami jalur sinter suhu lebih rendah untuk matriks oksida berpori.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Preform kain oksida diresapi bubur (slurry) partikel keramik halus seperti alumina, dicetak dengan kantong vakum, lalu disinter pada $1100$–$1250^\circ\text{C}$ untuk membentuk matriks berpori terkendali yang bertindak sebagai mekanisme pembelok retak.</li><li>Langkah analisis utama: atur viskositas slurry agar meresap masuk ke celah kain tanpa menyaring partikel di permukaan.</li><li>Titik kendali dan verifikasi: pertahankan suhu sinter agar serat tidak mengalami pertumbuhan butir kasar.</li></ul>
+  <ul><li>Ruang lingkup konsep pemrosesan cmc oksida/oksida via slurry infiltration serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Preform kain oksida diresapi bubur (slurry) partikel keramik halus seperti alumina, dicetak dengan kantong vakum, lalu disinter pada $1100$–$1250^\circ\text{C}$ untuk membentuk matriks berpori terkendali yang bertindak sebagai mekanisme pembelok retak.</p>
@@ -1357,7 +1357,7 @@
   <p>Pembaca mampu membedakan batas desain elastis murni dari kekuatan tarik puncak (UTS) CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kurva tarik CMC awalnya linear, membelok pada tegangan retak matriks pertama (proportional limit stress/PLS), lalu terus naik secara non-linier hingga UTS saat serat akhirnya putus dan tercabut.</li><li>Langkah analisis utama: catat nilai PLS dan UTS secara terpisah dari setiap uji tarik.</li><li>Titik kendali dan verifikasi: simpan UTS sebagai margin cadangan tahan gagal mendadak.</li></ul>
+  <ul><li>Ruang lingkup konsep kurva tegangan-regangan non-linier dan batas proporsional (pls) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva tarik CMC awalnya linear, membelok pada tegangan retak matriks pertama (proportional limit stress/PLS), lalu terus naik secara non-linier hingga UTS saat serat akhirnya putus dan tercabut.</p>
@@ -1372,7 +1372,7 @@
   <p>Tidak membahas derivasi rumus kurva hysteresis pembebanan ulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemrosesan CMC oksida/oksida via slurry infiltration</em>, subbab ini menjadi fondasi langsung untuk <em>Uji tarik searah CMC sesuai standar ASTM C1275-18</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemrosesan CMC oksida/oksida via slurry infiltration</em>, subbab ini menjadi fondasi langsung untuk <em>Uji tarik searah CMC sesuai standar ASTM C1275-18</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendesain komponen turbin untuk bekerja terus-menerus pada $85\%$ UTS padahal matriksnya sudah retak sejak $45\%$ UTS.</p>
@@ -1389,7 +1389,7 @@
   <p>Pembaca mampu mengukur sifat tarik kontinu pada suhu ruang dengan penjepitan sejajar presisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Standar ASTM C1275 menetapkan bentuk spesimen leher botol (dog-bone), pemasangan tab penguat, penggunaan penjepit hidraulik anti-lentur, serta ekstensometer agar regangan diukur tanpa terpengaruh selip rahang.</li><li>Langkah analisis utama: periksa keselarasan sumbu mesin uji untuk meminimalkan lenturan parasitik ($< 5\%$).</li><li>Titik kendali dan verifikasi: tolak hasil bila spesimen patah di luar gauge length.</li></ul>
+  <ul><li>Ruang lingkup konsep uji tarik searah cmc sesuai standar astm c1275-18 serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Standar ASTM C1275 menetapkan bentuk spesimen leher botol (dog-bone), pemasangan tab penguat, penggunaan penjepit hidraulik anti-lentur, serta ekstensometer agar regangan diukur tanpa terpengaruh selip rahang.</p>
@@ -1404,7 +1404,7 @@
   <p>Tidak mencakup pengujian biaxial kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kurva tegangan-regangan non-linier dan batas proporsional (PLS)</em>, subbab ini menjadi fondasi langsung untuk <em>Uji tarik suhu tinggi (ASTM C1359) dan kontrol atmosfer</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kurva tegangan-regangan non-linier dan batas proporsional (PLS)</em>, subbab ini menjadi fondasi langsung untuk <em>Uji tarik suhu tinggi (ASTM C1359) dan kontrol atmosfer</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan penjepit baji manual yang tidak sejajar sehingga tegangan lentur tambahan memecahkan spesimen sebelum waktunya.</p>
@@ -1421,7 +1421,7 @@
   <p>Pembaca mampu mengevaluasi penurunan kekuatan serta ketahanan rayapan di lingkungan kerja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pengujian suhu tinggi memakai tungku kompak di sekitar zona ukur spesimen dengan penjepit berpendingin air agar data modulus, kekuatan, dan ketahanan oksidasi sesuai kondisi turbin sesungguhnya.</li><li>Langkah analisis utama: kalibrasi keseragaman suhu sepanjang zona ukur memakai termokopel.</li><li>Titik kendali dan verifikasi: tahan spesimen pada suhu target hingga setimbang sebelum pembebanan.</li></ul>
+  <ul><li>Ruang lingkup konsep uji tarik suhu tinggi (astm c1359) dan kontrol atmosfer serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengujian suhu tinggi memakai tungku kompak di sekitar zona ukur spesimen dengan penjepit berpendingin air agar data modulus, kekuatan, dan ketahanan oksidasi sesuai kondisi turbin sesungguhnya.</p>
@@ -1436,7 +1436,7 @@
   <p>Tidak membahas konstruksi pemanas induksi radiofrekuensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Uji tarik searah CMC sesuai standar ASTM C1275-18</em>, subbab ini menjadi fondasi langsung untuk <em>Perilaku rayapan (creep) dan kelelahan suhu tinggi</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Uji tarik searah CMC sesuai standar ASTM C1275-18</em>, subbab ini menjadi fondasi langsung untuk <em>Perilaku rayapan (creep) dan kelelahan suhu tinggi</em>. <em>Sumber:</em> ASTM C1359-18 (<em>Monotonic Tensile Strength Testing of Continuous Fiber-Reinforced Advanced Ceramics with Solid Rectangular Cross-Section Test Specimens at Elevated Temperatures</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan bagian grip logam kepanasan tanpa sistem pendingin air sehingga sambungan spesimen melunak.</p>
@@ -1453,7 +1453,7 @@
   <p>Pembaca mampu memastikan komponen tetap utuh selama ribuan jam pada beban panas stabil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Walaupun SiC tahan panas, pembebanan jangka panjang di atas $1100^\circ\text{C}$ dapat memicu deformasi rayapan lambat pada serat maupun matriks terutama bila kandungan oksigen atau silikon bebas berlebih.</li><li>Langkah analisis utama: plot kurva regangan rayapan terhadap waktu untuk mengidentifikasi tahap sekunder.</li><li>Titik kendali dan verifikasi: pertimbangkan efek siklus beban-suhu gabungan.</li></ul>
+  <ul><li>Ruang lingkup konsep perilaku rayapan (creep) dan kelelahan suhu tinggi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Walaupun SiC tahan panas, pembebanan jangka panjang di atas $1100^\circ\text{C}$ dapat memicu deformasi rayapan lambat pada serat maupun matriks terutama bila kandungan oksigen atau silikon bebas berlebih.</p>
@@ -1485,7 +1485,7 @@
   <p>Pembaca mampu mendeteksi awal retak matriks serta memverifikasi kualitas pembelokan retak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Sensor emisi akustik (AE) menangkap lonjakan bunyi ultrasonik halus tepat saat matriks mulai retak mikro, sedangkan pengamatan SEM pasca-uji memastikan adanya fiber pull-out sebagai bukti antarmuka berfungsi baik.</li><li>Langkah analisis utama: pasang sensor AE pada tab spesimen selama uji tarik.</li><li>Titik kendali dan verifikasi: periksa patahan di SEM untuk membedakan patah rata (getas) vs pull-out (tangguh).</li></ul>
+  <ul><li>Ruang lingkup konsep analisis fraktografi sem dan emisi akustik saat uji serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sensor emisi akustik (AE) menangkap lonjakan bunyi ultrasonik halus tepat saat matriks mulai retak mikro, sedangkan pengamatan SEM pasca-uji memastikan adanya fiber pull-out sebagai bukti antarmuka berfungsi baik.</p>
@@ -1524,13 +1524,13 @@
   <p>Pembaca mampu memahami mekanisme pertahanan alami SiC di udara kering suhu tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada atmosfer kering di atas $1000^\circ\text{C}$, SiC membentuk lapisan kaca silika tipis ($\text{SiO}_2$) yang menghambat difusi oksigen masuk lebih dalam sehingga laju degradasi melambat drastis.</li><li>Langkah analisis utama: pastikan pasokan oksigen cukup untuk menjaga rezim oksidasi pasif.</li><li>Titik kendali dan verifikasi: pantau perubahan massa sampel selama uji tungku udara.</li></ul>
+  <ul><li>Ruang lingkup konsep oksidasi pasif sic membentuk silika (sio2) pelindung serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada atmosfer kering di atas $1000^\circ\text{C}$, SiC membentuk lapisan kaca silika tipis ($\text{SiO}_2$) yang menghambat difusi oksigen masuk lebih dalam sehingga laju degradasi melambat drastis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan pasokan oksigen cukup untuk menjaga rezim oksidasi pasif; 2. Hindari kondisi oksigen sangat rendah (tekanan parsial kecil) yang memicu oksidasi aktif gas SiO; 3. Pantau perubahan massa sampel selama uji tungku udara.</p>
+  <p>1. Modelkan pertumbuhan tebal silika dengan hukum parabolik $x = k_p\sqrt{t}$; 2. Hindari kondisi tekanan parsial oksigen sangat rendah yang memicu oksidasi aktif SiO gas; 3. Pantau perubahan massa sampel selama uji tungku udara.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Sampel SiC/SiC di udara kering membentuk lapisan silika $2\,\mu\text{m}$ dalam 100 jam. Bila pertumbuhan mengikuti hukum parabolik ($x \propto \sqrt{t}$), berapa perkiraan tebal pada 400 jam? <em>Kunci singkat:</em> $2 \times \sqrt{400/100} = 4\,\mu\text{m}$.</p>
@@ -1556,7 +1556,7 @@
   <p>Pembaca mampu menjelaskan mengapa uap air ($H_2O$) mempercepat penipisan CMC SiC/SiC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Di lingkungan mesin turbin yang kaya uap air berkecepatan tinggi, lapisan $\text{SiO}_2$ bereaksi membentuk gas silikon hidroksida ($\text{Si(OH)}_4$) yang terus terhanyut aliran gas sehingga memicu penipisan (recession) dinding komponen.</li><li>Langkah analisis utama: hitung kandungan uap air dan kecepatan gas di zona turbin.</li><li>Titik kendali dan verifikasi: hindari eksposur permukaan SiC/SiC telanjang pada aliran uap jenuh panas.</li></ul>
+  <ul><li>Ruang lingkup konsep resesi silika akibat uap air pada turbin pembakaran serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di lingkungan mesin turbin yang kaya uap air berkecepatan tinggi, lapisan $\text{SiO}_2$ bereaksi membentuk gas silikon hidroksida ($\text{Si(OH)}_4$) yang terus terhanyut aliran gas sehingga memicu penipisan (recession) dinding komponen.</p>
@@ -1588,7 +1588,7 @@
   <p>Pembaca mampu memahami peran lapisan ikat (bond coat), pelindung tengah, dan lapisan atas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: EBC modern terdiri dari lapisan bond coat berbasis silikon untuk adhesi dan ketahanan oksidasi, lapisan tengah (seperti mullite) untuk penyesuaian CTE, serta lapisan atas silikat tanah jarang (seperti $\text{Yb}_2\text{Si}_2\text{O}_7$) tahan uap air.</li><li>Langkah analisis utama: pilih sistem EBC dengan CTE cocok terhadap substrat SiC ($\approx 4{,}5\times 10^{-6}/^\circ\text{C}$).</li><li>Titik kendali dan verifikasi: uji tahan kejut termal sebelum layanan nyata.</li></ul>
+  <ul><li>Ruang lingkup konsep struktur multi-lapis environmental barrier coatings (ebc) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>EBC modern terdiri dari lapisan bond coat berbasis silikon untuk adhesi dan ketahanan oksidasi, lapisan tengah (seperti mullite) untuk penyesuaian CTE, serta lapisan atas silikat tanah jarang (seperti $\text{Yb}_2\text{Si}_2\text{O}_7$) tahan uap air.</p>
@@ -1620,7 +1620,7 @@
   <p>Pembaca mampu mencegah korosi lelehan debu halus yang masuk ke dalam mesin turbin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Partikel debu pasir yang terisap ke dalam mesin pada suhu $>1200^\circ\text{C}$ meleleh menjadi kaca CMAS cair yang meresap ke pori EBC, bereaksi dengan silikat, dan meretakkan pelapis saat pendinginan.</li><li>Langkah analisis utama: gunakan lapisan atas EBC berporositas rendah dan tahan infiltrasi kimia CMAS.</li><li>Titik kendali dan verifikasi: evaluasi kerusakan akibat infiltrasi selama inspeksi borescope.</li></ul>
+  <ul><li>Ruang lingkup konsep serangan cmas (debu pasir, kalsium-magnesium-alumino-silikat) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Partikel debu pasir yang terisap ke dalam mesin pada suhu $>1200^\circ\text{C}$ meleleh menjadi kaca CMAS cair yang meresap ke pori EBC, bereaksi dengan silikat, dan meretakkan pelapis saat pendinginan.</p>
@@ -1652,7 +1652,7 @@
   <p>Pembaca mampu mengelola integritas pelindung agar substrat CMC tidak ikut terkorosi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pengelupasan lokal (spallation) EBC mengekspos CMC SiC/SiC langsung ke aliran gas uap panas; pemeriksaan optik berkala dan pelapisan ulang lokal mencegah kerusakan struktural prematur.</li><li>Langkah analisis utama: periksa kondisi warna dan keretakan permukaan dengan kamera borescope.</li><li>Titik kendali dan verifikasi: jadwalkan rekondisi pelapis sebelum resesi mencapai serat luar.</li></ul>
+  <ul><li>Ruang lingkup konsep deteksi dini pengelupasan ebc dan pemeliharaan ulang serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengelupasan lokal (spallation) EBC mengekspos CMC SiC/SiC langsung ke aliran gas uap panas; pemeriksaan optik berkala dan pelapisan ulang lokal mencegah kerusakan struktural prematur.</p>
@@ -1691,7 +1691,7 @@
   <p>Pembaca mampu menghindari delaminasi tepi dan keretakan mikro saat memotong komponen jadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Sifat keras dan anisotropik CMC membuat pemotongan mekanik biasa berisiko merobek serat; mata potong berlapis intan kecepatan tinggi atau abrasive waterjet bertekanan terkendali menjadi metode standar.</li><li>Langkah analisis utama: gunakan pelat penyangga di belakang benda kerja saat mengebor lubang baut.</li><li>Titik kendali dan verifikasi: inspeksi tepi potongan dengan mikroskop stereo.</li></ul>
+  <ul><li>Ruang lingkup konsep pemotongan abrasif intan dan waterjet pada cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat keras dan anisotropik CMC membuat pemotongan mekanik biasa berisiko merobek serat; mata potong berlapis intan kecepatan tinggi atau abrasive waterjet bertekanan terkendali menjadi metode standar.</p>
@@ -1723,7 +1723,7 @@
   <p>Pembaca mampu mengatasi perbedaan ekspansi termal antara pengencang logam dan pelat CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Baut logam memuai jauh lebih besar daripada pelat CMC saat dipanaskan hingga $1000^\circ\text{C}$, sehingga lubang harus dirancang dengan celah ekspansi, ring pegas keramik, atau pengencang paduan khusus berpendingin.</li><li>Langkah analisis utama: hitung selisih pemuaian diameter antara baut dan lubang pada suhu puncak.</li><li>Titik kendali dan verifikasi: isolasi baut logam dari aliran gas panas langsung.</li></ul>
+  <ul><li>Ruang lingkup konsep penyambungan mekanik baut keramik dan logam pada cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Baut logam memuai jauh lebih besar daripada pelat CMC saat dipanaskan hingga $1000^\circ\text{C}$, sehingga lubang harus dirancang dengan celah ekspansi, ring pegas keramik, atau pengencang paduan khusus berpendingin.</p>
@@ -1738,7 +1738,7 @@
   <p>Tidak membahas desain ulir metrik khusus untuk baut keramik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemotongan abrasif intan dan waterjet pada CMC</em>, subbab ini menjadi fondasi langsung untuk <em>Brazing aktif dan penyambungan glass-ceramic sealing</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemotongan abrasif intan dan waterjet pada CMC</em>, subbab ini menjadi fondasi langsung untuk <em>Brazing aktif dan penyambungan glass-ceramic sealing</em>. <em>Sumber:</em> CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengencangkan baut baja pas ketat pada lubang CMC pada suhu ruang sehingga pelat retak terbelah saat dipanaskan.</p>
@@ -1755,7 +1755,7 @@
   <p>Pembaca mampu menciptakan sambungan kedap gas antara CMC dan struktur logam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Brazing aktif memakai logam pengisi mengandung elemen reaktif (seperti titanium) agar dapat membasahi permukaan keramik, sedangkan perekat kaca-keramik digunakan untuk segel kedap gas suhu tinggi.</li><li>Langkah analisis utama: bersihkan permukaan sambungan dari kontaminan oksida dan minyak.</li><li>Titik kendali dan verifikasi: uji kebocoran helium untuk sambungan kedap gas.</li></ul>
+  <ul><li>Ruang lingkup konsep brazing aktif dan penyambungan glass-ceramic sealing serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Brazing aktif memakai logam pengisi mengandung elemen reaktif (seperti titanium) agar dapat membasahi permukaan keramik, sedangkan perekat kaca-keramik digunakan untuk segel kedap gas suhu tinggi.</p>
@@ -1787,7 +1787,7 @@
   <p>Pembaca mampu menghilangkan kebutuhan baut atau brazing pada titik beban kompleks.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Komponen CMC seperti pengaku (stiffener) atau flensa dapat dijahit langsung pada preform kain kering sebelum infiltrasi matriks sehingga terbentuk satu struktur terintegrasi tanpa sambungan lemah.</li><li>Langkah analisis utama: rancang geometri jahitan untuk menyalurkan beban secara kontinu.</li><li>Titik kendali dan verifikasi: verifikasi penetrasi matriks di zona sudut sambungan.</li></ul>
+  <ul><li>Ruang lingkup konsep penyambungan in-situ / co-curing selama fabrikasi preform serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Komponen CMC seperti pengaku (stiffener) atau flensa dapat dijahit langsung pada preform kain kering sebelum infiltrasi matriks sehingga terbentuk satu struktur terintegrasi tanpa sambungan lemah.</p>
@@ -1819,7 +1819,7 @@
   <p>Pembaca mampu menutup ujung serat yang terbuka agar oksigen tidak merayap ke dalam interphase.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Setiap proses pemotongan atau pengeboran memotong lapisan pelindung luar dan membuka ujung serat serta interphase PyC/BN ke atmosfer; penyegelan ulang memakai infiltrasi CVD tipis atau glasir penutup wajib dilakukan.</li><li>Langkah analisis utama: bersihkan debu pemotongan memakai udara kering bebas minyak atau ultrasonik.</li><li>Titik kendali dan verifikasi: periksa kelengkapan segel sebelum pemasangan.</li></ul>
+  <ul><li>Ruang lingkup konsep pelapisan pelindung tepi hasil pemesinan (edge sealing) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap proses pemotongan atau pengeboran memotong lapisan pelindung luar dan membuka ujung serat serta interphase PyC/BN ke atmosfer; penyegelan ulang memakai infiltrasi CVD tipis atau glasir penutup wajib dilakukan.</p>
@@ -1858,7 +1858,7 @@
   <p>Pembaca mampu memanfaatkan bobot ringan dan suhu tinggi untuk efisiensi bahan bakar pesawat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penggunaan CMC SiC/SiC pada shroud dan liner ruang bakar menurunkan kebutuhan udara pendingin (cooling air) hingga 30–50% serta memangkas massa komponen putar-statis secara signifikan.</li><li>Langkah analisis utama: tentukan suhu dinding maksimum yang dicapai bila aliran udara pendingin dikurangi.</li><li>Titik kendali dan verifikasi: evaluasi kecocokan clearance ujung sudu turbin terhadap ekspansi termal rendah CMC.</li></ul>
+  <ul><li>Ruang lingkup konsep selubung turbin (shroud) dan liner ruang bakar mesin jet serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penggunaan CMC SiC/SiC pada shroud dan liner ruang bakar menurunkan kebutuhan udara pendingin (cooling air) hingga 30–50% serta memangkas massa komponen putar-statis secara signifikan.</p>
@@ -1890,7 +1890,7 @@
   <p>Pembaca mampu menekan berat bagian belakang mesin sekaligus tahan suhu gas buang ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Nosel C/SiC maupun SiC/SiC mampu menahan nyala gas panas kecepatan tinggi di buritan mesin tanpa sistem pendingin cairan yang rumit, meningkatkan rasio dorong-terhadap-berat wahana.</li><li>Langkah analisis utama: evaluasi durasi operasi: nosel roket sekali pakai mentoleransi ablasi terukur sedangkan mesin pesawat menuntut umur ribuan jam.</li><li>Titik kendali dan verifikasi: validasi dengan uji tembak panas (hot-fire test).</li></ul>
+  <ul><li>Ruang lingkup konsep nosel pembuangan (exhaust nozzle) pesawat dan roket serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Nosel C/SiC maupun SiC/SiC mampu menahan nyala gas panas kecepatan tinggi di buritan mesin tanpa sistem pendingin cairan yang rumit, meningkatkan rasio dorong-terhadap-berat wahana.</p>
@@ -1922,7 +1922,7 @@
   <p>Pembaca mampu menghilangkan gejala brake fade dan memotong massa tak terpegas ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Cakram rem C/SiC tahan hingga di atas $900$–$1000^\circ\text{C}$ tanpa melengkung atau kehilangan koefisien gesek, lebih ringan 50% dibanding besi cor, serta berumur pakai sangat panjang dalam pemakaian normal.</li><li>Langkah analisis utama: pasangkan dengan kampas rem komposit karbon-keramik khusus.</li><li>Titik kendali dan verifikasi: pantau massa jenis cakram (bukan hanya ketebalan) saat evaluasi keausan oksidasi.</li></ul>
+  <ul><li>Ruang lingkup konsep cakram rem karbon-keramik (c/sic) kendaraan performa tinggi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cakram rem C/SiC tahan hingga di atas $900$–$1000^\circ\text{C}$ tanpa melengkung atau kehilangan koefisien gesek, lebih ringan 50% dibanding besi cor, serta berumur pakai sangat panjang dalam pemakaian normal.</p>
@@ -1954,7 +1954,7 @@
   <p>Pembaca mampu memanfaatkan stabilitas radiasi dan ketahanan suhu tinggi SiC/SiC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Serat SiC stoikiometrik dalam matriks SiC murni memiliki penampang serapan neutron rendah serta tahan terhadap kerusakan radiasi dan suhu ekstrem sehingga dikaji untuk selongsong bahan bakar nuklir tahan kecelakaan (ATF).</li><li>Langkah analisis utama: gunakan serat SiC generasi ke-3 murni bebas oksigen berlebih.</li><li>Titik kendali dan verifikasi: evaluasi konduktivitas termal setelah iradiasi neutron tinggi.</li></ul>
+  <ul><li>Ruang lingkup konsep aplikasi energi: reaktor nuklir dan komponen pembangkit listrik serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat SiC stoikiometrik dalam matriks SiC murni memiliki penampang serapan neutron rendah serta tahan terhadap kerusakan radiasi dan suhu ekstrem sehingga dikaji untuk selongsong bahan bakar nuklir tahan kecelakaan (ATF).</p>
@@ -1986,7 +1986,7 @@
   <p>Pembaca mampu meningkatkan efisiensi energi pabrik melalui masa termal (thermal mass) rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Mengganti perlengkapan tungku baja tahan panas berat dengan CMC oksida/oksida atau SiC/SiC memangkas energi yang terbuang untuk memanaskan rak serta mencegah pelengkungan (creep sagging) pada suhu $>1100^\circ\text{C}$.</li><li>Langkah analisis utama: hitung penghematan gas/listrik dari penurunan massa perlengkapan tungku tiap siklus.</li><li>Titik kendali dan verifikasi: rancang penyangga merata untuk beban berat.</li></ul>
+  <ul><li>Ruang lingkup konsep aplikasi tungku industri: rak pembakar, rol, dan penukar panas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mengganti perlengkapan tungku baja tahan panas berat dengan CMC oksida/oksida atau SiC/SiC memangkas energi yang terbuang untuk memanaskan rak serta mencegah pelengkungan (creep sagging) pada suhu $>1100^\circ\text{C}$.</p>
@@ -2025,7 +2025,7 @@
   <p>Pembaca mampu menetapkan batas transisi rasional antara keempat kelas material.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: PMC mendominasi di bawah $200^\circ\text{C}$ karena bobot paling ringan; MMC mengisi ceruk $250$–$550^\circ\text{C}$ dengan ketahanan aus dan konduktivitas termal baik; superalloy kuat di $600$–$1050^\circ\text{C}$; CMC unggul di atas $1100^\circ\text{C}$.</li><li>Langkah analisis utama: plot persyaratan suhu puncak dan tegangan kerja komponen.</li><li>Titik kendali dan verifikasi: bandingkan densitas dan biaya di antara kandidat tersisa.</li></ul>
+  <ul><li>Ruang lingkup konsep peta pemilihan suhu layanan vs massa jenis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>PMC mendominasi di bawah $200^\circ\text{C}$ karena bobot paling ringan; MMC mengisi ceruk $250$–$550^\circ\text{C}$ dengan ketahanan aus dan konduktivitas termal baik; superalloy kuat di $600$–$1050^\circ\text{C}$; CMC unggul di atas $1100^\circ\text{C}$.</p>
@@ -2057,7 +2057,7 @@
   <p>Pembaca mampu menilai risiko bisnis sebelum mengadopsi komposit berteknologi tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: CMC SiC/SiC menuntut investasi tinggi akibat harga serat keramik kontinu serta waktu infiltrasi berminggu-minggu, sementara MMC cor (stir casting) dan superalloy konvensional memiliki rantai pasok matang dan lebih murah.</li><li>Langkah analisis utama: identifikasi jumlah pemasok aktif yang teruji untuk serat dan pelapis.</li><li>Titik kendali dan verifikasi: siapkan rencana kontinjensi bila material alternatif diperlukan.</li></ul>
+  <ul><li>Ruang lingkup konsep trade-off biaya bahan, waktu siklus, dan kematangan rantai pasok serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>CMC SiC/SiC menuntut investasi tinggi akibat harga serat keramik kontinu serta waktu infiltrasi berminggu-minggu, sementara MMC cor (stir casting) dan superalloy konvensional memiliki rantai pasok matang dan lebih murah.</p>
@@ -2089,7 +2089,7 @@
   <p>Pembaca mampu memahami pola kegagalan tiap material saat terkena benturan benda asing.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Superalloy logam mampu penyok plastis menyerap energi besar; MMC partikel lebih getas dibanding logam murni; CMC tahan patah katastrofik tetapi dapat mengalami retak matriks dan spallation EBC saat dihantam benda asing (FOD).</li><li>Langkah analisis utama: evaluasi potensi benturan serpihan atau kerikil di zona pemasangan.</li><li>Titik kendali dan verifikasi: lakukan uji dampak kecepatan rendah pada sampel berpelapis.</li></ul>
+  <ul><li>Ruang lingkup konsep perbandingan ketangguhan impak dan sensitivitas cacat serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Superalloy logam mampu penyok plastis menyerap energi besar; MMC partikel lebih getas dibanding logam murni; CMC tahan patah katastrofik tetapi dapat mengalami retak matriks dan spallation EBC saat dihantam benda asing (FOD).</p>
@@ -2121,13 +2121,13 @@
   <p>Pembaca mampu menentukan kemampuan material menyebarkan atau menahan panas lokal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Al-SiC menawarkan konduktivitas termal tinggi ($150$–$200\text{ W/m}\cdot\text{K}$) yang ideal untuk pendingin elektronik, sedangkan CMC oksida/oksida justru bersifat isolator termal untuk pelindung panas.</li><li>Langkah analisis utama: tetapkan apakah komponen berfungsi sebagai penyebar panas (heat spreader) atau penghalang panas (thermal barrier).</li><li>Titik kendali dan verifikasi: integrasikan nilai $k$ pada analisis perpindahan panas.</li></ul>
+  <ul><li>Ruang lingkup konsep kriteria konduktivitas termal dan manajemen panas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Al-SiC menawarkan konduktivitas termal tinggi ($150$–$200\text{ W/m}\cdot\text{K}$) yang ideal untuk pendingin elektronik, sedangkan CMC oksida/oksida justru bersifat isolator termal untuk pelindung panas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan apakah komponen berfungsi sebagai penyebar panas (heat spreader) atau penghalang panas (thermal barrier); 2. Periksa perubahan konduktivitas termal saat suhu naik; 3. Integrasikan nilai $k$ pada analisis perpindahan panas.</p>
+  <p>1. Tetapkan fungsi penyebar panas atau isolator termal; 2. Hitung beda suhu melintasi pelat memakai hukum Fourier $\Delta T = \frac{q \cdot t}{k}$; 3. Integrasikan nilai $k$ pada analisis perpindahan panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Fluks panas $q = 50\text{ kW/m}^2$ melintasi pelat tebal $t = 5\text{ mm}$ ($k = 180\text{ W/m}\cdot\text{K}$). Berapa beda suhunya? <em>Kunci singkat:</em> $\Delta T = \frac{50000 \times 0{,}005}{180} \approx 1{,}39^\circ\text{C}$.</p>
@@ -2153,7 +2153,7 @@
   <p>Pembaca mampu memetakan kedewasaan aplikasi MMC dan CMC dari lab hingga komersial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: MMC Al-SiC untuk rem/elektronik dan CMC SiC/SiC untuk shroud turbin telah mencapai tingkat kesiapan komersial tinggi (TRL 9), sedangkan komponen putar berbeban sentrifugal ekstrem (seperti bilah turbin CMC) masih membutuhkan validasi ketat.</li><li>Langkah analisis utama: periksa rekam jejak operasi jam terbang atau kilometer pada aplikasi serupa.</li><li>Titik kendali dan verifikasi: hindari melompati uji keandalan skala sub-komponen.</li></ul>
+  <ul><li>Ruang lingkup konsep analisis kesiapan teknologi (trl) dan risiko sertifikasi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>MMC Al-SiC untuk rem/elektronik dan CMC SiC/SiC untuk shroud turbin telah mencapai tingkat kesiapan komersial tinggi (TRL 9), sedangkan komponen putar berbeban sentrifugal ekstrem (seperti bilah turbin CMC) masih membutuhkan validasi ketat.</p>
@@ -2192,7 +2192,7 @@
   <p>Pembaca mampu mendeteksi masalah distribusi partikel yang melemahkan kekuatan lelah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada proses pengecoran MMC, partikel SiC yang menggumpal (clustering) atau mengendap meninggalkan zona miskin penguat dan rongga gas mikro yang bertindak sebagai titik awal retak dini.</li><li>Langkah analisis utama: potong sampel metalografi pada tiga ketinggian berbeda (atas, tengah, bawah) coran.</li><li>Titik kendali dan verifikasi: tolak batch bila agregasi melebihi ukuran maksimum spesifikasi.</li></ul>
+  <ul><li>Ruang lingkup konsep identifikasi cacat khas mmc: porositas, segregasi, dan aglomerasi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada proses pengecoran MMC, partikel SiC yang menggumpal (clustering) atau mengendap meninggalkan zona miskin penguat dan rongga gas mikro yang bertindak sebagai titik awal retak dini.</p>
@@ -2224,13 +2224,13 @@
   <p>Pembaca mampu memahami ketidaksempurnaan manufaktur pada CVI, MI, dan PIP.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Ketebalan lapisan yang tidak rata selama CVI menyisakan rongga besar (void) di pusat bundel serat, sementara pada proses MI kelebihan silikon cair tak bereaksi menurunkan ketahanan suhu puncak.</li><li>Langkah analisis utama: ukur densitas curah dan porositas terbuka dengan metode Archimedes.</li><li>Titik kendali dan verifikasi: verifikasi mikrostruktur melintang dengan SEM.</li></ul>
+  <ul><li>Ruang lingkup konsep cacat khas cmc: delaminasi, retak matriks, dan pengisian pori tak merata serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketebalan lapisan yang tidak rata selama CVI menyisakan rongga besar (void) di pusat bundel serat, sementara pada proses MI kelebihan silikon cair tak bereaksi menurunkan ketahanan suhu puncak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur densitas curah dan porositas terbuka dengan metode Archimedes; 2. Gunakan radiografi atau inspeksi ultrasonik guna menemukan delaminasi antar-lapis; 3. Verifikasi mikrostruktur melintang dengan SEM.</p>
+  <p>1. Ukur massa kering ($m_k$), basah vakum ($m_b$), dan terendam ($m_t$), lalu hitung porositas terbuka $P = \frac{m_b - m_k}{m_b - m_t} \times 100\%$; 2. Gunakan radiografi atau ultrasonik untuk mendeteksi delaminasi; 3. Verifikasi mikrostruktur dengan SEM.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Massa kering spesimen CMC $50{,}0\text{ g}$, massa basah setelah vakum air $53{,}0\text{ g}$, dan massa terendam $30{,}0\text{ g}$. Berapa persen porositas terbukanya? <em>Kunci singkat:</em> $\frac{53 - 50}{53 - 30}\times 100\% = \frac{3}{23}\times 100\% \approx 13{,}0\%$.</p>
@@ -2256,7 +2256,7 @@
   <p>Pembaca mampu memastikan fungsi pelindung lingkungan dan pembelok retak tepat spesifikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Ketebalan EBC yang terlalu tipis gagal menahan resesi uap air, sedangkan ketebalan berlebih memicu retak dan spallation akibat tegangan sisa termal.</li><li>Langkah analisis utama: sertakan kupon saksi dalam setiap putaran pelapisan semprot plasma.</li><li>Titik kendali dan verifikasi: rekam keseragaman di sisi melengkung komponen.</li></ul>
+  <ul><li>Ruang lingkup konsep verifikasi ketebalan lapisan ebc dan interphase serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketebalan EBC yang terlalu tipis gagal menahan resesi uap air, sedangkan ketebalan berlebih memicu retak dan spallation akibat tegangan sisa termal.</p>
@@ -2288,7 +2288,7 @@
   <p>Pembaca mampu memilih metode penapisan cacat yang efektif terhadap porositas tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Karena CMC memiliki porositas alami yang meredam gelombang ultrasonik frekuensi tinggi, frekuensi rendah atau termografi kilat (flash thermography) sering lebih efektif mendeteksi delaminasi besar dekat permukaan.</li><li>Langkah analisis utama: kalibrasi alat memakai blok acuan CMC berporositas serupa dengan cacat buatan (FBH).</li><li>Titik kendali dan verifikasi: dokumentasikan peta cacat untuk perbandingan inspeksi berikutnya.</li></ul>
+  <ul><li>Ruang lingkup konsep inspeksi ultrasonik dan termografi awal untuk struktur komposit serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena CMC memiliki porositas alami yang meredam gelombang ultrasonik frekuensi tinggi, frekuensi rendah atau termografi kilat (flash thermography) sering lebih efektif mendeteksi delaminasi besar dekat permukaan.</p>
@@ -2303,7 +2303,7 @@
   <p>Tidak membahas teori akustik gelombang Lamb secara lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Verifikasi ketebalan lapisan EBC dan interphase</em>, subbab ini menjadi fondasi langsung untuk <em>Penelusuran batch serat, prekursor, dan log tungku</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Verifikasi ketebalan lapisan EBC dan interphase</em>, subbab ini menjadi fondasi langsung untuk <em>Penelusuran batch serat, prekursor, dan log tungku</em>. <em>Sumber:</em> CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menetapkan ambang lulus ultrasonik logam murni pada komponen CMC berpori sehingga muncul alarm palsu massal.</p>
@@ -2320,7 +2320,7 @@
   <p>Pembaca mampu menjamin konsistensi produksi serta memudahkan audit kegagalan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kinerja CMC sangat sensitif terhadap riwayat pemrosesan; nomor lot serat, komposisi gas prekursor, suhu pirolisis, dan durasi siklus infiltrasi wajib tercatat lengkap per komponen.</li><li>Langkah analisis utama: beri nomor seri permanen pada permukaan luar zona non-kritis.</li><li>Titik kendali dan verifikasi: simpan laporan selama umur layanan komponen.</li></ul>
+  <ul><li>Ruang lingkup konsep penelusuran batch serat, prekursor, dan log tungku serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kinerja CMC sangat sensitif terhadap riwayat pemrosesan; nomor lot serat, komposisi gas prekursor, suhu pirolisis, dan durasi siklus infiltrasi wajib tercatat lengkap per komponen.</p>
@@ -2335,7 +2335,7 @@
   <p>Tidak membahas perangkat lunak basis data manufaktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Inspeksi ultrasonik dan termografi awal untuk struktur komposit</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip desain berbasis batas proporsional (PLS) pada CMC</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Inspeksi ultrasonik dan termografi awal untuk struktur komposit</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip desain berbasis batas proporsional (PLS) pada CMC</em>. <em>Sumber:</em> CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur komponen dari dua batch serat SiC berbeda tanpa mencatat perbedaannya pada label identifikasi.</p>
@@ -2359,7 +2359,7 @@
   <p>Pembaca mampu menghindari retak matriks terbuka pada kondisi operasi normal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Untuk komponen berumur panjang di lingkungan uap air panas, tegangan operasi kontinu dijaga di bawah nilai PLS agar retak tidak membuka jalur oksidasi menuju serat dan interphase.</li><li>Langkah analisis utama: tentukan nilai PLS minimum dari uji statistik (mis. B-basis).</li><li>Titik kendali dan verifikasi: gunakan nilai UTS hanya sebagai ketahanan beban darurat sesaat.</li></ul>
+  <ul><li>Ruang lingkup konsep prinsip desain berbasis batas proporsional (pls) pada cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk komponen berumur panjang di lingkungan uap air panas, tegangan operasi kontinu dijaga di bawah nilai PLS agar retak tidak membuka jalur oksidasi menuju serat dan interphase.</p>
@@ -2374,7 +2374,7 @@
   <p>Tidak membahas simulasi metode elemen hingga non-linier lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penelusuran batch serat, prekursor, dan log tungku</em>, subbab ini menjadi fondasi langsung untuk <em>Mengelola tegangan termal dengan ketebalan dinding tipis dan fleksibel</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penelusuran batch serat, prekursor, dan log tungku</em>, subbab ini menjadi fondasi langsung untuk <em>Mengelola tegangan termal dengan ketebalan dinding tipis dan fleksibel</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan kekuatan puncak UTS dibagi faktor keamanan kecil untuk komponen turbin yang terpapar uap air kontinu.</p>
@@ -2391,7 +2391,7 @@
   <p>Pembaca mampu meminimalkan gradien suhu melintasi ketebalan komponen CMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Tegangan termal berbanding lurus dengan gradien suhu ($\Delta T$); dinding tipis dan dudukan yang bebas memuai (compliant mounts) mengurangi beban internal akibat pemanasan tidak merata.</li><li>Langkah analisis utama: hindari perubahan ketebalan mendadak yang menciptakan titik panas lokal.</li><li>Titik kendali dan verifikasi: optimalkan jari-jari kelengkungan sudut dalam.</li></ul>
+  <ul><li>Ruang lingkup konsep mengelola tegangan termal dengan ketebalan dinding tipis dan fleksibel serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tegangan termal berbanding lurus dengan gradien suhu ($\Delta T$); dinding tipis dan dudukan yang bebas memuai (compliant mounts) mengurangi beban internal akibat pemanasan tidak merata.</p>
@@ -2423,7 +2423,7 @@
   <p>Pembaca mampu menyelaraskan arah serat utama dengan jalur tegangan terbesar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Komponen CMC tenunan 2D memiliki kekuatan tinggi di arah benang pakan dan lusi ($0^\circ/90^\circ$), tetapi jauh lebih lemah pada arah diagonal $45^\circ$ dan ketebalan (interlaminar).</li><li>Langkah analisis utama: letakkan arah beban tarik utama sejajar benang serat.</li><li>Titik kendali dan verifikasi: hindari tegangan kupas (peel) arah ketebalan.</li></ul>
+  <ul><li>Ruang lingkup konsep pertimbangan anisotropi arsitektur kain pada desain lubang dan alur serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Komponen CMC tenunan 2D memiliki kekuatan tinggi di arah benang pakan dan lusi ($0^\circ/90^\circ$), tetapi jauh lebih lemah pada arah diagonal $45^\circ$ dan ketebalan (interlaminar).</p>
@@ -2438,7 +2438,7 @@
   <p>Tidak membahas perancangan software orientasi serat otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Mengelola tegangan termal dengan ketebalan dinding tipis dan fleksibel</em>, subbab ini menjadi fondasi langsung untuk <em>Perkiraan massa jenis dan sifat efektif MMC partikel</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Mengelola tegangan termal dengan ketebalan dinding tipis dan fleksibel</em>, subbab ini menjadi fondasi langsung untuk <em>Perkiraan massa jenis dan sifat efektif MMC partikel</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan sifat mekanik CMC tenunan 2D seragam seperti pelat baja isotropik.</p>
@@ -2455,16 +2455,16 @@
   <p>Pembaca mampu membuat kalkulasi awal cepat sebelum melakukan pengujian laboratorium.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pada tahap desain awal MMC partikel (seperti Al-SiC), massa jenis dan batas bawah-atas modulus dapat diestimasi dengan cepat memakai fraksi volume dan sifat masing-masing konstituen.</li><li>Langkah analisis utama: hitung massa jenis efektif dengan rule of mixtures linear.</li><li>Titik kendali dan verifikasi: pastikan desain memiliki margin terhadap porositas manufaktur (1–3%).</li></ul>
+  <ul><li>Ruang lingkup konsep perkiraan massa jenis dan sifat efektif mmc partikel serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada tahap desain awal MMC partikel (seperti Al-SiC), massa jenis dan batas bawah-atas modulus dapat diestimasi dengan cepat memakai fraksi volume dan sifat masing-masing konstituen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung massa jenis efektif dengan rule of mixtures linear; 2. Estimasi rentang kekakuan menggunakan model pendekatan partikel; 3. Pastikan desain memiliki margin terhadap porositas manufaktur (1–3%).</p>
+  <p>1. Hitung densitas teoretis lalu koreksi terhadap porositas $V_p$ memakai $\rho_{\text{ef}} = (1 - V_p)\rho_{\text{teor}}$; 2. Estimasi rentang kekakuan menggunakan model pendekatan partikel; 3. Pastikan margin desain terhadap porositas manufaktur (1–3%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Paduan Al ($\rho = 2{,}7\text{ g/cm}^3$) ditambah 30% volume SiC ($\rho = 3{,}2\text{ g/cm}^3$) menghasilkan estimasi densitas berapa? <em>Kunci singkat:</em> $0{,}7(2{,}7) + 0{,}3(3{,}2) = 1{,}89 + 0{,}96 = 2{,}85\text{ g/cm}^3$.</p>
+  <p>Paduan Al ($\rho = 2{,}70\text{ g/cm}^3$) ditambah 30% volume SiC ($\rho = 3{,}21\text{ g/cm}^3$) memiliki densitas teoretis $2{,}853\text{ g/cm}^3$. Jika porositas coran $2{,}0\%$, berapa densitas efektifnya? <em>Kunci singkat:</em> $\rho_{\text{ef}} = (1 - 0{,}02) \times 2{,}853 \approx 2{,}796\text{ g/cm}^3$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan kopling elastoplastis elemen hingga mikro.</p>
@@ -2487,7 +2487,7 @@
   <p>Pembaca mampu menerapkan faktor reduksi realistis agar komponen aman hingga akhir umur pakai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Kekuatan uji suhu ruang kering selalu lebih tinggi daripada kondisi lapangan; insinyur wajib menerapkan faktor reduksi (knockdown factor) untuk efek suhu, kelembapan, oksidasi, dan kelelahan siklik.</li><li>Langkah analisis utama: kumpulkan data penurunan kekuatan pada suhu layanan maksimum.</li><li>Titik kendali dan verifikasi: dokumentasikan setiap asumsi margin keamanan.</li></ul>
+  <ul><li>Ruang lingkup konsep penilaian batas desain akibat degradasi lingkungan (hot-wet & oksidasi) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kekuatan uji suhu ruang kering selalu lebih tinggi daripada kondisi lapangan; insinyur wajib menerapkan faktor reduksi (knockdown factor) untuk efek suhu, kelembapan, oksidasi, dan kelelahan siklik.</p>
@@ -2502,7 +2502,7 @@
   <p>Tidak membahas pemodelan degradasi probabilistik Monte Carlo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perkiraan massa jenis dan sifat efektif MMC partikel</em>, subbab ini menjadi fondasi langsung untuk <em>Bahaya debu keramik dan serat halus (SiC, Al2O3, whisker)</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Perkiraan massa jenis dan sifat efektif MMC partikel</em>, subbab ini menjadi fondasi langsung untuk <em>Bahaya debu keramik dan serat halus (SiC, Al2O3, whisker)</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan efek penurunan kekuatan akibat oksidasi jangka panjang saat menentukan umur pakai desain turbin.</p>
@@ -2526,7 +2526,7 @@
   <p>Pembaca mampu melindungi operator dari paparan inhalasi partikel tajam dan serat mikro.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pemesinan kering MMC dan CMC menghasilkan debu abrasif halus serta serpihan serat tajam yang berisiko menyebabkan iritasi saluran napas serius dan kerusakan paru jangka panjang bila terhirup.</li><li>Langkah analisis utama: lakukan pemotongan basah (wet cutting) untuk mengikat debu di aliran air.</li><li>Titik kendali dan verifikasi: wajibkan pemakaian respirator P100 dan kacamata pelindung.</li></ul>
+  <ul><li>Ruang lingkup konsep bahaya debu keramik dan serat halus (sic, al2o3, whisker) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemesinan kering MMC dan CMC menghasilkan debu abrasif halus serta serpihan serat tajam yang berisiko menyebabkan iritasi saluran napas serius dan kerusakan paru jangka panjang bila terhirup.</p>
@@ -2558,7 +2558,7 @@
   <p>Pembaca mampu mengendalikan risiko gas beracun, korosif, dan mudah terbakar di ruang proses.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Prekursor gas CVI (seperti metiltriklorosilan/MTS dan gas $\text{H}_2$) bersifat korosif serta mudah terbakar/meledak bila bocor ke udara, sehingga menuntut scrubber gas buang dan sensor deteksi kebocoran.</li><li>Langkah analisis utama: pastikan integritas vakum dan pembersihan gas inert (nitrogen purge) sebelum membuka reaktor.</li><li>Titik kendali dan verifikasi: sediakan prosedur darurat pemadaman kebakaran kimia.</li></ul>
+  <ul><li>Ruang lingkup konsep penanganan bahan kimia berbahaya pada proses cvi dan pip serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Prekursor gas CVI (seperti metiltriklorosilan/MTS dan gas $\text{H}_2$) bersifat korosif serta mudah terbakar/meledak bila bocor ke udara, sehingga menuntut scrubber gas buang dan sensor deteksi kebocoran.</p>
@@ -2590,7 +2590,7 @@
   <p>Pembaca mampu memahami peluang pemulihan logam paduan bernilai tinggi dari skrap MMC.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Tidak seperti termoset PMC, matriks logam pada MMC secara prinsip dapat dilebur kembali; namun pemisahan partikel keramik membutuhkan proses fluks atau penyaringan khusus agar tidak mencemari tungku paduan murni.</li><li>Langkah analisis utama: pisahkan skrap pemesinan Al-SiC dari skrap aluminium murni di lantai produksi.</li><li>Titik kendali dan verifikasi: cegah panas berlebih agar reaksi $\text{Al}_4\text{C}_3$ tidak terjadi.</li></ul>
+  <ul><li>Ruang lingkup konsep daur ulang mmc melalui peleburan ulang dan pemisahan partikel serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak seperti termoset PMC, matriks logam pada MMC secara prinsip dapat dilebur kembali; namun pemisahan partikel keramik membutuhkan proses fluks atau penyaringan khusus agar tidak mencemari tungku paduan murni.</p>
@@ -2622,7 +2622,7 @@
   <p>Pembaca mampu mengidentifikasi opsi akhir masa pakai untuk limbah keramik berharga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Matriks keramik dan serat SiC sangat sulit dipisahkan ulang secara ekonomis; pendekatan praktis saat ini berfokus pada memperpanjang umur pakai lewat rekondisi EBC serta pencacahan limbah sebagai agregat tahan panas.</li><li>Langkah analisis utama: evaluasi kelayakan perbaikan dan pelapisan ulang EBC sebelum membuang komponen.</li><li>Titik kendali dan verifikasi: arahkan sisa keramik bersih sebagai pengisi refraktori suhu tinggi.</li></ul>
+  <ul><li>Ruang lingkup konsep tantangan daur ulang dan penggunaan ulang (repurpose) cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks keramik dan serat SiC sangat sulit dipisahkan ulang secara ekonomis; pendekatan praktis saat ini berfokus pada memperpanjang umur pakai lewat rekondisi EBC serta pencacahan limbah sebagai agregat tahan panas.</p>
@@ -2654,7 +2654,7 @@
   <p>Pembaca mampu menimbang energi manufaktur tungku tinggi terhadap efisiensi pemakaian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Proses CVI, MI, dan sinter suhu tinggi memakan energi listrik besar; namun di turbin pesawat, penghematan bahan bakar selama puluhan ribu jam operasi menghasilkan penghematan emisi bersih sangat besar.</li><li>Langkah analisis utama: catat konsumsi energi tungku per kilogram komponen jadi.</li><li>Titik kendali dan verifikasi: bandingkan keduanya untuk membenarkan kelayakan keberlanjutan desain.</li></ul>
+  <ul><li>Ruang lingkup konsep evaluasi dampak energi proses dan jejak karbon siklus hidup serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Proses CVI, MI, dan sinter suhu tinggi memakan energi listrik besar; namun di turbin pesawat, penghematan bahan bakar selama puluhan ribu jam operasi menghasilkan penghematan emisi bersih sangat besar.</p>
@@ -2693,7 +2693,7 @@
   <p>Pembaca mampu membentuk geometri berpendingin internal rumit tanpa cetakan mahal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Teknologi seperti laser powder bed fusion (untuk MMC) dan direct ink writing atau binder jetting (untuk preform keramik) memungkinkan pembuatan saluran kompleks yang sulit dicapai lewat pengecoran maupun tenunan konvensional.</li><li>Langkah analisis utama: evaluasi risiko keretakan termal akibat pendinginan cepat selama cetak laser.</li><li>Titik kendali dan verifikasi: rencanakan infiltrasi sekunder untuk menutup porositas cetak preform.</li></ul>
+  <ul><li>Ruang lingkup konsep manufaktur aditif (3d printing) komponen mmc dan cmc serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Teknologi seperti laser powder bed fusion (untuk MMC) dan direct ink writing atau binder jetting (untuk preform keramik) memungkinkan pembuatan saluran kompleks yang sulit dicapai lewat pengecoran maupun tenunan konvensional.</p>
@@ -2725,7 +2725,7 @@
   <p>Pembaca mampu memperpanjang umur pakai komponen di zona suhu menengah kritis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penambahan lapisan matriks fungsional berbasis boron (seperti $\text{B}_4\text{C}$ atau Si-B-C) memungkinkan oksigen yang masuk retak membentuk kaca borosilikat cair tipis yang segera menutup celah sebelum interphase rusak.</li><li>Langkah analisis utama: rancang susunan lapisan matriks bergantian yang mengandung fase self-healing.</li><li>Titik kendali dan verifikasi: pastikan viskositas kaca penutup tidak mengalir keluar dari celah.</li></ul>
+  <ul><li>Ruang lingkup konsep cmc matriks self-healing untuk penutupan retak otomatis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penambahan lapisan matriks fungsional berbasis boron (seperti $\text{B}_4\text{C}$ atau Si-B-C) memungkinkan oksigen yang masuk retak membentuk kaca borosilikat cair tipis yang segera menutup celah sebelum interphase rusak.</p>
@@ -2757,7 +2757,7 @@
   <p>Pembaca mampu mengenal batas baru material di atas $1800^\circ\text{C}$ untuk aplikasi hipersonik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Komposit berbasis $\text{ZrB}_2$-SiC dan $\text{HfB}_2$-SiC (UHTC) dirancang bertahan menghadapi panas aerodinamis ekstrem pada tepi depan kendaraan hipersonik dan nosel roket modern.</li><li>Langkah analisis utama: tinjau batas oksidasi dan stabilitas fasa di atas $1800^\circ\text{C}$.</li><li>Titik kendali dan verifikasi: gunakan hanya di zona stagnasi suhu tertinggi.</li></ul>
+  <ul><li>Ruang lingkup konsep matriks entropi tinggi dan ultra-high temperature ceramics (uhtc) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Komposit berbasis $\text{ZrB}_2$-SiC dan $\text{HfB}_2$-SiC (UHTC) dirancang bertahan menghadapi panas aerodinamis ekstrem pada tepi depan kendaraan hipersonik dan nosel roket modern.</p>
@@ -2789,7 +2789,7 @@
   <p>Pembaca mampu meningkatkan kekuatan dan konduktivitas termal dengan fraksi penguat sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penambahan penguat skala nano seperti carbon nanotube (CNT) atau graphene kurang dari 2% volume dapat mendongkrak kekuatan logam secara nyata tanpa menurunkan keuletan sebesar partikel keramik kasar.</li><li>Langkah analisis utama: atasi penggumpalan nano-penguat memakai ultrasonikasi atau ball milling berenergi tinggi.</li><li>Titik kendali dan verifikasi: validasi dispersi homogen di mikroskop elektron.</li></ul>
+  <ul><li>Ruang lingkup konsep nanokomposit matriks logam berpenguat graphene dan cnt serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penambahan penguat skala nano seperti carbon nanotube (CNT) atau graphene kurang dari 2% volume dapat mendongkrak kekuatan logam secara nyata tanpa menurunkan keuletan sebesar partikel keramik kasar.</p>
@@ -2821,7 +2821,7 @@
   <p>Pembaca mampu memprediksi sisa umur komponen CMC secara waktu nyata selama operasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Penggabungan sensor suhu serat optik/pirometer, data riwayat beban mesin, dan model penipisan EBC digital membantu operator menjadwalkan perbaikan tepat sebelum komponen mencapai batas aman.</li><li>Langkah analisis utama: integrasikan log suhu puncak dan durasi operasi ke dalam model resesi EBC.</li><li>Titik kendali dan verifikasi: tetapkan ambang peringatan dini sebelum kerusakan struktural.</li></ul>
+  <ul><li>Ruang lingkup konsep digital twin dan pemantauan kesehatan struktur suhu tinggi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penggabungan sensor suhu serat optik/pirometer, data riwayat beban mesin, dan model penipisan EBC digital membantu operator menjadwalkan perbaikan tepat sebelum komponen mencapai batas aman.</p>
@@ -2860,7 +2860,7 @@
   <p>Pembaca mampu membandingkan bobot, udara pendingin, biaya, dan risiko operasional secara utuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pergantian selubung superalloy ke SiC/SiC memangkas bobot dan udara pendingin untuk menaikkan efisiensi siklus turbin, tetapi mensyaratkan pelapisan EBC, celah ekspansi logam-keramik, dan kesiapan rantai pasok.</li><li>Langkah analisis utama: bandingkan efisiensi bahan bakar terhadap kenaikan harga beli komponen.</li><li>Titik kendali dan verifikasi: verifikasi dukungan inspeksi dan rekondisi EBC di lapangan.</li></ul>
+  <ul><li>Ruang lingkup konsep pemilihan material selubung turbin gas: superalloy vs sic/sic serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pergantian selubung superalloy ke SiC/SiC memangkas bobot dan udara pendingin untuk menaikkan efisiensi siklus turbin, tetapi mensyaratkan pelapisan EBC, celah ekspansi logam-keramik, dan kesiapan rantai pasok.</p>
@@ -2892,7 +2892,7 @@
   <p>Pembaca mampu menyeimbangkan harga murah tembaga terhadap ketahanan lelah termal solder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pelat dasar tembaga lebih murah dan lebih konduktif secara termal, tetapi beda CTE ekstrem terhadap chip silikon memicu retak solder pada siklus daya berat; Al-SiC menyelesaikan risiko kegagalan dini tersebut.</li><li>Langkah analisis utama: hitung jumlah siklus suhu daya sepanjang masa garansi alat elektronik.</li><li>Titik kendali dan verifikasi: pilih Al-SiC bila keandalan jangka panjang menjadi prioritas utama.</li></ul>
+  <ul><li>Ruang lingkup konsep pemilihan pelat dasar pendingin modul daya: tembaga vs al-sic serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pelat dasar tembaga lebih murah dan lebih konduktif secara termal, tetapi beda CTE ekstrem terhadap chip silikon memicu retak solder pada siklus daya berat; Al-SiC menyelesaikan risiko kegagalan dini tersebut.</p>
@@ -2904,7 +2904,7 @@
   <p>Umur sambungan solder naik dari 20.000 siklus (tembaga) menjadi 100.000 siklus (Al-SiC). Berapa kali lipat peningkatannya? <em>Kunci singkat:</em> $100000 / 20000 = 5$ kali lebih tahan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak merancang layout PCB maupun pasta termal modul daya.</p>
+  <p>Mekanisme dasar penyesuaian fraksi volume SiC untuk menyetel CTE pelat Al-SiC diserahkan ke Bab 5C; subbab ini berfokus murni pada trade-off biaya dan umur siklus daya melawan tembaga.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan <em>Pemilihan material selubung turbin gas: superalloy vs SiC/SiC</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa desain MMC untuk insinyur mesin</em>. <em>Sumber:</em> Clyne, T. W., &amp; Withers, P. J. (1993). <em>An Introduction to Metal Matrix Composites</em>. Cambridge University Press.</p>
@@ -2924,7 +2924,7 @@
   <p>Pembaca mampu memastikan aspek kimia, pemesinan, dan keuletan diperiksa sebelum produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Daftar periksa meliputi kesesuaian suhu kerja matriks, pencegahan reaksi antarmuka ($\text{Al}_4\text{C}_3$), batas keuletan desain, ketersediaan pahat PCD untuk pemesinan, serta pemisahan limbah daur ulang.</li><li>Langkah analisis utama: verifikasi margin suhu kerja di bawah batas pelunakan paduan.</li><li>Titik kendali dan verifikasi: konfirmasi anggaran pemesinan PCD dan rencana uji keausan.</li></ul>
+  <ul><li>Ruang lingkup konsep daftar periksa desain mmc untuk insinyur mesin serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Daftar periksa meliputi kesesuaian suhu kerja matriks, pencegahan reaksi antarmuka ($\text{Al}_4\text{C}_3$), batas keuletan desain, ketersediaan pahat PCD untuk pemesinan, serta pemisahan limbah daur ulang.</p>
@@ -2956,7 +2956,7 @@
   <p>Pembaca mampu memvalidasi seluruh mekanisme proteksi sebelum masuk tahap fabrikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Pemeriksaan wajib mencakup pemilihan serat (generasi dan ketahanan oksidasi), jenis dan ketebalan interphase lemah (BN/PyC), rute infiltrasi (CVI/MI/PIP), desain berbasis PLS, pelapisan EBC, serta penyegelan tepi potong.</li><li>Langkah analisis utama: konfirmasi suhu kerja dan kadar uap air lingkungan.</li><li>Titik kendali dan verifikasi: pastikan gambar menyertakan instruksi penyegelan tepi pasca-pemesinan.</li></ul>
+  <ul><li>Ruang lingkup konsep daftar periksa desain cmc untuk komponen panas kritis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan wajib mencakup pemilihan serat (generasi dan ketahanan oksidasi), jenis dan ketebalan interphase lemah (BN/PyC), rute infiltrasi (CVI/MI/PIP), desain berbasis PLS, pelapisan EBC, serta penyegelan tepi potong.</p>
@@ -2988,7 +2988,7 @@
   <p>Pembaca mampu merumuskan kriteria lulus/tolak kuantitatif sebelum produksi serial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Dokumen penerimaan menetapkan rentang densitas, porositas terbuka, nilai minimum PLS dan UTS, hasil pengamatan fraktografi SEM (bukti pull-out), serta ketebalan EBC pada setiap batch.</li><li>Langkah analisis utama: susun rencana sampling representatif untuk setiap siklus tungku.</li><li>Titik kendali dan verifikasi: simpan laporan hasil uji sebagai bagian dari sertifikat kesesuaian.</li></ul>
+  <ul><li>Ruang lingkup konsep dokumentasi pengujian kualifikasi dan penerimaan batch serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dokumen penerimaan menetapkan rentang densitas, porositas terbuka, nilai minimum PLS dan UTS, hasil pengamatan fraktografi SEM (bukti pull-out), serta ketebalan EBC pada setiap batch.</p>
@@ -3003,7 +3003,7 @@
   <p>Tidak membahas aspek hukum kontrak antara pemasok dan pembeli.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Daftar periksa desain CMC untuk komponen panas kritis</em>, subbab ini menjadi fondasi langsung untuk <em>Integrasi akhir lintas buku untuk rekayasa material maju</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>) &amp; CMH-17 Vol. 5 (<em>Ceramic Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Daftar periksa desain CMC untuk komponen panas kritis</em>, subbab ini menjadi fondasi langsung untuk <em>Integrasi akhir lintas buku untuk rekayasa material maju</em>. <em>Sumber:</em> ASTM C1275-18 (<em>Monotonic Tensile Behavior of Continuous Fiber-Reinforced Advanced Ceramics</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merata-ratakan hasil patahan prematur di dalam penjepit bersama data valid sehingga mutu batch tampak buruk.</p>
@@ -3020,7 +3020,7 @@
   <p>Pembaca mampu menghubungkan ilmu dasar komposit hingga aplikasi ekstrem dalam satu kesatuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Dengan memadukan konsep serat-matriks (Buku 78), polimer maju CFRP/GFRP dan sandwich (Buku 79), serta MMC dan CMC (Buku 80), insinyur memiliki peta pemilihan lengkap dari suhu kriogenik hingga melampaui $1300^\circ\text{C}$.</li><li>Langkah analisis utama: mulai setiap proyek dari daftar beban, suhu, lingkungan kimia, dan batas massa.</li><li>Titik kendali dan verifikasi: validasi keputusan lewat uji kupon dan perhitungan biaya siklus hidup.</li></ul>
+  <ul><li>Ruang lingkup konsep integrasi akhir lintas buku untuk rekayasa material maju serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan memadukan konsep serat-matriks (Buku 78), polimer maju CFRP/GFRP dan sandwich (Buku 79), serta MMC dan CMC (Buku 80), insinyur memiliki peta pemilihan lengkap dari suhu kriogenik hingga melampaui $1300^\circ\text{C}$.</p>
