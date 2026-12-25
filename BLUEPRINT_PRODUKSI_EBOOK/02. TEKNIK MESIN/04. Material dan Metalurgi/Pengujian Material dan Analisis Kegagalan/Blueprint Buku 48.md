@@ -9,7 +9,7 @@
 <p><strong>Catatan:</strong> Menjelaskan posisi strategis pengujian terpercaya dalam menjamin mutu bahan baku, keselamatan publik, dan perdagangan lintas negara.</p>
   <details>
   <summary><h3>A. Fungsi uji material di hulu, proses, dan hilir</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Fungsi uji material di hulu, proses, dan hilir.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Fungsi uji material di hulu, proses, dan hilir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan jenis pengujian dari penerimaan bahan baku, kendali proses, hingga rilis produk akhir.</p>
   <h4>Poin bahasan</h4><p>Laboratorium pengujian memverifikasi apakah sifat mekanik, kimia, dan struktur mikro komponen memenuhi spesifikasi desain sebelum dikirim ke pengguna. (Callister &amp; Rethwisch, 2018)</p>
@@ -22,7 +22,7 @@
   </details>
   <details>
   <summary><h3>B. Laboratorium pihak pertama, kedua, dan ketiga</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Laboratorium pihak pertama, kedua, dan ketiga.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Laboratorium pihak pertama, kedua, dan ketiga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan independensi, konflik kepentingan, dan tingkat pengakuan laporan antar-jenis laboratorium.</p>
   <h4>Poin bahasan</h4><p>Lab pihak pertama berada di dalam pabrik produsen, pihak kedua milik pembeli, dan pihak ketiga adalah lembaga independen eksternal. (ISO/IEC 17025:2017)</p>
@@ -35,7 +35,7 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan akreditasi, sertifikasi, dan registrasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Perbedaan akreditasi, sertifikasi, dan registrasi.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Perbedaan akreditasi, sertifikasi, dan registrasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan perbedaan antara ISO 9001 (sertifikasi sistem manajemen) dan ISO/IEC 17025 (akreditasi kompetensi teknis).</p>
   <h4>Poin bahasan</h4><p>ISO 9001 menilai konsistensi sistem manajemen mutu umum, sedangkan ISO/IEC 17025 menilai kompetensi teknis spesifik laboratorium menghasilkan data valid. (ISO/IEC 17025:2017)</p>
@@ -48,7 +48,7 @@
   </details>
   <details>
   <summary><h3>D. Pengakuan internasional melalui ILAC MRA dan APLAC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengakuan internasional melalui ILAC MRA dan APLAC.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pengakuan internasional melalui ILAC MRA dan APLAC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana prinsip 'tested once, accepted everywhere' mencegah pengujian ulang mahal di negara tujuan ekspor.</p>
   <h4>Poin bahasan</h4><p>Badan akreditasi seperti KAN menandatangani perjanjian saling pengakuan (ILAC MRA) sehingga laporan terakreditasi diakui secara global. (ISO/IEC 17025:2017)</p>
@@ -61,7 +61,7 @@
   </details>
   <details>
   <summary><h3>E. Batas cakupan buku terhadap Buku 21 (Metrologi)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Batas cakupan buku terhadap Buku 21 (Metrologi).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Batas cakupan buku terhadap Buku 21 (Metrologi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan fokus Buku 48 pada laboratorium pengujian material, bukan rincian kalibrasi instrumen metrologi umum.</p>
   <h4>Poin bahasan</h4><p>Buku 48 berfokus pada penerapan ISO/IEC 17025 untuk pengujian material (tarik, kekerasan, impak, kimia, NDT), ketertelusuran, ketidakpastian pengantar, dan pembacaan sertifikat. (ISO/IEC 17025:2017)</p>
@@ -74,7 +74,7 @@
   </details>
   <details>
   <summary><h3>F. Peta risiko kesalahan pengujian di industri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peta risiko kesalahan pengujian di industri.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Peta risiko kesalahan pengujian di industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan konsekuensi finansial dan keselamatan dari hasil uji yang bias atau terlalu tinggi/rendah (false pass/fail).</p>
   <h4>Poin bahasan</h4><p>Kesalahan ukur sebesar beberapa persen di dekat batas spesifikasi dapat meloloskan material cacat (risiko keselamatan) atau menolak lot baik (kerugian biaya). (JCGM 100:2008)</p>
@@ -92,7 +92,7 @@
 <p><strong>Catatan:</strong> Membedah struktur klausul standar internasional ISO/IEC 17025:2017 sebagai fondasi kompetensi laboratorium.</p>
   <details>
   <summary><h3>A. Evolusi ISO/IEC 17025 dari edisi 2005 ke 2017</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evolusi ISO/IEC 17025 dari edisi 2005 ke 2017.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Evolusi ISO/IEC 17025 dari edisi 2005 ke 2017.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pergeseran dari dokumen preskriptif menuju pendekatan berbasis proses dan pemikiran berbasis risiko.</p>
   <h4>Poin bahasan</h4><p>Edisi 2017 menyelaraskan struktur klausul dengan ISO 9001, menekankan teknologi informasi digital, serta menghilangkan kewajiban manual mutu tunggal kaku. (ISO/IEC 17025:2017)</p>
@@ -105,7 +105,7 @@
   </details>
   <details>
   <summary><h3>B. Klausul 4: Persyaratan umum (ketidakberpihakan dan kerahasiaan)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Klausul 4: Persyaratan umum (ketidakberpihakan dan kerahasiaan).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Klausul 4: Persyaratan umum (ketidakberpihakan dan kerahasiaan).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kewajiban lab menjaga independensi keputusan dan melindungi data serta sampel milik pelanggan.</p>
   <h4>Poin bahasan</h4><p>Laboratorium wajib mengidentifikasi risiko ketidakberpihakan secara berkelanjutan dan menjaga kerahasiaan hasil uji pelanggan kecuali diwajibkan hukum. (ISO/IEC 17025:2017)</p>
@@ -118,7 +118,7 @@
   </details>
   <details>
   <summary><h3>C. Klausul 5: Persyaratan struktural dan tanggung jawab</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Klausul 5: Persyaratan struktural dan tanggung jawab.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Klausul 5: Persyaratan struktural dan tanggung jawab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan status badan hukum, definisi ruang lingkup layanan, serta kejelasan struktur manajemen mutu dan teknis.</p>
   <h4>Poin bahasan</h4><p>Laboratorium harus merupakan entitas hukum yang bertanggung jawab atas kegiatan ujinya dan menetapkan personel dengan wewenang penuh menjaga integritas sistem. (ISO/IEC 17025:2017)</p>
@@ -131,7 +131,7 @@
   </details>
   <details>
   <summary><h3>D. Ringkasan Klausul 6, 7, dan 8</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Ringkasan Klausul 6, 7, dan 8.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Ringkasan Klausul 6, 7, dan 8.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami keterkaitan sumber daya (Klausul 6), proses teknis (Klausul 7), dan sistem manajemen (Klausul 8).</p>
   <h4>Poin bahasan</h4><p>Kompetensi teknis memerlukan personel terlatih, alat terkalibrasi, metode valid, pelaporan akurat, serta audit internal berkala. (ISO/IEC 17025:2017)</p>
@@ -144,7 +144,7 @@
   </details>
   <details>
   <summary><h3>E. Membaca lampiran ruang lingkup akreditasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Membaca lampiran ruang lingkup akreditasi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Membaca lampiran ruang lingkup akreditasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih kemampuan memeriksa nomor metode uji, rentang ukur, dan CMC pada sertifikat akreditasi.</p>
   <h4>Poin bahasan</h4><p>Status terakreditasi hanya berlaku untuk kombinasi spesifik bahan uji, metode/standar, dan rentang kemampuan yang tercantum di lampiran resmi. (ISO/IEC 17025:2017)</p>
@@ -162,7 +162,7 @@
 <p><strong>Catatan:</strong> Mengulas peran Komite Akreditasi Nasional (KAN), tahapan proses akreditasi, dan pemeliharaan status.</p>
   <details>
   <summary><h3>A. Peran dan kedudukan KAN dalam sistem mutu nasional</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peran dan kedudukan KAN dalam sistem mutu nasional.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Peran dan kedudukan KAN dalam sistem mutu nasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami fungsi KAN di bawah kerangka hukum standardisasi nasional dan pengakuan internasional.</p>
   <h4>Poin bahasan</h4><p>Komite Akreditasi Nasional (KAN) menyelenggarakan akreditasi lembaga penilaian kesesuaian di Indonesia berdasarkan ISO/IEC 17011 dan perjanjian ILAC/IAF. (ISO/IEC 17011:2017)</p>
@@ -175,7 +175,7 @@
   </details>
   <details>
   <summary><h3>B. Tahapan pengajuan hingga terbitnya sertifikat akreditasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tahapan pengajuan hingga terbitnya sertifikat akreditasi.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Tahapan pengajuan hingga terbitnya sertifikat akreditasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan alur permohonan, audit kecukupan dokumen, asesmen lapangan, penutupan temuan, hingga keputusan komite.</p>
   <h4>Poin bahasan</h4><p>Proses akreditasi mencakup verifikasi berkas, penyaksian langsung pengujian di lab (witnessing), serta pembuktian tindakan korektif atas ketidaksesuaian. (ISO/IEC 17011:2017)</p>
@@ -188,7 +188,7 @@
   </details>
   <details>
   <summary><h3>C. Surveilans berkala, asesmen ulang, dan perluasan lingkup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Surveilans berkala, asesmen ulang, dan perluasan lingkup.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Surveilans berkala, asesmen ulang, dan perluasan lingkup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana status akreditasi dijaga agar tetap kompeten sepanjang siklus hidup sertifikat.</p>
   <h4>Poin bahasan</h4><p>Akreditasi bukan pencapaian sekali seumur hidup; lab wajib menjalani kunjungan surveilans berkala serta asesmen ulang saat masa berlaku mendekati habis. (ISO/IEC 17011:2017)</p>
@@ -201,7 +201,7 @@
   </details>
   <details>
   <summary><h3>D. Penggunaan simbol akreditasi KAN yang benar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Penggunaan simbol akreditasi KAN yang benar.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Penggunaan simbol akreditasi KAN yang benar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali aturan pemasangan logo KAN pada laporan uji, penawaran harga, dan materi promosi.</p>
   <h4>Poin bahasan</h4><p>Simbol akreditasi tidak boleh disalahgunakan seolah-olah KAN mengesahkan produk fisik, melainkan hanya kompetensi lab melakukan pengujian tertentu. (ISO/IEC 17025:2017)</p>
@@ -214,7 +214,7 @@
   </details>
   <details>
   <summary><h3>E. Tantangan umum laboratorium di Indonesia</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tantangan umum laboratorium di Indonesia.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tantangan umum laboratorium di Indonesia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kendala biaya kalibrasi, ketersediaan uji profisiensi, dan regenerasi analis kompeten.</p>
   <h4>Poin bahasan</h4><p>Keterbatasan penyedia uji profisiensi lokal untuk uji material khusus serta biaya perawatan mesin uji besar sering menjadi tantangan lab kampus dan industri menengah. (Callister &amp; Rethwisch, 2018)</p>
@@ -232,7 +232,7 @@
 <p><strong>Catatan:</strong> Membedah Klausul 6 ISO/IEC 17025 untuk memastikan manusia, ruang uji, dan peralatan mendukung data yang valid.</p>
   <details>
   <summary><h3>A. Kompetensi, pelatihan, dan otorisasi personel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kompetensi, pelatihan, dan otorisasi personel.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Kompetensi, pelatihan, dan otorisasi personel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun kriteria kompetensi teknisi uji tarik, analis kimia, dan penyelia pengesah laporan.</p>
   <h4>Poin bahasan</h4><p>Ijazah saja tidak cukup; lab wajib memiliki bukti pelatihan, penyaksian praktik, serta surat otorisasi tertulis untuk tiap metode uji yang dipegang personel. (ISO/IEC 17025:2017)</p>
@@ -245,7 +245,7 @@
   </details>
   <details>
   <summary><h3>B. Kondisi akomodasi dan lingkungan pengujian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kondisi akomodasi dan lingkungan pengujian.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Kondisi akomodasi dan lingkungan pengujian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengaruh suhu ruang, kelembapan, getaran, dan kebersihan terhadap hasil uji material.</p>
   <h4>Poin bahasan</h4><p>Pengujian polimer, kalibrasi ekstensiometer, dan penimbangan mikro sangat peka terhadap fluktuasi suhu maupun getaran lantai gedung. (ISO/IEC 17025:2017)</p>
@@ -258,7 +258,7 @@
   </details>
   <details>
   <summary><h3>C. Pengelolaan siklus hidup peralatan uji</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengelolaan siklus hidup peralatan uji.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pengelolaan siklus hidup peralatan uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan langkah pemilihan, verifikasi awal, identifikasi unik, perawatan, dan penanganan alat rusak.</p>
   <h4>Poin bahasan</h4><p>Setiap alat pengukur harus memiliki label status kalibrasi, riwayat perbaikan, serta prosedur kerja aman agar tidak dipakai saat menyimpang. (ISO/IEC 17025:2017)</p>
@@ -271,7 +271,7 @@
   </details>
   <details>
   <summary><h3>D. Pengendalian produk dan jasa dari pemasok eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengendalian produk dan jasa dari pemasok eksternal.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pengendalian produk dan jasa dari pemasok eksternal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan syarat seleksi penyedia jasa kalibrasi, bahan acuan bersertifikat (CRM), dan lab subkontrak.</p>
   <h4>Poin bahasan</h4><p>Mutu hasil uji sangat bergantung pada mutu bahan habis pakai, gas kemurnian tinggi, blok uji kekerasan, dan kompetensi lab kalibrasi rekanan. (ISO/IEC 17025:2017)</p>
@@ -284,7 +284,7 @@
   </details>
   <details>
   <summary><h3>E. Penanganan dan penyimpanan sampel uji</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Penanganan dan penyimpanan sampel uji.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Penanganan dan penyimpanan sampel uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah tertukarnya, rusaknya, atau berubahnya sifat spesimen sejak diterima hingga dibuang.</p>
   <h4>Poin bahasan</h4><p>Setiap benda uji wajib diberi kode identitas tunggal dan disimpan pada kondisi lingkungan yang menjaga integritas permukaannya dari korosi atau deformasi. (ISO/IEC 17025:2017)</p>
@@ -302,7 +302,7 @@
 <p><strong>Catatan:</strong> Menjelaskan rantai kalibrasi tak terputus ke satuan SI, lembaga metrologi nasional, dan bahan acuan bersertifikat.</p>
   <details>
   <summary><h3>A. Definisi resmi ketertelusuran metrologi (VIM)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Definisi resmi ketertelusuran metrologi (VIM).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Definisi resmi ketertelusuran metrologi (VIM).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengartikan ketertelusuran sebagai rantai kalibrasi tak terputus yang masing-masing menyumbang ketidakpastian ukur.</p>
   <h4>Poin bahasan</h4><p>Suatu hasil uji dinyatakan tertelusur ke SI apabila dihubungkan melalui serangkaian perbandingan terdokumentasi hingga standar internasional dengan ketidakpastian tercatat. (JCGM 100:2008; ISO/IEC 17025:2017)</p>
@@ -315,7 +315,7 @@
   </details>
   <details>
   <summary><h3>B. Peran lembaga metrologi nasional (NMI / SNSU-BSN)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peran lembaga metrologi nasional (NMI / SNSU-BSN).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Peran lembaga metrologi nasional (NMI / SNSU-BSN).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami fungsi standar nasional satuan ukuran dalam menjaga keseragaman pengukuran di seluruh negeri.</p>
   <h4>Poin bahasan</h4><p>SNSU-BSN memelihara standar nasional massa, panjang, gaya, dan suhu di Indonesia yang saling dibandingkan dengan negara lain lewat CIPM MRA. (ISO/IEC 17025:2017)</p>
@@ -328,7 +328,7 @@
   </details>
   <details>
   <summary><h3>C. Kalibrasi internal versus kalibrasi eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kalibrasi internal versus kalibrasi eksternal.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Kalibrasi internal versus kalibrasi eksternal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kapan lab uji harus mengirim alat keluar dan kapan dapat memverifikasi alatnya sendiri.</p>
   <h4>Poin bahasan</h4><p>Kalibrasi eksternal wajib diserahkan ke lab terakreditasi untuk standar acuan utama, sedangkan pengecekan rutin menggunakan blok standar dapat dilakukan internal. (ISO/IEC 17025:2017)</p>
@@ -341,7 +341,7 @@
   </details>
   <details>
   <summary><h3>D. Bahan acuan bersertifikat (CRM) pada pengujian kimia dan kekerasan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Bahan acuan bersertifikat (CRM) pada pengujian kimia dan kekerasan.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Bahan acuan bersertifikat (CRM) pada pengujian kimia dan kekerasan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran CRM sebagai penjamin ketertelusuran ketika instrumen tidak dikalibrasi secara fisik langsung.</p>
   <h4>Poin bahasan</h4><p>Pada spektrometer OES, XRF, atau uji kekerasan, ketertelusuran dibangun lewat pembacaan sampel CRM yang komposisi atau kekerasannya diketahui pasti. (ISO/IEC 17025:2017)</p>
@@ -354,7 +354,7 @@
   </details>
   <details>
   <summary><h3>E. Menghitung koreksi drift dan membaca sertifikat kalibrasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Menghitung koreksi drift dan membaca sertifikat kalibrasi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Menghitung koreksi drift dan membaca sertifikat kalibrasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mempraktikkan pengambilan nilai koreksi dan ketidakpastian dari sertifikat kalibrasi ke perhitungan hasil uji.</p>
   <h4>Poin bahasan</h4><p>Jika sertifikat menunjukkan kesalahan sistematis (koreksi) sebesar -0,5 N pada beban 100 N, nilai koreksi tersebut harus diperhitungkan saat evaluasi hasil uji. (JCGM 100:2008)</p>
@@ -372,7 +372,7 @@
 <p><strong>Catatan:</strong> Membedakan verifikasi metode standar versus validasi metode modifikasi atau buatan sendiri sesuai Klausul 7.2.</p>
   <details>
   <summary><h3>A. Hirarki pemilihan metode uji standar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Hirarki pemilihan metode uji standar.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Hirarki pemilihan metode uji standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan urutan prioritas pemilihan metode dari standar internasional, regional, nasional, hingga publikasi teknis.</p>
   <h4>Poin bahasan</h4><p>Utamakan standar terbaru seperti ISO, ASTM, atau SNI yang sesuai dengan kebutuhan pelanggan dan rentang ukur material. (ISO/IEC 17025:2017)</p>
@@ -385,7 +385,7 @@
   </details>
   <details>
   <summary><h3>B. Verifikasi metode standar sebelum digunakan rutin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Verifikasi metode standar sebelum digunakan rutin.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Verifikasi metode standar sebelum digunakan rutin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa laboratorium mampu menjalankan metode baku (ASTM/ISO) sesuai batas kinerjanya sendiri.</p>
   <h4>Poin bahasan</h4><p>Verifikasi tidak menguji ulang keabsahan teori standar, melainkan membuktikan personel, alat, dan lingkungan lab kita mampu mencapai akurasi serta presisi standar. (ISO/IEC 17025:2017)</p>
@@ -398,20 +398,20 @@
   </details>
   <details>
   <summary><h3>C. Validasi metode non-standar dan modifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Validasi metode non-standar dan modifikasi.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Validasi metode non-standar dan modifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun rencana validasi penuh apabila metode dikembangkan sendiri atau keluar dari ruang lingkup standar.</p>
   <h4>Poin bahasan</h4><p>Parameter validasi mencakup selektivitas, batas deteksi (LOD), batas kuantifikasi (LOQ), rentang kerja, ketangguhan (robustness), bias, dan ketidakpastian. (ISO/IEC 17025:2017)</p>
   <h4>Definisi &amp; notasi</h4><p>LOD = 3×s_0; LOQ = 10×s_0 (pendekatan dasar kimia).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Definisikan tujuan kinerja metode. 2. Uji setiap parameter kinerja dengan bahan acuan atau perbandingan metode baku. 3. Terbitkan laporan validasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika lab memodifikasi geometri spesimen uji tarik menjadi ukuran mini untuk mengambil sampel dari dinding pipa tipis, metode tersebut wajib divalidasi kesetaraannya terhadap spesimen standar. Hitung estimasi LOD dan LOQ jika simpangan baku blanko s_0 = 0,02 ppm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika lab memodifikasi geometri spesimen uji tarik menjadi ukuran mini untuk mengambil sampel dari dinding pipa tipis, metode tersebut wajib divalidasi kesetaraannya terhadap spesimen standar. Contoh terhitung: jika simpangan baku 10 pengukuran blanko adalah s_0 = 0,01 ppm, maka LOD = 3 × 0,01 = 0,03 ppm dan LOQ = 10 × 0,01 = 0,10 ppm. Hitung estimasi LOD dan LOQ apabila s_0 = 0,02 ppm.</p>
   <h4>Batas Cakupan</h4><p>Konsep dasar Klausul 7.2.2.</p>
   <h4>Keterkaitan</h4><p>Melengkapi verifikasi Bab 6B.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim metode modifikasi buatan sendiri sebagai metode standar murni.</p>
   </details>
   <details>
   <summary><h3>D. Pengendalian dokumen dan instruksi kerja (IK)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengendalian dokumen dan instruksi kerja (IK).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Pengendalian dokumen dan instruksi kerja (IK).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan setiap teknisi selalu mengakses versi terbaru SOP dan metode standar yang sah.</p>
   <h4>Poin bahasan</h4><p>Dokumen kedaluwarsa harus segera ditarik atau diberi cap khusus agar tidak menimbulkan salah prosedur pengujian di lantai laboratorium. (ISO/IEC 17025:2017)</p>
@@ -424,7 +424,7 @@
   </details>
   <details>
   <summary><h3>E. Penanganan deviasi dan pengecualian pelanggan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Penanganan deviasi dan pengecualian pelanggan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Penanganan deviasi dan pengecualian pelanggan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur prosedur apabila kondisi pengujian terpaksa menyimpang dari metode standar yang disepakati.</p>
   <h4>Poin bahasan</h4><p>Setiap penyimpangan metode hanya boleh dilakukan apabila dijustifikasi secara teknis, disetujui pelanggan, dan ditulis terang-terangan dalam laporan hasil uji. (ISO/IEC 17025:2017)</p>
@@ -442,7 +442,7 @@
 <p><strong>Catatan:</strong> Mengidentifikasi sumber bias dan variasi paling umum pada uji tarik, kekerasan, impak, dan analisis kimia.</p>
   <details>
   <summary><h3>A. Uji tarik logam (ASTM E8 / ISO 6892-1)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji tarik logam (ASTM E8 / ISO 6892-1).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Uji tarik logam (ASTM E8 / ISO 6892-1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pengaruh penyelarasan grip, selip ekstensiometer, laju regangan, dan kesalahan ukur luas penampang.</p>
   <h4>Poin bahasan</h4><p>Kesalahan ukur diameter spesimen sebesar 1% akan menimbulkan kesalahan luas penampang dan tegangan sekitar 2%. (Callister &amp; Rethwisch, 2018)</p>
@@ -455,7 +455,7 @@
   </details>
   <details>
   <summary><h3>B. Uji kekerasan (Rockwell, Vickers, Brinell)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji kekerasan (Rockwell, Vickers, Brinell).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Uji kekerasan (Rockwell, Vickers, Brinell).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menelaah pengaruh jarak antar-lekukan, ketebalan minimum sampel, dan kekasaran permukaan.</p>
   <h4>Poin bahasan</h4><p>Jarak lekukan terlalu dekat dengan tepi atau lekukan lama memicu efek pengerasan kerja lokal yang menaikkan pembacaan kekerasan secara keliru. (Callister &amp; Rethwisch, 2018)</p>
@@ -468,7 +468,7 @@
   </details>
   <details>
   <summary><h3>C. Uji impak Charpy (ASTM E23 / ISO 148-1)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji impak Charpy (ASTM E23 / ISO 148-1).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Uji impak Charpy (ASTM E23 / ISO 148-1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi sensitivitas hasil impak terhadap geometri takik (notch), suhu spesimen, dan waktu transfer.</p>
   <h4>Poin bahasan</h4><p>Pemindahan spesimen dari bak pendingin (-40 °C) ke landasan pukul yang lebih dari 5 detik dapat menaikkan suhu sampel melewati transisi ulet-getas. (Callister &amp; Rethwisch, 2018)</p>
@@ -481,7 +481,7 @@
   </details>
   <details>
   <summary><h3>D. Analisis komposisi kimia (OES dan XRF)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Analisis komposisi kimia (OES dan XRF).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Analisis komposisi kimia (OES dan XRF).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengaruh preparasi permukaan, segresi logam, dan efek matriks pada pembacaan unsur paduan.</p>
   <h4>Poin bahasan</h4><p>Lapisan kerak oksida atau kontaminan minyak di permukaan baja memicu pembacaan karbon dan unsur ringan yang sangat tidak akurat pada OES. (Callister &amp; Rethwisch, 2018)</p>
@@ -494,7 +494,7 @@
   </details>
   <details>
   <summary><h3>E. Pemeriksaan metalografi dan ukuran butir</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pemeriksaan metalografi dan ukuran butir.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Pemeriksaan metalografi dan ukuran butir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mewaspadai artefak pemotongan, pemolesan, serta salah interpretasi etsa saat mengukur ukuran butir ASTM E112.</p>
   <h4>Poin bahasan</h4><p>Panas berlebih saat pemotongan sampel dapat mengubah mikrostruktur asli baja, sedangkan etsa kurang lama menyamarkan batas butir. (Callister &amp; Rethwisch, 2018)</p>
@@ -512,7 +512,7 @@
 <p><strong>Catatan:</strong> Membahas pemantauan mutu berkelanjutan (Klausul 7.7) lewat peta kendali, uji banding antar-lab, dan z-score.</p>
   <details>
   <summary><h3>A. Pemantauan mutu internal dan peta kendali</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pemantauan mutu internal dan peta kendali.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Pemantauan mutu internal dan peta kendali.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penggunaan sampel kendali (check sample) berkala untuk mendeteksi tren drift alat sejak dini.</p>
   <h4>Poin bahasan</h4><p>Grafik kendali (I-MR atau X-bar/R) memantau apakah hasil uji harian masih berada dalam batas kendali statistik (+/- 2s peringatan, +/- 3s tindakan). (ISO/IEC 17025:2017)</p>
@@ -525,7 +525,7 @@
   </details>
   <details>
   <summary><h3>B. Uji profisiensi (PT) dan uji banding antar-laboratorium (ILC)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Uji profisiensi (PT) dan uji banding antar-laboratorium (ILC).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Uji profisiensi (PT) dan uji banding antar-laboratorium (ILC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami fungsi perbandingan eksternal antar-lab terakreditasi sebagai bukti objektif kompetensi teknis.</p>
   <h4>Poin bahasan</h4><p>Uji profisiensi (ISO/IEC 17043) menguji sampel identik oleh banyak laboratorium secara buta (blind) untuk mendeteksi bias sistematis tersembunyi. (ISO/IEC 17025:2017)</p>
@@ -538,7 +538,7 @@
   </details>
   <details>
   <summary><h3>C. Menghitung dan menafsirkan nilai z-score</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Menghitung dan menafsirkan nilai z-score.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Menghitung dan menafsirkan nilai z-score.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan rumus z-score untuk menilai kelulusan kinerja laboratorium pada uji profisiensi.</p>
   <h4>Poin bahasan</h4><p>Nilai z-score mengukur seberapa jauh hasil lab x dari nilai acuan X dibandingkan simpangan baku penilaian sigma_p. (ISO/IEC 17025:2017)</p>
@@ -551,7 +551,7 @@
   </details>
   <details>
   <summary><h3>D. Skor En untuk perbandingan berbasis ketidakpastian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Skor En untuk perbandingan berbasis ketidakpastian.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Skor En untuk perbandingan berbasis ketidakpastian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan skor En yang menyandingkan selisih nilai terhadap gabungan ketidakpastian diperluas.</p>
   <h4>Poin bahasan</h4><p>Berbeda dari z-score yang memakai sigma_p penyelenggara, skor En mengevaluasi apakah selisih hasil masih tertutup oleh klaim ketidakpastian lab U_lab. (JCGM 100:2008)</p>
@@ -564,7 +564,7 @@
   </details>
   <details>
   <summary><h3>E. Tindak lanjut bila hasil PT/QC gagal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tindak lanjut bila hasil PT/QC gagal.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tindak lanjut bila hasil PT/QC gagal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan analisis akar masalah (CAPA) ketika grafik kendali menyimpang atau z-score tidak memuaskan.</p>
   <h4>Poin bahasan</h4><p>Setiap hasil di luar batas wajib memicu penahanan laporan terdampak, penyelidikan teknis (alat, metode, personel), koreksi, dan uji ulang bila perlu. (ISO/IEC 17025:2017)</p>
@@ -582,7 +582,7 @@
 <p><strong>Catatan:</strong> Memperkenalkan perbedaan galat vs ketidakpastian, evaluasi Tipe A dan Tipe B, serta distribusi probabilitas menurut JCGM 100:2008.</p>
   <details>
   <summary><h3>A. Perbedaan kesalahan (error), akurasi, presisi, dan ketidakpastian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Perbedaan kesalahan (error), akurasi, presisi, dan ketidakpastian.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Perbedaan kesalahan (error), akurasi, presisi, dan ketidakpastian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan galat sesaat yang nilainya tak pernah diketahui persis dari parameter sebaran ketidakpastian.</p>
   <h4>Poin bahasan</h4><p>Ketidakpastian pengukuran adalah parameter non-negatif yang mencirikan sebaran nilai yang secara masuk akal dapat dikaitkan dengan besaran ukur (measurand). (JCGM 100:2008)</p>
@@ -595,7 +595,7 @@
   </details>
   <details>
   <summary><h3>B. Evaluasi ketidakpastian Tipe A (statistik berulang)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evaluasi ketidakpastian Tipe A (statistik berulang).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Evaluasi ketidakpastian Tipe A (statistik berulang).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung simpangan baku rata-rata eksperimen dari serangkaian pembacaan berulang.</p>
   <h4>Poin bahasan</h4><p>Tipe A dihitung secara statistik dari data seri pengamatan berulang (repeatability) menggunakan simpangan baku sampel dibagi akar jumlah pengamatan. (JCGM 100:2008)</p>
@@ -608,7 +608,7 @@
   </details>
   <details>
   <summary><h3>C. Evaluasi ketidakpastian Tipe B (sumber non-statistik)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evaluasi ketidakpastian Tipe B (sumber non-statistik).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Evaluasi ketidakpastian Tipe B (sumber non-statistik).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah data sertifikat kalibrasi, resolusi alat, dan spesifikasi pabrik menjadi ketidakpastian baku.</p>
   <h4>Poin bahasan</h4><p>Tipe B dievaluasi dari sumber informasi selain pengulangan langsung, memakai pembagi distribusi yang sesuai (normal, persegi panjang, atau segitiga). (JCGM 100:2008)</p>
@@ -621,7 +621,7 @@
   </details>
   <details>
   <summary><h3>D. Menentukan model pengukuran dan diagram tulang ikan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Menentukan model pengukuran dan diagram tulang ikan.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Menentukan model pengukuran dan diagram tulang ikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan seluruh faktor yang memengaruhi besaran ukur melalui persamaan matematis dan diagram sebab-akibat.</p>
   <h4>Poin bahasan</h4><p>Semua komponen ketidakpastian (beban, diameter, suhu, resolusi, repeatability) dapat ditelusuri dengan jelas lewat persamaan dasar y = f(x_1, x_2, ...). (JCGM 100:2008)</p>
@@ -634,7 +634,7 @@
   </details>
   <details>
   <summary><h3>E. Ketidakpastian baku gabungan (u_c) dan diperluas (U)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Ketidakpastian baku gabungan (u_c) dan diperluas (U).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Ketidakpastian baku gabungan (u_c) dan diperluas (U).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan seluruh komponen Tipe A dan Tipe B memakai aturan perambatan ketidakpastian dan mengalikannya dengan faktor cakupan k.</p>
   <h4>Poin bahasan</h4><p>Komponen independen digabung melalui akar jumlah kuadrat (RSS), lalu dikalikan faktor cakupan k ≈ 2 untuk tingkat kepercayaan sekitar 95%. (JCGM 100:2008)</p>
@@ -652,7 +652,7 @@
 <p><strong>Catatan:</strong> Mempraktikkan perhitungan anggaran ketidakpastian langkah demi langkah pada uji tarik, kekerasan, dan dimensi.</p>
   <details>
   <summary><h3>A. Bentuk tabel anggaran ketidakpastian (uncertainty budget)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Bentuk tabel anggaran ketidakpastian (uncertainty budget).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Bentuk tabel anggaran ketidakpastian (uncertainty budget).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun komponen, distribusi, pembagi, derajat bebas, koefisien sensitivitas, dan kontribusi kuadrat dalam satu tabel rapi.</p>
   <h4>Poin bahasan</h4><p>Tabel anggaran memperlihatkan secara visual komponen mana yang paling mendominasi ketidakpastian akhir sehingga memudahkan peningkatan mutu alat. (JCGM 100:2008)</p>
@@ -665,7 +665,7 @@
   </details>
   <details>
   <summary><h3>B. Contoh terhitung anggaran uji kuat tarik baja</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Contoh terhitung anggaran uji kuat tarik baja.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Contoh terhitung anggaran uji kuat tarik baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung ketidakpastian diperluas tegangan tarik R_m = 4×F / (pi×d^2) dari data kalibrasi beban dan mikrometer.</p>
   <h4>Poin bahasan</h4><p>Untuk model perkalian/pembagian, ketidakpastian relatif kuadrat dapat dijumlahkan langsung: (u_R/R)^2 = (u_F/F)^2 + (2×u_d/d)^2. (JCGM 100:2008)</p>
@@ -678,7 +678,7 @@
   </details>
   <details>
   <summary><h3>C. Contoh terhitung uji dimensi dan luas penampang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Contoh terhitung uji dimensi dan luas penampang.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Contoh terhitung uji dimensi dan luas penampang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung ketidakpastian baku gabungan pengukuran panjang dan lebar pelat persegi untuk spesimen tarik pelat.</p>
   <h4>Poin bahasan</h4><p>Untuk model luas A = w × t, ketidakpastian relatif memenuhi (u_A/A)^2 = (u_w/w)^2 + (u_t/t)^2. (JCGM 100:2008)</p>
@@ -691,7 +691,7 @@
   </details>
   <details>
   <summary><h3>D. Derajat bebas efektif (Welch-Satterthwaite) singkat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Derajat bebas efektif (Welch-Satterthwaite) singkat.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Derajat bebas efektif (Welch-Satterthwaite) singkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami kapan faktor cakupan k tidak tepat bernilai 2,0 akibat jumlah pengulangan sangat sedikit.</p>
   <h4>Poin bahasan</h4><p>Bila komponen dominan bertipe A dengan sampel sedikit (n = 3 atau 4), distribusi Student-t memberi nilai faktor cakupan k lebih besar dari 2,0. (JCGM 100:2008)</p>
@@ -704,7 +704,7 @@
   </details>
   <details>
   <summary><h3>E. Aturan pembulatan dan pelaporan angka penting</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Aturan pembulatan dan pelaporan angka penting.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Aturan pembulatan dan pelaporan angka penting.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menstandarkan cara menulis nilai hasil uji dan nilai ketidakpastian agar konsisten secara ilmiah.</p>
   <h4>Poin bahasan</h4><p>Ketidakpastian diperluas U umumnya dibulatkan ke 1 atau 2 angka penting, dan hasil ukur y diselaraskan ke digit desimal yang sama. (JCGM 100:2008)</p>
@@ -722,7 +722,7 @@
 <p><strong>Catatan:</strong> Melatih kemampuan membaca Mill Test Certificate (MTC), laporan lab terakreditasi, dan pernyataan lulus/gagal (decision rule).</p>
   <details>
   <summary><h3>A. Elemen wajib laporan uji menurut ISO/IEC 17025 (Klausul 7.8)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Elemen wajib laporan uji menurut ISO/IEC 17025 (Klausul 7.8).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Elemen wajib laporan uji menurut ISO/IEC 17025 (Klausul 7.8).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa daftar informasi wajib agar sebuah laporan pengujian sah secara teknis dan audit.</p>
   <h4>Poin bahasan</h4><p>Laporan harus memuat judul, identitas lab, pelanggan, kode sampel, metode uji, tanggal terima/uji, hasil beserta satuan, identitas pengesah, dan ketidakpastian bila relevan. (ISO/IEC 17025:2017)</p>
@@ -735,7 +735,7 @@
   </details>
   <details>
   <summary><h3>B. Membaca Mill Test Certificate (MTC EN 10204 2.2 vs 3.1 vs 3.2)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Membaca Mill Test Certificate (MTC EN 10204 2.2 vs 3.1 vs 3.2).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Membaca Mill Test Certificate (MTC EN 10204 2.2 vs 3.1 vs 3.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sertifikat berdasarkan data tipikal pabrik, hasil lot aktual, dan verifikasi independen pihak ketiga.</p>
   <h4>Poin bahasan</h4><p>EN 10204 3.1 memuat hasil uji aktual lot pengiriman yang disahkan perwakilan independen pabrik, sedangkan 3.2 turut ditandatangani inspektor eksternal. (Callister &amp; Rethwisch, 2018)</p>
@@ -748,7 +748,7 @@
   </details>
   <details>
   <summary><h3>C. Pernyataan kesesuaian dan aturan keputusan (guard banding)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pernyataan kesesuaian dan aturan keputusan (guard banding).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pernyataan kesesuaian dan aturan keputusan (guard banding).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana ketidakpastian memengaruhi vonis LULUS atau GAGAL di dekat batas spesifikasi.</p>
   <h4>Poin bahasan</h4><p>Menurut Klausul 7.8.6, setiap pernyataan 'memenuhi standar' wajib menyatakan aturan keputusan (simple acceptance atau guard banding) yang disepakati. (ISO/IEC 17025:2017)</p>
@@ -761,7 +761,7 @@
   </details>
   <details>
   <summary><h3>D. Tanda tangan elektronik, revisi, dan amandemen laporan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tanda tangan elektronik, revisi, dan amandemen laporan.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Tanda tangan elektronik, revisi, dan amandemen laporan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan keaslian laporan digital dan tata cara benar ketika harus merevisi kesalahan cetak laporan terbit.</p>
   <h4>Poin bahasan</h4><p>Laporan yang sudah diterbitkan tidak boleh diubah diam-diam; setiap koreksi harus terbit sebagai dokumen baru berjudul 'Amandemen' yang merujuk nomor laporan lama. (ISO/IEC 17025:2017)</p>
@@ -774,7 +774,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa cepat verifikasi sertifikat oleh pembeli</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Daftar periksa cepat verifikasi sertifikat oleh pembeli.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Daftar periksa cepat verifikasi sertifikat oleh pembeli.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan 6 langkah pemeriksaan kilat saat insinyur menerima sertifikat uji dari pemasok.</p>
   <h4>Poin bahasan</h4><p>Enam pemeriksaan cepat meliputi keaslian lab/KAN, cakupan ruang lingkup, kecocokan nomor heat/sampel, edisi standar uji, kelengkapan satuan/ketidakpastian, dan tanda pengesahan. (ISO/IEC 17025:2017)</p>
@@ -792,7 +792,7 @@
 <p><strong>Catatan:</strong> Membahas dokumentasi, tinjauan manajemen, tindakan korektif, dan audit internal yang menopang konsistensi operasional.</p>
   <details>
   <summary><h3>A. Opsi A versus Opsi B sistem manajemen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Opsi A versus Opsi B sistem manajemen.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Opsi A versus Opsi B sistem manajemen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami fleksibilitas penerapan Klausul 8 bagi lab mandiri maupun lab bagian dari organisasi bersertifikat ISO 9001.</p>
   <h4>Poin bahasan</h4><p>Opsi A mengharuskan 7 elemen minimum langsung (dokumen, rekaman, risiko, perbaikan, korektif, audit internal, tinjauan manajemen), sedangkan Opsi B terintegrasi dengan ISO 9001. (ISO/IEC 17025:2017)</p>
@@ -805,7 +805,7 @@
   </details>
   <details>
   <summary><h3>B. Pengendalian rekaman teknis dan jejak audit (audit trail)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengendalian rekaman teknis dan jejak audit (audit trail).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Pengendalian rekaman teknis dan jejak audit (audit trail).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga keamanan, keterbacaan, masa retensi, dan integritas data mentah pengujian (raw data).</p>
   <h4>Poin bahasan</h4><p>Data mentah seperti kurva tegangan-regangan asli, foto mikroskop, dan log kalibrasi wajib disimpan utuh agar seluruh perhitungan dapat direkonstruksi kembali. (ISO/IEC 17025:2017)</p>
@@ -818,7 +818,7 @@
   </details>
   <details>
   <summary><h3>C. Penanganan pekerjaan yang tidak sesuai (Klausul 7.10) dan keluhan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Penanganan pekerjaan yang tidak sesuai (Klausul 7.10) dan keluhan.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Penanganan pekerjaan yang tidak sesuai (Klausul 7.10) dan keluhan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur prosedur cepat saat ditemukan hasil uji mencurigakan, alat rusak, atau protes dari pelanggan.</p>
   <h4>Poin bahasan</h4><p>Setiap penyimpangan yang memengaruhi mutu hasil harus menghentikan sementara laporan, mengevaluasi dampak ke hasil sebelumnya, dan menginformasikan pelanggan bila perlu. (ISO/IEC 17025:2017)</p>
@@ -831,7 +831,7 @@
   </details>
   <details>
   <summary><h3>D. Audit internal terencana dan objektif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Audit internal terencana dan objektif.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Audit internal terencana dan objektif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun jadwal dan prinsip pelaksanaan audit internal untuk memastikan kepatuhan seluruh klausul sebelum surveilans KAN.</p>
   <h4>Poin bahasan</h4><p>Auditor internal harus terlatih dan tidak boleh mengaudit pekerjaannya sendiri agar temuan bersifat objektif dan mendorong perbaikan nyata. (ISO/IEC 17025:2017)</p>
@@ -844,7 +844,7 @@
   </details>
   <details>
   <summary><h3>E. Tinjauan manajemen (management review)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tinjauan manajemen (management review).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tinjauan manajemen (management review).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum masukan wajib dan keputusan strategis tahunan pimpinan puncak laboratorium.</p>
   <h4>Poin bahasan</h4><p>Tinjauan manajemen mengevaluasi tren hasil PT, status audit, keluhan, kecukupan personel, perubahan risiko, dan kebutuhan investasi alat baru. (ISO/IEC 17025:2017)</p>
@@ -862,7 +862,7 @@
 <p><strong>Catatan:</strong> Membahas pengelolaan informasi laboratorium modern, validasi perangkat lunak, dan keamanan siber dasar.</p>
   <details>
   <summary><h3>A. Arsitektur LIMS dan alur sampel digital</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Arsitektur LIMS dan alur sampel digital.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Arsitektur LIMS dan alur sampel digital.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana LIMS memantau sampel dari registrasi, pengujian, persetujuan, hingga penerbitan laporan.</p>
   <h4>Poin bahasan</h4><p>Otomatisasi alur kerja mengurangi kesalahan salin angka manual, mempercepat pelaporan, dan memudahkan penelusuran histori sampel. (ISO/IEC 17025:2017)</p>
@@ -875,7 +875,7 @@
   </details>
   <details>
   <summary><h3>B. Validasi spreadsheet dan perangkat lunak perhitungan (Klausul 7.11)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Validasi spreadsheet dan perangkat lunak perhitungan (Klausul 7.11).</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Validasi spreadsheet dan perangkat lunak perhitungan (Klausul 7.11).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan rumus Excel atau perangkat lunak pengolah data uji bebas dari kesalahan logika dan terkunci dari ubahan tak sengaja.</p>
   <h4>Poin bahasan</h4><p>Setiap lembar hitung buatan sendiri untuk menghitung kuat luluh, modulus, atau ketidakpastian wajib diverifikasi terhadap hitungan manual atau dataset acuan. (ISO/IEC 17025:2017)</p>
@@ -888,7 +888,7 @@
   </details>
   <details>
   <summary><h3>C. Keamanan siber, hak akses, dan pencadangan data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Keamanan siber, hak akses, dan pencadangan data.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Keamanan siber, hak akses, dan pencadangan data.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan kontrol akses berbasis peran dan strategi backup rutin agar data uji tidak hilang atau dimanipulasi.</p>
   <h4>Poin bahasan</h4><p>Pengaturan hak akses membedakan penginput data (teknisi), pemeriksa (penyelia), dan penilai sistem (admin) untuk menjaga keutuhan data. (ISO/IEC 17025:2017)</p>
@@ -901,7 +901,7 @@
   </details>
   <details>
   <summary><h3>D. Integrasi sensor lingkungan dan otomatisasi log</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Integrasi sensor lingkungan dan otomatisasi log.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Integrasi sensor lingkungan dan otomatisasi log.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pencatatan otomatis suhu, kelembapan, dan status pintu ruang uji secara kontinu.</p>
   <h4>Poin bahasan</h4><p>Data logger digital memberi peringatan instan ketika suhu ruang keluar dari batas 23 °C +/- 2 °C tanpa menunggu pengecekan manual keesokan harinya. (ISO/IEC 17025:2017)</p>
@@ -914,7 +914,7 @@
   </details>
   <details>
   <summary><h3>E. Tantangan AI dan otomatisasi pembacaan citra metalografi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Tantangan AI dan otomatisasi pembacaan citra metalografi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tantangan AI dan otomatisasi pembacaan citra metalografi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi potensi dan kewajiban validasi bila perangkat lunak AI dipakai menghitung ukuran butir atau retak.</p>
   <h4>Poin bahasan</h4><p>Algoritma pembelajaran mesin mempercepat analisis citra, namun tetap wajib divalidasi terhadap pengukuran ahli manusia dan dikendalikan batas penerapannya. (Callister &amp; Rethwisch, 2018)</p>
@@ -932,7 +932,7 @@
 <p><strong>Catatan:</strong> Membahas manajemen risiko fisik/kimia mesin uji, etika profesi penguji, dan pencegahan pemalsuan data.</p>
   <details>
   <summary><h3>A. Bahaya fisik mesin uji mekanik dan pencegahan cedera</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Bahaya fisik mesin uji mekanik dan pencegahan cedera.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Bahaya fisik mesin uji mekanik dan pencegahan cedera.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali risiko jepitan hidrolik, lontaran serpihan patahan getas, dan suara bising mesin uji.</p>
   <h4>Poin bahasan</h4><p>Pelindung transparan (safety shield), tombol berhenti darurat (E-stop), dan pelatihan operator wajib diterapkan pada uji tarik dan impak Charpy. (Callister &amp; Rethwisch, 2018)</p>
@@ -945,7 +945,7 @@
   </details>
   <details>
   <summary><h3>B. Bahaya kimia, etsa metalografi, dan limbah B3</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Bahaya kimia, etsa metalografi, dan limbah B3.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Bahaya kimia, etsa metalografi, dan limbah B3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelola asam kuat (nitrat, HF, pikrat), pelarut organik, dan uap logam secara aman.</p>
   <h4>Poin bahasan</h4><p>Pekerjaan etsa wajib dilakukan di lemari asam (fume hood) dengan APD sesuai SDS, dan limbah kimia dipisahkan sesuai jenis untuk pengolahan berizin. (Callister &amp; Rethwisch, 2018)</p>
@@ -958,7 +958,7 @@
   </details>
   <details>
   <summary><h3>C. Etika profesi dan bahaya manipulasi data uji</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Etika profesi dan bahaya manipulasi data uji.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Etika profesi dan bahaya manipulasi data uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan tanggung jawab moral dan hukum insinyur pengujian terhadap kejujuran data ilmiah.</p>
   <h4>Poin bahasan</h4><p>Pemalsuan angka uji (dry-labbing), menghapus data yang gagal, atau menandatangani laporan tanpa pengujian merupakan pelanggaran berat dengan risiko nyawa manusia. (ISO/IEC 17025:2017)</p>
@@ -971,7 +971,7 @@
   </details>
   <details>
   <summary><h3>D. Manajemen limbah sampel dan daur ulang logam uji</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Manajemen limbah sampel dan daur ulang logam uji.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Manajemen limbah sampel dan daur ulang logam uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur penyimpanan retensi spesimen bekas uji dan jalur daur ulang baja/aluminium aman.</p>
   <h4>Poin bahasan</h4><p>Sampel logam bekas dapat didaur ulang setelah masa retensi sengketa pelanggan berakhir dan persetujuan pengembalian/pemusnahan tercatat. (ISO/IEC 17025:2017)</p>
@@ -984,7 +984,7 @@
   </details>
   <details>
   <summary><h3>E. Kesiapsiagaan darurat laboratorium pengujian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kesiapsiagaan darurat laboratorium pengujian.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Kesiapsiagaan darurat laboratorium pengujian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan respons cepat terhadap tumpahan bahan kimia, kebakaran listrik, dan cedera mekanik.</p>
   <h4>Poin bahasan</h4><p>Prosedur darurat tertulis, APAR sesuai kelas kebakaran, kotak P3K, dan simulasi rutin menekan keparahan insiden di lantai lab. (Callister &amp; Rethwisch, 2018)</p>
@@ -1002,7 +1002,7 @@
 <p><strong>Catatan:</strong> Menyajikan tiga skenario nyata penerapan akreditasi, ketidakpastian, dan audit pada laboratorium pengujian material.</p>
   <details>
   <summary><h3>A. Kasus 1: Lab uji tarik logam industri kecil menuju akreditasi KAN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kasus 1: Lab uji tarik logam industri kecil menuju akreditasi KAN.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Kasus 1: Lab uji tarik logam industri kecil menuju akreditasi KAN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan langkah 12 bulan bagi lab internal pabrik baja untuk meraih akreditasi perdana.</p>
   <h4>Poin bahasan</h4><p>Langkah mencakup pemetaan celah (gap analysis), kalibrasi sel beban/ekstensiometer, penyusunan budget ketidakpastian, partisipasi PT, dan audit internal. (ISO/IEC 17025:2017)</p>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>B. Kasus 2: Investigasi selisih hasil uji antara pemasok dan pembeli</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kasus 2: Investigasi selisih hasil uji antara pemasok dan pembeli.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Kasus 2: Investigasi selisih hasil uji antara pemasok dan pembeli.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan sengketa angka kuat tarik 445 MPa (pemasok) versus 428 MPa (pembeli) secara objektif.</p>
   <h4>Poin bahasan</h4><p>Penyelesaian teknis memeriksa kesamaan edisi standar, laju regangan, lokasi pemotongan spesimen, serta menyandingkan kedua nilai lewat skor E_n ketidakpastian. (JCGM 100:2008)</p>
@@ -1028,7 +1028,7 @@
   </details>
   <details>
   <summary><h3>C. Kasus 3: Kegagalan audit surveilans akibat ketidakpastian dan dokumen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Kasus 3: Kegagalan audit surveilans akibat ketidakpastian dan dokumen.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Kasus 3: Kegagalan audit surveilans akibat ketidakpastian dan dokumen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis contoh tiga temuan NC nyata saat surveilans dan cara menutupnya dengan bukti akar masalah.</p>
   <h4>Poin bahasan</h4><p>Temuan khas meliputi ketidakpastian belum mencakup komponen resolusi mikrometer, penggunaan standar ASTM edisi lama, dan tidak ada bukti otorisasi teknisi baru. (ISO/IEC 17025:2017)</p>
@@ -1041,7 +1041,7 @@
   </details>
   <details>
   <summary><h3>D. Menghitung nilai ekonomi akreditasi bagi bisnis lab</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Menghitung nilai ekonomi akreditasi bagi bisnis lab.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Menghitung nilai ekonomi akreditasi bagi bisnis lab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan biaya investasi akreditasi dan kalibrasi tahunan terhadap peningkatan kepercayaan pasar dan pencegahan klaim gagal.</p>
   <h4>Poin bahasan</h4><p>Status akreditasi membuka akses tender proyek besar, mengurangi biaya pengujian ulang lintas negara, dan meminimalkan risiko tuntutan hukum akibat data keliru. (ISO/IEC 17025:2017)</p>
@@ -1054,7 +1054,7 @@
   </details>
   <details>
   <summary><h3>E. Peta kematangan laboratorium pengujian material</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Peta kematangan laboratorium pengujian material.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Peta kematangan laboratorium pengujian material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur posisi sebuah lab dari tingkat ad-hoc dasar hingga tingkat unggul terotomasi dan diakui global.</p>
   <h4>Poin bahasan</h4><p>Lima tingkat kematangan mencakup: dasar informal, terdokumentasi lokal, terakreditasi KAN, teroptimasi digital (LIMS/SPC), dan rujukan inovasi/uji profisiensi. (ISO/IEC 17025:2017)</p>
@@ -1072,7 +1072,7 @@
 <p><strong>Catatan:</strong> Mengenali standar pelengkap di luar ISO/IEC 17025 seperti Nadcap, GLP, dan ISO 17034.</p>
   <details>
   <summary><h3>A. Nadcap untuk laboratorium dirgantara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Nadcap untuk laboratorium dirgantara.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Nadcap untuk laboratorium dirgantara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa industri penerbangan menerapkan audit khusus tambahan selain ISO/IEC 17025.</p>
   <h4>Poin bahasan</h4><p>Nadcap (National Aerospace and Defense Contractors Accreditation Program) memfokuskan audit proses khusus sangat rinci seperti uji rangkak, NDT, dan perlakuan panas turbin. (ISO/IEC 17025:2017)</p>
@@ -1085,7 +1085,7 @@
   </details>
   <details>
   <summary><h3>B. Good Laboratory Practice (GLP) dan ISO 13485 untuk medis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Good Laboratory Practice (GLP) dan ISO 13485 untuk medis.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Good Laboratory Practice (GLP) dan ISO 13485 untuk medis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan fokus GLP (keamanan kimia/biologi pra-klinis) dan ISO 13485 (mutu alat kesehatan) dari ISO/IEC 17025.</p>
   <h4>Poin bahasan</h4><p>Uji biokompatibilitas implan memerlukan keselarasan antara pengujian kompetensi lab (17025) dan sistem mutu keselamatan produk medis (13485/GLP). (ISO/IEC 17025:2017)</p>
@@ -1098,7 +1098,7 @@
   </details>
   <details>
   <summary><h3>C. ISO 17034 untuk produsen bahan acuan (RMP)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari ISO 17034 untuk produsen bahan acuan (RMP).</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk ISO 17034 untuk produsen bahan acuan (RMP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami siapa yang menjamin validitas sertifikat CRM yang dibeli laboratorium pengujian.</p>
   <h4>Poin bahasan</h4><p>Produsen bahan acuan (RMP) yang terakreditasi ISO 17034 wajib membuktikan homogenitas dan stabilitas bahan acuan serta ketidakpastian nilainya. (ISO/IEC 17025:2017)</p>
@@ -1111,7 +1111,7 @@
   </details>
   <details>
   <summary><h3>D. ISO/IEC 17043 untuk penyelenggara uji profisiensi (PTP)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari ISO/IEC 17043 untuk penyelenggara uji profisiensi (PTP).</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi ISO/IEC 17043 untuk penyelenggara uji profisiensi (PTP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal standar kompetensi pihak independen yang merancang dan mengevaluasi skema uji profisiensi.</p>
   <h4>Poin bahasan</h4><p>PTP menentukan nilai acuan, memeriksa keseragaman sampel uji banding, serta menjaga kerahasiaan identitas peserta secara ketat. (ISO/IEC 17025:2017)</p>
@@ -1124,7 +1124,7 @@
   </details>
   <details>
   <summary><h3>E. Harmonisasi global standar pengujian (ASTM vs ISO vs JIS vs SNI)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Harmonisasi global standar pengujian (ASTM vs ISO vs JIS vs SNI).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Harmonisasi global standar pengujian (ASTM vs ISO vs JIS vs SNI).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami kesetaraan dan perbedaan halus antar-standar pengujian material di berbagai negara.</p>
   <h4>Poin bahasan</h4><p>Meskipun prinsip dasarnya serupa, perbedaan kecil pada geometri spesimen, definisi panjang ukur, atau laju uji dapat menyebabkan hasil tidak persis sama. (Callister &amp; Rethwisch, 2018)</p>
@@ -1142,7 +1142,7 @@
 <p><strong>Catatan:</strong> Meninjau tren pengujian berkecepatan tinggi, laboratorium jarak jauh, sertifikat digital (DCC), dan keberlanjutan.</p>
   <details>
   <summary><h3>A. Sertifikat kalibrasi dan laporan uji digital (DCC)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Sertifikat kalibrasi dan laporan uji digital (DCC).</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Sertifikat kalibrasi dan laporan uji digital (DCC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal format data terstruktur yang dapat dibaca langsung oleh mesin (machine-readable) tanpa salin manual.</p>
   <h4>Poin bahasan</h4><p>Digital Calibration Certificate (DCC) berbasis XML/JSON mencegah kesalahan baca manusia dan mempercepat verifikasi ketertelusuran otomatis di pabrik pintar. (JCGM 100:2008)</p>
@@ -1155,7 +1155,7 @@
   </details>
   <details>
   <summary><h3>B. Pengujian otomatis dan robotika throughput tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengujian otomatis dan robotika throughput tinggi.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Pengujian otomatis dan robotika throughput tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penggunaan lengan robot untuk memuat puluhan spesimen uji tarik atau impak secara nonstop.</p>
   <h4>Poin bahasan</h4><p>Otomatisasi meningkatkan konsistensi waktu pemuatan, mengurangi variasi antar-operator, dan mendukung pemetaan sifat material baru secara masif. (Callister &amp; Rethwisch, 2018)</p>
@@ -1168,7 +1168,7 @@
   </details>
   <details>
   <summary><h3>C. Asesmen jarak jauh (remote assessment) dan audit hibrida</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Asesmen jarak jauh (remote assessment) dan audit hibrida.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Asesmen jarak jauh (remote assessment) dan audit hibrida.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai efisiensi dan batasan asesmen akreditasi menggunakan video langsung dan berbagi layar dokumen.</p>
   <h4>Poin bahasan</h4><p>Penggunaan audit hibrida mempercepat jadwal surveilans lintas daerah sekaligus menuntut kesiapan rekaman digital yang rapi dan terstruktur. (ISO/IEC 17011:2017)</p>
@@ -1181,7 +1181,7 @@
   </details>
   <details>
   <summary><h3>D. Laboratorium hijau dan efisiensi energi pengujian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Laboratorium hijau dan efisiensi energi pengujian.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Laboratorium hijau dan efisiensi energi pengujian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi langkah penghematan daya tungku, pendinginan air tertutup, dan pengurangan bahan kimia berbahaya di lab.</p>
   <h4>Poin bahasan</h4><p>Pengujian suhu tinggi dan pengkondisian ruang uji memakan energi listrik besar sehingga jadwal pengujian berkelompok membantu menekan jejak karbon. (ISO/IEC 17025:2017)</p>
@@ -1194,7 +1194,7 @@
   </details>
   <details>
   <summary><h3>E. Pengaruh standar revisi masa depan terhadap kesiapan lab</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Pengaruh standar revisi masa depan terhadap kesiapan lab.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Pengaruh standar revisi masa depan terhadap kesiapan lab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membangun kebiasaan memantau pembaruan dokumen ISO, ASTM, JCGM, dan kebijakan KAN secara berkala.</p>
   <h4>Poin bahasan</h4><p>Laboratorium kompeten tidak hanya patuh pada hari ini, melainkan menyiapkan peta transisi setiap kali muncul revisi standar internasional. (ISO/IEC 17025:2017)</p>
@@ -1212,7 +1212,7 @@
 <p><strong>Catatan:</strong> Menyintesis keseluruhan pilar akreditasi, ketertelusuran, ketidakpastian, dan integritas laporan pengujian material.</p>
   <details>
   <summary><h3>A. Lima pilar kepercayaan data pengujian material</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Lima pilar kepercayaan data pengujian material.</p>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Lima pilar kepercayaan data pengujian material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum hubungan sinergis antara personel kompeten, alat tertelusur, metode valid, QC/PT rutin, dan pelaporan jujur.</p>
   <h4>Poin bahasan</h4><p>Apabila satu pilar saja runtuh (misalnya alat tidak terkalibrasi atau laporan tidak transparan), keabsahan teknis seluruh hasil uji ikut gugur. (ISO/IEC 17025:2017)</p>
@@ -1225,7 +1225,7 @@
   </details>
   <details>
   <summary><h3>B. Rumus dan angka kunci yang wajib dikuasai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Rumus dan angka kunci yang wajib dikuasai.</p>
+  <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Rumus dan angka kunci yang wajib dikuasai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan persamaan inti z-score, skor E_n, ketidakpastian Tipe A/B, gabungan RSS, dan faktor cakupan k.</p>
   <h4>Poin bahasan</h4><p>Penguasaan perhitungan dasar ini memungkinkan teknisi dan insinyur memeriksa keabsahan laporan uji serta mengevaluasi hasil uji profisiensi secara mandiri. (JCGM 100:2008)</p>
@@ -1238,7 +1238,7 @@
   </details>
   <details>
   <summary><h3>C. Daftar periksa persiapan menghadapi asesmen KAN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Daftar periksa persiapan menghadapi asesmen KAN.</p>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Daftar periksa persiapan menghadapi asesmen KAN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan panduan ringkas pemeriksaan akhir sebelum tim asesor tiba di lokasi pengujian.</p>
   <h4>Poin bahasan</h4><p>Periksa keaktifan sertifikat kalibrasi, bukti rekaman sampel kontrol/PT, otorisasi personel, kesesuaian edisi standar, dan kebersihan K3 ruang uji. (ISO/IEC 17011:2017)</p>
@@ -1251,7 +1251,7 @@
   </details>
   <details>
   <summary><h3>D. Jembatan ke buku-buku lanjutan pengujian dan kegagalan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Jembatan ke buku-buku lanjutan pengujian dan kegagalan.</p>
+  <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi Jembatan ke buku-buku lanjutan pengujian dan kegagalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan Buku 48 sebagai fondasi keandalan data sebelum mempelajari detail teknis uji tarik, kelelahan, korosi, NDT, dan analisis kegagalan.</p>
   <h4>Poin bahasan</h4><p>Seluruh metode analisis lanjutan pada rumpun Pengujian Material dan Analisis Kegagalan (Buku 49 hingga Buku 59) bertumpu pada data terukur yang valid dan tertelusur. (Callister &amp; Rethwisch, 2018)</p>
@@ -1264,13 +1264,13 @@
   </details>
   <details>
   <summary><h3>E. Evaluasi integratif akhir Buku 48</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas batasan teknis, parameter uji, dan penerapan nyata dari Evaluasi integratif akhir Buku 48.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Evaluasi integratif akhir Buku 48.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan studi kasus evaluasi menyeluruh mulai dari membaca sertifikat hingga menentukan vonis kesesuaian.</p>
   <h4>Poin bahasan</h4><p>Pembaca diharapkan mampu memverifikasi ruang lingkup lab, menghitung ketidakpastian diperluas sederhana, menghitung z-score, dan menerapkan aturan keputusan guard banding. (ISO/IEC 17025:2017; JCGM 100:2008)</p>
   <h4>Definisi &amp; notasi</h4><p>Skenario evaluasi terpadu akhir buku.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Diberikan hasil uji tarik 360 MPa (U = 8 MPa, k=2) untuk baja dengan syarat minimum LSL = 355 MPa, berikan vonis untuk simple acceptance dan guard band penuh (w = U). 2. Sebutkan tiga elemen wajib yang harus dicek pada sertifikat sebelum menerbitkan rekomendasi penerimaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Baja struktural diuji di lab terakreditasi dan menghasilkan R_e = 360 +/- 8 MPa terhadap batas minimum 355 MPa. Tentukan status pada aturan simple acceptance serta guard band penuh, lalu jelaskan langkah komunikasi terbaik ke pelanggan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pengujian impak Charpy menghasilkan 31 +/- 5 J terhadap syarat minimum LSL = 27 J. Pada simple acceptance (w=0), 31 J >= 27 J dinyatakan LULUS; pada guard band penuh (w=U=5 J), batas terima aman adalah 27 + 5 = 32 J sehingga hasil 31 J masuk zona ragu/belum dapat dinyatakan lulus aman. Terapkan aturan yang sama untuk batas karbon maksimum USL = 0,25% jika hasil terbaca 0,24 +/- 0,02%.</p>
   <h4>Batas Cakupan</h4><p>Penutup keseluruhan Buku 48.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 48.</p>
   <h4>Kesalahan umum</h4><p>Memberikan vonis lulus tunggal tanpa memahami risiko statistik di dekat batas spesifikasi.</p>
@@ -1284,4 +1284,9 @@
 <li>JCGM 100:2008. Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM 1995 with minor corrections). BIPM / Joint Committee for Guides in Metrology.</li>
 <li>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). Materials Science and Engineering: An Introduction (10th ed.). Wiley. ISBN 978-1-119-40549-8.</li>
 <li>ASTM E8/E8M &amp; ISO 6892-1. Standard Test Methods for Tension Testing of Metallic Materials.</li>
+<li>EN 10204:2004. Metallic products: Types of inspection documents.</li>
+<li>ASTM E23 &amp; ISO 148-1. Standard Test Methods for Notched Bar Impact Testing of Metallic Materials (Charpy).</li>
+<li>ISO 17034:2016. General requirements for the competence of reference material producers.</li>
+<li>ISO/IEC 17043:2023. Conformity assessment: General requirements for the competence of proficiency testing providers.</li>
+<li>ISO 7500-1 &amp; ASTM E112. Verifikasi Mesin Uji Tarik Statis dan Penentuan Ukuran Butir Rata-Rata Logam.</li>
 </ul>
