@@ -30,7 +30,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan tingkat risiko produk. 2. Wajibkan lab pihak ketiga terakreditasi untuk proyek keselamatan tinggi atau sengketa mutu.</p>
   <h4>Contoh &amp; latihan</h4><p>Sertifikat pengujian dari lab independen terakreditasi umumnya wajib pada tender jembatan nasional dan pengadaan pipa bertekanan tinggi. Jelaskan mengapa konflik kepentingan harus dikelola ketat di lab internal pabrik.</p>
   <h4>Batas Cakupan</h4><p>Klasifikasi peran organisasi penguji.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan konteks klausul ketidakberpihakan Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan konteks klausul ketidakberpihakan pada Bab 2B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap laporan internal selalu tidak sah secara teknis tanpa melihat status akreditasinya.</p>
   </details>
   <details>
@@ -47,8 +47,8 @@
   <h4>Kesalahan umum</h4><p>Mengira logo ISO 9001 pada kop surat menjamin seluruh metode uji lab terakreditasi.</p>
   </details>
   <details>
-  <summary><h3>D. Pengakuan internasional melalui ILAC MRA dan APLAC</h3></summary>
-  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pengakuan internasional melalui ILAC MRA dan APLAC.</p>
+  <summary><h3>D. Pengakuan internasional melalui ILAC MRA dan APAC MRA (eks-APLAC)</h3></summary>
+  <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk Pengakuan internasional melalui ILAC MRA dan APAC MRA (eks-APLAC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana prinsip 'tested once, accepted everywhere' mencegah pengujian ulang mahal di negara tujuan ekspor.</p>
   <h4>Poin bahasan</h4><p>Badan akreditasi seperti KAN menandatangani perjanjian saling pengakuan (ILAC MRA) sehingga laporan terakreditasi diakui secara global. (ISO/IEC 17025:2017)</p>
@@ -81,7 +81,7 @@
   <h4>Definisi &amp; notasi</h4><p>False accept (risiko konsumen) vs False reject (risiko produsen).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Petakan batas spesifikasi (USL/LSL). 2. Perhatikan lebar ketidakpastian pengukuran saat membuat pernyataan kesesuaian.</p>
   <h4>Contoh &amp; latihan</h4><p>Apabila baja struktural memiliki batas luluh minimum 355 MPa dan hasil uji lab terbaca 358 MPa dengan ketidakpastian +/- 6 MPa, terdapat risiko nyata material sebenarnya gagal spesifikasi. Jelaskan mengapa angka tunggal tanpa ketidakpastian rawan menyesatkan.</p>
-  <h4>Batas Cakupan</h4><p>Pengantar menuju aturan keputusan Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar menuju aturan keputusan pada Bab 11C.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 1 dan membuka struktur ISO/IEC 17025 Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan ketidakpastian ukur saat membandingkan hasil terhadap batas standar.</p>
   </details>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hubungkan tiap persyaratan teknis ke dokumen atau rekaman bukti kerjanya. 2. Gunakan PDCA (Plan-Do-Check-Act) untuk perbaikan berkelanjutan.</p>
   <h4>Contoh &amp; latihan</h4><p>Opsi A pada Klausul 8 ditujukan bagi lab yang membangun sistem manajemen mandiri, sedangkan Opsi B bagi lab yang sudah menerapkan ISO 9001 di perusahaan induknya. Sebutkan perbedaan praktis antara Opsi A dan Opsi B.</p>
   <h4>Batas Cakupan</h4><p>Peta besar keseluruhan standar.</p>
-  <h4>Keterkaitan</h4><p>Panduan pembacaan menuju Bab 4-7 dan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Panduan pembacaan menuju Bab 4-7 (Klausul 6-7) dan Bab 12 (Klausul 8).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan Klausul 8 (dokumen) secara berlebihan sambil mengabaikan Klausul 7 (validasi teknis).</p>
   </details>
   <details>
@@ -209,7 +209,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan simbol hanya jika mayoritas/seluruh hasil utama berada di dalam ruang lingkup. 2. Tandai dengan jelas tiap parameter yang tidak terakreditasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika satu sertifikat menggabungkan uji tarik terakreditasi dan uji korosi kabut garam yang belum terakreditasi, uji kabut garam wajib diberi tanda bintang dan catatan eksplisit 'di luar ruang lingkup akreditasi'. Mengapa penyalahgunaan logo dapat berujung pencabutan akreditasi?</p>
   <h4>Batas Cakupan</h4><p>Kepatuhan pelabelan dan komunikasi mutu.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke pembacaan sertifikat Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke pembacaan sertifikat pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menempelkan logo KAN pada kemasan produk jadi seakan-akan produk itu sendiri bersertifikat KAN.</p>
   </details>
   <details>
@@ -572,7 +572,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Hentikan pengujian metode terkait. 2. Identifikasi akar penyebab. 3. Lakukan verifikasi perbaikan sebelum layanan dibuka kembali. 4. Beri tahu pelanggan jika laporan terkirim terdampak.</p>
   <h4>Contoh &amp; latihan</h4><p>Lab yang memperoleh z = -3,4 pada uji kekuatan tarik segera menelusuri riwayat kalibrasi dan menemukan selip penjepit pada ekstensiometer tua. Sebutkan satu alasan mengapa menyalahkan 'kesalahan manusia' saja jarang menyelesaikan akar masalah.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 8 dan membuka teori ketidakpastian Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke evaluasi mutu sistem Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke pengendalian pekerjaan tidak sesuai dan audit mutu pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengulang uji PT diam-diam lalu hanya mengganti angka tanpa memperbaiki penyebab penyimpangannya.</p>
   </details>
 </details>
@@ -710,7 +710,7 @@
   <h4>Poin bahasan</h4><p>Ketidakpastian diperluas U umumnya dibulatkan ke 1 atau 2 angka penting, dan hasil ukur y diselaraskan ke digit desimal yang sama. (JCGM 100:2008)</p>
   <h4>Definisi &amp; notasi</h4><p>Contoh tepat: 452,4 +/- 3,8 MPa; Contoh salah: 452,3712 +/- 3,841 MPa.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bulatkan U terlebih dahulu (biasanya ke atas untuk kehati-hatian) ke maksimal 2 angka penting. 2. Sesuaikan jumlah angka di belakang koma nilai y.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menulis hasil 636,6197 +/- 8,2341 MPa memberi kesan ketelitian palsu yang tidak didukung data ketidakpastiannya. Bulatkan angka 512,384 +/- 4,672 MPa ke format baku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: nilai 636,6197 +/- 8,2341 MPa dibulatkan ke 2 angka penting pada U (menjadi 8,3 MPa dengan pembulatan ke atas) dan diselaraskan desimalnya menjadi 636,6 +/- 8,3 MPa. Bulatkan angka 512,384 +/- 4,672 MPa ke format baku.</p>
   <h4>Batas Cakupan</h4><p>Standar penyajian numerik laporan resmi.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 dan mengantar ke pembacaan sertifikat Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan 6 digit desimal pada nilai uji padahal ketidakpastiannya di digit satuan.</p>
@@ -738,7 +738,7 @@
   <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Membaca Mill Test Certificate (MTC EN 10204 2.2 vs 3.1 vs 3.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sertifikat berdasarkan data tipikal pabrik, hasil lot aktual, dan verifikasi independen pihak ketiga.</p>
-  <h4>Poin bahasan</h4><p>EN 10204 3.1 memuat hasil uji aktual lot pengiriman yang disahkan perwakilan independen pabrik, sedangkan 3.2 turut ditandatangani inspektor eksternal. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>EN 10204 3.1 memuat hasil uji aktual lot pengiriman yang disahkan perwakilan independen pabrik, sedangkan 3.2 turut ditandatangani inspektor eksternal. (EN 10204:2004)</p>
   <h4>Definisi &amp; notasi</h4><p>Tipe 2.2 (non-specific); Tipe 3.1 (specific lot); Tipe 3.2 (third-party witness).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cocokkan nomor Heat/Cast pada MTC dengan tanda fisik (stamping) di batang logam. 2. Periksa komposisi kimia dan hasil mekanik terhadap standar.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk konstruksi baja jembatan atau bejana tekan, sertifikat 2.2 berisi nilai rata-rata tahunan tidak dapat diterima sebagai pengganti MTC 3.1. Jelaskan perbedaan utama antara sertifikat 3.1 dan 3.2.</p>
@@ -851,7 +851,7 @@
   <h4>Definisi &amp; notasi</h4><p>Klausul 8.9; rapat tinjauan manajemen tahunan terdokumentasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Siapkan ringkasan data kinerja satu tahun. 2. Tetapkan target perbaikan terukur, penanggung jawab, dan tenggat waktu.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari rapat tinjauan manajemen, pimpinan dapat menyetujui pembelian ekstensiometer baru apabila tren ketidakpastian dan perawatan alat lama mulai mengganggu layanan. Sebutkan tiga masukan wajib pada rapat tinjauan manajemen.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 12 dan mengantar ke studi kasus lab Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 12 dan mengantar ke transformasi digital lab pada Bab 13 (serta studi kasus pada Bab 15).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kinerja teknis ke keputusan manajemen.</p>
   <h4>Kesalahan umum</h4><p>Menyelenggarakan tinjauan manajemen formal tanpa risalah tindak lanjut yang jelas.</p>
   </details>
@@ -917,7 +917,7 @@
   <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Tantangan AI dan otomatisasi pembacaan citra metalografi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi potensi dan kewajiban validasi bila perangkat lunak AI dipakai menghitung ukuran butir atau retak.</p>
-  <h4>Poin bahasan</h4><p>Algoritma pembelajaran mesin mempercepat analisis citra, namun tetap wajib divalidasi terhadap pengukuran ahli manusia dan dikendalikan batas penerapannya. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Algoritma pembelajaran mesin mempercepat analisis citra, namun tetap wajib divalidasi terhadap pengukuran ahli manusia dan dikendalikan batas penerapannya. (ISO/IEC 17025:2017; ASTM E112)</p>
   <h4>Definisi &amp; notasi</h4><p>Validasi model pada beragam tingkat etsa dan paduan; human-in-the-loop.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan hasil hitung otomatis AI terhadap hitung manual ASTM E112 pada beberapa sampel uji. 2. Pastikan ahli tetap meninjau keluaran akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Perangkat lunak pengenalan butir otomatis bisa keliru menggabungkan dua butir bila kontras etsa lemah, sehingga penyelia metalografi wajib memverifikasi hasil segmentasi citra. Sebutkan satu risiko jika perangkat lunak otomatis dipakai tanpa validasi awal.</p>
@@ -935,7 +935,7 @@
   <p><strong>Catatan:</strong> Menguraikan mekanisme kerja serta standar acuan relevan pada bahasan Bahaya fisik mesin uji mekanik dan pencegahan cedera.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali risiko jepitan hidrolik, lontaran serpihan patahan getas, dan suara bising mesin uji.</p>
-  <h4>Poin bahasan</h4><p>Pelindung transparan (safety shield), tombol berhenti darurat (E-stop), dan pelatihan operator wajib diterapkan pada uji tarik dan impak Charpy. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Pelindung transparan (safety shield), tombol berhenti darurat (E-stop), dan pelatihan operator wajib diterapkan pada uji tarik dan impak Charpy. (ISO 45001:2018; ASTM E23)</p>
   <h4>Definisi &amp; notasi</h4><p>LOTO = Lockout/Tagout; area ayunan pendulum Charpy.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi pelindung sebelum memuat spesimen. 2. Pastikan tidak ada personel di lintasan ayunan pendulum. 3. Gunakan kacamata pelindung dan sepatu keselamatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Patahan mendadak baja kekuatan tinggi atau keramik pada mesin uji tarik mampu melontarkan pecahan logam berkecepatan tinggi ke area operator. Sebutkan satu prosedur wajib saat melakukan perawatan mesin hidrolik.</p>
@@ -948,7 +948,7 @@
   <p><strong>Catatan:</strong> Menyoroti verifikasi teknis dan risiko kesalahan praktis pada Bahaya kimia, etsa metalografi, dan limbah B3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelola asam kuat (nitrat, HF, pikrat), pelarut organik, dan uap logam secara aman.</p>
-  <h4>Poin bahasan</h4><p>Pekerjaan etsa wajib dilakukan di lemari asam (fume hood) dengan APD sesuai SDS, dan limbah kimia dipisahkan sesuai jenis untuk pengolahan berizin. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Pekerjaan etsa wajib dilakukan di lemari asam (fume hood) dengan APD sesuai SDS, dan limbah kimia dipisahkan sesuai jenis untuk pengolahan berizin. (ISO 45001:2018; ISO/IEC 17025:2017)</p>
   <h4>Definisi &amp; notasi</h4><p>SDS = Safety Data Sheet; Nital (asam nitrat + etanol); limbah B3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Baca SDS sebelum mencampur bahan etsa. 2. Siapkan pancuran keselamatan (eyewash/shower). 3. Jangan pernah menyimpan campuran asam pengoksidasi berbahaya di botol tertutup rapat.</p>
   <h4>Contoh &amp; latihan</h4><p>Campuran Nital dengan konsentrasi terlalu tinggi dapat bereaksi eksotermik berbahaya bila salah penyimpanan. Jelaskan mengapa limbah asam bekas etsa dilarang langsung dibuang ke wastafel laboratorium.</p>
@@ -987,7 +987,7 @@
   <p><strong>Catatan:</strong> Menitikberatkan parameter evaluasi utama dan batas penerapan dari Kesiapsiagaan darurat laboratorium pengujian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan respons cepat terhadap tumpahan bahan kimia, kebakaran listrik, dan cedera mekanik.</p>
-  <h4>Poin bahasan</h4><p>Prosedur darurat tertulis, APAR sesuai kelas kebakaran, kotak P3K, dan simulasi rutin menekan keparahan insiden di lantai lab. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Poin bahasan</h4><p>Prosedur darurat tertulis, APAR sesuai kelas kebakaran, kotak P3K, dan simulasi rutin menekan keparahan insiden di lantai lab. (ISO 45001:2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Kelas kebakaran A/B/C/D; titik kumpul evakuasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan jalur evakuasi bebas halangan kotak sampel. 2. Uji fungsi eyewash dan periksa masa berlaku APAR setiap bulan.</p>
   <h4>Contoh &amp; latihan</h4><p>Area penggerindaan serbuk logam aktif memerlukan alat pemadam khusus dan kehati-hatian ekstra agar tidak memicu percikan ke bahan mudah terbakar. Sebutkan satu perlengkapan darurat paling kritis tepat di dekat area etsa asam.</p>
@@ -1101,7 +1101,7 @@
   <p><strong>Catatan:</strong> Membahas keterkaitan prinsip desain dengan bukti terukur untuk ISO 17034 untuk produsen bahan acuan (RMP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami siapa yang menjamin validitas sertifikat CRM yang dibeli laboratorium pengujian.</p>
-  <h4>Poin bahasan</h4><p>Produsen bahan acuan (RMP) yang terakreditasi ISO 17034 wajib membuktikan homogenitas dan stabilitas bahan acuan serta ketidakpastian nilainya. (ISO/IEC 17025:2017)</p>
+  <h4>Poin bahasan</h4><p>Produsen bahan acuan (RMP) yang terakreditasi ISO 17034 wajib membuktikan homogenitas dan stabilitas bahan acuan serta ketidakpastian nilainya. (ISO 17034:2016)</p>
   <h4>Definisi &amp; notasi</h4><p>RMP = Reference Material Producer; homogenitas &amp; stabilitas jangka panjang.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Saat membeli CRM baru, prioritaskan pemasok terakreditasi ISO 17034. 2. Simpan bukti sertifikat CRM di arsip ketertelusuran.</p>
   <h4>Contoh &amp; latihan</h4><p>Tanpa produsen berstandar ISO 17034, klaim nilai kadar karbon atau kekerasan pada blok acuan tidak memiliki jaminan kestabilan antar-botol maupun antar-tahun. Sebutkan dua sifat wajib yang diuji oleh produsen CRM.</p>
@@ -1114,7 +1114,7 @@
   <p><strong>Catatan:</strong> Menjabarkan batas cakupan operasional dan pertimbangan rekayasa bagi ISO/IEC 17043 untuk penyelenggara uji profisiensi (PTP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal standar kompetensi pihak independen yang merancang dan mengevaluasi skema uji profisiensi.</p>
-  <h4>Poin bahasan</h4><p>PTP menentukan nilai acuan, memeriksa keseragaman sampel uji banding, serta menjaga kerahasiaan identitas peserta secara ketat. (ISO/IEC 17025:2017)</p>
+  <h4>Poin bahasan</h4><p>PTP menentukan nilai acuan, memeriksa keseragaman sampel uji banding, serta menjaga kerahasiaan identitas peserta secara ketat. (ISO/IEC 17043:2023)</p>
   <h4>Definisi &amp; notasi</h4><p>PTP = Proficiency Testing Provider; evaluasi statistik nilai acuan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan penyedia PT yang dipilih terakreditasi ISO/IEC 17043 bila tersedia. 2. Evaluasi relevansi rentang ukur dan jenis matriks sampel.</p>
   <h4>Contoh &amp; latihan</h4><p>Penyelenggara PT yang tidak menjamin keseragaman sampel dapat memicu kegagalan z-score palsu meski seluruh laboratorium peserta bekerja dengan benar. Mengapa uji homogenitas sampel wajib dilakukan PTP sebelum paket dikirim ke peserta?</p>
@@ -1231,7 +1231,7 @@
   <h4>Poin bahasan</h4><p>Penguasaan perhitungan dasar ini memungkinkan teknisi dan insinyur memeriksa keabsahan laporan uji serta mengevaluasi hasil uji profisiensi secara mandiri. (JCGM 100:2008)</p>
   <h4>Definisi &amp; notasi</h4><p>Ringkasan: z=(x-X)/sigma_p; E_n; u_A=s/akar(n); u_B=a/akar(3); U=k×u_c.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Latih perhitungan cepat ketidakpastian untuk satu uji yang paling sering digunakan di lab Anda. 2. Verifikasi pembulatan angka penting laporan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada batas spesifikasi kritis, memahami perbedaan antara +/- 2% kesalahan relatif dan +/- 2% ketidakpastian diperluas (k=2) mencegah salah ambil keputusan penerimaan material. Hitung ulang skor E_n bila selisih 5 MPa dan U_lab = 4 MPa, U_ref = 3 MPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada batas spesifikasi kritis, memahami perbedaan antara +/- 2% kesalahan relatif dan +/- 2% ketidakpastian diperluas (k=2) mencegah salah ambil keputusan penerimaan material. Contoh terhitung: jika x_lab = 450 MPa (U_lab = 6 MPa) dan x_ref = 446 MPa (U_ref = 8 MPa), maka E_n = (450-446) / akar(6^2 + 8^2) = 4 / 10 = 0,40 (memuaskan karena |E_n| <= 1,0). Hitung ulang skor E_n bila selisih 5 MPa dan U_lab = 4 MPa, U_ref = 3 MPa.</p>
   <h4>Batas Cakupan</h4><p>Ringkasan kuantitatif terpadu.</p>
   <h4>Keterkaitan</h4><p>Merangkum Bab 8, Bab 9, dan Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menghafal rumus tanpa memahami syarat asumsi distribusi maupun satuan.</p>
@@ -1289,4 +1289,5 @@
 <li>ISO 17034:2016. General requirements for the competence of reference material producers.</li>
 <li>ISO/IEC 17043:2023. Conformity assessment: General requirements for the competence of proficiency testing providers.</li>
 <li>ISO 7500-1 &amp; ASTM E112. Verifikasi Mesin Uji Tarik Statis dan Penentuan Ukuran Butir Rata-Rata Logam.</li>
+<li>ISO 45001:2018. Occupational health and safety management systems: Requirements with guidance for use. ISO.</li>
 </ul>
