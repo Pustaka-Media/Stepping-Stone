@@ -2137,7 +2137,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menghitung efek kuadratik membuktikan secara kuantitatif betapa besarnya penghematan biaya dari satu perubahan gambar sederhana di CAD.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio waktu: $t_2 / t_1 = (h_2 / h_1)^2 = (3/6)^2 = 0{,}25$.</p>
+  <p>Rasio waktu: $t_2 / t_1 = (h_2 / h_1)^2 = (4/8)^2 = 0{,}25$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Memangkas ketebalan dari $8\text{ mm}$ menjadi $4\text{ mm}$ menurunkan waktu <em>debinding</em> termal dari 32 jam menjadi sekitar $8\text{ jam}$ saja (hemat 75% waktu!). Latihan: jika dinding dipertebal menjadi $10\text{ mm}$, kira-kira berapa jam waktu <em>debinding</em> dibandingkan dinding $8\text{ mm}$ (32 jam)? Jawaban: $(10/8)^2 \times 32 = 1{,}5625 \times 32 = 50\text{ jam}$.</p>
   <h4>Batas Cakupan</h4>
