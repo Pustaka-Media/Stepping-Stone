@@ -85,7 +85,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bagi modulus elastisitas nominal dengan massa jenis tiap kandidat untuk pemeringkatan awal komponen peka bobot.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Baja memiliki $E/\rho = 210/7{,}85 = 26,75\ \mathrm{MN\cdot m/kg}$, sedangkan PA 66-GF30 ($E = 9{,}5\ \mathrm{GPa}$, $\rho = 1,37\ \mathrm{g/cm^3}$) mencapai $6,96\ \mathrm{MN\cdot m/kg}$. Latihan: Hitung $E/\rho$ untuk PP murni ($E = 1{,}5\ \mathrm{{GPa}}$, $\rho = 0{,}905\ \mathrm{{g/cm^3}}$) dan PEEK murni ($E = 3{,}6\ \mathrm{{GPa}}$, $\rho = 1{,}32\ \mathrm{{g/cm^3}}$).</p>
+<p>Contoh: Baja memiliki $E/\rho = 210/7{,}85 = 26,75\ \mathrm{MN\cdot m/kg}$, sedangkan PA 66-GF30 ($E = 9{,}5\ \mathrm{GPa}$, $\rho = 1,37\ \mathrm{g/cm^3}$) mencapai $6,93\ \mathrm{MN\cdot m/kg}$. Latihan: Hitung $E/\rho$ untuk PP murni ($E = 1{,}5\ \mathrm{{GPa}}$, $\rho = 0{,}905\ \mathrm{{g/cm^3}}$) dan PEEK murni ($E = 3{,}6\ \mathrm{{GPa}}$, $\rho = 1{,}32\ \mathrm{{g/cm^3}}$).</p>
 <h4>Batas Cakupan</h4>
 <p>Nilai modulus tipikal suhu ruang; kurva creep jangka panjang dibahas di Buku 73.</p>
 <h4>Keterkaitan</h4>
@@ -170,7 +170,7 @@
 <h4>Poin bahasan</h4>
 <p>Huruf pertama jenis bahan (G = kaca, C = karbon, T = talk, M = mineral), huruf kedua bentuk (F = serat, B = bola, D = serbuk), diikuti persentase massa.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Format <code><POLIMER>-<JENIS><BENTUK><WT%></code> menurut ISO 1043-2:2011 (2011).</p>
+<p>Format <code>&lt;POLIMER&gt;-&lt;JENIS&gt;&lt;BENTUK&gt;&lt;WT%&gt;</code> menurut ISO 1043-2:2011 (2011).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pisahkan kode resin dasar dan kode pengisi untuk memastikan pemasok menyiapkan grade kompon yang tepat.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -496,7 +496,7 @@
 <p><strong>Catatan:</strong> Mengapa PVC tidak semudah terbakar dibandingkan poliolefin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghubungkan keberadaan atom klorin ($\approx 56{,}8\%$ massa unit ulang) terhadap kepadatan tinggi, polaritas, dan sifat padam sendiri.</p>
+<p>Menghubungkan keberadaan atom klorin ($\approx 56{,}7\%$ massa unit ulang) terhadap kepadatan tinggi, polaritas, dan sifat padam sendiri.</p>
 <h4>Poin bahasan</h4>
 <p>Unit ulang $-\mathrm{CH_2-CHCl}-$; massa jenis PVC murni $\approx 1{,}38$–$1{,}42\ \mathrm{g/cm^3}$; pemisahan HCl saat terbakar menghambat propagasi nyala.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1574,11 +1574,11 @@
 <h4>Poin bahasan</h4>
 <p>Serat kaca ($E_f \approx 72\ \mathrm{GPa}$) menaikkan kekakuan secara tajam namun terorientasi mengikuti arah aliran injeksi; serat patah sebagian selama pencampuran.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Batas atas: $E_u = V_f E_f + (1-V_f) E_m$; faktor efisiensi serat pendek $\eta_l\eta_o$.</p>
+<p>Batas atas: $E_u = V_f E_f + (1-V_f) E_m$; rumus termodifikasi serat pendek: $E_c = \eta_l\eta_o V_f E_f + (1-V_f) E_m$ (dengan $\eta = \eta_l\eta_o$).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan data uji tarik arah aliran dan arah melintang untuk mengevaluasi risiko pelengkungan komponen berdinding tipis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk PA66-GF30 ($V_f = 16,1\ \%$, $E_f=72\ \mathrm{GPa}$, $E_m=2{,}8\ \mathrm{GPa}$), batas atas iso-strain mencapai $14,0\ \mathrm{GPa}$, sedangkan estimasi serat pendek acak ($\eta\approx 0{,}35$) adalah $6,4\ \mathrm{GPa}$. Latihan: Hitung batas atas modulus iso-strain untuk kompon dengan $V_f = 0{,}15$, $E_f = 72\ \mathrm{GPa}$, dan $E_m = 2{,}0\ \mathrm{GPa}$.</p>
+<p>Contoh: Untuk PA66-GF30 ($V_f = 16,1\ \%$, $E_f=72\ \mathrm{GPa}$, $E_m=2{,}8\ \mathrm{GPa}$), batas atas iso-strain mencapai $14,0\ \mathrm{GPa}$, sedangkan estimasi serat pendek acak ($\eta\approx 0{,}35$) melalui rumus $E_c = \eta V_f E_f + (1-V_f)E_m$ adalah $6,4\ \mathrm{GPa}$ (catatan: nilai $9,5\ \mathrm{GPa}$ pada Bab 1C merupakan nilai katalog arah aliran standar/kering). Latihan: Hitung batas atas modulus iso-strain untuk kompon dengan $V_f = 0{,}15$, $E_f = 72\ \mathrm{GPa}$, dan $E_m = 2{,}0\ \mathrm{GPa}$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pendekatan perkiraan rekayasa; pemodelan elemen hingga arah serat berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
