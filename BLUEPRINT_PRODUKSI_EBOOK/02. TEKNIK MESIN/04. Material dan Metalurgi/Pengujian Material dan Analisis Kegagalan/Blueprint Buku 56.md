@@ -25,7 +25,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Klasifikasi empat langkah: (1) catat fungsi yang hilang terhadap spesifikasi gambar; (2) verifikasi rasio beban F_akt/F_des; (3) identifikasi apakah kerusakan terjadi pada fase desain, manufaktur, atau operasi; (4) pisahkan akibat sekunder dari kerusakan pemicu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros pompa sentrifugal mengalami defleksi permanen 1,8 mm sehingga segel mekanik bocor meskipun tidak patah; ini termasuk kegagalan fungsi tipe (2). Latihan: klasifikasikan tiga kasus (baut kepala terpotong, roda gigi pitting berat, katup macet akibat kerak) ke dalam definisi tipe (1)–(3) beserta kategori modus awalnya.</p>
+  <p>Contoh: poros pompa sentrifugal bekerja pada beban aktual F_akt = 12 kN terhadap kapasitas desain F_des = 15 kN (rasio F_akt/F_des = 0,80), namun tetap mengalami defleksi permanen 1,8 mm melampaui batas toleransi segel mekanik sehingga bocor meskipun tidak patah; ini termasuk kegagalan fungsi tipe (2). Latihan: klasifikasikan tiga kasus (baut kepala terpotong, roda gigi pitting berat, katup macet akibat kerak) ke dalam definisi tipe (1)–(3) beserta kategori modus awalnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas klasifikasi teknis kegagalan fisik komponen mekanik; aspek klaim garansi, litigasi produk, dan tanggung jawab hukum berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -215,14 +215,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur telusur: (1) periksa log CMMS/work order 24 bulan terakhir; (2) cari tanda las perbaikan lokal, stempel identifikasi keras di zona tegangan tinggi, atau bekas gerinda yang tidak ada di gambar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penggantian seal pompa yang disertai las titik sementara untuk menahan ring sering menimbulkan martensit getas lokal di HAZ yang memicu retak lelah. Latihan: identifikasi lima potensi cacat manufaktur atau perawatan yang harus ditanyakan untuk kasus retaknya rumah bantalan baja cor.</p>
+  <p>Contoh: apabila interval perawatan bantalan OEM t_oem = 3.000 jam tetapi aktual dijalankan t_akt = 4.500 jam (Δt_pm = +1.500 jam), degradasi pelumas dan las titik perbaikan darurat pada selongsong segel sering menimbulkan martensit getas lokal di HAZ yang memicu retak lelah. Latihan: identifikasi lima potensi cacat manufaktur atau perawatan yang harus ditanyakan untuk kasus retaknya rumah bantalan baja cor.</p>
   <h4>Batas Cakupan</h4>
   <p>Wawancara mendalam kepada operator dan teknisi dirujuk ke Buku 13.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung evaluasi dimensi manufaktur dan perawatan pada Bab 1D serta Bab 12 (metalografi HAZ).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan perbaikan darurat masa lalu karena tidak tercantum dalam gambar teknik asli.</p>
-  <p><em>Sumber: Brooks, C. R., & Choudhury, A. (2002), Failure Analysis of Engineering Materials, McGraw-Hill, ISBN 978-0-07-135758-6.</em></p>
+  <p><em>Sumber: Brooks, C. R., & Choudhury, A. (2002), Failure Analysis of Engineering Materials, McGraw-Hill, ISBN 978-0-07-135758-6; ASTM G1 (rujukan silang pembersihan korosi).</em></p>
   </details>
 
   <details>
@@ -320,7 +320,7 @@
   <p>Menjadi prasyarat keamanan bukti sebelum pemeriksaan mikroskopis Bab 10 dan metalografi Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan obor potong plasma dekat asal retak demi menghemat waktu pembongkaran di lapangan.</p>
-  <p><em>Sumber: Wulpi, D. J. & Miller, B. A. (2013), Understanding How Components Fail (3rd ed.), ASM International. ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: Wulpi, D. J. & Miller, B. A. (2013), Understanding How Components Fail (3rd ed.), ASM International; ASTM E3 (preparasi spesimen metalografi).</em></p>
   </details>
 
   <details>
@@ -338,7 +338,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: endapan kerak sulfat dan klorida pada retak korosi tegangan baja tahan karat harus difoto dan dipetakan EDS pada kondisi T0 sebelum dibersihkan untuk pengamatan bentuk retak intergranular. Latihan: tentukan urutan T0–T3 untuk permukaan patah baut yang tertutup gemuk hitam dan sedikit karat merah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Formulasi kimia rinci prosedur pencucian korosi ASTM G1 dibahas ringkas pada Bab 15.</p>
+  <p>Subbab 3C berfokus pada tata terima dan keputusan tahan-vs-bersihkan (T0–T2, pelarut organik ringan); evaluasi pencucian kimia kerak korosi keras mengacu ASTM G1 dibahas khusus pada subbab 15E.</p>
   <h4>Keterkaitan</h4>
   <p>Berhubungan langsung dengan keakuratan fraktografi SEM-EDS di Bab 10 dan analisis deposit Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -457,7 +457,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur inspeksi tepi origin: (1) ukur radius fillet aktual dengan radius gauge atau proyektor profil; (2) periksa bekas pahat melingkar pada leher poros; (3) cek kesesuaian sudut dan ketajaman alur pasak terhadap gambar kerja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros pompa bertingkat memiliki spesifikasi radius fillet 3,0 mm, namun pengukuran stereomikroskop di titik origin menunjukkan radius hanya 0,5 mm dengan bekas pahat dalam. Latihan: urutkan potensi lokasi konsentrasi tegangan tertinggi pada gambar poros dengan ulir, lubang oli radial, dan alur pasak.</p>
+  <p>Contoh: sebuah poros bertingkat (referensi benang merah Studi Kasus 1 Bab 19D) memiliki spesifikasi radius fillet 3,0 mm, namun pengukuran stereomikroskop menunjukkan radius hanya 0,5 mm; bila tegangan nominal σ_nom = 120 MPa dan kenaikan geometri memicu K_t = 2,6, tegangan puncak lokal menjadi σ_max = 2,6 × 120 = 312 MPa. Latihan: urutkan potensi lokasi konsentrasi tegangan tertinggi pada gambar poros dengan ulir, lubang oli radial, dan alur pasak.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemodelan elemen hingga (FEA) rinci untuk menghitung K_t lokal berada di luar cakupan inti buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -533,7 +533,7 @@
   <p>Menghubungkan makroskopis lapangan-lab dengan metalografi mikro Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan makroetsa sebelum dokumentasi foto permukaan patah asli selesai, sehingga fitur halus rusak.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit). Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
+  <p><em>Sumber: ASTM E381 (Macroetch Testing Steel Bars, Billets, Blooms, and Forgings); Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
   </details>
 
 </details>
@@ -601,7 +601,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan: (1) evaluasi kesesuaian ketebalan dan geometri komponen; (2) pastikan kontrol radiasi oleh personel berwenang; (3) gunakan RT untuk rakitan tertutup (seperti katup berpelindung atau PCB) sebelum dibongkar fisik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rumah katup baja cor yang bocor dipindai RT terlebih dahulu dan menunjukkan rongga penyusutan (shrinkage cavity) sepanjang 18 mm di bawah dinding yang tampak mulus dari luar. Latihan: bandingkan keunggulan UT vs. RT untuk mendeteksi retak planar sempit yang sejajar arah berkas sinar.</p>
+  <p>Contoh: rumah katup baja cor yang bocor dipindai RT terlebih dahulu dan menunjukkan rongga penyusutan (shrinkage cavity) sepanjang 18 mm; sebagai ilustrasi hukum atenuasi, pada μ = 0,04 mm⁻¹ dan tebal dinding x = 25 mm, fraksi intensitas tembus I/I_0 = e^(−0,04 × 25) = e^(−1) ≈ 0,368 (36,8%). Latihan: bandingkan keunggulan UT vs. RT untuk mendeteksi retak planar sempit yang sejajar arah berkas sinar.</p>
   <h4>Batas Cakupan</h4>
   <p>Keselamatan radiasi pengion dan perizinan regulasi lokal wajib diikuti di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -624,7 +624,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur inspeksi: (1) kalibrasi dengan tabung/pelat pembanding cacat standar (EDM notch); (2) pilih frekuensi sesuai kedalaman target; (3) petakan sinyal impedansi pada penukar panas untuk memilih tabung yang perlu ditarik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menaikkan frekuensi uji f memperkecil δ sehingga sensitivitas meningkat untuk retak sangat dangkal di permukaan luar, sedangkan frekuensi rendah menembus lebih dalam untuk mendeteksi penipisan dinding sisi dalam. Latihan: jelaskan efek kenaikan konduktivitas listrik terhadap kedalaman penetrasi arus pusar.</p>
+  <p>Contoh: pada baja tahan karat austenitik non-magnetik (μ ≈ μ_0 = 4π × 10⁻⁷ H/m, σ ≈ 1,4 × 10⁶ S/m) dengan frekuensi uji f = 10 kHz, kedalaman kulit δ = 1/√(π × 10⁴ × 4π × 10⁻⁷ × 1,4 × 10⁶) ≈ 4,25 mm; menaikkan frekuensi f menjadi 100 kHz memperkecil δ hingga sekitar 1,35 mm untuk retak sangat dangkal. Latihan: jelaskan efek kenaikan konduktivitas listrik terhadap kedalaman penetrasi arus pusar.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak dapat digunakan pada material isolator seperti polimer atau keramik.</p>
   <h4>Keterkaitan</h4>
@@ -683,7 +683,7 @@
   <p>Melengkapi kerangka NDT umum Bab 5 dan disandingkan dengan MT pada subbab 6B–6C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyemprotkan cairan pembersih langsung ke permukaan komponen saat tahap removal sehingga penetrant di dalam retak ikut terbilas.</p>
-  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant), ASTM E709 & E1444 (magnetic particle), ASME Section V Artikel 6–8, dan ISO 9934-1.</em></p>
+  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant testing); ASME BPVC Section V Artikel 6.</em></p>
   </details>
 
   <details>
@@ -706,7 +706,7 @@
   <p>Mendukung ketepatan interpretasi indikasi pada subbab 6E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengamati indikasi fluoresen di ruangan terang sehingga retak halus tenggelam oleh cahaya sekitar.</p>
-  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant), ASTM E709 & E1444 (magnetic particle), ASME Section V Artikel 6–8, dan ISO 9934-1.</em></p>
+  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant testing); ASME BPVC Section V Artikel 6.</em></p>
   </details>
 
   <details>
@@ -722,14 +722,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur dasar: (1) bersihkan permukaan dari kerak tebal/grease; (2) aplikasikan magnetisasi dalam minimal dua arah saling tegak lurus; (3) taburkan partikel kering atau semprotkan suspensi basah; (4) catat dan foto indikasi; (5) demagnetisasi jika komponen akan diuji lebih lanjut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada poros baja AISI 4140, magnetisasi melingkar (circular) ideal untuk retak memanjang sejajar sumbu, sedangkan magnetisasi longitudinal (dengan yoke atau koil) ideal untuk retak melingkar/radial. Latihan: tentukan orientasi yoke magnetisasi untuk mendeteksi retak melintang pada kaki las fillet.</p>
+  <p>Contoh: pada poros roda gigi reduktor baja AISI 4340, magnetisasi melingkar (circular) ideal untuk retak memanjang sejajar sumbu, sedangkan magnetisasi longitudinal (dengan yoke atau koil) ideal untuk retak melingkar/radial. Latihan: tentukan orientasi yoke magnetisasi untuk mendeteksi retak melintang pada kaki las fillet.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk material feromagnetik; baja tahan karat austenitik, aluminium, dan tembaga tidak dapat diuji MT.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi teknik utama deteksi retak sekunder poros dan roda gigi sebelum metalografi Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan magnetisasi hanya satu arah sehingga retak yang sejajar garis fluks magnet tidak menghasilkan indikasi.</p>
-  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant), ASTM E709 & E1444 (magnetic particle), ASME Section V Artikel 6–8, dan ISO 9934-1.</em></p>
+  <p><em>Sumber: ASTM E709 & E1444/E1444M (magnetic particle testing); ASME BPVC Section V Artikel 7; ISO 9934-1.</em></p>
   </details>
 
   <details>
@@ -752,7 +752,7 @@
   <p>Menyiapkan tahap dokumentasi dan transisi indikasi pada subbab 6E.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai serbuk kering pada permukaan basah berminyak sehingga partikel menggumpal dan menyamarkan retak.</p>
-  <p><em>Sumber: ASTM E165 & E1417 (liquid penetrant), ASTM E709 & E1444 (magnetic particle), ASME Section V Artikel 6–8, dan ISO 9934-1.</em></p>
+  <p><em>Sumber: ASTM E709 & E1444/E1444M (magnetic particle testing); ASME BPVC Section V Artikel 7; ISO 9934-1.</em></p>
   </details>
 
   <details>
@@ -866,7 +866,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pencatatan: (1) setelah bukti lab terkumpul di Bab 10–15, bandingkan mekanisme nyata terhadap FMEA awal; (2) klasifikasikan jenis celah; (3) cantumkan sebagai catatan umpan balik singkat bagi tim pemilik FMEA (Buku 14).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: analisis metalografi menunjukkan retak pada bantalan akibat arus listrik nyasar (electrical fluting) dari VFD; mekanisme ini tidak tercantum sama sekali dalam FMEA mekanik awal. Latihan: identifikasi dua mekanisme interaksi lingkungan yang sering terlewat dalam FMEA pompa sentrifugal.</p>
+  <p>Contoh: analisis metalografi dan kimia deposit menunjukkan retak korosi di bawah insulasi (CUI/Cl-SCC) pada pipa baja tahan karat; mekanisme lingkungan ini tidak tercantum sama sekali dalam FMEA mekanik awal. Latihan: identifikasi dua mekanisme interaksi lingkungan yang sering terlewat dalam FMEA pompa sentrifugal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemodelan ulang sistem reliabilitas pasca-umpan balik berada di luar cakupan Buku 56.</p>
   <h4>Keterkaitan</h4>
@@ -1010,7 +1010,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur cek kelayakan kuantifikasi: (1) periksa apakah tersedia data kegagalan historis valid; (2) periksa adanya common cause failure (penyebab bersama) yang mematahkan asumsi independensi; (3) bila data tidak memadai, cukup lakukan analisis kualitatif berbasis MCS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: apabila suatu jalur memiliki penyebab bersama seperti salah pemasangan segel setelah overhaul, maka kegagalan saluran ganda tidak lagi independen dan rumus P(A)·P(B) akan terlalu optimistis. Latihan: jelaskan mengapa analisis kualitatif status TRUE/FALSE lebih akurat daripada probabilitas tebakan pada investigasi komponen tunggal.</p>
+  <p>Contoh: sebagai ilustrasi dua peristiwa independen dengan P(A) = 0,02 dan P(B) = 0,05, maka P(A AND B) = 0,02 × 0,05 = 0,001 dan P(A OR B) = 0,02 + 0,05 − 0,001 = 0,069; namun bila keduanya dipicu penyebab bersama seperti salah pemasangan segel setelah overhaul, asumsi independensi gugur sehingga rumus P(A)·P(B) terlalu optimistis. Latihan: jelaskan mengapa analisis kualitatif status TRUE/FALSE lebih akurat daripada probabilitas tebakan pada investigasi komponen tunggal.</p>
   <h4>Batas Cakupan</h4>
   <p>Kuantifikasi penuh FTA dengan distribusi Weibull atau laju gagal dinamis tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -1252,7 +1252,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pengukuran: (1) pastikan garis teratur, tidak saling memotong tajam seperti pearlite lamellae atau slip bands; (2) ukur jarak rata-rata melintasi 10–20 striasi pada lokasi berjarak diketahui dari origin; (3) dokumentasikan perbesaran dan skala secara presisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika rata-rata 10 striasi berjarak 4,0 μm pada zona pertengahan retak, spasi per siklus s ≈ 0,4 μm/siklus; ini konsisten dengan laju rambat lelah tahap II. Jika dihitung di beberapa jarak dari origin, analis dapat memperkirakan orde jumlah siklus propagasi. Latihan: jelaskan mengapa estimasi jumlah siklus total dari striasi tidak selalu sama dengan total jam operasi komponen.</p>
+  <p>Contoh: jika 10 interval antar-striasi (11 puncak garis berturutan) berjarak total 4,0 μm pada zona pertengahan retak, spasi per siklus s = 4,0 / 10 = 0,4 μm/siklus; ini konsisten dengan laju rambat lelah tahap II. Jika dihitung di beberapa jarak dari origin, analis dapat memperkirakan orde jumlah siklus propagasi. Latihan: jelaskan mengapa estimasi jumlah siklus total dari striasi tidak selalu sama dengan total jam operasi komponen.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak semua logam (terutama baja sangat keras dan besi cor) selalu memperlihatkan striasi yang jelas di SEM.</p>
   <h4>Keterkaitan</h4>
@@ -1373,7 +1373,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur ringkas: (1) kerok deposit secara hati-hati dari area kritis dengan alat bersih non-kontaminasi; (2) haluskan menjadi serbuk homogen; (3) bandingkan puncak difraktogram terhadap basis data standar kristalografi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: temuan senyawa FeS (mackinawite/pyrrhotite) dari XRD pada kerak bagian dalam pipa minyak langsung mengarahkan investigasi ke mekanisme korosi sour/H2S. Latihan: jelaskan perbedaan nilai diagnostik antara mengetahui "ada unsur S" (dari EDS) vs. mengetahui "senyawa CaSO4 atau FeS" (dari XRD).</p>
+  <p>Contoh: pada XRD sinar-X Cu Kα (λ = 0,154 nm) orde n = 1, puncak difraksi pada sudut θ = 21,5° menghasilkan jarak bidang kristal d = 0,154 / (2 sin 21,5°) ≈ 0,210 nm; pencocokan pola puncak semacam ini mengidentifikasi senyawa spesifik seperti FeS (mackinawite/pyrrhotite) pada kerak pipa minyak yang mengarahkan ke korosi sour/H2S. Latihan: jelaskan perbedaan nilai diagnostik antara mengetahui "ada unsur S" (dari EDS) vs. mengetahui "senyawa CaSO4 atau FeS" (dari XRD).</p>
   <h4>Batas Cakupan</h4>
   <p>Senyawa amorf non-kristalin tidak menghasilkan puncak difraksi tajam pada XRD.</p>
   <h4>Keterkaitan</h4>
@@ -1455,7 +1455,7 @@
   <p>Menjadi prasyarat kualitas gambar mikro untuk subbab 12B–12F.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan pengamatan as-polished sehingga inklusi kecil terlepas atau tertutup hasil etsa berlebih.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E3 (Standard Guide for Preparation of Metallographic Specimens).</em></p>
   </details>
 
   <details>
@@ -1478,7 +1478,7 @@
   <p>Mendukung pengukuran ukuran butir (12C) dan evaluasi HAZ/cacat las (12E).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai Nital 2% pada baja tahan karat austenitik dan menyimpulkan struktur tidak memiliki batas butir.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E3 (preparasi & etsa metalografi); ASM Handbook Volume 11 (2021).</em></p>
   </details>
 
   <details>
@@ -1494,14 +1494,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur dasar: (1) pilih minimal 3–5 bidang pandang representatif pada spesimen teretsa jelas; (2) ukur garis potong/intersep batas butir pada perbesaran diketahui; (3) laporkan nilai G rata-rata beserta ketidakpastian/sebarannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila baja tempa yang seharusnya berbutir halus (G = 8) justru menunjukkan G = 2 pada mikroskop (sekitar 2 butir/in² pada 100×), ini mengindikasikan overheating saat pemanasan tempa atau perlakuan panas. Latihan: hitung jumlah butir per inci persegi pada 100× untuk nilai G = 5 dan G = 9.</p>
+  <p>Contoh: bila baja tempa yang seharusnya berbutir halus G = 8 (N_A = 2^(8−1) = 128 butir/in² pada 100×) justru menunjukkan G = 2 (N_A = 2^(2−1) = 2 butir/in² pada 100×), penurunan kerapatan butir yang drastis ini mengindikasikan overheating saat pemanasan tempa atau perlakuan panas. Latihan: hitung jumlah butir per inci persegi pada 100× untuk nilai G = 5 dan G = 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi ukuran butir terbesar lokal (ALA grain size) mengacu pada ASTM E930.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan struktur mikro dengan hasil uji tarik/impak Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan visual dua foto dengan perbesaran berbeda tanpa kalibrasi skala ASTM E112.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E112 (Standard Test Methods for Determining Average Grain Size); ASTM E930 (ALA grain size).</em></p>
   </details>
 
   <details>
@@ -1524,7 +1524,7 @@
   <p>Berhubungan langsung dengan fraktografi inklusi BSE-EDS di Bab 10–11.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya memotong penampang melintang tegak lurus arah pengerolan sehingga bentuk memanjang inklusi tidak terlihat.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E45 (Standard Test Methods for Determining the Inclusion Content of Steel).</em></p>
   </details>
 
   <details>
@@ -1547,7 +1547,7 @@
   <p>Menjadi penghubung kuat antara bukti fraktografi Bab 10 dan pengujian kekerasan profil Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan retak sekunder kecil di sekitar retak utama padahal ujung retaknya masih utuh dan bebas gesekan.</p>
-  <p><em>Sumber: Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952. ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E3 (preparasi metalografi); ASM Handbook Volume 11 (2021), DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
   </details>
 
   <details>
@@ -1563,14 +1563,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kuantifikasi: (1) terapkan kisi uji teratur di atas beberapa bidang pandang metalografi acak; (2) hitung titik pada fasa target (misalnya ferit vs. austenit pada baja dupleks); (3) laporkan rata-rata dan interval kepercayaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tabung boiler yang mengalami overheating lokal, metalografi di sisi api menunjukkan perlit ter-sferoidisasi penuh (penurunan kekuatan mulur), sementara sisi seberang api (sampel B) masih berupa ferit-perlit lamelar normal. Latihan: bila kisi 25 titik digunakan pada 10 bidang pandang dan rata-rata 11 titik jatuh pada ferit, hitung estimasi fraksi volume ferit (%) pada sampel.</p>
+  <p>Contoh: pada pengujian hitung titik kisi 25 titik di 10 bidang pandang (P_total = 250 titik), bila 110 titik jatuh pada fasa ferit (P_α = 110), estimasi fraksi volume ferit V_V ≈ 110/250 = 44%; metode yang sama membantu membandingkan rasio fasa normal vs. perlit ter-sferoidisasi di sisi api tabung boiler. Latihan: bila kisi 25 titik digunakan pada 10 bidang pandang dan rata-rata 11 titik jatuh pada ferit, hitung estimasi fraksi volume ferit (%) pada sampel.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis citra digital otomatis dapat dipakai bila sudah terkalibrasi dan diverifikasi terhadap metode manual ASTM E562.</p>
   <h4>Keterkaitan</h4>
   <p>Menyediakan bukti perubahan struktur mikro yang menjelaskan penurunan sifat mekanik di Bab 13–14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai rasio ferit/austenit baja dupleks hanya dari satu foto tunggal secara taksiran visual.</p>
-  <p><em>Sumber: ASTM E3 (preparasi metalografi), ASTM E112 (ukuran butir rata-rata), ASTM E45 (kandungan inklusi baja), dan ASTM E562 (hitung titik ferit).</em></p>
+  <p><em>Sumber: ASTM E562 (Standard Test Method for Determining Volume Fraction by Systematic Manual Point Count).</em></p>
   </details>
 
 </details>
@@ -1592,14 +1592,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur investigasi: (1) ambil spesimen tarik dari zona jauh retak (sampel B) sejajar arah layanan/orientasi spesifikasi; (2) pakai spesimen subsize E8 bila dimensi terbatas dan catat rasio panjang ukur; (3) bandingkan langsung terhadap nilai minimum standar dan MTC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baut grade tertentu yang mensyaratkan S_u ≥ 830 MPa menghasilkan nilai uji tarik aktual hanya 640 MPa dengan %EL lebih tinggi dari biasa, mengonfirmasi kesalahan perlakuan panas (kurang keras/terlalu lunak). Latihan: hitung tegangan luluh rekayasa bila gaya offset 0,2% sebesar 48 kN bekerja pada spesimen berdiameter awal 10,0 mm.</p>
+  <p>Contoh: pada spesimen tarik berdiameter awal d_0 = 10,0 mm (A_0 = π × 10²/4 ≈ 78,54 mm²), beban offset 0,2% sebesar F = 48 kN menghasilkan kekuatan luluh σ_y = 48.000 / 78,54 ≈ 611 MPa; jika baut grade tertentu mensyaratkan S_u ≥ 830 MPa namun aktual hanya 640 MPa dengan %EL tinggi, ini mengonfirmasi kesalahan perlakuan panas (terlalu lunak). Latihan: hitung tegangan luluh rekayasa bila gaya offset 0,2% sebesar 48 kN bekerja pada spesimen berdiameter awal 10,0 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak dapat dilakukan langsung pada area tepat di permukaan patah yang sudah terdeformasi plastis berat.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi bukti metalografi Bab 12 dan menjadi dasar evaluasi batas beban desain Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil spesimen tarik melintang terhadap arah serat padahal spesifikasi standar hanya berlaku untuk arah longitudinal.</p>
-  <p><em>Sumber: ASTM E8/E8M (ISO 6892-1), ASTM E18 (Rockwell), ASTM E10 (Brinell), ASTM E384 (mikroindentasi), dan ASTM E23 (impak Charpy).</em></p>
+  <p><em>Sumber: ASTM E8/E8M & ISO 6892-1 (pengujian tarik material logam).</em></p>
   </details>
 
   <details>
@@ -1615,14 +1615,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kontrol mutu: (1) verifikasi blok kalibrasi standar sebelum pengujian; (2) pastikan permukaan datar, paralel, dan bebas kerak/dekarburisasi; (3) jaga jarak pusat antar-indentasi serta jarak ke tepi sesuai standar agar hasil tidak bias.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros penggerak dengan spesifikasi 28–32 HRC terukur rata-rata 44 HRC di seluruh penampang; temuan ini menjelaskan mengapa komponen sangat rentan patah getas dan sensitif terhadap takik kecil. Latihan: sebutkan alasan mengapa pengujian HBW tidak cocok untuk pelat baja tipis setebal 1,5 mm.</p>
+  <p>Contoh: batang transmisi berbahan baja karbon-paduan dengan spesifikasi 28–32 HRC terukur rata-rata 44 HRC di seluruh penampang sehingga sangat rentan patah getas; sebagai skrining cepat HBW pada baja rendah-menengah, bacaan 220 HBW mengestimasi S_u ≈ 3,45 × 220 ≈ 759 MPa (bukan pengganti uji tarik resmi). Latihan: sebutkan alasan mengapa pengujian HBW tidak cocok untuk pelat baja tipis setebal 1,5 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Konversi kekerasan lintas skala (misalnya HRC ke HBW) mengacu pada tabel ASTM E140 dan bersifat aproksimatif.</p>
   <h4>Keterkaitan</h4>
   <p>Menyediakan skrining cepat yang melengkapi pemetaan mikrohardness Bab 13C.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan uji Rockwell langsung pada permukaan silinder poros kecil tanpa koreksi kelengkungan atau tanpa meratakan dudukan.</p>
-  <p><em>Sumber: ASTM E8/E8M (ISO 6892-1), ASTM E18 (Rockwell), ASTM E10 (Brinell), ASTM E384 (mikroindentasi), dan ASTM E23 (impak Charpy).</em></p>
+  <p><em>Sumber: ASTM E18 (Rockwell), ASTM E10 (Brinell), dan ASTM E140 (tabel konversi kekerasan logam).</em></p>
   </details>
 
   <details>
@@ -1645,7 +1645,7 @@
   <p>Mengintegrasikan pengamatan visual HAZ Bab 12E dengan batas kerentanan retak.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang jarak titik uji terlalu rapat sehingga zona deformasi plastis antar-jejak saling memengaruhi dan menaikkan nilai HV palsu.</p>
-  <p><em>Sumber: ASTM E8/E8M (ISO 6892-1), ASTM E18 (Rockwell), ASTM E10 (Brinell), ASTM E384 (mikroindentasi), dan ASTM E23 (impak Charpy).</em></p>
+  <p><em>Sumber: ASTM E384 (Standard Test Method for Microindentation Hardness of Materials).</em></p>
   </details>
 
   <details>
@@ -1668,7 +1668,7 @@
   <p>Menjadi penghubung ke ketangguhan patah kuantitatif (K_IC/J) di Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai spesimen subsize tanpa mencatat bahwa nilai energi serap tidak sebanding langsung secara linear dengan spesimen penuh 10×10 mm.</p>
-  <p><em>Sumber: ASTM E8/E8M (ISO 6892-1), ASTM E18 (Rockwell), ASTM E10 (Brinell), ASTM E384 (mikroindentasi), dan ASTM E23 (impak Charpy).</em></p>
+  <p><em>Sumber: ASTM E23 (Standard Test Methods for Notched Bar Impact Testing of Metallic Materials).</em></p>
   </details>
 
   <details>
@@ -1691,7 +1691,7 @@
   <p>Menyiapkan data sifat material valid untuk verifikasi desain dan mekanika patah Bab 14 & 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan satu lot baja gagal spesifikasi hanya dari satu nilai uji yang diambil dari zona retak sekunder tak terdeteksi.</p>
-  <p><em>Sumber: ASTM E8/E8M (ISO 6892-1), ASTM E18 (Rockwell), ASTM E10 (Brinell), ASTM E384 (mikroindentasi), dan ASTM E23 (impak Charpy). Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
+  <p><em>Sumber: ASTM E8/E8M & ASTM E23; ASM Handbook Volume 11 (2021).</em></p>
   </details>
 
 </details>
@@ -1715,12 +1715,12 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pelat baja memiliki K_IC = 55 MPa√m, tegangan kerja σ = 250 MPa, dan retak tepi Y = 1,12. Panjang retak kritis a_c = (1/π) · [K_IC / (Y σ)]² = (1/π) · [55 / (1,12 × 250)]² ≈ 0,0123 m (12,3 mm). Latihan: hitung panjang retak kritis jika tegangan kerja naik menjadi 350 MPa pada material yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan K_IC hanya valid bila zona plastis di ujung retak sangat kecil dibanding dimensi penampang dan panjang retak.</p>
+  <p>Pendekatan K_IC hanya valid bila zona plastis di ujung retak sangat kecil dan syarat plane strain ASTM E399 terpenuhi: ketebalan B dan panjang retak a ≥ 2,5 (K_IC / S_y)².</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan ukuran zona lelah makro (Bab 4) dengan validasi desain (Bab 16).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan faktor Y = 1,0 untuk semua jenis retak atau memasukkan diameter komponen sebagai panjang retak.</p>
-  <p><em>Sumber: ASTM E399 (KIC), ASTM E1820 (J-integral), ISO 12108 (laju rambat retak lelah), dan ASTM E139 (uji mulur/creep-rupture).</em></p>
+  <p><em>Sumber: ASTM E399 (Linear-Elastic Plane-Strain Fracture Toughness KIC of Metallic Materials).</em></p>
   </details>
 
   <details>
@@ -1743,7 +1743,7 @@
   <p>Menjadi verifikasi kuantitatif terhadap hipotesis beban berlebih siklik di Bab 9 dan 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan hukum Paris pada rezim mendekati patah cepat (tahap III) atau mengabaikan pengaruh korosi pada ΔK_th.</p>
-  <p><em>Sumber: ASTM E399 (KIC), ASTM E1820 (J-integral), ISO 12108 (laju rambat retak lelah), dan ASTM E139 (uji mulur/creep-rupture).</em></p>
+  <p><em>Sumber: ISO 12108 & ASTM E647 (pengukuran laju rambat retak lelah).</em></p>
   </details>
 
   <details>
@@ -1766,7 +1766,7 @@
   <p>Melengkapi evaluasi patah akhir pada Bab 13D dan studi kelayakan perbaikan Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan rumus K_IC pada baja karbon lunak berdinding tipis lalu menyimpulkan cacat sangat berbahaya atau sangat aman tanpa verifikasi plastisitas.</p>
-  <p><em>Sumber: ASTM E399 (KIC), ASTM E1820 (J-integral), ISO 12108 (laju rambat retak lelah), dan ASTM E139 (uji mulur/creep-rupture).</em></p>
+  <p><em>Sumber: ASTM E1820 (Standard Test Method for Measurement of Fracture Toughness — J-Integral/CTOD).</em></p>
   </details>
 
   <details>
@@ -1789,7 +1789,7 @@
   <p>Menghubungkan tanda degradasi termal Bab 12F dengan rekomendasi batas suhu operasi Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji sifat mekanik pipa boiler hanya dengan uji tarik suhu ruang tanpa menyadari kekuatan luluh turun drastis pada suhu 550 °C.</p>
-  <p><em>Sumber: ASTM E399 (KIC), ASTM E1820 (J-integral), ISO 12108 (laju rambat retak lelah), dan ASTM E139 (uji mulur/creep-rupture). Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
+  <p><em>Sumber: ASTM E139 (Creep, Creep-Rupture, and Stress-Rupture Tests of Metallic Materials); ASM Handbook Volume 11 (2021).</em></p>
   </details>
 
   <details>
@@ -1834,7 +1834,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi: (1) ambil sampel penampang melintang tepat memotong lubang terdalam; (2) ukur d_max di bawah mikroskop terkalibrasi; (3) analisis residu di dasar pit dengan SEM-EDS (cari konsentrasi Cl−, S, atau bakteri) sebelum dicuci.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa pendingin baja tahan karat 304 hanya kehilangan berat rata-rata minimal, tetapi satu pit di bawah kerak memiliki PF > 10 sehingga menembus dinding dan bocor. Latihan: sebutkan perbedaan lokasi fisik yang membantu membedakan korosi crevice vs. pitting terbuka pada sambungan flens.</p>
+  <p>Contoh: pipa pendingin baja tahan karat 304 hanya mengalami penipisan rata-rata d_avg = 0,25 mm, tetapi satu pit di bawah kerak mencapai kedalaman d_max = 3,2 mm sehingga PF = 3,2 / 0,25 = 12,8 (> 10) dan menembus dinding hingga bocor. Latihan: sebutkan perbedaan lokasi fisik yang membantu membedakan korosi crevice vs. pitting terbuka pada sambungan flens.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengukuran laju korosi elektrokimia jangka panjang berada di luar lingkup analisis pasca-kegagalan tunggal.</p>
   <h4>Keterkaitan</h4>
@@ -1907,7 +1907,7 @@
   <h4>Batas Cakupan</h4>
   <p>Identifikasi genetik spesies bakteri memerlukan pengujian mikrobiologi molekuler di luar lab metalurgi standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penjelas ketika kondisi kimia bulk air tampak jinak tetapi laju pitting sangat cepat.</p>
+  <p>Subbab 5E mengatur format peta koordinat lintas seluruh metode NDT (UT/RT/ET/PT/MT) beserta batas deteksi alat, sedangkan subbab 6E memperinci verifikasi ulang indikasi PT/MT dan pembersihan residu sebelum SEM-EDS.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan MIC secara otomatis hanya karena menemukan karat hitam di lingkungan basah.</p>
   <p><em>Sumber: Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
@@ -1933,7 +1933,7 @@
   <p>Menghubungkan prosedur awal pembersihan Bab 3C dengan kualitas pencitraan akhir Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai amplas atau sikat baja keras untuk membersihkan sampel korosi sehingga profil pit dan striasi musnah.</p>
-  <p><em>Sumber: Miller, B. A., Shipley, R. J., Parrington, R. J., & Dennies, D. P. (Eds.) (2021), ASM Handbook Volume 11: Failure Analysis and Prevention, ASM International, DOI: 10.31399/asm.hb.v11.9781627082952.</em></p>
+  <p><em>Sumber: ASTM G1 (Standard Practice for Preparing, Cleaning, and Evaluating Corrosion Test Specimens); ASM Handbook Volume 11 (2021).</em></p>
   </details>
 
   <details>
@@ -2024,7 +2024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur cek kewajaran: (1) hitung beban layanan nominal dari data Bab 2B; (2) masukkan dimensi aktual terukur (bukan sekadar gambar nominal); (3) periksa apakah kegagalan dapat terjadi secara realistis tanpa harus mengandaikan beban fiktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada poros bertingkat dengan radius fillet menyimpang dari 3,0 mm menjadi 0,5 mm, faktor K_t melonjak tajam sehingga tegangan nominal moderat yang biasanya aman menjadi cukup untuk memulai retak lelah dalam hitungan bulan. Latihan: hitung rasio kenaikan tegangan lokal bila sebuah poros mengalami kenaikan K_t dari 1,6 menjadi 2,8 pada momen lentur konstan.</p>
+  <p>Contoh: pada poros pejal diameter d = 40 mm (c = 20 mm, I = π d⁴/64 ≈ 1,257 × 10⁻⁷ m⁴, J = π d⁴/32 ≈ 2,513 × 10⁻⁷ m⁴) yang menerima momen lentur M = 600 N·m dan torsi T = 500 N·m, tegangan nominal adalah σ = Mc/I ≈ 95,5 MPa dan τ = Tr/J ≈ 39,8 MPa; penyimpangan fillet yang menaikkan K_t membuat tegangan puncak lokal melampaui batas lelah dalam hitungan bulan. Latihan: hitung rasio kenaikan tegangan lokal bila sebuah poros mengalami kenaikan K_t dari 1,6 menjadi 2,8 pada momen lentur konstan.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis dinamika kompleks atau FEA non-linear dilakukan sebagai dukungan eksternal bila diperlukan.</p>
   <h4>Keterkaitan</h4>
@@ -2479,7 +2479,7 @@
   <li>International Electrotechnical Commission (2006). <em>IEC 61025:2006 — Fault tree analysis (FTA)</em>.</li>
   <li>U.S. Nuclear Regulatory Commission (1981). <em>Fault Tree Handbook (NUREG-0492)</em>.</li>
   <li>ASTM International — Standar Pengujian Tak Merusak (NDT): <em>ASTM E165</em> &amp; <em>E1417</em> (liquid penetrant), <em>ASTM E709</em> &amp; <em>E1444/E1444M</em> (magnetic particle), serta rujukan <em>ASME BPVC Section V (Artikel 6–8)</em> dan <em>ISO 9934-1</em>.</li>
-  <li>ASTM International — Standar Metalografi &amp; Uji Mekanik: <em>ASTM E3</em> (preparasi metalografi), <em>ASTM E112</em> (ukuran butir rata-rata), <em>ASTM E45</em> (inklusi baja), <em>ASTM E562</em> (hitung titik ferit), <em>ASTM E381</em> (makroetsa baja), <em>ASTM E8/E8M</em> / <em>ISO 6892-1</em> (uji tarik), <em>ASTM E18</em> (Rockwell), <em>ASTM E10</em> (Brinell), <em>ASTM E384</em> (mikroindentasi Vickers/Knoop), <em>ASTM E23</em> (impak Charpy), <em>ASTM E399</em> &amp; <em>E1820</em> (ketangguhan patah), <em>ISO 12108</em> (laju rambat retak lelah), dan <em>ASTM E139</em> (uji mulur).</li>
+  <li>ASTM International — Standar Metalografi &amp; Uji Mekanik: <em>ASTM E3</em> (preparasi metalografi), <em>ASTM E112</em> (ukuran butir rata-rata), <em>ASTM E45</em> (inklusi baja), <em>ASTM E562</em> (hitung titik ferit), <em>ASTM E381</em> (makroetsa baja), <em>ASTM E8/E8M</em> / <em>ISO 6892-1</em> (uji tarik), <em>ASTM E18</em> (Rockwell), <em>ASTM E10</em> (Brinell), <em>ASTM E384</em> (mikroindentasi Vickers/Knoop), <em>ASTM E23</em> (impak Charpy), <em>ASTM E399</em> &amp; <em>E1820</em> (ketangguhan patah), <em>ISO 12108</em> (laju rambat retak lelah), dan <em>ASTM E139</em> (uji mulur), <em>ASTM E140</em> (tabel konversi kekerasan logam), <em>ASTM E930</em> (estimasi ukuran butir terbesar ALA), dan <em>ASTM E647</em> (pengukuran laju rambat retak lelah).</li>
   <li>ASTM International — Standar Pendukung Korosi: <em>ASTM G1</em> (acuan pembersihan dan evaluasi spesimen korosi).</li>
 </ul>
 </details>
