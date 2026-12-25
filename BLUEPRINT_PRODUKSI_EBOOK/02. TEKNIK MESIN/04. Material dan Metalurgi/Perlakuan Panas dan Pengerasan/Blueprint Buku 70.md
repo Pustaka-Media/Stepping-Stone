@@ -866,7 +866,7 @@
 <li>Bandingkan hasil dengan kondisi sebelum dan sesudah perlakuan panas bila data proses tersedia.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><em>H</em><sub>s</sub> adalah kekerasan dekat permukaan, <em>H</em><sub>c</sub> kekerasan inti, dan <em>d</em><sub>脱</sub> kedalaman dekarburisasi terukur. Selisih kekerasan dinyatakan ΔH = H<sub>s</sub> − H<sub>c</sub>. Nilai ΔH sendiri bukan bukti tunggal dekarburisasi; struktur mikro dan kondisi pengujian harus ikut dinilai.</p>
+<p><em>H</em><sub>s</sub> adalah kekerasan dekat permukaan, <em>H</em><sub>c</sub> kekerasan inti, dan <em>d</em><sub>dekarb</sub> kedalaman dekarburisasi terukur. Selisih kekerasan dinyatakan ΔH = H<sub>s</sub> − H<sub>c</sub>. Nilai ΔH sendiri bukan bukti tunggal dekarburisasi; struktur mikro dan kondisi pengujian harus ikut dinilai.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Identifikasi lot dan orientasi sampel, siapkan penampang, lalu ukur kekerasan pada lokasi yang dicatat jaraknya dari tepi. Lakukan replikasi sesuai rencana inspeksi. Amati perubahan struktur ferrit/perlit atau lapisan permukaan dengan mikroskopi metalografi; ukur kedalaman dari permukaan awal ke batas yang didefinisikan metode kerja. Laporkan metode, beban, lokasi, jumlah titik, dan ketidakpastian. [S2]</p>
 <h4>Contoh &amp; latihan</h4>
