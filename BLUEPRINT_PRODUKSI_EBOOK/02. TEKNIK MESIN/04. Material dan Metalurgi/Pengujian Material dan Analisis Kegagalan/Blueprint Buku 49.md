@@ -8,7 +8,8 @@
 <ul>
   <li>Ahmad, A., &amp; Bond, L. J. (Eds.). (2018). <em>ASM Handbook, Volume 17: Nondestructive Evaluation of Materials</em>. ASM International. ISBN 978-1-62708-152-8 / 978-1-62708-190-0. DOI: https://doi.org/10.31399/asm.hb.v17.9781627081900</li>
   <li>International Organization for Standardization (ISO). (2021). <em>ISO 9712:2021 — Non-destructive testing — Qualification and certification of NDT personnel</em> (ed. 5).</li>
-  <li>ASTM International. (2024). <em>NDT Standards: E1316 (Terminology), E165 (PT), E709/E1444 (MT), E114 &amp; A388 (UT), E94, E1030, E747 (RT)</em>.</li>
+  <li>ASTM International. (2024). <em>NDT Standards: E1316 (Terminology), E165 (PT), E709 &amp; E1444 (MT), E114 &amp; A388 (UT), E94, E1030, E747, E1025, serta Reference Radiographs E446/E186/E280 (RT)</em>.</li>
+  <li>International Organization for Standardization (ISO). <em>ISO 19232 (Image Quality Indicators for Industrial Radiography)</em>.</li>
 </ul>
 
 <details>
@@ -45,7 +46,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Cacat permukaan (<em>surface-breaking</em>); bawah permukaan (<em>subsurface</em>); volumetrik (<em>internal</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih keluarga metode dengan menanyakan lokasi cacat paling berbahaya terlebih dahulu: jika retak terbuka di permukaan, mulai dari VT/PT/MT; jika rongga susut atau inklusi dalam tebal coran, gunakan UT/RT.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: retak rambut sangat halus pada permukaan poros alumunium tidak bisa dideteksi MT (non-feromagnetik) tetapi sangat efektif terungkap oleh PT. Latihan: kelompokkan retak panas permukaan, inklusi terak tengah coran, dan cacat laminasi internal baja ke metode NDT yang sesuai. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: retak rambut sangat halus pada permukaan poros aluminium tidak bisa dideteksi MT (non-feromagnetik) tetapi sangat efektif terungkap oleh PT. Latihan: kelompokkan retak panas permukaan, inklusi terak tengah coran, dan cacat laminasi internal baja ke metode NDT yang sesuai. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018)).</p>
   <h4>Batas Cakupan</h4><p>Hanya pengelompokan lima metode inti buku ini; <em>eddy current</em> (ET) dan <em>acoustic emission</em> (AT) hanya disinggung sebagai konteks batas.</p>
   <h4>Keterkaitan</h4><p>Menjadi peta orientasi seluruh isi buku dari Bab 2 hingga Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Memakai uji penetran cair (PT) untuk mencari rongga udara tertutup di tengah pelat logam tebal.</p>
@@ -140,7 +141,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Iluminasi E [lux]; jarak pengamatan d [mm]; sudut pandang θ [°]; luxmeter terkalibrasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur intensitas cahaya di permukaan aktual komponen menggunakan luxmeter terkalibrasi (bukan menebak kecerahan ruangan), lalu posisikan sumber cahaya miring agar bayangan retak muncul jelas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pengujian visual di bawah lampu senter redup sebesar 150 lux dari jarak 1 m, retak halus selebar 0,2 mm sangat berisiko terlewat karena berada di bawah ambang kontras mata. Latihan: tuliskan tiga parameter geometris/pencahayaan wajib yang harus dicatat dalam lembar kerja VT langsung. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pengujian visual di bawah lampu senter redup sebesar 150 lux dari jarak 1 m, retak halus selebar 0,2 mm sangat berisiko terlewat karena berada di bawah ambang kontras mata. Latihan: tuliskan tiga parameter geometris/pencahayaan wajib yang harus dicatat dalam lembar kerja VT langsung. (Rujukan: ASTM International (2024), ASTM E1316 (Terminology) &amp; ASME Sec V Art. 9 (VT)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fisika fotometri lanjutan atau desain pencahayaan ruang pabrik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi syarat penglihatan personel ISO 9712:2021 dari Bab 1D.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan pencahayaan ruang gudang tanpa memeriksa nilai lux aktual tepat di permukaan cekung benda uji.</p>
@@ -235,13 +236,13 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Type I (fluorescent); Type II (visible); panjang gelombang UV-A (365 nm); intensitas UV-A min. 1000 μW/cm².</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Type II untuk inspeksi lapangan umum dan komponen kasar; pilih Type I di bilik gelap laboratorium untuk komponen tempa kritis berpermukaan halus yang menuntut deteksi retak sangat sempit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen dirgantara atau sudu turbin berpermukaan halus umumnya diwajibkan memakai penetran fluoresen Type I di ruang gelap (cahaya tampak ≤ 20 lux) agar retak mikro bercahaya terang. Latihan: sebutkan syarat intensitas cahaya UV-A minimum dan batas cahaya putih maksimum di area evaluasi PT fluoresen. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen dirgantara atau sudu turbin berpermukaan halus umumnya diwajibkan memakai penetran fluoresen Type I di ruang gelap (cahaya tampak ≤ 20 lux) agar retak mikro bercahaya terang. Latihan: sebutkan syarat intensitas cahaya UV-A minimum dan batas cahaya putih maksimum di area evaluasi PT fluoresen. (Rujukan: ASTM International (2024), ASTM E165 (Liquid Penetrant Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kalibrasi internal radiometer UV-A.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pilihan bahan kimia sebelum mempelajari metode pembersihan berlebih di subbab C.</p>
   <h4>Kesalahan umum</h4><p>Mengamati indikasi penetran fluoresen menggunakan lampu UV-A di ruangan terbuka terang tanpa menggelapkan latar.</p>
   </details>
   <details>
-  <summary><h3>C. Tiga metode pembersihan penetran berlebih (A, B, C, D)</h3></summary>
+  <summary><h3>C. Empat metode pembersihan penetran berlebih (A, B, C, D)</h3></summary>
   <p><strong>Catatan:</strong> Membedakan cara menghilangkan penetran dari permukaan luar tanpa mencuci keluar penetran yang sudah masuk di dalam retak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode <em>water-washable</em>, <em>post-emulsifiable</em>, atau <em>solvent-removable</em> sesuai kekasaran permukaan.</p>
@@ -253,7 +254,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Method A (water-washable); Method B/D (post-emulsifiable); Method C (solvent-removable).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada komponen tempa halus dengan risiko retak dangkal, hindari menyemprot air bertekanan langsung (<em>over-washing</em>); gunakan teknik semprot miring terkontrol atau beralih ke metode <em>post-emulsifiable</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>spot check</em> PT pada satu sudut batang tempa besar di laboratorium paling cepat memakai kit portabel Type II Method C (cleaner, penetrant, developer semprot). Latihan: jelaskan risiko utama menyemprotkan cairan <em>cleaner</em> langsung ke permukaan uji saat menggunakan Method C. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>spot check</em> PT pada satu sudut batang tempa besar di laboratorium paling cepat memakai kit portabel Type II Method C (cleaner, penetrant, developer semprot). Latihan: jelaskan risiko utama menyemprotkan cairan <em>cleaner</em> langsung ke permukaan uji saat menggunakan Method C. (Rujukan: ASTM International (2024), ASTM E165 (Liquid Penetrant Testing)).</p>
   <h4>Batas Cakupan</h4><p>Rincian formulasi kimia pengemulsi hidrofilik/lipofilik tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menjadi prasyarat langkah kerja enam tahap PT di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menyemprot langsung pelarut (<em>solvent</em>) ke permukaan uji pada Method C hingga penetran di dalam retak ikut tercuci keluar.</p>
@@ -289,7 +290,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kadar pengotor Cl, F, S (sertifikat lot rendah halogen/sulfur); titik nyala pelarut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa Lembar Data Keselamatan (SDS) dan sertifikat kemurnian lot bahan PT sebelum menguji komponen baja tahan karat 316L atau paduan titanium bersuhu tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: meninggalkan residu pelarut berklorida pada sambungan komponen paduan nikel bersuhu kerja tinggi berisiko memicu retak korosi tegangan saat beroperasi. Latihan: sebutkan dua langkah keselamatan kerja wajib saat melakukan PT Method C di dalam ruang tertutup. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: meninggalkan residu pelarut berklorida pada sambungan komponen paduan nikel bersuhu kerja tinggi berisiko memicu retak korosi tegangan saat beroperasi. Latihan: sebutkan dua langkah keselamatan kerja wajib saat melakukan PT Method C di dalam ruang tertutup. (Rujukan: ASTM International (2024), ASTM E165 (Liquid Penetrant Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan pedoman pengelolaan limbah B3 nasional.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keselamatan bahan kimia PT ke prosedur operasional Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Memakai pelarut pembersih industri sembarangan berkadar klorida tinggi untuk membersihkan benda uji paduan titanium atau austenitik.</p>
@@ -312,7 +313,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Waktu penetrasi (<em>dwell time</em>); suhu permukaan tipikal 10–52 °C (menurut standar umum).</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat suhu benda uji sebelum mulai: suhu terlalu dingin memperlambat aliran penetran (perlu perpanjangan <em>dwell time</em>), sedangkan suhu terlalu panas menguapkan komponen volatil penetran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja tahan karat suhu ruang normal, <em>dwell time</em> standar berkisar 5–10 menit (atau lebih lama hingga 30–60 menit untuk retak sangat halus/lelah). Latihan: urutkan enam tahap baku PT dan jelaskan dampak fatal bila langkah pengeringan setelah <em>pre-cleaning</em> dilewati. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja tahan karat suhu ruang normal, <em>dwell time</em> standar berkisar 5–10 menit (atau lebih lama hingga 30–60 menit untuk retak sangat halus/lelah). Latihan: urutkan enam tahap baku PT dan jelaskan dampak fatal bila langkah pengeringan setelah <em>pre-cleaning</em> dilewati. (Rujukan: ASTM International (2024), ASTM E165 (Liquid Penetrant Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas lini otomatisasi celup PT massal skala pabrik pesawat.</p>
   <h4>Keterkaitan</h4><p>Menjalankan konsep bahan Bab 3 ke dalam protokol kerja laboratorium nyata.</p>
   <h4>Kesalahan umum</h4><p>Memulai penyemprotan penetran langsung setelah mencuci komponen dengan air sementara pori/retak masih penuh air.</p>
@@ -348,7 +349,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio panjang terhadap lebar L/W > 3:1 (linear) vs L/W ≤ 3:1 (rounded).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur panjang L dan lebar W jejak <em>bleed-out</em> tepat pada awal perkembangan indikasi (sebelum melebar berlebihan oleh difusi kapiler <em>developer</em>) lalu klasifikasikan menjadi linear atau membulat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jejak garis merah tipis panjang 9 mm dan lebar 1 mm memiliki rasio L/W = 9 (>3), sehingga diklasifikasikan sebagai indikasi linear yang wajib dievaluasi ketat terhadap risiko retak. Latihan: klasifikasikan indikasi (a) 4 mm × 2 mm dan (b) 8 mm × 1,5 mm sebagai <em>rounded</em> atau <em>linear</em>. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jejak garis merah tipis panjang 9 mm dan lebar 1 mm memiliki rasio L/W = 9 (>3), sehingga diklasifikasikan sebagai indikasi linear yang wajib dievaluasi ketat terhadap risiko retak. Latihan: klasifikasikan indikasi (a) 4 mm × 2 mm dan (b) 8 mm × 1,5 mm sebagai <em>rounded</em> atau <em>linear</em>. (Rujukan: ASTM International (2024), ASTM E165 (Liquid Penetrant Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menetapkan batas penerimaan kode las ISO 5817.</p>
   <h4>Keterkaitan</h4><p>Menyediakan keterampilan pembacaan dasar indikasi PT yang relevan pada laporan akhir Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengukur ukuran indikasi terlalu lama setelah <em>developer</em> menyebar luas sehingga ukuran retak tampak membesar palsu.</p>
@@ -425,7 +426,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Sudut potong medan-cacat α (ideal 90°, minimum praktis ~45°); magnetisasi longitudinal vs sirkular.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan untuk setiap permukaan kritis dilakukan dua kali pengujian dengan memutar arah <em>yoke</em> atau metode magnetisasi sebesar 90° agar retak di semua orientasi tertangkap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah poros baja tempa memiliki retak memanjang sejajar sumbu, magnetisasi longitudinal (kumparan) gagal melihatnya; diperlukan magnetisasi sirkular (arus melewati poros) agar garis gaya memotong retak secara tegak lurus. Latihan: tentukan arah magnetisasi yang tepat untuk mendeteksi retak melintang (melingkar) pada sebatang poros baja. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah poros baja tempa memiliki retak memanjang sejajar sumbu, magnetisasi longitudinal (kumparan) gagal melihatnya; diperlukan magnetisasi sirkular (arus melewati poros) agar garis gaya memotong retak secara tegak lurus. Latihan: tentukan arah magnetisasi yang tepat untuk mendeteksi retak melintang (melingkar) pada sebatang poros baja. (Rujukan: ASTM International (2024), ASTM E709 &amp; E1444 (Magnetic Particle Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan perhitungan distribusi medan vektor Maxwell tiga dimensi.</p>
   <h4>Keterkaitan</h4><p>Menjadi prinsip inti yang memandu pemilihan alat <em>yoke</em>, <em>prod</em>, atau <em>coil</em> pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menguji satu arah posisi <em>yoke</em> saja lalu menyimpulkan komponen baja bebas retak di segala arah.</p>
@@ -443,7 +444,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Efek kulit (<em>skin effect</em>); arus bolak-balik (AC); arus searah setengah gelombang (HWDC).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih AC untuk pemeriksaan retak permukaan lelah/panas harian menggunakan <em>yoke</em>; gunakan HWDC atau DC apabila spesifikasi mewajibkan deteksi cacat <em>subsurface</em> pada coran atau tempaan tebal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>yoke</em> AC elektromagnetik portabel di laboratorium memberikan getaran ringan yang membantu partikel kering mengalir menuju celah retak permukaan paling halus. Latihan: bandingkan sensitivitas deteksi cacat <em>subsurface</em> kedalaman 2 mm antara <em>yoke</em> AC dan magnetisasi HWDC. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>yoke</em> AC elektromagnetik portabel di laboratorium memberikan getaran ringan yang membantu partikel kering mengalir menuju celah retak permukaan paling halus. Latihan: bandingkan sensitivitas deteksi cacat <em>subsurface</em> kedalaman 2 mm antara <em>yoke</em> AC dan magnetisasi HWDC. (Rujukan: ASTM International (2024), ASTM E709 &amp; E1444 (Magnetic Particle Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian penyearah daya tinggi bangku uji <em>wet bench</em>.</p>
   <h4>Keterkaitan</h4><p>Melengkapi fisika orientasi medan sebelum masuk ke partikel basah vs kering di subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan <em>yoke</em> AC untuk mencari rongga susut dalam di kedalaman 20 mm di tengah blok baja cor.</p>
@@ -502,7 +503,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Medan longitudinal (<em>yoke/coil</em>); medan sirkular (<em>head shot/central conductor/prod</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan <em>yoke</em> atau <em>coil</em> bila spesifikasi melarang risiko <em>arc burn</em> pada permukaan komponen kritis (seperti baja keras dirgantara); gunakan <em>central conductor</em> untuk memeriksa permukaan dalam dan luar pipa/cincin baja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cincin baja tempa (<em>ring forging</em>) paling efisien diperiksa dengan <em>central conductor</em> (batang tembaga berarus melewati lubang tengah cincin) karena menghasilkan medan sirkular merata yang memotong retak radial di sisi dalam maupun luar. Latihan: sebutkan satu risiko utama penggunaan <em>prod</em> dibanding <em>yoke</em> pada baja karbon tinggi. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cincin baja tempa (<em>ring forging</em>) paling efisien diperiksa dengan <em>central conductor</em> (batang tembaga berarus melewati lubang tengah cincin) karena menghasilkan medan sirkular merata yang memotong retak radial di sisi dalam maupun luar. Latihan: sebutkan satu risiko utama penggunaan <em>prod</em> dibanding <em>yoke</em> pada baja karbon tinggi. (Rujukan: ASTM International (2024), ASTM E709 &amp; E1444 (Magnetic Particle Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain rangkaian transformator arus tinggi mesin <em>wet bench</em>.</p>
   <h4>Keterkaitan</h4><p>Menerapkan aturan arah medan 45°–90° dari Bab 5B.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan <em>prod</em> berujung kotor di atas permukaan baja keras hingga meninggalkan bekas bakar lokal pemicu retak.</p>
@@ -520,7 +521,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Gaya angkat AC ≥ 4,5 kg (44 N), DC ≥ 18 kg (178 N); <em>pie gauge</em>; <em>QQI shim</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan uji angkat <em>yoke</em> sebelum shift kerja dimulai (dan catat tanggal kalibrasi beban), lalu tempelkan <em>pie gauge</em> atau <em>QQI</em> rata pada benda uji saat merancang teknik baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>yoke</em> AC yang hanya mampu mengangkat beban 3 kg di celah kaki terjauh dinyatakan gagal memenuhi syarat ASTM E709 sehingga tidak boleh dipakai menguji komponen pelanggan. Latihan: jelaskan keterbatasan <em>pie gauge</em> dibanding <em>QQI shim</em> ketika memeriksa komponen melengkung tajam. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: <em>yoke</em> AC yang hanya mampu mengangkat beban 3 kg di celah kaki terjauh dinyatakan gagal memenuhi syarat ASTM E709 sehingga tidak boleh dipakai menguji komponen pelanggan. Latihan: jelaskan keterbatasan <em>pie gauge</em> dibanding <em>QQI shim</em> ketika memeriksa komponen melengkung tajam. (Rujukan: ASTM International (2024), ASTM E709 &amp; E1444 (Magnetic Particle Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan kalibrasi internal <em>gaussmeter/Hall probe</em>.</p>
   <h4>Keterkaitan</h4><p>Menjaga ketertelusuran mutu laboratorium pihak ketiga.</p>
   <h4>Kesalahan umum</h4><p>Menempelkan <em>yoke</em> ke permukaan tanpa memeriksa apakah celah kaki (<em>leg spacing</em>) masih dalam rentang kemampuan daya angkat.</p>
@@ -556,7 +557,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Sisa medan magnet [gauss atau A/m]; <em>field indicator</em>; <em>arc blow</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tarik komponen lurus melewati sumbu tengah kumparan AC aktif hingga jarak minimal sekitar 1 m sebelum mematikan arus, lalu ukur keempat sisinya dengan <em>calibrated field indicator</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gigi transmisi baja tempa wajib didemagnetisasi pasca-MT agar tidak menarik partikel geram logam ke sela gigi selama operasi mesin. Latihan: sebutkan dua masalah teknis yang timbul di bengkel apabila komponen baja bermagnet sisa dikirim ke tahap pengelasan atau permesinan. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gigi transmisi baja tempa wajib didemagnetisasi pasca-MT agar tidak menarik partikel geram logam ke sela gigi selama operasi mesin. Latihan: sebutkan dua masalah teknis yang timbul di bengkel apabila komponen baja bermagnet sisa dikirim ke tahap pengelasan atau permesinan. (Rujukan: ASTM International (2024), ASTM E709 &amp; E1444 (Magnetic Particle Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan desain kumparan demagnetisasi industri otomatis.</p>
   <h4>Keterkaitan</h4><p>Menutup prosedur lengkap MT sebelum masuk ke pengujian ultrasonik (UT) pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mematikan sakelar kumparan demagnetisasi AC sementara benda uji masih berada tepat di dalam lubang kumparan.</p>
@@ -631,9 +632,9 @@
     <li>Peran frekuensi rendah (1–2 MHz) untuk menembus baja cor kasar dengan kompromi turunnya sensitivitas.</li>
     <li>Konsep <em>near field</em> (medan dekat) dan <em>dead zone</em> di bawah permukaan kontak.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Atenuasi α [dB/mm]; panjang medan dekat N = D²·f / (4·v) [mm].</p>
+  <h4>Definisi &amp; notasi</h4><p>Atenuasi α [dB/mm]; panjang medan dekat N = D²·f / (4·v) [mm] dengan satuan konsisten D [mm], f [MHz], dan v [mm/μs] (bila v [m/s] &amp; f [Hz], pakai D [m] untuk N [m]).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah komponen yang diuji berbutir halus (tempa/baja karbon) atau berbutir kasar (baja cor/austenitik): jika sinyal <em>grass/noise</em> struktur butir menutupi gema dasar, turunkan frekuensi probe.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah baja tempa berbutir halus mudah diuji pada 4–5 MHz, sedangkan baja cor austenitik kasar sering memantulkan <em>noise</em> tinggi sehingga harus diturunkan ke 1–2 MHz atau dialihkan ke RT. Latihan: jelaskan mengapa cacat sangat dekat di bawah permukaan uji (1–2 mm) kadang tertutup oleh <em>initial pulse</em> (<em>dead zone</em>) pada probe kristal tunggal. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: probe kristal D = 10 mm pada f = 5 MHz di baja (v_L = 5,9 mm/μs) memiliki panjang medan dekat N = (10² × 5) / (4 × 5,9) ≈ 21,2 mm. Pada baja tempa berbutir halus uji 4–5 MHz stabil, sedangkan baja cor austenitik kasar sering memantulkan <em>noise</em> tinggi sehingga harus diturunkan ke 1–2 MHz atau dialihkan ke RT. Latihan: jelaskan mengapa cacat sangat dekat di bawah permukaan uji (1–2 mm) kadang tertutup oleh <em>initial pulse</em> (<em>dead zone</em>) pada probe kristal tunggal. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan algoritma <em>synthetic aperture focusing</em> (SAFT).</p>
   <h4>Keterkaitan</h4><p>Memperjelas batas fisik aplikasi UT pada material cor vs tempa.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan penguatan (<em>gain</em>) layar UT setinggi mungkin pada coran kasar hingga <em>noise</em> batas butir disangka retak.</p>
@@ -651,7 +652,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Waktu tempuh bolak-balik t [s]; kedalaman cacat d = v·t / 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan metode <em>pulse-echo</em> sebagai standar utama di laboratorium; gunakan probe <em>dual-element</em> saat mengukur ketebalan pipa tipis atau mencari cacat dekat permukaan (< 5 mm).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: gelombang longitudinal pada baja (v_L = 5900 m/s) yang memantul kembali dari inklusi pada waktu t = 20 μs menunjukkan kedalaman d = (5900 × 20×10⁻⁶) / 2 = 0,059 m (59 mm). Latihan: hitung waktu tempuh bolak-balik gema dinding belakang pelat aluminium (v_L = 6320 m/s) setebal 31,6 mm. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gelombang longitudinal pada baja (v_L = 5900 m/s) yang memantul kembali dari inklusi pada waktu t = 20 μs menunjukkan kedalaman d = (5900 × 20×10⁻⁶) / 2 = 0,059 m (59 mm). Latihan: hitung waktu tempuh bolak-balik gema dinding belakang pelat aluminium (v_L = 6320 m/s) setebal 31,6 mm. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik <em>Time-of-Flight Diffraction</em> (TOFD) lanjut untuk bejana tekan.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar pembacaan layar A-scan pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus d = v·t tanpa faktor pembagi dua saat membaca waktu layar <em>pulse-echo</em>.</p>
@@ -687,7 +688,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Cakupan pemindaian (<em>scanning coverage</em>); tingkat kekasaran permukaan kontak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebelum memutuskan pengujian UT, periksa tiga hal: akses gerak probe yang cukup lebar, kekasaran permukaan yang tidak menggores <em>wedge</em>/sepatu probe, serta perkiraan orientasi cacat utama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pelat baja tempa berpermukaan rata ideal diuji dengan probe berkas lurus (<em>straight beam</em>, ASTM E114/A388) untuk mencari laminasi dan inklusi datar internal. Latihan: sebutkan dua alasan mengapa blok coran baja pasir yang sangat kasar sering harus digerinda rata sebagian sebelum dapat diuji UT dengan akurat. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pelat baja tempa berpermukaan rata ideal diuji dengan probe berkas lurus (<em>straight beam</em>, ASTM E114/A388) untuk mencari laminasi dan inklusi datar internal. Latihan: sebutkan dua alasan mengapa blok coran baja pasir yang sangat kasar sering harus digerinda rata sebagian sebelum dapat diuji UT dengan akurat. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Menutup pengantar fisika UT dan membuka kalibrasi serta pembacaan layar A-scan di Bab 8.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung langsung menuju Bab 8 (Peralatan &amp; Kalibrasi UT).</p>
   <h4>Kesalahan umum</h4><p>Mencoba memindai permukaan coran pasir kasar bergelombang langsung tanpa persiapan permukaan atau pengurangan frekuensi.</p>
@@ -728,7 +729,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Blok IIW/V1; <em>flat-bottom hole</em> (FBH); <em>side-drilled hole</em> (SDH); ketertelusuran kalibrasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan kalibrasi jarak pada material blok yang memiliki kecepatan suara sama/mendekati benda uji pelanggan; ulangi verifikasi bila probe, kabel, atau suhu lingkungan berubah signifikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengkalibrasi alat pada blok aluminium lalu langsung memakainya untuk membaca ketebalan baja tanpa mengubah nilai kecepatan suara menyebabkan kesalahan baca jarak hampir 7%. Latihan: jelaskan mengapa <em>check</em> kalibrasi wajib diulang pada akhir shift pengujian di laboratorium pihak ketiga. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengkalibrasi alat pada blok aluminium lalu langsung memakainya untuk membaca ketebalan baja tanpa mengubah nilai kecepatan suara menyebabkan kesalahan baca jarak hampir 7%. Latihan: jelaskan mengapa <em>check</em> kalibrasi wajib diulang pada akhir shift pengujian di laboratorium pihak ketiga. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci dimensi manufaktur blok IIW tipe 1/2 secara lengkap.</p>
   <h4>Keterkaitan</h4><p>Menyokong ketertelusuran standar laboratorium terakreditasi.</p>
   <h4>Kesalahan umum</h4><p>Melakukan pengujian UT pada baja tahan karat dengan mengandalkan pengaturan kecepatan suara baja karbon biasa.</p>
@@ -764,7 +765,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Penurunan −6 dB (50% amplitudo puncak); jarak tepi ke tepi L [mm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan menandai titik ketika sinyal benar-benar hilang untuk cacat besar; gunakan titik turun −6 dB sebagai posisi perkiraan tepi diskontinuitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila puncak gema laminasi berada pada 80% FSH, tepi kiri dan kanan ditandai saat probe digeser hingga tinggi sinyal turun menjadi 40% FSH. Latihan: sebutkan satu faktor fisik yang membuat teknik <em>6 dB drop</em> kurang akurat pada retak bulat sangat kecil dibanding berkas suara. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila puncak gema laminasi berada pada 80% FSH, tepi kiri dan kanan ditandai saat probe digeser hingga tinggi sinyal turun menjadi 40% FSH. Latihan: sebutkan satu faktor fisik yang membuat teknik <em>6 dB drop</em> kurang akurat pada retak bulat sangat kecil dibanding berkas suara. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan difraksi ujung retak TOFD.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pembacaan A-scan dengan pelaporan ukuran indikasi di Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengukur panjang laminasi pelat dengan cara menggeser probe sampai sinyal lenyap sama sekali sehingga melebih-lebihkan ukuran cacat.</p>
@@ -782,7 +783,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Loss of backwall echo</em>; gema konversi mode (<em>mode conversion</em>); indikasi non-relevan geometri.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika sinyal <em>backwall echo</em> tiba-tiba anjlok >50% atau menghilang tanpa muncul gema cacat baru di depannya, periksa kemungkinan adanya retak miring tajam yang memantulkan berkas menjauh dari probe—jangan anggap area tersebut bersih!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pengujian poros baja tempa, sudut bahu flens (<em>shoulder</em>) sering menghasilkan gema geometri kuat yang harus dipetakan terlebih dahulu pada gambar penampang agar tidak salah ditolak sebagai retak. Latihan: sebutkan dua penyebab mengapa <em>backwall echo</em> bisa hilang sementara tidak ada puncak indikasi cacat tinggi di layar A-scan. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pengujian poros baja tempa, sudut bahu flens (<em>shoulder</em>) sering menghasilkan gema geometri kuat yang harus dipetakan terlebih dahulu pada gambar penampang agar tidak salah ditolak sebagai retak. Latihan: sebutkan dua penyebab mengapa <em>backwall echo</em> bisa hilang sementara tidak ada puncak indikasi cacat tinggi di layar A-scan. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Menutup blok UT (Bab 7–8) dan membuka blok Radiographic Testing (RT) di Bab 9.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung perbandingan UT vs RT di Bab 9 dan 15.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan area tanpa puncak indikasi tinggi di antara <em>initial pulse</em> dan <em>backwall</em> pasti bebas cacat meski gema dinding belakangnya hilang.</p>
@@ -841,7 +842,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Ketidakjelasan geometris Ug = F × (t / d0) [mm]; syarat domain d0 > 0; ukuran fokus F [mm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung Ug = F × t / d0 dengan seluruh dimensi dalam milimeter, lalu pastikan nilai Ug berada di bawah batas maksimum spesifikasi standar (mis. umumnya ≤ 0,5 mm atau mengikuti kelas ketebalan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sumber berfokus F = 3 mm ditempatkan pada jarak sumber-ke-sisi-objek d0 = 600 mm di depan coran setebal t = 40 mm (menempel film) menghasilkan Ug = 3 × 40 / 600 = 0,20 mm. Latihan: hitung ulang Ug apabila jarak d0 diperpendek setengahnya menjadi 300 mm. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sumber berfokus F = 3 mm ditempatkan pada jarak sumber-ke-sisi-objek d0 = 600 mm di depan coran setebal t = 40 mm (menempel film) menghasilkan Ug = 3 × 40 / 600 = 0,20 mm. Latihan: hitung ulang Ug apabila jarak d0 diperpendek setengahnya menjadi 300 mm. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas ketidakjelasan inheren kristal film (<em>inherent unsharpness</em>).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan geometri paparan dengan kualitas gambar IQI di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mendekatkan sumber radiasi terlalu rapat ke objek tebal hanya demi mempersingkat waktu eksposur hingga gambar menjadi kabur.</p>
@@ -859,7 +860,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Sensitivitas perubahan ketebalan (umumnya ~2%); huruf penanda "B" (<em>backscatter</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika ditemukan bayangan terang huruf "B" pada film radiografi hasil eksposur, hal itu membuktikan radiasi hambur dari belakang sangat tinggi sehingga pelindung timbal belakang harus ditambah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laminasi horizontal tipis di tengah pelat baja tebal memiliki perubahan ketebalan hampir nol terhadap sinar vertikal sehingga hampir mustahil terungkap oleh RT, namun langsung tertangkap oleh UT berkas lurus. Latihan: jelaskan mengapa kemunculan bayangan terang huruf "B" pada film menandakan paparan wajib diulang. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laminasi horizontal tipis di tengah pelat baja tebal memiliki perubahan ketebalan hampir nol terhadap sinar vertikal sehingga hampir mustahil terungkap oleh RT, namun langsung tertangkap oleh UT berkas lurus. Latihan: jelaskan mengapa kemunculan bayangan terang huruf "B" pada film menandakan paparan wajib diulang. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Menyiapkan dasar perbandingan kritis UT vs RT pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menegaskan alasan mengapa UT dan RT sering saling melengkapi pada komponen kritis.</p>
   <h4>Kesalahan umum</h4><p>Menganggap radiografi RT pasti menemukan semua retak tipis tanpa mempedulikan sudut orientasinya terhadap arah sinar.</p>
@@ -918,7 +919,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>IQI (<em>Image Quality Indicator</em>); kawat esensial; densitometer; ketebalan benda uji.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi selalu tiga syarat mutu di setiap citra: (1) huruf identifikasi &amp; lokasi terbaca jelas, (2) kawat/lubang esensial IQI tampak tajam di area ketebalan kritis, dan (3) densitas film berada dalam rentang standar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penulisan syarat kualitas "2-2T" berarti ketebalan IQI sebesar 2% dari tebal benda uji dan lubang yang wajib terlihat berdiameter dua kali tebal IQI tersebut. Latihan: jelaskan mengapa IQI umumnya diletakkan di sisi objek yang menghadap sumber radiasi, bukan di belakang yang menempel film. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penulisan syarat kualitas "2-2T" berarti ketebalan IQI sebesar 2% dari tebal benda uji dan lubang yang wajib terlihat berdiameter dua kali tebal IQI tersebut. Latihan: jelaskan mengapa IQI umumnya diletakkan di sisi objek yang menghadap sumber radiasi, bukan di belakang yang menempel film. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyalin penuh tabel diameter kawat ASTM E747.</p>
   <h4>Keterkaitan</h4><p>Menjadi syarat mutlak validitas bukti pengujian pada laporan laboratorium Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menerima hasil eksposur radiografi gelap yang tidak menampilkan bayangan kawat IQI esensial.</p>
@@ -954,7 +955,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Porositas gas; <em>shrinkage cavity</em>; inklusi pasir/terak; <em>hot tear</em>; referensi pelat pembanding ASTM E446/E186.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan citra radiografi coran terhadap standar radiograf acuan (<em>reference radiographs</em>) sesuai kelompok ketebalan dindingnya untuk mengklasifikasikan tingkat keparahan (Level 1 sampai Level 5).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: rongga susut berupa garis gelap bercabang menyerupai ranting pohon di area pertemuan dinding tebal dan tipis menunjukkan pembekuan tidak seragam saat pengecoran. Latihan: sebutkan perbedaan tampilan radiografi antara porositas gas dan <em>hot tear</em> pada baja cor. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rongga susut berupa garis gelap bercabang menyerupai ranting pohon di area pertemuan dinding tebal dan tipis menunjukkan pembekuan tidak seragam saat pengecoran. Latihan: sebutkan perbedaan tampilan radiografi antara porositas gas dan <em>hot tear</em> pada baja cor. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sistem penerimaan sambungan las ISO 5817.</p>
   <h4>Keterkaitan</h4><p>Menekankan fokus buku pada pengujian coran di laboratorium pihak ketiga.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan artefak goresan film putih/gelap atau bercak kimia tetesan <em>fixer</em> dengan cacat internal baja cor.</p>
@@ -1108,7 +1109,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>ASTM A388; tumpang tindih lintasan probe (min. 10–15% lebar kristal); <em>FBH equivalent</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan metode <em>back-reflection</em> untuk baja tempa berdinding sejajar dan selalu konfirmasi apakah penurunan gema belakang terjadi akibat retak internal miring atau hanya bentuk sudut komponen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat menguji poros turbin tempa berdiameter 250 mm, pemindaian dilakukan dalam jalur spiral keliling penuh ditambah pemindaian aksial dari kedua ujung poros guna menangkap retak transversal maupun longitudinal. Latihan: jelaskan tujuan tumpang tindih lintasan probe sebesar 10–15% saat melakukan pemindaian manual. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat menguji poros turbin tempa berdiameter 250 mm, pemindaian dilakukan dalam jalur spiral keliling penuh ditambah pemindaian aksial dari kedua ujung poros guna menangkap retak transversal maupun longitudinal. Latihan: jelaskan tujuan tumpang tindih lintasan probe sebesar 10–15% saat melakukan pemindaian manual. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas uji UT otomatis sistem perendaman (<em>immersion tank</em>).</p>
   <h4>Keterkaitan</h4><p>Menerapkan metode UT Bab 7–8 ke produk tempa nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengevaluasi satu jalur garis lurus di permukaan atas poros lalu menyimpulkan seluruh volume poros tempa bebas cacat.</p>
@@ -1162,7 +1163,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Urutan kerja lab pihak ketiga; verifikasi <em>heat number</em>; kriteria penerimaan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan pencatatan nomor <em>heat</em> baja tempa pada setiap laporan foto dan grafik agar ketertelusuran mutu dari pabrik baja hingga komponen terpasang tidak terputus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika UT poros menemukan indikasi pada kedalaman 85 mm yang disertai penurunan <em>backwall</em> 60%, inspektor memetakan panjang dengan <em>6 dB drop</em>, mencatat posisi dari datum ujung A, dan merujuk tabel penerimaan pelanggan. Latihan: urutkan tiga langkah uji NDT pada poros baja tempa beserta alasan mengapa MT dilakukan sebelum pemberian gel <em>couplant</em> UT. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika UT poros menemukan indikasi pada kedalaman 85 mm yang disertai penurunan <em>backwall</em> 60%, inspektor memetakan panjang dengan <em>6 dB drop</em>, mencatat posisi dari datum ujung A, dan merujuk tabel penerimaan pelanggan. Latihan: urutkan tiga langkah uji NDT pada poros baja tempa beserta alasan mengapa MT dilakukan sebelum pemberian gel <em>couplant</em> UT. (Rujukan: ASTM International (2024), ASTM E114 &amp; A388 (Ultrasonic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 12 dan menjadi cermin langsung untuk studi kasus coran di Bab 13.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori tempa dengan alur kerja pelaporan laboratorium Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan verifikasi nomor <em>heat/batch</em> pada fisik poros tempa sebelum memulai pengujian.</p>
@@ -1202,8 +1203,8 @@
     <li>Evaluasi kategori cacat A (porositas gas), B (inklusi pasir/terak), C (<em>shrinkage</em> tipe 1–4), dan D/E/F (retak/<em>hot tear</em>/inklusi keras).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>ASTM E1030; <em>reference radiographs</em> (E446/E186/E280); tingkat penerimaan Level 1 (terbaik) hingga Level 5.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan film hasil paparan secara berdampingan dengan pelat <em>reference radiograph</em> pada kelompok ketebalan yang tepat; catat kategori huruf cacat beserta level tertinggi yang muncul (mis. "Category CA, Level 2").</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: spesifikasi pelanggan bodi katup sering menulis "diterima hingga Category A Level 2, Category C Level 3, dan nol indikasi Category D (<em>crack</em>)"—artinya sedikit porositas gas dan susut ringan diizinkan, namun retak mutlak ditolak. Latihan: jelaskan mengapa <em>reference radiograph</em> dibedakan menurut kelompok ketebalan dinding coran. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan film hasil paparan secara berdampingan dengan pelat <em>reference radiograph</em> pada kelompok ketebalan yang tepat; catat kategori huruf cacat beserta level tertinggi yang muncul (mis. "Category C (shrinkage), Level 2").</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: spesifikasi pelanggan bodi katup sering menulis "diterima hingga Category A Level 2, Category C Level 3, dan nol indikasi Category D (<em>crack</em>)"—artinya sedikit porositas gas dan susut ringan diizinkan, namun retak mutlak ditolak. Latihan: jelaskan mengapa <em>reference radiograph</em> dibedakan menurut kelompok ketebalan dinding coran. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyalin citra pelat berhak cipta dari standar ASTM E446.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti pembacaan citra Bab 10D ke standar penerimaan coran industri.</p>
   <h4>Kesalahan umum</h4><p>Memakai pelat pembanding ketebalan tipis (E446) untuk menilai film baja cor berdinding super tebal (>5 inci).</p>
@@ -1257,7 +1258,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Peta lokasi film (<em>shooting sketch</em>); penanda timbal (datum); laporan ketertelusuran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Buat sketsa penempatan film (<em>shooting sketch</em>) lengkap dengan kode huruf penanda timbal (mis. 1–2, 2–3) sebelum eksposur RT agar setiap film dapat dipetakan kembali ke lokasi fisik pada bodi katup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila satu film RT pada leher flens menampilkan rongga susut Category C Level 4 sedangkan batas penerimaan hanya Level 2, lokasi fisik tepat di balik penanda timbal segera ditandai untuk keputusan perbaikan atau penolakan. Latihan: urutkan tiga tahap NDT wajib pada rumah katup baja cor baru dan sebutkan satu dokumen pelengkap wajib untuk pengujian RT-nya. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila satu film RT pada leher flens menampilkan rongga susut Category C Level 4 sedangkan batas penerimaan hanya Level 2, lokasi fisik tepat di balik penanda timbal segera ditandai untuk keputusan perbaikan atau penolakan. Latihan: urutkan tiga tahap NDT wajib pada rumah katup baja cor baru dan sebutkan satu dokumen pelengkap wajib untuk pengujian RT-nya. (Rujukan: ASTM International (2024), ASTM E94, E1030 &amp; E747 (Radiographic Testing)).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 13 dan membuka pengembangan manajemen mutu serta keselamatan laboratorium di Bab 14.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori coran ke pelaporan akhir laboratorium Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyerahkan tumpukan film radiografi tanpa <em>shooting sketch</em> dan penanda nomor lokasi pada fisik coran.</p>
@@ -1429,7 +1430,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Prosedur uji (<em>test method</em>) vs kriteria penerimaan (<em>acceptance criteria</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan pada setiap pesanan kerja (<em>work order</em>) tertulis <em>dua</em> dokumen berbeda: standar metode uji yang dipakai dan standar kriteria penerimaan yang menetapkan lulus/tolak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menyebutkan "uji MT sesuai ASTM E709" saja tidak cukup untuk menentukan lulus atau ditolak karena ASTM E709 hanya mengatur <em>cara</em> menguji; dibutuhkan dokumen kriteria penerimaan terpisah dari desain atau kode produk. Latihan: jelaskan perbedaan fungsi antara ASTM E94 dan ASTM E1030 dalam pengujian radiografi coran. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyebutkan "uji MT sesuai ASTM E709" saja tidak cukup untuk menentukan lulus atau ditolak karena ASTM E709 hanya mengatur <em>cara</em> menguji; dibutuhkan dokumen kriteria penerimaan terpisah dari desain atau kode produk. Latihan: jelaskan perbedaan fungsi antara ASTM E94 dan ASTM E1030 dalam pengujian radiografi coran. (Rujukan: ISO 9712:2021 (ed. 5), Non-destructive testing — Qualification and certification of NDT personnel).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyalin isi pasal berhak cipta standar ASME Section V.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan ketepatan rujukan standar pada penyusunan laporan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan komponen lulus berdasarkan ASTM E165 atau ASTM E709 saja tanpa mencantumkan dokumen kriteria penerimaannya.</p>
@@ -1458,7 +1459,7 @@
 <summary><h2>Bab 16: Studi Kasus Rekayasa Pemilihan Metode NDT di Laboratorium</h2></summary>
 <p><strong>Catatan:</strong> Bab ini melatih penerapan seluruh prinsip Bab 1–15 melalui enam skenario nyata pengujian material tempa, cor, dan non-feromagnetik di laboratorium pihak ketiga.</p>
   <details>
-  <summary><h3>A. Kasus 1: Memeriksa poros penggerak baja tempa baru</h3></summary>
+  <summary><h3>A. Kasus 1: Memisahkan gema geometri bahu vs retak pada poros tempa berundak</h3></summary>
   <p><strong>Catatan:</strong> Menyusun urutan pengujian lengkap pada poros baja paduan berdiameter 180 mm dan panjang 1,8 m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kombinasi metode permukaan + volumetrik serta arah pemindaian yang tepat.</p>
@@ -1470,13 +1471,13 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Urutan VT → MT → UT; demagnetisasi wajib; standar ASTM A388.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan MT dijalankan lebih dulu di atas permukaan kering bersih sebelum mengoleskan gel <em>couplant</em> UT, lalu akhiri dengan pembersihan dan demagnetisasi terukur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: apabila poros memiliki bahu perubahan diameter tajam, tambahkan perhatian khusus MT di area <em>fillet</em> tempat konsentrasi tegangan lelah paling tinggi. Latihan: sebutkan mengapa radiografi RT tidak dipilih sebagai metode utama untuk poros baja berdiameter 180 mm ini. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: apabila poros memiliki bahu perubahan diameter tajam, tambahkan perhatian khusus MT di area <em>fillet</em> tempat konsentrasi tegangan lelah paling tinggi. Latihan: sebutkan mengapa radiografi RT tidak dipilih sebagai metode utama untuk poros baja berdiameter 180 mm ini. (Rujukan: ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kriteria penerimaan sambungan las bila poros dilas flens.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung panduan material tempa Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menguji UT hanya pada bagian tengah batang poros tanpa memindai area perubahan diameter bahu (<em>shoulder</em>).</p>
   </details>
   <details>
-  <summary><h3>B. Kasus 2: Inspeksi rumah katup baja cor tekanan tinggi</h3></summary>
+  <summary><h3>B. Kasus 2: Strategi paparan multi-film pada katup cor beda ketebalan ekstrem</h3></summary>
   <p><strong>Catatan:</strong> Menangani komponen baja cor berbentuk rumit berdinding tidak rata untuk layanan fluida bertekanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan skema VT, MT pada area kritis, dan RT berbasis peta tembak (<em>shooting sketch</em>) ASTM E1030.</p>
@@ -1488,7 +1489,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>VT → MT → RT (ASTM E1030); <em>shooting sketch</em>; kode ketebalan E446/E186.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan eksposur RT berdasarkan zona ketebalan dinding katup (mis. flens tebal vs dinding badan lebih tipis) agar densitas film tetap dalam rentang 2,0–4,0 di setiap area.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memotret bagian flens tebal dan leher badan tipis dalam satu film sekaligus dapat membuat bagian tipis terlalu gelap (D di atas 4) sementara bagian tebal terlalu terang (D di bawah 1,8). Latihan: sebutkan satu alasan mengapa PT kurang disukai dibanding MT pada permukaan katup baja cor ini jika sudah dicat primer tipis. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018); ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memotret bagian flens tebal dan leher badan tipis dalam satu film sekaligus dapat membuat bagian tipis terlalu gelap (D di atas 4) sementara bagian tebal terlalu terang (D di bawah 1,8). Latihan: sebutkan satu alasan mengapa PT kurang disukai dibanding MT pada permukaan katup baja cor ini jika sudah dicat primer tipis. (Rujukan: ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018); ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan kriteria penerimaan kode bejana tekan spesifik ASME VIII.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung panduan coran Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan satu paparan sinar-X tunggal untuk seluruh dinding coran berbeda ketebalan ekstrem tanpa kompensasi energi atau multi-film.</p>
@@ -1512,7 +1513,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan isotop energi terlalu tinggi seperti Co-60 untuk menyinari impeler aluminium tipis hingga gambar rata tanpa kontras.</p>
   </details>
   <details>
-  <summary><h3>D. Kasus 4: Memeriksa pelat baja giling tebal dari risiko laminasi</h3></summary>
+  <summary><h3>D. Kasus 4: Pemetaan grid dan batas potong aman pelat tebal dengan 6 dB drop</h3></summary>
   <p><strong>Catatan:</strong> Memecahkan masalah cacat datar internal horizontal (<em>lamination</em>) pada pelat baja 60 mm sebelum masuk tahap pemotongan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih UT berkas lurus (ASTM E114) dibanding RT dan memetakan tepi cacat dengan <em>6 dB drop</em>.</p>
@@ -1524,7 +1525,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>UT <em>straight beam</em> (ASTM E114); pemetaan grid; <em>6 dB drop</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur ketebalan sehat pelat terlebih dahulu di beberapa titik tepi, kalibrasi rentang layar, lalu pindai grid menyeluruh sambil menandai setiap penurunan <em>backwall echo</em> atau munculnya gema di pertengahan tebal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pelat setebal 60 mm, munculnya gema kuat tajam di posisi 30 mm disertai hilangnya gema dasar 60 mm mengonfirmasi adanya laminasi planar tepat di tengah ketebalan pelat. Latihan: jelaskan secara fisik mengapa RT gagal melihat laminasi setipis 0,05 mm yang sejajar bidang pelat. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pelat setebal 60 mm, munculnya gema kuat tajam di posisi 30 mm disertai hilangnya gema dasar 60 mm mengonfirmasi adanya laminasi planar tepat di tengah ketebalan pelat. Latihan: jelaskan secara fisik mengapa RT gagal melihat laminasi setipis 0,05 mm yang sejajar bidang pelat. (Rujukan: ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kriteria penerimaan khusus pelat las kapal.</p>
   <h4>Keterkaitan</h4><p>Menegaskan aturan orientasi cacat UT vs RT dari Bab 9D dan 11B.</p>
   <h4>Kesalahan umum</h4><p>Mengirim pelat baja tebal ke ruang radiografi RT untuk mencari cacat laminasi horizontal.</p>
@@ -1577,9 +1578,10 @@
   <h4>Tujuan</h4><p>Memeriksa kelengkapan 10 elemen dasar sertifikat NDT sebelum menandatangani penerimaan material.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identitas benda uji, nomor <em>heat/lot/serial</em>, gambar acuan, dan luas area yang diperiksa (<em>coverage</em>).</li>
-    <li>Standar metode uji dan standar kriteria penerimaan yang dirujuk secara terpisah.</li>
-    <li>Detail alat (merek, model, nomor seri, tanggal kalibrasi) dan parameter uji (frekuensi probe, <em>dwell time</em>, jenis arus, energi kV/Ci, IQI).</li>
+    <li>(1) Identitas laporan, tanggal, dan nama laboratorium; (2) Identitas benda uji, material, dan nomor <em>heat/lot/serial</em>.</li>
+    <li>(3) Gambar acuan dan luas area cakupan (<em>coverage</em>); (4) Standar metode uji; (5) Standar kriteria penerimaan.</li>
+    <li>(6) Rincian alat (merek, model, nomor seri, status kalibrasi); (7) Parameter uji spesifik (frekuensi, <em>dwell time</em>, arus, energi kV/Ci, IQI).</li>
+    <li>(8) Sketsa lokasi atau <em>shooting sketch</em> penanda datum; (9) Ringkasan indikasi, klasifikasi, dan keputusan lulus/tolak; (10) Nama, level/sektor ISO 9712, dan tanda tangan penanggung jawab.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Sertifikat/laporan NDT; <em>coverage</em>; nomor seri alat; tanggal kalibrasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah seseorang dapat mengulangi pengujian yang persis sama di masa depan hanya berbekal informasi tertulis di dalam laporan; jika tidak, laporan tersebut belum lengkap.</p>
@@ -1601,7 +1603,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Red flags</em> audit dokumen; parameter pencahayaan/suhu; sisa medan magnet.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan pemeriksaan cepat 60 detik pada setiap laporan PT/MT: pastikan ada dua arah magnetisasi (pada MT), rentang suhu dalam batas (pada PT), serta klasifikasi tegas tiap indikasi (relevan/non-relevan/semu).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sebuah laporan MT poros baja tempa hanya mencantumkan "magnetisasi longitudinal menggunakan <em>coil</em>" tanpa langkah sirkular, retak memanjang di sepanjang poros belum pernah diperiksa. Latihan: identifikasi dua tanda bahaya teknis yang dapat Anda temukan saat mengaudit laporan PT komponen baja tahan karat 316L. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sebuah laporan MT poros baja tempa hanya mencantumkan "magnetisasi longitudinal menggunakan <em>coil</em>" tanpa langkah sirkular, retak memanjang di sepanjang poros belum pernah diperiksa. Latihan: identifikasi dua tanda bahaya teknis yang dapat Anda temukan saat mengaudit laporan PT komponen baja tahan karat 316L. (Rujukan: ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Menindaklanjuti isi Bab 2–6 ke perspektif pembaca/auditor laporan.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kemampuan yang sama untuk verifikasi laporan UT dan RT di subbab C.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui laporan MT komponen baja berputar tanpa memeriksa catatan hasil demagnetisasi akhir.</p>
@@ -1618,7 +1620,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Nilai <em>Ug</em>; kawat IQI esensial; densitas D (2,0–4,0); amplitudo % DAC / dB.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada laporan RT coran, selalu minta dan cocokkan <em>shooting sketch</em> terhadap fisik penanda lokasi film; pastikan densitas optik dicatat sebagai rentang angka nyata, bukan sekadar tulisan "baik".</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan UT yang melaporkan "ada indikasi kecil di kedalaman 45 mm" tanpa menyebut tinggi gema (% DAC atau selisih dB) dan panjang <em>6 dB drop</em> tidak dapat dievaluasi terhadap kriteria penerimaan. Latihan: sebutkan tiga bukti numerik wajib pada bagian parameter laporan radiografi RT. (Rujukan: ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan UT yang melaporkan "ada indikasi kecil di kedalaman 45 mm" tanpa menyebut tinggi gema (% DAC atau selisih dB) dan panjang <em>6 dB drop</em> tidak dapat dievaluasi terhadap kriteria penerimaan. Latihan: sebutkan tiga bukti numerik wajib pada bagian parameter laporan radiografi RT. (Rujukan: ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi aspek audit laporan volumetrik setelah permukaan pada subbab B.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan isi teknis Bab 7–10 menjadi cek audit pelanggan.</p>
   <h4>Kesalahan umum</h4><p>Menerima laporan radiografi yang mencantumkan hasil "lulus" tanpa mencantumkan rentang densitas film maupun kawat IQI yang terlihat.</p>
@@ -1751,7 +1753,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Jalur sertifikasi ISO 9712; jam pelatihan &amp; pengalaman industri; ujian umum/spesifik/praktik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih satu metode prioritas sesuai industri Anda, ikuti pelatihan tersertifikasi, kumpulkan pengalaman kerja di bawah pengawasan Level 2/3, lalu ambil ujian sertifikasi resmi sektor produk terkait.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kualifikasi UT Level 2 menurut ISO 9712:2021, umumnya diperlukan total 120 jam pelatihan (40 jam Level 1 + 80 jam Level 2), pengalaman industri terverifikasi, uji penglihatan tahunan, serta lulus ujian teori umum, spesifik, dan praktik. Latihan: susun rencana belajar 3 tahap untuk menguasai satu metode NDT pilihan Anda dalam 12 bulan ke depan. (Rujukan: ISO 9712:2021 (ed. 5), Non-destructive testing — Qualification and certification of NDT personnel; ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018); ASTM International (2024), NDT Standards: E1316, E165, E709, E114, E94, E1030, A388, E747).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kualifikasi UT Level 2 menurut ISO 9712:2021, umumnya diperlukan total 120 jam pelatihan (40 jam Level 1 + 80 jam Level 2), pengalaman industri terverifikasi, uji penglihatan tahunan, serta lulus ujian teori umum, spesifik, dan praktik. Latihan: susun rencana belajar 3 tahap untuk menguasai satu metode NDT pilihan Anda dalam 12 bulan ke depan. (Rujukan: ISO 9712:2021 (ed. 5), Non-destructive testing — Qualification and certification of NDT personnel; ASM Handbook, Volume 17: Nondestructive Evaluation of Materials (Ahmad &amp; Bond, 2018); ASTM International (2024), ASTM E1316/E165/E709/E114/A388/E94/E1030/E747).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan dokumen registrasi lembaga sertifikasi NDT resmi.</p>
   <h4>Keterkaitan</h4><p>Menutup keseluruhan struktur 18 bab Blueprint Buku 49 dengan utuh dan siap produksi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap membaca buku pengantar ini saja sudah setara dengan memiliki sertifikat kompetensi inspektor NDT Level 2.</p>
