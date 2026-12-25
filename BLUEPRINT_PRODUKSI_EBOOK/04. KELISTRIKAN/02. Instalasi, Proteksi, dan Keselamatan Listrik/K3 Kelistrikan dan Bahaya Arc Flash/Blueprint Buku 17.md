@@ -93,7 +93,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah pabrik di Jawa Barat memiliki panel LVMDP 400 V dengan arus gangguan 35 kA. Kepatuhan legal menuntut sertifikasi ahli K3 listrik (Permenaker 12/2015) dan verifikasi PUIL 2011, sementara label energi insiden $E = 11{,}2\text{ cal/cm}^2$ dihitung dengan IEEE 1584-2018 dan tata cara pembukaan panel diatur NFPA 70E-2024. Latihan 1.3: Susun matriks tiga kolom yang memetakan 4 aspek (izin kerja, rumus $I_{arc}$, pemeriksaan berkala nasional, dan label panel) ke standar yang tepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Studi arc flash di Indonesia wajib menyelaraskan satuan SI (mm, m, $\text{J/cm}^2$) dengan acuan label internasional ($	ext{cal/cm}^2$) agar tidak memicu salah baca.</p>
+  <p>Studi arc flash di Indonesia wajib menyelaraskan satuan SI (mm, m, $\text{J/cm}^2$) dengan acuan label internasional ($\text{cal/cm}^2$) agar tidak memicu salah baca.</p>
   <h4>Keterkaitan</h4>
   <p>Menyambung langsung ke rincian evolusi IEEE 1584 pada Bab 6 dan prosedur administrasi NFPA 70E pada Bab 16–18.</p>
   <h4>Kesalahan umum</h4>
@@ -200,7 +200,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan $q_r$ sebagai pendekatan orde besar emisi permukaan plasma untuk memahami mengapa busur berdurasi puluhan milidetik sanggup memanaskan kulit melewati ambang cedera.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan fluks radiasi permukaan pada $T_1 = 5000\text{ K}$ dan $T_2 = 10000\text{ K}$ ($arepsilon = 0{,}5$). Rasionya adalah $(10000/5000)^4 = 16\times$ lipat. Pada $T_1 = 5000\text{ K}$: $q_r = 0{,}5 \times 5{,}67\times10^{-8} \times 5000^4 = 1{,}77 \times 10^7\text{ W/m}^2$ ($1772\text{ W/cm}^2$). Latihan 2.2: Hitung rasio peningkatan daya radiasi termal apabila suhu efektif permukaan plasma naik dari 8000 K menjadi 12000 K dengan emisivitas tetap.</p>
+  <p>Contoh: Bandingkan fluks radiasi permukaan pada $T_1 = 5000\text{ K}$ dan $T_2 = 10000\text{ K}$ ($\varepsilon = 0{,}5$). Rasionya adalah $(10000/5000)^4 = 16\times$ lipat. Pada $T_1 = 5000\text{ K}$: $q_r = 0{,}5 \times 5{,}67\times10^{-8} \times 5000^4 = 1{,}77 \times 10^7\text{ W/m}^2$ ($1772\text{ W/cm}^2$). Latihan 2.2: Hitung rasio peningkatan daya radiasi termal apabila suhu efektif permukaan plasma naik dari 8000 K menjadi 12000 K dengan emisivitas tetap.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai radiasi aktual pada posisi pekerja bergantung kuat pada jarak kerja, emisivitas efektif, dan refleksi dinding kubikel (faktor enklosur).</p>
   <h4>Keterkaitan</h4>
@@ -387,7 +387,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemeriksaan pemeliharaan menggunakan uji tahanan isolasi (megger), inspeksi visual korona/jelaga, serta pemantauan kelembapan relatif ruang panel (jaga di bawah 60%–65% RH bila memungkinkan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Busbar 6,6 kV dirancang dengan jarak rambat 160 mm. Bila akumulasi debu basah menurunkan ketahanan permukaan efektif dari 200 V/mm menjadi 35 V/mm, tegangan flashover turun menjadi $160 \times 35 = 5600\text{ V}$, berada di bawah tegangan puncak fasa-tanah ($6600\sqrt{2}/\sqrt{3} = 5389\text{ V}$ hampir terlampaui). Latihan 3.3: Hitung tegangan puncak fasa-fasa pada sistem 13,8 kV RMS dan tentukan jarak rambat minimum jika kekuatan permukaan tercemar turun menjadi 60 V/mm.</p>
+  <p>Contoh: Busbar 6,6 kV dirancang dengan jarak rambat 160 mm. Bila akumulasi debu basah menurunkan ketahanan permukaan efektif dari 200 V/mm menjadi 35 V/mm, tegangan flashover turun menjadi $160 \times 35 = 5600\text{ V}$, hanya sedikit di atas tegangan puncak fasa-tanah ($6600\sqrt{2}/\sqrt{3} = 5389\text{ V}$, margin ~3,9%) sehingga rawan terlampaui saat surja atau kontaminasi berlanjut. Latihan 3.3: Hitung tegangan puncak fasa-fasa pada sistem 13,8 kV RMS dan tentukan jarak rambat minimum jika kekuatan permukaan tercemar turun menjadi 60 V/mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Panel yang beroperasi di lingkungan korosif atau pesisir wajib memakai klasifikasi IP dan interval pemeliharaan lebih ketat daripada ruang ber-AC.</p>
   <h4>Keterkaitan</h4>
@@ -596,7 +596,7 @@
     <li>Label 40 cal/cm² bukan angka sakti tempat risiko berhenti; ledakan tekanan tetap dapat mematikan meskipun tidak terjadi luka bakar kulit (Sumber: Ralph H. Lee (1982)).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambang kebijakan praktis $E_{crit} = 40\text{ cal/cm}^2$ ($167{,}5\text{ J/cm}^2$) membatasi kategori sistem berenergi sangat tinggi.</p>
+  <p>Ambang kebijakan praktis $E_{crit} = 40\text{ cal/cm}^2$ ($167{,}36\text{ J/cm}^2$) membatasi kategori sistem berenergi sangat tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur eskalasi desain: identifikasi seluruh bus dengan $E \ge 40\text{ cal/cm}^2$, kelompokkan berdasarkan penyebab (durasi panjang vs $I_{bf}$ tinggi), lalu terapkan mitigasi aktif (Bab 19).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -631,7 +631,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi bahaya mekanis memeriksa kekuatan engsel/gerendel pintu, adanya katup pelepas tekanan atas (top plenum/duct), dan posisi pekerja terhadap jalur buka pintu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Daya busur 20 MW berlangsung selama 0,02 s pertama melepas energi $E_{arc} = 20\times10^6 \times 0{,}02 = 400\text{ kJ}$. Di dalam kubikel bervolume $V_{enc} = 0{,}8\text{ m}^3$, rapat energi mencapai $e_v = 400 / 0{,}8 = 500\text{ kJ/m}^3$, cukup untuk melengkungkan pintu pelat baja tipis. Latihan 5.1: Hitung rapat energi busur ($	ext{kJ/m}^3$) dalam 0,03 s pertama pada daya busur 15 MW di dalam kompartemen bervolume $1{,}2\text{ m}^3$.</p>
+  <p>Contoh: Daya busur 20 MW berlangsung selama 0,02 s pertama melepas energi $E_{arc} = 20\times10^6 \times 0{,}02 = 400\text{ kJ}$. Di dalam kubikel bervolume $V_{enc} = 0{,}8\text{ m}^3$, rapat energi mencapai $e_v = 400 / 0{,}8 = 500\text{ kJ/m}^3$, cukup untuk melengkungkan pintu pelat baja tipis. Latihan 5.1: Hitung rapat energi busur ($\text{kJ/m}^3$) dalam 0,03 s pertama pada daya busur 15 MW di dalam kompartemen bervolume $1{,}2\text{ m}^3$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengurangan waktu trip dari 0,5 s menjadi 0,1 s memang memangkas energi insiden termal 80%, tetapi tidak selalu memangkas puncak tekanan awal yang terjadi pada 20 ms pertama.</p>
   <h4>Keterkaitan</h4>
@@ -735,7 +735,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasca kejadian busur di ruang tertutup: (1) isolasi daya dari luar ruangan; (2) jalankan ventilasi pembuangan penuh; (3) uji atmosfer sebelum inspeksi kerusakan tanpa alat bantu pernapasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ruang panel tertutup berukuran $6\text{ m} \times 4\text{ m} \times 3\text{ m}$ ($V = 72\text{ m}^3$). Untuk mengganti udara 10 kali per jam (10 ACH) saat pembersihan asap, laju alir exhaust fan harus $Q = 10 \times 72 = 720\text{ m}^3/\text{jam}$ ($0{,}20\text{ m}^3/\text{s}$). Latihan 5.5: Hitung debit udara minimum ($	ext{m}^3/\text{jam}$) sistem ventilasi darurat 12 ACH untuk ruang switchgear berukuran $8\text{ m} \times 5\text{ m} \times 3{,}5\text{ m}$.</p>
+  <p>Contoh: Ruang panel tertutup berukuran $6\text{ m} \times 4\text{ m} \times 3\text{ m}$ ($V = 72\text{ m}^3$). Untuk mengganti udara 10 kali per jam (10 ACH) saat pembersihan asap, laju alir exhaust fan harus $Q = 10 \times 72 = 720\text{ m}^3/\text{jam}$ ($0{,}20\text{ m}^3/\text{s}$). Latihan 5.5: Hitung debit udara minimum ($\text{m}^3/\text{jam}$) sistem ventilasi darurat 12 ACH untuk ruang switchgear berukuran $8\text{ m} \times 5\text{ m} \times 3{,}5\text{ m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Dilarang memasuki ruang switchgear berasap pasca-gangguan hanya untuk mengecek pemutus mana yang trip sebelum udara terverifikasi aman.</p>
   <h4>Keterkaitan</h4>
@@ -2133,7 +2133,7 @@
     <li>Untuk peralatan di dalam enklosur logam, NFPA 70E Annex D.5 menganjurkan faktor pengali hingga 3 kali lipat ($E_{box} = 3 \times E_{open}$) (Sumber: NFPA 70E-2024).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus praktis SI/cm: $E_{open} = \frac{0{,}25\,V_{sys}\,I_{bf}\,t}{4\pi\,D_{cm}^2\,\cdot 4{,}184} = \frac{0{,}00475\,V_{sys}\,I_{bf}\,t}{D_{cm}^2}$ ($	ext{cal/cm}^2$). Dengan pembulatan konservatif faktor 2–3× untuk enklosur menjadi $E_{box} \approx \frac{0{,}0143\,V_{sys}\,I_{bf}\,t}{D_{cm}^2}$.</p>
+  <p>Rumus praktis SI/cm: $E_{open} = \frac{0{,}25\,V_{sys}\,I_{bf}\,t}{4\pi\,D_{cm}^2\,\cdot 4{,}184} = \frac{0{,}00475\,V_{sys}\,I_{bf}\,t}{D_{cm}^2}$ ($\text{cal/cm}^2$). Dengan pembulatan konservatif faktor 2–3× untuk enklosur menjadi $E_{box} \approx \frac{0{,}0143\,V_{sys}\,I_{bf}\,t}{D_{cm}^2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi apakah sumber DC berupa baterai (resistansi hampir tetap) atau panel surya (sumber arus nonlinier dengan titik MPP) sebelum memakai model Doan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2163,7 +2163,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Setelah $I_{arc}$ dan $V_{arc}$ konvergen, hitung daya busur $P_{arc} = V_{arc} I_{arc}$, lalu alirkan ke persamaan energi insiden jarak $D$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada celah $g = 25\text{ mm}$ dan perkiraan arus $I_{arc} = 3000\text{ A}$, $V_{arc} = (20 + 0{,}534 \times 25) \times 3000^{0{,}12} = 33{,}35 \times 2{,}613 = 87{,}14\text{ V}$. Untuk sistem 480 V DC, nilai ini jauh lebih kecil dari asumsi Doan ($240\text{ V}$). Latihan 15.3: Hitung tegangan busur $V_{arc}$ menurut Stokes-Oppenlander untuk celah $g = 40\text{ mm}$ dan arus $I_{arc} = 4000\text{ A}$.</p>
+  <p>Contoh: Pada celah $g = 25\text{ mm}$ dan perkiraan arus $I_{arc} = 3000\text{ A}$, $V_{arc} = (20 + 0{,}534 \times 25) \times 3000^{0{,}12} = 33{,}35 \times 2{,}6137 = 87{,}17\text{ V}$. Untuk sistem 480 V DC, nilai ini jauh lebih kecil dari asumsi Doan ($240\text{ V}$). Latihan 15.3: Hitung tegangan busur $V_{arc}$ menurut Stokes-Oppenlander untuk celah $g = 40\text{ mm}$ dan arus $I_{arc} = 4000\text{ A}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan ini awalnya diturunkan untuk elektroda bebas horizontal/vertikal tertentu; konfirmasikan apakah ada koreksi faktor kotak untuk aplikasi tertutup.</p>
   <h4>Keterkaitan</h4>
@@ -2551,7 +2551,7 @@
   <p>Memasang satu stiker peringatan generik 'AWAS TEGANGAN TINGGI' tanpa angka energi insiden maupun batas jarak.</p>
   </details>
   <details>
-  <summary><h3>B. Penempatan label, warna sinyal (WARNING vs DANGER), dan aksesbilitas</h3></summary>
+  <summary><h3>B. Penempatan label, warna sinyal (WARNING vs DANGER), dan aksesibilitas</h3></summary>
   <p><strong>Catatan:</strong> Acuan utama: NFPA 70E-2024.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
