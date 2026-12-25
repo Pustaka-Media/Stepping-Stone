@@ -27,7 +27,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keramik: padatan anorganik nonlogam umumnya tersusun dari unsur logam/metaloid dan nonlogam (O, C, N); Keramik tradisional: berbasis bahan alam seperti lempung, kuarsa, dan felspar; Keramik maju (pengantar): berbahan serbuk sintetis kemurnian tinggi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Klasifikasi awal material: (1) identifikasi unsur penyusun (anorganik vs organik), (2) periksa karakter ikatan (ionik/kovalen vs metalik), (3) evaluasi daktilitas suhu ruang (getas di bawah 1% regangan plastis vs ulet) [S1, S2].</p>
+  <p>Klasifikasi awal material: (1) identifikasi unsur penyusun (anorganik vs organik), (2) periksa karakter ikatan (ionik/kovalen vs metalik), (3) evaluasi daktilitas suhu ruang (getas &lt; 1% regangan plastis vs ulet) [S1, S2].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Isolator busi porselen alumina bekerja di ruang mesin di atas 250 °C tanpa meleleh atau menghantarkan percikan tegangan tinggi — kondisi yang segera melunakkan polimer atau memicu hubung singkat pada logam [S1]. Latihan: sebutkan satu keunggulan dan satu kelemahan utama keramik dibandingkan baja struktural.</p>
   <h4>Batas Cakupan</h4>
@@ -44,13 +44,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan gerabah (earthenware), stoneware, dan porselen berdasarkan suhu pembakaran dan serapan air tipikal [S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Gerabah dibakar pada suhu relatif rendah (~900–1.100 °C) dengan porositas terbuka tinggi (&gt; 5–10%) sehingga perlu glasir agar kedap air [S2]. Stoneware dibakar ~1.200–1.300 °C hingga semi-vitrifikasi (serapan air di bawah 3%), sedangkan porselen (triaxial kaolin–kuarsa–felspar) mengalami vitrifikasi penuh pada ~1.280–1.400 °C hingga translusen dan nyaris tidak berpori (di bawah 0,5%) [S1, S2].</p>
+  <p>Gerabah dibakar pada suhu relatif rendah (~900–1.100 °C) dengan porositas terbuka tinggi (&gt; 5–10%) sehingga perlu glasir agar kedap air [S2]. Stoneware dibakar ~1.200–1.300 °C hingga semi-vitrifikasi (serapan air &lt; 3%), sedangkan porselen (triaxial kaolin–kuarsa–felspar) mengalami vitrifikasi penuh pada ~1.280–1.400 °C hingga translusen dan nyaris tidak berpori (&lt; 0,5%) [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Vitrifikasi: pembentukan fasa cair kaca selama pembakaran yang mengisi pori antarpartikel; Porositas terbuka ($P_o$): fraksi volume pori yang terhubung ke permukaan luar (%).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Perbandingan serapan air tipikal (massa basah minus massa kering dibagi massa kering × 100%): $W = [(m_b - m_k) / m_k] \times 100\%$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sampel porselen kering bermassa 200,0 g setelah direndam air 24 jam menjadi 200,6 g, maka serapan airnya $W = (0,6 / 200,0) \times 100\% = 0,3\%$ (memenuhi kriteria vitrifikasi porselen di bawah 0,5%) [S2]. Latihan: hitung serapan air sampel gerabah yang naik dari 180,0 g menjadi 198,0 g (10,0%).</p>
+  <p>Sampel porselen kering bermassa 200,0 g setelah direndam air 24 jam menjadi 200,6 g, maka serapan airnya $W = (0,6 / 200,0) \times 100\% = 0,3\%$ (memenuhi kriteria vitrifikasi porselen &lt; 0,5%) [S2]. Latihan: hitung serapan air sampel gerabah yang naik dari 180,0 g menjadi 198,0 g (10,0%).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memetakan karakteristik produk klasik; formulasi detail glasir kimia tingkat pabrik tidak dibahas mendalam di sini.</p>
   <h4>Keterkaitan</h4>
@@ -348,7 +348,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan syarat netralitas muatan saat menambahkan ion dopan bervalensi berbeda ke keramik oksida [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Ion logam transisi dalam jumlah kecil (di bawah 1%) menggantikan sebagian kation kisi dan menyerap panjang gelombang cahaya tampak tertentu — misalnya $Cr^{3+}$ di dalam $Al_2O_3$ menghasilkan warna merah rubi [S1]. Dopan bervalensi berbeda (seperti $Y^{3+}$ pada $ZrO_2$) menciptakan vakansi oksigen untuk menjaga netralitas muatan [S1, S2].</p>
+  <p>Ion logam transisi dalam jumlah kecil (&lt; 1%) menggantikan sebagian kation kisi dan menyerap panjang gelombang cahaya tampak tertentu — misalnya $Cr^{3+}$ di dalam $Al_2O_3$ menghasilkan warna merah rubi [S1]. Dopan bervalensi berbeda (seperti $Y^{3+}$ pada $ZrO_2$) menciptakan vakansi oksigen untuk menjaga netralitas muatan [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Dopan: unsur sengaja ditambahkan dalam konsentrasi kecil; Substitusi aliovalen: penggantian ion dengan muatan berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -513,7 +513,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika alumina padat sempurna memiliki $\sigma_0 = 400\text{ MPa}$ dan $n = 5$, maka pada porositas $P = 0,05$ (5%), kekuatannya jatuh menjadi $\sigma = 400 \exp(-5 \times 0,05) = 400 \times 0,779 \approx 312\text{ MPa}$ (turun ~22% hanya dari 5% pori!) [S1]. Latihan: hitung sisa kekuatan bila $P = 0,10$ (hasil ≈ 243 MPa).</p>
   <h4>Batas Cakupan</h4>
-  <p>Model berlaku baik pada rentang porositas rendah–menengah (di bawah 30–40%); bentuk pori pipih lebih merusak dibanding pori bulat.</p>
+  <p>Model berlaku baik pada rentang porositas rendah–menengah (&lt; 30–40%); bentuk pori pipih lebih merusak dibanding pori bulat.</p>
   <h4>Keterkaitan</h4>
   <p>Menjelaskan mengapa target densifikasi &gt; 95–99% sangat krusial pada keramik struktural (Bab 9).</p>
   <h4>Kesalahan umum</h4>
@@ -530,9 +530,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pori terbuka: terhubung ke permukaan dan terukur oleh serapan air; Pori tertutup: terperangkap dalam matriks padat tanpa akses luar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria praktis kedap cairan: ukur serapan air $W$; jika $W di bawah 0,5\%$, jaringan pori terbuka praktis sudah tertutup oleh vitrifikasi atau sintering [S1].</p>
+  <p>Kriteria praktis kedap cairan: ukur serapan air $W$; jika $W &lt; 0,5\%$, jaringan pori terbuka praktis sudah tertutup oleh vitrifikasi atau sintering [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ubin eksterior bangunan di daerah bersalju wajib berporositas terbuka sangat rendah (di bawah 0,5%–3%) karena air yang meresap ke pori terbuka lalu membeku memuai ~9% dan memecah permukaan ubin [S1]. Latihan: mengapa gerabah pot tanaman tanpa glasir justru sengaja dibuat berpori terbuka?</p>
+  <p>Ubin eksterior bangunan di daerah bersalju wajib berporositas terbuka sangat rendah (&lt; 0,5%–3%) karena air yang meresap ke pori terbuka lalu membeku memuai ~9% dan memecah permukaan ubin [S1]. Latihan: mengapa gerabah pot tanaman tanpa glasir justru sengaja dibuat berpori terbuka?</p>
   <h4>Batas Cakupan</h4>
   <p>Klasifikasi fungsional porositas; membran filtrasi keramik berpori terkontrol dibahas di Buku 77.</p>
   <h4>Keterkaitan</h4>
@@ -617,7 +617,7 @@
   <h4>Poin bahasan</h4>
   <p>Karena penjepitan tarik keramik mudah memicu patah di rahang mesin, industri keramik mengukur kekuatan memakai uji lentur (flexural strength / MOR) batang persegi panjang [S1, S3]. ASTM C1161 menetapkan tiga ukuran spesimen standar (Konfigurasi A: $1,5\times 2\times 25\text{ mm}$; B standar: $3\times 4\times 45\text{ mm}$; C: $6\times 8\times 90\text{ mm}$) [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>MOD/MOR: modulus of rupture (kekuatan lentur saat patah); $P$: beban patah (N); $L$: bentang tumpuan luar (mm); $b$: lebar; $d$: tebal batang.</p>
+  <p>MOR: modulus of rupture (kekuatan lentur saat patah); $P$: beban patah (N); $L$: bentang tumpuan luar (mm); $b$: lebar; $d$: tebal batang.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji 3-titik: $S = \frac{3 P L}{2 b d^2}$; Uji 4-titik seperempat bentang (quarter-point): $S = \frac{3 P L}{4 b d^2}$ (hasil dalam MPa bila gaya N dan dimensi mm) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -636,7 +636,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung regangan elastis saat patah dan membandingkan kekakuan keramik terhadap baja dan aluminium [S1, S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Kurva tegangan–regangan keramik pada suhu ruang berupa garis lurus linier (hukum Hooke) hingga patah tiba-tiba pada regangan sangat kecil (di bawah 0,1%–0,3%) [S2]. Nilai modulus Young keramik teknik umumnya tinggi: alumina ~380 GPa, silikon karbida ~410 GPa, silikon nitrida ~310 GPa (baja ~200 GPa, aluminium ~70 GPa) [S1].</p>
+  <p>Kurva tegangan–regangan keramik pada suhu ruang berupa garis lurus linier (hukum Hooke) hingga patah tiba-tiba pada regangan sangat kecil (&lt; 0,1%–0,3%) [S2]. Nilai modulus Young keramik teknik umumnya tinggi: alumina ~380 GPa, silikon karbida ~410 GPa, silikon nitrida ~310 GPa (baja ~200 GPa, aluminium ~70 GPa) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Modulus Young ($E$): kemiringan garis tegangan–regangan elastis (GPa); Regangan patah ($\varepsilon_f$): perubahan panjang fraksional saat patah.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -752,7 +752,8 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$R = \frac{\sigma_f (1 - \nu)}{E \alpha}$ dan $R' = k \cdot R = \frac{k \sigma_f (1 - \nu)}{E \alpha}$ [S1, S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung $R$ untuk alumina ($\sigma_f = 350\text{ MPa}$, $\nu = 0,22$, $E = 380\text{ GPa}$, $\alpha = 8 \times 10^{-6}/\text{K}$): $R = (350 \times 0,78) / (380.000 \times 8 \times 10^{-6}) = 273 / 3,04 \approx 90\text{ K}$. Bandingkan dengan $Si_3N_4$ ($\sigma_f = 700$, $E = 310$, $\alpha = 3 \times 10^{-6}$): $R \approx 560\text{ K}$ (jauh lebih kebal kejut termal!) [S1]. Latihan: hitung $R$ untuk kaca soda-lime ($\sigma_f = 70$, $\nu = 0,22$, $E = 70$, $\alpha = 9 \times 10^{-6}$; hasil ≈ 87 K).</p>
+  <p>Hitung $R$ untuk alumina ($\sigma_f = 350\text{ MPa}$, $\nu = 0,22$, $E = 380\text{ GPa}$, $\alpha = 8 \times 10^{-6}/\text{K}$): $R = (350 \times 0,78) / (380.000 \times 8 \times 10^{-6}) = 273 / 3,04 \approx 90\text{ K}$. Bandingkan dengan $Si_3N_4$ ($\sigma_f = 700\text{ MPa}$, $
+u = 0,25$, $E = 310\text{ GPa}$, $\alpha = 3 	imes 10^{-6}/\text{K}$): $R = (700 	imes 0,75)/(310.000 	imes 3 	imes 10^{-6}) \approx 565\text{ K}$ (jauh lebih kebal kejut termal!) [S1]. Latihan: hitung $R$ untuk kaca soda-lime ($\sigma_f = 70$, $\nu = 0,22$, $E = 70$, $\alpha = 9 \times 10^{-6}$; hasil ≈ 87 K).</p>
   <h4>Batas Cakupan</h4>
   <p>Model elastis linier homogen; geometri dinding tebal atau perpindahan panas konveksi spesifik memakai bilangan Biot.</p>
   <h4>Keterkaitan</h4>
@@ -860,7 +861,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uniaxial pressing: tekan satu arah di die baja; CIP: tekan hidrostatik seragam melalui fluida; Gradien densitas: perbedaan kepadatan antara bagian atas/tepi dan inti benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan desain rasio aspek uniaxial: jaga rasio tinggi terhadap diameter ($H/D$) umumnya kecil (di bawah 1–2) agar tidak muncul daerah lunak di tengah akibat gesekan dinding [S1].</p>
+  <p>Aturan desain rasio aspek uniaxial: jaga rasio tinggi terhadap diameter ($H/D$) umumnya kecil (&lt; 1–2) agar tidak muncul daerah lunak di tengah akibat gesekan dinding [S1].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Ubin porselen persegi panjang dicetak memakai uniaxial pressing otomatis, sedangkan tabung isolator panjang atau silinder penggiling berdiameter besar memakai CIP agar tidak melengkung saat disinter [S1]. Latihan: sebutkan penyebab utama retak miring atau pembengkokan saat komponen uniaxial terlalu tinggi dibakar.</p>
   <h4>Batas Cakupan</h4>
@@ -926,7 +927,7 @@
   <h4>Poin bahasan</h4>
   <p>Sintering memanaskan badan hijau (umumnya pada suhu 0,6–0,85 $T_m$ dalam Kelvin) tanpa melelehkan seluruh material [S1]. Gaya dorong alaminya adalah penurunan energi bebas permukaan total ($\Delta G = \gamma_s \Delta A$): partikel halus berluas permukaan besar menyatu membentuk leher (neck) sehingga pori mengecil dan hilang [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi permukaan ($\gamma_s$): kelebihan energi atom di permukaan bebas ($	ext{J/m}^2$); Pembentukan leher (necking): jembatan material penghubung dua partikel yang bersentuhan.</p>
+  <p>Energi permukaan ($\gamma_s$): kelebihan energi atom di permukaan bebas ($\text{J/m}^2$); Pembentukan leher (necking): jembatan material penghubung dua partikel yang bersentuhan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga tahap klasik sintering: (1) tahap awal (tumbuh leher, penyusutan kecil), (2) tahap menengah (saluran pori mengecil silindris, densifikasi utama hingga ~92%), (3) tahap akhir (pori terisolasi bulat dan menghilang) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -945,7 +946,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan sintering keadaan padat dan sintering fasa cair serta contoh aplikasinya masing-masing [S1, S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Pada solid-state sintering (misal alumina murni atau $SiC$ dengan dopan padat), perpindahan massa terjadi lewat difusi atom di batas butir dan kisi kristal [S1]. Pada liquid-phase sintering (seperti vitrifikasi porselen/ubin dan $Si_3N_4$ dengan aditif oksida), sedikit fasa cair (di bawah 5–20%) membasahi partikel, menarik mereka merapat lewat gaya kapiler, dan mempercepat pemadatan drastis [S1, S2].</p>
+  <p>Pada solid-state sintering (misal alumina murni atau $SiC$ dengan dopan padat), perpindahan massa terjadi lewat difusi atom di batas butir dan kisi kristal [S1]. Pada liquid-phase sintering (seperti vitrifikasi porselen/ubin dan $Si_3N_4$ dengan aditif oksida), sedikit fasa cair (&lt; 5–20%) membasahi partikel, menarik mereka merapat lewat gaya kapiler, dan mempercepat pemadatan drastis [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Difusi batas butir: aliran atom menyusuri batas kristal untuk menutup pori; Liquid-phase sintering (LPS): pemadatan dipercepat fasa cair sementara pada suhu sintering.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1040,7 +1041,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$1 - S_V = \rho_g / \rho_s$ dan $L_0 = L_f \cdot (\rho_s / \rho_g)^{1/3} = L_f / (1 - S_L)$ [S1, S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen alumina berdimensi akhir $L_f = 50,0\text{ mm}$ dengan densitas hijau 56% dari teoretis disinter hingga 98%. Rasio ukuran awal adalah $(0,98 / 0,56)^{1/3} = (1,75)^{1/3} \approx 1,205$, sehingga cetakan dibuat $L_0 = 50,0 \times 1,205 \approx 60,3\text{ mm}$ (penyusutan linier ~17,0%) [S1]. Latihan: hitung $L_0$ bila target akhir 40,0 mm dan penyusutan linier $S_L = 15\%$.</p>
+  <p>Komponen alumina berdimensi akhir $L_f = 50,0\text{ mm}$ dengan densitas hijau 56% dari teoretis disinter hingga 98%. Rasio ukuran awal adalah $(0,98 / 0,56)^{1/3} = (1,75)^{1/3} \approx 1,205$, sehingga cetakan dibuat $L_0 = 50,0 \times 1,205 \approx 60,3\text{ mm}$ (penyusutan linier ~17,0%) [S1]. Latihan: hitung $L_0$ bila target akhir 40,0 mm dan penyusutan linier $S_L = 15\%$ (hasil ≈ 47,1 mm).</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk penyusutan isotropik ideal; komponen uniaxial pressing tinggi dapat mengalami penyusutan anisotropik.</p>
   <h4>Keterkaitan</h4>
@@ -1588,9 +1589,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Glasir: lapisan kaca silikat tipis hasil peleburan pada permukaan keramik; Badan biskuit: barang keramik hasil pembakaran pertama sebelum diglasir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat kompatibilitas glasir–badan: koefisien muai termal glasir ($lpha_g$) sedikit lebih kecil daripada badan ($lpha_b$) agar glasir berada dalam tegangan tekan tipis saat mendingin dan tidak retak rambut (crazing) [S1].</p>
+  <p>Syarat kompatibilitas glasir–badan: koefisien muai termal glasir ($\alpha_g$) sedikit lebih kecil daripada badan ($\alpha_b$) agar glasir berada dalam tegangan tekan tipis saat mendingin dan tidak retak rambut (crazing) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika glasir menyusut lebih besar dari badan gerabah saat dingin ($lpha_g &gt; lpha_b$), permukaan cangkir akan penuh garis retak rambut halus (crazing) sehingga air teh merembes ke badan berpori [S1]. Latihan: jelaskan apa yang terjadi bila $lpha_g \ll lpha_b$ secara ekstrem (glasir mengelupas terlepas/shivering).</p>
+  <p>Jika glasir menyusut lebih besar dari badan gerabah saat dingin ($\alpha_g &gt; \alpha_b$), permukaan cangkir akan penuh garis retak rambut halus (crazing) sehingga air teh merembes ke badan berpori [S1]. Latihan: jelaskan apa yang terjadi bila $\alpha_g \ll \alpha_b$ secara ekstrem (glasir mengelupas terlepas/shivering).</p>
   <h4>Batas Cakupan</h4>
   <p>Dasar teknologi gerabah klasik; estetika seni glasir kerajinan tidak dirinci.</p>
   <h4>Keterkaitan</h4>
@@ -1605,7 +1606,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih jenis ubin yang tepat untuk dinding kamar mandi, lantai garasi, dan fasad luar ruang berdasarkan kelas serapan air [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Ubin diproduksi dengan pengepresan kering granul spray-dried bertekanan tinggi dan dibakar cepat di roller kiln [S1]. Standar industri (seperti ISO 10545 / 13006) mengelompokkan ubin menurut serapan airnya: porselen/impervious (di bawah 0,5%), vitreous (0,5–3%), semi-vitreous (3–6%), hingga non-vitreous/dinding (&gt; 10%) [S1].</p>
+  <p>Ubin diproduksi dengan pengepresan kering granul spray-dried bertekanan tinggi dan dibakar cepat di roller kiln [S1]. Standar industri (seperti ISO 10545 / 13006) mengelompokkan ubin menurut serapan airnya: porselen/impervious (&lt; 0,5%), vitreous (0,5–3%), semi-vitreous (3–6%), hingga non-vitreous/dinding (&gt; 10%) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ubin porselen (homogen/glazed porcelain): divitrifikasi penuh hingga serapan air $\le 0,5\%$; Roller kiln: tungku terowongan kontinu cepat untuk produksi ubin massal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1626,7 +1627,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan alasan kombinasi kaolin, ball clay, kuarsa, dan felspar (vitreous china) serta proses slip casting dipakai untuk sanitary ware [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Sanitary ware (kloset, wastafel, urinal) berbahan vitreous china — varian porselen padat yang memadukan kaolin (warna putih &amp; tahan bentuk), ball clay (plastisitas tinggi), kuarsa (kerangka pengurang susut), dan felspar (fluks pembentuk kaca pengisi pori) [S1]. Setelah dicetak lewat slip casting (atau pressure casting), dikeringkan, diglasir, lalu dibakar ~1.200–1.250 °C hingga serapan air di bawah 0,5% [S1].</p>
+  <p>Sanitary ware (kloset, wastafel, urinal) berbahan vitreous china — varian porselen padat yang memadukan kaolin (warna putih &amp; tahan bentuk), ball clay (plastisitas tinggi), kuarsa (kerangka pengurang susut), dan felspar (fluks pembentuk kaca pengisi pori) [S1]. Setelah dicetak lewat slip casting (atau pressure casting), dikeringkan, diglasir, lalu dibakar ~1.200–1.250 °C hingga serapan air &lt; 0,5% [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Vitreous china: badan keramik vitrifikasi kuat berlapis glasir higienis kedap air; Fluks (felspar): oksida alkali/alkali tanah penurun suhu leleh fasa kaca.</p>
   <h4>Rumus &amp; prosedur</h4>
