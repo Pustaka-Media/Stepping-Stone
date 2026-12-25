@@ -30,7 +30,7 @@
     <li>Mengapa WC-Co tidak bisa dibuat dengan peleburan pengecoran biasa.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Cemented carbide</em> (<code>WC-Co</code>) adalah material komposit matriks logam (<em>cermet</em>) yang dibuat melalui metalurgi serbuk <em>liquid-phase sintering</em>, sehingga memadukan ketahanan aus keramik dan ketangguhan patah logam.</p>
+  <p><em>Cemented carbide</em> (<code>WC-Co</code>) adalah material komposit matriks logam-keramik (<em>hardmetal</em>) yang dibuat melalui metalurgi serbuk <em>liquid-phase sintering</em>, sehingga memadukan ketahanan aus keramik dan ketangguhan patah logam.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan dua fasa: <code>makin tinggi WC</code> -> lebih keras &amp; tahan aus; <code>makin tinggi Co</code> -> lebih tangguh &amp; tahan kejut.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -302,7 +302,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas geometri <em>chipbreaker</em> insert.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kimia karbida ke aplikasi pemesinan di Bab 8 dan Bab 15. [Rujukan: Upadhyaya (1998), Bab 1; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menghubungkan kimia karbida ke pelapisan PVD/CVD (Bab 8), aplikasi industri (Bab 13), dan geometri pahat (Bab 17). [Rujukan: Upadhyaya (1998), Bab 1; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan insert <em>uncoated</em> grup K untuk memotong baja karbon tinggi kecepatan tinggi.</p>
 </details>
@@ -546,7 +546,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>gradient-cobalt sintering</em> khusus insert berlapis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan cacat lengkap di Bab 13. [Rujukan: Upadhyaya (1998), Bab 4; German (2014), Bab 7]</p>
+  <p>Menyiapkan pembahasan cacat lengkap di Bab 12. [Rujukan: Upadhyaya (1998), Bab 4; German (2014), Bab 7]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>cobalt pooling</em> dapat disembuhkan hanya dengan menambah tekanan <em>sinter-HIP</em>.</p>
 </details>
@@ -738,7 +738,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rentang angka tipikal literatur.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemilihan <em>grade</em> <code>WC-Co</code> di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6; Callister &amp; Rethwisch (2018), Bab 16]</p>
+  <p>Menjadi dasar pemilihan <em>grade</em> <code>WC-Co</code> di Bab 13. [Rujukan: Upadhyaya (1998), Bab 6; Callister &amp; Rethwisch (2018), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih <code>WC-Co</code> ber-Co rendah (6%) dan butir halus untuk aplikasi <em>rock drilling</em> penuh benturan keras.</p>
 </details>
@@ -790,7 +790,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan <em>shrink-fit</em> Lame secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan prinsip desain mekanis komponen karbida di Bab 15. [Rujukan: Upadhyaya (1998), Bab 6 &amp; 7; ASM Handbook Vol. 7 (2015)]</p>
+  <p>Menjelaskan prinsip desain mekanis komponen karbida di Bab 11.D dan Bab 13.D. [Rujukan: Upadhyaya (1998), Bab 6 &amp; 7; ASM Handbook Vol. 7 (2015)]</p>
   <h4>Kesalahan umum</h4>
   <p>Merancang balok kantilever <code>WC-Co</code> tipis untuk menahan beban tarik-lentur besar tanpa penyangga baja.</p>
 </details>
@@ -937,7 +937,7 @@
   <p>Mengenal material hibrida unik di antara baja perkakas PM dan <code>WC-Co</code> yang dapat dimesin sebelum dikeraskan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengandung ~30-45% volume TiC di dalam matriks baja perkakas yang bisa di-<em>anneal</em> dan di-<em>Q&T</em>.</li>
+    <li>Mengandung ~30-45% volume TiC di dalam matriks baja perkakas yang bisa di-<em>anneal</em> dan di-<em>Q&amp;T</em>.</li>
     <li>Dalam kondisi <em>annealed</em> (~40 HRC), bisa dibubut dan dibor memakai perkakas biasa.</li>
     <li>Setelah <em>hardening</em>, kekerasan melonjak mencapai ~68-70 HRC dengan distorsi minimal.</li>
     <li>Aplikasi: <em>die</em> potong tahan aus berat dan komponen <em>valve</em>.</li>
@@ -951,7 +951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya pengenalan singkat komparatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penghubung halus menuju bab baja perkakas PM (Bab 10). [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
+  <p>Menjadi penghubung halus menuju pembahasan baja perkakas PM (Bab 9-10). [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>steel-bonded carbide</em> dapat dikeraskan tanpa kontrol atmosfer pelindung.</p>
 </details>
@@ -1247,7 +1247,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju pembahasan kelas-kelas unggulan baja perkakas PM di Bab 9-10. [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
+  <p>Menuju pembahasan kelas-kelas unggulan baja perkakas PM di Bab 10. [Rujukan: ASM Handbook Vol. 7 (2015); Krauss (2015), Bab 1]</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih baja PM paling mahal untuk proyek cetakan percobaan 100 unit.</p>
 </details>
@@ -1795,7 +1795,7 @@
 
 <details>
 <summary><h2>Bab 14: Latihan Hitung Terpadu WC-Co dan Tool Steel PM</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Latihan Hitung Terpadu WC-Co dan Tool Steel PM: Melatih perhitungan cepat persen karbon ideal pada tiga komposisi <code>WC-Co</code> berbeda hingga Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk dua sampel <code>WC-10Co</code>.</p>
+<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Latihan Hitung Terpadu WC-Co dan Tool Steel PM: Melatih perhitungan cepat persen karbon ideal pada tiga komposisi <code>WC-Co</code> berbeda hingga Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk tiga sampel <code>WC-10Co</code>.</p>
 <details>
 <summary><h3>A. Latihan 1: Menghitung Kadar Karbon Stoikiometri Paduan WC-Co</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 14.A: Melatih perhitungan cepat persen karbon ideal pada tiga komposisi <code>WC-Co</code> berbeda. Batas: Abaikan koreksi kecil oksigen untuk latihan dasar.</p>
@@ -1902,10 +1902,10 @@
 </details>
 <details>
 <summary><h3>E. Latihan 5: Diagnosis Trio Angka QC Harian Pabrik Karbida</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk dua sampel <code>WC-10Co</code>. Batas: Skenario diagnostik terpadu.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk tiga sampel <code>WC-10Co</code>. Batas: Skenario diagnostik terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk dua sampel <code>WC-10Co</code>.</p>
+  <p>Melatih interpretasi laporan harian QC <code>(Densitas, Saturasi Magnetik, Koersivitas Hc)</code> untuk tiga sampel <code>WC-10Co</code>.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sampel 1: densitas turun (<code>14,10 g/cm³</code> dari target <code>14,53</code>), magnetik normal, $H_c$ normal -> indikasi <strong>porositas sisa/sinter belum tuntas</strong>.</li>
