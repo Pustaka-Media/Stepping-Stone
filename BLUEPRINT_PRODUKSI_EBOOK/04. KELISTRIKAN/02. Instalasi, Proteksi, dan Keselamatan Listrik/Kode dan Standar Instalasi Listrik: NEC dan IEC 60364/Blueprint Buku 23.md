@@ -425,7 +425,7 @@
   <h4>Definisi &amp; notasi</h4>
   <ul>
     <li>Aspek fungsional: Ketentuan optimasi operasi, efisiensi energi, dan fleksibilitas instalasi di luar batas keselamatan minimum.</li>
-    <li>Kelas EE0–EE5: Skala penilaian efisiensi instalasi listrik berdasarkan 23 parameter terukur.</li>
+    <li>Kelas EE0–EE5: Skala penilaian efisiensi instalasi listrik (rincian parameter diulas pada Bab 18).</li>
     <li>Siklus hidup instalasi: Seluruh fase dari desain, komisioning, operasi, pemeliharaan, hingga modernisasi.</li>
   </ul>
 
@@ -1925,7 +1925,7 @@
   <p>Aturan cepat lulus uji dingin: Zs_ukur ≤ 0,8 * Zs_maks. Persamaan detail tembaga: R_T = R_20 * [1 + 0,004 * (T - 20)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Batas Zs_maks desain untuk MCB 16 A tipe B adalah 2,30 ohm. Saat pengujian komisioning pada suhu 20 derajat C, alat loop tester menampilkan 1,95 ohm. Tentukan apakah sirkuit lulus uji koreksi suhu 0,8. Contoh penyelesaian: batas ukur dingin = 0,8 × 2,30 = 1,84 Ω. Karena 1,95 Ω &gt; 1,84 Ω, sirkuit TIDAK lulus uji koreksi suhu 0,8. Latihan: usulkan satu perbaikan agar sirkuit memenuhi syarat.</p>
+  <p>Batas Zs_maks desain untuk MCB 20 A tipe B adalah 2,30 ohm. Saat pengujian komisioning pada suhu 20 derajat C, alat loop tester menampilkan 1,95 ohm. Tentukan apakah sirkuit lulus uji koreksi suhu 0,8. Contoh penyelesaian: batas ukur dingin = 0,8 × 2,30 = 1,84 Ω. Karena 1,95 Ω &gt; 1,84 Ω, sirkuit TIDAK lulus uji koreksi suhu 0,8. Latihan: usulkan satu perbaikan agar sirkuit memenuhi syarat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan 0,8 merupakan pendekatan praktis rekayasa untuk kabel PVC; perhitungan presisi untuk XLPE 90 °C atau aluminium memakai faktor tabel spesifik.</p>
@@ -2563,7 +2563,7 @@
   <ul>
     <li>Segregasi kabel: Pemisahan fisik antara dua kelas tegangan guna mencegah kebocoran tegangan tinggi ke sirkuit aman.</li>
     <li>Isolasi tegangan tertinggi: Ketentuan bahwa kabel bertegangan rendah yang berada satu bundel dengan kabel 400 V harus berperingkat isolasi minimal 400 V.</li>
-    <li>Batas uji isolasi SELV/PELV: Minimal 0,5 MΩ pada tegangan uji 250 V DC.</li>
+    <li>Batas uji isolasi SELV/PELV: Ambang minimum resistansi isolasi terpisah yang dirinci pada Bab 17.D.</li>
   </ul>
 
   <h4>Rumus &amp; prosedur</h4>
