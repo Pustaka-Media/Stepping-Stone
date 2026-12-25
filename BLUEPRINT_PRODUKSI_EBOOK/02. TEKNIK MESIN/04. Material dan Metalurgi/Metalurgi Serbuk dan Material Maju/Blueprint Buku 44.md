@@ -51,11 +51,11 @@
   <h4>Poin bahasan</h4><p>Definisi komposisi (n ≥ 5 unsur utama dengan 5 at.% ≤ c_i ≤ 35 at.%, plus unsur minor ≤ 5 at.%); definisi entropi (ΔS_conf ≥ 1,5R atau 1,61R); tumpang tindih dan pengecualian untuk paduan kuaterner berentropi menengah; mengapa konvensi definisi memengaruhi cakupan basis data riset.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstanta gas universal R = 8,314 J/(mol·K); ambang batas klasik Murty dkk. (2019) membagi paduan menjadi entropi rendah (ΔS_conf kurang dari 1R), menengah (1R–1,5R), dan tinggi (≥ 1,5R).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk equiatomic n unsur, ΔS_conf = R ln(n); substitusi n = 4 menghasilkan 1,386R (11,53 J/mol·K), n = 5 menghasilkan 1,609R (13,38 J/mol·K), dan n = 6 menghasilkan 1,792R (14,90 J/mol·K).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: evaluasi paduan Al0,5CoCrCuFeNi terhadap kedua definisi. Total mol = 5,5, sehingga fraksi Al = 9,1 at.% dan masing-masing unsur lain 18,2 at.% (memenuhi 5–35 at.%). ΔS_conf ≈ 1,754R (≥ 1,5R). Latihan: tentukan apakah FeCrNiCo (equiatomic) masuk kategori HEA menurut kedua definisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: evaluasi paduan Al0,5CoCrCuFeNi terhadap kedua definisi. Total mol = 5,5, sehingga fraksi Al = 9,1 at.% dan masing-masing unsur lain 18,2 at.% (memenuhi 5–35 at.%). ΔS_conf ≈ 1,768R (14,70 J/(mol·K), ≥ 1,5R). Latihan: tentukan apakah FeCrNiCo (equiatomic) masuk kategori HEA menurut kedua definisi.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan ekspresi penuh energi bebas Gibbs maupun entropi vibrasi, yang merupakan topik Bab 2.</p>
   <h4>Keterkaitan</h4><p>Menjembatani hasil awal Subbab 1.B menuju taksonomi keluarga MPEA dan CCA pada Subbab 1.D.</p>
   <h4>Kesalahan umum</h4><p>Memakai persentase berat (wt.%) alih-alih persentase atom (at.%) saat menghitung ΔS_conf, yang sangat mendistorsi nilai untuk unsur berat seperti W atau Ta.</p>
-  <p><strong>Sumber:</strong> Murty dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Murty dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -63,14 +63,14 @@
   <p><strong>Catatan:</strong> Klarifikasi terminologi akademik agar komunikasi teknis tidak rancu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih istilah taksonomi yang tepat antara HEA, MEA, MPEA, dan CCA berdasarkan jumlah fasa serta struktur mikro paduan.</p>
-  <h4>Poin bahasan</h4><p>Multi-Principal Element Alloys (MPEA) sebagai payung komposisi tanpa syarat fasa tunggal; Complex Concentrated Alloys (CCA) yang mencakup paduan multifasa dan intermetalik terencana; Medium-Entropy Alloys (MEA) berunsur 3–4 komponen; konvensi penamaan Miracle & Senkov (2017).</p>
+  <h4>Poin bahasan</h4><p>Multi-Principal Element Alloys (MPEA) sebagai payung komposisi tanpa syarat fasa tunggal; Complex Concentrated Alloys (CCA) yang mencakup paduan multifasa dan intermetalik terencana; Medium-Entropy Alloys (MEA) berunsur 3–4 komponen; konvensi penamaan Miracle &amp; Senkov (2017).</p>
   <h4>Definisi &amp; notasi</h4><p>HEA murni sering dikaitkan dengan larutan padat tunggal ΔS_conf ≥ 1,5R; MPEA menekankan banyak unsur utama tanpa mengasumsikan dominasi entropi; CCA mencakup sistem dengan fraksi intermetalik terukur seperti Laves atau B2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penamaan sistem mengikuti diagram keputusan: periksa jumlah unsur utama (n ≥ 3) → cek keberadaan fasa intermetalik/multifasa → cek rentang ΔS_conf terhadap ambang 1,0R dan 1,5R untuk menetapkan label MEA, MPEA, CCA, atau HEA.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: paduan AlCoCrFeNi2,1 membentuk struktur eutektik lamelar FCC + B2 sehingga lebih akurat disebut CCA atau eutectic HEA. Latihan: klasifikasikan CrCoNi (equiatomic) dan MoNbTaW berdasarkan diagram keputusan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: paduan AlCoCrFeNi2,1 membentuk struktur eutektik lamelar FCC + B2 (VEC = 7,70 dan ΔS_conf ≈ 1,553R atau 12,91 J/(mol·K)) sehingga lebih akurat disebut CCA atau eutectic HEA. Latihan: klasifikasikan CrCoNi (equiatomic) dan MoNbTaW berdasarkan diagram keputusan tersebut.</p>
   <h4>Batas Cakupan</h4><p>Hanya menetapkan kerangka istilah; rincian struktur mikro keluarga logam transisi 3d dan refraktori diuraikan di Bab 6–8.</p>
   <h4>Keterkaitan</h4><p>Menyusun bahasa bersama yang dipakai konsisten sepanjang Bab 2 sampai Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menolak menyebut paduan eutektik atau presipitat sebagai bagian dari bidang HEA hanya karena tidak berfasa tunggal.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -78,14 +78,14 @@
   <p><strong>Catatan:</strong> Tinjauan makro lanskap kimia HEA dan CCA di dalam literatur rekayasa material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelompokkan komposisi HEA utama ke dalam keluarga berbasis golongan unsur dan potensi target aplikasinya.</p>
-  <h4>Poin bahasan</h4><p>Tujuh keluarga utama versi Miracle & Senkov (2017): logam transisi 3d (Cr-Co-Fe-Mn-Ni), refraktori (Nb-Mo-Ta-W-V-Ti-Zr-Hf), ringan (Al-Li-Mg-Sc-Ti), lantanida/4f, kuningan-perunggu (Cu-Zn-Mn-Ni), logam mulia, dan interstisial (C/N/O/B).</p>
+  <h4>Poin bahasan</h4><p>Tujuh keluarga utama versi Miracle &amp; Senkov (2017): logam transisi 3d (Cr-Co-Fe-Mn-Ni), refraktori (Nb-Mo-Ta-W-V-Ti-Zr-Hf), ringan (Al-Li-Mg-Sc-Ti), lantanida/4f, kuningan-perunggu (Cu-Zn-Mn-Ni), logam mulia, dan interstisial (C/N/O/B).</p>
   <h4>Definisi &amp; notasi</h4><p>Keluarga logam transisi 3d umumnya berkerapatan 7,5–8,5 g/cm³ dan cenderung FCC/BCC; keluarga refraktori memiliki titik leleh tinggi (T_m ≥ 2000 °C) dengan kerapatan 5,6–13,8 g/cm³ (Senkov dkk., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Estimasi cepat densitas teoretis paduan memakai aturan campuran berbasis volume molar: ρ_mix = (Σ c_i A_i) / (Σ c_i A_i / ρ_i), dengan A_i massa atom dan ρ_i densitas unsur murni.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: hitung densitas estimasi CrMnFeCoNi (equiatomic) dari massa atom dan densitas tiap unsur 3d sehingga diperoleh sekitar 8,0 g/cm³. Latihan: bandingkan dengan estimasi densitas MoNbTaW (~13,75 g/cm³ menurut Senkov dkk., 2010).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sifat magnetik, piezoelektrik, atau memori bentuk dari keluarga logam mulia/lantanida (wilayah Buku 45).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan konteks pemilihan sistem model sebelum analisis termodinamika di Bab 2 dan pembahasan mendalam keluarga 3d serta refraktori di Bab 6–7.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan semua keluarga HEA memiliki ketahanan oksidasi sebaik CrMnFeCoNi pada suhu tinggi.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2010); Senkov dkk. (2018).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2010); Senkov dkk. (2018).</p>
   </details>
 
   <details>
@@ -122,7 +122,7 @@
   <h4>Batas Cakupan</h4><p>Mengasumsikan larutan ideal-reguler untuk visualisasi awal; koreksi entropi non-konfigurasi dibahas di Subbab 2.D.</p>
   <h4>Keterkaitan</h4><p>Menjadi persamaan payung bagi perhitungan entropi konfigurasi (Subbab 2.B) dan entalpi Miedema (Subbab 2.C).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa ΔG_mix negatif saja sudah cukup menjamin fasa tunggal, padahal nilai ΔG_IM bisa lebih negatif lagi.</p>
-  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -133,7 +133,7 @@
   <h4>Poin bahasan</h4><p>Persamaan Boltzmann S = k_B ln(w); turunan fraksi mol c_i untuk larutan acak ideal; pembuktian bahwa komposisi equiatomic memaksimalkan ΔS_conf untuk jumlah unsur tetap; perilaku saturasi logaritmik saat n ≥ 13.</p>
   <h4>Definisi &amp; notasi</h4><p>k_B = konstanta Boltzmann (1,3806 × 10^-23 J/K); w = jumlah konfigurasi mikro; N_A = bilangan Avogadro; R = N_A k_B = 8,314 J/(mol·K).</p>
   <h4>Rumus &amp; prosedur</h4><p>ΔS_conf = -R Σ (c_i ln c_i) untuk i = 1 sampai n, dengan kendala Σ c_i = 1. Untuk sistem equiatomic (c_i = 1/n), persamaan tereduksi menjadi ΔS_conf = R ln(n). Prosedur hitung memerlukan penjumlahan suku negatif pada seluruh komponen utama dan minor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: hitung ΔS_conf untuk TiZrHfNbTa (n = 5 equiatomic): ΔS_conf = 8,314 × ln(5) = 13,38 J/(mol·K) = 1,609R. Bandingkan dengan Al0,3CoCrFeNi (c_Al = 0,0698; c_lain = 0,2326): ΔS_conf ≈ 1,546R (12,85 J/mol·K). Latihan: hitung ΔS_conf untuk n = 10 equiatomic dan tunjukkan mengapa pertambahan terhadap n = 5 lebih kecil daripada selisih n = 5 terhadap n = 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: hitung ΔS_conf untuk TiZrHfNbTa (n = 5 equiatomic): ΔS_conf = 8,314 × ln(5) = 13,38 J/(mol·K) = 1,609R. Bandingkan dengan Al0,3CoCrFeNi (c_Al = 0,0698; c_lain = 0,2326): ΔS_conf ≈ 1,543R (12,83 J/(mol·K)). Latihan: hitung ΔS_conf untuk n = 10 equiatomic dan tunjukkan mengapa pertambahan terhadap n = 5 lebih kecil daripada selisih n = 5 terhadap n = 2.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan distribusi atom sepenuhnya acak tanpa short-range order (SRO); dampak SRO disinggung pada Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menyediakan suku entropi untuk parameter Ω pada Bab 4 serta memverifikasi definisi entropi di Subbab 1.C.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan fraksi massa ke dalam logaritma natural alih-alih fraksi mol c_i.</p>
@@ -147,7 +147,7 @@
   <h4>Tujuan</h4><p>Menghitung entalpi pencampuran larutan biner-tertimbang dalam paduan multikomponen dan menafsirkan tanda positif atau negatifnya.</p>
   <h4>Poin bahasan</h4><p>Arti fisik ΔH_mix positif (kecenderungan segregasi/pemisahan fasa seperti Cu-Cr) vs ΔH_mix sangat negatif (kecenderungan pembentukan intermetalik seperti Al-Ni atau Ti-Ni); model larutan reguler dari entalpi pasangan biner Ω_ij = 4 ΔH_ij^mix; penggunaan tabel biner Miedema.</p>
   <h4>Definisi &amp; notasi</h4><p>ΔH_ij^mix = entalpi pencampuran pasangan unsur i dan j pada komposisi equiatomic biner (kJ/mol); nilai ΔH_mix total dihitung dalam satuan kJ/mol.</p>
-  <h4>Rumus &amp; prosedur</h4><p>ΔH_mix = Σ_{i=1, i≠j}^n 4 ΔH_ij^mix c_i c_j (penjumlahan atas pasangan unik i kurang dari j). Contoh tanda: pasangan dengan ΔH_ij^mix antara -15 dan +5 kJ/mol umumnya kondusif bagi larutan padat (Guo dkk., 2011; Zhang dkk., 2014).</p>
+  <h4>Rumus &amp; prosedur</h4><p>ΔH_mix = Σ_{i=1, i &lt; j}^n 4 ΔH_ij^mix c_i c_j (penjumlahan atas setiap pasangan unik i dan j tanpa pengulangan ganda, setara 1/2 Σ_{i≠j} 4 ΔH_ij^mix c_i c_j). Contoh tanda: pasangan dengan ΔH_ij^mix antara -15 dan +5 kJ/mol umumnya kondusif bagi larutan padat (Guo dkk., 2011; Zhang dkk., 2014).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada CoCrCuFeNi, pasangan Cu-Cr (+12 kJ/mol) dan Cu-Fe (+13 kJ/mol) bernilai positif sehingga mendorong pemisahan fasa kaya Cu di daerah interdendritik, sementara Al-Ni (-22 kJ/mol) sangat negatif sehingga memicu fasa terurut B2 pada AlCoCrFeNi. Latihan: hitung ΔH_mix untuk sistem terner ideal A-B-C dengan ΔH_AB = -10, ΔH_BC = +4, dan ΔH_AC = -2 kJ/mol pada equiatomic.</p>
   <h4>Batas Cakupan</h4><p>Model Miedema mengabaikan perbedaan struktur kristal murni dan efek entropi berlebih non-ideal; verifikasi akurat memerlukan CALPHAD (Bab 11).</p>
   <h4>Keterkaitan</h4><p>Berpasangan dengan Subbab 2.B untuk membentuk parameter prediksi fasa Ω di Bab 4.</p>
@@ -162,12 +162,12 @@
   <h4>Tujuan</h4><p>Membandingkan magnitudo entropi vibrasi, magnetik, dan elektronik terhadap entropi konfigurasi dalam menentukan stabilitas fasa paduan.</p>
   <h4>Poin bahasan</h4><p>Empat kontribusi entropi total S_tot = S_conf + S_vib + S_mag + S_elec; bukti bahwa perbedaan entropi vibrasi antar fasa kristal kadang sebanding atau melampaui S_conf; pengaruh transisi magnetik dan spin pada unsur Fe, Co, Ni, Mn.</p>
   <h4>Definisi &amp; notasi</h4><p>S_vib berasal dari fonon atau getaran termal kisi; S_mag berasal dari ketidakteraturan momen magnetik spin; S_elec berasal dari eksitasi elektron dekat energi Fermi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perubahan entropi pencampuran efektif adalah ΔS_mix = ΔS_conf + ΔS_vib + ΔS_mag + ΔS_elec; pada temperatur mendekati titik leleh, suku S_vib dari unsur penyusun mendominasi entropi mutlak fasa cair dan padat (Miracle & Senkov, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perubahan entropi pencampuran efektif adalah ΔS_mix = ΔS_conf + ΔS_vib + ΔS_mag + ΔS_elec; pada temperatur mendekati titik leleh, suku S_vib dari unsur penyusun mendominasi entropi mutlak fasa cair dan padat (Miracle &amp; Senkov, 2017).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada transisi fasa FCC menuju BCC di sistem Fe-Co-Cr-Ni, selisih ΔS_vib dapat bernilai orde 0,1–0,5R, cukup besar untuk menggeser suhu transformasi hingga ratusan kelvin. Latihan: identifikasi alasan mengapa ΔS_conf bukan satu-satunya penentu keseimbangan FCC-BCC.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sifat kemagnetan fungsional seperti magnet permanen atau magnetokalorik (wilayah Buku 45).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar ilmiah untuk evaluasi kritis hipotesis efek entropi tinggi pada Subbab 2.E.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan entropi pencampuran total ΔS_mix secara mutlak dengan ΔS_conf dalam setiap prediksi diagram fasa.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -175,14 +175,14 @@
   <p><strong>Catatan:</strong> Meninjau bukti empiris dari ratusan paduan yang mematahkan asumsi awal bahwa n ≥ 5 selalu berfasa tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keterbatasan efek entropi konfigurasi berdasarkan survei eksperimental ratusan komposisi HEA.</p>
-  <h4>Poin bahasan</h4><p>Analisis 408 komposisi oleh Miracle & Senkov (2017); mengapa sebagian besar paduan equiatomic 5 unsur membentuk banyak fasa saat dianil pada temperatur menengah; peran entalpi pembentukan senyawa intermetalik biner yang jauh lebih negatif dari -T ΔS_conf; contoh kasus substitusi satu unsur yang langsung menghancurkan fasa tunggal.</p>
+  <h4>Poin bahasan</h4><p>Analisis 408 komposisi oleh Miracle &amp; Senkov (2017); mengapa sebagian besar paduan equiatomic 5 unsur membentuk banyak fasa saat dianil pada temperatur menengah; peran entalpi pembentukan senyawa intermetalik biner yang jauh lebih negatif dari -T ΔS_conf; contoh kasus substitusi satu unsur yang langsung menghancurkan fasa tunggal.</p>
   <h4>Definisi &amp; notasi</h4><p>Dominasi entropi mensyaratkan selisih ΔH_IM terhadap ΔH_SS lebih kecil daripada T ΔS_conf; kegagalan terjadi ketika muncul senyawa stabil seperti σ, Laves, atau B2 dengan entalpi sangat negatif.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambang persaingan kasar: |ΔH_IM - ΔH_SS| ≤ T (ΔS_SS - ΔS_IM). Untuk n = 5 pada 800 K, T ΔS_conf ≈ 10,7 kJ/mol, sementara banyak intermetalik memiliki ΔH_IM sekitar -20 hingga -40 kJ/mol.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada sistem Cantor CrMnFeCoNi, paparan panas jangka panjang (500 hari pada 700 °C) memicu presipitasi fasa σ kaya Cr yang membuktikan bahwa fasa tunggal FCC tidak selalu stabil di suhu menengah. Latihan: hitung pada suhu berapa T ΔS_conf untuk n = 6 equiatomic mencapai 20 kJ/mol.</p>
   <h4>Batas Cakupan</h4><p>Mengevaluasi stabilitas fasa termodinamika; metode pemodelan prediktif rinci dibahas di Bab 4 dan Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 2 dengan pandangan seimbang sebelum mengulas empat efek inti HEA di Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan frasa 'entropi tinggi' sebagai jaminan universal struktur mikro fasa tunggal di seluruh rentang suhu operasi.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
 </details>
@@ -204,7 +204,7 @@
   <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan matematis ΔS_conf dari Bab 2; fokus pada pengujian hipotesis terhadap fakta metalurgi.</p>
   <h4>Keterkaitan</h4><p>Menyambung evaluasi Bab 2.E dan membuka pemeriksaan tiga efek inti berikutnya (Subbab 3.B–3.D).</p>
   <h4>Kesalahan umum</h4><p>Menganggap nilai ΔS_conf identik menjamin struktur fasa identik tanpa memeriksa interaksi kimiawi antar unsur.</p>
-  <p><strong>Sumber:</strong> Yeh dkk. (2004); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Yeh dkk. (2004); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -230,11 +230,11 @@
   <h4>Poin bahasan</h4><p>Asumsi energi potensial lokal yang bervariasi sebagai perangkap kekosongan (vacancy trap); pengukuran difusi tracer radiokimia pada CrMnFeCoNi vs Fe/Ni/baja tahan karat; pentingnya membandingkan koefisien difusi D pada temperatur homolog T/T_m yang sama.</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien difusi D = D_0 exp(-Q / RT), dengan Q energi aktivasi difusi (kJ/mol) dan temperatur homolog T_h = T / T_m (K/K).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian difusi lambat memplot ln(D) terhadap T_m / T. Jika kurva CrMnFeCoNi tidak secara sistematis berada di bawah kurva logam FCC referensi, klaim difusi lambat universal tidak terbukti.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam evaluasi Miracle & Senkov (2017) serta George dkk. (2019), laju difusi Ni dalam CoCrFeMnNi pada temperatur homolog sama ternyata sebanding dengan difusi dalam beberapa baja austenitik, sehingga tidak selalu lebih lambat. Latihan: jelaskan mengapa perbandingan D pada 1.000 °C tanpa normalisasi T_m bisa menyesatkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam evaluasi Miracle &amp; Senkov (2017) serta George dkk. (2019), laju difusi Ni dalam CoCrFeMnNi pada temperatur homolog sama ternyata sebanding dengan difusi dalam beberapa baja austenitik, sehingga tidak selalu lebih lambat. Latihan: jelaskan mengapa perbandingan D pada 1.000 °C tanpa normalisasi T_m bisa menyesatkan.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas difusi permukaan pada sintesis serbuk atau lapisan tipis skala nanometer (Buku 38 dan 46).</p>
   <h4>Keterkaitan</h4><p>Berkaitan langsung dengan ketahanan rangkak temperatur tinggi di Bab 10 dan homogenisasi cor di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengutip 'difusi lambat' sebagai kebenaran mutlak tanpa memeriksa perbandingan temperatur homolog T/T_m.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -264,7 +264,7 @@
   <h4>Batas Cakupan</h4><p>Merangkum evaluasi konseptual efek inti tanpa membahas detail algoritma simulasi atomistik (Bab 11).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 3 dan membuka metode prediksi fasa kuantitatif di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Mengulang definisi lama tahun 2004 secara kaku tanpa menyertakan hasil peninjauan ulang tahun 2017–2019.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019); Li dkk. (2016).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019); Li dkk. (2016).</p>
   </details>
 
 </details>
@@ -282,7 +282,7 @@
   <h4>Poin bahasan</h4><p>Empat syarat Hume-Rothery klasik: perbedaan ukuran atom, kesamaan struktur kristal, perbedaan elektronegativitas, dan valensi; bagaimana konsep biner tersebut diubah menjadi rata-rata tertimbang dan deviasi kuadrat rata-rata pada HEA.</p>
   <h4>Definisi &amp; notasi</h4><p>Kelarutan padat substitusional menuntut atom terlarut dapat menggantikan atom pelarut tanpa merusak kestabilan kisi kristal; pada HEA batas antara pelarut dan zat terlarut menghilang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Parameter perbedaan ukuran atom δ = 100% × sqrt[ Σ c_i (1 - r_i / r̄)^2 ] dan perbedaan elektronegativitas Pauling Δχ = sqrt[ Σ c_i (χ_i - χ̄)^2 ] dengan χ̄ = Σ c_i χ_i.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Cr, Fe, Co, Mn, Ni memiliki jari-jari atom antara 1,241 Å hingga 1,350 Å dan elektronegativitas 1,55–1,91 sehingga memenuhi syarat Hume-Rothery diperluas. Latihan: evaluasi Δχ untuk pasangan sistem CrMnFeCoNi vs AlCoCrFeNiTi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cr, Fe, Co, Mn, Ni memiliki jari-jari atom antara 1,241 Å hingga 1,350 Å dan elektronegativitas Pauling 1,55–1,91 (rata-rata χ̄ = 1,766; deviasi Δχ = 0,138) sehingga memenuhi syarat Hume-Rothery diperluas. Latihan: evaluasi Δχ untuk pasangan sistem CrMnFeCoNi vs AlCoCrFeNiTi.</p>
   <h4>Batas Cakupan</h4><p>Aturan ini bersifat penyaringan awal empiris dan tidak menggantikan diagram fasa kesetimbangan CALPHAD (Bab 11).</p>
   <h4>Keterkaitan</h4><p>Menjadi pijakan parameter kuantitatif δ dan Ω di Subbab 4.B–4.C serta VEC di Subbab 4.D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan syarat Hume-Rothery saja untuk membedakan FCC dari BCC tanpa memeriksa parameter elektron valensi.</p>
@@ -296,27 +296,27 @@
   <h4>Tujuan</h4><p>Menghitung nilai δ untuk suatu komposisi HEA dan memetakannya terhadap daerah stabilitas larutan padat, intermetalik, serta kaca logam curah.</p>
   <h4>Poin bahasan</h4><p>Distribusi data eksperimen ratusan paduan pada peta ΔH_mix vs δ; batas klasik δ ≤ 6,6% untuk pembentukan larutan padat; fenomena tumpang tindih daerah intermetalik dan larutan padat pada 3,5% ≤ δ ≤ 6,6%; ketergantungan pada pilihan tabel jari-jari atom (logam vs kovalen).</p>
   <h4>Definisi &amp; notasi</h4><p>r_i = jari-jari atom logam unsur i (Å atau pm); δ dinyatakan dalam persen (%) tanpa satuan dimensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Berdasarkan kompilasi Guo dkk. (2011) dan Yang & Zhang (2012), daerah larutan padat cenderung berada di −15 kJ/mol ≤ ΔH_mix ≤ 5 kJ/mol dan δ ≤ 6,6%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Berdasarkan kompilasi Guo dkk. (2011) dan Yang &amp; Zhang (2012), daerah larutan padat cenderung berada di −15 kJ/mol ≤ ΔH_mix ≤ 5 kJ/mol dan δ ≤ 6,6%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: hitung δ untuk paduan AlCoCrFeNi equiatomic (Al: 1,432; Co: 1,251; Cr: 1,249; Fe: 1,241; Ni: 1,246 Å). Rata-rata r̄ = 1,2838 Å; δ ≈ 5,78% (dekat batas atas sehingga rentan dua fasa BCC/B2). Latihan: bandingkan δ jika unsur Al diganti dengan Mn (1,350 Å).</p>
   <h4>Batas Cakupan</h4><p>Tidak mempertimbangkan regangan anisotropik akibat variasi temperatur maupun unsur interstisial kecil seperti C atau B.</p>
-  <h4>Keterkaitan</h4><p>Digabungkan dengan parameter Ω pada Subbab 4.C untuk membangun peta dua dimensi Yang & Zhang (2012).</p>
+  <h4>Keterkaitan</h4><p>Digabungkan dengan parameter Ω pada Subbab 4.C untuk membangun peta dua dimensi Yang &amp; Zhang (2012).</p>
   <h4>Kesalahan umum</h4><p>Mencampur data jari-jari atom dari dua sumber tabel berbeda (misalnya jari-jari ionik dan jari-jari logam) dalam satu perhitungan.</p>
-  <p><strong>Sumber:</strong> Guo dkk. (2011); Yang & Zhang (2012); Zhang dkk. (2014).</p>
+  <p><strong>Sumber:</strong> Guo dkk. (2011); Yang &amp; Zhang (2012); Zhang dkk. (2014).</p>
   </details>
 
   <details>
-  <summary><h3>C. Parameter Ω (Yang & Zhang 2012) untuk Kompetisi Entropi–Entalpi</h3></summary>
+  <summary><h3>C. Parameter Ω (Yang &amp; Zhang 2012) untuk Kompetisi Entropi–Entalpi</h3></summary>
   <p><strong>Catatan:</strong> Rasio tak berdimensi yang mengkuantifikasi dominasi termal entropi terhadap entalpi pencampuran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung parameter Ω dan menerapkan kriteria bersama Ω ≥ 1,1 dan δ ≤ 6,6% untuk menyaring kandidat larutan padat HEA.</p>
   <h4>Poin bahasan</h4><p>Motivasi penggabungan T_m, ΔS_mix, dan |ΔH_mix| ke dalam satu besaran tak berdimensi; arti fisik Ω ≥ 1,1 bahwa suku entropi melampaui energi entalpi pada suhu peleburan rata-rata; kasus khusus saat ΔH_mix mendekati nol sehingga Ω menuju tak hingga.</p>
   <h4>Definisi &amp; notasi</h4><p>T_m = rata-rata tertimbang titik leleh unsur penyusun Σ c_i T_{m,i} dalam kelvin (K); Ω = rasio tak berdimensi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ω = (T_m ΔS_mix) / |ΔH_mix|, dengan satuan konsisten (pastikan ΔS_mix dalam kJ/(mol·K) bila ΔH_mix dalam kJ/mol). Kriteria larutan padat stabil entropi tinggi: Ω ≥ 1,1 dan δ ≤ 6,6% (Yang & Zhang, 2012).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ω = (T_m ΔS_mix) / |ΔH_mix|, dengan satuan konsisten (pastikan ΔS_mix dalam kJ/(mol·K) bila ΔH_mix dalam kJ/mol). Kriteria larutan padat stabil entropi tinggi: Ω ≥ 1,1 dan δ ≤ 6,6% (Yang &amp; Zhang, 2012).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: suatu paduan memiliki T_m = 1.850 K, ΔS_mix = 0,01338 kJ/(mol·K), dan ΔH_mix = -4,5 kJ/mol. Maka Ω = (1.850 × 0,01338) / 4,5 = 5,50 (≥ 1,1). Latihan: hitung nilai minimum |ΔH_mix| yang diizinkan agar Ω tetap ≥ 1,1 untuk T_m = 2.500 K dan n = 5 equiatomic.</p>
   <h4>Batas Cakupan</h4><p>Karena memakai T_m (suhu lebur), parameter Ω mencerminkan kondisi solidifikasi awal, bukan kestabilan jangka panjang di suhu layanan menengah.</p>
   <h4>Keterkaitan</h4><p>Menyambung ΔS_conf (Bab 2.B), ΔH_mix (Bab 2.C), dan δ (Subbab 4.B) ke prediksi tipe kisi kristal pada Subbab 4.D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan suhu dalam derajat Celsius (°C) atau lupa menyamakan satuan Joule dan kiloJoule saat menghitung Ω.</p>
-  <p><strong>Sumber:</strong> Yang & Zhang (2012); Zhang dkk. (2014).</p>
+  <p><strong>Sumber:</strong> Yang &amp; Zhang (2012); Zhang dkk. (2014).</p>
   </details>
 
   <details>
@@ -346,7 +346,7 @@
   <h4>Batas Cakupan</h4><p>Menjelaskan batas kriteria parametrik; rincian perhitungan CALPHAD dan DFT dibahas di Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 4 sebagai jembatan menuju analisis kristalografi FCC, BCC, dan HCP di Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan angka δ, Ω, dan VEC sebagai pengganti mutlak bukti eksperimen XRD dan mikroskopi elektron.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Zhang dkk. (2014).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Zhang dkk. (2014).</p>
   </details>
 
 </details>
@@ -394,11 +394,11 @@
   <h4>Poin bahasan</h4><p>Geometri sel satuan HCP (APF = 0,74, rasio c/a ideal = 1,633); kelangkaan HEA HCP tunggal dibanding FCC/BCC; contoh sistem berbasis unsur tanah jarang (Gd-Tb-Dy-Tm-Lu) dan transisi awal (Ti-Zr-Hf-Sc-Y); terbatasnya sistem slip basal pada suhu ruang.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio sumbu kristal c/a mengendalikan apakah slip prismatik atau piramidal aktif berdampingan dengan slip basal; nilai c/a kurang dari 1,633 cenderung mempermudah slip non-basal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Volume sel satuan heksagonal V = (√3 / 2) a^2 c, dengan 2 atom per sel primitif (atau 6 atom per sel heksagonal konvensional).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: HEA berbasis logam tanah jarang atau Ti-Zr-Hf menunjukkan struktur HCP karena seluruh komponen penyusunnya berstruktur HCP pada suhu ruang. Latihan: bandingkan jumlah sistem slip independen minimum kriteria von Mises (5 sistem) dengan sistem slip basal HCP (3 sistem).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebagai tolok ukur HCP golongan IV, Ti murni (a = 2,950 Å, c = 4,686 Å) memiliki c/a = 1,588 dan volume sel V = (√3 / 2) × (2,950)² × 4,686 ≈ 35,32 Å³; pola analog diterapkan pada HEA HCP berbasis Ti-Zr-Hf atau logam tanah jarang. Latihan: bandingkan jumlah sistem slip independen minimum kriteria von Mises (5 sistem) dengan sistem slip basal HCP (3 sistem).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kristalografi struktural; sifat magnetik eksotik dari HEA lantanida tidak dibahas (wilayah Buku 45).</p>
   <h4>Keterkaitan</h4><p>Melengkapi spektrum tiga kisi logam utama bersama FCC (Subbab 5.A) dan BCC (Subbab 5.B).</p>
   <h4>Kesalahan umum</h4><p>Menggeneralisasi bahwa seluruh HEA logam transisi 3d dapat membentuk HCP stabil pada tekanan atmosfer ruang.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -413,7 +413,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas nanopartikulat rekayasa eksternal (Buku 46); fokus pada fasa turunan metalurgi paduan curah.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk memahami HEA eutektik dan penguatan presipitasi di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menyebut keberadaan fasa B2 sebagai cacat tak diinginkan dalam semua kondisi, padahal B2 koheren justru bermanfaat dalam superalloy refraktori.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2018).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2018).</p>
   </details>
 
   <details>
@@ -428,7 +428,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada mekanisme fasa makroskopik; prosedur perlakuan panas homogenisasi industri dibahas di Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 5 dengan memahami bahwa struktur fasa tidak bersifat statis sebelum masuk ke sistem paduan 3d (Bab 6).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa struktur fasa tunggal hasil pendinginan cepat busur vakum otomatis bertahan seumur hidup pada operasi 700 °C.</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
 </details>
@@ -465,7 +465,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas pemaduan logam refraktori berbasis W-Ta-Mo sebagai matriks utama (Bab 7).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan data entalpi Miedema Bab 2.C dengan realitas mikrostruktur sistem 3d.</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan unsur Cu sebagai penglarut netral dalam paduan berbasis Fe-Co-Cr-Ni.</p>
-  <p><strong>Sumber:</strong> Yeh dkk. (2004); Zhang dkk. (2014); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Yeh dkk. (2004); Zhang dkk. (2014); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -476,11 +476,11 @@
   <h4>Poin bahasan</h4><p>Posisi kompetitif CrMnFeCoNi (luluh ~200–400 MPa kondisi anil kasar, keuletan sangat tinggi ~50–60%) setara baja tahan karat austenitik; tantangan menggantikan superalloy Ni pada 700–1.000 °C tanpa penguatan presipitasi; nilai tambah pada temperatur sangat rendah.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekuatan spesifik = σ_y / ρ (MPa·cm³/g) menjadi metrik utama bila aplikasi melibatkan keterbatasan bobot struktur.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio biaya-kinerja indikatif = (Harga paduan per kg) / (σ_y atau K_IC) dipakai insinyur desain untuk membenarkan atau menolak substitusi baja konvensional.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: berdasarkan tinjauan Miracle & Senkov (2017), sifat mekanik suhu ruang mayoritas CCA logam transisi 3d berada sekelas baja tahan karat austenitik dan paduan nikel komersial, namun dengan biaya bahan baku Co/Ni lebih tinggi. Latihan: bandingkan kekuatan spesifik suatu baja 316L (σ_y ≈ 250 MPa, ρ ≈ 8,0 g/cm³) dengan estimasi HEA 3d.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berdasarkan tinjauan Miracle &amp; Senkov (2017), sifat mekanik suhu ruang mayoritas CCA logam transisi 3d berada sekelas baja tahan karat austenitik dan paduan nikel komersial, namun dengan biaya bahan baku Co/Ni lebih tinggi. Latihan: bandingkan kekuatan spesifik suatu baja 316L (σ_y ≈ 250 MPa, ρ ≈ 8,0 g/cm³) dengan estimasi HEA 3d.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi biaya rinci dan ketersediaan rantai pasok Co dibahas terpisah di Bab 16.</p>
   <h4>Keterkaitan</h4><p>Menyediakan konteks realitas industri sebelum memasuki topik paduan refraktori di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim bahwa CrMnFeCoNi selalu melampaui seluruh baja modern di semua temperatur dan beban biaya.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Zhang dkk. (2014).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Zhang dkk. (2014).</p>
   </details>
 
   <details>
@@ -510,7 +510,7 @@
   <h4>Batas Cakupan</h4><p>Tidak merinci komposisi maupun mekanisme oksidasi RHEA, yang merupakan pokok Bab 7 dan Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi pengantar logis menuju Bab 7 tentang HEA Refraktori.</p>
   <h4>Kesalahan umum</h4><p>Menghitung temperatur homolog T_h menggunakan skala derajat Celsius (°C) alih-alih kelvin (K).</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
 </details>
@@ -547,7 +547,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas pembentukan lapisan oksida nano-arsitektur pada permukaan komponen (Buku 46).</p>
   <h4>Keterkaitan</h4><p>Menyambung model perintis Subbab 7.A menuju perbandingan kekuatan spesifik di Subbab 7.C.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan terlalu banyak Si atau Al tanpa memeriksa munculnya fasa silisida atau Laves yang menggetaskan struktur.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -577,7 +577,7 @@
   <h4>Batas Cakupan</h4><p>Analisis rinci mekanisme patah dan kurva uji kejut suhu rendah diuraikan pada Bab 10.D.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan kesulitan pengerolan dingin dan permesinan yang dihadapi di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan keuletan pada uji tekan aksial dengan keuletan pada uji tarik uniaxial untuk komponen struktural.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -610,11 +610,11 @@
   <h4>Poin bahasan</h4><p>Pengertian LWHEA (ρ ≤ 5,0 g/cm³); keterbatasan kelarutan padat antara Mg, Li, Al, dan logam transisi karena perbedaan ukuran atom dan elektronegativitas besar; risiko volatilisasi Mg dan Li saat peleburan; dominasi struktur multifasa dan intermetalik.</p>
   <h4>Definisi &amp; notasi</h4><p>Lightweight HEA menargetkan kerapatan mendekati paduan Ti (4,5 g/cm³) atau Al (2,7 g/cm³) dengan kekuatan lebih tinggi dibanding paduan komersial konvensionalnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan campuran densitas ρ_mix = Σ c_i A_i / Σ (c_i A_i / ρ_i) dan perbandingan kekuatan spesifik terhadap Ti-6Al-4V (ρ ≈ 4,43 g/cm³).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: paduan Al-Li-Mg-Sc-Ti atau Al-Mg-Zn-Cu-Si membutuhkan pengendalian atmosfer argon ketat untuk mencegah hilangnya uap Mg (titik didih 1.091 °C) saat peleburan. Latihan: estimasi densitas campuran equiatomic Al-Ti-Mg-Li-Si dan bandingkan dengan Al 7075.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: paduan Al-Li-Mg-Sc-Ti atau Al-Mg-Zn-Cu-Si membutuhkan pengendalian atmosfer argon ketat untuk mencegah hilangnya uap Mg (titik didih 1.091 °C) saat peleburan. Estimasi aturan campuran untuk AlTiMgLiSi equiatomic menghasilkan ρ_mix ≈ 2,25 g/cm³ (jauh lebih ringan dari Ti-6Al-4V pada 4,43 g/cm³). Latihan: bandingkan densitas tersebut terhadap Al 7075 (~2,81 g/cm³) dan jelaskan risiko volatilitas Mg/Li saat peleburan.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang metalurgi paduan Ti dan Al konvensional maupun paduan tempa komersialnya (Buku 42).</p>
   <h4>Keterkaitan</h4><p>Menyandingi RHEA berkerapatan tinggi di Bab 7 dan memetakan spektrum densitas HEA.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh komposisi LWHEA mudah dicor di udara terbuka tanpa kehilangan unsur volatil.</p>
-  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -659,7 +659,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrosesan serbuk nanopartikel eksternal atau efek kuantum skala nano (Buku 46).</p>
   <h4>Keterkaitan</h4><p>Menjembatani struktur fasa terurut (Bab 5.D) dengan model penguatan mekanik (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Melakukan aging terlalu lama (over-aging) sehingga presipitat mengkasar atau berubah menjadi fasa pelat getas (seperti η atau σ).</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -674,7 +674,7 @@
   <h4>Batas Cakupan</h4><p>Optimasi algoritmik otomatis dan machine learning dibahas dalam konteks skrining di Bab 11.E.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan fondasi kuantitatif mekanisme penguatan Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pengurangan entropi konfigurasi dari 1,61R ke 1,30R otomatis merusak performa mekanik paduan.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Li dkk. (2016); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Li dkk. (2016); George dkk. (2019).</p>
   </details>
 
 </details>
@@ -793,7 +793,7 @@
   <h4>Batas Cakupan</h4><p>Data umur rangkak puluhan ribu jam HEA masih sangat terbatas di literatur; buku hanya memberi kerangka analisis laboratorium.</p>
   <h4>Keterkaitan</h4><p>Berkaitan dengan evaluasi ulang difusi lambat pada Bab 3.C dan aplikasi turbin di Bab 17.B.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan data uji kekerasan panas singkat sebagai bukti ketahanan rangkak jangka panjang.</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -823,7 +823,7 @@
   <h4>Batas Cakupan</h4><p>Detail prosedur kontrol atmosfer vakum VAM dibahas di Bab 12.A.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kontras FCC vs BCC dari Bab 5 dan Bab 7.D.</p>
   <h4>Kesalahan umum</h4><p>Memilih HEA berstruktur BCC ber-VEC tinggi untuk aplikasi kriogenik tanpa menguji perilaku impak suhu rendahnya.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -860,7 +860,7 @@
   <h4>Batas Cakupan</h4><p>Tidak menjadi panduan operasional kode sumber perangkat lunak komersial tertentu (seperti Thermo-Calc atau Pandat).</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan saringan parametrik 0D dari Bab 4 menuju prediksi berbasis temperatur nyata.</p>
   <h4>Kesalahan umum</h4><p>Mempercayai diagram fasa CALPHAD tanpa memeriksa kelengkapan sub-sistem terner yang tercakup dalam basis datanya.</p>
-  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Zhang dkk. (2014); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -871,11 +871,11 @@
   <h4>Poin bahasan</h4><p>Jumlah subsistem biner dan terner yang meledak saat n bertambah; risiko munculnya senyawa intermetalik kuarterner baru yang tidak ada dalam data terner; pentingnya validasi eksperimen terarah pada daerah komposisi kritis.</p>
   <h4>Definisi &amp; notasi</h4><p>Kelengkapan basis data (database credibility) diukur melalui rasio jumlah subsistem terner yang telah dinilai secara eksperimental (F_AB) terhadap total C(n, 3) subsistem terner yang ada.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk paduan n unsur, terdapat C(n, 2) = n(n-1)/2 subsistem biner dan C(n, 3) = n(n-1)(n-2)/6 subsistem terner. Untuk n = 5 ada 10 biner dan 10 terner; untuk n = 6 ada 15 biner dan 20 terner.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah basis data hanya mengkaji 6 dari 10 sistem terner pada paduan kuiner refraktori baru, prediksi temperatur solvus fasa Laves dapat meleset ratusan kelvin (Miracle & Senkov, 2017). Latihan: hitung jumlah subsistem biner dan terner untuk HEA 7 komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah basis data hanya mengkaji 6 dari 10 sistem terner pada paduan kuiner refraktori baru, prediksi temperatur solvus fasa Laves dapat meleset ratusan kelvin (Miracle &amp; Senkov, 2017). Latihan: hitung jumlah subsistem biner dan terner untuk HEA 7 komponen.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada evaluasi kredibilitas basis data; cara membangun basis data eksperimen di laboratorium dirujuk ke literatur khusus CALPHAD.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keluaran Subbab 11.A dengan kebutuhan validasi mikrostruktur di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan kurva fraksi fasa CALPHAD seolah-olah fakta eksperimen pasti tanpa mencantumkan persentase subsistem yang tervalidasi.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2018).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2018).</p>
   </details>
 
   <details>
@@ -905,7 +905,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan mekanika kontinu elemen hingga (FEM) untuk komponen struktur makro.</p>
   <h4>Keterkaitan</h4><p>Menyambung asumsi 'larutan acak sempurna' Bab 2.B dan mekanisme dislokasi Bab 9.A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh ketidakteraturan HEA selalu acak sempurna tanpa memeriksa keberadaan CSRO saat anil suhu menengah.</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -920,7 +920,7 @@
   <h4>Batas Cakupan</h4><p>Tidak mengajarkan kode pemrograman Python/scikit-learn atau arsitektur jaringan saraf (di luar cakupan teknik metalurgi buku ini).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 dan mengarahkan kandidat komposisi terpilih ke rute sintesis fisik pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Melatih model prediksi berbasis data literatur tanpa memisahkan kondisi pengolahan (as-cast vs anil vs cetak aditif).</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
 </details>
@@ -1002,7 +1002,7 @@
   <h4>Batas Cakupan</h4><p>Evaluasi biaya energi dan modal fasilitas pabrik diuraikan di Bab 16.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi alasan berkembangnya rute padat serta manufaktur aditif di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan struktur mikro fasa tunggal hasil pendinginan cepat busur vakum otomatis dapat direplikasi pada ingot industri berdiameter 30 cm.</p>
-  <p><strong>Sumber:</strong> Gao dkk. (2016); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Gao dkk. (2016); Miracle &amp; Senkov (2017).</p>
   </details>
 
 </details>
@@ -1069,7 +1069,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan fokus pada pemrosesan logam curah dan sampel riset; aplikasi pelapisan tahan aus dirangkum di Bab 15.E.</p>
   <h4>Keterkaitan</h4><p>Menyambung skrining berkecepatan tinggi (Bab 11.E) dan dibandingkan dengan LPBF (Subbab 13.C).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan efek pengenceran substrat baja saat mengukur komposisi EDS lapisan HEA tipis pertama hasil DED.</p>
-  <p><strong>Sumber:</strong> Murty dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Murty dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -1080,7 +1080,7 @@
   <h4>Poin bahasan</h4><p>Gradien termal tajam G dan kecepatan pembekuan R yang memicu segregasi film cair tipis pada batas butir kolumnar; indeks kerentanan retak akibat rentang pembekuan lebar; pemanasan awal pelat bangun (preheating) dan perlakuan stress-relief pasca-cetak; perbedaan kekuatan antara arah cetak vertikal (BD) dan horizontal (TD).</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan sisa termal σ_res ≈ E α ΔT / (1 - ν) muncul ketika lapisan atas yang menyusut saat mendingin ditahan oleh lapisan dingin di bawahnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio G/R mengontrol morfologi solidifikasi (planar, seluler, dendritik kolumnar, ekuiaxial); menurunkan G atau menaikkan R menggeser struktur ke butir ekuiaxial yang lebih tahan retak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada HEA dengan E = 200 GPa, α = 15 × 10^-6 K^-1, ν = 0,3, dan ΔT = 500 K, taksiran tegangan sisa elastis teoretis sangat tinggi sehingga memerlukan pemanasan pelat awal dan anil pelepas tegangan. Latihan: sebutkan dua strategi pemindaian laser untuk mengurangi anisotropi tekstur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada HEA dengan E = 200 GPa, α = 15 × 10^-6 K^-1, ν = 0,3, dan ΔT = 500 K, taksiran tegangan sisa elastis teoretis mencapai σ_res ≈ (200.000 × 15 × 10^-6 × 500) / (1 - 0,3) ≈ 2.143 MPa, jauh melampaui kekuatan luluh material sehingga pasti memicu relaksasi plastis atau retak bila tanpa pemanasan pelat awal dan anil pelepas tegangan. Latihan: sebutkan dua strategi pemindaian laser untuk mengurangi anisotropi tekstur.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan simulasi numerik kolam leleh berbasis CFD.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengarahkan pentingnya inspeksi cacat mikro melalui karakterisasi di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan arah potong spesimen uji tarik (sejajar vs tegak lurus arah cetak) pada komponen aditif.</p>
@@ -1147,11 +1147,11 @@
   <h4>Poin bahasan</h4><p>Difraksi elektron daerah terpilih (SAED) untuk melihat titik superlattice B2 atau L12; pencitraan dark-field untuk menyorot distribusi presipitat; tomografi atomik (APT) untuk mengidentifikasi klaster kimiawi dan segregasi batas butir dalam skala nanometer.</p>
   <h4>Definisi &amp; notasi</h4><p>Superlattice reflections adalah titik difraksi terlarang pada kisi acak (seperti refleksi (100) pada B2/L12) yang muncul akibat keteraturan penempatan atom antar subkisi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur eskalasi karakterisasi: XRD (fasa mayor ≥ 3%) → SEM-BSE/EDS (fasa mikro ≥ 0,5 μm) → EBSD (orientasi & fasa) → TEM/APT (presipitat halus dan segregasi batas butir).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak paduan yang awalnya dilaporkan berfasa tunggal berdasarkan XRD ternyata memperlihatkan presipitat σ atau klaster kaya Cr-Co pada pemeriksaan TEM jangka panjang (Miracle & Senkov, 2017). Latihan: tentukan teknik paling sesuai untuk membuktikan adanya segregasi 1 at.% O di batas butir MoNbTaW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak paduan yang awalnya dilaporkan berfasa tunggal berdasarkan XRD ternyata memperlihatkan presipitat σ atau klaster kaya Cr-Co pada pemeriksaan TEM jangka panjang (Miracle &amp; Senkov, 2017). Latihan: tentukan teknik paling sesuai untuk membuktikan adanya segregasi 1 at.% O di batas butir MoNbTaW.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fabrikasi nanomaterial bebas atau karakterisasi optik kuantum (Buku 46).</p>
   <h4>Keterkaitan</h4><p>Menjembatani keraguan termodinamika Bab 2.E dengan verifikasi struktur presipitat Bab 8.D.</p>
   <h4>Kesalahan umum</h4><p>Menolak kemungkinan terbentuknya presipitat terurut hanya karena tidak muncul pada pemindaian XRD rutin berkecepatan tinggi.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -1166,7 +1166,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas uji klinis atau biokompatibilitas implan mekanik (dirujuk secara makro pada Buku 47).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 dan menyediakan tolok ukur validasi untuk seluruh klaim mekanik Bab 6–10.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan angka elongasi patah spesimen tarik mini ber-gauge 5 mm langsung terhadap data ASTM standar ber-gauge 50 mm tanpa penyesuaian.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2010); Miracle & Senkov (2017); Gludovatz dkk. (2014).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2010); Miracle &amp; Senkov (2017); Gludovatz dkk. (2014).</p>
   </details>
 
 </details>
@@ -1203,7 +1203,7 @@
   <h4>Batas Cakupan</h4><p>Tidak merancang formulasi kimia lapisan keramik pelindung secara rinci.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan batas penerapan atmosfer udara vs atmosfer vakum/inert untuk RHEA di Bab 17.B.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan data kuat tekan 1.200 °C dalam atmosfer argon sebagai bukti bahwa RHEA siap langsung beroperasi di ruang bakar mesin jet beroksigen.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -1270,7 +1270,7 @@
   <h4>Batas Cakupan</h4><p>Tidak menyajikan harga spot komoditas harian yang berfluktuasi cepat atau analisis perdagangan geopolitik rinci.</p>
   <h4>Keterkaitan</h4><p>Menyambung perbandingan kinerja baja 304/316L (Bab 6.C) dengan analisis biaya produksi di Subbab 16.B.</p>
   <h4>Kesalahan umum</h4><p>Mendesain paduan skala massal untuk infrastruktur sipil atau otomotif menggunakan 20 at.% Co atau Hf.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -1281,11 +1281,11 @@
   <h4>Poin bahasan</h4><p>Konversi wajib dari fraksi atom (at.%) ke fraksi massa (wt.%) sebelum mengalikan harga per kg unsur; perbedaan besar biaya antara bahan baku murni laboratorium (99,99%) vs mutu ferroalloy industri; pembobotan biaya pemrosesan vakum (VAM/VIM).</p>
   <h4>Definisi &amp; notasi</h4><p>Fraksi massa w_i = (c_i A_i) / (Σ c_j A_j), di mana A_i adalah massa atom relatif unsur i.</p>
   <h4>Rumus &amp; prosedur</h4><p>Biaya bahan baku paduan: B_total = Σ (w_i × P_i) dalam USD/kg, di mana P_i adalah harga per kg unsur i. Biaya total manufaktur B_manuf = B_total + B_lebur + B_homogenisasi + B_scrap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika suatu HEA memiliki komposisi berunsur berat seperti W (A = 183,8) dan Ta (A = 180,9) sebesar 25 at.% bersama Ti (A = 47,9) sebesar 25 at.%, maka fraksi massa W dan Ta mendominasi jauh melampaui 25 wt.% sehingga mendorong biaya melonjak tinggi. Latihan: hitung fraksi massa w_i untuk CrMnFeCoNi (A: Cr=52,0; Mn=54,9; Fe=55,8; Co=58,9; Ni=58,7).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika suatu HEA memiliki komposisi berunsur berat seperti W (A = 183,8) dan Ta (A = 180,9) sebesar 25 at.% bersama Ti (A = 47,9) sebesar 25 at.%, pada paduan equiatomic WTaTiNb (total massa molar 505,57 g/mol), fraksi massa aktual menjadi W = 36,36 wt.%, Ta = 35,79 wt.%, Nb = 18,38 wt.%, dan Ti hanya 9,47 wt.% — artinya gabungan W + Ta mendominasi 72,15 wt.% total biaya bahan baku. Latihan: hitung fraksi massa w_i untuk CrMnFeCoNi (A: Cr=52,0; Mn=54,9; Fe=55,8; Co=58,9; Ni=58,7).</p>
   <h4>Batas Cakupan</h4><p>Contoh angka harga komoditas bersifat ilustratif; perhitungan aktual wajib memakai penawaran pemasok industri terbaru.</p>
   <h4>Keterkaitan</h4><p>Menyambung risiko unsur kritis (Subbab 16.A) ke strategi substitusi (Subbab 16.E).</p>
   <h4>Kesalahan umum</h4><p>Mengalikan langsung persentase atom (at.%) dengan harga per kilogram unsur (USD/kg) sehingga sangat meremehkan biaya unsur berat.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2018).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2018).</p>
   </details>
 
   <details>
@@ -1315,7 +1315,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas proses hidrometalurgi pemisahan kimia logam tanah jarang.</p>
   <h4>Keterkaitan</h4><p>Melengkapi aspek ekonomi siklus hidup bersama Subbab 16.A–C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap bahwa seluruh logam otomatis mudah didaur ulang tanpa memeriksa kompatibilitas kimia aliran skrap.</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -1330,7 +1330,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan fokus pada konsep metalurgi biaya; penentuan harga komersial akhir di luar cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16 dan membuka seleksi aplikasi bernilai tambah tinggi pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengurangi kadar unsur mahal secara acak tanpa memeriksa apakah VEC bergeser ke zona getas σ atau BCC tak diinginkan.</p>
-  <p><strong>Sumber:</strong> Li dkk. (2016); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Li dkk. (2016); Miracle &amp; Senkov (2017).</p>
   </details>
 
 </details>
@@ -1367,7 +1367,7 @@
   <h4>Batas Cakupan</h4><p>Tidak mengulang desain aerodinamika dan pendinginan internal bilah turbin superalloy (milik Buku 41).</p>
   <h4>Keterkaitan</h4><p>Menyambung Bab 7.C dan masalah oksidasi Bab 15.B.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan bahwa RHEA siap langsung menggantikan bilah turbin Inconel/CMSX-4 tanpa sistem lapisan tahan oksidasi.</p>
-  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Senkov dkk. (2018); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -1412,7 +1412,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada pemilihan tingkat konsep rekayasa; integrasi rinci pada implan, bilah turbin, dan bantalan rel dirangkum di Buku 47.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 17 dan memuluskan evaluasi komersialisasi di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memilih HEA pada rancangan industri semata-mata karena faktor kebaruan teknologi tanpa keunggulan indeks Ashby.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); George dkk. (2019).</p>
   </details>
 
 </details>
@@ -1434,7 +1434,7 @@
   <h4>Batas Cakupan</h4><p>Status TRL bervariasi cepat antar perusahaan; buku menetapkan kerangka evaluatif dan tidak mempromosikan merek komersial tertentu.</p>
   <h4>Keterkaitan</h4><p>Menyambung kendala penskalaan (Bab 12.E) dan biaya (Bab 16) ke prospek industri di Subbab 18.B.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim bahwa HEA telah menggantikan superalloy atau baja tahan karat secara massal di industri saat ini.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2018); George dkk. (2019).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2018); George dkk. (2019).</p>
   </details>
 
   <details>
@@ -1460,11 +1460,11 @@
   <h4>Poin bahasan</h4><p>Ketidakkonsistenan pelaporan literatur lama (tanpa kadar O/N, tanpa ukuran butir, mencampur uji tekan dan tarik); perlunya basis data terbuka terstandarisasi yang memuat komposisi terukur, riwayat termomekanik lengkap, fasa aktual, dan geometri spesimen; peran protokol bersama untuk mempercepat validasi CALPHAD dan pembelajaran mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Reproduksibilitas metadata berarti setiap entri data sifat mekanik memuat pasangan lengkap: komposisi kimia aktual pasca-lebur, suhu/waktu anil, kerapatan, ukuran butir, dan standar uji yang diikuti.</p>
   <h4>Rumus &amp; prosedur</h4><p>Skema daftar periksa laporan minimum: [Komposisi nominal vs aktual EDS/ICP] + [Kadar O/N/C] + [Rute proses & suhu anil] + [Fraksi fasa XRD/SEM/EBSD] + [Standar ASTM & dimensi spesimen].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tinjauan Miracle & Senkov (2017) serta Senkov dkk. (2018) harus menyaring dan mengolah ratusan data literatur yang tidak seragam untuk membangun peta perbandingan fasa dan kekuatan RCCA yang bermakna. Latihan: audit satu abstrak riset HEA dan tandai tiga informasi metadata yang paling sering terlewat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tinjauan Miracle &amp; Senkov (2017) serta Senkov dkk. (2018) harus menyaring dan mengolah ratusan data literatur yang tidak seragam untuk membangun peta perbandingan fasa dan kekuatan RCCA yang bermakna. Latihan: audit satu abstrak riset HEA dan tandai tiga informasi metadata yang paling sering terlewat.</p>
   <h4>Batas Cakupan</h4><p>Tidak menulis naskah rancangan standar ASTM atau ISO baru.</p>
   <h4>Keterkaitan</h4><p>Menyambung protokol karakterisasi Bab 14.E dengan kebutuhan pelatihan model Bab 11.E.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan grafik kekuatan luluh dari dua publikasi berbeda dalam satu klaim perbandingan tanpa memeriksa kesetaraan ukuran butir dan laju regangan.</p>
-  <p><strong>Sumber:</strong> Miracle & Senkov (2017); Senkov dkk. (2018).</p>
+  <p><strong>Sumber:</strong> Miracle &amp; Senkov (2017); Senkov dkk. (2018).</p>
   </details>
 
   <details>
@@ -1479,7 +1479,7 @@
   <h4>Batas Cakupan</h4><p>Hanya memberi peta jalan konseptual tingkat pengantar; sifat fungsional listrik/magnetik/optik keramik tersebut bukan bagian Buku 44.</p>
   <h4>Keterkaitan</h4><p>Menjembatani batas akhir riset logam HEA menuju topik lintas material maju masa depan.</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan keramik entropi tinggi sebagai bahan ulet layaknya paduan logam FCC Cantor.</p>
-  <p><strong>Sumber:</strong> Murty dkk. (2019); Gao dkk. (2016); Miracle & Senkov (2017).</p>
+  <p><strong>Sumber:</strong> Murty dkk. (2019); Gao dkk. (2016); Miracle &amp; Senkov (2017).</p>
   </details>
 
   <details>
@@ -1487,14 +1487,14 @@
   <p><strong>Catatan:</strong> Merangkum capaian inti Buku 44 dan mengarahkan pembaca secara mulus ke buku lanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyintesis pengetahuan inti tentang konsep, termodinamika, fasa, mekanik, pemrosesan, biaya, dan aplikasi ekstrem HEA serta memetakan kelanjutan belajar ke Buku 45, 46, dan 47.</p>
-  <h4>Poin bahasan</h4><p>Lima pelajaran utama Buku 44: (1) HEA membuka ruang pusat diagram fasa, (2) entropi bukan jaminan tunggal fasa tunggal, (3) aturan δ–Ω–VEC adalah saringan awal yang perlu validasi CALPHAD/eksperimen, (4) kekuatan suhu tinggi RCCA dan ketangguhan kriogenik FCC adalah keunggulan paling menjanjikan, (5) komersialisasi menuntut solusi oksidasi, biaya Co/refraktori, dan standardisasi. Arah baca lanjut ke Buku 45 (*Material Fungsional*), Buku 46 (*Material Nano*), dan Buku 47 (*Aplikasi Material Maju*).</p>
+  <h4>Poin bahasan</h4><p>Lima pelajaran utama Buku 44: (1) HEA membuka ruang pusat diagram fasa, (2) entropi bukan jaminan tunggal fasa tunggal, (3) aturan δ–Ω–VEC adalah saringan awal yang perlu validasi CALPHAD/eksperimen, (4) kekuatan suhu tinggi RCCA dan ketangguhan kriogenik FCC adalah keunggulan paling menjanjikan, (5) komersialisasi menuntut solusi oksidasi, biaya Co/refraktori, dan standardisasi. Arah baca lanjut ke Buku 45 (<em>Material Fungsional</em>), Buku 46 (<em>Material Nano</em>), dan Buku 47 (<em>Aplikasi Material Maju</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta transisi kurikulum kelompok Metalurgi Serbuk dan Material Maju: Buku 44 (paduan multikomponen struktural) → Buku 45 (sifat piezoelektrik, shape memory, magnetik) → Buku 46 (efek ukuran nanometer) → Buku 47 (integrasi lintas material maju pada implan, bilah turbin, dan bantalan rel).</p>
   <h4>Rumus &amp; prosedur</h4><p>Daftar periksa penguasaan pembaca: mampu menghitung ΔS_conf, δ, Ω, VEC, dan fraksi massa biaya; mampu membedakan FCC/BCC/HCP/B2/σ; mampu menjelaskan trade-off kinerja vs biaya HEA terhadap paduan konvensional.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: seorang insinyur yang telah menyelesaikan Buku 44 siap melanjutkan ke Buku 47 untuk membandingkan kelayakan RCCA berlapis terhadap superalloy nikel (Buku 41) dan paduan titanium (Buku 42) dalam studi kasus bilah turbin. Latihan: tuliskan ringkasan satu paragraf rekomendasi rasional kapan industri harus memilih HEA dan kapan sebaiknya bertahan pada baja/superalloy.</p>
   <h4>Batas Cakupan</h4><p>Tidak merangkum isi detail Buku 45 (piezoelektrik/SMA/magnetik), Buku 46 (material nano), atau studi kasus terpadu Buku 47.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh 18 bab Buku 44 dan menyambungkan benang merah kelompok Metalurgi Serbuk dan Material Maju.</p>
   <h4>Kesalahan umum</h4><p>Menutup pembelajaran HEA dengan pandangan berlebihan bahwa seluruh paduan logam tunggal akan segera punah.</p>
-  <p><strong>Sumber:</strong> George dkk. (2019); Miracle & Senkov (2017); Murty dkk. (2019).</p>
+  <p><strong>Sumber:</strong> George dkk. (2019); Miracle &amp; Senkov (2017); Murty dkk. (2019).</p>
   </details>
 
 </details>
@@ -1506,14 +1506,14 @@
   <li>Gao, M. C., Yeh, J.-W., Liaw, P. K., &amp; Zhang, Y. (Ed.). (2016). <em>High-Entropy Alloys: Fundamentals and Applications</em>. Springer International Publishing. ISBN: 978-3-319-27011-1 (eBook ISBN: 978-3-319-27013-5). DOI: 10.1007/978-3-319-27013-5.</li>
   <li>George, E. P., Raabe, D., &amp; Ritchie, R. O. (2019). <em>High-entropy alloys</em>. Nature Reviews Materials, 4, 515–534. DOI: 10.1038/s41578-019-0121-4.</li>
   <li>Gludovatz, B., Hohenwarter, A., Catoor, D., Chang, E. H., George, E. P., &amp; Ritchie, R. O. (2014). <em>A fracture-resistant high-entropy alloy for cryogenic applications</em>. Science, 345(6201), 1153–1158. DOI: 10.1126/science.1254581.</li>
-  <li>Guo, S., Ng, C., dkk. (2011). <em>Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys</em>. Journal of Applied Physics, 109(10), 103505. DOI: 10.1063/1.3587228.</li>
-  <li>Li, dkk. (2016). <em>Metastable high-entropy dual-phase alloys overcome the strength–ductility trade-off</em>. Nature, 534(7606), 227–230. DOI: 10.1038/nature17981.</li>
+  <li>Guo, S., Ng, C., Lu, J., &amp; Liu, C. T. (2011). <em>Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys</em>. Journal of Applied Physics, 109(10), 103505. DOI: 10.1063/1.3587228.</li>
+  <li>Li, Z., Pradeep, K. G., Deng, Y., Raabe, D., &amp; Tasan, C. C. (2016). <em>Metastable high-entropy dual-phase alloys overcome the strength–ductility trade-off</em>. Nature, 534(7606), 227–230. DOI: 10.1038/nature17981.</li>
   <li>Miracle, D. B., &amp; Senkov, O. N. (2017). <em>A critical review of high entropy alloys and related concepts</em>. Acta Materialia, 122, 448–511. DOI: 10.1016/j.actamat.2016.08.081.</li>
   <li>Murty, B. S., Yeh, J.-W., Ranganathan, S., &amp; Bhattacharjee, P. P. (2019). <em>High-Entropy Alloys</em> (Edisi ke-2). Elsevier. ISBN: 978-0-12-816067-1 (eBook ISBN: 978-0-12-816068-8).</li>
   <li>Senkov, O. N., Miracle, D. B., Chaput, K. J., &amp; Couzinie, J.-P. (2018). <em>Development and exploration of refractory high entropy alloys—A review</em>. Journal of Materials Research, 33(19), 3092–3128. DOI: 10.1557/jmr.2018.153.</li>
-  <li>Senkov, O. N., dkk. (2010). <em>Refractory high-entropy alloys</em>. Intermetallics, 18(9), 1758–1765. DOI: 10.1016/j.intermet.2010.05.014.</li>
+  <li>Senkov, O. N., Wilks, G. B., Miracle, D. B., Chuang, C. P., &amp; Liaw, P. K. (2010). <em>Refractory high-entropy alloys</em>. Intermetallics, 18(9), 1758–1765. DOI: 10.1016/j.intermet.2010.05.014.</li>
   <li>Yang, X., &amp; Zhang, Y. (2012). <em>Prediction of high-entropy stabilized solid-solution in multi-component alloys</em>. Materials Chemistry and Physics, 132(2–3), 233–238. DOI: 10.1016/j.matchemphys.2011.11.021.</li>
-  <li>Yeh, J.-W., Chen, S.-K., dkk. (2004). <em>Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes</em>. Advanced Engineering Materials, 6(5), 299–303. DOI: 10.1002/adem.200300567.</li>
+  <li>Yeh, J.-W., Chen, S.-K., Lin, S.-J., Gan, J.-Y., Chin, T.-S., Shun, T.-T., Tsau, C.-H., &amp; Chang, S.-Y. (2004). <em>Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes</em>. Advanced Engineering Materials, 6(5), 299–303. DOI: 10.1002/adem.200300567.</li>
   <li>Zhang, Y., Zuo, T. T., Tang, Z., Gao, M. C., Dahmen, K. A., Liaw, P. K., &amp; Lu, Z. P. (2014). <em>Microstructures and properties of high-entropy alloys</em>. Progress in Materials Science, 61, 1–93. DOI: 10.1016/j.pmatsci.2013.10.001.</li>
 </ol>
 </details>
