@@ -53,7 +53,7 @@
 <p>Hitung energi foton transisi resonansi Na pada λ = 589,0 nm menggunakan h = 6,626 × 10⁻³⁴ J·s dan c = 2,998 × 10⁸ m/s, lalu konversikan ke eV (1 eV = 1,602 × 10⁻¹⁹ J).</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Natrium menghasilkan garis dublet D pada 589,0 nm dan 589,6 nm. Latihan: Mengapa transisi elektronik Cu pada 324,8 nm jauh lebih tajam daripada serapan kompleks [Cu(NH₃)₄]²⁺?</p>
+<p>Contoh: Natrium menghasilkan garis dublet D pada 589,0 nm dan 589,6 nm; untuk garis 589,0 nm, ΔE = (6,626 × 10⁻³⁴ × 2,998 × 10⁸) / (589,0 × 10⁻⁹) = 3,37 × 10⁻¹⁹ J = 2,11 eV. Latihan: Mengapa transisi elektronik Cu pada 324,8 nm jauh lebih tajam daripada serapan kompleks [Cu(NH₃)₄]²⁺?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bab ini berfokus pada transisi elektronik atom bebas fase gas; pita serapan molekul UV-Vis berada di luar cakupan (dibahas di Buku 07 Spektroskopi UV-Vis) (Skoog et al., 2018).</p>
@@ -89,7 +89,7 @@
 <p>Tentukan rasio N*/N₀ untuk garis Na (589,0 nm, g*/g₀ = 2) pada T = 2.500 K dan 3.000 K, lalu bandingkan dengan garis Zn (213,9 nm, g*/g₀ = 3).</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada 2.500 K, N*/N₀ untuk Na sekitar 9,9 × 10⁻⁵ sehingga &gt;99,99% atom tetap di keadaan dasar. Latihan: Hitung persentase kenaikan N*/N₀ Na bila suhu naik 10 K.</p>
+<p>Contoh: Pada 2.500 K, ΔE = 3,3725 × 10⁻¹⁹ J dan k_B·T = 3,4525 × 10⁻²⁰ J, sehingga N*/N₀ = 2 · exp(−9,768) ≈ 1,14 × 10⁻⁴ (&gt;99,98% atom tetap di keadaan dasar). Latihan: Hitung persentase kenaikan N*/N₀ Na bila suhu naik 10 K.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Persamaan Boltzmann berlaku pada kondisi kesetimbangan termodinamika lokal (LTE) di nyala dan plasma; penyimpangan non-LTE lanjut hanya disinggung ringkas (Welz &amp; Sperling, 2007).</p>
@@ -241,7 +241,7 @@
 <p>Hitung sensitivitas konsentrasi karakteristik jika larutan standar Pb 5,0 mg/L memberikan absorbansi 0,220 pada jalur optik 10 cm (asumsi kurva linear).</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada Pb 283,3 nm, FAAS tipikal memberi C₀ ≈ 0,15–0,25 mg/L. Latihan: Mengapa kurva kalibrasi AAS mulai melengkung di atas A ≈ 0,7–1,0?</p>
+<p>Contoh: Dari standar Pb 5,0 mg/L dengan A = 0,220, diperoleh C₀ = (5,0 × 0,0044) / 0,220 = 0,10 mg/L (nilai FAAS tipikal Pb 283,3 nm umumnya 0,10–0,25 mg/L). Latihan: Mengapa kurva kalibrasi AAS mulai melengkung di atas A ≈ 0,7–1,0?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Konsep ini khusus untuk absorpsi garis atomik fase gas; deviasi kimia Hukum Beer–Lambert larutan berwarna dibahas di Buku 07 (Skoog et al., 2018).</p>
@@ -537,7 +537,7 @@
 <p>Hitung persentase penurunan laju alir jika sampel sirup memiliki viskositas 1,35 cP dibandingkan standar air 1,00 cP pada kondisi tekanan konstan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Matriks HNO₃ 10% dapat menurunkan laju aspirasi sehingga hasil terukur lebih rendah bila standar dibuat dalam air murni. Latihan: Sebutkan 2 cara menghilangkan bias fisik tersebut.</p>
+<p>Contoh: Untuk sirup dengan η = 1,35 cP dibanding air 1,00 cP, rasio Poiseuille Q_sirup/Q_air = 1,00/1,35 = 0,741 (laju alir turun 25,9%); hal serupa terjadi pada HNO₃ pekat bila standar dibuat dalam air murni. Latihan: Sebutkan 2 cara menghilangkan bias fisik tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokus pada fisika nebulisasi FAAS; pengaruh pelarut organik terhadap plasma ICP dibahas pada Bab 8 dan 10 (Skoog et al., 2018).</p>
@@ -797,7 +797,7 @@
 <p>Hitung m₀ untuk Se apabila injeksi 20 µL standar 5,0 µg/L (100 pg Se) menghasilkan luas puncak bersih 0,022 A·s.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua larutan dengan massa Pb sama (50 pg) dapat memberi tinggi puncak berbeda 30% bila salah satunya mengandung klorida, tetapi luas puncaknya hampir identik. Latihan: Apa penyebab munculnya puncak terbelah (split peak)?</p>
+<p>Contoh: Untuk Se dengan 100 pg menghasilkan A_int = 0,022 A·s, diperoleh m₀ = (100 × 0,0044) / 0,022 = 20 pg; selain itu, dua larutan Pb bermassa sama (50 pg) dengan dan tanpa klorida dapat berbeda tinggi puncak 30% namun luas puncaknya hampir identik. Latihan: Apa penyebab munculnya puncak terbelah (split peak)?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pemrosesan sinyal spektrometri ICP-OES dan integrasi spektrum echelle dibahas pada Bab 8 (Welz &amp; Sperling, 2007).</p>
@@ -1513,7 +1513,7 @@
 <p>Hitung rasio kecepatan linier aerosol jika injektor berdiameter 2,0 mm diganti menjadi 1,0 mm pada laju alir gas nebulizer konstan 0,7 L/menit.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada sampel mengandung HF, penggantian injektor kuarsa dengan alumina mencegah korosi serta mencegah kontaminasi Si palsu. Latihan: Apa penyebab ujung obor kuarsa meleleh secara mendadak?</p>
+<p>Contoh: Karena v ∝ 1/r², pengecilan diameter injektor dari 2,0 mm ke 1,0 mm menaikkan kecepatan linier aerosol sebesar 4×; selain itu, untuk sampel mengandung HF, injektor alumina mencegah korosi kuarsa dan kontaminasi Si palsu. Latihan: Apa penyebab ujung obor kuarsa meleleh secara mendadak?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Penggunaan obor terlindung (shielded torch) untuk ICP-MS dijelaskan sepintas di Bab 11 (Boss &amp; Fredeen, 2004).</p>
