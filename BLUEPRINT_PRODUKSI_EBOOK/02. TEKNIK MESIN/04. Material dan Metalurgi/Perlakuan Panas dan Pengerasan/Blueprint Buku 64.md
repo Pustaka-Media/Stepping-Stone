@@ -458,7 +458,7 @@
   <p>Menjadi tulang punggung perencanaan jadwal siklus boost-diffuse Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan waktu pemanasan awal tungku ke dalam t sehingga komponen keluar dengan kasus lebih tipis dari target.</p>
-  <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
+  <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. Bloor Engineering (konstanta empiris persamaan Harris pada kriteria 0,40% C).</em></p>
   </details>
 
   <details>
@@ -1636,7 +1636,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori elastisitas kontinu tiga dimensi atau pemodelan elemen hingga tegangan termal tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 10 (pendinginan quench), Bab 12 (tempering), Bab 14 (roda gigi), dan Bab 15 (cam dan poros roda).</p>
+  <p>Terhubung dengan Bab 11 (proses hardening dan pendinginan quench), Bab 12 (tempering), Bab 14 (roda gigi), dan Bab 15 (cam dan poros roda).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira tegangan sisa tekan berasal semata-mata dari perbedaan laju pendinginan tanpa mempertimbangkan urutan Ms akibat gradien karbon.</p>
   <p><em>Sumber: Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655. Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
@@ -1689,26 +1689,26 @@
   </details>
 
   <details>
-  <summary><h3>D. Toleransi Pra-Pemesinan dan Cadangan Gerinda (Grinding Allowance)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelaraskan ukuran sebelum karburisasi dengan kebutuhan pemotongan akhir agar lapisan keras tidak tergerus habis.</p>
+  <summary><h3>D. Pengaruh Distorsi Bentuk terhadap Cadangan Gerinda dan Risiko Grinding Burn</h3></summary>
+  <p><strong>Catatan:</strong> Membahas bagaimana besarnya penyimpangan bentuk (runout, kebulatan, kelengkungan) menentukan ketebalan koreksi gerinda minimum serta bahaya penggerindaan berlebihan pada lapisan karburisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung cadangan gerinda aman agar kedalaman kasus efektif akhir tetap memenuhi spesifikasi gambar.</p>
+  <p>Pembaca mampu menilai apakah penyimpangan bentuk pasca-quench masih dapat dikoreksi oleh cadangan gerinda tanpa memicu grinding burn atau menghabiskan lapisan karbon permukaan.</p>
   <h4>Poin bahasan</h4>
-  <p>Distorsi pertumbuhan seragam (size change) dan ketidakseragaman bentuk (shape distortion); hubungan antara ketebalan gerinda dan sisa case depth; risiko penggerindaan berlebihan yang menembus lapisan karbon tinggi dan memicu grinding burn.</p>
+  <p>Perbedaan perubahan ukuran seragam (size change) dan distorsi bentuk acak (shape distortion); hubungan antara total indicator reading (TIR) dan ketebalan gerinda asimetris di satu sisi komponen; bahaya grinding burn (pelunakan temper lokal dan tegangan sisa tarik) akibat pemakanan terlalu besar untuk mengejar kebulatan; rujukan ke Bab 4E untuk penyesuaian waktu siklus tungku akibat penambahan stok gerinda.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>t_g (cadangan gerinda per sisi, mm), CHD_awal (sebelum gerinda), CHD_akhir (setelah gerinda).</p>
+  <p>TIR (Total Indicator Reading, mm), e_max (penyimpangan radial maksimum = TIR/2), grinding burn (kerusakan termal permukaan akibat panas gesek berlebih saat penggerindaan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus keseimbangan sederhana: CHD_akhir ≈ CHD_awal − t_g (dengan asumsi penyimpangan bentuk masih berada di dalam cadangan gerinda). Nilai CHD_awal harus ditetapkan lebih besar dari CHD_spesifikasi sebesar t_g ditambah margin keamanan proses.</p>
+  <p>Aturan pemeriksaan geometris pasca-quench: pada satu sisi berlebih, pengurangan material maksimum akibat koreksi runout ≈ t_nom + (TIR / 2), sehingga sisa ketebalan efektif di sisi paling menonjol turun paling cepat dan harus tetap di atas batas spesifikasi akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gambar teknik mensyaratkan CHD akhir 0,80–1,00 mm (550 HV) setelah gerinda. Jika cadangan gerinda per sisi t_g = 0,15 mm, target CHD sebelum gerinda minimal 0,80 + 0,15 = 0,95 mm hingga 1,00 + 0,15 = 1,15 mm (target tengah ~1,05 mm). Latihan: hitung sisa CHD minimum jika operator terpaksa menggerinda 0,28 mm karena runout berlebih pada batch dengan CHD awal 1,00 mm.</p>
+  <p>Contoh: sebuah cincin roda gigi direncanakan memakai cadangan gerinda nominal per sisi t_nom = 0,15 mm (penyesuaian waktu tungku mengikuti prosedur Bab 4E). Setelah quench, pengukuran menunjukkan runout radial TIR = 0,24 mm (penyimpangan satu sisi 0,12 mm). Sisi paling menonjol akan tergerinda hingga 0,15 + 0,12 = 0,27 mm, hampir dua kali nilai nominal sehingga berisiko menembus lapisan karbon puncak dan menimbulkan grinding burn jika pemakanan tidak dilakukan bertahap. Latihan: jelaskan dua tindakan korektif di proses perlakuan panas bila setengah dari batch menunjukkan TIR melebihi kapasitas cadangan gerinda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas parameter teknis batu gerinda, dressing, atau pendinginan proses gerinda secara mendalam.</p>
+  <p>Tidak mengulang perhitungan stok gerinda ke dalam persamaan Harris (lihat Bab 4 subbab E), serta tidak membahas pemilihan spesifikasi batu gerinda dan cairan pendingin permesinan.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan Bab 14 (roda gigi presisi) dan Bab 16 (pengukuran CHD pasca-proses).</p>
+  <p>Merujuk ke Bab 4 subbab E (penyesuaian waktu siklus untuk stok gerinda), Bab 13 subbab C (pencegahan distorsi melalui pemuatan), dan Bab 17 subbab E (deteksi retak gerinda).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menetapkan target kedalaman karburisasi sama persis dengan CHD akhir pada gambar tanpa menambahkan cadangan gerinda per sisi.</p>
-  <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. SAE J423 (Methods of Measuring Case Depth — kriteria ECD 50 HRC ≈ 513 HV dan TCD).</em></p>
+  <p>Mengira seluruh keliling komponen tergerinda merata sebesar t_nom, padahal akibat runout sisi paling menonjol kehilangan lapisan jauh lebih tebal daripada sisi seberangnya.</p>
+  <p><em>Sumber: Dossett, J. L., &amp; Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. SAE J423 (Methods of Measuring Case Depth — kriteria ECD 50 HRC ≈ 513 HV dan TCD).</em></p>
   </details>
 
   <details>
@@ -1780,7 +1780,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan perhitungan kelelahan kontak atau lentur resmi menurut ISO 6336 atau AGMA.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan Bab 5 (kontrol waktu Harris) dan Bab 16 (pengukuran CHD 550 HV).</p>
+  <p>Terhubung langsung dengan Bab 4 (persamaan Harris dan perencanaan waktu) dan Bab 16 (pengukuran CHD 550 HV).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan satu spesifikasi CHD tunggal untuk semua ukuran modul dalam satu pabrik sehingga gigi kecil menjadi rapuh dan gigi besar mengalami case crushing.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. ISO 18203 (pemutakhiran definisi CHD 550 HV; menggantikan ISO 2639 sebagai acuan sebelumnya).</em></p>
@@ -1826,7 +1826,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain mekanis pompa vakum atau sistem regenerasi gas endotermik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 4 (karburisasi gas) dan Bab 6 (karburisasi vakum LPC).</p>
+  <p>Menyambung Bab 7 (karburisasi gas) dan Bab 9 (karburisasi vakum LPC).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan setiap tungku LPC otomatis bebas distorsi tanpa memperhatikan keseragaman aliran gas quench dan orientasi rak gigi.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655.</em></p>
@@ -1872,7 +1872,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas nitriding murni suhu sub-kritis tanpa karbon (dibahas tersendiri pada Buku 65).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 7–8 (proses carbonitriding) dengan Bab 15 (aplikasi komponen otomotif ringan).</p>
+  <p>Menghubungkan Bab 10 (prinsip dan keunggulan carbonitriding) dengan Bab 15 (aplikasi komponen otomotif ringan).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan carbonitriding berdurasi sangat panjang untuk mengejar CHD > 1,0 mm yang justru memicu kelebihan austenite sisa dan keropos permukaan.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655.</em></p>
@@ -1924,7 +1924,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pelapisan permukaan keras PVD/CVD atau perlakuan nitriding khusus (lihat Buku 65).</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan Bab 7 (dasar carbonitriding) dan Bab 14 subbab F (komponen ringan).</p>
+  <p>Terkait dengan Bab 10 (dasar carbonitriding) dan Bab 14 subbab F (komponen ringan).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan suhu kontak aktual saat memilih batas temper sehingga kekerasan tappet turun selama pengujian ketahanan mesin.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655.</em></p>
@@ -1977,26 +1977,26 @@
   </details>
 
   <details>
-  <summary><h3>E. Masking Selektif (Stop-Off) pada Ulir, Bahu, dan Area Pengelasan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara mencegah difusi karbon masuk ke permukaan komponen yang harus tetap lunak untuk pemesinan atau las.</p>
+  <summary><h3>E. Studi Kasus Penerapan dan Verifikasi Area Ter-Masking pada Komponen Kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Melanjutkan prinsip dasar masking pada Bab 2 subbab E ke skenario aplikasi nyata seperti zona las pasca-karburisasi, bahu bertingkat, serta protokol verifikasi kekerasannya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih dan menerapkan metode masking selektif serta memeriksa efektivitasnya setelah karburisasi.</p>
+  <p>Pembaca mampu menetapkan titik inspeksi dan batas keberterimaan pada zona lunak komponen kompleks yang sebelumnya dilindungi masking selektif.</p>
   <h4>Poin bahasan</h4>
-  <p>Cat stop-off berbasis tembaga/boron oksida dan pelapisan tembaga elektroplating; area wajib lunak seperti ulir pengencang, lubang pin yang akan dibor ulang, atau permukaan sambungan las pasca-karburisasi; cara pembersihan cat stop-off sebelum quench atau pemesinan akhir.</p>
+  <p>Perlindungan area sambungan las (weld prep zone) agar tidak membentuk martensit getas dan retak hidrogen saat pengelasan pasca-karburisasi; batas transisi kekerasan antara area terkarburisasi dan zona terlindungi pada bahu bertingkat atau rumah bantalan; inspeksi penetrasi bocoran karbon (bleed-through) memakai uji kekerasan lokal dan uji kimia/spot check setelah pembersihan masking.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Stop-off paint (cat penahan karbon), copper plating (pelapisan tembaga selektif), post-carburize machining.</p>
+  <p>Weld prep zone (permukaan persiapan las), bleed-through (kebocoran difusi karbon menembus lapisan penahan), transition boundary (batas perpindahan area keras–lunak).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kerja aman: (1) bersihkan permukaan dari oli dan karat secara menyeluruh, (2) aplikasikan lapisan stop-off seragam sesuai ketebalan rekomendasi pabrik, (3) keringkan sempurna sebelum masuk tungku agar tidak merusak atmosfer gas, (4) verifikasi kekerasan area ter-masking tidak melonjak di atas batas lunak spesifikasi.</p>
+  <p>Protokol verifikasi zona ter-masking: (1) pastikan lapisan pelindung utuh tanpa terkelupas saat komponen keluar dari tungku sebelum pembersihan, (2) lakukan minimal 2 titik uji kekerasan (HRC atau HRB sesuai kelas baja inti) pada zona yang wajib lunak, (3) verifikasi selisih kekerasan berada dalam batas spesifikasi inti lunak, dan (4) lakukan uji MPI atau visual pada zona las pasca-perakitan untuk memastikan tidak ada retak mikro akibat kontaminasi karbon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros roda memiliki ulir M30 di ujungnya yang tidak boleh keras agar tahan retak kejut saat torsi mur. Area ulir dilapisi tembaga atau cat stop-off sebelum karburisasi sehingga tetap berada pada kekerasan inti rendah (~30–35 HRC) atau dapat dirapikan ulang dengan pahat. Latihan: sebutkan akibat jika cat stop-off belum kering sempurna saat komponen dimasukkan ke tungku gas bersuhu 925 °C.</p>
+  <p>Contoh: sebuah hub kopling tugas berat dikarburisasi pada gigi spline-nya namun harus dilas pada flens ujungnya. Setelah pembersihan pelapisan pelindung (metode sesuai Bab 2E), dilakukan 3 titik uji kekerasan pada permukaan persiapan las dan diperoleh rata-rata 24 HRC (di bawah batas maksimum las 30 HRC), sehingga flens aman dilas tanpa risiko retak dingin. Latihan: sebutkan dua risiko kegagalan bila area sambungan las pada komponen poros mengalami bleed-through karbon hingga mencapai kekerasan 54 HRC.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kimia formulasi cat industri atau lini elektroplating tembaga skala pabrik.</p>
+  <p>Tidak mengulang jenis bahan cat stop-off maupun proses kimia elektroplating tembaga (telah dibahas pada Bab 2E), serta tidak membahas kualifikasi prosedur las WPS.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung Bab 13 (pengendalian kegagalan) dan Bab 18 (pengendalian mutu batch).</p>
+  <p>Merujuk langsung ke Bab 2 subbab E (prinsip metode masking dan stok pemesinan) serta mendukung Bab 18 (pengendalian mutu batch).</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengoleskan stop-off terlalu tipis atau melewati bagian sudut yang tidak rata sehingga karbon menembus sebagian area ulir dan menyebabkan patah saat perakitan.</p>
-  <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
+  <p>Langsung mengirim komponen ber-masking ke stasiun pengelasan atau perakitan tanpa memverifikasi kekerasan zona ter-masking setelah keluar dari tungku.</p>
+  <p><em>Sumber: Dossett, J. L., &amp; Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
   </details>
 
 </details>
@@ -2068,7 +2068,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kimia pembubutan bertahap (step-machining carbon profiling) secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 5 (rumus Harris pada 0,40% C) dan Bab 16 subbab B (ISO 18203).</p>
+  <p>Melengkapi Bab 4 (rumus Harris pada 0,40% C) dan Bab 16 subbab B (ISO 18203).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan rumus Harris 0,40% C untuk memprediksi angka TCD atau CHD 550 HV tanpa koreksi beda kriteria kekerasan.</p>
   <p><em>Sumber: SAE J423 (Methods of Measuring Case Depth — kriteria ECD 50 HRC ≈ 513 HV dan TCD).</em></p>
@@ -2114,7 +2114,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kurva Jominy end-quench secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 10 (laju quench) dan Bab 14 (pemilihan baja roda gigi).</p>
+  <p>Menghubungkan Bab 11 (laju quench dan hardening) dan Bab 14 (pemilihan baja roda gigi).</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya melaporkan kekerasan permukaan dan CHD tanpa mencantumkan kekerasan inti pada sertifikat inspeksi batch.</p>
   <p><em>Sumber: ASTM E18 (Rockwell hardness) dan ASTM E140 (tabel konversi kekerasan logam). ASTM E384 (Standard Test Method for Microindentation Hardness of Materials). Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
@@ -2189,7 +2189,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis difraksi sinar-X (XRD) kuantitatif tingkat lanjut secara matematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 12 (kontrol austenite sisa) dan Bab 4 (kontrol potensial karbon).</p>
+  <p>Terhubung dengan Bab 12 (kontrol austenite sisa) dan Bab 6 (kontrol potensial karbon).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira area putih terang di tepi sampel selalu merupakan decarburization padahal bisa jadi merupakan austenite sisa tinggi atau karbida.</p>
   <p><em>Sumber: Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655. ASTM E3 (preparasi metalografi) dan ASTM E112 (ukuran butir rata-rata).</em></p>
@@ -2212,7 +2212,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis spektrum kimia mikro SEM/EDS.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 4 (tungku gas endotermik) dan Bab 6 (keunggulan LPC).</p>
+  <p>Menyambung Bab 5 dan Bab 7 (gas endotermik dan karburisasi gas) serta Bab 9 (keunggulan LPC).</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya memeriksa sampel setelah di-etsa berat sehingga oksida tipis batas butir tertutup oleh kontras etsa gelap.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658. Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655.</em></p>
@@ -2258,7 +2258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan stereologi tiga dimensi bentuk butir.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan Bab 2 (baja berbutir halus), Bab 10 (risiko quench crack), dan Bab 18 (audit termokopel).</p>
+  <p>Terkait dengan Bab 2 (baja berbutir halus), Bab 11 (risiko quench crack pasca-hardening), dan Bab 18 (audit termokopel).</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai baja non-fine-grained pada siklus karburisasi suhu tinggi 950 °C tanpa memeriksa perubahan ukuran butir.</p>
   <p><em>Sumber: ASTM E3 (preparasi metalografi) dan ASTM E112 (ukuran butir rata-rata). Krauss, G. (2015), Steels: Processing, Structure, and Performance (2nd ed.), ASM International, DOI: 10.31399/asm.tb.spsp2.9781627082655.</em></p>
@@ -2287,7 +2287,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mereproduksi klausul audit lengkap CQI-9 atau AMS 2750.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 4 (kontrol potensial karbon) dan Bab 17 (deteksi karbida dan IGO).</p>
+  <p>Menyambung Bab 6 (kontrol potensial karbon) dan Bab 17 (deteksi karbida dan IGO).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan probe oksigen beroperasi berbulan-bulan tanpa verifikasi foil shim sehingga drift sensor tidak terdeteksi.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
@@ -2333,7 +2333,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan manual keselamatan resmi pabrik atau standar NFPA 86; setiap fasilitas wajib mengikuti SOP K3 dan regulasi setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 4 (gas endotermik) dan Bab 7 (amonia pada carbonitriding).</p>
+  <p>Melengkapi Bab 5 (gas endotermik) dan Bab 10 (amonia pada carbonitriding).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gas CO tidak berbahaya selama pintu tungku tertutup tanpa memasang detektor kebocoran dan ventilasi buang memadai.</p>
   <p><em>Sumber: Dossett, J. L., & Totten, G. E. (Eds.) (2013), ASM Handbook Volume 4A: Steel Heat Treating Fundamentals and Processes, ASM International, DOI: 10.31399/asm.hb.v04a.9781627081658.</em></p>
