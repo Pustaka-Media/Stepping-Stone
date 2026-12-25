@@ -422,7 +422,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan kompensasi Arrhenius: ln(t_2 / t_1) = (Q_R / R)(1/T_2 - 1/T_1). Gunakan Kelvin untuk T_1 dan T_2 serta satuan konsisten pada Q_R dan R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila suatu logam tuntas direkristalisasi dalam 3600 detik (1 jam) pada 500 derajat C (773 K) dengan Q_R = 200 kJ/mol, mempercepat waktu menjadi 60 detik (ln = -4,094) menaikkan temperatur target ke sekitar 625 derajat C. Latihan: tentukan arah pergeseran T_R apabila waktu anil diperpanjang dari 1 jam menjadi 8 jam.</p>
+  <p>Contoh: bila suatu logam tuntas direkristalisasi dalam 3600 detik (1 jam) pada 500 derajat C (773 K) dengan Q_R = 200 kJ/mol, mempercepat waktu menjadi 60 detik (ln = -4,094) menaikkan temperatur target ke sekitar 617 derajat C. Latihan: tentukan arah pergeseran T_R apabila waktu anil diperpanjang dari 1 jam menjadi 8 jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas desain kontrol konveyor continuous annealing line.</p>
   <h4>Keterkaitan</h4>
@@ -562,7 +562,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan penentuan Q_R: plot ln(t_0,5) terhadap 1/T (dalam Kelvin); kemiringan garis lurus sama dengan Q_R / R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila t_0,5 kuningan 70-30 turun dari 1800 s di 350 derajat C menjadi 120 s di 420 derajat C, hitung kemiringan ln(120/1800) / (1/693 - 1/623) dikali (-8,314) sekitar 139 kJ/mol. Latihan: tafsirkan makna fisik apabila nilai Q_R terukur melampaui dua kali nilai Q_gb.</p>
+  <p>Contoh: bila t_0,5 kuningan 70-30 turun dari 1800 s di 350 derajat C menjadi 120 s di 420 derajat C, hitung kemiringan ln(120/1800) / (1/693 - 1/623) dikali (+8,314) sekitar 139 kJ/mol. Latihan: tafsirkan makna fisik apabila nilai Q_R terukur melampaui dua kali nilai Q_gb.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan koreksi perubahan mekanisme lintas rentang suhu ekstrem.</p>
   <h4>Keterkaitan</h4>
@@ -1167,7 +1167,7 @@
   <p><strong>Catatan:</strong> Memetakan bagaimana jutaan butir yang awalnya acak sejajar ke arah kristalografi tertentu akibat deformasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membaca notasi standar tekstur lembaran rol {hkl}kurang dari uvwlebih dari  dan membedakan arah RD, TD, serta ND. (Humphreys dan Hatherly, 2004).</p>
+  <p>Membaca notasi standar tekstur lembaran rol {hkl}[uvw] dan membedakan arah RD, TD, serta ND. (Humphreys dan Hatherly, 2004).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga sumbu referensi lembaran: Rolling Direction (RD), Transverse Direction (TD), Normal Direction (ND).</li>
