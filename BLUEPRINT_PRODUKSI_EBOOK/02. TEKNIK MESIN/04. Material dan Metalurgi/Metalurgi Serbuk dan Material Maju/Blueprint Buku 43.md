@@ -71,10 +71,10 @@
   <p><strong>Catatan:</strong> Mengapa nilai n tinggi menunda necking lokal saat stamping dan benturan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan eksponen pengerasan regangan n dalam hukum Hollomon terhadap mampu bentuk tarik.</p>
-  <h4>Poin bahasan</h4><p>Dalam persamaan Hollomon σ = K ε^n, nilai n tinggi mendistribusikan regangan secara merata sehingga menunda pengecilan penampang lokal (necking). Baja DP, TRIP, dan TWIP semuanya mengandalkan nilai n awal atau rata-rata lebih tinggi dari HSLA pada kekuatan setara (Callister & Rethwisch, 2018, §7.8).</p>
+  <h4>Poin bahasan</h4><p>Dalam persamaan Hollomon σ = K ε^n, nilai n tinggi mendistribusikan regangan secara merata sehingga menunda pengecilan penampang lokal (necking). Baja DP, TRIP, dan TWIP semuanya mengandalkan nilai n awal atau rata-rata lebih tinggi dari HSLA pada kekuatan setara (Callister &amp; Rethwisch, 2018, §7.8).</p>
   <h4>Definisi &amp; notasi</h4><p>Hukum Hollomon σ = K ε^n; eksponen pengerasan regangan n; elongasi seragam ε_u.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ambil data uji tarik sejati (true stress-strain) sebelum necking. 2. Hitung kemiringan plot ln(σ) vs ln(ε) untuk nilai n. 3. Bandingkan n pada awal (n_4-6%) dan akhir deformasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baja DP memiliki nilai n awal tinggi karena dislokasi bebas di sekitar pulau martensit, sehingga cepat mengeras pada regangan kecil (menguntungkan saat dent resistance panel). Latihan: Jelaskan hubungan antara nilai n dan panjang elongasi seragam sebelum necking.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada dua titik kurva tegangan-regangan sejati (ε₁ = 0,05, σ₁ = 520 MPa) dan (ε₂ = 0,10, σ₂ = 605 MPa), nilai n = ln(605/520) / ln(0,10/0,05) ≈ 0,151/0,693 ≈ 0,218. Contoh: Baja DP memiliki nilai n awal tinggi karena dislokasi bebas di sekitar pulau martensit, sehingga cepat mengeras pada regangan kecil (menguntungkan saat dent resistance panel). Latihan: Jelaskan hubungan antara nilai n dan panjang elongasi seragam sebelum necking.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas model konstitutif laju regangan Johnson-Cook penuh.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar perbandingan mekanisme penguatan TRIP (Bab 4–5) dan TWIP (Bab 6).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu nilai n konstan untuk baja TRIP/TWIP yang perilaku pengerasan regangannya sangat non-linier.</p>
@@ -84,7 +84,7 @@
   <p><strong>Catatan:</strong> Disiplin ruang lingkup terhadap diagram Fe-C dasar, perlakuan panas umum, dan uji tarik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan topik inti Buku 43 serta rujukan ke buku tetangga cabang Material dan Metalurgi.</p>
-  <h4>Poin bahasan</h4><p>Buku 43 berfokus pada struktur mikro, termomekanika, sifat mekanik, pembentukan, penyambungan, dan seleksi baja DP, TRIP, dan TWIP. Teori dasar diagram Fe-Fe₃C dirujuk ke rumpun Metalurgi Fisik, sedangkan SOP uji tarik ASTM E8 dirujuk ke rumpun Pengujian Material (Callister & Rethwisch, 2018, §9.18).</p>
+  <h4>Poin bahasan</h4><p>Buku 43 berfokus pada struktur mikro, termomekanika, sifat mekanik, pembentukan, penyambungan, dan seleksi baja DP, TRIP, dan TWIP. Teori dasar diagram Fe-Fe₃C dirujuk ke rumpun Metalurgi Fisik, sedangkan SOP uji tarik ASTM E8 dirujuk ke rumpun Pengujian Material (Callister &amp; Rethwisch, 2018, §9.18).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas cakupan lintas buku; rujukan silang.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Petakan apakah masalah berkaitan dengan transformasi fasa/plastisitas AHSS (Buku 43) atau teori dasar umum. 2. Gunakan parameter batas buku tetangga bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Teori dasar difusi karbon dalam ferit dirujuk ke Metalurgi Fisik, sedangkan optimasi jendela intercritical annealing untuk membentuk pulau martensit DP dibahas penuh di Buku 43. Latihan: Tentukan cakupan buku mana yang membahas detail komposisi bak galvanis celup panas baja AHSS (rujuk Buku 20).</p>
@@ -115,7 +115,7 @@
   <p><strong>Catatan:</strong> Mengapa kurva tegangan-regangan baja DP tidak memiliki yield point elongation (Lüders band).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan asal mula dislokasi bergerak bebas (mobile dislocations) di sekitar pulau martensit.</p>
-  <h4>Poin bahasan</h4><p>Transformasi austenit menjadi martensit saat pendinginan disertai ekspansi volume (~3–4%) yang menekan ferit di sekitarnya dan menciptakan banyak dislokasi bebas bergerak. Akibatnya baja DP luluh secara mulus kontinu tanpa plateau Lüders dan memiliki rasio σ_y/σ_UTS rendah (~0,5–0,65) (Callister & Rethwisch, 2018, §10.7).</p>
+  <h4>Poin bahasan</h4><p>Transformasi austenit menjadi martensit saat pendinginan disertai ekspansi volume (~3–4%) yang menekan ferit di sekitarnya dan menciptakan banyak dislokasi bebas bergerak. Akibatnya baja DP luluh secara mulus kontinu tanpa plateau Lüders dan memiliki rasio σ_y/σ_UTS rendah (~0,5–0,65) (Callister &amp; Rethwisch, 2018, §10.7).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio luluh-tarik (YR = σ_y/σ_UTS); luluh kontinu; dislokasi mobile; bebas garis Lüders.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi kurva σ–ε awal baja DP dibanding baja lunak/HSLA. 2. Gunakan rasio YR rendah sebagai indikator margin keamanan sebelum patah tarik. 3. Manfaatkan ketiadaan garis Lüders untuk panel luar berkualitas permukaan tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baja DP600 memiliki σ_y ≈ 350–400 MPa dan σ_UTS ≈ 600 MPa sehingga YR ≈ 0,58–0,67 — lebih rendah dari HSLA420 (YR ~0,82) sehingga memberi kapasitas pengerasan regangan jauh lebih besar saat benturan. Latihan: Mengapa dislokasi mobile menghilangkan gejala yield point elongation?</p>
@@ -131,7 +131,7 @@
   <h4>Poin bahasan</h4><p>Setelah proses stamping (memberi praregangan plastis ~2%), pemanasan di oven pengecatan otomotif (~170 °C selama 20 menit) membuat atom karbon terlarut mengunci dislokasi (Cottrell atmosphere). Baja DP memperoleh kenaikan tambahan σ_y (bake hardening) sekitar 40–80 MPa tanpa mengorbankan mampu bentuk awal (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Bake hardening (BH); suhu oven cat (~170 °C, 20 menit); Cottrell atmosphere.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan uji praregangan 2% pada spesimen. 2. Panggang 170 °C selama 20 menit. 3. Ukur Δσ_y = σ_y,sesudah − σ_y,sebelum untuk memverifikasi nilai BH.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel pintu DP600 yang semula memiliki σ_y = 380 MPa setelah stamping dan paint baking dapat naik menjadi ~440 MPa sehingga lebih tahan penyok ringan (dent resistance). Latihan: Mengapa efek BH tidak muncul sebelum komponen mengalami praregangan?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel pintu DP600 yang semula memiliki σ_y = 380 MPa setelah stamping dan paint baking dapat naik menjadi ~440 MPa (Δσ_y = 440 − 380 = 60 MPa) sehingga lebih tahan penyok ringan (dent resistance). Latihan: Mengapa efek BH tidak muncul sebelum komponen mengalami praregangan?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penuaan regangan suhu ruang jangka panjang.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan interaksi dislokasi Bab 2B dengan aplikasi panel bodi Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai baja DP sudah ter-bake-hardening sebelum tahap press stamping.</p>
@@ -172,7 +172,7 @@
   <p><strong>Catatan:</strong> Mengatur rasio awal ferit terhadap austenit sebelum pendinginan cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jendela suhu intercritical annealing untuk mengontrol fraksi volume austenit dan kadar karbonnya.</p>
-  <h4>Poin bahasan</h4><p>Pada jalur CAL, baja dipanaskan ke daerah dua fasa ferit+austenit (antara A_c1 ~727 °C dan A_c3). Semakin tinggi suhu annealing, fraksi austenit meningkat namun kadar karbon per pulau austenit menurun (pengenceran), yang memengaruhi kekerasan martensit akhir (Callister & Rethwisch, 2018, §10.2).</p>
+  <h4>Poin bahasan</h4><p>Pada jalur CAL, baja dipanaskan ke daerah dua fasa ferit+austenit (antara A_c1 ~727 °C dan A_c3). Semakin tinggi suhu annealing, fraksi austenit meningkat namun kadar karbon per pulau austenit menurun (pengenceran), yang memengaruhi kekerasan martensit akhir (Callister &amp; Rethwisch, 2018, §10.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu kritis A_c1 dan A_c3; intercritical annealing (IA); pengayaan karbon austenit.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan fraksi fasa target W_γ sesuai grade DP. 2. Gunakan aturan tuas sederhana pada daerah α+γ untuk memperkirakan suhu tahan. 3. Periksa kadar karbon C_γ agar mencukupi stabilitas martensit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada baja C₀ = 0,10% C yang dipanaskan di daerah α+γ sehingga terbentuk 25% austenit (C_α ≈ 0,02%), kadar karbon rata-rata austenit mencapai C_γ = (0,10 − 0,75×0,02)/0,25 = 0,34% C. Latihan: Hitung C_γ bila fraksi austenit naik menjadi 40% pada komposisi sama.</p>
@@ -185,7 +185,7 @@
   <p><strong>Catatan:</strong> Mengapa pendinginan harus cukup cepat melewati hidung kurva CCT.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan laju pendinginan minimum untuk mengubah seluruh austenit intercritical menjadi martensit.</p>
-  <h4>Poin bahasan</h4><p>Setelah penahanan singkat (1–3 menit), pelat didinginkan cepat melewati hidung perlit/bainit pada diagram CCT agar austenit berubah menjadi martensit α'. Bila pendinginan terlalu lambat, terbentuk perlit/bainit yang menurunkan kekuatan dan rasio pengerasan kerja (Callister & Rethwisch, 2018, §10.5).</p>
+  <h4>Poin bahasan</h4><p>Setelah penahanan singkat (1–3 menit), pelat didinginkan cepat melewati hidung perlit/bainit pada diagram CCT agar austenit berubah menjadi martensit α'. Bila pendinginan terlalu lambat, terbentuk perlit/bainit yang menurunkan kekuatan dan rasio pengerasan kerja (Callister &amp; Rethwisch, 2018, §10.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Diagram CCT (Continuous Cooling Transformation); laju pendinginan kritis (°C/s); gas jet cooling.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Baca posisi hidung perlit pada diagram CCT komposisi DP. 2. Pastikan kapasitas pendingin gas jet / water quench jalur CAL melampaui laju kritis. 3. Kendalikan suhu akhir di bawah M_s untuk menjamin transformasi martensit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk baja DP600 paduan Mn rendah, laju pendinginan harus melampaui ~30–50 °C/s; penambahan Cr/Mo menggeser hidung CCT ke kanan sehingga jalur galvanis celup panas (pendinginan lebih lambat) tetap menghasilkan DP. Latihan: Apa konsekuensi jika suhu akhir pendinginan berhenti di atas suhu M_s terlalu lama?</p>
@@ -198,7 +198,7 @@
   <p><strong>Catatan:</strong> Menghindari pertumbuhan butir berlebih sambil memastikan pelarutan karbida selesai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengoptimalkan waktu tahan intercritical terhadap distribusi pulau martensit.</p>
-  <h4>Poin bahasan</h4><p>Waktu tahan yang terlalu singkat menyisakan karbida tak larut dan gradien karbon tidak merata; waktu tahan terlalu lama memperkasar butir ferit dan austenit sehingga menurunkan kekuatan luluh dan ketangguhan. (Callister &amp; Rethwisch (2018, §10).5).</p>
+  <h4>Poin bahasan</h4><p>Waktu tahan yang terlalu singkat menyisakan karbida tak larut dan gradien karbon tidak merata; waktu tahan terlalu lama memperkasar butir ferit dan austenit sehingga menurunkan kekuatan luluh dan ketangguhan. (Callister &amp; Rethwisch, 2018, §10.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Waktu tahan (soaking time, detik/menit); pelarutan sementit; ukuran butir ferit.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari struktur awal ferit-perlit tercanai dingin yang halus. 2. Tetapkan waktu tahan cukup untuk homogenisasi karbon di pulau austenit (biasanya 60–180 detik pada CAL). 3. Verifikasi ukuran butir pasca-proses secara metalografi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baja canai dingin dengan pita perlit kasar memerlukan waktu tahan sedikit lebih lama atau suhu IA lebih tinggi untuk menghindari retensi banding martensit memanjang. Latihan: Mengapa baja DP yang terlalu lama ditahan di daerah α+γ mengalami penurunan kekuatan tarik?</p>
@@ -224,7 +224,7 @@
   <p><strong>Catatan:</strong> Menjaga kestabilan dimensi koil baja DP saat dilepas ke lini stamping.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan pendinginan cepat jalur CAL terhadap risiko gelombang tepi dan tegangan sisa.</p>
-  <h4>Poin bahasan</h4><p>Transformasi austenit ke martensit yang cepat dan tidak merata di sepanjang lebar koil dapat memicu distorsi gelombang (edge wave/center buckle). Jalur produksi mengimbanginya dengan skin-pass rolling (temper mill) ringan ~0,5–1,5% reduksi. (Callister &amp; Rethwisch (2018, §10).5).</p>
+  <h4>Poin bahasan</h4><p>Transformasi austenit ke martensit yang cepat dan tidak merata di sepanjang lebar koil dapat memicu distorsi gelombang (edge wave/center buckle). Jalur produksi mengimbanginya dengan skin-pass rolling (temper mill) ringan ~0,5–1,5% reduksi. (Callister &amp; Rethwisch, 2018, §10.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Skin-pass rolling; edge wave; center buckle; flatness (I-unit).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pantau keseragaman suhu melintang lebar koil saat gas jet cooling. 2. Terapkan reduksi skin-pass ringan untuk meratakan pelat sekaligus memperbaiki kekasaran permukaan. 3. Verifikasi ketidakdataran sebelum masuk lini blanking.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Koil DP800 yang melewati pendinginan tidak simetris antara tepi dan tengah akan memelintir saat dipotong menjadi lembaran panjang di lini blanking. Latihan: Apa dampak buruk bila reduksi skin-pass terlalu besar (>3%) pada baja DP?</p>
@@ -255,7 +255,7 @@
   <p><strong>Catatan:</strong> Transformasi γ_R → martensit yang terjadi tepat di titik paling rawan menipis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme pengerasan kerja bertahap (progressive work hardening) akibat efek TRIP.</p>
-  <h4>Poin bahasan</h4><p>Saat suatu daerah pelat mulai mengalami regangan tinggi dan hendak menipis (necking), tegangan setempat memicu austenit sisa γ_R bertransformasi menjadi martensit keras. Daerah itu seketika mengeras sehingga deformasi berpindah ke area sekitar yang lebih lunak — menaikkan elongasi seragam dan penyerapan energi tabrak (Callister & Rethwisch, 2018, §10.7).</p>
+  <h4>Poin bahasan</h4><p>Saat suatu daerah pelat mulai mengalami regangan tinggi dan hendak menipis (necking), tegangan setempat memicu austenit sisa γ_R bertransformasi menjadi martensit keras. Daerah itu seketika mengeras sehingga deformasi berpindah ke area sekitar yang lebih lunak — menaikkan elongasi seragam dan penyerapan energi tabrak (Callister &amp; Rethwisch, 2018, §10.7).</p>
   <h4>Definisi &amp; notasi</h4><p>Efek TRIP; transformasi martensit terinduksi regangan (SIMT); M_s^σ dan M_d.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan suhu operasi/forming berada di antara M_s dan M_d agar transformasi terjadi progresif. 2. Pantau nilai n sesaat yang tetap tinggi pada regangan besar. 3. Gunakan karakterisasi EBSD pasca-uji untuk mengukur penurunan γ_R.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tegangan benturan kecepatan tinggi di crash box, laju transformasi γ_R → α' tetap berlangsung cepat sehingga energi serap benturan TRIP780 lebih tinggi dibanding DP780 pada massa sama. Latihan: Apa yang terjadi jika austenit sisa terlalu tidak stabil sehingga berubah habis pada regangan 2% awal?</p>
@@ -268,7 +268,7 @@
   <p><strong>Catatan:</strong> Mengapa austenit terlalu stabil gagal bertransformasi, sementara yang terlalu labil habis terlalu cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis tiga faktor utama pengendali kestabilan mekanik austenit sisa.</p>
-  <h4>Poin bahasan</h4><p>Kestabilan γ_R sangat ditentukan oleh: (1) kadar karbon terlarut (makin tinggi C, makin stabil), (2) ukuran pulau/film (partikel halus/film lebih stabil daripada balok kasar), dan (3) fasa tetangga pelindung tegangan. Tujuan desain adalah jendela kestabilan optimal agar transformasi merata sepanjang regangan 5–25%. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Kestabilan γ_R sangat ditentukan oleh: (1) kadar karbon terlarut (makin tinggi C, makin stabil), (2) ukuran pulau/film (partikel halus/film lebih stabil daripada balok kasar), dan (3) fasa tetangga pelindung tegangan. Tujuan desain adalah jendela kestabilan optimal agar transformasi merata sepanjang regangan 5–25%. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Kestabilan mekanik γ_R; morfologi film vs blocky; energi kesalahan tumpuk (SFE).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kendalikan suhu isothermal bainitic holding untuk mengoptimalkan C dalam γ_R. 2. Minimalkan ukuran butir austenit awal. 3. Uji kestabilan dengan mengukur fraksi γ_R sebelum dan sesudah regangan 5%, 10%, dan 15%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Austenit berbentuk film tipis di antara bilah bainit lebih stabil dan terus memberi efek TRIP hingga regangan tinggi dibanding blok austenit kasar yang berubah getas terlalu awal. Latihan: Sebutkan dua cara menaikkan kestabilan austenit sisa pada baja TRIP tanpa mengubah suhu layanan.</p>
@@ -294,7 +294,7 @@
   <p><strong>Catatan:</strong> Mengapa TRIP780 unggul elongasi dan energi serap namun DP780 lebih mudah dilas dan lebih murah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan trade-off DP780 dan TRIP780 terhadap enam parameter manufaktur.</p>
-  <h4>Poin bahasan</h4><p>Pada kekuatan tarik sama (~780 MPa), TRIP umumnya menawarkan elongasi seragam/total lebih tinggi dan energi serap benturan unggul; sebaliknya DP lebih murah (paduan lebih rendah), lebih mudah dilas titik (CEV lebih rendah), dan memiliki spring-back sedikit lebih mudah diprediksi. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Pada kekuatan tarik sama (~780 MPa), TRIP umumnya menawarkan elongasi seragam/total lebih tinggi dan energi serap benturan unggul; sebaliknya DP lebih murah (paduan lebih rendah), lebih mudah dilas titik (CEV lebih rendah), dan memiliki spring-back sedikit lebih mudah diprediksi. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Trade-off DP780 vs TRIP780; ekuivalen karbon CEV; kemampuan bentuk vs biaya.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan kebutuhan energi serap tabrak dan kedalaman draw stamping. 2. Bila pembentukan moderat dan prioritas biaya/mampu las, pilih DP780. 3. Bila dibutuhkan deep drawing kompleks + energi tabrak puncak, pilih TRIP780.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rel bemper dan struktur energi depan yang mengalami penarikan dalam (deep draw) diuntungkan oleh TRIP780, sedangkan penguat rangka pintu lurus lebih ekonomis memakai DP780. Latihan: Mengapa kemampuan las titik TRIP umumnya lebih menantang dibandingkan DP pada kekuatan sama?</p>
@@ -338,7 +338,7 @@
   <p><strong>Catatan:</strong> Mengintegrasikan suhu bak seng cair (~460 °C) dengan jendela proses TRIP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan tantangan mencocokkan suhu IBT TRIP (~400 °C) dengan bak seng HDG (~460 °C).</p>
-  <h4>Poin bahasan</h4><p>Pada jalur Hot-Dip Galvanizing (HDG) kontinu, pelat harus melewati bak seng cair bersuhu ~460 °C selama beberapa detik. Suhu tersebut berada dekat puncak rentang IBT sehingga desain waktu tahan dan kadar Si/Al harus disesuaikan agar austenit sisa tidak terdekomposisi menjadi karbida. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Pada jalur Hot-Dip Galvanizing (HDG) kontinu, pelat harus melewati bak seng cair bersuhu ~460 °C selama beberapa detik. Suhu tersebut berada dekat puncak rentang IBT sehingga desain waktu tahan dan kadar Si/Al harus disesuaikan agar austenit sisa tidak terdekomposisi menjadi karbida. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Jalur CGL (Continuous Galvanizing Line); bak seng 460 °C; dekomposisi austenit.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Batasi kadar Si dan substitusi sebagian dengan Al agar lapisan seng membasahi permukaan baja. 2. Rancang waktu celup singkat dan pendinginan terkendali pasca-bak seng. 3. Uji fraksi γ_R akhir dengan XRD.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penggunaan TRIP berkadar Al tinggi pada jalur CGL menjaga permukaan bebas oksida SiO₂ sehingga seng menempel rapat sekaligus melindungi austenit sisa. Latihan: Mengapa baja TRIP berkadar Si 1,8% murni sulit digalvanis langsung di jalur CGL?</p>
@@ -364,7 +364,7 @@
   <p><strong>Catatan:</strong> Memastikan proses produksi benar-benar menghasilkan fraksi γ_R yang dijanjikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode uji laboratorium yang tepat untuk mengukur fraksi dan morfologi austenit sisa.</p>
-  <h4>Poin bahasan</h4><p>Difraksi Sinar-X (XRD) adalah metode standar untuk mengukur fraksi volume rata-rata γ_R (dengan perbandingan intensitas puncak ferit BCC vs austenit FCC) serta kadar karbonnya. Etsa warna (LePera/Klemm) dipakai untuk pengamatan optik cepat, sedangkan EBSD memetakan lokasi dan ukuran pulau γ_R secara akurat. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Difraksi Sinar-X (XRD) adalah metode standar untuk mengukur fraksi volume rata-rata γ_R (dengan perbandingan intensitas puncak ferit BCC vs austenit FCC) serta kadar karbonnya. Etsa warna (LePera/Klemm) dipakai untuk pengamatan optik cepat, sedangkan EBSD memetakan lokasi dan ukuran pulau γ_R secara akurat. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>XRD (X-Ray Diffraction); etsa LePera; EBSD (Electron Backscatter Diffraction).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Siapkan permukaan sampel dengan pemolesan elektrolitik/kimia (bukan ampelas berat agar γ_R tidak berubah akibat deformasi). 2. Lakukan scan XRD puncak {111}, {200}, {220} γ vs {110}, {200}, {211} α. 3. Hitung fraksi γ_R dan parameter kisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sampel XRD baja TRIP hanya diamplas kasar sebelum diuji, sebagian austenit sisa di permukaan akan bertransformasi menjadi martensit sehingga hasil bacaan γ_R jauh lebih rendah dari kondisi asli pelat. Latihan: Mengapa electropolishing dianjurkan saat menyiapkan spesimen XRD baja TRIP?</p>
@@ -395,7 +395,7 @@
   <p><strong>Catatan:</strong> Mengapa rentang ~20–40 mJ/m² menghasilkan twinning, bukan TRIP atau slip biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan hubungan nilai SFE terhadap mekanisme deformasi plastis (TRIP vs TWIP vs dislokasi slip).</p>
-  <h4>Poin bahasan</h4><p>Stacking Fault Energy (SFE) mengatur mekanisme deformasi baja austenitik: SFE rendah (&lt;18–20 mJ/m²) memicu transformasi fasa martensit ε/α' (efek TRIP); SFE menengah (~20–40 mJ/m²) memicu kembaran mekanik (efek TWIP); dan SFE tinggi (>45 mJ/m²) menghasilkan slip dislokasi normal (Callister & Rethwisch, 2018, §7.4).</p>
+  <h4>Poin bahasan</h4><p>Stacking Fault Energy (SFE) mengatur mekanisme deformasi baja austenitik: SFE rendah (&lt;18–20 mJ/m²) memicu transformasi fasa martensit ε/α' (efek TRIP); SFE menengah (~20–40 mJ/m²) memicu kembaran mekanik (efek TWIP); dan SFE tinggi (>45 mJ/m²) menghasilkan slip dislokasi normal (Callister &amp; Rethwisch, 2018, §7.4).</p>
   <h4>Definisi &amp; notasi</h4><p>SFE (Stacking Fault Energy, mJ/m²); mekanisme TRIP vs TWIP vs dislocation glide.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Atur komposisi paduan (Al menaikkan SFE secara kuat; Si sedikit menurunkannya; C dan Mn menaikkannya pada rentang TWIP). 2. Verifikasi posisi SFE berada di jendela 20–40 mJ/m² pada suhu kerja. 3. Hindari penurunan suhu ekstrem yang menurunkan SFE ke wilayah TRIP.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penambahan ~1,5–2% Al ke dalam baja Fe-18Mn-0,6C menaikkan SFE ke ~25–30 mJ/m² sehingga mekanisme TWIP stabil dan risiko retak tertunda berkurang. Latihan: Mekanisme deformasi apa yang mendominasi jika SFE turun menjadi 12 mJ/m²?</p>
@@ -504,7 +504,7 @@
   <p><strong>Catatan:</strong> Batas keuletan pada iklim dingin antara baja ferritik (DP/TRIP) vs austenitik (TWIP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan transisi ulet-getas (DBTT) antara DP/TRIP dan TWIP.</p>
-  <h4>Poin bahasan</h4><p>Baja DP dan TRIP memiliki matriks dominan ferit (BCC) sehingga tetap memiliki suhu transisi ulet-getas (DBTT), meskipun butir halus dan kontrol inklusi menjaga DBTT tetap rendah. Sebaliknya baja TWIP austenitik penuh (FCC) tidak mengalami DBTT klasik hingga suhu sangat rendah (Callister & Rethwisch, 2018, §8.6).</p>
+  <h4>Poin bahasan</h4><p>Baja DP dan TRIP memiliki matriks dominan ferit (BCC) sehingga tetap memiliki suhu transisi ulet-getas (DBTT), meskipun butir halus dan kontrol inklusi menjaga DBTT tetap rendah. Sebaliknya baja TWIP austenitik penuh (FCC) tidak mengalami DBTT klasik hingga suhu sangat rendah (Callister &amp; Rethwisch, 2018, §8.6).</p>
   <h4>Definisi &amp; notasi</h4><p>DBTT (Ductile-to-Brittle Transition Temperature); struktur BCC vs FCC; energi impak Charpy.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa suhu operasi terendah komponen (mis. musim dingin −40 °C). 2. Verifikasi ukuran butir halus dan kebersihan inklusi MnS untuk baja DP/TRIP. 3. Manfaatkan sifat FCC TWIP bila dibutuhkan keuletan suhu ekstrem rendah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Meski TWIP tidak mengalami DBTT, penurunan suhu ke −40 °C menurunkan nilai SFE sehingga mekanisme TWIP dapat bergeser sebagian menuju TRIP (pembentukan martensit ε). Latihan: Mengapa baja DP berbutir kasar berisiko lebih tinggi mengalami patah getas dibanding DP berbutir halus pada −40 °C?</p>
@@ -522,10 +522,10 @@
   <p><strong>Catatan:</strong> Mengapa penambahan 0,02–0,06% berat niobium atau titanium mengubah drastis kualitas baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme penghambatan pertumbuhan butir austenit dan presipitasi karbonitrida.</p>
-  <h4>Poin bahasan</h4><p>Unsur microalloying seperti niobium (Nb), titanium (Ti), dan vanadium (V) membentuk presipitat halus karbonitrida (Nb(C,N), TiN, V(C,N)) yang menjepit batas butir (Zener pinning) selama pemanasan dan pengerolan panas, menghasilkan butir sangat halus yang menaikkan kekuatan sekaligus ketangguhan (Callister & Rethwisch, 2018, §7.8).</p>
+  <h4>Poin bahasan</h4><p>Unsur microalloying seperti niobium (Nb), titanium (Ti), dan vanadium (V) membentuk presipitat halus karbonitrida (Nb(C,N), TiN, V(C,N)) yang menjepit batas butir (Zener pinning) selama pemanasan dan pengerolan panas, menghasilkan butir sangat halus yang menaikkan kekuatan sekaligus ketangguhan (Callister &amp; Rethwisch, 2018, §7.8).</p>
   <h4>Definisi &amp; notasi</h4><p>Microalloying (Nb, Ti, V); presipitat karbonitrida; hubungan Hall-Petch σ_y = σ₀ + k_y d^(−1/2).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kontribusi penguatan butir halus Δσ_y menggunakan hubungan Hall-Petch. 2. Atur suhu reheat slab agar karbonitrida larut sesuai kebutuhan tanpa memperkasar butir. 3. Gunakan TiN kecil untuk membatasi butir zona HAZ las.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Memperkecil diameter butir ferit dari 16 μm menjadi 4 μm (d^(−1/2) menjadi dua kali lipat) meningkatkan komponen kekuatan Hall-Petch secara nyata tanpa menaikkan kadar karbon yang merusak kemampuan las. Latihan: Mengapa penguatan butir halus lebih disukai dibanding menambah karbon pada baja AHSS?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memperkecil diameter butir ferit dari 16 μm menjadi 4 μm (d^(−1/2) menjadi dua kali lipat) meningkatkan komponen kekuatan Hall-Petch (dengan k_y ferit tipikal ≈ 0,6 MPa·m^(1/2): Δσ_y = 0,6 × (1/√4e-6 − 1/√16e-6) = 0,6 × (500 − 250) = 150 MPa) tanpa menaikkan kadar karbon yang merusak kemampuan las. Latihan: Mengapa penguatan butir halus lebih disukai dibanding menambah karbon pada baja AHSS?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan kelarutan karbonitrida multikomponen.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan syarat microalloying dengan kekuatan las Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menambahkan microalloying terlalu tinggi hingga terbentuk partikel TiN kasar berbentuk kubus yang memicu retak.</p>
@@ -548,7 +548,7 @@
   <p><strong>Catatan:</strong> Batas pengotor yang menjaga ketangguhan batas butir dan kualitas permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi dampak negatif kelebihan P, N, dan O bebas pada baja AHSS.</p>
-  <h4>Poin bahasan</h4><p>Fosfor (P) bersegregasi di batas butir memicu kerapuhan kerja dingin; nitrogen (N) bebas menyebabkan strain aging tak terkendali (dan wajib diikat Ti/Al); sedangkan oksigen berlebih membentuk klaster alumina (Al₂O₃) keras pemicu retak dini dan cacat permukaan. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Fosfor (P) bersegregasi di batas butir memicu kerapuhan kerja dingin; nitrogen (N) bebas menyebabkan strain aging tak terkendali (dan wajib diikat Ti/Al); sedangkan oksigen berlebih membentuk klaster alumina (Al₂O₃) keras pemicu retak dini dan cacat permukaan. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Degassing vakum (RH degasser); pengikatan N menjadi AlN/TiN; inklusi alumina Al₂O₃.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lakukan pemurnian vakum dan pengadukan argon lunak agar inklusi oksida mengapung ke terak. 2. Jaga batas P dan N sesuai spesifikasi kelas AHSS. 3. Lindungi aliran baja cair (shrouding) saat continuous casting.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Aliran baja cair tanpa pelindung gas inert (shrouding) saat pengecoran menyerap O₂ dan N₂ dari udara, menciptakan inklusi alumina makro yang memicu retak saat pelat digiling tipis. Latihan: Mengapa nitrogen bebas dikontrol ketat pada baja lembaran yang disimpan lama sebelum stamping?</p>
@@ -561,7 +561,7 @@
   <p><strong>Catatan:</strong> Masalah khas jalur pengecoran kontinu pada DP tinggi, TRIP, dan TWIP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme terbentuknya pita segregasi Mn/C di tengah tebal pelat dan dampaknya.</p>
-  <h4>Poin bahasan</h4><p>Selama pembekuan slab pada pengecoran kontinu, unsur seperti Mn, C, dan P terdorong ke zona cair terakhir di garis tengah tebal slab (centerline segregation). Segregasi ini menghasilkan pita keras martensit/bainit di tengah tebal pelat yang menyebabkan retak saat bending tajam. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Selama pembekuan slab pada pengecoran kontinu, unsur seperti Mn, C, dan P terdorong ke zona cair terakhir di garis tengah tebal slab (centerline segregation). Segregasi ini menghasilkan pita keras martensit/bainit di tengah tebal pelat yang menyebabkan retak saat bending tajam. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Centerline segregation; soft reduction saat casting; martensite banding.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan electromagnetic stirring dan soft reduction pada akhir zona pembekuan slab. 2. Lakukan pemanasan homogenisasi slab memadai sebelum hot rolling. 3. Periksa penampang melintang tebal pelat secara metalografi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat DP980 tebal 2 mm yang mengalami centerline segregation Mn sering patah terbelah sepanjang garis tengah saat diuji tekuk 90° (VDA 238-100). Latihan: Mengapa segregasi garis tengah jauh lebih parah pada baja TWIP 20% Mn dibanding baja lunak?</p>
@@ -574,7 +574,7 @@
   <p><strong>Catatan:</strong> Bagaimana sejarah termomekanika hulu menentukan kesuksesan jalur annealing hilir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan suhu coiling pasca-hot rolling terhadap distribusi karbida dan tekstur awal.</p>
-  <h4>Poin bahasan</h4><p>Struktur ferit-perlit yang halus dan seragam hasil hot rolling (TMCP) menjadi prasyarat bagi pelarutan karbida cepat di jalur CAL. Suhu coiling yang terlalu tinggi memperkasar perlit/karbida, sedangkan coiling terlalu rendah menghasilkan bainit/martensit keras yang sulit dicanai dingin (cold rolling). (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Struktur ferit-perlit yang halus dan seragam hasil hot rolling (TMCP) menjadi prasyarat bagi pelarutan karbida cepat di jalur CAL. Suhu coiling yang terlalu tinggi memperkasar perlit/karbida, sedangkan coiling terlalu rendah menghasilkan bainit/martensit keras yang sulit dicanai dingin (cold rolling). (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>TMCP (Thermo-Mechanical Controlled Processing); coiling temperature; reduksi cold rolling.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kendalikan suhu akhir pengerolan (FRT) sedikit di atas A_r3. 2. Atur suhu coiling pada jendela optimum sesuai grade AHSS. 3. Pastikan gaya mesin cold rolling memadai untuk baja berkekuatan awal tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Coiling baja DP terlalu tinggi (~650 °C) menghasilkan pita perlit kasar yang sulit dihilangkan selama penahanan singkat CAL sehingga menurunkan kekuatan dan HER. Latihan: Sebutkan risiko jika suhu coiling baja TRIP terlalu rendah sehingga pelat menjadi sangat keras sebelum cold rolling.</p>
@@ -665,7 +665,7 @@
   <h4>Poin bahasan</h4><p>Baja AHSS memiliki kadar Mn, Si, Cr, Mo, dan C lebih tinggi daripada baja lunak sehingga nilai ekuivalen karbon (CEV) dan hambatan listriknya naik. Pada Resistance Spot Welding (RSW), hal ini menuntut jendela arus lebih terkontrol agar tidak terjadi expulsion maupun retak antarmuka martensit getas (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>RSW (Resistance Spot Welding); CEV = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15; expulsion.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung CEV dari komposisi MTC baja. 2. Sesuaikan arus (umumnya lebih rendah), gaya tekan elektroda (lebih tinggi), dan jadwal waktu las. 3. Gunakan pulsa temper (post-weld tempering pulse) bila perlu melunakkan nugget.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baja DP600 (C≈0,09%, Mn≈1,8%) memiliki CEV ≈ 0,09 + 0,30 = 0,39, sedangkan baja TRIP berkadar C≈0,20% dan Mn≈1,7% memiliki CEV lebih tinggi sehingga membutuhkan kontrol pendinginan lebih teliti. Latihan: Mengapa gaya tekan elektroda RSW dinaikkan saat mengelas baja DP980?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Baja DP600 (C≈0,09%, Mn≈1,8%) memiliki CEV ≈ 0,09 + 0,30 = 0,39, sedangkan baja TRIP berkadar C≈0,20% dan Mn≈1,7% memiliki CEV ≈ 0,20 + 1,7/6 ≈ 0,48 (lebih tinggi dari DP600 0,39) sehingga membutuhkan kontrol pendinginan lebih teliti. Latihan: Mengapa gaya tekan elektroda RSW dinaikkan saat mengelas baja DP980?</p>
   <h4>Batas Cakupan</h4><p>CEV hanya merupakan panduan awal; pada baja AHSS modern sering dipakai pula rumus Pcm atau CEN.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan komposisi paduan (Bab 2D & 4D) dengan proses perakitan bodi.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan arus las setinggi-tingginya untuk baja tebal hingga memicu percikan logam cair (expulsion).</p>
@@ -688,7 +688,7 @@
   <p><strong>Catatan:</strong> Masalah khusus saat menyambung baja berkadar mangan 15–30% secara fusi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga cacat khas pengelasan baja TWIP dan strategi mitigasinya.</p>
-  <h4>Poin bahasan</h4><p>Baja TWIP memiliki titik didih mangan relatif rendah sehingga Mn menguap kuat selama las fusi (mengubah komposisi las dan menghasilkan asap Mn berisiko K3). Selain itu, interaksi pelapisan seng cair pada baja berlapis dengan batas butir austenit dapat memicu Liquid Metal Embrittlement (LME). (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Baja TWIP memiliki titik didih mangan relatif rendah sehingga Mn menguap kuat selama las fusi (mengubah komposisi las dan menghasilkan asap Mn berisiko K3). Selain itu, interaksi pelapisan seng cair pada baja berlapis dengan batas butir austenit dapat memicu Liquid Metal Embrittlement (LME). (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Penguapan mangan (Mn fume); Liquid Metal Embrittlement (LME); ventilasi K3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Sediakan sistem ekstraksi asap (fume extraction) memadai untuk paparan Mn. 2. Kendalikan panas las dan hindari tegangan tarik tinggi saat logam cair seng hadir (risiko LME). 3. Pertimbangkan sambungan perekat struktural + baut/keling (weld-bonding).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada RSW baja TWIP berlapis galvanis, retak LME terjadi jika seng cair menembus batas butir austenit saat gaya tarik termal bekerja. Latihan: Mengapa risiko asap pengelasan mangan pada TWIP menuntut perhatian K3 khusus dibanding baja lunak?</p>
@@ -745,7 +745,7 @@
   <p><strong>Catatan:</strong> Bagaimana elongasi tinggi DP/TRIP mencegah sobek retak saat terlipat tajam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hubungan antara kuat tarik, ketebalan, dan keuletan dalam desain crash box.</p>
-  <h4>Poin bahasan</h4><p>Energi yang diserap crash box selama pelipatan aksial bergantung pada gaya lipat rata-rata (meningkat seiring σ_UTS dan t^1,5–2) dan ketiadaan retak sobek di lipatan tajam. Baja TRIP dan DP ber-HER baik menghasilkan pelipatan progresif stabil. (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Energi yang diserap crash box selama pelipatan aksial bergantung pada gaya lipat rata-rata (meningkat seiring σ_UTS dan t^1,5–2) dan ketiadaan retak sobek di lipatan tajam. Baja TRIP dan DP ber-HER baik menghasilkan pelipatan progresif stabil. (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya lipat rata-rata (mean crushing force); specific energy absorption (SEA, kJ/kg).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kebutuhan energi serap dari energi kinetik 0,5·m·v². 2. Pilih profil berlubang tertutup (top-hat/octagonal). 3. Verifikasi tidak terjadi retak tepi atau global buckling.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kendaraan bermassa 1.500 kg yang menabrak pada kecepatan 15 km/jam (4,17 m/s) memiliki energi kinetik 0,5 × 1.500 × 4,17² ≈ 13,0 kJ yang harus diserap dua crash box depan tanpa merusak rel utama. Latihan: Hitung energi kinetik bila kecepatan naik dua kali lipat menjadi 30 km/jam.</p>
@@ -758,7 +758,7 @@
   <p><strong>Catatan:</strong> Kebutuhan baru untuk pelat pelindung samping dan bawah baterai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan peran AHSS generasi ke-1 dan ke-3 untuk rangka pelindung baterai EV.</p>
-  <h4>Poin bahasan</h4><p>Kendaraan listrik menambah beban massa baterai di lantai sehingga perlindungan samping (rocker/sill) dan bawah menuntut baja kekuatan ultra-tinggi anti-intrusi (1.000–1.500 MPa) namun tetap tahan korosi dan mampu las rapat. (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Kendaraan listrik menambah beban massa baterai di lantai sehingga perlindungan samping (rocker/sill) dan bawah menuntut baja kekuatan ultra-tinggi anti-intrusi (1.000–1.500 MPa) namun tetap tahan korosi dan mampu las rapat. (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>EV battery enclosure; proteksi intrusi samping; kekakuan torsi sasis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Petakan ancaman tumbukan samping (pole impact) dan batu bawah jalan. 2. Gunakan baja DP/CP/MS/QP1180 untuk balok pelindung samping dan sill. 3. Pastikan proteksi korosi seng/cat memadai terhadap air dan garam jalan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Balok pelindung samping (sill beam) EV memakai profil multi-ruang dari baja DP980/QP1180 atau roll-formed MS1500 agar deformasi ke arah sel baterai minimal saat uji tabrak tiang samping. Latihan: Mengapa desain rangka baterai EV sangat diuntungkan oleh baja berkekuatan ultra dibanding aluminium cor semata?</p>
@@ -784,7 +784,7 @@
   <p><strong>Catatan:</strong> Mengapa penipisan pelat AHSS membuat ketahanan korosi makin kritis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan pelapisan GI, GA, dan Zn-Al-Mg (ZM) untuk lembaran tipis otomotif.</p>
-  <h4>Poin bahasan</h4><p>Ketika tebal pelat turun dari 1,6 mm menjadi 0,9 mm berkat AHSS, kehilangan 0,2 mm akibat karat mengurangi proporsi kekuatan jauh lebih besar. Industri memakai pelapisan hot-dip galvanized (GI), galvannealed (GA, ramah cat & las), atau Zn-Al-Mg (ZM, tahan garam ekstra tinggi). (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Ketika tebal pelat turun dari 1,6 mm menjadi 0,9 mm berkat AHSS, kehilangan 0,2 mm akibat karat mengurangi proporsi kekuatan jauh lebih besar. Industri memakai pelapisan hot-dip galvanized (GI), galvannealed (GA, ramah cat & las), atau Zn-Al-Mg (ZM, tahan garam ekstra tinggi). (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>GI (galvanized); GA (galvannealed); ZM (Zn-Al-Mg); rasio kehilangan tebal korosi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung persentase penurunan tebal akibat korosi lokal terhadap tebal awal tipis. 2. Gunakan pelapisan GI/GA/ZM sesuai paparan garam jalan. 3. Pantau risiko LME pada jalur las.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kehilangan tebal 0,15 mm akibat karat mengurangi penampang pelat 1,5 mm sebesar 10%, tetapi mengurangi penampang pelat AHSS 0,9 mm sebesar 16,7%. Latihan: Mengapa baja AHSS tipis menuntut kontrol drainase air dan pelapisan tepi potong lebih disiplin?</p>
@@ -942,7 +942,7 @@
   <p><strong>Catatan:</strong> Membaca komposisi CEV, σ_y, σ_UTS, elongasi, dan nilai n/r pada sertifikat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kesesuaian sertifikat MTC baja AHSS terhadap standar VDA/EN/ASTM.</p>
-  <h4>Poin bahasan</h4><p>Setiap koil wajib disertai MTC yang mencatat nomor heat, komposisi kimia aktual (termasuk S, P, N, Mn, Si, Al, Cr, Mo), hasil uji tarik (σ_y, σ_UTS, El, nilai n), ketebalan aktual, dan berat lapisan seng GI/GA/ZM (ASTM A1088 / EN 10338). (Callister &amp; Rethwisch (2018, §7).2).</p>
+  <h4>Poin bahasan</h4><p>Setiap koil wajib disertai MTC yang mencatat nomor heat, komposisi kimia aktual (termasuk S, P, N, Mn, Si, Al, Cr, Mo), hasil uji tarik (σ_y, σ_UTS, El, nilai n), ketebalan aktual, dan berat lapisan seng GI/GA/ZM (ASTM A1088 / EN 10338). (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>MTC (EN 10204 3.1); nomor koil/heat; nilai n dan elongasi seragam.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cocokkan kode grade (mis. DP 500/800) dan batas mekanik dengan PO. 2. Hitung CEV aktual untuk memantau variabilitas mampu las. 3. Simpan riwayat koil untuk melacak jika muncul retak stamping di lini.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bila sebuah koil DP800 lolos batas σ_UTS = 820 MPa tetapi kadar S melampaui spesifikasi kebersihan baja, risiko retak tepi HER melonjak di lini stamping. Latihan: Parameter tambahan apa yang penting diperiksa pada MTC baja TRIP dibanding baja lunak biasa?</p>
@@ -955,7 +955,7 @@
   <p><strong>Catatan:</strong> Mengukur sifat tarik seragam dan kenaikan kekuatan pasca-oven cat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan verifikasi sifat mekanik rutin untuk koil DP, TRIP, dan TWIP.</p>
-  <h4>Poin bahasan</h4><p>Selain σ_y, σ_UTS, dan elongasi total, pengujian AHSS memeriksa elongasi seragam (A_g), nilai n pada rentang regangan tertentu, serta indeks bake hardening (BH₂ pada praregangan 2% + 170 °C/20 menit) guna memastikan perilaku stamping dan performa panel akhir (Callister & Rethwisch, 2018, §7.2).</p>
+  <h4>Poin bahasan</h4><p>Selain σ_y, σ_UTS, dan elongasi total, pengujian AHSS memeriksa elongasi seragam (A_g), nilai n pada rentang regangan tertentu, serta indeks bake hardening (BH₂ pada praregangan 2% + 170 °C/20 menit) guna memastikan perilaku stamping dan performa panel akhir (Callister &amp; Rethwisch, 2018, §7.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Elongasi seragam A_g; nilai n; uji BH₂.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan spesimen dipotong sesuai arah giling standar (transverse atau longitudinal sesuai VDA/EN). 2. Gunakan ekstensometer presisi tinggi untuk kurva tegangan-regangan. 3. Catat ada/tidaknya gerigi PLC pada baja TWIP.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baja DP600 harus menunjukkan luluh kontinu tanpa yield point elongation serta mencapai Δσ_y BH ≥ 30–50 MPa setelah pemanggangan simulasi oven cat. Latihan: Mengapa arah potong spesimen uji tarik (0° vs 90°) wajib dicatat konsisten?</p>
@@ -994,7 +994,7 @@
   <p><strong>Catatan:</strong> Pengujian penting untuk komponen TWIP dan AHSS >1.000 MPa bertegangan sisa tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep uji U-bend / cup drawing berendaman untuk memvalidasi risiko retak tertunda.</p>
-  <h4>Poin bahasan</h4><p>Untuk memastikan baja berkekuatan ultra (>1.000 MPa) dan TWIP aman dari delayed cracking di lapangan, produsen memakai uji komponen terdeformasi tinggi (seperti deep-drawn cup atau U-bend) yang dibiarkan dalam larutan asam/HCl encer atau udara lembap selama periode tertentu guna mengamati munculnya retak tertunda. (Callister &amp; Rethwisch (2018, §7).2).</p>
+  <h4>Poin bahasan</h4><p>Untuk memastikan baja berkekuatan ultra (>1.000 MPa) dan TWIP aman dari delayed cracking di lapangan, produsen memakai uji komponen terdeformasi tinggi (seperti deep-drawn cup atau U-bend) yang dibiarkan dalam larutan asam/HCl encer atau udara lembap selama periode tertentu guna mengamati munculnya retak tertunda. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji U-bend / cup drawing; perendaman pengisi hidrogen; ambang retak tertunda.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bentuk spesimen dengan regangan tinggi representatif proses pabrik. 2. Simpan pada kondisi kelembapan/larutan standar selama 24–168 jam. 3. Periksa munculnya retak tepi atau retak vertikal secara visual dan FPI.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengujian dua varian cup TWIP menunjukkan varian tanpa Al mengalami retak vertikal dalam 48 jam, sedangkan varian dengan tambahan ~1,5% Al tetap utuh melewati batas uji. Latihan: Mengapa komponen hasil blanking/stamping tidak boleh hanya diuji tarik segar jika rawan delayed cracking?</p>
@@ -1121,7 +1121,7 @@
   <p><strong>Catatan:</strong> Mendiagnosis mengapa komponen yang mulus saat stamping tiba-tiba retak di gudang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi penyebab delayed fracture dan langkah mitigasi cepat pada lini produksi.</p>
-  <h4>Poin bahasan</h4><p>Retak yang muncul jam hingga hari setelah stamping menandakan delayed cracking akibat gabungan tegangan sisa tarik tinggi, kekuatan tarik ekstrem (>1.000 MPa / TWIP), dan difusi hidrogen (dari pickling, pelapisan, atau kelembapan). Mitigasi mencakup pemanggangan penghilang hidrogen (baking), kontrol tegangan sisa, dan pemilihan grade ber-Al. (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Retak yang muncul jam hingga hari setelah stamping menandakan delayed cracking akibat gabungan tegangan sisa tarik tinggi, kekuatan tarik ekstrem (>1.000 MPa / TWIP), dan difusi hidrogen (dari pickling, pelapisan, atau kelembapan). Mitigasi mencakup pemanggangan penghilang hidrogen (baking), kontrol tegangan sisa, dan pemilihan grade ber-Al. (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan sisa tarik; hidrogen difusibel; baking dehidrogenasi (~200 °C).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa orientasi retak terhadap tegangan sisa keliling (biasanya tegak lurus). 2. Periksa riwayat proses asam (pickling/electroplating) pemicu masuknya hidrogen. 3. Lakukan pemanggangan segera bila terindikasi kontaminasi hidrogen dan perbaiki desain radius die.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Profil hat channel hasil stamping tajam yang menjalani pickling asam tanpa pemanggangan dehidrogenasi mengalami retak tepi 36 jam kemudian di gudang; penyesuaian radius die dan baking ~200 °C menghilangkan masalah tersebut. Latihan: Mengapa uji visual langsung di samping mesin press tidak mampu mendeteksi bahaya delayed cracking?</p>
@@ -1134,7 +1134,7 @@
   <p><strong>Catatan:</strong> Membangun basis data parameter stamping dan las internal pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun struktur pencatatan masalah dan solusi AHSS yang dapat dipakai ulang.</p>
-  <h4>Poin bahasan</h4><p>Setiap temuan kegagalan AHSS didokumentasikan memuat: kode grade & nomor heat MTC, ketebalan & pelapisan (GI/GA/ZM), gejala cacat beserta foto makro/mikro, akar penyebab terverifikasi, dan parameter korektif akhir (clearance, BHF, weld lobe). (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Setiap temuan kegagalan AHSS didokumentasikan memuat: kode grade & nomor heat MTC, ketebalan & pelapisan (GI/GA/ZM), gejala cacat beserta foto makro/mikro, akar penyebab terverifikasi, dan parameter korektif akhir (clearance, BHF, weld lobe). (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Basis data lessons learned; keterlacakan akar penyebab.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Foto cacat sebelum diperbaiki. 2. Lampirkan data MTC koil terkait. 3. Simpan parameter akhir ke standar operasi (SOP) lini model berikutnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menyimpan catatan sudut over-bending aktual untuk DP980 tebal 1,4 mm memangkas waktu uji coba (try-out) cetakan model mobil baru hingga beberapa minggu. Latihan: Sebutkan tiga data wajib yang harus dicatat saat mengarsipkan solusi retak tepi lubang pada AHSS.</p>
@@ -1165,11 +1165,11 @@
   <p><strong>Catatan:</strong> Menjamin tidak ada multitafsir terkait pelapisan, toleransi tebal, dan uji khusus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun enam butir informasi wajib dalam spesifikasi material gambar teknik AHSS.</p>
-  <h4>Poin bahasan</h4><p>Catatan gambar teknik komponen AHSS wajib memuat: (1) standar & kode grade penuh, (2) rute giling (CR/HR), (3) jenis & berat pelapisan (GI/GA/ZM), (4) syarat sifat khusus (HER, VDA 238-100, BH₂), (5) batas kebersihan/arah serat bila kritis, dan (6) aturan penanganan tepi potong/las. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Catatan gambar teknik komponen AHSS wajib memuat: (1) standar & kode grade penuh, (2) rute giling (CR/HR), (3) jenis & berat pelapisan (GI/GA/ZM), (4) syarat sifat khusus (HER, VDA 238-100, BH₂), (5) batas kebersihan/arah serat bila kritis, dan (6) aturan penanganan tepi potong/las. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Material callout; toleransi ketebalan; syarat khusus HER/LME.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lengkapi keenam butir catatan sebelum gambar dirilis. 2. Pastikan tidak ada kontradiksi (mis. meminta las titik tanpa memperhitungkan pelapisan GA/GI). 3. Minta persetujuan pemasok baja terhadap batas khusus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 'Material: VDA 239-100 CR440Y780T-DP, tebal 1,2 ± 0,07 mm, lapis GI 50/50 g/m²; HER min. 25%; arah serat bebas; verifikasi MTC EN 10204 3.1.' Latihan: Perbaiki catatan buruk: 'Baja kuat 800 MPa anti karat.'</p>
-  <h4>Batas Cakupan</h4><p>Menjadi pedoman praktis langsung menuju produksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup templat formulir ERP internal atau klausul hukum kontrak pengadaan; berfokus pada enam butir teknis gambar kerja AHSS.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 1B, 9E, 11E, dan 14A.</p>
   <h4>Kesalahan umum</h4><p>Menulis hanya 'DP800' tanpa menyebut ketebalan toleransi, lapisan seng, dan standar acuan.</p>
   </details>
@@ -1178,7 +1178,7 @@
   <p><strong>Catatan:</strong> Mengapa rentang σ_y terlalu lebar membuat hasil stamping tidak seragam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan jendela toleransi variasi mekanik koil yang realistis bagi pemasok.</p>
-  <h4>Poin bahasan</h4><p>Semakin tinggi kekuatan AHSS, semakin sensitif sudut spring-back terhadap variasi ketebalan t dan kuat luluh σ_y dari satu koil ke koil lain. Pada komponen kritis presisi tinggi, pembeli kadang menyepakati jendela batas σ_y lebih sempit daripada rentang maksimum standar umum. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Semakin tinggi kekuatan AHSS, semakin sensitif sudut spring-back terhadap variasi ketebalan t dan kuat luluh σ_y dari satu koil ke koil lain. Pada komponen kritis presisi tinggi, pembeli kadang menyepakati jendela batas σ_y lebih sempit daripada rentang maksimum standar umum. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Variasi coil-to-coil; toleransi ketebalan ketat; kapabilitas proses C_pk.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung sensitivitas sudut spring-back terhadap perubahan ±10% tebal atau σ_y via FEA. 2. Jika variasi mengganggu perakitan, diskusikan rentang σ_y lebih ketat bersama pemasok baja (dengan konsekuensi biaya). 3. Pantau tren data MTC per bulan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Standar umum mengizinkan rentang σ_y sekitar 100–120 MPa pada DP800; untuk rel struktural presisi robotik, rentang lebih sempit dapat menekan variasi sudut spring-back antar-batch. Latihan: Mengapa mempersempit toleransi σ_y tanpa alasan fungsional justru menaikkan harga baja dan tingkat penolakan koil?</p>
@@ -1191,7 +1191,7 @@
   <p><strong>Catatan:</strong> Mengapa pergantian pemasok baja AHSS tidak bisa langsung dipakai produksi penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun urutan verifikasi sampel koil awal sebelum persetujuan produksi massal.</p>
-  <h4>Poin bahasan</h4><p>Pergantian pabrik baja pemasok meski dengan kode grade sama dapat berbeda pada komposisi mikro (rasio Si/Al, Cr/Mo, inklusi), sehingga wajib melalui uji stamping try-out, uji las RSW/LME (weld lobe), dan verifikasi MTC/HER sebelum persetujuan penuh. (ASM International (2020, Ch). 3).</p>
+  <h4>Poin bahasan</h4><p>Pergantian pabrik baja pemasok meski dengan kode grade sama dapat berbeda pada komposisi mikro (rasio Si/Al, Cr/Mo, inklusi), sehingga wajib melalui uji stamping try-out, uji las RSW/LME (weld lobe), dan verifikasi MTC/HER sebelum persetujuan penuh. (ASM International, 2020, Ch. 3).</p>
   <h4>Definisi &amp; notasi</h4><p>PPAP (Production Part Approval Process); uji coba koil awal; validasi weld lobe.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Audit dokumen MTC dan komposisi kimia pemasok baru. 2. Jalankan uji tarik, HER, dan VDA 238-100. 3. Uji coba pada lini stamping dan RSW produksi aktual untuk mengonfirmasi bebas retak/LME.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dua pemasok DP980 bisa sama-sama lolos standar tarik namun berbeda kadar Cr/Mo sehingga memiliki lebar jendela arus las RSW sedikit berbeda. Latihan: Sebutkan dua uji utama di lini pabrik yang wajib diulang saat mengganti pemasok baja AHSS.</p>
@@ -1248,7 +1248,7 @@
   <p><strong>Catatan:</strong> Alur dari beban tabrak, pilihan DP/TRIP, spring-back, las, hingga proteksi korosi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan keputusan ujung-ke-ujung pada komponen rel depan mobil penumpang.</p>
-  <h4>Poin bahasan</h4><p>Front side rail dituntut melipat stabil menyerap energi kinetik tanpa sobek. Pemilihan DP780/TRIP780 lapis GI/ZM memberikan rasio energi serap-terhadap-biaya optimal; geometri dilengkapi dart pengaku penahan sidewall curl, flensa ≥ 16 mm untuk RSW/weld-bonding, dan simulasi forming-to-crash mapping. (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Front side rail dituntut melipat stabil menyerap energi kinetik tanpa sobek. Pemilihan DP780/TRIP780 lapis GI/ZM memberikan rasio energi serap-terhadap-biaya optimal; geometri dilengkapi dart pengaku penahan sidewall curl, flensa ≥ 16 mm untuk RSW/weld-bonding, dan simulasi forming-to-crash mapping. (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Studi kasus front side rail; optimasi pelipatan energi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan target gaya lipat dan energi serap. 2. Pilih DP780/TRIP780 untuk keseimbangan biaya dan elongasi. 3. Integrasikan bead pengaku, clearance pisau presisi, dan inspeksi las RSW.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika hasil uji tabrak menunjukkan lipatan rel terlalu kaku dan sobek di sudut, beralih ke DP600 sedikit lebih tebal atau TBF/TRIP780 dengan radius lebih besar memperbaiki stabilitas lipat. Latihan: Mengapa ketebalan tipis AHSS pada rel depan menuntut pelapisan ZM atau GI yang baik?</p>
@@ -1261,7 +1261,7 @@
   <p><strong>Catatan:</strong> Kombinasi kekuatan ultra-tinggi anti-intrusi dengan pengelasan dan korosi jalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun spesifikasi lengkap balok pelindung samping (sill beam) kendaraan listrik.</p>
-  <h4>Poin bahasan</h4><p>Sill beam EV menahan benturan tiang samping agar sel baterai tidak tertekan. Pilihan ideal adalah roll-formed MS1500 atau cold-stamped QP1180 lapis ZM dengan sambungan las laser/RSW terkontrol (bebas LME), uji VDA 238-100 ketat, dan isolasi galvanik penuh bila dirangkai dengan rangka aluminium baterai. (WorldAutoSteel (2021)).</p>
+  <h4>Poin bahasan</h4><p>Sill beam EV menahan benturan tiang samping agar sel baterai tidak tertekan. Pilihan ideal adalah roll-formed MS1500 atau cold-stamped QP1180 lapis ZM dengan sambungan las laser/RSW terkontrol (bebas LME), uji VDA 238-100 ketat, dan isolasi galvanik penuh bila dirangkai dengan rangka aluminium baterai. (WorldAutoSteel / AHSS Guidelines, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Studi kasus EV sill beam; anti-intrusi & isolasi galvanik.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan batas defleksi intrusi maksimum ke modul baterai. 2. Pilih QP1180/MS1500 untuk kekuatan tinggi berprofil kompak. 3. Rancang pelapisan ZM dan isolasi kontak baja-aluminium.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Roll-forming profil tertutup MS1500 mengurangi masalah spring-back stamping tajam sekaligus memberikan kekuatan anti-intrusi sangat tinggi di sepanjang sisi lantai baterai. Latihan: Sebutkan dua tantangan perakitan utama bila balok baja ZM dipasang ke rumah baterai aluminium.</p>
@@ -1278,7 +1278,7 @@
   <h4>Definisi &amp; notasi</h4><p>Checklist anti-kegagalan AHSS; pencegahan dini.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tinjau gambar kerja dan rencana proses terhadap ketujuh poin jebakan. 2. Beri tanda merah bila satu poin belum terverifikasi di simulasi atau uji coba.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menghindari asumsi 'modulus E naik' mencegah kesalahan penipisan lantai mobil yang menimbulkan getaran NVH parah setelah prototipe dirakit. Latihan: Pilih dua dari tujuh jebakan yang paling sering terjadi di tahap desain CAD sebelum cetakan dibuat.</p>
-  <h4>Batas Cakupan</h4><p>Berfungsi sebagai pengingat akhir sebelum penutup buku.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan tujuh jebakan bersifat lintas fungsi desain-manufaktur dan tidak menggantikan simulasi CAE atau uji coba try-out pabrik aktual.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan seluruh buku dari Bab 1 hingga Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mendelegasikan seluruh masalah kemampuan bentuk AHSS hanya ke bengkel stamping tanpa memperbaiki gambar kerja.</p>
   </details>
@@ -1291,7 +1291,7 @@
   <h4>Definisi &amp; notasi</h4><p>Green steel; dekarbonisasi EAF; komersialisasi generasi ke-3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bedakan grade berstandar mapan dari kandidat riset jurnal. 2. Pantau pembaruan berkala WorldAutoSteel AHSS Guidelines dan standar VDA/EN/ASTM. 3. Prioritaskan kelayakan produksi massal dan keberlanjutan daur ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Banyak pabrikan otomotif menargetkan peralihan ke baja hijau EAF dengan sertifikasi emisi rendah untuk seluruh grade DP/PHS/QP dalam dekade mendatang tanpa mengubah sifat mekanik dasar. Latihan: Susun satu pertimbangan strategis mengapa baja AHSS tetap kompetitif melawan aluminium dan komposit pada kendaraan listrik masa depan.</p>
-  <h4>Batas Cakupan</h4><p>Menutup keseluruhan 18 bab Buku 43 dengan perspektif masa depan yang realistis.</p>
+  <h4>Batas Cakupan</h4><p>Arah riset masa depan dibatasi sebagai tinjauan strategis; spesifikasi produksi tetap wajib mengacu pada standar aktif VDA/EN/ASTM.</p>
   <h4>Keterkaitan</h4><p>Menyambungkan penutup buku dengan daftar pustaka terverifikasi di bawah ini.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor kesiapan rantai pasok baja hijau dan daur ulang dalam rencana jangka panjang.</p>
   </details>
