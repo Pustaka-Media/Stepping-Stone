@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 23</h2>
 
-<p><strong>Batas Cakupan:</strong> IEC 60364 struktur (Parts 1-7); scope LV installations; fundamental principles; protection against electric shock. TIDAK membahas IEC 60364-7 special installations (belum dialokasikan — kandidat buku baru)</p>
+<p><strong>Batas Cakupan:</strong> IEC 60364 struktur (Parts 1–6 &amp; tinjauan 8-1); scope LV installations; fundamental principles; protection against electric shock (4-41), efek termal (4-42), arus lebih (4-43), pemilihan/PE (5 &amp; 5-54), dan verifikasi (6). TIDAK membahas IEC 60364-7 special installations (belum dialokasikan — kandidat buku baru)</p>
 
 <details>
 <summary><h2>Bab 1: Posisi, Evolusi, dan Ruang Lingkup Seri IEC 60364</h2></summary>
@@ -72,7 +72,7 @@
   </ul>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeriksaan ruang lingkup: validasi Un ≤ 1.000 V AC atau Un ≤ 1.500 V DC; pada sistem bintang tiga fase seimbang berlaku U = akar(3) * U0 (contoh 400 V = 1,732 * 230 V).</p>
+  <p>Pemeriksaan ruang lingkup: validasi Un ≤ 1.000 V AC atau Un ≤ 1.500 V DC; pada sistem bintang tiga fase seimbang berlaku U = √(3) * U0 (contoh 400 V = 1,732 * 230 V).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Latihan klasifikasi: tentukan status cakupan untuk (a) jaringan pabrik 400/230 V 50 Hz, (b) string DC 1.200 V pada sistem tenaga komersial, (c) penyulang distribusi 20 kV menuju trafo gedung, dan (d) sirkuit kendali 24 V DC.</p>
@@ -417,8 +417,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan seri Bagian 8 (aspek fungsional) sebagai lapisan optimasi di atas keselamatan yang tidak dapat ditawar.</li>
-    <li>Enam kelas efisiensi energi bangunan EE0 (terendah) hingga EE5 (terbaik) menurut IEC 60364-8-1:2019.</li>
-    <li>Lima kategori evaluasi efisiensi: instalasi awal, manajemen energi, pemeliharaan kinerja, pemantauan daya, dan bonus.</li>
+    <li>Pengenalan arsitektural bahwa IEC 60364-8-1:2019 mengelompokkan kinerja efisiensi ke dalam kelas EE dan kategori parameter terukur (rincian lengkap dibahas di Bab 18).</li>
+    <li>Pemetaan posisi Bagian 8-1 sebagai modul fungsional terpisah yang tidak menggantikan syarat wajib keselamatan Bagian 4.</li>
     <li>Keterhubungan filosofis Bagian 8-1 dengan perluasan cakupan prosumer pada IEC 60364-1:2025.</li>
   </ul>
 
@@ -678,10 +678,10 @@
   </ul>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi arus desain tiga fase: IB = P_total / (akar(3) * U * cos(phi) * eta) dengan mempertimbangkan faktor diversitas kd sehingga P_desain = kd * P_terpasang.</p>
+  <p>Estimasi arus desain tiga fase: IB = P_total / (√(3) * U * cos(phi) * eta) dengan mempertimbangkan faktor diversitas kd sehingga P_desain = kd * P_terpasang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah gedung kecil memiliki 10 unit AC masing-masing 1,5 kW (cos phi = 0,85, eta = 0,90) pada suplai 400 V tiga fase. Jika faktor diversitas 0,8, hitung estimasi daya puncak dan arus desain IB saluran utama.</p>
+  <p>Sebuah gedung kecil memiliki 10 unit AC masing-masing 1,5 kW (cos phi = 0,85, eta = 0,90) pada suplai 400 V tiga fase. Jika faktor diversitas 0,8, hitung estimasi daya puncak dan arus desain IB saluran utama. Contoh penyelesaian: P_desain = 0,8 × 10 × 1,5 kW = 12 kW; IB = 12.000 / (√(3) × 400 × 0,85 × 0,90) ≈ 22,64 A. Latihan: ulangi jika faktor diversitas dinaikkan menjadi 0,9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada parameter masukan perencanaan IEC 60364-1; tidak membahas metode peramalan beban utilitas regional jangka panjang.</p>
@@ -922,7 +922,7 @@
   <p>Kriteria utama sistem TT (IEC 60364-4-41): RA * Ia ≤ 50 V (pada kondisi AC normal kering); bila memakai RCD dengan IΔn = 30 mA, maka RA maksimum teoretis 1.666 ohm (namun praktik baik umumnya ≤ 100 ohm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rumah sistem TT memiliki RA = 15 ohm dan diproteksi MCB 16 A kurva C (Ia = 80 A) tanpa RCD. Hitung tegangan sentuh pada rangka mesin saat terjadi hubung tanah langsung, lalu bandingkan jika dipasang RCD 30 mA.</p>
+  <p>Sebuah rumah sistem TT memiliki RA = 15 ohm dan diproteksi MCB 16 A kurva C (Ia = 10 × 16 A = 160 A untuk trip magnetis pasti) tanpa RCD. Contoh penyelesaian: syarat teoretis RA × Ia = 15 × 160 = 2.400 V &gt;&gt; 50 V (pada U0 = 230 V, arus gangguan tanah riil U0 / (RA + RB) bahkan jauh di bawah 160 A sehingga MCB tidak trip cepat); dengan RCD 30 mA, RA × IΔn = 15 × 0,03 = 0,45 V ≤ 50 V (aman). Latihan: evaluasi kembali jika RA naik menjadi 45 Ω.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas teknik pengukuran geolistrik resistivitas tanah lapisan dalam untuk gardu induk.</p>
@@ -961,7 +961,7 @@
   <p>Pemeriksaan loop TN-S: Zs = Ze + (R1 + R2) dengan syarat Zs * Ia ≤ U0; arus gangguan prospektif mendekati U0 / Zs.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu instalasi perkantoran TN-S 230/400 V memiliki Ze = 0,25 ohm dan impedansi loop internal (R1 + R2) = 0,85 ohm. Hitung arus gangguan tanah prospektif dan evaluasi kecukupan MCB 16 A tipe C (Ia ≈ 160 A).</p>
+  <p>Suatu instalasi perkantoran TN-S 230/400 V memiliki Ze = 0,25 ohm dan impedansi loop internal (R1 + R2) = 0,85 ohm. Hitung arus gangguan tanah prospektif dan evaluasi kecukupan MCB 16 A tipe C (Ia = 160 A). Contoh penyelesaian: Zs = 0,25 + 0,85 = 1,10 Ω; Ik = 230 / 1,10 ≈ 209,1 A ≥ 160 A (lulus trip magnetis pasti Kurva C). Latihan: cek apakah MCB 20 A Kurva C masih lulus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membandingkan biaya tembaga kabel 5-inti vs 4-inti terhadap standar Amerika (dibahas pada Buku 24).</p>
@@ -984,7 +984,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pada TN-C, penghantar N dan PE digabung menjadi PEN; ekonomis untuk kabel distribusi utama namun berisiko bila PEN putus.</li>
-    <li>Persyaratan luas penampang minimum PEN menurut IEC 60364-5-54: minimal 10 mm² Cu atau 16 mm² Al untuk keandalan mekanis.</li>
+    <li>Kewajiban memenuhi lantai penampang minimum mekanis PEN menurut IEC 60364-5-54 (nilai angka tembaga/aluminium dirinci pada Bab 16.D).</li>
     <li>LARANGAN TEGAS: perangkat RCD tidak boleh dipasang pada sirkuit TN-C (karena memutus atau memantau PEN merusak fungsi protektif).</li>
     <li>Pada TN-C-S, bagian hulu memakai PEN dan di titik masuk bangunan dipecah menjadi N dan PE; setelah pemisahan, N dan PE dilarang disambung lagi.</li>
   </ul>
@@ -997,7 +997,7 @@
   </ul>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan penampang PEN: S_PEN ≥ 10 mm² (tembaga) atau ≥ 16 mm² (aluminium); pada sistem TN-C-S, S_PE dan S_N di hilir titik pisah dihitung secara independen.</p>
+  <p>Aturan topologi PEN: pada sistem TN-C-S, setelah titik pemisahan, S_PE dan S_N dihitung secara independen (lantai mekanis S_PEN mengikuti Bab 16.D).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Seorang teknisi berniat memasang RCCB 4-kutub pada panel utama instalasi TN-C murni tanpa memisahkan PEN terlebih dahulu. Jelaskan dua alasan normatif mengapa tindakan tersebut ilegal dan berbahaya.</p>
@@ -1163,7 +1163,7 @@
   <p>Hukum Ohm pada tubuh manusia: Ib = Ut / (Zt_kulit_masuk + Z_internal + Zt_kulit_keluar + R_sepatu_dan_lantai).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika tegangan sentuh 120 V mengenai seseorang dalam dua skenario—(a) Zt = 2.400 ohm (kering) dan (b) Zt = 800 ohm (basah)—hitung besar arus tubuh masing-masing dalam mA.</p>
+  <p>Jika tegangan sentuh 120 V mengenai seseorang dalam dua skenario—(a) Zt = 2.400 ohm (kering) dan (b) Zt = 800 ohm (basah)—hitung besar arus tubuh masing-masing dalam mA. Contoh penyelesaian: (a) kering = 120 / 2.400 = 50 mA; (b) basah = 120 / 800 = 150 mA (3× lebih besar sehingga risiko fibrilasi melonjak tajam). Latihan: hitung arus tubuh jika kulit terendam air dengan Zt = 500 Ω.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menggunakan nilai ilustratif untuk pemahaman desain proteksi; statistik populasi lengkap persentil 5%/50%/95% berada pada IEC 60479-1.</p>
@@ -1427,7 +1427,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Metode ini hanya berlaku di area akses personel terlatih/ahli (BA4/BA5) untuk mencegah kontak tak sengaja.</li>
-    <li>Dimensi klasik zona jangkauan tangan: 2,5 m ke atas dari permukaan berdiri, 1,25 m ke samping/bawah, dan 0,75 m di bawah bidang pijakan belakang.</li>
+    <li>Dimensi klasik zona jangkauan tangan: 2,5 m ke atas dari permukaan berdiri, 1,25 m ke samping/depan dan ke bawah, serta 0,75 m secara horizontal ke belakang.</li>
     <li>Tambahan jarak aman wajib jika teknisi biasa membawa benda panjang seperti tangga aluminium atau pipa besi.</li>
     <li>Kewajiban menjaga jarak bebas saat terdapat tumpukan barang sementara di bawah penghantar telanjang.</li>
   </ul>
@@ -1847,10 +1847,10 @@
   <p>Rumus utama ADS TN (IEC 60364-4-41): Zs * Ia ≤ U0  ⇔  Zs_maks = U0 / Ia. Untuk koreksi tegangan minimum: Zs_maks = (Cmin * U0) / Ia.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sistem TN-S 230 V, sirkuit stopkontak dilindungi MCB 20 A kurva B (Ia = 5 * In = 100 A). Hitung Zs_maks (baik tanpa maupun dengan Cmin = 0,95) agar pemutus trip ≤ 0,4 detik.</p>
+  <p>Pada sistem TN-S 230 V, sirkuit stopkontak dilindungi MCB 20 A kurva B (Ia = 5 * In = 100 A). Hitung Zs_maks (baik tanpa maupun dengan Cmin = 0,95) agar pemutus trip ≤ 0,4 detik. Contoh penyelesaian: tanpa Cmin = 230 / 100 = 2,30 Ω; dengan Cmin = 0,95 → (0,95 × 230) / 100 = 2,185 Ω. Latihan: hitung Zs_maks untuk MCB 16 A kurva B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pada kabel berpenampang besar (&gt; 35 mm²), komponen reaktansi X tidak lagi dapat diabaikan sehingga perhitungan menggunakan impedansi vektor Z = sqrt(R² + X²).</p>
+  <p>Pada kabel berpenampang besar (&gt; 35 mm²), komponen reaktansi X tidak lagi dapat diabaikan sehingga perhitungan menggunakan impedansi vektor Z = √(R² + X²).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi input langsung bagi verifikasi loop gangguan bumi dengan alat ukur pada Bab 17.</p>
@@ -1886,7 +1886,7 @@
   <p>Perhitungan cepat Ia pada 0,4 s untuk MCB: Kurva B -&gt; Ia = 5 * In; Kurva C -&gt; Ia = 10 * In; Kurva D -&gt; Ia = 20 * In.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan nilai Zs_maks pada sistem 230 V untuk MCB 32 A dengan kurva B, C, dan D. Tunjukkan pada kurva mana desain paling sering gagal memenuhi syarat saat jalur kabel melebihi 40 meter.</p>
+  <p>Bandingkan nilai Zs_maks pada sistem 230 V untuk MCB 32 A dengan kurva B, C, dan D. Tunjukkan pada kurva mana desain paling sering gagal memenuhi syarat saat jalur kabel melebihi 40 meter. Contoh penyelesaian (U0 = 230 V): Kurva B (Ia = 160 A) → 230/160 = 1,44 Ω; Kurva C (Ia = 320 A) → 0,72 Ω; Kurva D (Ia = 640 A) → 0,36 Ω. Latihan: tentukan panjang kabel maksimum jika Ze = 0,2 Ω dan r12 = 15 mΩ/m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas setting unit trip elektronik mikroprosesor (LSIG) pada ACB tegangan rendah berarus ribuan ampere.</p>
@@ -1925,7 +1925,7 @@
   <p>Aturan cepat lulus uji dingin: Zs_ukur ≤ 0,8 * Zs_maks. Persamaan detail tembaga: R_T = R_20 * [1 + 0,004 * (T - 20)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Batas Zs_maks desain untuk MCB 16 A tipe B adalah 2,30 ohm. Saat pengujian komisioning pada suhu 20 derajat C, alat loop tester menampilkan 1,95 ohm. Tentukan apakah sirkuit lulus uji koreksi suhu 0,8.</p>
+  <p>Batas Zs_maks desain untuk MCB 16 A tipe B adalah 2,30 ohm. Saat pengujian komisioning pada suhu 20 derajat C, alat loop tester menampilkan 1,95 ohm. Tentukan apakah sirkuit lulus uji koreksi suhu 0,8. Contoh penyelesaian: batas ukur dingin = 0,8 × 2,30 = 1,84 Ω. Karena 1,95 Ω &gt; 1,84 Ω, sirkuit TIDAK lulus uji koreksi suhu 0,8. Latihan: usulkan satu perbaikan agar sirkuit memenuhi syarat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan 0,8 merupakan pendekatan praktis rekayasa untuk kabel PVC; perhitungan presisi untuk XLPE 90 °C atau aluminium memakai faktor tabel spesifik.</p>
@@ -2088,7 +2088,7 @@
   <p>Aturan anti-nuisance-trip: Jumlah_Arus_Bocor_Normal ≤ 0,3 * IΔn (untuk desain ketat) — untuk RCD 30 mA, targetkan arus bocor latar ≤ 9 mA per RCD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu buah RCCB 30 mA dipakai untuk melindungi 15 stopkontak komputer yang masing-masing bocor EMI 1,2 mA. Hitung total arus bocor latar dan jelaskan mengapa RCD sering trip acak serta bagaimana cara membaginya.</p>
+  <p>Satu buah RCCB 30 mA dipakai untuk melindungi 15 stopkontak komputer yang masing-masing bocor EMI 1,2 mA. Hitung total arus bocor latar dan jelaskan mengapa RCD sering trip acak serta bagaimana cara membaginya. Contoh penyelesaian: total = 15 × 1,2 mA = 18 mA (60% dari 30 mA, jauh di atas batas praktis 9 mA / 30%); solusinya bagi beban ke minimal 2–3 sirkuit RCD 30 mA terpisah (maks 7 stopkontak per RCD agar ≤ 8,4 mA). Latihan: hitung ulang jika tiap komputer bocor 0,8 mA.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas deteksi gangguan busur seri yang membutuhkan perangkat AFDD (IEC 62606).</p>
@@ -2251,7 +2251,7 @@
   <p>Aturan minimum penampang MPB (IEC 60364-5-54): S_MPB ≥ 0,5 * S_PE_terbesar instalasi; minimum 6 mm² Cu (tidak perlu melebihi 25 mm² Cu bila bahan sama).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah gedung kantor memiliki konduktor PE utama sebesar 35 mm² Cu serta pipa masuk air baja DN50. Hitung luas penampang minimum konduktor ikatan ekuipotensial utama (MPB) dari pipa air tersebut ke MET.</p>
+  <p>Sebuah gedung kantor memiliki konduktor PE utama sebesar 35 mm² Cu serta pipa masuk air baja DN50. Hitung luas penampang minimum konduktor ikatan ekuipotensial utama (MPB) dari pipa air tersebut ke MET. Contoh penyelesaian: 0,5 × 35 mm² = 17,5 mm² Cu; pilih ukuran standar komersial berikutnya yaitu 25 mm² Cu. Latihan: tentukan ukuran MPB bila PE utama hanya 10 mm² Cu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan ikatan pipa gas wajib selalu mematuhi peraturan keselamatan perusahaan gas dan standar nasional setempat.</p>
@@ -2290,7 +2290,7 @@
   <p>Kriteria efektivitas SPB (IEC 60364-4-41): R ≤ 50 V / Ia (untuk AC normal; contoh bila memakai MCB dengan Ia = 100 A, maka R ≤ 0,5 ohm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di ruang pompa utilitas, pipa baja dingin terletak 1 meter dari motor pompa 400 V yang sirkuitnya belum memenuhi waktu putus 0,4 s. Hitung resistansi maksimum kabel ikatan SPB bila gawai pengaman memiliki Ia = 160 A.</p>
+  <p>Di ruang pompa utilitas, pipa baja dingin terletak 1 meter dari motor pompa 400 V yang sirkuitnya belum memenuhi waktu putus 0,4 s. Hitung resistansi maksimum kabel ikatan SPB bila gawai pengaman memiliki Ia = 160 A. Contoh penyelesaian: R ≤ 50 / 160 = 0,3125 Ω. Latihan: hitung batas R jika pengaman diganti RCD 30 mA.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan spesifik SPB untuk kamar mandi dan lokasi medis berada pada Bagian 7 (di luar cakupan buku ini).</p>
@@ -2554,7 +2554,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga cara sah menjaga pemisahan: (1) jalur/pipa terpisah, (2) penyekat logam terbumi atau isolasi kuat di dalam trunking, (3) seluruh kabel terisolasi sesuai tegangan tertinggi yang ada.</li>
-    <li>Alasan uji resistansi isolasi Bagian 6 membedakan tegangan uji: 250 V DC untuk SELV/PELV (≥ 0,5 MΩ) dibanding 500 V DC untuk LV/FELV (≥ 1,0 MΩ).</li>
+    <li>Alasan uji resistansi isolasi Bagian 6 membedakan tegangan uji antara SELV/PELV dan LV/FELV (nilai tegangan dan ambang MΩ dirinci penuh pada Bab 17.D).</li>
     <li>Penandaan visual yang jelas pada terminal dan jalur trunking agar teknisi pemeliharaan tidak salah menyambung.</li>
     <li>Verifikasi ketiadaan kontak silang sebelum catu daya disambungkan.</li>
   </ul>
@@ -2857,7 +2857,7 @@
   <p>Syarat 1 (IEC 60364-4-43 Klausul 433.1): IB ≤ In ≤ IZ, dengan IZ = It * Ca * Cg * Ci (It tabel dasar, Ca suhu, Cg pengelompokan, Ci isolasi termal).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu sirkuit memiliki arus desain IB = 18 A. Kabel 2,5 mm² PVC memiliki nilai tabel dasar It = 27 A, namun karena dipasang berkelompok di suhu 40 °C faktor koreksinya 0,78. Hitung IZ dan tentukan apakah MCB 20 A memenuhi syarat.</p>
+  <p>Satu sirkuit memiliki arus desain IB = 18 A. Kabel 2,5 mm² PVC memiliki nilai tabel dasar It = 27 A, namun karena dipasang berkelompok di suhu 40 °C faktor koreksinya 0,78. Hitung IZ dan tentukan apakah MCB 20 A memenuhi syarat. Contoh penyelesaian: IZ = 27 × 0,78 = 21,06 A. Cek IB ≤ In ≤ IZ → 18 ≤ 20 ≤ 21,06 A (memenuhi syarat). Latihan: evaluasi ulang jika faktor koreksi turun menjadi 0,70.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyalin seluruh tabel faktor koreksi pengelompokan dan suhu IEC 60364-5-52 (tersedia penuh di Buku 27).</p>
@@ -2881,8 +2881,8 @@
   <ul>
     <li>I2 adalah arus operasi pasti dalam waktu konvensional (umumnya 1 jam untuk ≤ 63 A) yang menjamin pemutus benar-benar trip.</li>
     <li>Untuk MCB sesuai IEC 60898-1: nilai I2 selalu = 1,45 × In, sehingga syarat I2 ≤ 1,45 × IZ otomatis terpenuhi bila In ≤ IZ.</li>
-    <li>Untuk sekring IEC 60269 (tipe gG): arus leleh pasti pada waktu konvensional umumnya I2 = 1,6 × In.</li>
-    <li>Substitusi untuk sekring: 1,6 × In ≤ 1,45 × IZ menghasilkan batas ketat In ≤ 0,9 × IZ (atau IZ ≥ 1,1 × In).</li>
+    <li>Untuk sekring IEC 60269 (tipe gG, umumnya rating In ≥ 16 A): arus leleh pasti pada waktu konvensional I2 = 1,6 × In; untuk sekring kecil In &lt; 16 A nilai I2 bisa lebih tinggi (1,9–2,1 × In) sehingga wajib cek kurva pabrikan.</li>
+    <li>Substitusi untuk sekring gG (In ≥ 16 A): 1,6 × In ≤ 1,45 × IZ menghasilkan batas ketat In ≤ 0,9 × IZ (atau IZ ≥ 1,1 × In).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2896,7 +2896,7 @@
   <p>Syarat 2 (IEC 60364-4-43 Klausul 433.1): I2 ≤ 1,45 * IZ. Khusus sekring gG (I2 = 1,6 * In): In ≤ 0,9 * IZ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kabel memiliki kapasitas hantar arus terkoreksi IZ = 32 A. Bandingkan rating maksimum In yang sah bila kabel dilindungi oleh (a) MCB IEC 60898-1 dan (b) sekring gG IEC 60269.</p>
+  <p>Sebuah kabel memiliki kapasitas hantar arus terkoreksi IZ = 32 A. Bandingkan rating maksimum In yang sah bila kabel dilindungi oleh (a) MCB IEC 60898-1 dan (b) sekring gG IEC 60269 (In ≥ 16 A). Contoh penyelesaian: (a) MCB → In ≤ 32 A (pilih 32 A); (b) sekring gG → In ≤ 0,9 × 32 = 28,8 A (pilih rating standar 25 A). Latihan: ulangi perhitungan untuk IZ = 50 A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan penyederhanaan 0,9 berlaku untuk sekring gG standar IEC 60269; sekring khusus semikonduktor (aR) atau motor (aM) mengikuti aturan terpisah.</p>
@@ -2974,7 +2974,7 @@
   <p>Ketimpangan termal hubung singkat (IEC 60364-4-43): I² * t ≤ k² * S²  (untuk waktu pemutusan t ≤ 5 s).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kabel fase tembaga berisolasi PVC memiliki luas penampang 1,5 mm² (k = 115). Hitung batas energi termal maksimum kabel k²S² dan evaluasi apakah pemutus dengan let-through energy 35.000 A²s cukup aman.</p>
+  <p>Kabel fase tembaga berisolasi PVC memiliki luas penampang 1,5 mm² (k = 115). Hitung batas energi termal maksimum kabel k²S² dan evaluasi apakah pemutus dengan let-through energy 35.000 A²s cukup aman. Contoh penyelesaian: k²S² = 115² × 1,5² = 29.756,25 A²s &lt; 35.000 A²s (TIDAK aman; naikkan kabel ke 2,5 mm² di mana k²S² = 82.656 A²s atau pakai pemutus lebih cepat). Latihan: hitung batas k²S² untuk kabel tembaga XLPE 1,5 mm² (k = 143).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian laboratorium kurva let-through MCB pembatas arus.</p>
@@ -3098,7 +3098,7 @@
   <p>Rumus jatuh tegangan sederhana satu fase: ΔU = 2 * L * IB * (r * cos(phi) + x * sin(phi)); persentase ΔU% = (ΔU / U0) * 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah sirkuit penerangan koridor panjang sepanjang 75 m menarik arus 8 A dengan kabel tembaga 1,5 mm² (r ≈ 14,8 mΩ/m, cos phi = 1). Hitung jatuh tegangan dalam volt dan persen pada sistem 230 V, lalu nilai terhadap rekomendasi 3%.</p>
+  <p>Sebuah sirkuit penerangan koridor panjang sepanjang 75 m menarik arus 8 A dengan kabel tembaga 1,5 mm² (r ≈ 14,8 mΩ/m, cos phi = 1). Hitung jatuh tegangan dalam volt dan persen pada sistem 230 V, lalu nilai terhadap rekomendasi 3%. Contoh penyelesaian: ΔU = 2 × 75 × 8 × 0,0148 = 17,76 V; ΔU% = (17,76 / 230) × 100% ≈ 7,72% &gt; 3% (tidak memenuhi batas penerangan). Latihan: hitung jatuh tegangan bila kabel dinaikkan ke 4 mm² (r ≈ 5,55 mΩ/m).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat tabel lengkap KHA seluruh metode pemasangan A1–G (lihat Buku 27).</p>
@@ -3300,7 +3300,7 @@
   <p>Tabel sederhana (bahan sama): S_ph ≤ 16 -&gt; S_PE = S_ph; 16 &lt; S_ph ≤ 35 -&gt; S_PE = 16 mm²; S_ph &gt; 35 -&gt; S_PE = S_ph / 2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan luas penampang minimum konduktor PE (bahan tembaga sama) untuk tiga kabel penyulang dengan ukuran fase masing-masing: (a) 6 mm², (b) 25 mm², dan (c) 120 mm².</p>
+  <p>Tentukan luas penampang minimum konduktor PE (bahan tembaga sama) untuk tiga kabel penyulang dengan ukuran fase masing-masing: (a) 6 mm², (b) 25 mm², dan (c) 120 mm². Contoh penyelesaian: (a) 6 mm² → S_PE = 6 mm²; (b) 25 mm² → S_PE = 16 mm²; (c) 120 mm² → S_PE = 60 mm² (S_ph / 2). Latihan: tentukan S_PE untuk S_ph = 70 mm².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jika ukuran PE hasil tabel terlihat terlalu mahal pada feeder besar (&gt; 95 mm²), perancang dapat beralih ke metode perhitungan adiabatik pada subbab berikutnya.</p>
@@ -3322,7 +3322,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan adiabatik: S = akar(I² * t) / k, di mana I adalah arus gangguan efektif (A), t adalah waktu pemutusan gawai (s), dan k adalah konstanta termal material.</li>
+    <li>Persamaan adiabatik: S = √(I² * t) / k, di mana I adalah arus gangguan efektif (A), t adalah waktu pemutusan gawai (s), dan k adalah konstanta termal material.</li>
     <li>Nilai k konduktor terisolasi terpisah (suhu awal 30 °C): Tembaga PVC (160 °C) = 143; Tembaga XLPE (250 °C) = 176; Aluminium PVC = 95; Aluminium XLPE = 116; Baja PVC = 52.</li>
     <li>Nilai k konduktor inti di dalam kabel multi-inti: Tembaga PVC = 115; Tembaga XLPE = 143; Aluminium PVC = 76; Aluminium XLPE = 94.</li>
     <li>Ukuran hasil hitung adiabatik tetap harus memenuhi syarat minimum mekanis bila PE terpisah.</li>
@@ -3336,13 +3336,13 @@
   </ul>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan adiabatik IEC 60364-5-54 (t ≤ 5 s): S_min = sqrt(I² * t) / k  (mm²). Untuk perangkat pembatas arus, ganti I²*t dengan energi let-through pabrikan.</p>
+  <p>Persamaan adiabatik IEC 60364-5-54 (t ≤ 5 s): S_min = √(I² * t) / k  (mm²). Untuk perangkat pembatas arus, ganti I²*t dengan energi let-through pabrikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu sirkuit gangguan tanah memiliki arus gangguan 1.800 A yang diputus MCB dalam 0,04 detik. Hitung luas penampang minimum konduktor PE tembaga berisolasi PVC terpisah (k = 143) menggunakan persamaan adiabatik.</p>
+  <p>Suatu sirkuit gangguan tanah memiliki arus gangguan 1.800 A yang diputus MCB dalam 0,04 detik. Hitung luas penampang minimum konduktor PE tembaga berisolasi PVC terpisah (k = 143) menggunakan persamaan adiabatik. Contoh penyelesaian: S = √(1.800² × 0,04) / 143 = 360 / 143 ≈ 2,52 mm²; pilih ukuran standar komersial 4 mm² Cu. Latihan: hitung ulang jika arus gangguan naik menjadi 2.500 A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk waktu pemutusan t ≤ 5 detik; di atas 5 detik asumsi adiabatik tidak lagi akurat. Sumber: [S11].</p>
+  <p>Hanya berlaku untuk waktu pemutusan t ≤ 5 detik; di atas 5 detik asumsi adiabatik tidak lagi akurat.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terhubung langsung dengan verifikasi energi I²t hubung singkat fase pada Bab 14.</p>
@@ -3378,7 +3378,7 @@
   <p>Aturan pemilihan akhir: S_PE = maks(S_adiabatik, 2,5 mm² jika terlindung / 4 mm² jika tanpa pelindung). Untuk PEN: S_PEN ≥ 10 mm² Cu atau ≥ 16 mm² Al.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perhitungan adiabatik menghasilkan nilai S_PE = 1,2 mm² untuk kabel PE tembaga tunggal yang dipasang terbuka menempel dinding (tanpa pipa). Tentukan ukuran kabel PE yang wajib dipasang di lapangan.</p>
+  <p>Perhitungan adiabatik menghasilkan nilai S_PE = 1,2 mm² untuk kabel PE tembaga tunggal yang dipasang terbuka menempel dinding (tanpa pipa). Tentukan ukuran kabel PE yang wajib dipasang di lapangan. Contoh penyelesaian: S_PE = maks(1,2 mm²; 4 mm²) = 4 mm² Cu karena tidak terlindung mekanis. Latihan: tentukan ukuran minimum bila kabel PE tersebut dimasukkan ke dalam pipa konduit baja.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dimensi baja struktural galvanis besar untuk grid gardu induk.</p>
@@ -3604,7 +3604,7 @@
   <ul>
     <li>Pengukuran impedansi loop gangguan bumi eksternal (Ze) di titik asal serta Zs pada titik terjauh setiap sirkuit akhir.</li>
     <li>Pengukuran atau verifikasi arus hubung singkat prospektif (Ipf) untuk dibandingkan terhadap rating Icn/Icu MCB/MCCB.</li>
-    <li>Pengujian waktu trip RCD pada 0,5×, 1×, dan 5× IΔn serta pengujian urutan fasa pada suplai tiga fasa.</li>
+    <li>Pelaksanaan pengujian instrumen RCD (mengacu kriteria ambang arus &amp; waktu pada Bab 10.E) serta pengujian urutan fasa pada suplai tiga fasa.</li>
     <li>Pengisian formulir laporan verifikasi: rincian inspeksi visual, hasil ukur numerik (bukan sekadar tanda centang 'OK'), data kalibrasi alat uji, serta tanda tangan pemeriksa.</li>
   </ul>
 
@@ -3743,7 +3743,7 @@
   <p>Rugi daya kabel tiga fase: P_rugi = 3 * I² * R = 3 * I² * (rho * L / S). Memperbesar penampang S atau memperpendek L menurunkan rugi secara langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah panel cabang diletakkan di sudut gedung yang jauh dari pusat beban mesin. Jelaskan bagaimana pemindahan panel ke dekat pusat beban masuk dalam Kategori 1 dan berdampak pada pengurangan rugi I²R sekaligus jatuh tegangan.</p>
+  <p>Sebuah panel cabang diletakkan di sudut gedung yang jauh dari pusat beban mesin. Jelaskan bagaimana pemindahan panel ke dekat pusat beban masuk dalam Kategori 1 dan berdampak pada pengurangan rugi I²R sekaligus jatuh tegangan. Contoh penyelesaian: jika feeder tembaga 3-fase berarus 100 A (r = 0,0006 Ω/m) diperpendek 40 m, penghematan rugi daya kontinu P_rugi = 3 × 100² × (40 × 0,0006) = 720 W (sekitar 6.307 kWh/tahun bila beroperasi penuh 8.760 jam). Latihan: hitung penghematan energi per tahun jika siklus beban penuh 4.000 jam/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar manajemen energi korporasi ISO 50001 secara menyeluruh.</p>
@@ -4048,7 +4048,7 @@
   <li><strong>[S7]</strong> IEC 60364-6:2016 (Edition 2.0, ISBN 978-2-8322-3347-4) — Part 6: Verification — <a href="https://cdn.standards.iteh.ai/samples/21340/5b6773dd9a0c417e97501490c483a487/IEC-60364-6-2016.pdf">https://cdn.standards.iteh.ai/samples/21340/5b6773dd9a0c417e97501490c483a487/IEC-60364-6-2016.pdf</a>. Verifikasi awal dan berkala (inspeksi visual, pengujian, pelaporan), rujukan alat uji IEC 61557, dan tegangan uji resistansi isolasi.</li>
   <li><strong>[S8]</strong> iTeh Standards Catalog — IEC 60364-6:2016 — <a href="https://standards.iteh.ai/catalog/standards/iec/a24425bb-9f3d-43e0-8a53-21f5f4bf18c0/iec-60364-6-2016">https://standards.iteh.ai/catalog/standards/iec/a24425bb-9f3d-43e0-8a53-21f5f4bf18c0/iec-60364-6-2016</a>. Metadata resmi edisi ke-2 IEC 60364-6:2016, penggantian edisi 2006, dan koreksi COR1:2017.</li>
   <li><strong>[S9]</strong> IEC 60364-4-42:2024 (Edition 4.0) — Part 4-42: Protection against thermal effects — <a href="https://webstore.iec.ch/en/publication/65121">https://webstore.iec.ch/en/publication/65121</a>. Edisi ke-4 terbit 22 November 2024; Klausul 425 proteksi kebakaran akibat arus gangguan dan Klausul 427 proteksi busur internal rakitan.</li>
-  <li><strong>[S10]</strong> IEC 60364-4-43:2008 / 2023 — Part 4-43: Protection against overcurrent — <a href="https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf">https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf</a>. Syarat koordinasi proteksi beban lebih IB ≤ In ≤ IZ dan I2 ≤ 1,45 x IZ serta proteksi hubung singkat.</li>
+  <li><strong>[S10]</strong> IEC 60364-4-43:2008 (sampel PDF; edisi 2023 merupakan pemutakhiran lanjutan) — Part 4-43: Protection against overcurrent — <a href="https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf">https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf</a>. Syarat koordinasi proteksi beban lebih IB ≤ In ≤ IZ dan I2 ≤ 1,45 x IZ serta proteksi hubung singkat.</li>
   <li><strong>[S11]</strong> Schneider Electric Electrical Installation Guide — Sizing of Protective Earthing Conductor (IEC 60364-5-54) — <a href="https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor">https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor</a>. Metode tabel sederhana dan persamaan adiabatik S = sqrt(I^2 * t) / k beserta nilai faktor k PVC/XLPE tembaga dan aluminium.</li>
   <li><strong>[S12]</strong> IEC 60364-8-1:2019 (Edition 2.0) — Part 8-1: Functional aspects — Energy efficiency — <a href="https://blog.se.com/infrastructure-and-grid/power-management-metering-monitoring-power-quality/2022/02/14/iec-60364-8-12019-state-of-the-art-for-energy-efficiency-in-electrical-installation/">https://blog.se.com/infrastructure-and-grid/power-management-metering-monitoring-power-quality/2022/02/14/iec-60364-8-12019-state-of-the-art-for-energy-efficiency-in-electrical-installation/</a>. Kelas efisiensi energi EE0 hingga EE5 dengan 23 parameter pada 5 kategori tanpa mengorbankan keselamatan dan keandalan.</li>
 </ul>
