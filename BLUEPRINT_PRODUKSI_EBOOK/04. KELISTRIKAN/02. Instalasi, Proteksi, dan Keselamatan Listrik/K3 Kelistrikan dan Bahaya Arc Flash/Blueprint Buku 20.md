@@ -2,3961 +2,1604 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> Kapan hot work diizinkan; permit requirements (EEWP); barricade; insulated tools; live-line working tegangan rendah; standar NFPA 70E-2024 Article 130. TIDAK membahas live-line di transmisi (dibahas di bidang 04 KELISTRIKAN, rumpun Transmisi dan Distribusi). Rincian perhitungan studi energi insiden (Buku 17), spesifikasi lengkap APD arc flash (Buku 18), prosedur LOTO lengkap (Buku 19), dan investigasi insiden lanjutan (Buku 21) dirujuk silang tanpa duplikasi.</p>
+<p><strong>Catatan:</strong> Blueprint Produksi Ebook Bidang 04 (KELISTRIKAN) — Cabang Instalasi, Proteksi, dan Keselamatan Listrik, Rumpun K3 Kelistrikan dan Bahaya Arc Flash (Buku 20).</p>
+
+<p><strong>Batas Cakupan:</strong> Kapan pekerjaan bertegangan (<em>energized work</em>) diizinkan (justifikasi <em>greater hazard</em>, <em>infeasibility</em>, dan evaluasi tegangan di bawah 50 V); arsitektur <em>Energized Electrical Work Permit</em> (EEWP / Hot Work Permit kelistrikan); batas pendekatan sengatan listrik AC (<em>Limited &amp; Restricted Approach Boundary</em>); <em>Job Safety Plan</em> &amp; <em>job briefing</em>; barikade, tanda peringatan, dan peran <em>safety attendant</em>; perkakas tangan berinsulasi (IEC 60900:2018 &amp; ASTM F1505-16(2026)), selimut/pelindung kaku/karpet isolasi, detektor tegangan &amp; tongkat isolasi; diagnostik &amp; pengukuran aman pada panel gedung/industri; metode kerja bertegangan non-transmisi (EN 50110-1:2023); pengendalian benda konduktif &amp; jarak saluran udara fasilitas (OSHA 29 CFR 1910.333(c)(3) &amp; 1926.1408); sistem DC/baterai/PV; regulasi Indonesia (Permenaker No. 12 Tahun 2015, Permenaker No. 33 Tahun 2015, PUIL 2020); kualifikasi &amp; pelatihan; kesiapsiagaan darurat (<em>contact release</em>); faktor manusia &amp; <em>Stop-Work Authority</em>; serta audit program berkelanjutan. TIDAK membahas <em>live-line working</em> saluran udara transmisi tegangan tinggi/ekstra tinggi (rumpun Transmisi dan Distribusi), fisiologi sengatan listrik &amp; tegangan sentuh/langkah (Buku 16), perhitungan energi insiden <em>arc flash</em> IEEE 1584 (Buku 17), spesifikasi desain/uji material APD sarung tangan &amp; pakaian <em>arc-rated</em> (Buku 18), prosedur rinci penguncian LOTO 7 langkah &amp; verifikasi <em>zero energy</em> (Buku 19), serta investigasi kecelakaan / <em>Root Cause Analysis</em> (Buku 21).</p>
 
 <details>
-<summary><h2>Bab 1: Landasan Filosofi Kerja Aman dan Hierarki Pengendalian Risiko Kelistrikan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menetapkan prinsip bahwa pekerjaan tanpa tegangan merupakan pilihan utama dan pekerjaan bertegangan memerlukan justifikasi serta pengendalian risiko yang terdokumentasi. Kerangka NFPA 70E perlu diterapkan bersama peraturan K3 kelistrikan Indonesia dan prosedur perusahaan yang berlaku.</p>
+<summary><h2>Bab 1: Prinsip Dasar Pekerjaan Bertegangan dan Prioritas De-energisasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan fondasi normatif bahwa bekerja dalam keadaan padam (Electrically Safe Work Condition) adalah aturan baku utama, sedangkan pekerjaan bertegangan (energized electrical work) hanya menjadi pengecualian terakhir yang terkendali.</p>
 
   <details>
-  <summary><h3>A. Kondisi Kerja Aman Secara Elektrik dan LOTO Tujuh Langkah</h3></summary>
-
+  <summary><h3>A. Hierarki Pengendalian Risiko Kelistrikan Menurut NFPA 70E-2024</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan eliminasi bahaya melalui de-energisasi sebagai prioritas pertama sebelum substitusi, rekayasa, administrasi, dan APD.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengarahkan personel menetapkan kondisi kerja aman secara elektrik (ESWC) sebelum menyentuh bagian konduktif yang berpotensi bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Identifikasi seluruh sumber energi listrik dan kemungkinan umpan balik, termasuk sumber tersimpan.</li>
-    <li>Hentikan beban dengan kendali operasi, lalu buka alat pemutus yang sesuai.</li>
-    <li>Isolasi setiap sumber; jangan mengandalkan tombol kendali sebagai pemutus isolasi.</li>
-    <li>Terapkan LOTO: pasang kunci dan label pada setiap titik isolasi oleh personel berwenang.</li>
-    <li>Lepaskan atau kendalikan energi tersimpan, misalnya dengan mengosongkan kapasitor sesuai prosedur.</li>
-    <li>Verifikasi alat uji pada sumber yang diketahui bertegangan, uji setiap konduktor terhadap konduktor lain dan tanah, lalu uji ulang alat pada sumber bertegangan.</li>
-    <li>Pasang pembumian sementara bila diwajibkan oleh penilaian risiko atau prosedur, dan lindungi dari bagian bertegangan yang berdekatan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ESWC adalah keadaan ketika konduktor atau bagian rangkaian telah diputus dari sumber, dikunci atau diberi tanda, diuji untuk memastikan tidak bertegangan, dan bila perlu dibumikan sementara.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan kerja: identifikasi → henti-beban → isolasi → LOTO → kendalikan energi tersimpan → uji-tidak-bertegangan → pembumian/pengamanan sesuai kebutuhan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum mengganti komponen panel, teknisi menelusuri sumber normal dan cadangan, mengisolasi keduanya, memasang kunci pribadi, lalu melakukan uji-tegang-uji pada titik kerja. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 1.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>LOTO tidak membuktikan ketiadaan tegangan dengan sendirinya; pengujian harus dilakukan menggunakan alat yang sesuai dan oleh personel kompeten. Ikuti prosedur fasilitas dan ketentuan setempat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Batas Cakupan buku dan mengantar ke Bab 1.B. Sumber: NFPA 70E-2024 Pasal 110.5(H)(3), Pasal 120.5, dan Pasal 130.2(A)(4); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap lampu indikator padam atau pemutus terbuka sebagai bukti tunggal bahwa rangkaian bebas tegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan skenario kerja panel ke enam tingkat hierarki pengendalian risiko listrik NFPA 70E-2024 Pasal 110.5(H)(3).</p>
+  <h4>Poin bahasan</h4><p>Eliminasi (mematikan &amp; mengisolasi sumber), substitusi (penurunan tegangan/energi), kontrol rekayasa (interlock, barrier, remote racking), kesadaran &amp; peringatan, kontrol administratif (EEWP, SOP, job briefing), serta APD (lapis pertahanan terakhir).</p>
+  <h4>Definisi &amp; notasi</h4><p>ESWC (Electrically Safe Work Condition): kondisi konduktor/sirkuit telah diputus dari sumber, dikunci/dilabel, diuji ketiadaan tegangan, dan dibumikan sementara bila perlu. Hierarki risiko disimbolkan H1 (eliminasi) hingga H6 (APD).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penetapan kontrol: (1) identifikasi sumber energi utama dan sekunder di atas 50 V AC/DC; (2) uji kelayakan H1 (ESWC); (3) jika H1 gagal dibuktikan layak, evaluasi H2–H3 sebelum menyusun H4–H5; (4) APD (H6) wajib melengkapi, bukan menggantikan kontrol di atasnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggantian kontaktor 3-fasa 400 V AC pada panel pompa pendingin cadangan (standby) dengan beban paralel aktif. H1 dapat dijalankan dengan mengisolasi breaker cabang pompa cadangan (tanpa menghentikan proses). Latihan: Susun matriks H1–H6 untuk tugas penggantian fuse holder pada busbar 380 V AC di ruang utility. Sumber: NFPA 70E-2024, Art. 110.5(H)(3).</p>
+  <h4>Batas Cakupan</h4><p>Membahas prinsip hierarki kerja bertegangan; tidak membahas perhitungan energi insiden arc flash (Buku 17) maupun spesifikasi material sarung tangan dan pakaian arc-rated (Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual bagi Bab 2 (justifikasi pengecualian) dan Bab 3 (struktur izin EEWP).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap penggunaan APD berating tinggi sudah memadai untuk langsung bekerja bertegangan tanpa memeriksa opsi eliminasi terlebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>B. Hierarki Pengendalian Risiko Kelistrikan</h3></summary>
-
+  <summary><h3>B. Konsep Electrically Safe Work Condition (ESWC) sebagai Kondisi Default</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kewajiban memutus daya pada tegangan kerja 50 V atau lebih sebelum tangan atau alat melintasi batas pendekatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menerapkan urutan pengendalian risiko dengan mengutamakan tindakan yang mengurangi bahaya sebelum mengandalkan perilaku dan APD.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E 110.5(H)(3) mencantumkan eliminasi, substitusi, pengendalian rekayasa, peringatan, pengendalian administratif, dan APD.</li>
-    <li>Eliminasi dicapai dengan membuat bagian listrik bebas tegangan sebelum pekerjaan dimulai.</li>
-    <li>Substitusi dapat berupa pemilihan peralatan atau proses dengan bahaya listrik lebih rendah bila layak secara teknis.</li>
-    <li>Pengendalian rekayasa mencakup interlock, penghalang, atau perangkat pembatas energi yang sesuai desain.</li>
-    <li>Peringatan, prosedur, pelatihan, izin, dan APD melengkapi pengendalian yang lebih tinggi; semuanya harus sesuai penilaian risiko.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hierarki pengendalian adalah urutan prioritas pemilihan metode untuk mengurangi risiko, dari penghilangan bahaya hingga perlindungan individual.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan prioritas: eliminasi &gt; substitusi &gt; rekayasa &gt; peringatan &gt; administratif &gt; APD.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Alih-alih membuka panel bertegangan untuk inspeksi, perusahaan menjadwalkan penghentian, mengisolasi sumber, dan melakukan inspeksi dalam ESWC. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 1.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Urutan tersebut bukan alasan untuk melewati penilaian risiko; kombinasi pengendalian dapat diperlukan. APD tidak menghilangkan sumber bahaya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.A dan mengantar ke Bab 1.C. Sumber: NFPA 70E-2024 Pasal 110.5(H)(3), Pasal 120.5, dan Pasal 130.2(A)(4); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih sarung tangan atau pakaian arc-rated sebagai pengganti isolasi sumber yang dapat dilakukan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kondisi pemicu yang mewajibkan penetapan ESWC sebelum pekerjaan dimulai.</p>
+  <h4>Poin bahasan</h4><p>Ambang wajib ESWC (≥ 50 V AC rms atau DC setara), interaksi normal vs tidak normal dengan peralatan tertutup, pemicu paparan bagian bertegangan terbuka, tanggung jawab pemberi kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_n = tegangan nominal sistem fasa-ke-fasa (V); LAB = Limited Approach Boundary (m atau ft). Kondisi wajib ESWC aktif bila U_n ≥ 50 V DAN (pekerja masuk LAB ATAU berinteraksi dengan peralatan berpelindung dengan peningkatan peluang cedera arc flash).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi pra-kerja 3 langkah: (1) ukur/verifikasi tegangan nominal dari diagram satu garis (SLD); (2) pastikan apakah tugas memerlukan pembukaan pintu atau penutup berpelindung; (3) jika U_n ≥ 50 V dan syarat pemicu terpenuhi, wajib jadwalkan ESWC kecuali masuk pengecualian Bab 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel penerangan kantor 220/380 V AC yang akan ditambah MCB cabang baru memiliki U_n = 380 V ≥ 50 V dan mengharuskan pelepasan pelat penutup depan (dead-front), sehingga ESWC wajib diberlakukan. Latihan: Evaluasi apakah penggantian modul kontrol PLC 24 V DC pada catu daya terisolasi wajib ESWC penuh. Sumber: NFPA 70E-2024, Art. 110.2 &amp; 120.5.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan pemicu administratif ESWC; prosedur praktis penguncian/pelabelan 7 langkah dibahas tuntas di Buku 19 (LOTO).</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan Bab 4 (Shock Boundaries) dan Buku 19 (Prosedur LOTO).</p>
+  <h4>Kesalahan umum</h4><p>Mengira panel tertutup yang terlihat rapi bebas dari pemicu ESWC ketika teknisi akan menarik/mendorong laci MCC (racking).</p>
   </details>
 
   <details>
-  <summary><h3>C. Pembedaan Bahaya Sengatan, Arc Flash, dan Arc Blast</h3></summary>
-
+  <summary><h3>C. Kualifikasi Personel: Qualified Person vs Unqualified Person</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kewenangan hukum, pelatihan teknis, dan batas akses antara personel berkualifikasi dan non-kualifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan mekanisme cedera agar penilaian risiko dan pengendalian tidak hanya berfokus pada satu jenis bahaya listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sengatan listrik terjadi saat arus melewati tubuh melalui kontak atau jalur konduktif; akibatnya bergantung pada arus, lintasan, durasi, dan kondisi tubuh.</li>
-    <li>Arc flash adalah pelepasan energi termal dari busur listrik yang dapat menyebabkan luka bakar dan penyalaan pakaian.</li>
-    <li>Arc blast adalah efek tekanan dan gelombang ledak akibat ekspansi cepat gas panas, disertai potensi serpihan dan kebisingan.</li>
-    <li>Satu kejadian busur dapat menimbulkan bahaya arc flash dan arc blast sekaligus; sengatan dapat terjadi bila pekerja menyentuh bagian bertegangan.</li>
-    <li>Batas pendekatan sengatan dan batas arc flash menggambarkan bahaya berbeda dan tidak saling menggantikan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sengatan berkaitan dengan arus melalui tubuh; arc flash berkaitan dengan energi termal busur; arc blast berkaitan dengan tekanan, suara, dan material yang terlontar akibat busur.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Energi insiden arc flash dipengaruhi konfigurasi, arus gangguan, dan waktu pemutusan; tidak dapat ditentukan hanya dari tegangan nominal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat terjadi gangguan internal panel, pekerja di luar batas sengatan tetap dapat terpapar panas busur atau tekanan ledakan bila berada dalam jangkauan dampaknya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 1.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan dan batas arc flash harus menggunakan data sistem serta metode yang sesuai; kategori APD bukan pengganti analisis bahaya atau pengendalian sumber.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.B dan mengantar ke Bab 1.D. Sumber: NFPA 70E-2024 Pasal 110.5(H)(3), Pasal 120.5, dan Pasal 130.2(A)(4); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap tidak ada risiko sengatan berarti tidak ada risiko arc flash, atau menyamakan batas arc flash dengan batas pendekatan sengatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi apakah seorang teknisi memenuhi kriteria Qualified Person untuk jenis peralatan tertentu.</p>
+  <h4>Poin bahasan</h4><p>Kriteria Qualified Person (keahlian konstruksi &amp; operasi, pelatihan identifikasi bahaya, keterampilan teknik pencegahan), sifat spesifik peralatan (equipment-specific qualification), larangan masuk bagi Unqualified Person.</p>
+  <h4>Definisi &amp; notasi</h4><p>Status kualifikasi Q = fungsi(T_eq, S_haz, P_ver), di mana T_eq = pelatihan peralatan spesifik, S_haz = kemampuan mengenali bahaya listrik &amp; batas jarak, P_ver = bukti profisiensi terdokumentasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kualifikasi: (1) cek catatan pelatihan spesifik tegangan/merek switchgear; (2) verifikasi kemampuan membaca SLD dan membedakan bagian bertegangan terbuka dari bagian netral/bumi; (3) pastikan sertifikasi kompetensi aktif sebelum menandatangani EEWP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi maintenance yang terlatih pada panel distribusi 400 V AC tidak otomatis menjadi Qualified Person untuk kubikel tegangan menengah 20 kV tanpa pelatihan switching dan deteksi tegangan khusus. Latihan: Daftar 4 pertanyaan uji kompetensi lisan sebelum mengizinkan kontraktor eksternal membuka panel SDP. Sumber: NFPA 70E-2024, Art. 100 &amp; 110.6(A); OSHA 29 CFR 1910.332.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada definisi kewenangan kerja bertegangan; kurikulum pelatihan tahunan dan audit retensi dibahas rinci pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat wajib setiap tanda tangan persetujuan pada Bab 3 dan penunjukan pengawas di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap masa kerja bertahun-tahun atau gelar sarjana teknik otomatis setara dengan status Qualified Person.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kondisi Operasi Normal Menurut NFPA 70E 130.2(A)(4)</h3></summary>
-
+  <summary><h3>D. Ambang Tegangan 50 V dan Pengecualian Sumber Berenergi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menilai mengapa batas 50 V ditetapkan sekaligus mengevaluasi risiko busur/ledakan pada baterai dan rangkaian arus besar di bawah 50 V.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai apakah pengoperasian peralatan dalam kondisi tertentu dapat dilakukan tanpa izin kerja bertegangan berdasarkan kriteria operasi normal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E 130.2(A)(4) mengatur bahwa pengoperasian peralatan listrik dalam kondisi normal tidak mensyaratkan EEWP.</li>
-    <li>Kondisi normal mensyaratkan peralatan dipasang dengan benar dan dipelihara dengan benar.</li>
-    <li>Peralatan harus digunakan sesuai petunjuk dan peringkat yang ditetapkan pabrikan.</li>
-    <li>Pintu dan penutup harus tertutup dan terkunci; seluruh penutup harus terpasang dan terpasang dengan aman.</li>
-    <li>Tidak boleh ada bukti kegagalan yang akan segera terjadi, seperti kerusakan, suara abnormal, atau tanda panas yang nyata.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kondisi operasi normal adalah keadaan ketika seluruh kriteria pemasangan, pemeliharaan, penggunaan, penutupan, dan tidak adanya indikasi kegagalan segera terpenuhi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Normal hanya bila seluruh kriteria terpenuhi: pemasangan benar ∧ pemeliharaan benar ∧ penggunaan sesuai ∧ pintu/penutup aman ∧ tidak ada indikasi kegagalan segera.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Mengoperasikan pemutus dari luar panel tertutup yang terpelihara dan tidak menunjukkan kerusakan dapat memenuhi kriteria operasi normal; membuka panel untuk pemeriksaan bukan tindakan yang sama. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 1.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengecualian untuk operasi normal tidak otomatis mengizinkan pekerjaan pada bagian bertegangan yang terbuka. Kondisi abnormal memerlukan evaluasi dan pengendalian sebelum tindakan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.C dan mengantar ke Bab 1.E. Sumber: NFPA 70E-2024 Pasal 110.5(H)(3), Pasal 120.5, dan Pasal 130.2(A)(4); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menafsirkan 130.2(A)(4) sebagai izin umum untuk bekerja pada peralatan bertegangan selama panel masih dapat dioperasikan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung potensi daya hubung singkat pada sistem di bawah 50 V untuk menilai apakah kerja bertegangan aman.</p>
+  <h4>Poin bahasan</h4><p>Ambang tegangan sentuh kering 50 V AC, risiko luka bakar akibat arus hubung singkat tinggi pada baterai 12 V/24 V/48 V DC, peran arus lebih dan kapasitansi sumber.</p>
+  <h4>Definisi &amp; notasi</h4><p>I_sc = V_bat / R_int (A); P_max = V_bat² / (4 × R_int) (W). Meski V_bat di bawah 50 V, jika P_max atau energi hubung singkat memicu percikan/ledakan, kontrol kerja bertegangan tetap wajib.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi di bawah 50 V: (1) periksa tegangan terbuka dan kapasitas Ah/CCA sumber; (2) hitung atau baca rating arus hubung singkat pabrikan; (3) tinjau keberadaan proteksi arus lebih di antara sumber dan pekerja; (4) dokumentasikan kesimpulan bebas risiko luka bakar sebelum melepas sarung tangan/izin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bank baterai UPS 48 V DC dengan resistansi internal total 0,008 Ω menghasilkan arus hubung singkat teoritis I_sc = 48 / 0,008 = 6.000 A (P_max = 72 kW) — sangat berbahaya jika kunci pas logam menjembatani kutub. Latihan: Hitung I_sc untuk aki truk 24 V DC beresistansi internal 0,012 Ω dan tentukan apakah perkakas berinsulasi wajib dipakai. Sumber: NFPA 70E-2024, Art. 130.2(A)(3).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisiologi arus ambang fibrilasi jantung (sudah dibahas di Buku 16).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat penilaian sistem DC dan baterai pada Bab 14 serta pemilihan perkakas di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan seluruh rangkaian di bawah 50 V selalu aman disentuh dengan perkakas logam telanjang tanpa melihat kapasitas arus sumber.</p>
   </details>
 
   <details>
-  <summary><h3>E. Akuntabilitas Manajemen dan Stop-Work Authority</h3></summary>
-
+  <summary><h3>E. Kedudukan Hot Work Permit dalam Sistem Manajemen K3 Listrik</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan izin kerja bertegangan listrik (EEWP) ke dalam struktur permit-to-work (PTW) industri yang lebih luas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan tanggung jawab organisasi dan kewenangan pekerja untuk menghentikan pekerjaan ketika pengendalian bahaya tidak memadai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Manajemen menyediakan kebijakan keselamatan listrik, personel kompeten, pelatihan, alat uji terkalibrasi, APD, serta waktu dan sumber daya untuk bekerja aman.</li>
-    <li>Pemberi kerja memastikan penilaian bahaya, prosedur LOTO, izin yang diwajibkan, dan koordinasi antarpekerja tersedia sebelum pekerjaan dimulai.</li>
-    <li>Pekerja berwenang menghentikan atau menolak pekerjaan jika kondisi lapangan menyimpang dari rencana atau bahaya belum dikendalikan.</li>
-    <li>Pengawas menindaklanjuti penghentian dengan mengamankan area, menilai ulang risiko, memperbaiki pengendalian, dan menyetujui mulai kembali secara jelas.</li>
-    <li>Akuntabilitas mencakup pencatatan keputusan, perubahan lingkup, kondisi tidak aman, dan tindakan korektif tanpa pembalasan terhadap pelapor yang bertindak dengan iktikad baik.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Stop-Work Authority adalah kewenangan dan kewajiban praktis untuk menghentikan pekerjaan saat terdapat kondisi tidak aman, perubahan risiko, atau ketidakpastian pengendalian.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai kembali hanya setelah: bahaya dinilai ulang + pengendalian diverifikasi + personel diberi pengarahan + otorisasi diberikan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi menghentikan pekerjaan ketika diagram satu garis tidak sesuai dengan panel aktual; pengawas memverifikasi sumber, memperbarui isolasi, dan melakukan pengarahan ulang sebelum pekerjaan dilanjutkan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 1.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kewenangan menghentikan pekerjaan tidak menggantikan kewajiban pengusaha memenuhi peraturan K3 dan tidak memberi wewenang kepada personel yang tidak kompeten untuk melakukan pekerjaan listrik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1.D dan mengantar ke Bab 2. Sumber: NFPA 70E-2024 Pasal 110.5(H)(3), Pasal 120.5, dan Pasal 130.2(A)(4); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mendorong penyelesaian target dengan tetap bekerja meskipun isolasi, data sistem, atau kondisi peralatan belum terverifikasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan cakupan EEWP dari izin kerja panas pengelasan (Hot Work Permit api terbuka) dan izin ruang terbatas.</p>
+  <h4>Poin bahasan</h4><p>Istilah EEWP vs Hot Work Permit kelistrikan, integrasi dengan PTW harian, potensi bahaya simultan (confined space, bekerja di ketinggian, atmosfer mudah meledak).</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko gabungan R_total = maks(R_listrik, R_lingkungan) + interaksi. EEWP hanya mencakup kontrol energi listrik; bahaya lain memerlukan izin pendamping.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur integrasi PTW: (1) identifikasi bahaya utama dan sekunder; (2) terbitkan EEWP sebagai izin inti kelistrikan; (3) tautkan nomor izin pendamping (mis. Working at Height) di lembar yang sama; (4) tetapkan satu PIC koordinasi sebelum eksekusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pekerjaan inspeksi terminasi busbar di atas tangga dalam ruangan gardu berventilasi terbatas memerlukan EEWP sekaligus izin kerja ketinggian, namun tidak menggunakan formulir Hot Work pengelasan (api terbuka). Latihan: Petakan izin apa saja yang perlu digabung saat menguji relai di platform setinggi 2,5 m. Sumber: NFPA 70E-2024, Art. 130.2(B); OSHA 29 CFR 1910.333.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada tata kelola izin listrik di gedung dan industri; rincian regulasi SMK3 nasional dibahas di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 1 menuju Bab 3 (elemen wajib EEWP) dan Bab 19 (studi kasus terpadu).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan formulir izin kerja panas las/gerinda standar untuk menggantikan EEWP sehingga kolom batas pendekatan dan penilaian risiko listrik hilang.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Kriteria Justifikasi: Kapan Hot Work Benar-Benar Diizinkan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menetapkan bahwa pekerjaan pada bagian bertegangan merupakan pengecualian setelah bahaya penghilangan tegangan dan kelayakan metode kerja dinilai. Justifikasi harus spesifik terhadap tugas, peralatan, dan kondisi instalasi; gangguan produksi saja tidak cukup.</p>
+<summary><h2>Bab 2: Justifikasi Teknis dan Pengecualian Pekerjaan Bertegangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan kriteria ketat dan bukti tertulis yang diwajibkan standar agar suatu tugas secara hukum dan teknis boleh dikerjakan dalam keadaan bertegangan.</p>
 
   <details>
-  <summary><h3>A. Uji greater hazard menurut OSHA 1910.333</h3></summary>
-
+  <summary><h3>A. Kriteria Greater Hazard (Peningkatan Bahaya Akibat Pemadaman)</h3></summary>
+  <p><strong>Catatan:</strong> Membahas definisi, contoh sah, dan batas penyalahgunaan alasan peningkatan bahaya menurut NFPA 70E-2024 Pasal 130.2(A)(1).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai apakah penghilangan tegangan menimbulkan bahaya tambahan atau peningkatan bahaya yang nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>OSHA 1910.333(a)(1) mensyaratkan bagian bertegangan yang akan dikerjakan dibuat tidak bertegangan, kecuali pemberi kerja dapat menunjukkan deenergizing menimbulkan bahaya tambahan atau lebih besar.</li>
-    <li>Contoh yang dapat dipertimbangkan ialah pemutusan yang mengganggu perangkat pendukung kehidupan atau sistem alarm darurat; penilaian harus membuktikan konsekuensi keselamatan, bukan sekadar ketidaknyamanan.</li>
-    <li>Bahaya kerja saat bertegangan tetap harus dinilai, termasuk sengatan, arc flash, energi insiden, batas pendekatan, dan kemampuan pekerja.</li>
-    <li>Catat kondisi, bukti, alternatif, persetujuan, dan pengendalian dalam analisis risiko serta izin kerja yang berlaku.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Greater hazard adalah bahaya tambahan atau peningkatan bahaya yang dapat dibuktikan sebagai akibat penghilangan tegangan, bukan sekadar biaya atau keterlambatan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan = bukti bahaya akibat deenergizing dibandingkan dengan risiko kerja bertegangan; tidak ada perbandingan yang dapat menggantikan pengendalian wajib.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pemutusan pasokan pada sistem yang menopang fungsi keselamatan kritis dapat memerlukan kajian greater hazard; keputusan wajib didukung analisis sistem dan rencana mitigasi. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 2.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengecualian ini tidak menghapus kewajiban membatasi paparan, menggunakan pekerja berkualifikasi, atau menerapkan prosedur dan PPE sesuai penilaian bahaya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1 dan mengantar ke Bab 2.B. Sumber: NFPA 70E-2024 Pasal 130.2(A)(1)–(3); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua penghentian produksi atau hilangnya layanan pelanggan sebagai greater hazard.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan risiko keselamatan jiwa akibat pemadaman dari sekadar kerugian finansial produksi.</p>
+  <h4>Poin bahasan</h4><p>Additional hazards / increased risk, contoh sah (life-support, ventilasi area berbahaya, sistem alarm darurat/sprinkler), batasan ketidaknyamanan operasional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji justifikasi G_H: terpenuhi jika D_risk(padam) lebih dari D_risk(bertegangan), dengan D_risk diukur pada cedera/kematian manusia atau bahaya lingkungan kritis, bukan biaya downtime.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur validasi Greater Hazard: (1) identifikasi sistem keselamatan jiwa/kritis yang terdampak; (2) periksa ketersediaan sumber cadangan (UPS/genset/bypass); (3) jika bypass aman tidak ada, catat dampak spesifik pada kolom justifikasi EEWP dan mintakan pengesahan manajemen senior.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mematikan panel utama ICU rumah sakit tanpa adanya transfer ke genset cadangan yang berfungsi memenuhi kriteria Greater Hazard. Sebaliknya, takut menurunkan target produksi harian pabrik plastik bukan Greater Hazard. Latihan: Nilai 3 skenario (pompa pemadam kebakaran, oven pengering roti, ventilasi gudang amonia) terhadap kriteria 130.2(A)(1). Sumber: NFPA 70E-2024, Art. 130.2(A)(1); OSHA 29 CFR 1910.333(a)(1).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi klausul pengecualian; proses penandatanganan izin dibahas di Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat utama sebelum melanjutkan pengisian kolom 3 pada EEWP di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menerima alasan 'manajemen produksi menolak shutdown' sebagai justifikasi sah Greater Hazard.</p>
   </details>
 
   <details>
-  <summary><h3>B. Infeasibilitas diagnostik yang terbatas</h3></summary>
-
+  <summary><h3>B. Kriteria Infeasibility (Ketidaklayakan Teknis dalam Keadaan Padam)</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas kondisi desain peralatan atau keterbatasan operasi yang membuat suatu tugas secara teknis mustahil dilakukan tanpa tegangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan pengujian yang memang memerlukan energi dari pekerjaan yang hanya lebih mudah dilakukan saat rangkaian hidup.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>OSHA 1910.333(a)(1) mengakui keterbatasan desain atau operasional peralatan sebagai dasar yang dapat membuat deenergizing tidak layak untuk tugas tertentu.</li>
-    <li>Pengukuran diagnostik yang memerlukan kondisi operasi bertegangan harus dirumuskan sebagai tugas sempit: titik ukur, parameter, durasi, alat, dan personel.</li>
-    <li>Sebelum pengukuran, telaah apakah fungsi yang sama dapat diperoleh melalui sensor tetap, data historis, pengujian saat shutdown, atau metode alternatif yang lebih aman.</li>
-    <li>Justifikasi berlaku hanya untuk langkah diagnostik yang memerlukan energi; perbaikan, penggantian, dan langkah lanjutan dilakukan setelah isolasi bila memungkinkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Infeasibilitas diagnostik adalah keterbatasan teknis yang dapat dibuktikan ketika hasil pengukuran tertentu tidak dapat diperoleh dengan peralatan tidak bertegangan atau metode alternatif yang layak.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ruang lingkup izin = langkah diagnostik yang benar-benar memerlukan tegangan; pekerjaan di luar langkah itu tidak tercakup.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengukuran tegangan pada terminal saat kondisi operasi tertentu dapat memerlukan suplai aktif; membuka sambungan untuk mengganti komponen tidak otomatis menjadi diagnostik. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 2.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kebutuhan menghindari waktu henti, kemudahan akses, atau preferensi teknisi bukan bukti infeasibilitas teknis.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.A dan mengantar ke Bab 2.C. Sumber: NFPA 70E-2024 Pasal 130.2(A)(1)–(3); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperluas izin pengukuran menjadi izin umum untuk memperbaiki panel dalam keadaan bertegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memisahkan tugas yang benar-benar infeasible dari tugas yang sebenarnya dapat dikerjakan padam dengan perencanaan lebih baik.</p>
+  <h4>Poin bahasan</h4><p>Infeasibility due to equipment design or operational limitations, contoh diagnostik/start-up/troubleshooting, pengujian sirkuit hidup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi I_F = benar bila output fungsi yang diukur (tegangan fasa, arus beban, sinyal kontrol) secara fisik bernilai nol saat sumber diputus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah uji Infeasibility: (1) uraikan urutan teknis pekerjaan; (2) tandai langkah mana yang wajib bertegangan (mis. ukur tegangan terminal) dan langkah mana yang bisa dipadamkan (mis. mengencangkan baut lug); (3) pisahkan kedua langkah agar tidak seluruh pekerjaan dilakukan bertegangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Melakukan pengukuran urutan fasa dan tegangan output VFD saat motor beban berjalan bersifat infeasible dalam keadaan padam; namun penggantian kabel jumper atau pengencangan baut terminal motor wajib dilakukan padam. Latihan: Pecah prosedur penggantian kontaktor bermasalah menjadi fase bertegangan (diagnostik) dan fase padam (penggantian mekanis). Sumber: NFPA 70E-2024, Art. 130.2(A)(2).</p>
+  <h4>Batas Cakupan</h4><p>Menilai aspek kelayakan teknis; tata cara aman penggunaan multimeter CAT III/IV diuraikan pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan pengecualian EEWP pada Bab 3 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan perbaikan fisik (membongkar terminal) bertegangan hanya karena tahap pencarian gangguan sebelumnya dilakukan bertegangan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Tegangan di bawah 50 V dan energi baterai DC</h3></summary>
-
+  <summary><h3>C. Batas Pengecualian untuk Tegangan di Bawah 50 V dengan Energi Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan penilaian risiko termal dan busur pada sistem ekstra-rendah agar pengecualian 130.2(A)(3) tidak disalahgunakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah penggunaan ambang tegangan sebagai satu-satunya ukuran bahaya pada rangkaian DC berenergi tinggi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Nilai di bawah 50 V tidak dengan sendirinya membuktikan bahwa pekerjaan aman; nilai tegangan harus dibaca bersama kemampuan sumber memasok arus, energi tersimpan, dan kondisi gangguan.</li>
-    <li>Baterai DC dapat memasok arus hubung singkat yang besar, sehingga hubungan singkat pada alat atau konduktor dapat menyebabkan pemanasan, luka bakar, percikan, atau busur.</li>
-    <li>Identifikasi jumlah sel, tegangan sistem, kapasitas dan arus gangguan yang tersedia, proteksi, serta kemungkinan arus balik sebelum memilih metode kerja.</li>
-    <li>Isolasi sumber, cegah hubungan singkat, gunakan alat dan PPE sesuai analisis risiko, serta ikuti prosedur khusus baterai.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ambang 50 V merupakan nilai tegangan, bukan ukuran lengkap energi yang tersedia atau tingkat bahaya busur pada sumber DC.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Energi tersimpan ideal kapasitor: E = ½CV²; untuk baterai, evaluasi arus gangguan dan data pabrikan—tegangan saja tidak cukup untuk menentukan risiko.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rangkaian baterai 48 V dapat tetap berisiko bila mampu memasok arus gangguan tinggi; gunakan data pabrikan dan desain proteksi, bukan asumsi aman berdasarkan angka 48 V. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 2.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan menerapkan ambang tegangan sebagai izin otomatis untuk bekerja bertegangan; hasil penilaian harus mempertimbangkan arus, energi, konfigurasi, dan paparan aktual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.B dan mengantar ke Bab 2.D. Sumber: NFPA 70E-2024 Pasal 130.2(A)(1)–(3); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa setiap sumber di bawah 50 V bebas bahaya sengatan, busur, atau luka bakar.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan alasan mengizinkan atau menolak kerja bertegangan pada sistem 12–48 V DC/AC.</p>
+  <h4>Poin bahasan</h4><p>Kapasitas sumber, proteksi arus lebih hulu (OCPD), paparan luka bakar listrik atau ledakan akibat busur energi tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gangguan perkiraan E_f = I_sc² × R_fault × t_clear (J). Pengecualian di bawah 50 V gugur jika E_f berisiko menimbulkan percikan logam cair atau luka bakar kontak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) identifikasi sumber (trafo daya kecil vs bank baterai/superkapasitor); (2) verifikasi kurva trip MCB/fuse pengaman hulu; (3) jika tidak ada pembatasan arus yang aman, perlakukan sebagai pekerjaan bertegangan yang membutuhkan kontrol alat berinsulasi dan pelindung mata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Catu daya kontrol 24 V DC berkapasitas 5 A dengan MCB 6 A terproteksi arus pendek aman dari ledakan busur; sebaliknya busbar baterai telekomunikasi 48 V DC 1.000 Ah tanpa fuse per modul wajib memakai perkakas terisolasi penuh. Latihan: Bandingkan risiko antara trafo bel 12 V 20 VA dan bank baterai lithium 48 V 200 Ah. Sumber: NFPA 70E-2024, Art. 130.2(A)(3).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada syarat pengecualian izin; prosedur detail manajemen array PV/baterai dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan analisis ambang 50 V pada Bab 1 Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan batas 'aman dari kejut listrik' dengan 'aman dari luka bakar busur atau percikan baterai'.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kerugian produksi bukan justifikasi</h3></summary>
-
+  <summary><h3>D. Dokumentasi Pembuktian dan Analisis Alternatif Pemadaman Parsial</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara menyusun alternatif teknis seperti jadwal akhir pekan, pemadaman per-feeder, atau genset sementara sebelum mengajukan EEWP.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memisahkan alasan operasional dari kriteria keselamatan yang membolehkan pengecualian kerja bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kehilangan produksi, biaya shutdown, target waktu, dan ketidaknyamanan pelanggan tidak dengan sendirinya memenuhi kriteria greater hazard OSHA 1910.333(a)(1).</li>
-    <li>Ajukan alternatif seperti pemadaman terencana, isolasi bagian yang lebih kecil, pemindahan beban, redundansi, atau penjadwalan ulang.</li>
-    <li>Jika ada konsekuensi keselamatan nyata dari pemutusan, dokumentasikan mekanisme bahayanya, siapa yang terpapar, durasi, dan mitigasi alternatif.</li>
-    <li>Pemberi izin harus menolak justifikasi yang hanya menyebut dampak finansial tanpa bukti bahaya keselamatan atau infeasibilitas teknis.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kerugian produksi adalah dampak operasional atau ekonomi akibat penghentian; dampak itu bukan dengan sendirinya dasar keselamatan untuk bekerja pada bagian bertegangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Biaya downtime ≠ bukti greater hazard; evaluasi harus membandingkan bahaya keselamatan yang terukur dan alternatif pengendalian.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menghindari kehilangan satu giliran produksi saja tidak membenarkan penggantian pemutus bertegangan jika pekerjaan dapat dilakukan setelah isolasi terencana. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 2.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Dampak operasi dapat menjadi konteks perencanaan, tetapi tidak menggantikan pembuktian kriteria pengecualian dan pengendalian risiko.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.C dan mengantar ke Bab 2.E. Sumber: NFPA 70E-2024 Pasal 130.2(A)(1)–(3); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencatat “produksi tidak boleh berhenti” sebagai satu-satunya alasan izin kerja bertegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel perbandingan opsi pemadaman parsial sebagai lampiran penolakan atau persetujuan kerja bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Partial de-energization, temporary power/bypass, scheduled outage window, matriks analisis biaya-risiko yang sah secara K3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip mitigasi bertahap: P_outage = (skala pemadaman minimum) × (durasi terpendek). Selama opsi bypass/pemadaman lokal tersedia dengan risiko wajar, EEWP wajib ditolak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan bukti alternatif: (1) petakan SLD untuk mengidentifikasi isolasi tingkat cabang/sub-panel; (2) periksa kemungkinan pemasangan genset sementara atau transfer beban; (3) dokumentasikan alasan teknis mengapa setiap opsi alternatif tidak dapat memitigasi risiko keselamatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat panel SDP lantai 2 perlu penggantian MCCB utama 400 A, daripada bekerja bertegangan, fasilitas menyewa genset 100 kVA sementara untuk menjaga server tetap menyala dan menjadwalkan pemadaman Minggu pagi. Latihan: Rancang 2 opsi alternatif pemadaman untuk perbaikan busbar incoming gedung perkantoran. Sumber: NFPA 70E-2024, Art. 130.2(A) &amp; 110.5(H).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung ROI finansial rinci perusahaan; fokus pada pembuktian kelayakan teknis K3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dokumen pendukung sebelum persetujuan manajemen pada Bab 3 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengajukan EEWP tanpa memeriksa apakah pemadaman per-seksi atau pergeseran jadwal shift akhir pekan memungkinkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pohon keputusan: tarik kabel, MCB, dan CT</h3></summary>
-
+  <summary><h3>E. Kriteria Penolakan Permohonan Kerja Bertegangan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan situasi red-flag ketika pejabat K3 atau manajer wajib menolak EEWP secara tegas demi keselamatan jiwa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengarahkan pemilihan metode isolasi atau pengujian berdasarkan komponen dan fungsi yang dikerjakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mulai dengan identifikasi sumber, semua jalur suplai dan umpan balik, fungsi rangkaian, serta batas kerja; terapkan prosedur isolasi dan verifikasi ketiadaan tegangan bila tugas memungkinkan.</li>
-    <li>Kabel: jika tugasnya menarik atau mengganti kabel, isolasi kedua ujung dan sumber terkait, cegah energisasi ulang, lalu verifikasi sebelum menyentuh konduktor.</li>
-    <li>MCB: jika tugasnya melepas atau mengganti MCB, deenergize bagian terkait sesuai desain; posisi OFF pada MCB bukan bukti bahwa terminal masuk atau bagian berdekatan bebas tegangan.</li>
-    <li>CT: jangan membuka sekunder CT saat primer berarus; gunakan blok terminal shorting yang dirancang untuk CT sebelum melepas meter atau kabel sekunder, sesuai prosedur pabrikan.</li>
-    <li>Jika diagnosis mengharuskan pengukuran saat bertegangan, batasi izin hanya pada pengukuran tersebut; jika syarat keselamatan tidak dapat dipenuhi, hentikan pekerjaan dan rencanakan shutdown.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pohon keputusan adalah urutan pemeriksaan yang mengutamakan deenergizing dan membatasi pekerjaan bertegangan pada kebutuhan teknis yang dapat dibuktikan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan: identifikasi → nilai alternatif → isolasi dan verifikasi bila layak → jika tidak layak, dokumentasikan pengecualian → kendalikan paparan → kerjakan dalam batas izin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mengganti kabel sekunder CT, amankan sekunder dengan blok shorting yang sesuai sebelum membuka sambungan; jangan menarik kabel sekunder CT berarus tanpa prosedur tersebut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 2.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian isolasi, verifikasi, dan shorting CT harus mengikuti diagram, spesifikasi pabrikan, serta prosedur fasilitas; pohon ini bukan pengganti instruksi kerja setempat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.D dan mengantar ke Bab 3. Sumber: NFPA 70E-2024 Pasal 130.2(A)(1)–(3); OSHA 29 CFR 1910.333(a)(1).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap MCB OFF mengisolasi seluruh panel atau melepas kabel sekunder CT sama dengan membuka rangkaian biasa.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali minimal lima alasan absolut penolakan izin kerja bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Red-flag rejection criteria: alasan ekonomi murni, energi insiden melampaui batas perlindungan, personel tidak berkualifikasi, tidak ada rencana tanggap darurat, kondisi ruang kerja basah/sempit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan izin K = TOLAK apabila satu saja syarat kritis bernilai FALSE: K = (J_sah ∧ Q_ok ∧ A_ok ∧ E_ok ∧ L_ok).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penolakan terdokumentasi: (1) centang syarat kritis yang gagal pada formulir EEWP; (2) tuliskan tindakan perbaikan yang diperlukan (mis. wajib jadwalkan shutdown atau tunjuk personel berlisensi); (3) tanda tangani kolom penolakan dan simpan dalam arsip audit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Permohonan pengencangan baut terminal ACB 2.500 A saat bertegangan dengan alasan 'hanya memakan waktu 5 menit dan pabrik sedang kejar target ekspor' wajib ditolak karena gagal di syarat J_sah (justifikasi sah). Latihan: Buat surat balasan penolakan 1 paragraf yang profesional untuk permohonan EEWP tidak sah. Sumber: OSHA 29 CFR 1910.333(a)(1); NFPA 70E-2024, Art. 130.2(B).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas penolakan izin; aspek psikologi tekanan jadwal dibahas lebih dalam di Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke studi kasus penolakan pada Bab 19 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui EEWP dengan syarat verbal 'hati-hati saja' ketika data arus hubung singkat atau kesiapan peralatan belum terverifikasi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pengecualian Energized Electrical Work Permit (Exemptions) dan Batasannya</h2></summary>
-
-<p><strong>Catatan:</strong> NFPA 70E-2024 §130.2(B) menetapkan keadaan tertentu ketika Energized Electrical Work Permit (EEWP) tidak diwajibkan; pengecualian ini bukan izin umum untuk bekerja pada peralatan bertegangan. Penentuan tetap bergantung pada tugas aktual, batas pendekatan, bahaya, dan praktik kerja aman yang berlaku.</p>
+<summary><h2>Bab 3: Arsitektur Energized Electrical Work Permit (EEWP / Hot Work Permit)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah secara menyeluruh kesembilan elemen wajib formulir EEWP sesuai NFPA 70E-2024 Pasal 130.2(B), pengecualian izin, siklus persetujuan, penghentian sementara, hingga audit pengarsipan.</p>
 
   <details>
-  <summary><h3>A. Pengukuran Tegangan, Pengujian, dan Troubleshooting</h3></summary>
-
+  <summary><h3>A. Sembilan Elemen Wajib EEWP Menurut NFPA 70E-2024 Pasal 130.2(B)</h3></summary>
+  <p><strong>Catatan:</strong> Menjabarkan setiap kolom wajib agar tidak ada informasi bahaya atau tanda tangan otorisasi yang hilang pada formulir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan kapan tugas diagnostik dapat dilakukan tanpa EEWP dan syarat keselamatannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E-2024 §130.2(B)(3) mengecualikan pengujian, troubleshooting, dan pengukuran tegangan dari kewajiban EEWP.</li>
-    <li>Pengecualian hanya berlaku untuk aktivitas diagnostik yang dinyatakan; pekerjaan perbaikan atau modifikasi bukan otomatis bagian darinya.</li>
-    <li>Tetap lakukan penilaian risiko kejut dan arc flash serta gunakan prosedur, alat ukur, dan APD yang sesuai.</li>
-    <li>Alat ukur dan probe harus memiliki rating yang sesuai dengan tegangan serta lingkungan listrik yang diuji.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Troubleshooting adalah pemeriksaan untuk menemukan penyebab gangguan; pengukuran tegangan adalah penggunaan alat ukur untuk mengetahui beda potensial pada titik uji.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan terukur: V = ΔV. Persamaan ini tidak menggantikan penilaian risiko atau pemilihan rating alat dan APD.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi berkualifikasi mengukur tegangan pada titik uji panel untuk mengidentifikasi sumber gangguan, dengan batas kerja dan APD ditetapkan melalui penilaian risiko. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 3.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengecualian EEWP tidak menghapus kewajiban mengikuti praktik kerja aman. Jika lingkup berkembang menjadi penggantian komponen atau pekerjaan lain, evaluasi ulang kebutuhan EEWP sebelum melanjutkan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2 dan mengantar ke Bab 3.B. Sumber: NFPA 70E-2024 Pasal 130.2(B)(3) (pengecualian izin EEWP); OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap seluruh pekerjaan pada panel bertegangan sebagai troubleshooting hanya karena pekerjaan diawali dengan pengukuran.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang atau mengaudit kelengkapan formulir EEWP perusahaan terhadap 9 elemen wajib standar.</p>
+  <h4>Poin bahasan</h4><p>1) Deskripsi sirkuit &amp; lokasi; 2) deskripsi pekerjaan; 3) justifikasi bertegangan; 4) praktik kerja aman; 5) hasil shock risk assessment (tegangan, LAB, RAB, APD kejut); 6) hasil arc flash risk assessment (energi/kategori, AFB, APD); 7) sarana pembatasan akses; 8) bukti job briefing; 9) tanda tangan persetujuan otoritas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelengkapan formulir C_EEWP = (jumlah elemen terisi valid / 9) × 100%. Standar mensyaratkan C_EEWP = 100% sebelum pekerjaan dimulai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Checklist audit formulir: (1) pastikan lokasi merujuk tag peralatan unik di SLD; (2) pastikan kolom 5 &amp; 6 mencantumkan angka batas jarak konkret, bukan tulisan 'sesuai standar'; (3) verifikasi kolom 8 mencantumkan daftar nama hadir job briefing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengisian kolom 5 yang benar tertulis: '400 V AC fasa-ke-fasa; LAB tetap = 1,07 m (3 ft 6 in); RAB = 0,30 m (1 ft 0 in); sarung tangan Class 00 + pelindung kulit'. Latihan: Audit contoh formulir EEWP yang tidak mencantumkan kolom sarana pembatasan akses (barikade) dan lengkapi kolomnya. Sumber: NFPA 70E-2024, Art. 130.2(B)(1)–(9).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung nilai energi insiden arc flash dari IEEE 1584 (dicantumkan dari label/studi Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan keluaran Bab 2 (justifikasi), Bab 4 (batas kejut), Bab 5 (job briefing), dan Bab 6 (barikade).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan kolom 'batas pendekatan' dan 'bukti job briefing' kosong atau diisi tanda strip (-) saat formulir diajukan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Termografi dan Inspeksi Visual di Luar RAB</h3></summary>
-
+  <summary><h3>B. Alur Otorisasi dan Tanda Tangan Persetujuan Berlapis</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan pemisahan fungsi antara pengaju (teknisi/supervisor), penilai teknis/K3, dan pemberi persetujuan manajemen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan inspeksi tanpa EEWP dari tindakan yang melibatkan paparan atau pekerjaan pada bagian bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Termografi atau inspeksi visual dapat termasuk pengecualian apabila dilakukan tanpa melintasi Restricted Approach Boundary (RAB) dan tanpa menimbulkan paparan yang dilarang.</li>
-    <li>RAB adalah batas pendekatan ke bagian bertegangan terbuka yang memerlukan tindakan perlindungan terhadap bahaya kejut.</li>
-    <li>Membuka pintu berengsel untuk inspeksi tidak sama dengan melepas penutup yang dibaut.</li>
-    <li>Inspeksi tidak membenarkan menyentuh, menggeser, atau mengubah komponen bertegangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Termografi adalah pemeriksaan pola suhu menggunakan pencitraan inframerah; inspeksi visual adalah pengamatan tanpa kontak dengan bagian bertegangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kondisi pengecualian inspeksi: tugas inspeksi + tidak melintasi RAB + praktik kerja aman. Ini merupakan kriteria keputusan, bukan formula perhitungan bahaya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Petugas mengambil citra inframerah dari posisi aman melalui pintu panel yang dibuka sesuai prosedur, tanpa memasukkan bagian tubuh atau alat melewati RAB. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 3.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jika inspeksi mengharuskan melintasi RAB, mendekati bagian terbuka, atau memerlukan pelepasan pelindung, hentikan dan evaluasi ulang persyaratan izin serta pengendalian bahaya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3.A dan mengantar ke Bab 3.C. Sumber: NFPA 70E-2024 Pasal 130.2(B)(3) (pengecualian izin EEWP); OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan label &#x27;inspeksi&#x27; dengan pengecualian tanpa memeriksa jarak, akses ke bagian terbuka, dan tindakan yang benar-benar dilakukan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun matriks otoritas penandatangan EEWP agar tidak terjadi konflik kepentingan.</p>
+  <h4>Poin bahasan</h4><p>Authorization signature(s), pemohon, supervisor listrik (Qualified PIC), safety officer, facility/plant manager atau pemilik aset.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat persetujuan minimum L_app: 3 pihak independen untuk tegangan rendah ≤ 1 kV; ditambah manajer operasi/direksi situs untuk tegangan menengah lebih dari 1 kV atau lokasi berisiko tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan tanda tangan: (1) teknisi pelaksana mengisi lingkup &amp; risiko teknis; (2) safety officer memverifikasi justifikasi &amp; kelengkapan kontrol lapangan; (3) manajemen yang berwenang memvalidasi dampak bisnis vs keselamatan; (4) tanda tangan sah hanya berlaku untuk lokasi &amp; tanggal yang tercantum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Supervisor pemeliharaan tidak boleh sekaligus menjadi satu-satunya pemberi izin atas pekerjaan yang diajukan oleh timnya sendiri karena menimbulkan konflik kepentingan jadwal. Latihan: Gambar diagram alur tanda tangan EEWP untuk pabrik 24 jam termasuk skenario shift malam. Sumber: NFPA 70E-2024, Art. 130.2(B)(9).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada tata kelola persetujuan internal fasilitas; tidak membahas izin dari inspektur ketenagakerjaan eksternal.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan tanggung jawab hukum K3 nasional di Bab 15 dan akuntabilitas Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tanda tangan digital borongan (pre-signed blank permit) untuk menghemat waktu proses.</p>
   </details>
 
   <details>
-  <summary><h3>C. Akses, Jalur Keluar, dan Housekeeping</h3></summary>
-
+  <summary><h3>C. Pengecualian Kewajiban EEWP Tertulis (Pasal 130.2(B)(3))</h3></summary>
+  <p><strong>Catatan:</strong> Memahami jenis tugas yang tidak wajib formulir EEWP tertulis namun tetap wajib mematuhi praktik kerja aman, APD, dan penilaian risiko.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan kegiatan pendukung tidak disalahartikan sebagai pengecualian bagi pekerjaan listrik bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menjaga akses dan jalur keluar tetap bebas hambatan merupakan pengendalian keselamatan, bukan pengecualian EEWP.</li>
-    <li>Material, kabel sementara, dan alat kerja tidak boleh menghalangi akses ke pemutus atau jalur evakuasi.</li>
-    <li>Housekeeping harus mencegah tersandung, kontak tidak sengaja, dan terhalangnya tindakan darurat.</li>
-    <li>Jika kegiatan housekeeping membawa pekerja atau alat mendekati bagian bertegangan terbuka, lakukan penilaian bahaya dan pengendalian yang sesuai.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Housekeeping adalah pengaturan dan pemeliharaan area kerja agar tetap tertib, bersih, dan tidak menghambat operasi atau evakuasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lebar akses minimum dan ruang kerja ditentukan oleh ketentuan yang berlaku untuk instalasi; tidak ada rumus housekeeping yang menggantikan verifikasi lapangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum pengujian panel, pekerja memindahkan kotak dari jalur keluar tanpa memasuki RAB atau menyentuh bagian bertegangan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 3.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembersihan atau pemindahan benda di dalam area berbahaya bukan otomatis aktivitas bebas izin; hentikan pekerjaan bila pengendalian akses tidak dapat dipertahankan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3.B dan mengantar ke Bab 3.D. Sumber: NFPA 70E-2024 Pasal 130.2(B)(3) (pengecualian izin EEWP); OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pekerjaan yang disebut &#x27;housekeeping&#x27; selalu berisiko rendah, meskipun pekerja harus menjangkau melewati penghalang atau mendekati bagian bertegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan secara akurat kapan tugas cukup memakai job briefing dan kapan wajib EEWP tertulis.</p>
+  <h4>Poin bahasan</h4><p>Exemptions to work permit: testing, troubleshooting, voltage measuring oleh Qualified Person; visual inspection di luar RAB; pemeliharaan rutin thermography/ultrasound tanpa membuka pelindung terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Logika izin: Jika tugas berupa testing, troubleshooting, atau voltage measuring oleh Qualified Person DAN praktik aman terpenuhi, EEWP tertulis dikecualikan, namun Risk Assessment &amp; APD tetap 100% WAJIB.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pohon keputusan pengecualian: (1) apakah pelaksana Qualified Person? jika Tidak, dilarang; (2) apakah tugas murni pengukuran/diagnostik/inspeksi visual di luar RAB? jika Tidak, wajib EEWP; (3) apakah akan melepas/memasang komponen fisik atau melewati RAB untuk kontak mekanis? jika Ya, wajib EEWP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran tegangan 3-fasa menggunakan multimeter CAT III/IV pada terminal keluar MCB yang terbuka dilakukan oleh Qualified Person dikecualikan dari EEWP tertulis, tetapi penggantian kabel fasa yang longgar wajib memakai EEWP tertulis. Latihan: Klasifikasikan 6 tugas panel (termografi IR, ganti fuse, ukur arus clamp, inspeksi visual, tarik breaker, kencangkan baut) ke kolom 'Wajib EEWP' atau 'Dikecualikan'. Sumber: NFPA 70E-2024, Art. 130.2(B)(3).</p>
+  <h4>Batas Cakupan</h4><p>Mengecualikan formulir tertulis semata; tidak membebaskan kewajiban penilaian risiko, barikade, dan APD.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10 (diagnostik/pengukuran) dengan disiplin administrasi Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menyalahartikan 'tidak perlu EEWP tertulis' sebagai 'boleh dilakukan tanpa sarung tangan isolasi, kacamata, atau job briefing'.</p>
   </details>
 
   <details>
-  <summary><h3>D. Jebakan Melepas Penutup Berbaut</h3></summary>
-
+  <summary><h3>D. Masa Berlaku, Ruang Lingkup Spesifik, dan Perpanjangan Izin</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur batas waktu aktif izin (satu shift/satu tugas) agar risiko kondisi baru terdeteksi sebelum perpanjangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah pelepasan bolted cover diklasifikasikan keliru sebagai inspeksi visual yang dikecualikan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Membuka pintu berengsel dan melepas penutup yang dibaut adalah tindakan berbeda dari sisi paparan.</li>
-    <li>Penutup berbaut dapat menjadi penghalang terhadap bagian bertegangan atau bahaya arc flash; pelepasannya dapat mengubah kondisi paparan.</li>
-    <li>Sebelum melepas penutup, identifikasi apakah pekerjaan memerlukan peralatan tetap bertegangan dan tentukan izin serta pengendalian yang berlaku.</li>
-    <li>Jangan menganggap pengecualian inspeksi berlaku hanya karena tujuan akhirnya adalah melihat bagian dalam peralatan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bolted cover adalah penutup yang dipasang menggunakan baut atau pengikat sejenis, bukan pintu akses berengsel yang dirancang untuk dibuka saat inspeksi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan kerja: tindakan aktual &gt; nama tugas. Bila tindakan menghilangkan penghalang atau membuka akses ke bagian bertegangan, evaluasi ulang bahaya dan kebutuhan EEWP.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pemeriksaan visual melalui pintu berengsel tidak setara dengan melepas baut penutup kompartemen untuk melihat busbar. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 3.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Apabila pelepasan penutup dapat dilakukan dalam kondisi bebas tegangan, utamakan pengendalian tersebut; jika pekerjaan tetap bertegangan, terapkan persyaratan NFPA 70E yang relevan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3.C dan mengantar ke Bab 3.E. Sumber: NFPA 70E-2024 Pasal 130.2(B)(3) (pengecualian izin EEWP); OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kata &#x27;inspeksi&#x27; untuk membenarkan pelepasan penutup berbaut tanpa menilai perubahan penghalang dan paparan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan aturan masa berlaku dan prosedur serah terima izin antar-shift.</p>
+  <h4>Poin bahasan</h4><p>Shift-bound permit validity, single-task scope, larangan izin berlaku mingguan/tahunan (blanket permit), prosedur hand-over &amp; revalidation.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi maksimum T_permit ≤ 1 shift kerja (umumnya 8–12 jam). Jika pekerjaan melampaui batas shift, sisa pekerjaan wajib dihentikan sementara dan izin baru/revalidasi diterbitkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perpanjangan: (1) evaluasi apakah tim pelaksana berganti atau kondisi panel berubah; (2) lakukan job briefing ulang bagi tim baru; (3) verifikasi ulang batas barikade &amp; pencahayaan; (4) tanda tangani kotak revalidasi oleh PIC dan safety officer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: EEWP untuk troubleshooting panel ATS yang dimulai pukul 10.00 dan berakhir pada akhir shift pukul 16.00 tidak boleh dipakai kembali keesokan paginya pada pukul 08.00 tanpa revalidasi ulang. Latihan: Tulis klausul kebijakan masa berlaku EEWP untuk tim maintenance 3 shift. Sumber: NFPA 70E-2024, Art. 130.2(B); praktik terbaik OSHA PTW.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas waktu izin kerja listrik; tidak mengatur lembur ketenagakerjaan.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan manajemen kelelahan pada Bab 18 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menerbitkan 'blanket EEWP' yang berlaku selama 1 bulan penuh untuk seluruh area pabrik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mengendalikan Scope Creep dan Memicu EEWP</h3></summary>
-
+  <summary><h3>E. Pembatalan, Penghentian Sementara (Suspend), dan Kondisi Pemicu</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan mekanisme pembekuan izin secara instan ketika kondisi lapangan menyimpang dari asumsi awal.</p>
   <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyebutkan pemicu pembatalan izin dan langkah pengamanan peralatan saat izin ditangguhkan.</p>
+  <h4>Poin bahasan</h4><p>Permit suspension, alarm darurat fasilitas, perubahan cuaca/kelembapan, ditemukannya kabel rusak atau komponen overheating yang tidak terduga, pelanggaran barikade.</p>
+  <h4>Definisi &amp; notasi</h4><p>Status izin S_permit mencakup Aktif, Ditangguhkan, Dibatalkan, atau Ditutup. Begitu satu pemicu bahaya baru muncul, S_permit otomatis berpindah ke Ditangguhkan/Dibatalkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penangguhan aman: (1) hentikan kontak/pekerjaan dengan tenang; (2) tarik alat menjauh dari batas pendekatan dan pasang ulang penutup sementara bila aman; (3) catat jam dan alasan penangguhan pada formulir; (4) lakukan penilaian ulang sebelum menerbitkan izin baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat tim membuka pintu MDP untuk pengujian, ditemukan asap tipis dan bau resin terbakar dari CT yang tidak tercantum di job safety plan. EEWP wajib dibatalkan seketika dan ruang dievakuasi. Latihan: Susun skenario latihan 5 menit bagi attendant untuk memicu suspend izin saat pekerja non-listrik menerobos barikade. Sumber: NFPA 70E-2024, Art. 110.3 &amp; 130.2(B).</p>
+  <h4>Batas Cakupan</h4><p>Menangani penghentian izin kerja; protokol penyelamatan korban sengatan dibahas di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan wewenang Stop-Work pada Bab 18 Subbab B ke mekanisme formal dokumen.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan pekerjaan tetap berjalan meski alarm kebakaran gedung berbunyi atau ditemukan kondisi busbar abnormal.</p>
+  </details>
 
-  <h4>Tujuan</h4>
-  <p>Menetapkan titik evaluasi ulang saat pekerjaan pengecualian berkembang menjadi pekerjaan bertegangan yang memerlukan izin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ruang lingkup harus menjelaskan tugas, titik kerja, kondisi peralatan, dan batas tindakan yang diizinkan.</li>
-    <li>Perubahan dari pengukuran ke perbaikan, penyesuaian, atau pelepasan pelindung memerlukan penilaian ulang sebelum tindakan dilakukan.</li>
-    <li>EEWP diperlukan ketika pekerjaan bertegangan tidak termasuk pengecualian yang berlaku dan memenuhi kriteria izin dalam NFPA 70E §130.2(B).</li>
-    <li>Catat alasan pekerjaan tidak dapat dilakukan dalam kondisi bebas tegangan, bahaya yang dinilai, dan langkah pengendalian sesuai persyaratan izin.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Scope creep adalah perluasan tugas di luar ruang lingkup yang telah dinilai dan disetujui.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika tugas berubah: berhenti → evaluasi bahaya dan kondisi energi → tentukan pengecualian atau EEWP → lanjut hanya setelah otorisasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengukuran diagnostik yang semula dikecualikan beralih menjadi pengencangan sambungan di dalam panel; pekerjaan dihentikan untuk menetapkan ulang metode kerja dan kebutuhan EEWP. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 3.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengecualian untuk satu langkah tidak otomatis mencakup langkah berikutnya. Status kualifikasi pekerja juga tidak menggantikan otorisasi, penilaian risiko, atau persyaratan izin.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3.D dan mengantar ke Bab 4. Sumber: NFPA 70E-2024 Pasal 130.2(B)(3) (pengecualian izin EEWP); OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Meneruskan pekerjaan karena formulir awal menyebut troubleshooting, walaupun tindakan aktual telah berubah menjadi pekerjaan pada komponen.</p>
+  <details>
+  <summary><h3>F. Pengarsipan, Retensi Rekaman, dan Keterlacakan Audit EEWP</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur penyimpanan salinan fisik maupun digital EEWP sebagai bukti kepatuhan regulasi dan bahan pembelajaran insiden.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang sistem indeks dan retensi arsip EEWP yang siap diperiksa auditor eksternal.</p>
+  <h4>Poin bahasan</h4><p>Close-out sign-off, nomor seri izin unik, log izin terpusat, masa retensi dokumen (umumnya minimal 1–5 tahun sesuai kebijakan/regulasi lokal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Skema penomoran: EEWP-[YYYY]-[BLN]-[LOK]-[URUT], mis. EEWP-2026-12-MDP01-004. Keterlacakan 100% mensyaratkan setiap izin terbuka ditutup atau dibatalkan dalam log.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penutupan &amp; arsip: (1) verifikasi penutup panel terpasang kembali dan barikade dibersihkan; (2) tanda tangani close-out oleh PIC; (3) pindai formulir fisik beserta foto kondisi akhir; (4) simpan di folder terkendali dan perbarui KPI bulanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pabrik menyimpan log EEWP 3 tahun terakhir dan menemukan bahwa 62% izin bertegangan sebenarnya diajukan untuk 2 panel tua yang sering bermasalah, menjadi dasar pengajuan anggaran peremajaan panel. Latihan: Rancang 6 kolom wajib pada register digital pelacakan EEWP. Sumber: NFPA 70E-2024, Art. 110.5(M) (auditing); Permenaker No. 12 Tahun 2015.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tata cara investigasi kecelakaan formal atau root cause analysis (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung bagi audit program &amp; KPI keselamatan pada Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Membuang formulir EEWP setelah pekerjaan selesai tanpa melakukan pencatatan penutupan atau analisis tren.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Struktur, Isi Wajib, dan Alur Persetujuan Energized Electrical Work Permit (EEWP)</h2></summary>
-
-<p><strong>Catatan:</strong> EEWP mendokumentasikan alasan pekerjaan pada bagian bertegangan tidak dapat dilakukan dalam kondisi aman tanpa tegangan, serta cara mengendalikan risiko kejut dan arc flash. Formulir ini melengkapi prosedur isolasi energi dan izin kerja setempat; EEWP bukan pengganti keduanya.</p>
+<summary><h2>Bab 4: Batas Pendekatan Sengatan Listrik (Shock Approach Boundaries)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan tabel batas pendekatan sengatan listrik AC menurut NFPA 70E-2024 Tabel 130.4(E)(a) ke dalam ukuran jarak metrik praktis, aturan akses, serta tata cara penandaan di ruang panel.</p>
 
   <details>
-  <summary><h3>A. Bagian I: Deskripsi pekerjaan dan justifikasi</h3></summary>
-
+  <summary><h3>A. Limited Approach Boundary (LAB): Konduktor Tetap vs Bergerak</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan jarak bahaya sengatan untuk bagian sirkuit tetap (busbar, terminal MCCB) dan konduktor terbuka bergerak (kabel gantung).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencatat batas pekerjaan, kondisi peralatan, alasan pekerjaan harus dilakukan saat bertegangan, serta alternatif yang telah dievaluasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Identifikasi fasilitas, panel atau peralatan, tegangan nominal, sumber energi, diagram satu garis dan titik kerja; batasi lingkup secara spesifik.</li>
-    <li>Uraikan tugas, urutan kerja, alat, personel berkualifikasi, kondisi operasi, serta dampak pekerjaan terhadap proses dan peralatan.</li>
-    <li>Nyatakan alasan pekerjaan bertegangan dan bukti bahwa kondisi bebas tegangan menimbulkan bahaya tambahan atau tidak memungkinkan pekerjaan dilakukan; kenyamanan, biaya, dan jadwal bukan justifikasi keselamatan.</li>
-    <li>Lampirkan metode kerja, analisis risiko, gambar atau foto area, prosedur isolasi untuk bagian yang tidak dikerjakan, serta rencana tanggap darurat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>EEWP adalah izin tertulis untuk pekerjaan tertentu pada konduktor atau bagian rangkaian yang masih bertegangan, ketika persyaratan standar dan kebijakan perusahaan mengharuskan izin tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria keputusan: pekerjaan bertegangan hanya dipertimbangkan jika de-energizing menimbulkan bahaya tambahan atau secara teknis tidak memungkinkan; jika tidak, de-energize, verifikasi bebas tegangan, dan terapkan penguncian serta pelabelan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengukuran diagnostik pada terminal panel yang harus beroperasi untuk memperoleh data gangguan; permit mencatat titik ukur, alasan kebutuhan energi, alat ukur, personel, dan penghalang akses. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengujian, pemecahan masalah, atau pengukuran yang memenuhi pengecualian dalam NFPA 70E tidak otomatis memerlukan EEWP menurut ketentuan izin tersebut; kebijakan perusahaan dapat menetapkan persyaratan lebih ketat. Jangan memperluas izin ke tugas atau peralatan lain.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 3 dan mengantar ke Bab 4.B. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis alasan umum seperti “operasi harus tetap berjalan” tanpa evaluasi bahaya, alternatif de-energizing, dan batas kerja yang dapat diverifikasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membaca nilai LAB dari Tabel 130.4(E)(a) untuk rentang tegangan AC gedung dan industri.</p>
+  <h4>Poin bahasan</h4><p>Exposed fixed circuit part, exposed movable conductor, tegangan nominal AC fasa-ke-fasa (50–150 V, 151–750 V, 751 V–15 kV, 15,1–36 kV).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai LAB AC: 50–150 V (tetap 3 ft 6 in / 1,07 m; bergerak 10 ft / 3,05 m); 151–750 V (tetap 3 ft 6 in / 1,07 m; bergerak 10 ft / 3,05 m); 751 V–15 kV (tetap 5 ft 0 in / 1,52 m; bergerak 10 ft / 3,05 m); 15,1–36 kV (tetap 6 ft 0 in / 1,83 m; bergerak 10 ft / 3,05 m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan LAB: (1) identifikasi tegangan AC fasa-ke-fasa tertinggi di kompartemen; (2) klasifikasikan konduktor sebagai tetap atau bergerak; (3) ambil nilai jarak dari tabel; (4) jika terdapat dua level tegangan dalam satu kabinet, pakai jarak terbesar (terkonservatif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel distribusi 208 V atau 400 V AC 3-fasa dengan busbar tetap berada pada baris 151–750 V sehingga LAB = 3 ft 6 in (~1,07 m, lazim dibulatkan ke atas menjadi 1,1 m di lapangan). Untuk kubikel 12,47 kV tetap, LAB = 5 ft 0 in (~1,52 m). Latihan: Tentukan LAB untuk panel pompa 380 V dan kubikel MV 20 kV. Sumber: NFPA 70E-2024, Table 130.4(E)(a).</p>
+  <h4>Batas Cakupan</h4><p>Membahas batas bahaya kejut listrik (shock boundaries); tidak menghitung Arc Flash Boundary 1,2 cal/cm² (Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Menjadi parameter dasar pengisian kolom 5 EEWP (Bab 3) dan penempatan barikade (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan jarak LAB 1,1 m untuk pekerjaan di dekat konduktor udara yang dapat bergoyang tertiup angin.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bagian II: Asesmen bahaya kejut listrik</h3></summary>
-
+  <summary><h3>B. Restricted Approach Boundary (RAB) dan Persyaratan Kontak Dekat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan zona peningkatan risiko loncatan/kejut listrik tempat pekerja wajib menggunakan pelindung isolasi dan menghindari gerakan tak disengaja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan batas pendekatan, paparan personel, dan pengendalian untuk mencegah kontak dengan bagian bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Catat tegangan nominal, bagian bertegangan terbuka, kemungkinan kontak langsung atau tidak langsung, kondisi isolasi, kelembapan, ruang gerak, dan jalur keluar.</li>
-    <li>Tentukan batas pendekatan kejut berdasarkan tegangan dan tabel yang berlaku; tandai batas pada area kerja dan kendalikan akses personel tidak berkualifikasi.</li>
-    <li>Dokumentasikan sarung tangan isolasi sesuai kelas tegangan, pelindung kulit bila diperlukan, alat berisolasi, alas atau penghalang, serta inspeksi sebelum penggunaan.</li>
-    <li>Verifikasi kompetensi personel untuk tugas dan tingkat tegangan tersebut; tetapkan komunikasi, pengawasan, dan tindakan bila terjadi kondisi tidak aman.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas pendekatan adalah jarak keselamatan yang digunakan untuk membatasi paparan terhadap bagian bertegangan; batas dan prosedur ditentukan menurut standar yang diadopsi serta kondisi instalasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan kerja maksimum sarung tangan yang dipilih harus sekurang-kurangnya sama dengan tegangan maksimum yang mungkin dikenakan pada sarung tangan; gunakan kelas dan metode uji sesuai standar yang berlaku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk panel 480 V, asesor mencatat tegangan aktual dan bagian terbuka, menetapkan batas dari tabel yang sesuai, lalu menentukan sarung tangan dan pelindung yang berperingkat sesuai tegangan serta risiko mekanis. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mengasumsikan nilai jarak dari tabel untuk satu sistem berlaku pada sistem lain. Tabel 130.4(E)(a) yang dirujuk memuat batas pendekatan terkait kejut; penetapan akhir wajib merujuk edisi NFPA 70E yang diadopsi dan data instalasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4.A dan mengantar ke Bab 4.C. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih sarung tangan hanya berdasarkan tegangan nominal, tanpa memeriksa tegangan maksimum, kelas, kondisi fisik, tanggal uji, dan kebutuhan pelindung kulit.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan jarak RAB untuk setiap kelas tegangan AC dan menjelaskan syarat masuknya.</p>
+  <h4>Poin bahasan</h4><p>Restricted Approach Boundary (RAB), 'Avoid contact', perlindungan bagian tubuh dan objek konduktif, gerakan terkontrol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai RAB AC (fasa-ke-fasa): 50–150 V = Avoid contact; 151–750 V = 1 ft 0 in (0,30 m); 751 V–15 kV = 2 ft 2 in (0,66 m); 15,1–36 kV = 2 ft 7 in (0,79 m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat melintasi RAB: (1) dilakukan hanya oleh Qualified Person; (2) terdapat dokumen rencana/prosedur &amp; EEWP (kecuali pengecualian 130.2(B)(3)); (3) memakai APD isolasi sesuai tegangan dan/atau menyekat bagian bertegangan di dekatnya; (4) jaga jarak ujung benda konduktif agar tidak lebih dekat dari RAB tanpa perlindungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mengukur terminal MCB 380 V AC dengan probe sepanjang 12 cm, tangan teknisi berada sekitar 15–20 cm dari busbar (kurang dari RAB 0,30 m). Karena melewati RAB, sarung tangan isolasi Class 00 dan perkakas berinsulasi wajib digunakan. Latihan: Tentukan RAB untuk sistem 13,8 kV AC dan hitung jarak aman minimum untuk gagang alat logam telanjang. Sumber: NFPA 70E-2024, Art. 130.4(G) &amp; Table 130.4(E)(a).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas metode pengujian dielektrik ulang sarung tangan (Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan Bab 7 (perkakas berinsulasi) dan Bab 8 (cover-up sementara).</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan ujung siku, lengan kemeja, atau klip sabuk lebih dekat dari RAB sambil fokus menatap layar multimeter.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bagian II: Asesmen arc flash dan pengendalian paparan</h3></summary>
-
+  <summary><h3>C. Aturan Akses Lintas Batas untuk Personel Terkualifikasi dan Tidak Terkualifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan larangan keras dan pengecualian pendampingan ketika pekerja non-listrik perlu melewati ruang berbatasan dengan panel terbuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai bahaya termal arc flash dan menentukan batas serta perlindungan yang sesuai untuk tugas yang diizinkan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Catat metode analisis, arus gangguan, waktu pemutusan perangkat proteksi, jarak kerja, konfigurasi peralatan, label arc flash, dan tanggal kaji ulang.</li>
-    <li>Tetapkan arc flash boundary serta energi insiden pada jarak kerja, atau gunakan metode kategori PPE hanya bila seluruh kondisi dan batas metode tabel terpenuhi.</li>
-    <li>Tentukan pakaian dan PPE arc-rated berdasarkan energi insiden atau kategori yang sah; koordinasikan dengan perlindungan kejut, pelindung wajah, pendengaran, dan perlindungan tubuh.</li>
-    <li>Periksa kondisi perangkat proteksi, pintu dan penutup, kemungkinan kegagalan komponen, posisi tubuh, penghalang, serta jalur evakuasi; hentikan pekerjaan bila kondisi aktual menyimpang dari analisis.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Arc flash boundary adalah jarak dari sumber bahaya arc flash tempat energi insiden mencapai ambang luka bakar tingkat dua menurut metode yang digunakan; batas ini bukan pengganti batas pendekatan kejut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Energi insiden hasil analisis ditulis dalam cal/cm² pada jarak kerja. Rating arc PPE harus memenuhi energi insiden yang diperkirakan pada jarak tersebut; jangan mencampur metode energi insiden dengan kategori PPE secara selektif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika label menunjukkan energi insiden 8 cal/cm² pada jarak kerja yang dinyatakan, permit merujuk analisis dan mensyaratkan PPE arc-rated dengan rating yang memenuhi nilai itu, selain PPE kejut yang sesuai. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tabel 130.7(C)(15)(c) hanya berlaku pada kondisi penggunaan dan batas yang dicantumkan dalam standar; jangan menetapkan kategori PPE dari tegangan saja atau menganggap angka kategori sebagai energi insiden hasil studi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4.B dan mengantar ke Bab 4.D. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan label yang kedaluwarsa atau konfigurasi proteksi yang telah berubah, atau menyamakan arc flash boundary dengan batas pendekatan kejut.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menegakkan aturan pengawasan eskort bagi tamu, operator, atau pekerja sipil di sekitar panel.</p>
+  <h4>Poin bahasan</h4><p>Aturan pengawasan Unqualified Person, Continuous Escort, larangan mutlak melewati RAB oleh Unqualified Person.</p>
+  <h4>Definisi &amp; notasi</h4><p>Akses A(personel, zona): Unqualified + di luar LAB = Diizinkan (diberi peringatan); Unqualified + antara LAB–RAB = Diizinkan HANYA bila dikawal terus oleh Qualified Person; Unqualified + dalam RAB = DILARANG MUTLAK.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur eskort: (1) beri briefing singkat tentang bahaya &amp; batas fisik; (2) pastikan tamu tidak membawa tangga/batang logam; (3) kawal terus selama berada di dalam LAB tanpa meninggalkan lokasi; (4) segera pandu keluar jika pekerjaan beralih ke tahap berisiko lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Inspektur asuransi non-listrik ingin melihat tata letak bagian dalam panel 400 V AC yang sedang terbuka untuk uji fungsi. Ia boleh melangkah ke dalam LAB (1,1 m) hanya saat dikawal berdampingan oleh Qualified Person, dan tidak boleh mendekat kurang dari 0,30 m (RAB). Latihan: Buat aturan akses 3 zona untuk proyek pengecatan dinding di belakang panel SDP aktif. Sumber: NFPA 70E-2024, Art. 130.4(F) &amp; (G).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas jarak akses; rincian teknis pagar/barikade fisik dijelaskan pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan definisi kualifikasi Bab 1 Subbab C dan pengawasan attendant Bab 6 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Mengizinkan operator produksi atau helper non-listrik memegang senter di sebelah bahu teknisi di dalam zona RAB.</p>
   </details>
 
   <details>
-  <summary><h3>D. Otorisasi berlapis dan pengendalian masa berlaku</h3></summary>
-
+  <summary><h3>D. Konversi Jarak Imperial–Metrik dan Pembulatan Konservatif Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal akibat salah konversi kaki/inci ke sentimeter/meter saat menerapkan NFPA 70E di fasilitas Indonesia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan justifikasi dan pengendalian ditinjau oleh pihak berwenang sebelum pekerjaan dimulai serta tetap sah selama kondisi kerja sesuai permit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Urutan minimum: pemohon atau supervisor menyiapkan permit; personel keselamatan listrik meninjau asesmen; pemilik peralatan atau operasi menyetujui dampak proses; pejabat berwenang memberikan persetujuan akhir sesuai matriks perusahaan.</li>
-    <li>Setiap peninjau mencatat nama, jabatan, tanggal, waktu, keputusan, syarat, dan versi dokumen; persetujuan tidak boleh diberikan sebelum temuan kritis ditutup.</li>
-    <li>Lakukan briefing pra-kerja untuk semua personel terdampak: lingkup, bahaya, batas, PPE, komunikasi, kondisi penghentian, dan respons darurat; catat kehadiran.</li>
-    <li>Tetapkan masa berlaku berdasarkan giliran kerja atau jendela kerja yang disetujui. Hentikan dan evaluasi ulang bila terjadi pergantian personel kunci, perubahan kondisi, alarm, gangguan, atau perubahan lingkup.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Otorisasi berlapis adalah rangkaian telaah dan persetujuan terdokumentasi oleh fungsi yang memiliki tanggung jawab berbeda; tanda tangan tidak mengalihkan tanggung jawab keselamatan pelaksana.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Status permit = disetujui hanya jika seluruh persetujuan wajib lengkap dan seluruh prasyarat berstatus terpenuhi; satu prasyarat kritis yang belum terpenuhi berarti status ditahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Permit disetujui untuk satu panel dan satu giliran kerja; setelah gangguan proteksi atau pergantian metode ukur, pekerjaan dihentikan dan permit ditinjau ulang sebelum dimulai kembali. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>NFPA 70E menetapkan persyaratan keselamatan, sedangkan jumlah tingkat persetujuan dan masa berlaku operasional dirinci oleh prosedur perusahaan. Jangan menganggap izin tetap berlaku tanpa batas atau dapat dipindahtangankan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4.C dan mengantar ke Bab 4.E. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengizinkan pekerjaan dimulai saat tanda tangan belum lengkap, mengubah lingkup secara lisan, atau memperpanjang izin tanpa verifikasi ulang kondisi lapangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi seluruh jarak batas dengan faktor tepat dan menerapkan pembulatan ke atas yang aman.</p>
+  <h4>Poin bahasan</h4><p>1 ft = 0,3048 m; 1 in = 0,0254 m; aturan conservative rounding up (pembulatan ke atas untuk keamanan).</p>
+  <h4>Definisi &amp; notasi</h4><p>d_m = (ft × 0,3048) + (in × 0,0254). Pembulatan lapangan: d_lap = ceil(d_m × 10) / 10 (dibulatkan ke kelipatan 0,1 m ke atas).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah konversi: (1) ambil nilai kaki dan inci tepat dari tabel standar; (2) hitung nilai eksak dalam meter; (3) bulatkan ke atas ke kelipatan 5 cm atau 10 cm; (4) cantumkan satuan metrik di papan informasi dan meteran lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 ft 6 in = (3 × 0,3048) + (6 × 0,0254) = 0,9144 + 0,1524 = 1,0668 m, dibulatkan aman menjadi 1,10 m. Untuk 2 ft 2 in = 0,6604 m, dibulatkan menjadi 0,70 m. Latihan: Konversi 5 ft 0 in dan 2 ft 7 in ke meter eksak dan nilai pembulatan konservatif lapangan. Sumber: NFPA 70E-2024, Table 130.4(E)(a); konversi SI.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodifikasi nilai standar asli; tetap cantumkan referensi imperial dalam kurung bila diperlukan untuk audit internasional.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung saat menandai pita lantai di Bab 4 Subbab E dan Bab 6 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan 1,067 m ke bawah menjadi 1,0 m sehingga mengurangi margin jarak aman terhadap pekerja.</p>
   </details>
 
   <details>
-  <summary><h3>E. Integrasi SIMOPS, penghentian, dan close-out</h3></summary>
-
+  <summary><h3>E. Penandaan Batas Fisik Sementara pada Lantai Ruang Panel</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan angka batas pendekatan menjadi penandaan visual jelas di lantai sebelum penutup panel dibuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengendalikan interaksi EEWP dengan pekerjaan simultan serta memastikan peralatan dan area dikembalikan ke kondisi operasi yang terkendali.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Telaah SIMOPS untuk konflik energi, akses, pekerjaan panas, pengangkatan, pengujian, pemadaman, dan aktivitas yang dapat mengubah kondisi panel atau jalur evakuasi.</li>
-    <li>Tetapkan pemilik koordinasi, batas zona, jadwal, komunikasi antarizin, urutan kerja, serta larangan aktivitas yang mengganggu penghalang atau akses darurat.</li>
-    <li>Hentikan pekerjaan jika terjadi perubahan kondisi, hilang komunikasi, pelindung rusak, alarm atau gangguan, PPE tidak tersedia, atau pekerja memasuki batas tanpa otorisasi; amankan area dan beri tahu pemegang izin.</li>
-    <li>Pada close-out, hitung personel dan alat, lepaskan sambungan uji dengan metode aman, pastikan penutup terpasang, catat anomali, serahkan status kepada operasi, dan tutup izin dengan waktu serta tanda tangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>SIMOPS adalah kegiatan simultan di area atau sistem yang dapat saling memengaruhi bahaya, pengendalian, akses, maupun kesiapan tanggap darurat.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Izin ditutup setelah: pekerjaan dihentikan, area diperiksa, personel dan alat terhitung, kondisi diserahkan kepada pemilik operasi, serta rekaman close-out lengkap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengujian panel bertegangan ditunda ketika pekerjaan pengangkatan menghalangi jalur keluar atau dapat mengganggu penghalang area; koordinator SIMOPS menjadwalkan ulang dan mendokumentasikan keputusan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Close-out permit tidak dengan sendirinya mengizinkan pengenergian kembali. Pengendalian isolasi energi, pelepasan kunci, dan pemulihan operasi mengikuti prosedur tersendiri yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4.D dan mengantar ke Bab 4.F. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menutup izin hanya berdasarkan selesainya tugas teknis tanpa pemeriksaan area, serah terima, atau rekonsiliasi dengan izin kerja terkait.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Desain formulir cetak dan e-PTW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membuat formulir yang mudah ditinjau, terlacak, dan tahan terhadap perubahan lingkup tanpa mengaburkan status persetujuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Susun formulir dengan identitas permit dan versi, Bagian I justifikasi, Bagian II asesmen kejut dan arc flash, pengendalian, daftar SIMOPS, otorisasi, briefing, penghentian, dan close-out.</li>
-    <li>Pada formulir cetak, sediakan kolom terpisah untuk nilai, satuan, sumber data, pemeriksa, tanggal, serta pilihan “tidak berlaku” dengan alasan; hindari kotak centang tanpa konteks.</li>
-    <li>Pada e-PTW, gunakan kontrol akses berbasis peran, cap waktu, jejak audit, lampiran terkendali, validasi kolom wajib, status persetujuan, notifikasi kedaluwarsa, dan penguncian versi yang telah disetujui.</li>
-    <li>Tampilkan ringkasan bahaya, batas area, syarat PPE, kontak darurat, masa berlaku, serta kondisi penghentian pada halaman atau layar yang dapat diakses tim lapangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>e-PTW adalah sistem elektronik untuk mengajukan, meninjau, menyetujui, menerbitkan, mengubah status, dan mengarsipkan izin kerja dengan rekaman yang dapat ditelusuri.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelengkapan rekaman = jumlah kolom wajib terisi dan tervalidasi ÷ jumlah seluruh kolom wajib × 100%; penerbitan hanya diizinkan saat seluruh prasyarat keselamatan wajib terpenuhi, bukan sekadar saat persentase tinggi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem menolak penerbitan bila tegangan, batas arc flash, alasan kerja bertegangan, atau persetujuan wajib kosong; perubahan metode membuat revisi baru dan mempertahankan versi sebelumnya pada jejak audit. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 4.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tanda tangan elektronik dan retensi dokumen harus mengikuti ketentuan hukum serta tata kelola perusahaan. Formulir, cetak maupun digital, tidak menggantikan verifikasi lapangan atau pengarahan pekerja.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4.E dan mengantar ke Bab 5. Sumber: NFPA 70E-2024 Pasal 130.2(B)(2) dan Annex J (Energized Electrical Work Permit).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengizinkan revisi tanpa jejak audit, memakai daftar pilihan generik yang tidak sesuai bahaya setempat, atau membuat tampilan lapangan menyembunyikan batas dan syarat penghentian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengukur dan menandai perimeter LAB serta RAB di depan kabinet berjajar (row of switchgear).</p>
+  <h4>Poin bahasan</h4><p>Stand-off distance pengukuran dari titik bertegangan terluar (bukan pintu tertutup), pita lantai kontras, kerucut pembatas, ruang mundur aman (egress).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak garis barikade dari muka panel tertutup: d_total = d_komponen_menjorok + LAB (atau AFB bila lebih besar). Saat ruang panel sempit, pastikan jalur keluar minimum ≥ 0,9 m di belakang teknisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan penandaan: (1) ukur dari tepi terdepan pintu terbuka/busbar menggunakan meteran non-konduktif; (2) tarik garis lurus paralel selebar kompartemen plus sisi samping minimal 0,5 m; (3) tempatkan kerucut/stanchion; (4) sisakan celah akses yang diawasi attendant.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel MCC selebar 1,2 m dengan tegangan 400 V AC (LAB = 1,1 m), pita pengaman dipasang 1,1 m di depan bidang terluar bagian bertegangan, membentang sepanjang 2,2 m (termasuk margin 0,5 m kiri-kanan) bila ruang memungkinkan. Latihan: Sketsa penempatan pita LAB untuk panel sudut di koridor selebar 1,8 m. Sumber: NFPA 70E-2024, Art. 130.7(E)(2).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada geometri penandaan lantai; jenis material barikade dan papan tanda dijelaskan di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan erat dengan Bab 6 (barikade &amp; attendant) dan Bab 13 (jarak alat berat di dekat saluran udara).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur jarak LAB hanya dari tengah pintu tertutup sehingga saat pintu dibuka lebar, jarak efektif di depan pekerja berkurang drastis.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Kualifikasi Personel dan Kewajiban Orang Kedua (Two-Person Requirement)</h2></summary>
-
-<p><strong>Catatan:</strong> Pekerjaan listrik bertegangan menuntut penilaian kompetensi terhadap peralatan dan tugas tertentu, bukan sekadar kepemilikan sertifikat umum. Rencana kerja juga harus menetapkan pengawas atau penolong yang mampu bertindak tanpa memasuki batas bahaya secara tidak terkendali.</p>
+<summary><h2>Bab 5: Perencanaan Keselamatan Kerja (Job Safety Plan) dan Job Briefing</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penyusunan rencana keselamatan kerja tertulis sebelum eksekusi serta mekanisme komunikasi lapangan efektif melalui job briefing dan re-briefing.</p>
 
   <details>
-  <summary><h3>A. Kualifikasi yang Spesifik terhadap Peralatan dan Tugas</h3></summary>
-
+  <summary><h3>A. Penyusunan Job Safety Plan (JSP) Berbasis Risiko Spesifik Tugas</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan rincian urutan langkah, titik bahaya, tegangan, energi, dan langkah pengendalian ke dalam satu lembar JSP operasional.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan bahwa personel yang dinyatakan qualified memiliki kemampuan yang sesuai dengan peralatan, tegangan, dan pekerjaan yang ditugaskan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>OSHA 29 CFR 1910.333(c)(2) membatasi pekerjaan pada bagian bertegangan kepada qualified persons.</li>
-    <li>Kualifikasi mencakup pemahaman teknik pencegahan kejut, penggunaan alat pelindung dan bahan isolasi atau pelindung, serta penggunaan alat berisolasi.</li>
-    <li>Penilaian harus mencakup identifikasi bagian bertegangan yang terbuka dan penentuan tegangan nominal bagian yang berdekatan.</li>
-    <li>Catat jenis peralatan, ruang lingkup tugas, batas kompetensi, dan tanggal verifikasi dalam matriks kualifikasi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Qualified person adalah orang yang memiliki pelatihan dan keterampilan untuk pekerjaan listrik yang diberikan; statusnya tidak otomatis berlaku untuk semua peralatan atau jenis pekerjaan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kualifikasi tugas = kompetensi terverifikasi + kecocokan peralatan + batas tegangan dan bahaya yang dipahami.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi yang dinilai untuk pengujian panel 480 V tidak otomatis dinilai qualified untuk pekerjaan pada switchgear dengan susunan, energi insiden, dan metode kerja berbeda. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 5.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Klausul OSHA tersebut menetapkan syarat kompetensi untuk tugas, bukan izin umum untuk bekerja bertegangan; evaluasi bahaya, prosedur kerja, dan otorisasi tetap diperlukan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 4 dan mengantar ke Bab 5.B. Sumber: NFPA 70E-2024 Pasal 110.6(A)–(C) dan Pasal 130.2; OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap masa kerja, jabatan, atau sertifikat umum sebagai bukti tunggal kualifikasi untuk setiap peralatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis Job Safety Plan singkat dan operasional untuk satu tugas kerja bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Job Safety Plan (NFPA 70E-2024 Art. 110.5(I)), identifikasi bahaya per langkah (step-by-step hazard), penetapan kontrol mitigasi, penentuan PIC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Struktur JSP mencakup Deskripsi Langkah, Bahaya Spesifik, Level Risiko, Kontrol Teknis/Admin, dan Penanggung Jawab. Setiap langkah kritis wajib punya minimal satu kontrol verifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan penyusunan JSP: (1) survei lokasi &amp; verifikasi kesesuaian SLD dengan kondisi fisik; (2) pecah pekerjaan menjadi 5–10 langkah berurutan; (3) cantumkan tegangan, sumber ganda/backfeed, dan batas jarak; (4) tinjau ulang bersama tim sebelum menandatangani EEWP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Langkah 'Melepas sekrup penutup dead-front panel MDP' memiliki bahaya 'jatuh sekrup ke busbar aktif', dengan kontrol 'gunakan obeng bermagnet berinsulasi IEC 60900 dan pegang pelat dengan dua tangan'. Latihan: Lengkapi 3 baris JSP untuk pengukuran tegangan busbar inverter surya 800 V DC. Sumber: NFPA 70E-2024, Art. 110.5(I).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada JSP kelistrikan operasional; tidak menggantikan dokumen HIRADC tahunan tingkat perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dokumen dasar yang dipaparkan dalam job briefing (Subbab B) dan dilampirkan ke EEWP (Bab 3).</p>
+  <h4>Kesalahan umum</h4><p>Menyalin JSP umum tahun lalu tanpa melakukan walkdown langsung ke panel yang akan dikerjakan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Orang Kedua, Pengawasan, dan Posisi Aman</h3></summary>
-
+  <summary><h3>B. Isi Wajib Job Briefing Sebelum Memasuki Batas Pendekatan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan topik inti yang wajib disampaikan secara lisan dan dikonfirmasi pemahamannya oleh seluruh anggota tim.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan fungsi orang kedua sebagai pengawas atau penolong yang siaga dan mampu memanggil bantuan tanpa meningkatkan paparan bahaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tetapkan orang kedua, tugasnya, sarana komunikasi, jalur evakuasi, dan cara menghentikan pekerjaan sebelum pekerjaan dimulai.</li>
-    <li>Untuk pekerjaan yang mensyaratkan pengamat, orang tersebut harus tetap mampu mengamati pekerja dan menjangkau sarana pemutus darurat yang ditetapkan.</li>
-    <li>NFPA blog bertanggal edisi berlaku NFPA 70E-2024 mencantumkan tanggal publikasi yang</li>
-    <li>Rumus posisi standby max(LAB, AFB) dapat dipakai hanya sebagai kriteria rancangan yang harus diverifikasi terhadap edisi NFPA 70E dan prosedur yang berlaku.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>LAB adalah Limited Approach Boundary dan AFB adalah Arc Flash Boundary; max(LAB, AFB) berarti jarak batas yang lebih besar, bukan jarak bebas yang menggantikan penilaian lokasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak minimum standby = max(LAB, AFB), jika kriteria tersebut telah dikonfirmasi oleh dokumen resmi yang berlaku dan penilaian risiko lokasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika LAB = 1,0 m dan AFB = 1,5 m, kriteria tersebut menghasilkan posisi standby sekurang-kurangnya 1,5 m dari sumber bahaya yang menjadi acuan pengukuran. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 5.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan menyatakan rumus atau perubahan NFPA 70E 2026 sebagai ketentuan final tanpa memeriksa publikasi resmi; batas harus ditetapkan untuk konfigurasi kerja aktual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 5.A dan mengantar ke Bab 5.C. Sumber: NFPA 70E-2024 Pasal 110.6(A)–(C) dan Pasal 130.2; OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan standby di luar satu batas tetapi di dalam batas lain, atau memberi tugas tambahan yang mengalihkan perhatian dari fungsi pengawasan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memimpin job briefing 5–10 menit yang mencakup seluruh elemen keselamatan wajib standar.</p>
+  <h4>Poin bahasan</h4><p>Bahaya yang terkait pekerjaan, prosedur kerja yang digunakan, pencegahan khusus, kontrol sumber energi, kebutuhan APD, batas pendekatan, dan rencana darurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar cakupan minimum B_min = 7 poin wajib (bahaya, prosedur, pencegahan khusus, kontrol energi, APD, batas jarak, tanggap darurat). Skor kepatuhan = jumlah poin dibahas / 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pelaksanaan briefing: (1) kumpulkan seluruh anggota tim termasuk attendant; (2) jelaskan SLD dan titik yang bertegangan vs padam; (3) tunjuk lokasi E-Stop, APAR, dan kotak P3K; (4) minta setiap pekerja mengulang satu tanggung jawab utamanya (read-back check).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam briefing pengukuran panel 400 V AC, PIC menegaskan: 'Busbar atas dari trafo tetap hidup, batas barikade 1,1 m, Ahmad memegang probe, Budi berperan sebagai attendant di luar garis dengan tongkat penyelamat'. Latihan: Tulis skrip read-back 3 kalimat untuk memastikan attendant memahami tugasnya. Sumber: NFPA 70E-2024, Art. 110.5(I); OSHA 29 CFR 1910.269(c).</p>
+  <h4>Batas Cakupan</h4><p>Menangani komunikasi pra-kerja; teknik pelepasan korban dalam rencana darurat dijelaskan rinci pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Bukti penyelesaian job briefing dicatat pada elemen ke-8 EEWP (Bab 3 Subbab A).</p>
+  <h4>Kesalahan umum</h4><p>Melakukan job briefing hanya dengan membaca cepat satu paragraf sambil pekerja sibuk membuka kotak perkakas.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pelepasan Korban, CPR, dan AED</h3></summary>
-
+  <summary><h3>C. Struktur Komunikasi Tim dan Peran Person in Charge (PIC)</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari tumpang tindih perintah dan kebingungan eksekusi dengan menetapkan satu komando teknis di lokasi kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan tim mampu melakukan respons awal terhadap kejutan listrik atau henti jantung tanpa menciptakan korban tambahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Latih personel untuk tidak menyentuh korban yang mungkin masih terhubung ke sumber listrik.</li>
-    <li>Ajarkan cara meminta pemutusan sumber melalui sarana yang ditetapkan dan cara memastikan kondisi aman sebelum kontak langsung.</li>
-    <li>Pastikan orang kedua mengetahui lokasi alat komunikasi, perlengkapan pertolongan pertama, dan AED yang tersedia.</li>
-    <li>Latih CPR dan penggunaan AED sesuai kompetensi serta protokol pertolongan pertama yang berlaku.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contact release adalah tindakan membebaskan korban dari kontak listrik hanya setelah sumber energi dikendalikan atau metode pelepasan yang aman diterapkan oleh personel terlatih.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan respons: amankan sumber → pastikan aman mendekati → nilai respons dan napas → aktifkan bantuan → CPR/AED sesuai pelatihan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pekerja tampak mengalami kejutan di dekat panel, orang kedua mengaktifkan prosedur pemutusan dan memanggil bantuan; kontak fisik ditunda sampai bahaya listrik dikendalikan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 5.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>CPR atau AED tidak boleh dimulai ketika lokasi masih bertegangan atau terdapat risiko kontak dengan konduktor terbuka; ikuti instruksi AED dan pelatihan resmi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 5.B dan mengantar ke Bab 5.D. Sumber: NFPA 70E-2024 Pasal 110.6(A)–(C) dan Pasal 130.2; OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menarik korban dengan tangan kosong sebelum memastikan sumber listrik terputus dan kondisi area aman.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membagi peran jelas antara PIC, pelaksana utama, asisten/pengawas alat, dan safety attendant.</p>
+  <h4>Poin bahasan</h4><p>Person in Charge (PIC), single-point accountability, closed-loop communication (ulangi perintah sebelum aksi), larangan multitasking saat berada di zona RAB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model komunikasi 3 langkah: Pengirim menyampaikan pesan spesifik (nama alat/panel), penerima mengulang (repeat-back), lalu pengirim mengonfirmasi ('Benar, laksanakan').</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembagian peran: (1) PIC memegang SLD, EEWP, dan keputusan stop/go; (2) Pelaksana utama melakukan kontak pengukuran/perkakas; (3) Asisten menyerahkan alat dari luar RAB; (4) Attendant menjaga perimeter dan siap mengevakuasi darurat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Komunikasi benar: 'Budi, buka MCB cabang nomor 4 label Pompa A' diikuti konfirmasi 'Konfirmasi, buka MCB cabang nomor 4 Pompa A' dan 'Benar, silakan'. Menghindari instruksi samar seperti 'matikan yang kanan'. Latihan: Ubah 3 instruksi ambigu lapangan menjadi perintah closed-loop. Sumber: NFPA 70E-2024, Art. 110.5(I); EN 50110-1:2023.</p>
+  <h4>Batas Cakupan</h4><p>Membahas koordinasi komunikasi lapangan; tidak membahas psikologi kepemimpinan organisasi umum.</p>
+  <h4>Keterkaitan</h4><p>Mendukung fungsi attendant di Bab 6 Subbab C dan respons cepat krisis di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Dua pekerja berbeda memberikan instruksi serentak kepada satu pelaksana di depan panel bertegangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Faktor Manusia, Kelelahan, dan Tekanan Panas</h3></summary>
-
+  <summary><h3>D. Pemicu Re-briefing Akibat Perubahan Lingkup atau Kondisi</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi kondisi lapangan dinamis yang mewajibkan penghentian sementara dan briefing ulang menyeluruh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi kesalahan keputusan dan respons lambat akibat kondisi fisik atau mental yang tidak mendukung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Nilai durasi kerja, kerja malam, istirahat, beban fisik, hidrasi, suhu, kelembapan, dan paparan panas dari pakaian pelindung.</li>
-    <li>Lakukan pemeriksaan kesiapan sebelum kerja dan pemeriksaan berkala selama tugas berisiko tinggi.</li>
-    <li>Tetapkan kewenangan menghentikan pekerjaan bila pekerja menunjukkan kebingungan, koordinasi menurun, kelelahan berat, atau gejala tekanan panas.</li>
-    <li>Atur rotasi dan jeda kerja berdasarkan kondisi aktual serta prosedur perusahaan; jangan mengandalkan angka istirahat universal.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Faktor manusia adalah kondisi individu dan lingkungan kerja yang memengaruhi perhatian, penilaian, koordinasi, dan kemampuan merespons bahaya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan lanjut kerja = kesiapan personel memadai + kondisi lingkungan terkendali + pengawasan efektif; bila salah satu tidak terpenuhi, hentikan dan evaluasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pekerja memakai pakaian pelindung arc-rated dalam area panas dan mulai kehilangan konsentrasi, supervisor menangguhkan pekerjaan, memindahkan tim ke area aman, dan menilai ulang kesiapan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 5.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Gejala tekanan panas dapat memburuk cepat; penilaian rekan kerja bukan pengganti pertolongan medis atau prosedur tanggap darurat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 5.C dan mengantar ke Bab 5.E. Sumber: NFPA 70E-2024 Pasal 110.6(A)–(C) dan Pasal 130.2; OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mempertahankan jumlah personel minimum dengan mengabaikan tanda kelelahan atau menganggap penggunaan PPE tidak memengaruhi beban panas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan secara tepat kapan diskusi singkat tambahan (follow-up briefing) wajib digelar.</p>
+  <h4>Poin bahasan</h4><p>Scope creep, pergantian anggota tim, temuan anomali panel, perubahan cuaca/suhu/pencahayaan, aktivasi sistem otomatis tak terduga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan perubahan ΔC: jika terdapat perubahan signifikan pada tegangan, lingkup, personel, lingkungan, atau peralatan, status briefing direset ke FALSE hingga re-briefing tuntas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur re-briefing: (1) tarik pekerja keluar dari LAB; (2) revisi JSP dan bila perlu EEWP; (3) jelaskan perubahan risiko kepada seluruh tim termasuk personel pengganti; (4) bubuhkan paraf tambahan dan jam re-briefing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Awalnya pekerjaan hanya pengukuran tegangan di panel SDP lantai 1, tetapi di tengah jalan ditemukan perlu membuka panel kapasitor bank di sebelahnya yang menyimpan muatan residu. Re-briefing wajib digelar sebelum menyentuh pintu panel kapasitor. Latihan: Identifikasi 4 kejadian tak terduga di lapangan yang memicu re-briefing. Sumber: NFPA 70E-2024, Art. 110.5(I)(2).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan proses pembatalan penuh EEWP jika bahaya melampaui kontrol yang tersedia (Bab 3 Subbab E).</p>
+  <h4>Keterkaitan</h4><p>Selaras dengan prinsip Stop-Work Authority pada Bab 18 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Menyisipkan tugas tambahan 'sekalian cek terminal sebelah' tanpa melakukan re-briefing dan pembaruan JSP.</p>
   </details>
 
   <details>
-  <summary><h3>E. Audit Ulang dan Pemeliharaan Kompetensi</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Pra-Eksekusi (Pre-Job Readiness Checklist)</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan gerbang verifikasi praktis 60 detik terakhir sebelum pintu panel dibuka atau penutup dilepas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga agar kompetensi personel tetap sesuai dengan perubahan peralatan, prosedur, dan bahaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lakukan audit ulang kompetensi sekurang-kurangnya setiap 3 tahun sebagai interval program perusahaan.</li>
-    <li>Lakukan evaluasi lebih awal setelah perubahan peralatan, perubahan prosedur, insiden, temuan audit, atau jeda kerja yang panjang.</li>
-    <li>Uji pengetahuan melalui observasi praktik, wawancara teknis, dan verifikasi penggunaan alat pelindung serta alat berisolasi.</li>
-    <li>Catat hasil, kesenjangan, tindakan pemulihan, pembatasan tugas, dan persetujuan untuk kembali bekerja.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Audit ulang kompetensi adalah penilaian terencana untuk memastikan pengetahuan dan keterampilan yang pernah dinilai masih berlaku bagi tugas yang ditetapkan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tanggal audit berikutnya = tanggal evaluasi terakhir + paling lama 3 tahun, kecuali pemicu perubahan atau temuan mengharuskan evaluasi lebih cepat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Personel yang lulus evaluasi pada 1 Juli 2025 dijadwalkan audit ulang paling lambat 1 Juli 2028, dengan evaluasi segera jika konfigurasi panel atau prosedur berubah. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 5.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Interval 3 tahun di sini merupakan kriteria program yang diminta, bukan pernyataan bahwa semua rujukan yang dicantumkan menetapkan interval universal tersebut.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 5.D dan mengantar ke Bab 6. Sumber: NFPA 70E-2024 Pasal 110.6(A)–(C) dan Pasal 130.2; OSHA 29 CFR 1910.333(c)(2).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperpanjang otorisasi otomatis hanya berdasarkan tanggal sertifikat tanpa memeriksa kinerja aktual dan perubahan risiko.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan checklist go/no-go untuk mengeliminasi kelalaian sederhana sebelum paparan bahaya.</p>
+  <h4>Poin bahasan</h4><p>Go/No-Go checklist: dokumen EEWP/JSP, barikade &amp; papan tanda, pencahayaan, kondisi perkakas berinsulasi, alat ukur teruji, akses keluar bebas halangan, komunikasi darurat aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks kesiapan G = ∏ c_i (c_i bernilai 0 atau 1); pekerjaan hanya boleh dimulai (GO) jika G = 1 (seluruh item bernilai YA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pelaksanaan checklist: (1) dibacakan PIC secara berurutan; (2) diverifikasi fisik (bukan sekadar diingat) oleh attendant/pelaksana; (3) satu item bernilai 'TIDAK' menahan eksekusi hingga terpenuhi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengecekan pra-eksekusi menemukan jalur keluar di belakang teknisi terhalang palet kardus; pekerjaan ditunda 10 menit sampai palet dipindahkan dan jalur keluar bebas hambatan selebar 1 m. Latihan: Susun checklist 10 butir spesifik untuk tugas pengujian relay proteksi bertegangan. Sumber: NFPA 70E-2024, Art. 110.5 &amp; 130.7.</p>
+  <h4>Batas Cakupan</h4><p>Checklist pra-eksekusi bukan pengganti pelatihan kompetensi maupun analisis risiko formal.</p>
+  <h4>Keterkaitan</h4><p>Merangkum kesiapan operasional dari Bab 3–10 sebelum eksekusi lapangan.</p>
+  <h4>Kesalahan umum</h4><p>Mencentang seluruh kolom checklist secara otomatis di ruang kantor sebelum tiba di depan panel.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas Pendekatan Kejut Listrik (Shock Protection Boundaries) AC dan DC</h2></summary>
-
-<p><strong>Catatan:</strong> Batas pendekatan kejut listrik menetapkan jarak minimum terhadap bagian bertegangan terbuka untuk mengendalikan kemungkinan kontak dan cedera. Nilai AC dan DC harus dipilih dari tabel yang sesuai dengan tegangan serta kondisi instalasi, lalu diterapkan dalam perencanaan kerja dan izin kerja.</p>
+<summary><h2>Bab 6: Teknik Peringatan, Barikade, dan Pengawas Keselamatan (Attendant)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengatur alat peringatan visual, pembatas fisik perimeter kerja, peran pengawas keselamatan (safety attendant), serta syarat pencahayaan kerja yang memadai di ruang panel.</p>
 
   <details>
-  <summary><h3>A. Fungsi dan penerapan batas pendekatan</h3></summary>
-
+  <summary><h3>A. Barikade Fisik dan Penempatan Terhadap Limited Approach Boundary</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan jenis pembatas fisik non-konduktif dan tata cara pemasangannya untuk mencegah personel tak berkepentingan memasuki zona bahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan cara menggunakan batas pendekatan kejut sebagai pengendalian jarak saat bagian bertegangan terbuka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Limited Approach Boundary (LAB) membatasi kedekatan personel terhadap bagian bertegangan terbuka yang berisiko kejut.</li>
-    <li>Restricted Approach Boundary (RAB) merupakan batas lebih dekat yang menuntut perlindungan dan kewaspadaan lebih ketat.</li>
-    <li>Jarak diukur dari bagian bertegangan terbuka, bukan dari tepi panel atau lantai.</li>
-    <li>Gunakan tabel AC untuk sistem AC dan tabel DC untuk sistem DC; jangan menukar baris atau rentang tegangannya.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas pendekatan adalah jarak keselamatan berbasis tegangan terhadap konduktor atau bagian rangkaian bertegangan terbuka, sebagaimana ditentukan dalam NFPA 70E Article 130.4.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak aktual dari bagian bertegangan ≥ batas tabel yang berlaku; pilih tabel berdasarkan jenis arus dan rentang tegangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada bagian bertegangan 480 V AC terbuka, tentukan LAB dan RAB dari Table 130.4(E)(a), lalu tandai keduanya pada area kerja. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 6.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tabel tidak menggantikan penilaian risiko kejut, verifikasi kondisi peralatan, atau prosedur kerja yang disetujui.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 5 dan mengantar ke Bab 6.B. Sumber: NFPA 70E-2024 Table 130.4(E)(a) (AC) dan Table 130.4(E)(b) (DC).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur dari permukaan luar kabinet yang tidak bertegangan atau menggunakan tabel AC untuk sumber DC.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih dan memasang barikade yang sesuai dengan lokasi kerja serta jarak pendekatan.</p>
+  <h4>Poin bahasan</h4><p>Barricades (non-conductive cones, stanchions, rigid expandable barriers, tape), larangan barikade konduktif di dekat bagian bertegangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat jarak pemasangan: d_barikade ≥ maks(LAB, AFB); tinggi pita/rel pembatas ideal 0,9–1,1 m agar jelas terlihat dan tidak menjadi bahaya tersandung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemasangan: (1) pilih material isolasi/non-konduktif (plastik/fiberglass); (2) bentuk perimeter tertutup di depan dan sisi panel yang terbuka; (3) pastikan tidak dapat bergeser akibat hembusan AC/lalu lintas; (4) pasang penanda masuk khusus bagi tim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di lorong pabrik ramai, pita kuning saja sering dilangkahi pekerja; oleh karena itu dipasang barrier lipat fiberglass merah-putih setinggi 1 m pada jarak 1,2 m dari panel 400 V AC (LAB = 1,1 m). Latihan: Bandingkan kelebihan kerucut + pita vs barrier lipat kaku untuk area lobby rumah sakit. Sumber: NFPA 70E-2024, Art. 130.7(E)(2); OSHA 29 CFR 1910.335(b)(2).</p>
+  <h4>Batas Cakupan</h4><p>Membahas barikade sementara saat pemeliharaan; tidak membahas desain dinding tahan api atau pagar gardu permanen.</p>
+  <h4>Keterkaitan</h4><p>Mewujudkan penandaan geometri lantai dari Bab 4 Subbab E ke bentuk fisik.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rantai besi atau tiang stanchion logam mengilap tepat di samping panel bertegangan terbuka.</p>
   </details>
 
   <details>
-  <summary><h3>B. Limited Approach Boundary dan kontrol akses</h3></summary>
-
+  <summary><h3>B. Tanda Peringatan Bahaya Listrik dan Informasi Akses Sementara</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan ketentuan simbol, teks singkat, warna kontras, serta informasi kontak PIC yang wajib dipasang di barikade kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengendalikan masuknya personel ke zona LAB dan mencegah pendekatan yang tidak direncanakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tandai LAB dengan penghalang, pita, rambu, atau pengendalian lain yang sesuai dengan kondisi lokasi.</li>
-    <li>Batasi akses orang yang tidak berkualifikasi; sediakan pengawasan atau pendampingan sesuai prosedur keselamatan setempat.</li>
-    <li>Sebelum memasuki area, informasikan bahaya, batas, dan tindakan yang harus dilakukan bila terjadi keadaan darurat.</li>
-    <li>Pertahankan akses keluar dan jalur kerja agar tidak terhalang oleh peralatan atau material.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>LAB adalah batas luar pendekatan terhadap bagian bertegangan terbuka yang ditetapkan untuk mengendalikan risiko kejut bagi personel.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak aman personel terhadap bagian bertegangan terbuka ≥ nilai LAB pada tabel yang sesuai.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 480 V AC dengan LAB 1,07 m, pasang penanda sehingga akses yang tidak berwenang berhenti sekurang-kurangnya 1,07 m dari bagian bertegangan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 6.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penandaan fisik tidak membenarkan pekerjaan oleh personel yang tidak memenuhi kualifikasi atau tidak mendapat otorisasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 6.A dan mengantar ke Bab 6.C. Sumber: NFPA 70E-2024 Table 130.4(E)(a) (AC) dan Table 130.4(E)(b) (DC).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan orang melintas karena batas hanya ditandai tanpa pengawasan atau komunikasi bahaya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang label peringatan sementara yang mudah terbaca dalam hitungan detik.</p>
+  <h4>Poin bahasan</h4><p>Safety signs &amp; tags (ANSI Z535 / ISO 7010), 'DANGER / BAHAYA', informasi tegangan aktif, nama &amp; nomor radio/telepon PIC, larangan masuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak baca tanda H_huruf ≈ D_baca / 200 (untuk pencahayaan normal), mis. agar terbaca jelas dari jarak 4 m, tinggi huruf judul minimum 20–25 mm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemasangan: (1) pasang papan tanda menghadap arah lalu lintas utama pekerja; (2) cantumkan teks spesifik ('AWAS: PANEL 380 V AC TERBUKA — DILARANG MELINTAS'); (3) lepas segera setelah pekerjaan selesai dan panel tertutup kembali agar tidak memicu kelelahan peringatan (warning fatigue).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pintu masuk ruang panel saat pengujian bertegangan dipasang papan lipat bertuliskan: 'BAHAYA TEGANGAN 380 V AC — PEKERJAAN BERTEGANGAN AKTIF — PIC: RIZKY (Ch. 2)'. Latihan: Revisi teks tanda generik 'HATI-HATI ADA PERBAIKAN' menjadi tanda operasional spesifik. Sumber: NFPA 70E-2024, Art. 130.7(E)(1); OSHA 29 CFR 1910.335(b)(1).</p>
+  <h4>Batas Cakupan</h4><p>Tanda sementara pekerjaan; tidak membahas label permanen arc flash energi insiden yang dihitung di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan barikade fisik (Subbab A) dan pengawasan attendant (Subbab C).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan papan peringatan pekerjaan aktif tetap berdiri seminggu setelah pekerjaan selesai sehingga diabaikan pekerja lain.</p>
   </details>
 
   <details>
-  <summary><h3>C. Restricted Approach Boundary dan jarak efektif alat</h3></summary>
-
+  <summary><h3>C. Peran, Penempatan, dan Kewenangan Safety Attendant (Lookout)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan tugas tunggal pengawas keselamatan ketika barikade fisik saja tidak cukup atau ketika risiko tinggi menuntut pemantauan aktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah kontak langsung atau pendekatan alat yang tidak terkendali ke bagian bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>RAB membatasi pendekatan personel yang bekerja dekat bagian bertegangan terbuka.</li>
-    <li>Jarak efektif harus memperhitungkan jangkauan tangan, panjang alat, posisi tubuh, dan kemungkinan alat bergeser.</li>
-    <li>Alat berisolasi harus sesuai standar, tegangan kerja, kondisi, serta pemeriksaan sebelum digunakan.</li>
-    <li>Isolasi alat tidak menghapus kewajiban menjaga jarak dan mengikuti metode kerja yang disetujui.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>RAB adalah batas pendekatan lebih dekat yang mensyaratkan perlindungan terhadap bahaya kejut sesuai ketentuan kerja dan kualifikasi personel.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak efektif = jarak bagian bertegangan ke tangan atau tubuh, dengan alat pada posisi terjauh yang mungkin; jarak tersebut harus tetap ≥ RAB.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika RAB 0,30 m, penggunaan alat yang membuat ujung konduktif atau bagian tubuh masuk kurang dari 0,30 m memerlukan pengendalian dan metode kerja yang memenuhi persyaratan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 6.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Alat berisolasi tidak boleh dianggap aman bila isolasinya retak, kotor, lembap, atau tidak memiliki rating yang sesuai.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 6.B dan mengantar ke Bab 6.D. Sumber: NFPA 70E-2024 Table 130.4(E)(a) (AC) dan Table 130.4(E)(b) (DC).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung jarak hanya dari tangan, tanpa memperhitungkan panjang alat dan gerak tak sengaja.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan posisi berdiri aman, daftar tugas, dan larangan bagi seorang safety attendant.</p>
+  <h4>Poin bahasan</h4><p>Attendant (NFPA 70E-2024 Art. 130.7(E)(3)), continuous monitoring, peringatan akses, kesiapan tombol darurat/tongkat penyelamat, larangan tugas ganda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi posisi attendant: berdiri di luar LAB (≥ 1,1 m untuk LV), mempertahankan pandangan langsung (line-of-sight) ke pelaksana, dan bebas dari hambatan menuju jalur pemutus darurat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur tugas attendant: (1) cegah siapa pun melanggar barikade; (2) pantau gerak tubuh pelaksana agar tidak kelelahan atau melintasi RAB tanpa perlindungan; (3) jangan ikut memegang senter/kabel kecuali digantikan attendant lain; (4) siap menjalankan langkah pelepasan darurat (Bab 17).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat teknisi bekerja di dalam gardu dengan pintu koridor mengarah ke tangga umum, attendant berdiri di garis barikade memegang radio komunikasi dan hook isolasi — tidak sibuk mengisi laporan di ponsel. Latihan: Susun daftar 5 kalimat intervensi tegas yang digunakan attendant saat seseorang mencoba menerobos. Sumber: NFPA 70E-2024, Art. 130.7(E)(3); OSHA 29 CFR 1910.335(b)(3).</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan tugas pengawasan keselamatan; bukan tugas teknisi asisten yang memegangi alat kerja.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan respons penyelamatan Bab 17 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Menugaskan attendant merangkap sebagai fotografer dokumentasi atau penerima panggilan telepon masuk selama eksekusi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Nilai batas pendekatan AC dan DC</h3></summary>
-
+  <summary><h3>D. Pengendalian Lalu Lintas Pekerja Non-Listrik dan Aktivitas Berdekatan</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola interaksi simultan (SIMOPS) seperti pekerja kebersihan, forklift, atau kontraktor sipil di sekitar ruang panel terbuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih nilai LAB dan RAB yang benar dari tabel pendekatan kejut AC atau DC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>AC Table 130.4(E)(a): untuk rentang 151–750 V, LAB adalah 1,07 m dan RAB adalah 0,30 m.</li>
-    <li>DC Table 130.4(E)(b): untuk rentang 301 V–1 kV, LAB adalah 1,07 m dan RAB adalah 0,30 m.</li>
-    <li>Cocokkan tegangan sistem aktual dengan rentang tabel, termasuk jenis sistem AC atau DC.</li>
-    <li>Catat sumber tegangan dan nilai batas yang dipakai dalam analisis kerja atau dokumen izin.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai batas tabel merupakan jarak pendekatan kejut untuk rentang tegangan yang ditentukan, bukan jarak umum untuk semua instalasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>AC 151–750 V: LAB = 1,07 m; RAB = 0,30 m. DC 301 V–1 kV: LAB = 1,07 m; RAB = 0,30 m.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sistem baterai DC 600 V menggunakan baris 301 V–1 kV pada Table 130.4(E)(b): LAB 1,07 m dan RAB 0,30 m. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 6.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Nilai di atas hanya berlaku untuk rentang yang disebut; untuk tegangan di luar rentang, rujuk baris tabel yang berlaku dan edisi standar yang diadopsi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 6.C dan mengantar ke Bab 6.E. Sumber: NFPA 70E-2024 Table 130.4(E)(a) (AC) dan Table 130.4(E)(b) (DC).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan nilai AC untuk DC hanya karena angka tegangannya tampak serupa.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengkoordinasikan jadwal dan batas akses lintas departemen saat pekerjaan bertegangan berlangsung.</p>
+  <h4>Poin bahasan</h4><p>Simultaneous Operations (SIMOPS), isolasi jalur forklift/troli, pemberitahuan ke pengawas area, penghentian sementara pekerjaan bergetar/berdebu di dekat panel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Radius buffer dinamis untuk kendaraan/troli di sekitar barikade listrik: d_buffer = d_barikade + panjang beban/ayunan troli.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengendalian SIMOPS: (1) beritahu supervisor area sebelum membuka panel; (2) kunci/pasang penanda pada pintu ruang panel dari sisi luar bila memungkinkan; (3) hentikan sementara pemotongan, pengelasan, atau pengepelan basah di sekitar panel; (4) lakukan pemulihan jalur setelah penutupan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah troli palet besi setinggi 1,5 m yang melintas di lorong sempit berpotensi tersangkut pintu panel terbuka; oleh karena itu lorong dialihkan sementara menggunakan barikade ujung ke ujung selama 45 menit diagnostik. Latihan: Rencanakan koordinasi SIMOPS untuk panel listrik di sebelah jalur konveyor gudang. Sumber: NFPA 70E-2024, Art. 130.7(E); EN 50110-1:2023.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan gangguan eksternal selama kerja bertegangan; tidak mengatur manajemen lalu lintas jalan raya.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan elemen ke-7 EEWP (sarana pembatasan akses) pada Bab 3 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Membuka pintu panel di koridor sempit saat tim kebersihan sedang mengepel lantai basah tepat di depan kabinet.</p>
   </details>
 
   <details>
-  <summary><h3>E. Ruang sempit dan pengendalian benda panjang</h3></summary>
-
+  <summary><h3>E. Pencahayaan Minimum, Visibilitas, dan Larangan Blind-Reach</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahaya bayangan tubuh, silau senter, dan jangkauan buta (blind reach) saat bekerja di bagian dalam kabinet listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi risiko benda atau tubuh memasuki batas pendekatan akibat keterbatasan ruang dan gerakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sebelum bekerja di ruang sempit, identifikasi bagian bertegangan terbuka, jalur masuk-keluar, dan ruang gerak alat.</li>
-    <li>Angkut benda panjang secara terkendali; gunakan pengamat bila diperlukan untuk menjaga jarak dan mencegah ayunan.</li>
-    <li>Atur orientasi benda agar ujungnya tidak menyapu atau melintasi LAB maupun RAB.</li>
-    <li>Hentikan pekerjaan bila posisi tubuh atau benda tidak dapat dikendalikan pada jarak yang disyaratkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang sempit meningkatkan kemungkinan pendekatan tak sengaja karena gerak tubuh, alat, atau benda panjang dibatasi oleh struktur sekitar.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak minimum selama seluruh lintasan gerak benda ≥ batas yang berlaku; nilai jarak harus diperiksa pada titik terdekat, bukan hanya posisi awal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat memindahkan batang panjang dekat panel 480 V AC, rencanakan lintasan dan gunakan bantuan pengarah agar ujung batang tetap di luar LAB 1,07 m. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 6.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jika ruang tidak memungkinkan jarak aman dipertahankan, jangan lanjutkan pekerjaan sampai kondisi dan pengendalian kerja ditinjau ulang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 6.D dan mengantar ke Bab 7. Sumber: NFPA 70E-2024 Table 130.4(E)(a) (AC) dan Table 130.4(E)(b) (DC).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap benda panjang aman karena tidak menyentuh bagian bertegangan saat mulai dipindahkan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai kecukupan pencahayaan lokal serta menyiapkan lampu kerja non-konduktif sebelum eksekusi.</p>
+  <h4>Poin bahasan</h4><p>Adequate illumination (OSHA 1910.333(c)(4)), larangan masuk atau menjangkau secara buta ke ruang bertegangan gelap, senter/headlamp non-konduktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target iluminasi praktis ruang panel kerja detail: E_min umumnya 200–500 lux di bidang kerja terminal (pengukuran dengan luxmeter atau evaluasi visual bebas bayangan tajam).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengendalian pencahayaan: (1) ukur/cek kondisi lampu ruang panel sebelum membuka pintu; (2) siapkan lampu LED baterai portabel berwadah plastik/karet atau headlamp non-logam; (3) posisikan cahaya agar tidak menyilaukan mata maupun menciptakan bayangan tangan di atas busbar; (4) jika lampu padam tiba-tiba, hentikan gerakan tangan dan mundur perlahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi yang mencoba meraba baut terminal di belakang dudukan relai yang gelap berisiko menyentuh busbar fasa sebelahnya. Penggunaan lampu kerja LED lipat non-konduktif menghilangkan blind-reach. Latihan: Identifikasi 3 risiko jika menggunakan senter bodi aluminium telanjang di dekat panel 380 V AC. Sumber: OSHA 29 CFR 1910.333(c)(4).</p>
+  <h4>Batas Cakupan</h4><p>Membahas pencahayaan kerja sementara; tidak membahas desain lux arsitektur penerangan permanen gedung.</p>
+  <h4>Keterkaitan</h4><p>Terkait erat dengan pencegahan ruang sempit &amp; sudut blind-reach di Bab 12 Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan tangan ke balik tumpukan kabel yang tidak terlihat jelas dengan asumsi baut berada di titik yang sama dengan panel sebelumnya.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Penilaian Risiko Arc Flash dan Penetapan Arc Flash Boundary (AFB)</h2></summary>
-
-<p><strong>Catatan:</strong> Penilaian bahaya arc flash memperkirakan energi insiden pada jarak kerja dan menentukan batas pendekatan serta perlindungan yang diperlukan. Hasilnya harus didasarkan pada data sistem yang sesuai dengan konfigurasi operasi aktual, bukan hanya angka pada label lama.</p>
+<summary><h2>Bab 7: Perkakas Tangan Berinsulasi (IEC 60900 dan ASTM F1505)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas standar internasional, sistem penandaan, pengujian pabrik, inspeksi prapakai, pengafkiran, serta manajemen penyimpanan perkakas tangan berinsulasi hingga 1.000 V AC / 1.500 V DC.</p>
 
   <details>
-  <summary><h3>A. Ambang energi insiden dan penetapan AFB</h3></summary>
-
+  <summary><h3>A. Klasifikasi Perkakas Insulated, Insulating, dan Hybrid</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan tiga konstruksi perkakas kerja bertegangan berdasarkan komposisi material logam dan lapisan isolasinya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan jarak batas arc flash berdasarkan energi insiden yang dapat menyebabkan luka bakar derajat dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E menggunakan 1,2 cal/cm² sebagai energi insiden yang berkaitan dengan ambang luka bakar derajat dua pada kulit yang tidak terlindungi.</li>
-    <li>AFB adalah jarak dari sumber arc flash tempat energi insiden turun menjadi 1,2 cal/cm²; batas ini bukan jarak aman untuk bekerja tanpa pengendalian lain.</li>
-    <li>Di dalam AFB, pekerja yang tidak memakai perlindungan sesuai bahaya arc flash harus dikeluarkan dari area, kecuali tugas dan pengendaliannya mengizinkan keberadaan mereka.</li>
-    <li>Jarak kerja, konfigurasi konduktor, arus gangguan, dan waktu pemutusan memengaruhi energi insiden serta AFB.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Arc Flash Boundary (AFB) adalah batas pendekatan terhadap bahaya arc flash pada jarak ketika energi insiden sama dengan 1,2 cal/cm².</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>AFB ditentukan dengan menyelesaikan d sehingga E(d) = 1,2 cal/cm². Untuk pendekatan model eksponen jarak, E(d₂) = E(d₁) × (d₁/d₂)^x; nilai x harus berasal dari model yang berlaku, bukan diasumsikan tanpa dasar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika analisis menunjukkan energi insiden 4 cal/cm² pada jarak kerja 18 in dan model yang digunakan menetapkan x = 1,5, perkiraan jarak ambang ialah 18 × (4/1,2)^(1/1,5) ≈ 40,2 in. Nilai operasional harus mengikuti hasil studi yang tervalidasi. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 7.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Angka 1,2 cal/cm² adalah ambang penetapan AFB, bukan jaminan tidak cedera di luar batas dan bukan penetapan kategori PPE.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 6 dan mengantar ke Bab 7.B. Sumber: NFPA 70E-2024 Pasal 130.5(E)–(H); IEEE Std 1584-2018.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan AFB dengan batas pendekatan kejut, atau menganggap semua pekerja di luar AFB bebas dari risiko listrik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih kategori perkakas yang tepat sesuai jenis tugas mekanis dan kepadatan konduktor di panel.</p>
+  <h4>Poin bahasan</h4><p>Insulated tool (logam dilapisi isolasi), insulating tool (hampir seluruhnya non-logam/plastik teknik), hybrid tool (gabungan), batas tegangan kerja 1.000 V AC / 1.500 V DC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan kerja maksimum U_rated = 1.000 V AC rms atau 1.500 V DC; hanya untuk lingkungan di bawah atau sama dengan tegangan tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) gunakan insulated tool untuk torsi mekanis tinggi (obeng, tang, kunci pas/socket); (2) gunakan insulating tool (pinset/penarik plastik) saat bekerja di celah sempit antar-busbar; (3) pastikan panjang ujung logam terbuka minimum (slim-blade) untuk mencegah bridging antar-fasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kunci soket berinsulasi dengan batang berlapis ganda memungkinkan pengencangan mur busbar 400 V AC dengan risiko minimal korsleting antar-fasa dibanding kunci pas baja telanjang. Latihan: Kelompokkan 6 perkakas (obeng listrik, tang potong, kunci torsi, pinset plastik, pisau kabel, pengupas kabel) ke kategori yang sesuai. Sumber: IEC 60900:2018; ASTM F1505-16(2026).</p>
+  <h4>Batas Cakupan</h4><p>Khusus perkakas tangan LV ≤ 1.000 V AC / 1.500 V DC; hot stick MV/HV dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat teknis masuk zona RAB pada Bab 4 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan perkakas rumah tangga bergagang karet tipis biasa (bukan rating IEC 60900) untuk bekerja di dekat busbar 380 V AC.</p>
   </details>
 
   <details>
-  <summary><h3>B. Incident Energy Analysis dan PPE Category Table</h3></summary>
-
+  <summary><h3>B. Penandaan Simbol Segitiga Ganda, Rating 1000 V, dan Perbedaan VDE/ASTM</h3></summary>
+  <p><strong>Catatan:</strong> Membaca dan memverifikasi keaslian penandaan standar pada gagang perkakas sebelum pembelian maupun penggunaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih satu metode penilaian arc flash yang konsisten untuk setiap peralatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Incident Energy Analysis menghitung energi insiden dan AFB memakai data sistem, konfigurasi elektroda, jarak kerja, arus gangguan, serta waktu pemutusan; IEEE 1584-2018 merupakan panduan perhitungan untuk sistem dalam cakupannya.</li>
-    <li>Metode PPE Category Table memakai kondisi peralatan dan batasan tabel NFPA 70E 130.7(C)(15), lalu menetapkan kategori PPE yang diizinkan untuk tugas tertentu.</li>
-    <li>NFPA 70E 130.5(F) mengharuskan pemilihan metode; hasil analisis energi insiden dan PPE Category Table tidak boleh digabungkan untuk peralatan yang sama.</li>
-    <li>Metode tabel hanya sah jika seluruh batasan kondisi, tugas, arus gangguan tersedia, dan waktu pemutusan yang ditentukan tabel terpenuhi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Incident Energy Analysis adalah evaluasi kuantitatif energi insiden pada jarak kerja; PPE Category Table adalah metode preskriptif yang menetapkan kategori perlindungan berdasarkan kondisi dan tugas yang tercantum.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Energi insiden dihitung menggunakan metode standar yang sesuai, misalnya IEEE 1584-2018; tidak ada satu rumus ringkas yang menggantikan variabel dan prosedur standar tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk switchgear yang dievaluasi dengan studi IEEE 1584, label menampilkan energi insiden dan jarak kerja hasil studi. Kategori PPE dari tabel tidak ditambahkan sebagai hasil kedua untuk panel yang sama. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 7.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>PPE Category Table bukan pengganti studi jika salah satu batas arus gangguan, waktu pemutusan, konfigurasi, atau kondisi peralatan berada di luar cakupan tabel.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7.A dan mengantar ke Bab 7.C. Sumber: NFPA 70E-2024 Pasal 130.5(E)–(H); IEEE Std 1584-2018.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil energi insiden dari studi, tetapi memakai kategori PPE tabel secara selektif agar tingkat perlindungan terlihat lebih rendah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan perkakas tersertifikasi asli dari perkakas yang sekadar dilabeli 'insulated' tanpa standar.</p>
+  <h4>Poin bahasan</h4><p>Double-triangle symbol (IEC 60900), tanda 1000 V, tahun produksi, kode pabrikan, tanda oval VDE (sertifikasi pihak ketiga Jerman), perbedaan dokumentasi IEC 60900 vs ASTM F1505.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar tanda wajib IEC 60900: Segitiga ganda, 1000 V, IEC 60900, Merek/Model, dan Tahun produksi. Ketiadaan salah satu tanda utama menurunkan status validitas untuk kerja bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi penerimaan barang: (1) periksa penandaan cetak permanen (bukan stiker mudah lepas); (2) cocokkan sertifikat uji dielektrik dengan kode lot pabrikan; (3) pastikan tidak mencampur laporan uji IEC 60900 sebagai bukti otomatis kesetaraan penuh kontrak ASTM F1505.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah obeng hanya bertuliskan '1000V PRO' di gagang tanpa simbol segitiga ganda maupun nomor IEC 60900/ASTM F1505 tidak layak dipakai dalam pekerjaan bertegangan. Latihan: Periksa 3 kode contoh pada gagang tang untuk menentukan kelayakan kerja bertegangan. Sumber: IEC 60900:2018; ASTM F1505-16(2026).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi penandaan dan kesesuaian kontrak standar; tidak membahas audit pabrik pembuat.</p>
+  <h4>Keterkaitan</h4><p>Mendukung prosedur inspeksi penerimaan dan gudang pada Subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh obeng bergagang merah-kuning otomatis tersertifikasi IEC 60900 tanpa mengecek simbol segitiga ganda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan tabel arus gangguan dan waktu pemutusan</h3></summary>
-
+  <summary><h3>C. Uji Dielektrik Pabrik: 10.000 V AC Selama 3 Menit dan Margin Keamanan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami perbedaan tegas antara tegangan kerja terukur (1.000 V AC) dan tegangan uji bukti dielektrik pabrik (10.000 V AC).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan metode tabel kategori PPE hanya digunakan ketika parameter sistem memenuhi batas yang dipersyaratkan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tabel kategori PPE NFPA 70E berlaku hanya untuk peralatan, tugas, serta kondisi yang dinyatakan dalam tabel terkait.</li>
-    <li>Periksa arus gangguan prospektif tersedia pada peralatan dan waktu pemutusan maksimum perangkat proteksi; keduanya harus berada dalam batas tabel yang berlaku.</li>
-    <li>Jika arus gangguan melampaui batas tabel atau waktu pemutusan lebih lama daripada batasnya, metode tabel tidak dapat digunakan untuk kondisi tersebut.</li>
-    <li>Perubahan sumber, impedansi, setelan proteksi, atau konfigurasi operasi dapat mengubah arus gangguan dan clearing time sehingga evaluasi harus ditinjau kembali.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>I_sc adalah arus gangguan prospektif yang digunakan untuk membandingkan kondisi sistem dengan batas tabel; clearing time adalah waktu sampai perangkat proteksi memutus arus gangguan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria penerapan tabel: I_sc aktual ≤ I_sc maksimum tabel dan t_clear aktual ≤ t_clear maksimum tabel, selain seluruh syarat peralatan dan tugas lainnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika batas tabel menyatakan arus gangguan maksimum 35 kA dan waktu pemutusan maksimum 0,03 s, kondisi 40 kA atau 0,05 s berada di luar cakupan tabel tersebut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 7.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Angka 35 kA dan 0,03 s pada contoh hanya ilustrasi pembacaan kriteria; gunakan angka pada baris tabel dan edisi NFPA 70E yang berlaku untuk tugas serta peralatan aktual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7.B dan mengantar ke Bab 7.D. Sumber: NFPA 70E-2024 Pasal 130.5(E)–(H); IEEE Std 1584-2018.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kategori PPE tabel tetap sah karena arus nominal pemutus sesuai, tanpa memeriksa arus gangguan prospektif dan waktu pemutusan aktual.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan pengujian rutin 10 kV AC dan bahaya salah menafsirkannya sebagai batas pakai 10 kV.</p>
+  <h4>Poin bahasan</h4><p>Dielectric proof test (water bath test), arus bocor, flashover/breakdown, faktor keamanan 10× terhadap tegangan nominal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio uji terhadap kerja: k_test = V_test / U_rated = 10.000 V / 1.000 V = 10× (selama t = 3 menit tanpa tembus listrik). Catatan mutlak: V_test ≠ U_rated.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Interpretasi sertifikat uji: (1) pastikan uji dilakukan 100% per unit (individual routine test), bukan sekadar sampel batch; (2) periksa tegangan uji 10 kV AC rms, durasi 3 menit, dan tidak adanya kegagalan tembus; (3) jangan pernah memakai perkakas 1.000 V pada kubikel 6,6 kV atau 20 kV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi baru keliru memakai obeng berlabel 'Tested 10,000 V' pada panel tegangan menengah 6 kV — tindakan ini sangat berbahaya karena rating kerja sahnya tetap hanya 1.000 V AC. Latihan: Hitung margin keamanan bila perkakas IEC 60900 dipakai pada panel 380 V AC vs 1.000 V AC. Sumber: IEC 60900:2018; dokumentasi uji rutin VDE.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memaparkan rangkaian skematik pembangkit tegangan tinggi laboratorium uji.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas aman tegangan yang wajib dicocokkan pada JSP Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan label 'Tested to 10,000 V' dengan izin penggunaan di sistem tegangan menengah 3,3 kV–10 kV.</p>
   </details>
 
   <details>
-  <summary><h3>D. Validasi label arc flash dalam siklus lima tahun</h3></summary>
-
+  <summary><h3>D. Uji Adhesi, Impak Suhu Rendah, Indentation, dan Ketahanan Nyala</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pengujian mekanis dan termal pendamping yang menjamin lapisan isolasi tidak lepas, retak, atau terbakar saat dipakai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga agar label panel tetap mencerminkan hasil studi dan konfigurasi kelistrikan yang berlaku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E 130.5(H) mensyaratkan label arc flash ditinjau untuk akurasi pada interval yang tidak melebihi lima tahun.</li>
-    <li>Label perlu diperbarui bila perubahan sistem atau peralatan membuat informasi arc flash tidak akurat.</li>
-    <li>Validasi mencakup identitas peralatan, sumber dan konfigurasi, setelan proteksi, energi insiden atau kategori yang digunakan, jarak kerja, serta AFB bila dicantumkan.</li>
-    <li>Label harus dapat dibaca dan ditempatkan agar pekerja dapat melihat informasi sebelum berinteraksi dengan peralatan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Validasi label adalah pemeriksaan terdokumentasi bahwa data label konsisten dengan studi, kondisi sistem, dan metode penilaian yang dipakai.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Interval tinjauan maksimum = 5 tahun; perubahan relevan pada sistem memicu peninjauan tanpa menunggu berakhirnya interval tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Panel yang labelnya dibuat empat tahun lalu tetapi mengalami penggantian transformator atau perubahan setelan rele harus dievaluasi kembali sebelum pekerjaan berikutnya yang relevan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 7.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Lima tahun adalah interval maksimum untuk tinjauan akurasi, bukan masa berlaku otomatis yang mengesampingkan perubahan sistem.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7.C dan mengantar ke Bab 7.E. Sumber: NFPA 70E-2024 Pasal 130.5(E)–(H); IEEE Std 1584-2018.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap label tetap benar hanya karena belum berumur lima tahun, walaupun sumber atau proteksinya telah berubah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaitkan masing-masing uji mekanis/termal IEC 60900/ASTM F1505 dengan skenario bahaya di lapangan.</p>
+  <h4>Poin bahasan</h4><p>Adhesion test (setelah siklus suhu), impact test suhu ruang &amp; dingin (-25°C atau -40°C kode C), indentation test 70°C, flame retardancy/propagation test.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indikator lulus kode suhu: standar umum -25°C s.d. +70°C; tanda tambahan 'C' berarti tahan benturan dingin hingga -40°C tanpa retak isolasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kesesuaian lingkungan kerja: (1) periksa suhu ruang kerja (ruang freezer industri vs ruang genset panas); (2) pastikan perkakas memiliki uji ketahanan nyala bila dekat potensi percikan; (3) hindari pemakaian perkakas bila pernah terkena benturan keras meski tidak terlihat retak besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi yang menggenggam erat tang berinsulasi di dalam ruang panel bersuhu 60°C mengandalkan hasil uji indentation (70°C) agar lapisan isolasi tidak melunak dan menipis hingga menyentuh logam di bawahnya. Latihan: Pasangkan 4 jenis uji (adhesi, impak, indentation, nyala) dengan 4 skenario risiko lapangan. Sumber: IEC 60900:2018; ASTM F1505-16(2026).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan prosedur laboratorium uji tarik atau mesin uji impak Charpy.</p>
+  <h4>Keterkaitan</h4><p>Memberi dasar teknis pada kriteria inspeksi kerusakan fisik di Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan perkakas berinsulasi di dalam bagasi kendaraan panas atau terpapar sinar matahari langsung sepanjang hari.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mode pemeliharaan ERMS dan pengendalian energi insiden</h3></summary>
-
+  <summary><h3>E. Inspeksi Visual Prapakai dan Aturan Pengafkiran Lapisan Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan pemeriksaan cepat prapakai dengan indikator warna kontras dua lapis (merah luar, kuning dalam) untuk mengidentifikasi kerusakan dini.</p>
   <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan secara tegas kapan sebuah perkakas wajib ditarik dari pemakaian tanpa perbaikan lapangan.</p>
+  <h4>Poin bahasan</h4><p>Two-layer contrasting insulation, go/no-go visual check, retak rambut, sayatan, meleleh akibat busur, penumpukan minyak/konduktif, larangan lakban isolasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan pengafkiran D_retire = YA bila lapisan dalam terlihat, retak/sobek, bekas terbakar, gagang longgar, atau simbol pudar tak terbaca.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan inspeksi 30 detik: (1) bersihkan permukaan dengan kain kering bebas serat; (2) putar seluruh gagang di bawah cahaya terang; (3) tekan ringan ujung pelindung jari (guard) untuk memastikan tidak retak; (4) jika rusak, potong/rusak label dan tandai 'AFKIR — JANGAN DIPAKAI'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ditemukan goresan 5 mm pada gagang merah tang potong yang memperlihatkan warna kuning di lapisan dalam. Tang wajib segera ditarik dan dimusnahkan — tidak boleh dililit lakban listrik. Latihan: Evaluasi 4 kondisi foto perkakas (kotor debu, kuning tampak sedikit, luka bakar kecil di ujung guard, tulisan 1000V hilang) untuk status 'Pakai' atau 'Afkir'. Sumber: IEC 60900:2018; panduan keselamatan alat berinsulasi.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada inspeksi visual oleh teknisi; uji dielektrik berkala laboratorium dijelaskan pada Subbab F.</p>
+  <h4>Keterkaitan</h4><p>Menjadi butir wajib pada Pre-Job Readiness Checklist di Bab 5 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menambal sayatan lapisan isolasi tang dengan dua lilitan isolasi PVC hitam dan tetap menggunakannya di panel hidup.</p>
+  </details>
 
-  <h4>Tujuan</h4>
-  <p>Menggunakan mode pengurangan energi insiden secara terkendali tanpa menganggapnya sebagai pengganti evaluasi bahaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>ERMS (Energy-Reducing Maintenance Switch) mengubah respons proteksi—umumnya melalui setelan yang lebih cepat—untuk mengurangi energi insiden saat pekerjaan pemeliharaan tertentu.</li>
-    <li>Mode harus diaktifkan sesuai prosedur sebelum pekerjaan, dan status aktifnya harus dapat diverifikasi oleh petugas.</li>
-    <li>Studi harus mengevaluasi kondisi operasi normal dan mode ERMS; nilai energi insiden dan batas terkait dapat berbeda di antara kedua kondisi.</li>
-    <li>Setelah pekerjaan selesai, kembalikan sistem ke mode normal dan verifikasi posisi sakelar atau indikasi mode sesuai prosedur fasilitas.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ERMS adalah fitur yang mengubah setelan proteksi untuk mempercepat pemutusan pada kondisi pemeliharaan dan mengurangi energi insiden yang mungkin diterima pekerja.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Energi insiden dipengaruhi oleh waktu pemutusan; secara konseptual, penurunan t_clear dapat menurunkan energi, tetapi besarnya harus dihitung dengan metode studi yang berlaku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum membuka kompartemen switchgear untuk tugas yang diizinkan, teknisi mengaktifkan mode pemeliharaan, mengonfirmasi indikator, lalu memakai nilai dan prosedur yang sesuai dengan analisis mode tersebut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 7.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>ERMS tidak membuktikan peralatan bebas tegangan, tidak menggantikan prosedur keselamatan listrik, dan tidak menghapus kebutuhan PPE atau AFB yang ditentukan analisis.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7.D dan mengantar ke Bab 8. Sumber: NFPA 70E-2024 Pasal 130.5(E)–(H); IEEE Std 1584-2018.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap ERMS selalu aktif atau mengabaikan kemungkinan sistem masih berada pada setelan operasi normal saat pekerjaan dimulai.</p>
+  <details>
+  <summary><h3>F. Penyimpanan, Pemeliharaan, dan Pencatatan Uji Berkala Perkakas</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola siklus hidup perkakas berinsulasi dalam tas/kotak khusus terpisah dari perkakas mekanis tajam agar umur pakainya terjaga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun jadwal pemeliharaan, aturan penyimpanan, dan log inspeksi berkala perkakas berinsulasi.</p>
+  <h4>Poin bahasan</h4><p>Dedicated insulated tool roll/case, pemisahan dari kikir/pahat tajam, pembersihan non-pelarut, log inspeksi bulanan &amp; uji berkala (6–12 bulan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval inspeksi: visual = setiap sebelum pakai; audit inventaris &amp; fisik = 1–3 bulan; uji dielektrik ulang = tiap 6–12 bulan atau sesuai penilaian risiko dan kebijakan perusahaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengelolaan aset alat: (1) beri nomor aset unik pada tas/alat; (2) simpan dalam kondisi kering, suhu ruang, jauh dari UV dan bahan kimia pelarut; (3) catat setiap kejadian kontak/jatuh keras; (4) jadwalkan pengujian ulang setelah kejadian kontak tak terduga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Melempar obeng berinsulasi ke kotak perkakas besi campur bersama pahat dan gergaji besi menyebabkan 3 obeng robek dalam 2 bulan. Pemindahan ke tool roll berlapis kain meningkatkan umur pakai secara signifikan. Latihan: Rancang tabel log inventaris 6 kolom untuk 1 set perkakas berinsulasi tim maintenance. Sumber: IEC 60900:2018.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup sistem pengadaan ERP perusahaan secara umum.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi siklus pengelolaan aset keselamatan untuk Bab 16 (audit) dan Bab 20 (KPI).</p>
+  <h4>Kesalahan umum</h4><p>Mencuci gagang perkakas berinsulasi dengan thinner atau bensin yang dapat melarutkan dan mengeraskan lapisan polimer.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pemilihan, Kategori, dan Perawatan APD Tahan Busur Listrik (Arc-Rated PPE)</h2></summary>
-
-<p><strong>Catatan:</strong> APD tahan busur listrik dipilih berdasarkan penilaian bahaya dan metode yang diizinkan NFPA 70E, bukan berdasarkan tegangan saja. Kategori APD berlaku hanya untuk tugas dan kondisi yang tercantum pada tabel terkait; bila penilaian energi insiden digunakan, peringkat busur APD harus mencukupi energi insiden pada jarak kerja.</p>
+<summary><h2>Bab 8: Selimut, Pelindung Kaku, dan Karpet Isolasi Sementara</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas peralatan pelindung dielektrik sementara (temporary insulating protective equipment) untuk menutup bagian bertegangan di sekitar titik kerja serta mengisolasi pekerja dari bidang bumi.</p>
 
   <details>
-  <summary><h3>A. Dasar Pemilihan APD dan Kategori</h3></summary>
-
+  <summary><h3>A. Selimut Isolasi Fleksibel (IEC 61112:2009 / ASTM D1048)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan spesifikasi kelas tegangan, material elastomer, dan tata cara pemasangan selimut isolasi pada busbar atau kabel terbuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan dasar pemilihan APD sebelum pekerjaan listrik bertegangan dimulai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lakukan penilaian risiko sengatan dan bahaya busur listrik; tentukan batas pendekatan serta batas energi insiden atau kategori APD yang berlaku.</li>
-    <li>Gunakan metode kategori hanya jika kondisi dan tugas cocok dengan tabel NFPA 70E Table 130.7(C)(15)(c); jangan mencampur metode kategori dengan metode energi insiden.</li>
-    <li>Peringkat busur pakaian dan perlengkapan harus sama dengan atau melebihi kebutuhan hasil penilaian; periksa label arc rating dalam cal/cm².</li>
-    <li>Pastikan APD pas, kompatibel antarkomponen, utuh, dan tersedia sebelum izin kerja bertegangan disetujui.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Arc rating adalah nilai kinerja termal busur listrik pada bahan atau sistem pakaian, dinyatakan dalam cal/cm²; nilai ini bukan jaminan bebas cedera.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria metode energi insiden: arc rating APD ≥ energi insiden (cal/cm²) pada jarak kerja yang ditetapkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika hasil analisis pada jarak kerja adalah 6 cal/cm², pakaian berperingkat 8 cal/cm² memenuhi kriteria energi termal tersebut, dengan syarat komponen lain juga sesuai. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 8.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ambang kategori bukan nilai energi insiden universal. Kategori 1–4 hanya dipakai untuk kondisi tabel yang memenuhi parameter arus gangguan, waktu pemutusan, jarak, dan tugas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7 dan mengantar ke Bab 8.B. Sumber: NFPA 70E-2024 Table 130.7(C)(15)(c) dan Pasal 130.7(C)(12)–(13); ASTM F1959.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menentukan kategori hanya dari tegangan nominal atau menganggap angka kategori menggantikan penilaian risiko.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih kelas selimut isolasi yang sesuai dengan tegangan nominal dan menjepitnya dengan aman.</p>
+  <h4>Poin bahasan</h4><p>Class 00–4 insulating blankets, tipe I (tidak tahan ozon) vs tipe II (tahan ozon), pin/klem isolasi non-logam, batas suhu pakai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemetaan kelas dasar IEC 61112 (AC rms maksimum): Class 00 = 500 V; Class 0 = 1.000 V; Class 1 = 7.500 V; Class 2 = 17.000 V; Class 3 = 26.500 V; Class 4 = 36.000 V.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemakaian: (1) periksa lubang jarum (pinhole), retak, atau ozon cracking dengan melipat ringan; (2) bersihkan debu konduktif; (3) pasang dari bagian terdekat ke terjauh dengan tangan bersarung isolasi; (4) kunci memakai klem plastik berinsulasi, bukan klip besi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat bekerja di kompartemen MCB 400 V AC yang bersebelahan langsung dengan busbar utama, selimut Class 0 (1.000 V) dipasang menutupi busbar utama agar obeng tidak sengaja bersentuhan. Latihan: Tentukan kelas selimut minimum untuk kerja di dekat busbar 11 kV AC dan 380 V AC. Sumber: IEC 61112:2009 (Ed. 2.0).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas standar pengujian dielektrik laboratorium selimut secara mendetail.</p>
+  <h4>Keterkaitan</h4><p>Mendukung pengendalian kontak tidak sengaja di dalam zona RAB (Bab 4).</p>
+  <h4>Kesalahan umum</h4><p>Memasang selimut isolasi menggunakan penjepit kertas atau klip binder berbahan baja di dalam panel hidup.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kategori 1 dan 2: Pakaian, Wajah, dan Kepala</h3></summary>
-
+  <summary><h3>B. Pelindung Kaku (Rigid Covers / Line Guards) IEC 61229</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas penggunaan selubung kaku tahan benturan untuk melindungi busbar, terminator, atau bagian sudut tajam yang berisiko merobek selimut fleksibel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih perlindungan minimum kategori rendah sesuai tabel dan cakupan paparan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kategori 1 memerlukan pakaian arc-rated minimum 4 cal/cm²; Kategori 2 minimum 8 cal/cm².</li>
-    <li>Table 130.7(C)(15)(c) menetapkan kombinasi APD per kategori dan tugas; gunakan pelindung wajah arc-rated beserta balaclava arc-rated atau hood arc-rated bila kombinasi tabel mensyaratkannya.</li>
-    <li>Face shield saja tidak otomatis melindungi kepala, leher, telinga, atau sisi wajah; pastikan cakupan sesuai paparan dan konfigurasi yang tercantum pada tabel.</li>
-    <li>Helm keselamatan Kelas E memberi perlindungan listrik sesuai klasifikasinya, tetapi bukan pengganti hood, pelindung wajah, atau pakaian arc-rated.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Balaclava arc-rated menutup kepala dan leher; hood arc-rated merupakan penutup kepala dan wajah yang digunakan sebagai bagian dari konfigurasi perlindungan busur.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kategori 1: ≥4 cal/cm²; Kategori 2: ≥8 cal/cm². Nilai kategori menunjukkan kebutuhan minimum pakaian pada kondisi metode kategori.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk tugas yang memenuhi Kategori 2, pilih pakaian berlabel sekurang-kurangnya 8 cal/cm² dan rakit pelindung wajah, balaclava atau hood sebagaimana konfigurasi tabel. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 8.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kategori 1 atau 2 tidak boleh diterapkan bila kondisi tugas berada di luar parameter tabel atau hasil energi insiden menuntut nilai lebih tinggi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8.A dan mengantar ke Bab 8.C. Sumber: NFPA 70E-2024 Table 130.7(C)(15)(c) dan Pasal 130.7(C)(12)–(13); ASTM F1959.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan face shield biasa tanpa arc rating atau membiarkan leher dan sisi wajah terbuka pada paparan yang memerlukan penutup.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan situasi yang membutuhkan pelindung kaku dibanding selimut karet fleksibel.</p>
+  <h4>Poin bahasan</h4><p>Rigid protective covers (IEC 61229:1993/A2:2002), busbar shrouds, insulating barriers, ketahanan mekanis &amp; retak ujung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keunggulan kaku vs fleksibel: pelindung kaku memiliki ketahanan tusuk dan stabilitas bentuk lebih baik di sudut logam tajam, sehingga cocok untuk pemasangan jangka pendek/berulang pada panel sejenis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemasangan: (1) pastikan ukuran selubung sesuai profil busbar; (2) posisikan menggunakan tongkat/sarung isolasi tanpa menekan komponen bertegangan; (3) pastikan tidak menghalangi sirkulasi pendinginan panel terlalu lama; (4) catat jumlah pelindung yang dipasang agar tidak ada yang tertinggal saat penutupan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penutup sementara akrilik/polikarbonat transparan khusus (busbar shroud) dipasang di depan baut fasa 380 V AC saat teknisi melakukan penyambungan kabel kontrol di sebelahnya, tetap memungkinkan pengawasan visual. Latihan: Sebutkan 3 titik tajam di dalam panel SDP yang sebaiknya memakai pelindung kaku. Sumber: IEC 61229:1993/A2:2002.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pelindung sementara selama pekerjaan; bukan desain permanen Form 2–4b panel (dibahas di Buku 14).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi selimut fleksibel pada Subbab A dan menjaga keamanan di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan pelindung kaku sementara tertanam di dalam panel setelah pintu ditutup, berpotensi memicu panas berlebih.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kategori 3 dan 4: Sistem Pakaian Gabungan</h3></summary>
-
+  <summary><h3>C. Karpet dan Panggung Isolasi (IEC 61111:2009 / ASTM D178)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peran karpet isolasi bertegangan sebagai lapisan isolasi tambahan antara telapak kaki pekerja dan lantai beton/baja pembumi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan perlindungan kategori tinggi dinilai sebagai sistem lengkap, bukan dari satu pakaian saja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kategori 3 mensyaratkan pakaian arc-rated minimum 25 cal/cm²; Kategori 4 minimum 40 cal/cm².</li>
-    <li>Untuk perlindungan tinggi, gunakan konfigurasi lengkap yang diuji sebagai sistem: lapisan pakaian, hood, pelindung wajah, sarung tangan, dan komponen lain yang ditetapkan produsen.</li>
-    <li>ASTM F1959 mengukur kinerja termal busur bahan atau sistem uji; gunakan hasil arc rating yang berlaku bagi konfigurasi pakaian, bukan penjumlahan rating tiap lapisan.</li>
-    <li>Periksa kompatibilitas dan petunjuk produsen, termasuk penutupan kancing, ritsleting, manset, tudung, dan sambungan antarlapisan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem gabungan adalah susunan pakaian dan perlengkapan yang diuji atau ditetapkan untuk dipakai bersama guna mencapai perlindungan busur tertentu.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kategori 3: ≥25 cal/cm²; Kategori 4: ≥40 cal/cm². Jangan menghitung rating sistem dengan menjumlahkan label tiap lapisan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sistem hood dan pakaian diuji serta diberi rating 40 cal/cm², gunakan seluruh komponen dan cara pemakaian yang menjadi bagian dari konfigurasi tersebut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 8.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rating satu kain atau satu lapisan tidak otomatis membuktikan rating seluruh ansambel; penyimpangan dari konfigurasi yang diuji dapat membatalkan dasar pemilihan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8.B dan mengantar ke Bab 8.D. Sumber: NFPA 70E-2024 Table 130.7(C)(15)(c) dan Pasal 130.7(C)(12)–(13); ASTM F1959.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengenakan lapisan berbeda dari spesifikasi sistem lalu menjumlahkan rating masing-masing untuk mengklaim kategori lebih tinggi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa rating kelas karpet, luas cakupan aman, serta kondisi permukaan lantai sebelum pemasangan.</p>
+  <h4>Poin bahasan</h4><p>Electrical insulating matting (IEC 61111:2009), kelas 0–4, pola permukaan anti-selip, kelembapan lantai, status perlindungan sekunder (bukan pengganti sepatu/sarung isolasi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar dan panjang cakupan kerja: minimal selebar kompartemen aktif + 0,5 m margin gerak lateral, dengan ketebalan dan tanda kelas jelas tertera di sisi bawah/tepi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penggunaan: (1) sapu lantai dari pasir, baut, atau serpihan logam yang dapat menusuk karpet; (2) pastikan lantai kering (tanpa genangan air/oli); (3) gelar rata agar tidak terlipat; (4) jangan melangkah dengan satu kaki di atas karpet dan satu kaki di lantai beton/besi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di ruang gardu induk lantai beton, digelar karpet isolasi IEC 61111 Class 2 sepanjang 2 m di depan kubikel uji untuk memutus jalur arus sentuh melalui kaki. Latihan: Hitung dimensi minimum karpet untuk panel 3 pintu selebar masing-masing 0,8 m. Sumber: IEC 61111:2009 (Ed. 2.0).</p>
+  <h4>Batas Cakupan</h4><p>Menempatkan karpet sebagai proteksi lantai tambahan; bukan pengganti sepatu dielektrik maupun sarung tangan (Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan pencegahan arus ke bumi pada kerja bertegangan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggelar karpet isolasi di atas genangan air lalu berdiri dengan satu kaki bertumpu di kerangka baja panel.</p>
   </details>
 
   <details>
-  <summary><h3>D. Bahan Terlarang dan Perawatan Kain Arc-Rated</h3></summary>
-
+  <summary><h3>D. Urutan Pemasangan dan Pelepasan Cover-Up (Build-Out &amp; Tear-Down)</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan disiplin sekuens memasang selubung dari titik paling dekat ke paling jauh dan melepasnya dengan urutan terbalik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah cedera tambahan akibat bahan yang meleleh serta mempertahankan kinerja kain AR.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jangan memakai pakaian luar sintetis yang dapat meleleh atau menyala saat terkena panas busur; bahan tersebut dapat menempel pada kulit.</li>
-    <li>Hindari aksesori atau benda logam terbuka yang dapat menghantarkan arus atau menimbulkan cedera; kendalikan ritsleting, kancing, perhiasan, dan alat sesuai prosedur kerja.</li>
-    <li>Cuci kain AR mengikuti label dan instruksi produsen; pisahkan dari kontaminan, gunakan deterjen yang diizinkan, dan hindari pemutih atau pelembut bila dilarang.</li>
-    <li>Inspeksi sebelum dan sesudah pemakaian; afkir pakaian yang sobek, berlubang, hangus, terkontaminasi menetap, atau rusak sehingga integritas perlindungan diragukan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kain AR adalah bahan pakaian yang telah dinilai memiliki kinerja tahan busur; pencucian atau kerusakan yang tidak sesuai dapat memengaruhi kelayakan pemakaian.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan pakai: lanjut hanya jika label terbaca, kondisi utuh, bersih, dan sesuai petunjuk produsen; jika tidak, keluarkan dari layanan dan evaluasi atau afkir.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pakaian yang terkena minyak dan tidak dapat dibersihkan menurut instruksi produsen dikeluarkan dari penggunaan sampai dinyatakan layak atau diganti. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 8.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memperbaiki kerusakan dengan jahitan atau bahan pengganti tanpa persetujuan produsen; jangan menganggap kain bersih sebagai kain yang otomatis masih memenuhi rating.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8.C dan mengantar ke Bab 8.E. Sumber: NFPA 70E-2024 Table 130.7(C)(15)(c) dan Pasal 130.7(C)(12)–(13); ASTM F1959.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencuci dengan bahan kimia terlarang, menyimpan pakaian lembap atau terkontaminasi, dan terus menggunakan kain yang pernah terkena panas busur.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan logika fisik di balik sekuens pemasangan dan pelepasan pelindung sementara.</p>
+  <h4>Poin bahasan</h4><p>Nearest-to-farthest installation, farthest-to-nearest removal, bottom-to-top untuk fasa bertingkat, kontrol penghindaran reach-over.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan urutan vektor jarak: pasang saat d_i menaik (d_1 kurang dari d_2 sampai d_n); lepas saat d_i menurun (d_n lebih dari d_1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah standar: (1) tutup bagian fasa/bumi terdekat ke tubuh terlebih dahulu agar lengan tidak melewati bagian telanjang saat menjangkau lebih dalam; (2) pasang dari bawah ke atas; (3) saat selesai, lepas dari bagian terjauh terlebih dahulu menuju terdekat; (4) hitung ulang jumlah unit sebelum menutup pintu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada busbar vertikal 3 fasa L1 (depan), L2 (tengah), L3 (belakang), pasang selimut L1 dulu, baru L2, lalu L3. Saat melepas, mulai dari L3, lalu L2, dan terakhir L1. Latihan: Tulis urutan pemasangan dan pelepasan untuk 2 busbar bertingkat plus busbar netral/PE di sisi bawah. Sumber: EN 50110-1:2023; OSHA 29 CFR 1910.269/1910.333 praktik cover-up.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada sekuens panel fasilitas gedung/industri; tidak mencakup cover-up tiang transmisi udara.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan bersama perkakas di Bab 7 dan metode kerja di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menjangkau melewati busbar fasa depan yang masih telanjang untuk memasang selimut pada fasa paling belakang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Helm Kelas E, Perlindungan Mata dan Telinga</h3></summary>
-
+  <summary><h3>E. Inspeksi Visual, Pembersihan, dan Penyimpanan Peralatan Dielektrik</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah penurunan kekuatan dielektrik akibat debu konduktif, retakan ozon, minyak, atau lipatan tajam selama penyimpanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Melengkapi perlindungan kepala dan organ indera terhadap sengatan, serpihan, suara, serta panas busur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan helm keselamatan Kelas E yang sesuai standar dan kondisi kerja; periksa cangkang, suspensi, retak, perubahan bentuk, serta masa pakai menurut produsen.</li>
-    <li>Kenakan kacamata keselamatan di bawah pelindung wajah bila diperlukan; face shield tidak menggantikan kacamata terhadap serpihan atau bahaya proyektil.</li>
-    <li>Gunakan pelindung pendengaran yang sesuai risiko suara impulsif, tanpa mengganggu pemasangan helm, hood, dan komunikasi kerja.</li>
-    <li>Periksa kesesuaian seluruh komponen saat dipakai bersamaan: tidak ada celah terbuka, gangguan bidang pandang, atau perubahan posisi pelindung.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Helm Kelas E adalah helm yang dirancang untuk mengurangi bahaya listrik sesuai klasifikasi standar helm; klasifikasi ini terpisah dari arc rating pakaian.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeriksaan sebelum kerja = helm utuh + kacamata sesuai + pelindung telinga sesuai + kompatibilitas dengan hood atau face shield.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada konfigurasi hood arc-rated, kenakan helm yang dapat dipakai sesuai petunjuk produsen dan tetap pastikan kacamata serta pelindung pendengaran berada pada posisi yang benar. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 8.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kelas E bukan bukti bahwa helm memiliki arc rating tertentu; perlindungan busur kepala dan wajah harus mengikuti hasil penilaian serta konfigurasi APD yang dipersyaratkan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8.D dan mengantar ke Bab 9. Sumber: NFPA 70E-2024 Table 130.7(C)(15)(c) dan Pasal 130.7(C)(12)–(13); ASTM F1959.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap helm Kelas E menggantikan hood arc-rated atau memakai pelindung telinga yang terlepas saat mengenakan perlengkapan lain.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan pemeriksaan berkala dan menentukan penyimpanan yang tepat untuk selimut, shroud, dan karpet.</p>
+  <h4>Poin bahasan</h4><p>Air/light pinhole check, ozone cracking, pembersihan dengan sabun lembut &amp; air (bukan pelarut), penyimpanan digulung dalam tabung/tas pelindung UV.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria tolak fisik: sobekan, retakan permukaan, gelembung, bekas terbakar busur, perubahan warna permanen, atau kontaminasi minyak/gemuk yang tidak bisa dibersihkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perawatan: (1) lap debu dengan kain lembap sabun netral dan keringkan penuh di tempat teduh; (2) gulung longgar tanpa lipatan sudut 90°; (3) simpan terpisah dari sumber ozon (motor sikat karbon, trafo terbuka) dan sinar matahari langsung; (4) catat tanggal uji dielektrik berkala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Selimut karet Class 0 disimpan terlipat di bawah bangku tepat di samping motor kompresor sikat karbon mengalami retak ozon dalam 6 bulan sehingga gagal uji tegangan tembus. Latihan: Rancang daftar periksa kondisi penyimpanan 5 butir untuk ruang alat K3 listrik. Sumber: IEC 61112:2009; IEC 61111:2009.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup metode uji tegangan laboratorium ulang (di luar lingkup pemeliharaan pengguna).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sistem manajemen alat berinsulasi Bab 7 Subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Melipat selimut karet ketat seperti selimut kain dan menaruhnya di dekat jendela terkena terik matahari.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Barikade, Pembatas Area, Rambu Peringatan, dan Attendant</h2></summary>
-
-<p><strong>Catatan:</strong> Barikade dan rambu membatasi paparan terhadap bahaya listrik dan arc flash selama pekerjaan bertegangan serta membantu mencegah orang yang tidak berwenang memasuki area kerja. Jika pembatas fisik tidak cukup untuk mengendalikan akses, attendant ditugaskan untuk memantau batas dan memperingatkan orang yang mendekat.</p>
+<summary><h2>Bab 9: Alat Deteksi Tegangan dan Tongkat Isolasi (Voltage Detectors &amp; Hot Sticks)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan pemilihan, verifikasi, dan pengoperasian aman detektor tegangan serta tongkat isolasi untuk memverifikasi kondisi bertegangan maupun bekerja dari jarak aman di fasilitas industri.</p>
 
   <details>
-  <summary><h3>A. Barikade fisik dan penetapan batas</h3></summary>
-
+  <summary><h3>A. Detektor Tegangan Kapasitif di Atas 1 kV (IEC 61243-1:2021) dan Detektor LV (-3)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan prinsip kerja, indikasi visual/audio, dan kelas aplikasi detektor tegangan untuk panel MV maupun LV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan batas area kerja yang mencegah orang memasuki zona bahaya secara tidak sengaja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tentukan LAB (limited approach boundary) dan AFB (arc flash boundary) berdasarkan kondisi peralatan dan penilaian bahaya yang berlaku.</li>
-    <li>Untuk membatasi akses kerja, gunakan nilai jarak yang lebih besar: D = max(LAB, AFB). Pastikan satuan dan titik ukur konsisten.</li>
-    <li>Gunakan barikade fisik non-konduktif yang stabil; tempatkan pada atau di luar batas yang ditetapkan agar tidak mengurangi jarak aman.</li>
-    <li>Pasang rambu yang terbaca dari jalur pendekatan, berisi bahaya, larangan masuk, dan ketentuan akses.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>LAB adalah batas pendekatan untuk mengendalikan risiko sengatan; AFB adalah jarak dari sumber arc flash tempat energi insiden diperkirakan mencapai 1,2 cal/cm². Keduanya memiliki dasar bahaya berbeda.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>D pembatas = max(LAB, AFB), dengan LAB dan AFB dinyatakan dalam satuan yang sama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika penilaian menetapkan LAB 1,0 m dan AFB 1,5 m, tempatkan pembatas sekurang-kurangnya pada jarak 1,5 m dari titik acuan bahaya yang ditentukan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 9.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Nilai contoh hanya ilustrasi, bukan jarak baku. Gunakan hasil evaluasi instalasi dan standar yang berlaku; jangan menganggap batas arc flash menggantikan batas sengatan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 8 dan mengantar ke Bab 9.B. Sumber: NFPA 70E-2024 Pasal 130.7(D)–(E); OSHA 29 CFR 1910.335(b).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menetapkan jarak hanya dari AFB, memakai pita yang mudah tersingkap sebagai satu-satunya kontrol, atau mengukur dari sisi luar kabinet tanpa memeriksa titik acuan evaluasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis detektor tegangan yang tepat untuk rentang tegangan sistem yang diuji.</p>
+  <h4>Poin bahasan</h4><p>Capacitive voltage detector (IEC 61243-1:2021 Ed. 3.0 untuk tegangan di atas 1 kV AC), two-pole LV detector (IEC 61243-3:2014 untuk ≤ 1 kV AC), status ready-to-operate dan stand-by, persepsi indikator 3 m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi kerja standar: 97%–103% frekuensi nominal (mis. 48,5–51,5 Hz untuk sistem 50 Hz); jarak persepsi audio/visual minimum 3 m dalam kebisingan dan cahaya terang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) pastikan rentang tegangan detektor mencakup tegangan nominal (mis. 11–36 kV untuk MV atau 12–1.000 V untuk LV); (2) pastikan cocok dengan tipe penggunaan (indoor vs outdoor/wet condition); (3) periksa kondisi baterai dan fitur self-test bawaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengujian keberadaan tegangan pada kubikel 20 kV indoor wajib menggunakan detektor kapasitif IEC 61243-1 berperingkat 11–36 kV yang terpasang pada tongkat isolasi, bukan test pen saku 220 V. Latihan: Identifikasi 3 perbedaan utama antara detektor kapasitif 20 kV dan detektor dua-kutub LV 1.000 V. Sumber: IEC 61243-1:2021; IEC 61243-3:2014.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup detektor jalur kereta listrik atau sistem tanpa referensi netral.</p>
+  <h4>Keterkaitan</h4><p>Mendukung verifikasi tegangan di Bab 10 serta pemisahan kerja aman pada Buku 19 (LOTO).</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan voltage pen non-kontak saku (NCVT) sebagai satu-satunya bukti untuk menyimpulkan kabel telah aman disentuh.</p>
   </details>
 
   <details>
-  <summary><h3>B. Rambu peringatan dan pengendalian akses</h3></summary>
-
+  <summary><h3>B. Prosedur Prove–Test–Prove pada Pekerjaan Bertegangan</h3></summary>
+  <p><strong>Catatan:</strong> Menegakkan protokol tiga langkah untuk menghilangkan risiko salah baca akibat baterai lemah atau kerusakan sirkuit dalam alat deteksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyampaikan bahaya dan mencegah akses tanpa izin ke ruang panel atau area kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan rambu yang menyebut bahaya listrik atau arc flash, batas area, dan larangan masuk bagi personel yang tidak berwenang.</li>
-    <li>Letakkan rambu pada semua jalur masuk yang dapat digunakan; pastikan tidak tertutup pintu, peralatan, atau material kerja.</li>
-    <li>Kendalikan akses ruang panel dengan prosedur izin dan pengawasan, tanpa menghalangi jalur keluar saat keadaan darurat.</li>
-    <li>Panic bar, jika dipasang pada pintu jalur keluar, harus memungkinkan penghuni membuka pintu dari sisi dalam tanpa kunci atau tindakan khusus; verifikasi kesesuaiannya dengan ketentuan bangunan dan kebakaran setempat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengendalian akses adalah gabungan rambu, pembatas, prosedur izin, dan pengawasan untuk membatasi masuknya orang ke area berbahaya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlah jalur masuk yang harus dikendalikan = jumlah seluruh jalur yang dapat membawa orang ke dalam batas kerja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ruang panel dengan dua pintu akses, pasang rambu dan kontrol masuk di kedua pintu; pertahankan fungsi panic bar untuk evakuasi dari sisi dalam. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 9.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rambu bukan pengganti barikade atau pengawasan. Persyaratan panic bar ditentukan pula oleh aturan keselamatan kebakaran dan bangunan yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 9.A dan mengantar ke Bab 9.C. Sumber: NFPA 70E-2024 Pasal 130.7(D)–(E); OSHA 29 CFR 1910.335(b).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengunci pintu sehingga menghambat evakuasi, membiarkan pintu kedua tanpa kontrol, atau mengandalkan rambu yang tidak terlihat dari arah kedatangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperagakan urutan prove–test–prove secara benar pada sistem LV dan MV.</p>
+  <h4>Poin bahasan</h4><p>Live–Dead–Live (Prove–Test–Prove), known live source / proving unit, verifikasi indikator sebelum dan sesudah pengujian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keandalan putusan: P_valid = (Indikasi 'Hidup' pada Uji 1) ∧ (Hasil target) ∧ (Indikasi 'Hidup' pada Uji 2). Jika Uji 2 gagal, hasil Uji target dianggap TIDAK VALID.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pelaksanaan: (1) PROVE: uji detektor pada sumber hidup yang diketahui/proving unit dan pastikan indikator audio/visual bekerja; (2) TEST: sentuhkan ke tiap fasa/konduktor target (L1–N, L2–N, L3–N, L1–L2, dll.); (3) PROVE: uji ulang pada proving unit untuk memastikan alat tidak mati saat pengujian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang teknisi mengukur 3 fasa panel 380 V AC dan membaca 0 V. Saat tahap Prove kedua pada proving unit 400 V, layar tetap 0 V — ternyata fuse di dalam kabel probe putus. Prosedur ini menyelamatkannya dari sengatan fatal. Latihan: Buat alur prove–test–prove lengkap untuk detektor kapasitif MV 20 kV dengan fitur self-test. Sumber: NFPA 70E-2024, Art. 120.5(7); IEC 61243-1:2021.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada keandalan bacaan detektor; bukan prosedur penguncian gembok LOTO lengkap (Buku 19).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat krusial sebelum melakukan inspeksi dekat di Bab 10 maupun tindakan isolasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan langkah Prove kedua setelah membaca 0 V sehingga kerusakan alat selama pengujian tidak terdeteksi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Attendant saat barikade tidak memadai</h3></summary>
-
+  <summary><h3>C. Spesifikasi Tongkat Isolasi (Hot Sticks) dan Adaptor IEC 60832-1/-2</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan struktur tabung berbusa/batang padat isolasi, tanda batas pegangan tangan (limit mark), dan standar adaptor kepala universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga batas area ketika bentuk lokasi atau kegiatan membuat barikade saja tidak cukup mencegah akses.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tugaskan attendant yang memahami batas, bahaya, dan cara memberi peringatan; posisikan agar jalur masuk serta pekerja terlihat.</li>
-    <li>Instruksikan attendant untuk menghentikan pendekatan orang yang tidak berwenang dan segera memberi tahu penanggung jawab pekerjaan.</li>
-    <li>Pastikan attendant tidak diberi tugas lain yang mengalihkan perhatian dari pemantauan area.</li>
-    <li>Tetapkan cara komunikasi dan tindakan darurat sebelum pekerjaan dimulai; hentikan pekerjaan bila attendant tidak tersedia atau kehilangan pandangan atas jalur akses.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Attendant adalah personel yang ditugaskan khusus untuk mengawasi akses dan memberi peringatan ketika kontrol fisik tidak cukup.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kebutuhan attendant = ada jalur akses yang tidak dapat dikendalikan secara andal oleh barikade dan rambu saja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada koridor publik yang tetap terbuka di dekat area kerja, attendant ditempatkan di sisi koridor yang memungkinkan orang dicegah sebelum melewati batas. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 9.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Attendant bukan pengganti barikade, izin kerja, atau persyaratan kualifikasi. Jumlah dan penempatannya ditentukan oleh kondisi lokasi serta prosedur perusahaan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 9.B dan mengantar ke Bab 9.D. Sumber: NFPA 70E-2024 Pasal 130.7(D)–(E); OSHA 29 CFR 1910.335(b).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan attendant di luar jangkauan pandang, menugaskannya mengerjakan pekerjaan lain, atau menganggap kehadirannya membolehkan batas dipersempit.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kelayakan fisik tongkat isolasi dan memasang perangkat kepala uji secara kencang.</p>
+  <h4>Poin bahasan</h4><p>Insulating sticks (IEC 60832-1:2010), attachable devices/universal adaptor (IEC 60832-2), tabung FRP berisi busa tertutup, hand-guard / limit mark.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas jarak tangan: operator dilarang memposisikan tangan melewati limit mark (batas pegangan aman) ke arah ujung konduktor bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan &amp; perakitan: (1) periksa permukaan glossy fiberglass bebas retak, goresan dalam, dan noda tracking karbon; (2) bersihkan dengan kain silikon kering khusus; (3) kencangkan adaptor universal IEC 60832-2 dengan kuat agar detektor tidak lepas saat ditekan ke busbar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah hot stick 2 m untuk operasi sakelar pemisah 20 kV memiliki tanda batas pegangan di 0,8 m dari ujung belakang; tangan depan wajib tetap di belakang garis tersebut agar menjaga jarak dielektrik bersih ≥ 1,2 m. Latihan: Identifikasi 4 cacat permukaan pada tabung FRP yang mewajibkan penarikan alat dari pemakaian. Sumber: IEC 60832-1:2010; IEC 60832-2.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan hot stick fasilitas/gardu pelanggan; bukan kerja saluran transmisi udara jarak jauh (rumpun Transmisi).</p>
+  <h4>Keterkaitan</h4><p>Dipasangkan dengan detektor tegangan (Subbab A) dan metode distance working (Bab 11 Subbab C).</p>
+  <h4>Kesalahan umum</h4><p>Memegang bagian tengah tongkat melewati garis limit mark agar lebih mudah menyeimbangkan berat detektor.</p>
   </details>
 
   <details>
-  <summary><h3>D. Barrier dan cover isolasi di dalam panel</h3></summary>
-
+  <summary><h3>D. Panjang Kerja Efektif dan Perhitungan Jarak Aman Alat Isolasi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang bersih isolasi (insulating length) terhadap tegangan sistem untuk menghindari flashover permukaan saat kelembapan naik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi kemungkinan kontak tidak sengaja dengan bagian bertegangan di dalam panel selama pekerjaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pasang barrier atau cover isolasi yang sesuai untuk menutup bagian bertegangan yang tidak sedang dikerjakan.</li>
-    <li>Pastikan material, kondisi, dan penempatannya sesuai dengan tegangan serta konfigurasi panel; gunakan produk yang ditujukan untuk fungsi isolasi tersebut.</li>
-    <li>Jangan sampai cover menghalangi ventilasi, mekanisme operasi, atau akses yang diperlukan untuk pekerjaan dan keadaan darurat.</li>
-    <li>Periksa kestabilan pemasangan sebelum mulai bekerja dan lepaskan setelah pekerjaan hanya oleh personel berwenang sesuai prosedur.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barrier atau cover isolasi internal adalah pelindung yang memisahkan pekerja dari bagian bertegangan di dalam peralatan; fungsinya berbeda dari barikade area luar.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagian bertegangan yang terekspos setelah pemasangan = bagian terekspos sebelum pemasangan − bagian yang tertutup efektif; targetkan tanpa paparan tak disengaja pada bagian di luar lingkup kerja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat akses ke satu kompartemen diperlukan, tutup bus atau terminal bertegangan di kompartemen bersebelahan dengan cover isolasi yang sesuai dan terpasang stabil. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 9.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cover tidak menjadikan peralatan bebas tegangan dan tidak menggantikan isolasi energi ketika deenergizing dapat dilakukan atau kontrol lain yang diwajibkan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 9.C dan mengantar ke Bab 9.E. Sumber: NFPA 70E-2024 Pasal 130.7(D)–(E); OSHA 29 CFR 1910.335(b).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan lembaran konduktif, cover rusak atau tidak terpasang, atau menganggap pelindung internal menghapus kebutuhan evaluasi bahaya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi apakah panjang tongkat isolasi yang tersedia mencukupi untuk jarak kerja fasilitas tertentu.</p>
+  <h4>Poin bahasan</h4><p>Total length vs effective insulating length, pengaruh kotoran/debu &amp; kelembapan tinggi, jarak aman minimum pendekatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>L_eff = L_total − L_grip − L_adaptor. Syarat aman: L_eff ≥ d_isolasi_minimum(V_sistem) + margin kelembapan/kontaminasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) ukur jarak bersih dari tepi adaptor logam hingga limit mark pegangan tangan; (2) bandingkan dengan jarak aman yang ditetapkan standar/pabrikan untuk tegangan sistem; (3) perhatikan potensi efek lengkungan (sagging) bila memakai tongkat teleskopik panjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tongkat teleskopik sepanjang 1,8 m memiliki bagian pegangan 0,45 m dan kepala adaptor 0,15 m, sehingga L_eff = 1,80 − 0,45 − 0,15 = 1,20 m — cukup untuk jarak kerja aman kubikel 20 kV indoor kering (umumnya lebih dari 0,7 m isolasi bersih), tetapi tidak cukup jika tangan maju melewati limit mark. Latihan: Hitung L_eff tongkat 2,4 m dengan L_grip 0,5 m dan L_adaptor 0,2 m. Sumber: IEC 60832-1:2010; NFPA 70E-2024.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung lengkungan katener atau clearance menara SUTT/SUTET (rumpun Transmisi).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan perhitungan jarak aman ke Bab 4 dan aplikasi di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan panjang total katalog tongkat sebagai panjang isolasi bersih tanpa dikurangi bagian pegangan tangan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Housekeeping, tangga fiberglass, dan kondisi akses</h3></summary>
-
+  <summary><h3>E. Perawatan Permukaan Hidrofobik, Transportasi, dan Pengujian Dielektrik</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kegagalan pelacakan listrik permukaan (surface tracking) dengan merawat lapisan resin dan menyimpan tongkat di dalam selongsong kering.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah terpeleset, tersandung, jatuh, atau hilang kendali saat bekerja di sekitar peralatan listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Singkirkan kabel, kemasan, alat, dan material dari lantai, jalur masuk, serta jalur evakuasi sebelum dan selama pekerjaan.</li>
-    <li>Jaga anak tangga dan pijakan fiberglass tetap bersih dan kering; periksa keretakan, delaminasi, kontaminasi, serta kerusakan kaki atau pengunci.</li>
-    <li>Gunakan tangga fiberglass yang layak untuk pekerjaan listrik, tetapi jangan menganggap fiberglass menjadikannya aman jika basah, kotor, rusak, atau digunakan keliru.</li>
-    <li>Tempatkan tangga stabil di luar jalur ayun pintu dan di posisi yang tidak memaksa pekerja menjangkau melewati batas atau kehilangan keseimbangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Housekeeping adalah pengelolaan kebersihan dan penataan area kerja untuk mempertahankan pijakan, akses, dan evakuasi yang aman.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lebar jalur bebas setelah penataan ≥ lebar minimum yang ditetapkan prosedur lokasi atau ketentuan bangunan; gunakan nilai yang lebih ketat bila berlaku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum membuka panel, gulung kabel ekstensi yang melintang, keringkan genangan, dan pindahkan tangga fiberglass rusak dari area kerja agar tidak digunakan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 9.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak ada satu lebar minimum universal untuk semua lokasi; ikuti ketentuan bangunan, kebakaran, dan prosedur setempat. Fiberglass bukan jaminan isolasi tanpa pemeriksaan kondisi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 9.D dan mengantar ke Bab 10. Sumber: NFPA 70E-2024 Pasal 130.7(D)–(E); OSHA 29 CFR 1910.335(b).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpan material di depan panel atau pintu keluar, menggunakan tangga kotor atau retak, dan membiarkan tumpahan di dekat area kerja.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merawat dan menjadwalkan pengujian dielektrik ulang tongkat isolasi sesuai rekomendasi pabrikan.</p>
+  <h4>Poin bahasan</h4><p>Hydrophobic silicone wipe, surface tracking, kelembapan/kondensasi, tas tabung keras, uji dielektrik berkala (tahunan/2 tahunan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi terima permukaan: air membentuk butiran bulat (beading / sudut kontak tinggi) setelah dilap silikon; bila air membentuk lapisan film rata (sheeting), permukaan wajib di-refinish atau diuji ulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perawatan: (1) lap debu dan kelembapan dengan kain kering sebelum dan sesudah kerja; (2) simpan dalam kantong/tabung pelindung di dalam ruangan berpendingin/kering; (3) jangan diletakkan langsung di atas tanah basah atau bak truk terbuka; (4) jadwalkan uji dielektrik berkala sesuai jadwal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tongkat isolasi yang tergeletak di lantai beton lembap ruang pompa menyerap lapisan kotoran konduktif yang dapat memicu loncatan arus merayap (tracking) saat dipakai pada 20 kV. Latihan: Buat panduan 5 butir perawatan hot stick pasca-operasi di area berdebu pabrik semen. Sumber: IEC 60832-1:2010; praktik uji berkala ASTM F711.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbaikan struktural fiberglass atau pelapisan ulang resin pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keandalan peralatan pendukung Bab 11 dan audit aset Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Membersihkan hot stick kotor dengan air keran dan mengeringkannya langsung di bawah debu luar ruangan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Perkakas Tangan Berinsulasi Sesuai IEC 60900:2018</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas pemilihan, pemeriksaan, penggunaan, dan penyimpanan perkakas tangan untuk pekerjaan listrik bertegangan rendah sesuai IEC 60900:2018. Perkakas berinsulasi mengurangi risiko kontak tak sengaja, tetapi tidak menggantikan penilaian risiko, izin kerja, atau pengendalian bahaya busur listrik.</p>
+<summary><h2>Bab 10: Pengujian, Pengukuran, dan Diagnostik pada Panel Bertegangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan tata cara aman pelaksanaan tugas diagnostik yang secara teknis infeasible dilakukan padam — meliputi pengukuran listrik menggunakan multimeter CAT III/IV dan inspeksi termografi non-kontak.</p>
 
   <details>
-  <summary><h3>A. Kategori perkakas IEC 60900:2018</h3></summary>
-
+  <summary><h3>A. Kategori Pengukuran IEC 61010 (CAT II, CAT III, CAT IV) untuk Alat Ukur</h3></summary>
+  <p><strong>Catatan:</strong> Memilih alat ukur berdasarkan besar potensi transien tegangan lebih di titik pengukuran, bukan sekadar tegangan nominal 220/380 V.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan konstruksi perkakas agar pemilihannya sesuai fungsi dan risiko kontak listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>IEC 60900:2018 edisi ke-4 mencakup perkakas tangan berinsulasi untuk bekerja pada atau dekat bagian bertegangan hingga 1.000 V AC dan 1.500 V DC.</li>
-    <li>Insulated tools memiliki bagian kerja konduktif dengan lapisan isolasi yang menyelubungi bagian yang berisiko tersentuh.</li>
-    <li>Insulating tools dibuat dari bahan isolasi, dengan bagian logam hanya pada area kerja yang diperlukan.</li>
-    <li>Hybrid tools menggabungkan konstruksi atau bagian insulated dan insulating; periksa penandaan serta petunjuk pabrikan untuk batas penggunaannya.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kategori konstruksi menjelaskan bagaimana perlindungan isolasi dibentuk pada perkakas; kategori bukan pengganti rating tegangan dan inspeksi kondisi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas penggunaan = rating perkakas yang ditandai dan disahkan pabrikan; jangan melampaui 1.000 V AC atau 1.500 V DC sesuai cakupan IEC 60900.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk terminal panel 400 V AC, pilih obeng bertanda IEC 60900 dengan rating 1.000 V AC yang sesuai bentuk kepala sekrup. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rating 1.000 V AC tidak menunjukkan ketahanan terhadap energi arc flash dan tidak membolehkan menyentuh bagian bertegangan tanpa prosedur kerja yang disetujui.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 9 dan mengantar ke Bab 10.B. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua perkakas berlapis plastik sebagai perkakas IEC 60900 atau menyamakan kategori konstruksi dengan kategori PPE arc flash.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mencocokkan lokasi pengukuran di instalasi gedung dengan kategori minimum CAT yang wajib digunakan.</p>
+  <h4>Poin bahasan</h4><p>CAT II (beban/stopkontak), CAT III (panel distribusi, feeder, motor, busbar 3-fasa), CAT IV (titik asal instalasi, incoming trafo, meter utilitas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hierarki toleransi transien impuls: CAT IV melampaui CAT III dan CAT II pada tegangan kerja yang sama (mis. 600 V CAT IV tahan impuls lebih besar dibanding 600 V CAT III).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan alat: (1) identifikasi posisi pengukuran relatif terhadap sumber trafo; (2) periksa rating CAT pada bodi multimeter DAN pada kabel probe (pakai nilai terendah); (3) gunakan minimal CAT III 600 V untuk SDP dan CAT IV 600 V untuk MDP/incoming trafo.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memasang multimeter CAT II 600 V pada busbar MDP tepat setelah trafo 1.600 kVA berisiko meledakkan alat jika terjadi lonjakan switching. Wajib digunakan CAT IV 600 V (atau minimal CAT III 1.000 V untuk panel distribusi internal). Latihan: Tentukan kategori CAT minimum untuk stopkontak kantor, MCC motor pompa, dan busbar utama MDP. Sumber: IEC 61010-1 / IEC 61010-2-030; NFPA 70E-2024 Art. 110.4.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keselamatan penggunaan alat ukur; tidak membahas desain kalibrasi presisi metrologi.</p>
+  <h4>Keterkaitan</h4><p>Menegakkan pengecualian diagnostik bertegangan pada Bab 2 Subbab B dan Bab 3 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Membeli multimeter CAT IV mahal tetapi memasangkan kabel probe pengganti murah tanpa rating CAT (menurunkan rating sistem).</p>
   </details>
 
   <details>
-  <summary><h3>B. Pengujian dielektrik dan integritas isolasi</h3></summary>
-
+  <summary><h3>B. Inspeksi Kabel Probe, Sekering HRC, dan Ujung Probe Berpelindung</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah ledakan internal alat ukur akibat salah colok port arus dan melindungi ujung jari dari bridging antar-terminal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan dasar verifikasi keselamatan isolasi tanpa menyamakan uji tipe dengan pemeriksaan lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>IEC 60900 menetapkan pengujian dielektrik dengan tegangan 10 kV AC selama 3 menit untuk verifikasi isolasi sesuai prosedur standar.</li>
-    <li>Uji mekanis mencakup pemeriksaan ketahanan terhadap lekukan dan adhesi lapisan, untuk menilai kerusakan atau terlepasnya isolasi.</li>
-    <li>VDE 0682-201 dan ASTM F1505 merupakan rujukan teknis terkait perkakas tangan berinsulasi; kesesuaian harus dinilai berdasarkan edisi dan cakupan dokumen yang berlaku.</li>
-    <li>Pengujian produksi atau tipe dilakukan sesuai prosedur standar dan fasilitas yang kompeten; jangan menerapkan 10 kV pada perkakas di lapangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji dielektrik menilai kemampuan isolasi menahan tegangan uji tanpa tembus listrik atau kegagalan yang ditentukan standar.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji rujukan: 10 kV AC × 3 menit; angka ini adalah kondisi uji standar, bukan tegangan kerja yang diizinkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat pengadaan, minta bukti kesesuaian IEC 60900 dan identifikasi produsen; pemeriksaan visual harian tetap dilakukan sebelum pemakaian. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan menguji sendiri dengan sumber tegangan tinggi. Inspeksi visual tidak membuktikan kondisi dielektrik internal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10.A dan mengantar ke Bab 10.C. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap perkakas aman hanya karena pernah lulus uji pabrik atau melakukan uji tegangan tanpa prosedur dan kompetensi yang memadai.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kelayakan kabel uji, sekering internal, dan penutup ujung logam probe sebelum menyentuh panel.</p>
+  <h4>Poin bahasan</h4><p>Shrouded test leads, probe tip guard (panjang logam terbuka ≤ 4 mm untuk CAT III/IV), High Rupturing Capacity (HRC) fuse internal, cek kontinuitas kabel uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang maksimum logam terbuka ujung probe pada lingkungan CAT III/IV: L_tip ≤ 4 mm (untuk menekan peluang hubung singkat antar-terminal berdekatan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur inspeksi 4 langkah: (1) periksa insulasi kabel bebas luka/terkelupas dan pastikan konektor banana berpelindung penuh; (2) pasang tutup/cap pelindung pada ujung probe (≤ 4 mm); (3) verifikasi sekering internal adalah HRC asli pabrikan; (4) pastikan dial selektor berada di posisi 'V' (tegangan), bukan 'A' atau 'Ω'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang teknisi mengukur tegangan 380 V AC sementara kabel masih tertancap di lubang terminal '10 A'. Sekering HRC yang asli memutus busur di dalam tabung keramik dengan aman, sedangkan sekering kaca biasa akan meledak. Latihan: Sebutkan 4 titik pemeriksaan fisik kabel probe sebelum mengukur MCC. Sumber: IEC 61010-031; NFPA 70E-2024 Art. 110.4(D).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur perbaikan internal PCB multimeter.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan prosedur prove–test–prove pada Bab 9 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti sekering HRC keramik asli multimeter yang putus dengan sekering kaca biasa atau potongan kawat tembaga.</p>
   </details>
 
   <details>
-  <summary><h3>C. Isolasi berlapis, inspeksi, dan red-tag</h3></summary>
-
+  <summary><h3>C. Teknik Pengukuran Tegangan dan Arus Aman pada LV Switchgear</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan posisi tubuh menyamping (side-stance), aturan satu tangan bila memungkinkan, serta urutan koneksi ke terminal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan pemeriksaan visual yang konsisten dan kriteria penarikan perkakas dari penggunaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lapisan isolasi dua warna dapat membantu menunjukkan keausan ketika lapisan luar terkikis dan warna lapisan dalam tampak; makna warna harus mengikuti desain pabrikan.</li>
-    <li>Periksa seluruh permukaan, terutama dekat kepala kerja, sambungan, engsel tang, dan pangkal gagang, sebelum setiap penggunaan.</li>
-    <li>Beri red-tag dan karantina jika logam dasar terlihat, isolasi retak, terpotong, menggelembung, mengelupas, terkontaminasi, atau bentuk perkakas berubah.</li>
-    <li>Catat identitas perkakas, temuan, tanggal, dan tindakan; hanya personel berwenang yang dapat menetapkan kelayakan kembali setelah evaluasi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Red-tag adalah penandaan status tidak boleh digunakan sampai perkakas dinilai dan dilepas kembali melalui proses yang ditetapkan organisasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan inspeksi = layak bila tidak ada cacat yang memengaruhi isolasi, kekuatan mekanis, atau fungsi; selain itu, keluarkan dari layanan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika warna lapisan dalam tampak setelah lapisan luar terkelupas, hentikan pemakaian, pasang red-tag, dan kirim untuk evaluasi atau penggantian. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Perbedaan warna bukan indikator tunggal yang cukup; lapisan dapat rusak tanpa perubahan warna yang jelas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10.B dan mengantar ke Bab 10.D. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menutup kerusakan dengan pita, cat, atau bahan pelapis lain lalu mengembalikan perkakas ke layanan tanpa persetujuan pabrikan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan posisi tubuh, urutan penempatan probe hitam/merah, dan pelepasan alat yang minim risiko.</p>
+  <h4>Poin bahasan</h4><p>Side-stance posture, single-hand rule (jika kondisi terminal memungkinkan), black-lead-first (bumi/netral lebih dulu), penggunaan clamp meter rahang berinsulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan kontak tegangan: Sambung = (1) Referensi N/PE/L rendah, (2) Fasa aktif; Lepas = (1) Fasa aktif, (2) Referensi N/PE.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah eksekusi aman: (1) berdiri menyamping dari arah buka pintu agar dada &amp; wajah tidak segaris langsung dengan busbar; (2) jepit probe referensi hitam dengan klip buaya berinsulasi (bila tersedia) agar tangan kiri bebas; (3) sentuhkan probe merah dengan satu tangan; (4) saat mengukur arus beban, gunakan clamp meter terbuka tanpa memutus sirkuit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mengukur arus 3-fasa 250 A pada feeder kabel keluar MDP, teknisi memakai clamp meter CAT III 600 V berahang sempit dengan sarung tangan isolasi, berdiri miring 45° dari garis lurus busbar. Latihan: Susun 5 langkah koneksi aman mengukur tegangan fasa-ke-fasa L1–L2 dengan multimeter. Sumber: NFPA 70E-2024, Art. 130.4 &amp; 110.4.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis harmonik power quality secara mendalam (cakupan kualitas daya).</p>
+  <h4>Keterkaitan</h4><p>Menjadi inti teknis dari pengecualian diagnostik Bab 3 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Berdiri tepat di tengah menghadap busbar dengan wajah berjarak 25 cm agar mudah membaca layar angka multimeter.</p>
   </details>
 
   <details>
-  <summary><h3>D. Penyimpanan dan perlindungan bahan isolasi</h3></summary>
-
+  <summary><h3>D. Inspeksi Termografi Inframerah Melalui Jendela Inspeksi (IR Window)</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi kebutuhan membuka pintu panel bertegangan dengan memanfaatkan jendela IR transparan (kristal/polimer) dan inspeksi non-kontak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah degradasi isolasi akibat lingkungan dan bahan kimia selama penyimpanan maupun pemakaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Simpan perkakas bersih, kering, terlindung dari sinar ultraviolet langsung, panas berlebih, dan sumber ozon seperti peralatan yang menghasilkan pelepasan listrik.</li>
-    <li>Jauhkan dari pelarut, minyak, bahan kimia, tepi tajam, dan benda berat yang dapat merusak atau menekan lapisan isolasi.</li>
-    <li>Gunakan wadah atau rak yang mencegah perkakas saling berbenturan; jangan menyimpan longgar bersama perkakas logam tajam.</li>
-    <li>Ikuti suhu, pembersih, dan ketentuan penyimpanan yang ditetapkan pabrikan; setelah paparan tak dikenal, lakukan pemeriksaan sebelum digunakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Degradasi isolasi adalah perubahan sifat fisik atau listrik yang dapat mengurangi perlindungan perkakas.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelayakan simpan tidak dapat dihitung dari umur saja; gunakan kondisi aktual, riwayat paparan, dan batas pabrikan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Simpan obeng dalam baki tertutup di area kering, jauh dari jendela yang terkena matahari dan dari cairan pembersih berbasis pelarut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penyimpanan yang baik tidak memulihkan isolasi yang telah retak, melunak, membengkak, atau terkontaminasi permanen.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10.C dan mengantar ke Bab 10.E. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Meninggalkan perkakas di atas panel, dalam kendaraan panas, atau di dekat sumber ozon karena dianggap hanya berisiko mengalami kerusakan kosmetik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan protokol pengambilan citra termal yang aman serta mengenali keterbatasan emisivitas dan sudut pandang.</p>
+  <h4>Poin bahasan</h4><p>IR inspection window (transmisi inframerah), emisivitas material (ε), inspeksi tertutup vs terbuka, batas jarak kamera dari bagian aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi pembacaan suhu: T_aktual dipengaruhi nilai emisivitas ε dan faktor transmisi τ jendela IR (umumnya τ ≈ 0,60–0,95 tergantung material kristal/polimer).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur inspeksi IR: (1) verifikasi beban panel ≥ 40% rating agar anomali panas tampak; (2) bidik melalui jendela IR tertutup (prioritas kontrol rekayasa H3); (3) bila pintu harus dibuka tanpa penghalang transparan, wajib jalankan EEWP/penilaian risiko sesuai jarak batas; (4) catat suhu fasa pembanding untuk ΔT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Panel distribusi 400 V AC yang dilengkapi jendela IR kristal CaF2 memungkinkan teknisi memindai titik panas busbar tanpa membuka pintu, sehingga menurunkan paparan kejut listrik dan energi busur secara drastis. Latihan: Hitung ΔT antara fasa L2 (78°C) dan L1 (46°C) serta kategorikan urgensi tindak lanjutnya. Sumber: NFPA 70E-2024, Art. 110.5(H) (rekayasa); praktik NETA MTS.</p>
+  <h4>Batas Cakupan</h4><p>Membahas aspek K3 pelaksanaan inspeksi termografi; tidak mengulas teori radiasi benda hitam fisika murni.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alternatif rekayasa utama yang dibahas ulang pada Bab 20 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Membuka seluruh pintu panel MDP hanya untuk memotret termografi ketika fasilitas sebenarnya sudah memiliki jendela IR.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pencegahan benda jatuh dan penggunaan tool lanyard</h3></summary>
-
+  <summary><h3>E. Batas Aman Diagnostik Tanpa Melepas Pelindung Internal</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan garis tegas kapan tugas diagnostik harus dihentikan dan dialihkan ke prosedur padam/perbaikan berizin penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi risiko cedera akibat perkakas jatuh tanpa menciptakan bahaya listrik atau gangguan kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan tool lanyard atau sistem penahan perkakas yang sesuai ketika bekerja di ketinggian dan terdapat risiko perkakas jatuh ke orang atau peralatan di bawah.</li>
-    <li>Pilih titik tambat dan kapasitas sistem sesuai penilaian risiko; sambungkan pada titik yang disetujui, bukan pada bagian isolasi kecuali pabrikan mengizinkannya.</li>
-    <li>Pastikan lanyard tidak dapat tersangkut, menjangkau bagian bertegangan, mengganggu gerakan, atau menarik perkakas ke konduktor.</li>
-    <li>Batasi area di bawah pekerjaan dan gunakan tas perkakas untuk pemindahan; jangan melempar perkakas antarpekerja.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tool lanyard adalah penahan perkakas yang mengurangi kemungkinan alat terlepas dan jatuh, bukan alat pelindung dari sengatan listrik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kapasitas sistem penahan harus memenuhi massa perkakas dan faktor dinamis sesuai spesifikasi pabrikan; jangan menggunakan perkiraan tanpa data.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan lanyard pada kunci torsi saat bekerja di platform, dengan sambungan pada titik tambat yang disetujui dan bebas dari bagian bertegangan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Lanyard konduktif atau rusak dapat menambah bahaya; kesesuaian listrik serta mekanis harus diverifikasi sebelum kerja.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10.D dan mengantar ke Bab 10.F. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengikat lanyard pada gagang berinsulasi tanpa izin pabrikan atau membiarkan tali melintang di dekat terminal terbuka.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Pemilihan obeng, tang, dan kunci torsi VDE</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan bentuk, ukuran, dan spesifikasi perkakas sesuai sambungan serta batas kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Obeng SL harus sesuai lebar dan ketebalan slot; obeng PZ harus cocok dengan profil Pozidriv dan ukuran kepala agar tidak selip.</li>
-    <li>Pilih tang VDE dengan isolasi utuh, rahang sesuai fungsi, dan ukuran yang memungkinkan genggaman terkendali tanpa menjangkau bagian konduktif.</li>
-    <li>Gunakan kunci torsi berinsulasi atau berpelindung sesuai spesifikasi pabrikan dan rentang torsi sambungan; verifikasi kalibrasi serta kompatibilitas dengan soket.</li>
-    <li>Pastikan penandaan IEC 60900 atau kesesuaian yang dapat ditelusuri, rating tegangan, identitas produsen, dan kesesuaian alat tambahan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>VDE pada perkakas menunjukkan penilaian atau penandaan menurut skema terkait; tetap periksa standar, rating, kondisi, dan identitas produk.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Torsi pengencangan = nilai pada dokumen pabrikan peralatan; toleransi alat ukur mengikuti spesifikasi kalibrasi, bukan perkiraan operator.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk terminal berprofil Pozidriv, gunakan bit PZ dengan ukuran tepat; bila pabrikan menetapkan 2,5 N·m, atur kunci torsi terkalibrasi ke nilai tersebut. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 10.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai obeng SL pada kepala PZ sebagai substitusi, memperpanjang gagang, atau menggunakan kunci torsi di luar rentang kalibrasinya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10.E dan mengantar ke Bab 11. Sumber: IEC 60900:2018 (4th Edition); VDE 0682-201; ASTM F1505.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih alat hanya berdasarkan bentuk yang tampak mirip, mengabaikan ukuran, atau menganggap tanda VDE meniadakan inspeksi sebelum kerja.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali tindakan fisik yang melampaui definisi diagnostik aman.</p>
+  <h4>Poin bahasan</h4><p>Hands-off boundary, diagnostik pasif vs intervensi mekanis aktif, potensi jatuh alat kecil, penutupan kembali penutup dead-front.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas izin: Tindakan diagnostik = membaca/mengukur/mengamati tanpa menggeser, mengendurkan, atau memutus komponen pembawa arus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penghentian &amp; eskalasi: (1) jika diagnostik menunjukkan baut longgar, isolasi gosong, atau bau terbakar, catat lokasi dan suhu; (2) dilarang mencoba 'mengencangkan sedikit dulu' saat panel masih hidup; (3) tutup pintu panel dan jadwalkan pemadaman terencana atau pengajuan EEWP resmi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat pemindaian termografi menemukan baut lug fasa R bersuhu 95°C akibat kendor, teknisi tidak boleh langsung mengambil kunci pas untuk mengencangkannya saat bertegangan. Temuan dilaporkan dan ditindaklanjuti dalam shutdown akhir pekan. Latihan: Sebutkan 3 tindakan 'ringan' yang kerap dilakukan saat diagnostik padahal melampaui batas izin. Sumber: NFPA 70E-2024, Art. 130.2(A)(2) &amp; (B)(3).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas metode torsi pengencangan baut busbar (Buku 14).</p>
+  <h4>Keterkaitan</h4><p>Menegaskan pemisahan fase diagnostik dan fase perbaikan seperti pada Bab 2 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Berpikir 'mumpung pintu sudah terbuka, sekalian kencangkan mur yang terlihat longgar' tanpa isolasi atau EEWP.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Sarung Tangan Isolasi Listrik (ASTM D120 / IEC 60903) dan Instrumen Uji Aman</h2></summary>
-
-<p><strong>Catatan:</strong> Pemilihan sarung tangan isolasi dan alat ukur harus mengikuti tegangan kerja, kondisi peralatan, serta prosedur keselamatan yang berlaku. Sarung tangan isolasi tidak menggantikan pengendalian bahaya arc flash atau kewajiban izin kerja bertegangan.</p>
+<summary><h2>Bab 11: Metode Kerja Bertegangan di Fasilitas Gedung dan Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan metode pelaksanaan pekerjaan bertegangan di lingkungan gedung dan pabrik (non-transmisi) berdasarkan kerangka EN 50110-1:2023 dan praktik industri internasional.</p>
 
   <details>
-  <summary><h3>A. Kelas dan batas tegangan sarung tangan</h3></summary>
-
+  <summary><h3>A. Kerangka Operasi Instalasi Listrik Menurut EN 50110-1:2023</h3></summary>
+  <p><strong>Catatan:</strong> Memahami pembagian zona kerja, peran Nominated Person in Control of the Work Activity, dan prinsip pencegahan risiko standar Eropa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih kelas sarung tangan berdasarkan tegangan maksimum penggunaan, bukan tegangan uji.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kelas 00: maksimum penggunaan 500 V AC atau 750 V DC; uji ketahanan dielektrik 2,5 kV AC.</li>
-    <li>Kelas 0: 1.000 V AC atau 1.500 V DC; uji 5 kV AC.</li>
-    <li>Kelas 1: 7.500 V AC atau 11.250 V DC; uji 10 kV AC.</li>
-    <li>Kelas 2, 3, dan 4: masing-masing maksimum 17.000 V AC / 25.500 V DC, 26.500 V AC / 39.750 V DC, dan 36.000 V AC / 54.000 V DC; uji 20, 30, dan 40 kV AC.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tegangan maksimum penggunaan adalah batas tegangan kerja yang ditetapkan bagi kelas sarung tangan; proof test adalah tegangan uji dielektrik, bukan tegangan kerja yang diizinkan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih kelas dengan V kerja AC ≤ batas AC atau V kerja DC ≤ batas DC; proof test tidak digunakan sebagai batas kerja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk rangkaian 480 V AC, Kelas 00 berada di bawah batas 500 V AC, tetapi penilaian bahaya dan prosedur kerja tetap diperlukan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Nilai di atas merujuk pada tabel kelas ASTM D120/IEC 60903; pastikan penandaan produk dan ketentuan standar edisi yang dipakai di tempat kerja.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 10 dan mengantar ke Bab 11.B. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap angka proof test sebagai tegangan kerja maksimum atau memilih kelas hanya berdasarkan tegangan nominal tanpa mempertimbangkan kondisi rangkaian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan tiga kategori pekerjaan EN 50110-1:2023 (dead working, live working, working in the vicinity).</p>
+  <h4>Poin bahasan</h4><p>EN 50110-1:2023 (menggantikan EN 50110-1:2013), live working zone (D_L), vicinity zone (D_V), Nominated Person.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemetaan zona: bekerja di dalam D_L = live working (wajib prosedur kerja bertegangan); antara D_L dan D_V = vicinity working (wajib pengamanan penghalang atau jarak dan pengawasan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penetapan metode: (1) tunjuk satu Nominated Person yang mengendalikan aktivitas; (2) ukur jarak kerja terhadap bagian aktif; (3) jika masuk D_L, terapkan salah satu metode kerja bertegangan baku dan larang pekerja non-listrik mendekat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggantian relai bantu di dalam kompartemen panel 400 V AC yang bersebelahan dengan busbar terbuka masuk kategori vicinity working jika terlindung barrier kaku, atau live working jika busbar terbuka di dalam D_L. Latihan: Petakan 3 tugas pabrik ke kategori dead, vicinity, atau live working. Sumber: EN 50110-1:2023.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup penerapan khusus lampiran nasional negara Eropa tertentu (EN 50110-2).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perspektif NFPA 70E-2024 dari Bab 1–4 dan perbandingan regulasi Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pekerjaan di dekat bagian bertegangan tanpa menyentuhnya langsung tidak membutuhkan pengamanan atau pengawasan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pelindung kulit dan panjang manset</h3></summary>
-
+  <summary><h3>B. Metode Insulating / Rubber Glove Working pada Sistem Tegangan Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan prinsip perlindungan berlapis melalui sarung tangan isolasi, selubung sementara, dan perkakas berinsulasi pada panel ≤ 1 kV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah kerusakan mekanis pada sarung tangan isolasi tanpa mengurangi perlindungan listriknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan pelindung kulit yang sesuai dengan jenis dan ukuran sarung tangan isolasi.</li>
-    <li>Periksa bagian kulit dari serpihan, benda tajam, jahitan terbuka, dan kontaminan yang dapat merusak elastomer.</li>
-    <li>Manset sarung tangan isolasi harus menonjol melewati manset pelindung kulit; jarak minimum yang lazim disyaratkan adalah 13 mm (1/2 inci).</li>
-    <li>Pastikan pelindung kulit tidak menekan atau melipat sarung tangan isolasi sehingga menimbulkan kerusakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pelindung kulit adalah sarung tangan luar untuk perlindungan mekanis; lapisan isolasi listrik tetap merupakan sarung tangan elastomer di bawahnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak menonjol manset = panjang manset sarung tangan isolasi − panjang manset pelindung kulit; sasaran minimum 13 mm.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pelindung kulit menutupi hampir seluruh manset karet, ganti ukuran atau model agar manset isolasi tetap menonjol sesuai persyaratan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jarak manset harus mengikuti standar produk dan prosedur perusahaan; pelindung kulit bukan pengganti inspeksi atau uji dielektrik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11.A dan mengantar ke Bab 11.C. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai pelindung kulit yang terlalu panjang hingga menutupi manset isolasi, atau menggunakan pelindung yang bagian dalamnya memiliki benda tajam.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan syarat pelaksanaan metode kontak terisolasi (rubber glove method) di panel distribusi gedung.</p>
+  <h4>Poin bahasan</h4><p>Insulating working method (EN 50110-1), perlindungan kontak ganda (dual insulation barrier), koordinasi sarung isolasi dengan pelindung kulit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip dua lapis isolasi: pekerja tidak boleh hanya mengandalkan satu titik kegagalan; kombinasi sarung tangan isolasi + perkakas IEC 60900 + karpet/selimut menutup potensi jalur arus ke tubuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pelaksanaan: (1) pastikan kondisi kering dan suhu nyaman (keringat mengurangi kenyamanan kontrol); (2) pasang cover-up pada konduktor fasa/bumi di sekitarnya; (3) lakukan kerja satu tangan bila geometri terminal memungkinkan; (4) jaga agar bahu dan lengan atas tidak menyentuh bagian bertegangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat teknisi harus melepaskan jumper kontrol bertegangan di terminal block 380 V AC yang terintegrasi dengan sistem alarm darurat, ia memakai sarung tangan Class 00, pelindung kulit, obeng IEC 60900, dan berdiri di atas karpet Class 0. Latihan: Identifikasi 2 potensi titik kegagalan tunggal pada metode insulating working. Sumber: EN 50110-1:2023; NFPA 70E-2024 Art. 130.4.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas metode barehand working saluran transmisi ekstra tinggi (rumpun Transmisi).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 7 (perkakas) dan Bab 8 (cover-up sementara).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan sarung tangan mekanis kulit biasa atau sarung tangan kerja katun saat melakukan metode insulating working.</p>
   </details>
 
   <details>
-  <summary><h3>C. Inspeksi udara sebelum pemakaian</h3></summary>
-
+  <summary><h3>C. Metode Distance Working Menggunakan Hot Stick di Kubikel Industri</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip menjaga jarak fisik di atas jarak isolasi minimum menggunakan tongkat isolasi panjang dan adaptor khusus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendeteksi lubang, sobekan, kebocoran, atau kerusakan yang dapat menurunkan kemampuan isolasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lakukan pemeriksaan visual pada kedua sisi sarung tangan sebelum setiap penggunaan.</li>
-    <li>Lakukan uji udara dengan menggulung bagian manset untuk menjebak udara, lalu periksa kebocoran; gunakan inflator khusus bila tersedia.</li>
-    <li>Putar sarung tangan dan dengarkan atau rasakan keluarnya udara; amati perubahan bentuk yang mengindikasikan kebocoran.</li>
-    <li>Jauhkan sarung tangan dari benda tajam dan jangan meniup dengan mulut.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji udara pra-pakai adalah pemeriksaan lapangan untuk menemukan cacat fisik; uji ini bukan pengganti pengujian dielektrik laboratorium.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan: kebocoran, lubang, sobekan, atau cacat mencurigakan = keluarkan dari pemakaian dan kirim untuk evaluasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gelembung atau suara udara keluar saat sarung tangan bertekanan ringan menunjukkan kemungkinan kebocoran dan sarung tangan tidak boleh dipakai. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memberi tekanan berlebihan karena dapat meregangkan atau merusak elastomer; ikuti instruksi produsen dan prosedur inspeksi setempat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11.B dan mengantar ke Bab 11.D. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sarung tangan aman hanya karena tampak utuh, atau tetap menggunakannya setelah ditemukan kebocoran kecil.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan aplikasi metode kerja berjarak (hot-stick method) untuk pemutusan fuse atau deteksi tegangan MV industri.</p>
+  <h4>Poin bahasan</h4><p>Live working at a distance (EN 50110-1), jarak aman D_L, hot-stick attachment (puller, switch hook, voltage detector), stabilitas tumpuan kaki.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang jarak aman tubuh: d_tubuh ≥ L_eff + jarak jangkau lengan luar; memastikan tidak ada bagian tubuh yang melintasi batas D_L/RAB saat tongkat ditekan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kerja jarak: (1) bersihkan debu di permukaan tongkat dan pasang adaptor yang tepat; (2) pegang tongkat di belakang tanda limit mark dengan posisi kaki kuda-kuda stabil; (3) arahkan gerakan perlahan sejajar bidang agar tidak tergelincir ke fasa sebelah; (4) perhatikan ketinggian ruangan terhadap langit-langit atau pipa atas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pencabutan fuse cut-out atau pengujian tegangan pada kubikel distribusi pabrik 20 kV dilakukan dengan tongkat isolasi 2 m berujung adaptor hook sehingga tubuh teknisi berada lebih dari 1,2 m dari titik bertegangan. Latihan: Uraikan 3 bahaya ruang tertutup jika operator mengayunkan hot stick 2,5 m di lorong kubikel selebar 1,8 m. Sumber: EN 50110-1:2023; IEC 60832-1:2010.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada kubikel dan gardu pelanggan industri/gedung; bukan saluran udara transmisi jarak jauh.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan spesifikasi tongkat isolasi dari Bab 9 Subbab C–E.</p>
+  <h4>Kesalahan umum</h4><p>Mendorong tongkat isolasi dengan terlalu kuat hingga melengkung dan tergelincir ke busbar fasa yang berdekatan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Uji dielektrik berkala dan pemusnahan</h3></summary>
-
+  <summary><h3>D. Tata Posisi Tubuh, Line-of-Fire, dan Pencegahan Gerakan Refleks</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan risiko cedera sekunder akibat postur tidak stabil, kehilangan keseimbangan, atau posisi kepala tepat di depan pintu panel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan sarung tangan yang digunakan masih memenuhi kemampuan isolasi dan mencegah pemakaian kembali barang gagal uji.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sarung tangan isolasi yang digunakan harus diuji dielektrik setiap 6 bulan; pengujian juga diperlukan setelah perbaikan.</li>
-    <li>Sarung tangan baru yang belum diuji dalam 12 bulan sebelum penerbitan kepada pengguna harus diuji sebelum digunakan.</li>
-    <li>Simpan catatan identitas sarung tangan, kelas, tanggal uji, hasil, dan tanggal jatuh tempo berikutnya.</li>
-    <li>Karantina dan musnahkan sarung tangan yang gagal uji, bocor, retak, berlubang, lengket, atau mengalami kerusakan yang tidak dapat dipulihkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji dielektrik laboratorium menerapkan tegangan uji sesuai kelas dan prosedur standar untuk menilai integritas listrik sarung tangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tanggal jatuh tempo uji berkala = tanggal uji lulus terakhir + 6 bulan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sarung tangan yang lulus uji pada 10 Januari harus dijadwalkan untuk uji berikutnya paling lambat 10 Juli, sesuai pengendalian perusahaan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mengembalikan sarung tangan ke layanan sebelum hasil uji diterima dan status lulus dicatat; interval mengikuti peraturan dan standar yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11.C dan mengantar ke Bab 11.E. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperpanjang masa pakai berdasarkan tampilan luar saja atau menandai sarung tangan gagal tanpa mencegah pemakaian ulang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan postur kerja aman saat mengoperasikan tuas breaker maupun membuka pintu bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Line-of-fire hazard, side-stance body position, aturan tangan non-dominan / satu tangan, posisi kaki stabil bebas kabel melintang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Orientasi tubuh optimal: sudut θ_tubuh terhadap sumbu normal pintu panel ≈ 45°–90° (sisi samping menghadap panel), sehingga jika terjadi semburan energi, bahu dan lengan berada di tepi, bukan dada dan wajah di pusat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur postur kerja: (1) bersihkan lantai di sekitar pijakan dari kabel atau baut; (2) saat menarik tuas MCCB/ACB secara manual, berdiri menyamping dan palingkan wajah sedikit ke arah engsel pintu; (3) hindari meregangkan tubuh melewati batas keseimbangan (overreaching); (4) istirahat sejenak bila tangan mulai tremor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mereset tuas breaker 630 A di ruang utility, teknisi berdiri di sisi engsel, menggunakan tangan kiri untuk mengoperasikan tuas (tangan kanan tidak menyentuh rangka logam), dan menjaga wajah di luar bidang lurus celah pintu. Latihan: Evaluasi 3 kebiasaan postur berbahaya saat bekerja di kompartemen panel bawah (setinggi lutut). Sumber: NFPA 70E-2024; praktik ergonomis K3 listrik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis ergonomi biomekanika cedera otot jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat praktik pengukuran aman Bab 10 Subbab C dan pencegahan ruang sempit Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Berjongkok tepat di depan celah pintu panel sambil bertumpu satu tangan pada rangka baja pembumi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Penyimpanan dan pembersihan</h3></summary>
-
+  <summary><h3>E. Matriks Pemilihan Metode Berdasarkan Konfigurasi Ruang dan Tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun panduan keputusan objektif antara metode distance, insulating, atau kembali ke opsi pemadaman (ESWC).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mempertahankan sifat elastomer serta mencegah kontaminasi, deformasi, dan penuaan dini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bersihkan sesuai petunjuk produsen dengan metode yang kompatibel; bilas dan keringkan sempurna sebelum disimpan.</li>
-    <li>Simpan dalam kantong atau wadah pelindung, tanpa dilipat, diremas, atau ditindih benda berat.</li>
-    <li>Jauhkan dari panas, sinar matahari langsung, ozon, minyak, pelarut, bahan kimia, dan benda tajam.</li>
-    <li>Pisahkan sarung tangan isolasi dari pelindung kulit yang kotor atau memiliki serpihan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyimpanan yang benar menjaga kebersihan, bentuk, dan integritas fisik sarung tangan di antara penggunaan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kondisi simpan: bersih + kering + tidak tertekan + terlindung dari panas, ozon, bahan kimia, dan kerusakan mekanis.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setelah dibersihkan, sarung tangan dikeringkan pada kondisi yang dianjurkan produsen lalu dimasukkan ke wadah khusus tanpa terlipat. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai pelarut atau bahan pembersih yang tidak disetujui produsen; singkirkan sarung tangan bila tetap lengket, retak, atau berubah bentuk.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11.D dan mengantar ke Bab 11.F. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpan sarung tangan di dasbor kendaraan yang panas, dalam keadaan lembap, atau bercampur dengan alat tajam.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Multimeter CAT III/IV dan probe berpelindung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi risiko kejut dan arc flash saat pengukuran listrik dengan alat ukur yang sesuai kategori instalasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih multimeter dengan kategori pengukuran CAT dan tegangan nominal yang sesuai titik ukur; CAT III umumnya untuk distribusi dalam bangunan, CAT IV untuk sumber instalasi atau titik masuk layanan.</li>
-    <li>Gunakan probe berpelindung (shrouded) dengan jari pengaman, isolasi utuh, dan ujung terbuka seminimal mungkin.</li>
-    <li>Periksa kondisi meter, kabel, probe, sekering, dan baterai; pastikan fungsi serta rentang ukur benar sebelum mendekati titik ukur.</li>
-    <li>Gunakan metode ukur dan APD berdasarkan penilaian risiko; kategori CAT bukan peringkat perlindungan arc flash.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kategori CAT menyatakan ketahanan transien alat ukur pada lingkungan instalasi tertentu; angka CAT dan tegangan harus dibaca bersama pada label alat.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kesesuaian alat = kategori CAT alat ≥ kategori lokasi dan rating tegangan alat ≥ tegangan maksimum titik ukur.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk pengukuran pada panel distribusi bangunan, gunakan meter berating CAT III dengan tegangan yang mencakup tegangan sistem; verifikasi lokasi aktual sebelum memilih alat. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 11.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai meter CAT III pada titik yang memerlukan CAT IV; jangan mengandalkan probe berpelindung atau rating CAT sebagai izin bekerja pada bagian bertegangan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11.E dan mengantar ke Bab 12. Sumber: ASTM D120-24a; IEC 60903; OSHA 29 CFR 1910.137(c); IEC 61010-1 (CAT III/IV).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih alat hanya berdasarkan batas tegangan, mengabaikan kategori CAT, atau memakai probe retak dan ujung terbuka panjang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan matriks ruang-tegangan untuk memilih metode paling aman sebelum menerbitkan EEWP.</p>
+  <h4>Poin bahasan</h4><p>Keputusan multi-kriteria: tegangan sistem, jarak antar-fasa, ruang gerak belakang (working space), kondisi lingkungan (kering/lembap).</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks kelayakan metode: jika ruang gerak belakang kurang dari 0,9 m ATAU kelembapan kondensasi tinggi, kerja bertegangan skala besar DITOLAK kecuali pemadaman penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah keputusan: (1) periksa tegangan (LV ≤ 1 kV vs MV lebih dari 1 kV); (2) ukur jarak bersih antar-fasa dan lebar ruang gerak depan panel; (3) pilih distance working untuk MV bila geometri memungkinkan; (4) jika tidak ada metode yang menjamin jarak dan isolasi ganda, batalkan rencana kerja bertegangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah panel LVMDP berada di koridor sempit selebar 0,75 m (kurang dari standar ruang kerja aman). Memaksa kerja bertegangan dengan metode insulating tidak aman karena tidak ada jalur mundur; wajib dipadamkan. Latihan: Buat matriks keputusan 3×3 (LV/MV vs Ruang Luas/Sempit/Lembap). Sumber: EN 50110-1:2023; NFPA 70E-2024 Art. 130.2.</p>
+  <h4>Batas Cakupan</h4><p>Menilai pemilihan metode kerja; bukan perhitungan dimensi ruang panel permanen menurut NEC 110.26 / PUIL 2020.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian metode teknis dan menjembatani ke pengendalian objek konduktif Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih metode berdasarkan ketersediaan alat yang ada di tas hari itu, bukan berdasarkan kecocokan ruang dan tegangan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Perlengkapan Isolasi Pelindung Tambahan: Selimut, Tikar, dan Tongkat Isolasi LV</h2></summary>
-
-<p><strong>Catatan:</strong> Perlengkapan isolasi tambahan mengurangi kemungkinan kontak tak sengaja dengan bagian bertegangan, tetapi tidak menggantikan de-energizing, verifikasi ketiadaan tegangan, atau APD yang ditetapkan melalui penilaian bahaya. Pilih alat menurut tegangan kerja, standar produk, kondisi lapangan, dan prosedur kerja bertegangan yang disetujui.</p>
+<summary><h2>Bab 12: Pengendalian Benda Konduktif, Perhiasan, dan Pakaian di Zona Kerja</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan larangan benda logam pribadi, pemilihan tangga non-konduktif, pencegahan benda jatuh (dropped-object), serta prinsip koordinasi pelindung mata, wajah, dan pendengaran di zona bertegangan.</p>
 
   <details>
-  <summary><h3>A. Selimut isolasi karet dan klem plastik</h3></summary>
-
+  <summary><h3>A. Larangan Perhiasan, Jam Tangan, dan Aksesori Konduktif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mekanisme bahaya luka bakar cincin dan kontak tidak sengaja dari benda logam kecil pada tubuh pekerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menutup bagian bertegangan yang berdekatan dengan area kerja agar tersentuh alat, tangan, atau komponen lain secara tidak sengaja menjadi lebih kecil kemungkinannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih selimut yang ditandai sesuai ASTM D1048 atau IEC 61112; cocokkan kelas dan tegangan penggunaan maksimum pada label dengan tegangan sistem.</li>
-    <li>Periksa permukaan, tepi, lubang, retak, sobek, kontaminasi, kelembapan, dan tanda penuaan sebelum dipakai; keluarkan dari layanan jika integritasnya diragukan.</li>
-    <li>Gunakan klem plastik yang kompatibel untuk menahan selimut tanpa menusuk, mengiris, atau menjepitnya hingga rusak.</li>
-    <li>Tumpangkan dan posisikan selimut agar bagian konduktif tidak terbuka akibat gerakan pekerja atau kabel; jangan mengandalkan selimut sebagai penyangga mekanis.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selimut isolasi karet ialah pelindung fleksibel berisolasi yang ditempatkan di atas atau di sekitar konduktor dan bagian bertegangan sesuai kelas tegangan serta petunjuk produsennya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan sistem yang dilindungi ≤ tegangan penggunaan maksimum selimut yang tercantum pada label; jangan menyimpulkan kelas dari warna saja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum membuka panel LV, pekerja memasang selimut berlabel sesuai tegangan panel pada konduktor berdekatan, lalu menguncinya dengan klem plastik tanpa menutup area inspeksi yang diperlukan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Selimut tidak mengisolasi seluruh ruang kerja, tidak mengizinkan kontak langsung, dan tidak menggantikan penghalang, jarak aman, atau APD arc flash yang ditentukan penilaian risiko.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 11 dan mengantar ke Bab 12.B. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai selimut tanpa label terbaca, menggunakan klem logam yang dapat menjadi konduktif, atau menutupi kerusakan dengan posisi lipatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menegakkan kebijakan pelepasan aksesori konduktif sebelum melintasi Limited Approach Boundary.</p>
+  <h4>Poin bahasan</h4><p>Conductive articles of jewelry and clothing (OSHA 29 CFR 1910.333(c)(8)), cincin, jam tangan logam, gelang, kalung rantai, gesper besar, bingkai kacamata logam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan nol logam terbuka: semua artikel konduktif yang dapat menjembatani terminal wajib dilepas ATAU ditutup penuh dengan isolasi permanen/non-konduktif yang disetujui (umumnya dilepas adalah pilihan paling aman).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan pra-kerja: (1) minta setiap anggota tim melepas cincin, jam tangan, gelang, dan kalung sebelum masuk ruang panel; (2) simpan dalam kantong/loker pribadi di luar barikade; (3) periksa saku dada agar tidak ada pulpen logam atau kunci yang dapat jatuh saat membungkuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cincin emas yang tidak sengaja menjembatani terminal 24 V DC 200 A pada panel kontrol dapat memanas seketika hingga memerah dan menyebabkan luka bakar melingkar parah pada jari dalam hitungan detik. Latihan: Daftar 6 benda pribadi non-perhiasan yang ternyata konduktif dan sering lupa dilepas teknisi. Sumber: OSHA 29 CFR 1910.333(c)(8); NFPA 70E-2024 Art. 130.6(D).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup standar desain pakaian arc-rated tahan api (dibahas di Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan checklist pra-eksekusi Bab 5 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menutupi cincin kawin dengan selotip isolasi tipis dan merasa aman tanpa melepasnya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Tikar isolasi lantai</h3></summary>
-
+  <summary><h3>B. Penanganan Alat Bantu Konduktif (Meteran Baja, Kunci, Pipa)</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan bahaya objek panjang atau alat bantu harian yang dapat menjembatani jarak aman melampaui RAB tanpa disadari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi risiko arus mengalir melalui pekerja ke tanah ketika pekerjaan dilakukan di depan atau dekat peralatan listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan tikar yang ditandai dan disertifikasi menurut IEC 61111 atau ASTM D178; pastikan kelas tegangan penggunaan sesuai sistem dan kondisi kerja.</li>
-    <li>Letakkan pada permukaan rata, kering, bersih, dan bebas benda tajam; cegah lipatan, tepi terangkat, atau pergeseran saat pekerja bergerak.</li>
-    <li>Periksa kedua sisi sebelum penggunaan untuk retak, sayatan, lubang, kontaminasi, serta perubahan bentuk; ikuti metode dan interval inspeksi produsen.</li>
-    <li>Jaga area tikar agar tidak terkena minyak, pelarut, kelembapan, atau panas yang dapat merusak bahan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tikar isolasi ialah alas dielektrik untuk mengurangi jalur konduktif antara pekerja dan lantai; efektivitasnya bergantung pada kelas, kondisi, dan pemasangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria pemilihan: tegangan sistem ≤ tegangan penggunaan maksimum kelas tikar; tegangan uji bukan tegangan penggunaan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tikar berlabel kelas yang sesuai dipasang di depan panel pada lantai bersih dan kering, kemudian diperiksa agar tidak bergeser ketika pintu panel dibuka. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tikar bukan pengganti sarung tangan isolasi, sepatu yang ditetapkan penilaian risiko, penutup bagian bertegangan, atau pengendalian arc flash; permukaan basah dapat mengubah kondisi keselamatan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12.A dan mengantar ke Bab 12.C. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua alas karet sebagai tikar isolasi tersertifikasi atau memakai tikar yang terkontaminasi karena tampak utuh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengganti alat ukur dan pengait konduktif dengan versi non-konduktif khusus area listrik.</p>
+  <h4>Poin bahasan</h4><p>Conductive materials handling (OSHA 1910.333(c)(6)), larangan meteran pita baja di dalam LAB, senter bodi aluminium, pengait kawat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas jarak aman alat konduktif: ujung terdekat benda konduktif tak berinsulasi wajib tetap berada di luar RAB (d_alat ≥ RAB).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur substitusi alat: (1) ganti meteran pita baja dengan meteran pita fiberglass atau penggaris plastik; (2) ganti senter logam dengan senter bodi polimer/karet; (3) gunakan tali nilon kering daripada rantai logam untuk menahan penutup panel sementara; (4) larang membawa pipa konduit logam melewati panel terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi yang mengukur lebar busbar 400 V AC memakai meteran pita baja membiarkan pita logam melengkung jatuh ke antara fasa L1 dan L2, memicu percikan hubung singkat besar. Latihan: Buat tabel substitusi 'Alat Konduktif Umum → Pengganti Non-Konduktif' untuk 5 perlengkapan inspeksi. Sumber: OSHA 29 CFR 1910.333(c)(6) &amp; (7); NFPA 70E-2024 Art. 130.6(E).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada alat bantu inspeksi/pengukuran; perkakas kerja mekanis dibahas di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Terkait erat dengan pengukuran geometri LAB Bab 4 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Membawa meteran gulung baja yang terjepit di sabuk saat membungkuk di depan kompartemen panel terbuka.</p>
   </details>
 
   <details>
-  <summary><h3>C. Line hose dan insulating end boot ujung kabel</h3></summary>
-
+  <summary><h3>C. Penggunaan Tangga Non-Konduktif (Fiberglass / FRP)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kewajiban penggunaan tangga berbingkai non-konduktif ketika pekerjaan memerlukan jangkauan di atas tinggi bahu dekat bagian aktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memberi perlindungan lokal pada konduktor atau ujung kabel yang berdekatan dengan pekerjaan, termasuk mengurangi kemungkinan kontak tak sengaja dengan ujung terbuka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih line hose dan end boot dengan kelas tegangan, bahan, ukuran, serta konfigurasi yang sesuai dengan konduktor dan petunjuk produsennya.</li>
-    <li>Pastikan hose terpasang tanpa celah yang membuka konduktor; gunakan sambungan dan penahan yang memang ditentukan untuk produk tersebut.</li>
-    <li>Pasang end boot yang menutup ujung kabel secara pas dan stabil; jangan gunakan pelindung yang longgar, retak, atau tidak cocok diameternya.</li>
-    <li>Inspeksi bagian dalam dan luar untuk sobekan, tusukan, kotoran, kelembapan, dan deformasi; simpan bersih dan terlindung dari tepi tajam.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Line hose ialah selubung isolasi fleksibel untuk melindungi konduktor; insulating end boot ialah penutup isolasi yang dipasang pada ujung kabel atau konduktor sesuai desain produk.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kesesuaian dasar: kelas tegangan produk ≥ tegangan penggunaan yang dinyatakan produsen untuk aplikasi tersebut; dimensi hose/boot harus sesuai dengan komponen yang ditutup.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ujung kabel LV yang tetap bertegangan dan berada dekat area kerja ditutup dengan end boot berlabel sesuai tegangan, sementara bagian konduktor berdekatan dilindungi line hose yang kompatibel. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pelindung lokal tidak menjadikan kabel aman disentuh dan tidak boleh dipakai untuk mengatasi isolasi kabel yang rusak atau sebagai penutup sambungan yang tidak dirancang untuk itu.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12.B dan mengantar ke Bab 12.D. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan pita perekat sebagai pengganti hose atau boot, memasang produk kelas tidak diketahui, atau membiarkan celah di antara pelindung dan ujung konduktor.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kelayakan tangga fiberglass dan membedakannya dari tangga aluminium yang dilarang.</p>
+  <h4>Poin bahasan</h4><p>Portable ladders with nonconductive siderails (OSHA 1910.333(c)(7)), tangga FRP tipe IA/IAA, kebersihan rel dari debu/kelembapan, aturan 3 titik kontak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi larangan: tangga aluminium atau baja dilarang keras digunakan di mana pekerja atau tangga berpotensi menyentuh bagian bertegangan terbuka.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan tangga FRP: (1) pastikan bingkai samping dari fiberglass tanpa retak, serat terkelupas, atau noda basah/minyak; (2) pastikan sepatu karet anti-selip utuh; (3) periksa anak tangga dan pengunci lipat; (4) pastikan tinggi tangga memungkinkan pekerja berdiri tanpa menaiki 2 anak tangga teratas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Inspeksi terminasi busduct di ketinggian 3,5 m menggunakan tangga A-frame aluminium memunculkan risiko penghubungan listrik langsung ke lantai; wajib diganti dengan tangga A-frame fiberglass kering berkapasitas beban sesuai. Latihan: Sebutkan 4 cacat permukaan tangga FRP yang mengurangi sifat isolasinya. Sumber: OSHA 29 CFR 1910.333(c)(7); ANSI A14.5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan struktur perancah (scaffolding) proyek konstruksi besar.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan izin kerja ketinggian (PTW simultan) pada Bab 1 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tangga aluminium lama di ruang panel dengan alasan 'kaki karetnya kan sudah isolasi'.</p>
   </details>
 
   <details>
-  <summary><h3>D. Rescue hook dan hot stick LV</h3></summary>
-
+  <summary><h3>D. Pengendalian Ruang Sempit dan Pencegahan Sudut Blind-Reach</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kontak tubuh bagian belakang (siku, punggung, kepala) dengan bagian aktif saat bekerja di kabinet padat atau lorong terbatas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyediakan alat untuk tindakan penyelamatan atau manipulasi tertentu dari jarak yang dirancang, tanpa menganggap alat tersebut menghilangkan seluruh bahaya listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rescue hook harus mudah dijangkau, sesuai prosedur tanggap darurat, dan diperiksa kondisi gagang, kait, sambungan, serta penanda kelayakannya.</li>
-    <li>Hot stick LV hanya digunakan untuk fungsi dan tegangan yang secara eksplisit tercakup dalam penandaan serta petunjuk produsennya; alat bertegangan rendah tidak otomatis cocok untuk semua pekerjaan LV.</li>
-    <li>Periksa kebersihan, kekeringan, keretakan, kontaminasi, dan mekanisme penguncian sebelum penggunaan; karantina alat yang rusak atau status uji tidak jelas.</li>
-    <li>Pekerja harus terlatih pada prosedur penyelamatan, batas pendekatan, komunikasi darurat, dan pengamanan sumber bahaya; jangan menyentuh korban sebelum situasi listrik dikendalikan sesuai prosedur.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rescue hook ialah alat untuk menarik korban menjauh dari bahaya dengan teknik yang ditetapkan; hot stick ialah tongkat isolasi untuk operasi tertentu menurut rating dan desainnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak kerja dan batas pendekatan mengikuti penilaian bahaya serta prosedur fasilitas; tidak ada jarak universal yang dapat ditetapkan hanya dari istilah LV.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam latihan, petugas terlatih menggunakan rescue hook dari posisi yang ditetapkan prosedur, sementara petugas lain mengaktifkan respons darurat dan mengisolasi sumber sesuai kewenangannya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rescue hook bukan alat untuk bekerja rutin pada bagian bertegangan; hot stick bukan pengganti alat ukur, penguncian sumber, atau perlindungan arc flash.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12.C dan mengantar ke Bab 12.E. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap gagang panjang otomatis berisolasi, menggunakan alat tanpa rating atau status inspeksi, dan melakukan penyelamatan tanpa prosedur serta pelatihan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai titik jepit konduktif di ruang sempit dan menerapkan pelindung isolasi sebelum masuk.</p>
+  <h4>Poin bahasan</h4><p>Confined working spaces (NFPA 70E Art. 130.6(F)), jarak bebas ruang kerja, risiko kontak tak sengaja pada bagian belakang/sisi tubuh, penambatan pintu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur penahan pintu: setiap pintu panel yang terbuka wajib dikunci/ditahan pada sudut stabil (≥ 90° bila memungkinkan) agar tidak terdorong angin atau tersenggol tubuh hingga membentur pelaksana ke arah busbar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pencegahan: (1) identifikasi bagian bertegangan di belakang atau di samping bahu sebelum membungkuk; (2) pasang selimut/shroud isolasi pada permukaan pembumi dan busbar dekat; (3) ikat atau ganjal pintu dengan penahan non-konduktif; (4) bila ruang benar-benar menghalangi gerakan bebas, hentikan dan rencanakan pemadaman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pintu panel MCC di lorong sempit tidak memiliki pengunci penahan pintu (door stay); saat ada pekerja lain membuka pintu ruangan, embusan angin mendorong pintu menabrak punggung teknisi ke dalam kompartemen bertegangan. Latihan: Susun daftar periksa 4 langkah sebelum bekerja di panel sempit setinggi lutut. Sumber: NFPA 70E-2024, Art. 130.6(F).</p>
+  <h4>Batas Cakupan</h4><p>Bukan pembahasan izin Confined Space beracun/kekurangan oksigen (OSHA 1910.146).</p>
+  <h4>Keterkaitan</h4><p>Menyambung Bab 6 Subbab E (visibilitas) dan Bab 8 (selimut &amp; pelindung kaku).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan pintu panel terbuka bebas tanpa pengganjal sambil membungkuk menghadap ke dalam kabinet.</p>
   </details>
 
   <details>
-  <summary><h3>E. Fuse puller dielektrik</h3></summary>
-
+  <summary><h3>E. Protokol Pencegahan Benda Logam Jatuh (Dropped-Object Control)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah sekrup, mur, ring, kunci, atau koin jatuh ke celah busbar aktif yang dapat memicu ledakan hubung singkat seketika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membantu pemasangan atau pelepasan sekering yang memang dirancang untuk ditangani dengan fuse puller, dengan mengurangi kemungkinan kontak tangan langsung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan fuse puller yang sesuai bentuk, ukuran, tipe sekering, dan rating tegangan aplikasi; periksa penandaan serta petunjuk produsennya.</li>
-    <li>Pastikan gagang dan rahang tidak retak, aus, terkontaminasi, atau berubah bentuk; jangan gunakan alat yang ratingnya tidak terbaca.</li>
-    <li>Ikuti prosedur fasilitas untuk memastikan jenis sekering dan kondisi rangkaian; alat ini tidak membuktikan bahwa rangkaian telah bebas tegangan.</li>
-    <li>Gunakan APD dan pelindung tambahan sesuai penilaian risiko kejutan listrik dan arc flash, serta berdiri pada posisi kerja yang ditetapkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fuse puller dielektrik ialah alat genggam berisolasi yang dirancang untuk memegang atau menarik tipe sekering tertentu sesuai batas penggunaan produsennya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kesesuaian tegangan: tegangan rangkaian ≤ rating penggunaan alat; rating arus sekering tidak dapat menggantikan rating tegangan alat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi memakai fuse puller berlabel sesuai jenis sekering panel setelah mengikuti prosedur kerja dan memastikan perlindungan yang diwajibkan tersedia. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Fuse puller bukan alat untuk membuka sekering yang tidak kompatibel, bukan pengganti sarung tangan isolasi yang diwajibkan, dan tidak mengendalikan energi arc flash.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12.D dan mengantar ke Bab 12.F. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai tang biasa atau fuse puller generik tanpa rating yang sesuai, atau menganggap pelepasan sekering selalu mengisolasi seluruh rangkaian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan teknik pengamanan komponen kecil dan perkakas saat bekerja di atas bagian bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Magnetic insulated drivers, tool lanyards non-konduktif, nampan penampung magnetik di luar panel, larangan menaruh alat di atas kabinet terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan penempatan: 0 benda lepas (baut/mur/obeng) di atas tepi kusen panel atau di atas penghalang tipis tepat di atas busbar aktif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengendalian: (1) gunakan obeng ujung bermagnet atau pemegang sekrup mekanis saat melepas penutup; (2) tempelkan selimut isolasi atau penampung di bawah area kerja untuk menangkap benda jatuh bila memungkinkan; (3) gunakan tali pengikat alat (lanyard) non-konduktif bila bekerja di posisi tinggi; (4) bila benda jatuh ke dalam panel aktif, jangan pernah merogohnya dengan tangan telanjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat melepas pelat penutup atas, sebuah mur M6 terlepas dan jatuh masuk ke belakang busbar 400 V AC; tindakan benar adalah segera menutup pintu, mengisolasi panel (ESWC), lalu mengambil mur — bukan merogoh dengan tang panjang saat masih hidup. Latihan: Tuliskan 3 aturan 'drop-zone' di area panel vertikal. Sumber: praktik kerja aman NFPA 70E-2024; EN 50110-1:2023.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup desain jaring pengaman konstruksi gedung tinggi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengendalian objek pada Bab 7 (perkakas berinsulasi).</p>
+  <h4>Kesalahan umum</h4><p>Meletakkan sekrup dan kunci soket sementara di atas bagian atas pintu panel yang dapat bergetar dan jatuh ke dalam busbar.</p>
   </details>
 
   <details>
-  <summary><h3>F. Register inventaris dan uji berkala perlengkapan isolasi</h3></summary>
-
+  <summary><h3>F. Prinsip Koordinasi Perlindungan Mata, Wajah, dan Pendengaran di Zona Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan integrasi penggunaan pelindung dasar mata/wajah dan pendengaran sebagai syarat operasional saat menjalankan izin EEWP.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjamin setiap perlengkapan dapat ditelusuri, layak pakai, memiliki rating yang sesuai, dan tidak kembali digunakan setelah gagal inspeksi atau pengujian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Catat identitas unik, jenis, produsen, standar dan kelas, rating tegangan, tanggal penerimaan, lokasi, status, serta petunjuk perawatan setiap item.</li>
-    <li>Rekam inspeksi pra-pakai, pemeriksaan berkala, hasil uji bila dipersyaratkan standar atau produsen, tanggal berikutnya, pelaksana, dan keputusan layak atau dikarantina.</li>
-    <li>Tetapkan interval uji berdasarkan standar produk yang berlaku, instruksi produsen, kondisi penggunaan, dan peraturan fasilitas; jangan menetapkan satu interval universal untuk semua jenis alat.</li>
-    <li>Pisahkan dan tandai item gagal, rusak, kedaluwarsa uji, atau tidak dapat ditelusuri; lepaskan dari inventaris aktif sampai ada keputusan terdokumentasi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Register inventaris isolasi ialah rekaman terkendali untuk identifikasi, inspeksi, pemeliharaan, pengujian, dan status setiap perlengkapan isolasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelengkapan rekaman (%) = jumlah item dengan rekaman wajib lengkap ÷ jumlah item dalam inventaris × 100%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 40 item, bila 38 memiliki identitas, rating, inspeksi, dan status uji yang tercatat, kelengkapan rekaman adalah 38 ÷ 40 × 100% = 95%; dua item ditindaklanjuti sebelum dipakai. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 12.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pemeriksaan visual tidak menggantikan uji dielektrik yang diwajibkan; frekuensi, metode, dan kriteria lulus harus mengikuti standar produk serta instruksi yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12.E dan mengantar ke Bab 13. Sumber: ASTM D1048 / IEC 61112 (selimut); IEC 61111 / ASTM D178 (tikar); ASTM F711 (tongkat).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur item yang lulus dan dikarantina, mencatat hanya tanggal pembelian tanpa status inspeksi, atau menganggap label uji lama membuktikan kondisi saat ini.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mencocokkan persyaratan perlindungan dasar mata, wajah, dan telinga dalam checklist verifikasi EEWP.</p>
+  <h4>Poin bahasan</h4><p>Safety glasses/goggles non-konduktif, face shield/hood pelindung percikan, pelindung pendengaran (earplug/earmuff) di dalam batas bahaya busur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kewajiban dasar NFPA 70E-2024: kacamata keselamatan wajib selama berada di zona potensi percikan/partikel; pelindung pendengaran wajib ketika pekerja berada di dalam Arc Flash Boundary.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi operasional sebelum masuk: (1) pastikan bingkai kacamata non-konduktif (atau tertutup penuh) dan bebas goresan; (2) pastikan penutup telinga bersih dan terpasang rapat tanpa kawat logam terbuka; (3) rujuk nilai rating kal/cm² dan spesifikasi material pelindung ke hasil studi Buku 17 &amp; 18.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat pengisian kolom 6 checklist kesiapan EEWP untuk panel 400 V AC dengan label energi insiden lebih dari 1,2 cal/cm², PIC memastikan teknisi membawa pelindung telinga sekali pakai selain sarung tangan isolasi dan pelindung wajah sesuai label. Latihan: Verifikasi 4 kesalahan umum pemasangan kacamata/earplug sebelum membuka pintu panel. Sumber: NFPA 70E-2024, Art. 130.7(C)(4) &amp; (C)(5).</p>
+  <h4>Batas Cakupan</h4><p>Hanya memverifikasi pemakaian di tingkat izin operasional EEWP; pemilihan kelas/ATPV/EBT detail dan uji material APD dibahas penuh di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas operasional EEWP (Bab 3) dengan Buku 17 dan Buku 18.</p>
+  <h4>Kesalahan umum</h4><p>Melepas kacamata keselamatan atau earplug ketika sudah masuk zona kerja karena alasan suara alarm atau komunikasi sulit terdengar.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Prosedur Live-Line Working Tegangan Rendah (≤ 1.000 V AC / 1.500 V DC)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menetapkan kendali keselamatan untuk pekerjaan terbatas pada instalasi tegangan rendah yang masih bertegangan. Pemadaman, penguncian, dan verifikasi bebas tegangan tetap menjadi pilihan utama; pekerjaan bertegangan hanya dipertimbangkan setelah justifikasi, penilaian risiko, dan persetujuan yang berlaku.</p>
+<summary><h2>Bab 13: Bekerja di Dekat Saluran Udara dan Peralatan Mekanis (Clearances)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan jarak bebas minimum di dekat saluran udara bertegangan di area halaman pabrik, gudang, atau proyek fasilitas menggunakan standar OSHA 29 CFR 1910.333(c)(3) dan 1926.1408.</p>
 
   <details>
-  <summary><h3>A. Pembukaan pintu panel dan bolted cover</h3></summary>
-
+  <summary><h3>A. Aturan Jarak Aman Minimum 10 Kaki (≤ 50 kV) untuk Pekerja Umum</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas jarak mutlak 10 ft (~3,05 m) terhadap saluran udara tak terisolasi bagi pekerja non-listrik dan objek panjangnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah kontak dengan bagian bertegangan dan mengurangi paparan terhadap arc flash saat akses ke panel dibuka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Utamakan pemadaman, isolasi semua sumber, penerapan lockout/tagout, lalu verifikasi bebas tegangan dengan alat uji yang sesuai.</li>
-    <li>Sebelum membuka, tinjau diagram, label arc-flash, kondisi panel, kemungkinan sumber balik, serta bahaya mekanis; hentikan bila ada kerusakan, kelembapan, suara, bau, atau indikasi panas abnormal.</li>
-    <li>Pekerjaan bertegangan hanya oleh personel berkualifikasi dan berwenang, dengan justifikasi serta izin kerja bertegangan bila diwajibkan; gunakan penghalang dan APD berdasarkan penilaian risiko.</li>
-    <li>Buka pintu atau cover dari posisi yang mengurangi paparan tubuh; jangan menjangkau ke dalam atau melepas baut yang dapat membuat bagian aktif jatuh, bergeser, atau terlepas.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bolted cover adalah penutup panel yang dipasang dengan pengikat berulir; membukanya dapat mengekspos bagian aktif dan mengubah tingkat paparan bahaya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas tegangan ruang lingkup bab: AC ≤ 1.000 V; DC ≤ 1.500 V. Batas ini tidak dengan sendirinya menyatakan pekerjaan aman atau menghapus kewajiban izin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika inspeksi dapat dilakukan setelah panel dimatikan dan bebas tegangan diverifikasi, pilih cara tersebut daripada membuka cover saat panel hidup. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan membuka cover bila kondisi energi, sumber balik, batas pendekatan, atau risiko arc flash belum diketahui; jangan memakai perkiraan jarak sebagai pengganti tabel dan penilaian yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12 dan mengantar ke Bab 13.B. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap tegangan di bawah 1.000 V AC otomatis aman, membuka cover tanpa menilai sumber balik, atau memakai label panel yang kedaluwarsa sebagai satu-satunya dasar keputusan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan jarak bebas minimum saluran udara ≤ 50 kV termasuk panjang total benda konduktif yang dipegang.</p>
+  <h4>Poin bahasan</h4><p>OSHA 29 CFR 1910.333(c)(3)(i), batas 10 ft (~3,05 m) untuk tegangan ≤ 50 kV, panjang maksimum benda konduktif (pipa, tangga, batang aluminium).</p>
+  <h4>Definisi &amp; notasi</h4><p>d_min = 10 ft (3,05 m) untuk U_n ≤ 50 kV. Jarak diukur dari bagian tubuh maupun ujung terjauh benda konduktif ke konduktor terdekat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi area luar: (1) identifikasi semua saluran udara di atas jalur kerja; (2) tanyakan tegangan nominal kepada utilitas/pemilik jaringan (jangan menebak dari tinggi tiang); (3) hitung radius jangkauan tubuh + panjang alat maksimum; (4) jika jarak kurang dari 3,05 m, hentikan dan koordinasikan de-energisasi atau pengamanan isolasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang pekerja pengecatan dinding gudang memakai tongkat rol aluminium sepanjang 3 m di dekat kabel TM 20 kV. Total jangkauan ke atas bisa mendekati 4,8 m dari tanah; jika kabel berada di ketinggian 7 m, sisa jarak hanya 2,2 m (kurang dari 3,05 m) — melanggar OSHA dan sangat berbahaya. Latihan: Evaluasi jarak bebas pipa besi 4 m yang dibawa vertikal melewati bawah saluran 13,8 kV setinggi 6,5 m. Sumber: OSHA 29 CFR 1910.333(c)(3)(i).</p>
+  <h4>Batas Cakupan</h4><p>Khusus aktivitas fasilitas umum dan pemeliharaan gedung; bukan pekerjaan live-line di atas tiang SUTT/SUTET (rumpun Transmisi).</p>
+  <h4>Keterkaitan</h4><p>Selaras dengan jarak LAB konduktor bergerak 10 ft pada Bab 4 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kabel saluran udara distribusi 20 kV 'terbungkus karet tebal' sehingga aman didekati tanpa menjaga jarak 10 kaki.</p>
   </details>
 
   <details>
-  <summary><h3>B. One-hand rule dan posisi tubuh</h3></summary>
-
+  <summary><h3>B. Koreksi Jarak untuk Tegangan di Atas 50 kV (+4 Inci per 10 kV)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung penambahan jarak bebas proporsional untuk saluran udara bertegangan di atas 50 kV berdasarkan aturan OSHA 1910.333(c)(3).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi peluang arus melintasi dada dan mencegah kontak tubuh dengan bagian aktif atau konduktif yang dibumikan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>One-hand rule merupakan teknik mitigasi tambahan, bukan pengganti isolasi, penghalang, alat berisolasi, atau prosedur kerja yang disetujui.</li>
-    <li>Jaga tangan yang tidak bekerja menjauh dari panel dan bagian konduktif; jangan menyentuh rangka, pipa, atau permukaan dibumikan sambil bekerja pada bagian aktif.</li>
-    <li>Pilih pijakan stabil dan posisi yang memungkinkan mundur tanpa tersandung; hindari berlutut, bersandar, atau menempatkan kepala dan badan di jalur kemungkinan arc.</li>
-    <li>Gunakan alat berisolasi yang sesuai tegangan dan kondisinya; periksa isolasi sebelum digunakan dan hentikan bila ditemukan retak, sobek, kontaminasi, atau kerusakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>One-hand rule adalah praktik membatasi penggunaan satu tangan dekat bagian bertegangan sambil menjaga tangan lain terpisah untuk mengurangi kemungkinan lintasan arus tangan-ke-tangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Risiko kejut tidak dapat dihitung hanya dari jumlah tangan; evaluasi batas pendekatan dan tegangan nominal menggunakan ketentuan yang berlaku, misalnya Tabel NFPA 70E 130.4(E)(a).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saat pengukuran yang telah disetujui, teknisi menjaga tangan bebas jauh dari kabinet dan tidak menyandarkan tubuh pada rangka panel. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Teknik ini tidak menjamin arus tidak mengalir melalui tubuh dan tidak membenarkan pekerjaan tanpa izin, personel kompeten, atau APD yang ditetapkan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13.A dan mengantar ke Bab 13.C. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap satu tangan membuat pekerjaan aman, menyelipkan tangan bebas di dalam panel, atau bekerja dengan posisi yang menghambat pelepasan diri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jarak bebas minimum untuk tegangan 69 kV, 115 kV, 150 kV, hingga 230 kV.</p>
+  <h4>Poin bahasan</h4><p>Penambahan 4 inci (0,1016 m) untuk setiap kenaikan 10 kV (atau fraksi 10 kV) di atas 50 kV.</p>
+  <h4>Definisi &amp; notasi</h4><p>d_min(ft) = 10 + (4/12) × ceil((V_kV − 50) / 10); atau dalam meter: d_min(m) ≈ 3,048 + 0,1016 × ceil((V_kV − 50) / 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) kurangi tegangan nominal (kV) dengan 50 kV; (2) bagi hasilnya dengan 10 kV lalu bulatkan ke atas (ceil); (3) kalikan 4 inci (0,1016 m) dan tambahkan ke 10 ft (3,05 m); (4) bulatkan ke atas untuk margin lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk saluran 70 kV: selisih = 20 kV, sehingga 2 × 4 in = 8 in dan jarak = 10 ft 8 in = 3,25 m (dibulatkan 3,3 m). Untuk saluran 150 kV: (150−50)/10 = 10, sehingga 10 × 4 in = 40 in (3 ft 4 in) dan jarak = 13 ft 4 in ≈ 4,06 m (dibulatkan 4,1 m). Latihan: Hitung jarak minimum OSHA 1910.333 untuk saluran 115 kV dan 230 kV. Sumber: OSHA 29 CFR 1910.333(c)(3)(i).</p>
+  <h4>Batas Cakupan</h4><p>Berbeda dengan Tabel A crane OSHA 1926.1408 (dibahas terpisah di Subbab C).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan batas 50 kV pada Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pembulatan ke atas saat tegangan berada di antara kelipatan 10 kV (mis. 69 kV atau 115 kV).</p>
   </details>
 
   <details>
-  <summary><h3>C. Cover-up bertahap satu fasa per waktu</h3></summary>
-
+  <summary><h3>C. Manuver Crane, Forklift, dan Alat Angkat (OSHA 1926.1408 Table A)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan batas jarak lebih ketat untuk crane dan derrick dalam aktivitas bongkar muat atau konstruksi dekat saluran udara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi kemungkinan kontak tak disengaja dengan fasa atau bagian konduktif lain ketika pekerjaan terbatas memerlukan akses dekat bagian aktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dahulukan pemadaman dan pembuktian bebas tegangan; cover-up hanya digunakan bila pekerjaan bertegangan telah dinilai dan disetujui.</li>
-    <li>Pasang penghalang atau penutup isolasi yang berperingkat sesuai tegangan dan cocok dengan geometri serta kondisi lingkungan; ikuti petunjuk produsennya.</li>
-    <li>Lindungi satu fasa atau bagian aktif pada satu waktu hanya jika prosedur kerja yang disetujui mengendalikan risiko selama pemasangan dan pelepasan; jangan membuka area lebih luas dari yang diperlukan.</li>
-    <li>Jaga jarak dan kendali alat agar penutup tidak bergeser, tertusuk, terjepit, atau menjembatani dua potensial; periksa kembali posisi sebelum melanjutkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cover-up adalah penghalang atau penutup isolasi sementara untuk mencegah kontak tak disengaja dengan bagian bertegangan; bukan pengganti isolasi energi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak ada rumus umum untuk menentukan kecukupan cover-up: kecocokan tegangan, dimensi, kondisi, metode pemasangan, dan batas pendekatan harus mengikuti standar serta instruksi produsen.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada pekerjaan diagnostik yang disetujui, area kerja dibatasi dan bagian aktif di sekitarnya ditutup dengan penghalang berperingkat sebelum alat didekatkan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memasang atau melepas cover-up dengan cara yang membawa tangan atau alat melewati bagian aktif tanpa perlindungan dan prosedur yang secara khusus disetujui.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13.B dan mengantar ke Bab 13.D. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap penutup biasa sebagai isolasi listrik, menutup beberapa fasa tanpa kendali urutan, atau memakai cover yang rusak maupun tidak terverifikasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan Tabel A OSHA 1926.1408 dan aturan transit rendah di halaman industri.</p>
+  <h4>Poin bahasan</h4><p>OSHA 29 CFR 1926.1408 Table A: ≤ 50 kV = 10 ft (3,05 m); di atas 50–200 kV = 15 ft (4,57 m); di atas 200–350 kV = 20 ft (6,10 m); transit dengan boom diturunkan = 4 ft (1,22 m) di bawah 1910.333(c)(3)(iii).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan jarak 150 kV: OSHA 1910.333 pekerja = 13 ft 4 in (~4,1 m); OSHA 1926.1408 crane = 15 ft (~4,6 m). Selalu gunakan nilai terbesar yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur keselamatan alat angkat: (1) petakan zona larangan (encroachment zone) dengan pita dan tiang penanda; (2) kunci radius ayun boom (swing radius) bila tersedia; (3) batasi kecepatan dan tinggi boom saat transit di bawah saluran; (4) larang pekerja di tanah menyentuh bodi logam crane saat boom berada dekat batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mobile crane menurunkan chiller di halaman pabrik dekat saluran transmisi 150 kV wajib menjaga jarak minimum 15 ft (4,6 m) dari setiap bagian boom, kabel sling, dan beban ke kabel udara — bukan 10 ft. Latihan: Tentukan jarak bebas wajib untuk crane yang bekerja di dekat saluran 230 kV. Sumber: OSHA 29 CFR 1926.1408 Table A; 1910.333(c)(3)(iii).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan kapasitas angkat mekanis crane (rigging).</p>
+  <h4>Keterkaitan</h4><p>Terhubung erat dengan penunjukan spotter pada Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menyentuh bodi dump truck atau hook crane dari tanah saat kendaraan melintas dekat batas saluran udara.</p>
   </details>
 
   <details>
-  <summary><h3>D. Draw-out dan racking MCC serta switchgear LV</h3></summary>
-
+  <summary><h3>D. Penunjukan Spotter Khusus dan Pengendalian Blind Spot</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur peran pengawas jarak (dedicated spotter) untuk memantau celah udara antara boom/beban dan konduktor atas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengendalikan risiko kejut, arc flash, dan gerakan mekanis saat pemutus atau unit draw-out dipindahkan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Patuhi prosedur pabrikan dan prosedur fasilitas; bila memungkinkan, lakukan racking setelah peralatan dimatikan dan kondisi bebas tegangan diverifikasi.</li>
-    <li>Pastikan identitas cubicle, posisi mekanisme, interlock, indikator, dan status pemutus sesuai prosedur; jangan mengakali atau menonaktifkan interlock.</li>
-    <li>Gunakan perangkat racking jarak jauh bila tersedia dan disetujui, serta posisikan personel di luar jalur potensi pelepasan energi berdasarkan penilaian bahaya.</li>
-    <li>Hentikan bila mekanisme macet, indikator tidak konsisten, ada suara atau getaran abnormal, atau unit tidak bergerak sesuai prosedur; jangan memaksa tuas.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Racking adalah pemindahan unit atau pemutus draw-out di antara posisi seperti connected, test, dan disconnected sesuai rancangan pabrikan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak ada jarak racking universal; jarak pendekatan dan APD ditentukan oleh penilaian risiko serta data peralatan dan prosedur yang berlaku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Operator menggunakan perangkat racking jarak jauh yang kompatibel dari posisi terlindung, mengikuti urutan dan verifikasi status yang ditentukan pabrikan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan melakukan racking langsung pada switchgear yang kondisi, rating, atau statusnya tidak diketahui; jangan memperlakukan posisi test atau disconnected sebagai bukti bebas tegangan pada semua rangkaian.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13.C dan mengantar ke Bab 13.E. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memaksa mekanisme macet, berdiri tepat di depan cubicle tanpa penilaian bahaya, atau menganggap interlock sebagai pengganti isolasi energi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan tugas, posisi pandang, dan sinyal berhenti instan bagi dedicated spotter.</p>
+  <h4>Poin bahasan</h4><p>Dedicated spotter, eye-contact / radio dua arah langsung, larangan tugas ganda (tidak ikut memandu tali tag-line), posisi di luar blind spot operator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi efektif spotter: berada pada sudut pandang tegak lurus bidang lintasan boom–kabel untuk menghindari kesalahan paralaks (ilusi jarak jauh padahal sudah dekat).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kerja spotter: (1) lakukan briefing batas jarak dan sinyal berhenti darurat sebelum mesin hidup; (2) fokus penuh mengawasi jarak vertikal dan horizontal terhadap kabel; (3) jika kontak radio/pandang dengan operator putus, operator wajib berhenti seketika; (4) jika terlalu dekat, perintahkan mundur/berhenti segera.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Operator crane sering mengalami ilusi optik ketika mendongak menatap boom melawan langit terang. Spotter berdiri 15 m di sisi samping dengan radio aktif memberikan aba-aba berhenti pada jarak 1 m sebelum batas garis 15 ft. Latihan: Identifikasi 3 kesalahan posisi berdiri spotter yang memicu kesalahan persepsi jarak. Sumber: OSHA 29 CFR 1926.1408(b)(4).</p>
+  <h4>Batas Cakupan</h4><p>Berbeda dari safety attendant ruang panel tertutup pada Bab 6 Subbab C.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengendalian alat angkat pada Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan spotter merangkap menarik tali pengarah beban (tag line) sehingga matanya teralihkan dari jarak kabel udara.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pemasangan CT split-core secara aman</h3></summary>
-
+  <summary><h3>E. Mitigasi Saat Jarak Aman Saluran Udara Tidak Dapat Dipenuhi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan prosedur eskalasi resmi kepada operator jaringan listrik utilitas sebelum pekerjaan tetap diteruskan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Meminimalkan bahaya kejut dan arc serta mencegah kondisi berbahaya pada rangkaian sekunder transformator arus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Utamakan pemasangan setelah konduktor dinonaktifkan dan bebas tegangan diverifikasi; pemasangan pada konduktor aktif hanya dipertimbangkan jika perangkat, metode, izin, dan personel memang memenuhi ketentuan kerja bertegangan.</li>
-    <li>Pastikan jenis, rentang arus, kelas isolasi, orientasi, dan kompatibilitas CT dengan konduktor serta sistem pengukuran sesuai dokumentasi produsennya.</li>
-    <li>Jangan membuka rangkaian sekunder CT konvensional saat primer berarus; gunakan terminal hubung-singkat atau prosedur khusus pabrikan sebelum melepas sambungan sekunder, bila berlaku.</li>
-    <li>Jauhkan tangan dan alat dari bagian aktif, pastikan inti menutup dan terkunci dengan benar, lalu verifikasi pemasangan tanpa mengganggu jarak aman.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>CT split-core adalah transformator arus dengan inti terbelah yang dapat dipasang mengelilingi konduktor tanpa memutus konduktor tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk CT konvensional, Iₛ ≈ Iₚ × (Nₚ/Nₛ); persamaan ini menjelaskan rasio arus, bukan kriteria keselamatan atau izin pemasangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum melepas kabel sekunder CT konvensional pada sistem yang berarus, teknisi mengikuti prosedur pabrikan untuk mengamankan sekunder agar tidak terbuka. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>CT split-core tidak otomatis aman dipasang pada konduktor bertegangan; jangan memasang bila klasifikasi isolasi, batas arus, ruang kerja, atau metode yang disetujui tidak tersedia.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13.D dan mengantar ke Bab 13.F. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melepas sekunder CT konvensional saat primer berarus, menganggap inti terkunci padahal belum, atau menyentuhkan alat ke konduktor saat memasang.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Batas ruang lingkup dan penghentian pekerjaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menegaskan bahwa prosedur bab ini hanya membahas instalasi tegangan rendah dan tidak memberi instruksi untuk pekerjaan transmisi bertegangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ruang lingkup bab dibatasi pada instalasi dengan tegangan nominal sampai 1.000 V AC atau 1.500 V DC; klasifikasi sistem tetap harus dipastikan dari dokumentasi dan pengukuran yang aman.</li>
-    <li>Pekerjaan pada saluran transmisi SUTT/SUTET tidak termasuk ruang lingkup bab ini dan tidak boleh menggunakan prosedur, alat, atau batas kerja yang dibahas di sini.</li>
-    <li>Hentikan pekerjaan bila kondisi lapangan berbeda dari izin, label, diagram, atau penilaian risiko; amankan area dan minta evaluasi ulang oleh pihak berwenang.</li>
-    <li>Jika tujuan kerja dapat dicapai dengan pemadaman, isolasi, lockout/tagout, dan verifikasi bebas tegangan, gunakan metode tersebut.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Live-line working dalam bab ini berarti pekerjaan terbatas pada instalasi tegangan rendah yang masih bertegangan di bawah prosedur dan otorisasi khusus.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>AC ≤ 1.000 V; DC ≤ 1.500 V. Nilai tersebut menetapkan batas cakupan bab, bukan jaminan bahwa tugas termasuk kategori risiko rendah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Permintaan kerja pada konduktor transmisi SUTT/SUTET ditolak berdasarkan bab ini dan dirujuk ke prosedur khusus transmisi yang terpisah. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 13.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Bab ini tidak membahas metode, jarak, peralatan, ataupun langkah kerja live-line transmisi SUTT/SUTET.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13.E dan mengantar ke Bab 14. Sumber: NFPA 70E-2024 Pasal 130.2, 130.7(D); IEC 60900:2018; OSHA 29 CFR 1910.333.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memindahkan batas atau metode LV ke pekerjaan transmisi, atau melanjutkan pekerjaan setelah kondisi berubah tanpa penilaian ulang dan persetujuan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih opsi mitigasi fisik resmi ketika geometri proyek memaksa alat mendekati batas minimum.</p>
+  <h4>Poin bahasan</h4><p>Koordinasi pemadaman &amp; pembumian utilitas, pemasangan insulating line hose/cover sementara oleh kru utilitas, pembatas tinggi fisik (goal posts).</p>
+  <h4>Definisi &amp; notasi</h4><p>Opsi mitigasi terurut: (1) Re-routing/relokasi jalur, (2) De-energisasi &amp; visible grounding oleh utilitas, (3) Cover-up isolasi dipasang langsung oleh kru utilitas berwenang, (4) Pembatas tinggi mekanis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur eskalasi: (1) ajukan permohonan tertulis ke utilitas minimal 1–2 minggu sebelumnya; (2) minta konfirmasi tertulis bahwa jaringan telah padam dan dibumikan sebelum alat melintas; (3) pasang gawang pembatas tinggi (goal posts) dari pipa PVC/non-konduktif di kedua sisi jalur truk di bawah kabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggalian fondasi pagar pabrik tepat di bawah kabel 20 kV memerlukan ketinggian mast rig bor melebihi batas jarak; utilitas setempat mengonfirmasi pemadaman terjadwal dan pemasangan grounding sementara selama 4 jam eksekusi. Latihan: Rancang skema goal post peringatan tinggi di jalur akses truk dump. Sumber: OSHA 29 CFR 1910.333(c)(3); 1926.1408.</p>
+  <h4>Batas Cakupan</h4><p>Pemasangan pelindung saluran udara wajib dilakukan oleh kru utilitas berwenang, bukan pekerja fasilitas gedung.</p>
+  <h4>Keterkaitan</h4><p>Menegakkan prinsip eliminasi bahaya Bab 1 pada area eksternal fasilitas.</p>
+  <h4>Kesalahan umum</h4><p>Memasang pipa isolasi plastik sendiri menggunakan tangga ke kabel distribusi 20 kV milik utilitas.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Pengukuran, Diagnostik, dan Troubleshooting Bertegangan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas pengukuran dan diagnostik pada instalasi bertegangan sebagai pekerjaan dengan paparan sengatan dan arc flash. Lakukan hanya jika pekerjaan dibenarkan, personel kompeten, risiko dinilai, dan pengendalian serta izin kerja yang diwajibkan telah dipenuhi.</p>
+<summary><h2>Bab 14: Pekerjaan Bertegangan pada Sistem Arus Searah (DC), Baterai, dan PV</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas karakteristik khusus kerja bertegangan pada sumber DC stasioner (baterai UPS, superkapasitor/EDLC) serta array fotovoltaik (PV) yang tidak dapat dimatikan sekadar dengan membuka sakelar utama.</p>
 
   <details>
-  <summary><h3>A. Pengukuran Tegangan Fasa-Fasa, Fasa-Netral, dan Urutan Fasa</h3></summary>
-
+  <summary><h3>A. Karakteristik Busur DC, Energi Residu, dan Bahaya Superkapasitor (EDLC)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa busur arus searah tidak memiliki titik nol alami (no zero crossing) serta bahaya tegangan sisa pada kapasitor besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengukur tegangan sistem tiga fasa dan memastikan urutan fasa tanpa menganggap hasil ukur sebagai pengganti pemeriksaan keselamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Identifikasi sistem, tegangan nominal, titik ukur, dan kategori pengukuran instrumen sesuai lokasi serta kondisi instalasi.</li>
-    <li>Ukur fasa-fasa (L-L) pada pasangan L1-L2, L2-L3, dan L3-L1; ukur fasa-netral (L-N) pada tiap fasa terhadap netral jika sistem menyediakan netral.</li>
-    <li>Gunakan probe dan instrumen dengan rating tegangan serta kategori ukur yang sesuai; periksa kondisi kabel, probe, isolasi, dan fungsi alat sebelum digunakan.</li>
-    <li>Verifikasi urutan fasa dengan indikator urutan fasa yang sesuai; hasil L-L atau L-N saja tidak menentukan urutan fasa.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tegangan fasa-fasa adalah beda potensial antara dua konduktor fasa; tegangan fasa-netral adalah beda potensial antara satu fasa dan konduktor netral. Urutan fasa adalah urutan waktu ketika fasa mencapai kondisi acuan yang sama.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk sistem tiga fasa seimbang berbentuk bintang: V_LL = √3 × V_LN. Hubungan ini tidak berlaku tanpa syarat pada sistem delta atau sistem tidak seimbang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada sistem nominal 400/230 V berbentuk bintang, nilai idealnya sekitar 400 V L-L dan 230 V L-N. Selisih hasil nyata ditafsirkan terhadap spesifikasi sistem, kondisi beban, dan ketelitian alat. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 14.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran pada bagian bertegangan hanya dilakukan oleh personel yang memenuhi kualifikasi untuk tugas tersebut, dengan metode kerja dan pengendalian bahaya yang disetujui. Jangan menyentuhkan probe ke bagian bertegangan jika pengukuran dapat dilakukan dengan metode yang lebih aman.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 13 dan mengantar ke Bab 14.B. Sumber: IEC 61010-1; NFPA 70E-2024 Pasal 120.5(7) &amp; Pasal 130.2(B)(3).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum meliputi memilih rating CAT yang tidak sesuai, mengukur terminal yang keliru, mengabaikan kondisi netral, dan menyimpulkan urutan fasa hanya dari besar tegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung waktu pelepasan muatan residu kapasitor/EDLC sebelum menyentuh terminal DC.</p>
+  <h4>Poin bahasan</h4><p>Tidak adanya zero-crossing pada DC, self-sustaining arc, stored energy kapasitor/EDLC (E = ½CV²), waktu pelepasan τ = RC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus energi tersimpan: E = 0,5 × C × V² (J); waktu aman pelepasan tanpa resistor: minimal t ≥ 5 × R × C (sisa tegangan ≈ 0,67% V_awal). Ambang bahaya kontak termal DC (NFPA 70E): 1.000 W; kejut: ≥ 100 V DC / 40 mA; busur: ≥ 150 V DC dan 1,2 cal/cm².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengendalian energi sisa: (1) putus sumber pengisian daya AC &amp; DC; (2) tunggu waktu discharge pabrikan (biasanya 5–15 menit untuk drive/UPS); (3) gunakan prosedur pelepasan tertulis dengan resistor bleed berinsulasi; (4) verifikasi tegangan nol dengan multimeter DC CAT III/IV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kapasitor bank DC-link pada VFD berkapasitas C = 10.000 μF (0,01 F) pada V = 600 V DC menyimpan energi E = 0,5 × 0,01 × 600² = 1.800 J — cukup memicu ledakan percikan dan sengatan fatal walau daya AC input sudah dimatikan. Latihan: Hitung energi tersimpan untuk kapasitor 4.700 μF pada tegangan 800 V DC. Sumber: NFPA 70E-2024 (persyaratan EDLC/kapasitor); panduan keselamatan drive.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada risiko dan prosedur kerja bertegangan DC; perancangan detail bank baterai dibahas terpisah.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembahasan ambang 50 V pada Bab 1 Subbab D dan Bab 2 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap panel inverter/VFD langsung aman disentuh 10 detik setelah MCCB input AC dimatikan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Clamp Meter Non-Kontak dan Persentase Ketidakseimbangan</h3></summary>
-
+  <summary><h3>B. Batas Pendekatan Sengatan Sistem DC dan Risiko Hubung Singkat Baterai</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan perilaku bahaya DC terhadap AC serta menjelaskan langkah pengendalian untuk string baterai UPS 240–480 V DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengukur arus tiap fasa dengan clamp meter dan menyaring indikasi ketidakseimbangan untuk pemeriksaan lanjutan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pilih clamp meter dengan fungsi, rentang, resolusi, dan kategori ukur yang sesuai; periksa rahang, isolasi, serta status kalibrasi atau pemeriksaan alat.</li>
-    <li>Jepitkan rahang pada satu konduktor saja. Pembacaan beberapa konduktor sekaligus dapat saling meniadakan dan menghasilkan nilai yang menyesatkan.</li>
-    <li>Catat arus L1, L2, dan L3 pada kondisi beban yang sebanding, termasuk waktu, mode operasi, serta nilai beban terkait.</li>
-    <li>Perlakukan pembacaan sebagai indikasi diagnostik; bandingkan dengan batas pabrikan, proteksi, dan standar yang berlaku sebelum menentukan tindakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Clamp meter mengukur arus melalui medan magnet di sekitar konduktor tanpa memutus rangkaian. Istilah “non-kontak” tidak berarti alat atau pengguna bebas dari bahaya listrik pada panel bertegangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>% ketidakseimbangan arus = (deviasi maksimum dari arus rata-rata ÷ arus rata-rata) × 100%; arus rata-rata = (I1 + I2 + I3) ÷ 3.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pembacaan 10 A, 11 A, dan 9 A, rata-rata 10 A dan deviasi maksimum 1 A; ketidakseimbangan menurut rumus tersebut adalah 10%. Nilai ini merupakan indikator, bukan ambang penerimaan universal. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 14.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran di dalam panel dapat mengekspos pekerja pada bagian bertegangan dan arc flash. Terapkan penilaian risiko, pembatasan akses, APD, serta izin yang diwajibkan; jangan memasukkan tangan atau alat melewati penghalang tanpa otorisasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 14.A dan mengantar ke Bab 14.C. Sumber: IEC 61010-1; NFPA 70E-2024 Pasal 120.5(7) &amp; Pasal 130.2(B)(3).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menjepit lebih dari satu konduktor, membandingkan arus pada kondisi beban berbeda, mengabaikan komponen harmonik, atau menganggap satu angka persentase sebagai kriteria lulus-gagal untuk semua sistem.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan kontrol batas pendekatan dan perkakas isolasi saat inspeksi string baterai stasioner.</p>
+  <h4>Poin bahasan</h4><p>DC shock hazard, resistansi internal rendah baterai VRLA/Li-ion, potensi thermal runaway dan pelepasan gas hidrogen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus hubung singkat baterai seri N sel: I_sc = (N × V_sel) / (N × R_sel + R_kabel). Tegangan string 40 sel × 12 V = 480 V DC berpotensi menimbulkan busur sustain besar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kerja aman ruang baterai: (1) pastikan ventilasi aktif untuk mengencerkan gas H₂; (2) lepas seluruh perhiasan logam; (3) gunakan perkakas torsi berinsulasi IEC 60900 (1.500 V DC) dan selimut isolasi menutupi sel sebelah; (4) pecah string menggunakan pemutus antar-modul (mid-string disconnect) bila tersedia agar bekerja pada tegangan lebih rendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat mengencangkan terminal baterai UPS 480 V DC, teknisi membuka sakelar pemisah tengah sehingga string terbagi dua menjadi 240 V DC dan menutup blok terminal di sebelah kiri-kanan dengan selimut karet Class 0. Latihan: Hitung tegangan string dan perkiraan I_sc untuk 20 baterai 12 V DC (R_sel = 0,006 Ω, R_kabel = 0,02 Ω). Sumber: NFPA 70E-2024, Art. 320 (baterai); IEEE Std 450/1188.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup tata cara desain ruang pendinginan baterai atau kimia sel lithium secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Terhubung dengan Bab 7 (rating 1.500 V DC perkakas IEC 60900).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kunci pas logam terbuka di antara dua kutub positif–negatif baterai yang berjarak hanya 15 cm.</p>
   </details>
 
   <details>
-  <summary><h3>C. Jendela Inframerah untuk Inspeksi Termal</h3></summary>
-
+  <summary><h3>C. Manajemen Konektor Bertegangan pada Sistem Fotovoltaik (PV) Gedung</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bahaya khusus sistem PV atap yang terus menghasilkan tegangan DC selama terpapar cahaya matahari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menggunakan jendela inframerah sebagai sarana inspeksi termal panel dengan mengurangi kebutuhan membuka penutup saat pemeriksaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pastikan jendela IR sesuai rancangan panel, lingkungan, tingkat tegangan, serta persyaratan pabrikan dan integritas selungkup.</li>
-    <li>Periksa lensa dan bingkai dari retak, kontaminasi, kelonggaran, atau kerusakan sebelum inspeksi; hentikan penggunaan bila integritas diragukan.</li>
-    <li>Gunakan kamera termal yang sesuai dan catat jarak, sudut pandang, emisivitas, suhu pantul, beban, serta kondisi lingkungan.</li>
-    <li>Bandingkan komponen sejenis pada beban sebanding dan tindak lanjuti anomali berdasarkan kriteria pemilik fasilitas atau prosedur inspeksi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jendela inframerah adalah port optik yang memungkinkan kamera termal mengamati bagian dalam selungkup listrik tanpa membuka penutup panel, selama desain dan prosedur mengizinkannya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak ada rumus universal untuk menetapkan tingkat bahaya dari satu suhu. Evaluasi kenaikan suhu terhadap komponen sejenis, kondisi beban, spesifikasi pabrikan, dan kriteria pemeliharaan yang disetujui.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika satu sambungan menunjukkan suhu lebih tinggi daripada sambungan sejenis pada beban yang sebanding, rekam citra dan kondisi pengukuran, lalu jadwalkan pemeriksaan sesuai tingkat risiko dan prosedur fasilitas. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 14.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jendela IR tidak menghilangkan seluruh risiko listrik atau arc flash dan bukan jaminan bahwa panel aman disentuh. Jangan membuka atau membongkar panel hanya untuk memperoleh citra termal tanpa penilaian risiko dan otorisasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 14.B dan mengantar ke Bab 14.D. Sumber: IEC 61010-1; NFPA 70E-2024 Pasal 120.5(7) &amp; Pasal 130.2(B)(3).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum meliputi mengabaikan emisivitas dan pantulan, membandingkan citra pada beban berbeda, serta menganggap suhu permukaan lensa sama dengan suhu komponen di baliknya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan prosedur aman saat melakukan pengujian atau manipulasi konektor string PV (MC4).</p>
+  <h4>Poin bahasan</h4><p>Open-circuit voltage (V_oc), short-circuit current (I_sc), larangan mencabut konektor MC4 saat berbeban (arcing under load), rapid shutdown.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip koreksi tegangan suhu dingin: V_oc,max = V_oc,STC × [1 + β_V × (T_min − 25°C)], di mana β_V negatif (tegangan naik saat suhu panel turun).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kerja aman PV: (1) matikan inverter/beban AC dan pastikan arus string mendekati 0 A menggunakan clamp meter DC sebelum membuka konektor; (2) dilarang mencabut MC4 saat arus beban masih mengalir; (3) tutup modul dengan terpal buram tebal bila isolasi gelap diperlukan; (4) gunakan perkakas khusus pelepas konektor non-konduktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: String 16 panel PV dengan V_oc,STC = 45 V menghasilkan 720 V DC terbuka — dan bisa melebihi 780 V DC pada pagi hari yang dingin! Mencabut konektor saat berbeban 10 A akan memicu busur DC berkepanjangan yang melelehkan plastik konektor. Latihan: Hitung V_oc untuk string 14 panel (V_oc = 42 V, β = -0,003/°C) pada suhu 10°C. Sumber: NFPA 70E-2024 Art. 390 (PV); IEC 62548.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keselamatan kerja bertegangan PV; tidak membahas perhitungan desain kapasitas pembangkit surya.</p>
+  <h4>Keterkaitan</h4><p>Mendukung checklist penilaian risiko pekerjaan di atap (PTW ketinggian + EEWP).</p>
+  <h4>Kesalahan umum</h4><p>Mengira memutus sakelar AC di ruang panel bawah membuat kabel DC dari atap panel surya menjadi tidak bertegangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Verifikasi Ketiadaan Tegangan dengan Live-Dead-Live</h3></summary>
-
+  <summary><h3>D. Penggunaan Perkakas, Sekering, dan Sakelar Pemutus Khusus Rating DC</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahaya pemakaian MCB/sekering berperingkat AC pada sirkuit DC yang dapat gagal memadamkan busur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan alat uji berfungsi sebelum dan sesudah pemeriksaan ketiadaan tegangan pada konduktor yang akan dikerjakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Identifikasi semua sumber energi, termasuk suplai balik, sumber kontrol, UPS, generator, dan energi tersimpan; isolasi serta terapkan prosedur penguncian dan pelabelan yang berlaku.</li>
-    <li>Uji alat pada sumber bertegangan yang diketahui atau unit pemeriksa yang sesuai sebelum menguji titik kerja.</li>
-    <li>Uji seluruh konduktor yang relevan terhadap satu sama lain dan terhadap ground sesuai konfigurasi sistem dan prosedur yang disetujui.</li>
-    <li>Uji kembali alat pada sumber bertegangan yang diketahui setelah pemeriksaan; bila alat gagal pada pemeriksaan awal atau akhir, hasil ketiadaan tegangan tidak dapat diterima.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Live-Dead-Live adalah urutan pemeriksaan alat: pastikan alat menunjukkan tegangan pada sumber yang diketahui, uji titik kerja untuk memastikan ketiadaan tegangan, lalu pastikan kembali alat tetap berfungsi pada sumber yang diketahui.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi berurutan: (1) periksa syarat keselamatan dan dokumen izin, (2) ukur parameter lapangan, (3) bandingkan terhadap ambang standar, (4) putuskan lanjut atau stop-work.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setelah isolasi dan penguncian, pekerja menguji alat pada sumber yang diketahui, memeriksa semua kombinasi konduktor yang relevan di titik kerja, lalu menguji ulang alat pada sumber yang diketahui. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 14.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembacaan nol saja tidak membuktikan kondisi aman bila alat gagal, titik uji salah, ada sumber lain, atau tegangan tersimpan belum dilepaskan. Ikuti prosedur isolasi fasilitas dan persyaratan yurisdiksi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 14.C dan mengantar ke Bab 14.E. Sumber: IEC 61010-1; NFPA 70E-2024 Pasal 120.5(7) &amp; Pasal 130.2(B)(3).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan kritis adalah melewatkan uji awal atau akhir, tidak menguji semua konduktor relevan, memakai alat yang tidak sesuai, dan menganggap sakelar terbuka sebagai bukti ketiadaan tegangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi label rating DC pada alat ukur, perkakas, dan komponen pemutus sebelum berinteraksi.</p>
+  <h4>Poin bahasan</h4><p>DC voltage rating vs AC rating, breaking capacity DC, magnet blowout/arc chute khusus DC, perkakas 1.500 V DC IEC 60900.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan pemadaman busur: perangkat berlabel 250 V AC umumnya hanya mampu memutus 24–48 V DC (atau lebih rendah tergantung konstanta waktu L/R sirkuit).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi pra-kerja: (1) cek label perkakas tangan berinsulasi mencantumkan '1.500 V DC'; (2) cek kabel &amp; multimeter mendukung mode DC ≥ 1.000 V DC; (3) sebelum mengoperasikan sakelar/pemegang sekering DC, pastikan tercantum simbol arus searah (⎓) dengan tegangan ≥ V_string maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi mengganti fuse holder pada combiner box 800 V DC dengan holder AC 690 V; saat terjadi gangguan, busur tidak padam dan membakar kotak distribusi. Wajib menggunakan pemegang sekering gPV 1.000/1.500 V DC. Latihan: Periksa 4 spesifikasi penting pada lembar data sakelar pemutus DC (isolator) PV. Sumber: IEC 60900:2018; IEC 60269-6 (gPV).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tata cara perhitungan kurva peleburan sekering gPV secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Selaras dengan inspeksi alat ukur Bab 10 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Membuka pemegang sekering AC biasa di bawah beban arus searah baterai 220 V DC.</p>
   </details>
 
   <details>
-  <summary><h3>E. Data Logging dan Pelacakan Gangguan Intermiten</h3></summary>
-
+  <summary><h3>E. Prosedur Tertulis Penanganan Risiko DC dan Pembatasan Akses</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun prosedur operasional standar ringkas untuk mengendalikan energi tersimpan, muatan sisa, dan gas baterai di dalam izin EEWP.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Merekam parameter listrik dan kondisi operasi untuk menemukan pola gangguan yang tidak muncul saat pemeriksaan sesaat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tentukan parameter yang relevan, misalnya tegangan, arus, frekuensi, faktor daya, atau kejadian trip, serta interval dan durasi pencatatan.</li>
-    <li>Gunakan logger dengan rating, kategori ukur, rentang, isolasi kanal, dan metode pemasangan yang sesuai dengan titik ukur dan lingkungan.</li>
-    <li>Sinkronkan waktu logger dengan catatan alarm, proses, beban, cuaca atau suhu, serta tindakan operator agar kejadian dapat dikorelasikan.</li>
-    <li>Lindungi data asli, catat konfigurasi alat dan perubahan instalasi, lalu tinjau tren bersama teknisi yang memahami sistem dan batas pengukuran.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Data logging adalah pencatatan parameter listrik secara berkala atau berkelanjutan untuk mengidentifikasi tren, transien yang tertangkap alat, serta hubungan waktu dengan gangguan operasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk interval pencatatan tetap, jumlah sampel nominal N = durasi pencatatan ÷ interval sampel. Pemilihan interval harus mempertimbangkan durasi gangguan yang hendak dideteksi dan kemampuan alat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Logger yang mengambil satu sampel per detik selama 8 jam menghasilkan 28.800 sampel nominal per kanal; gangguan yang lebih singkat daripada kemampuan respons alat dapat tidak tertangkap. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 14.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pemasangan atau pelepasan logger pada rangkaian bertegangan tetap merupakan pekerjaan berisiko. Gunakan metode pemasangan yang disetujui, penilaian bahaya, personel kompeten, dan izin yang diwajibkan; jangan mengandalkan logger sebagai satu-satunya proteksi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 14.D dan mengantar ke Bab 15. Sumber: IEC 61010-1; NFPA 70E-2024 Pasal 120.5(7) &amp; Pasal 130.2(B)(3).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum meliputi interval terlalu panjang, jam perangkat tidak sinkron, rentang ukur keliru, kanal terpasang pada titik yang salah, dan menafsirkan korelasi waktu sebagai bukti sebab-akibat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melampirkan lembar kendali khusus DC ke dalam paket dokumen EEWP standar.</p>
+  <h4>Poin bahasan</h4><p>Written discharge procedure, verifikasi arus nol pada PV/DC link, deteksi kebocoran elektrolit/suhu sel berlebih, barikade area gas/percikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komponen wajib lampiran DC EEWP: V_oc/V_string max, I_sc potensial, Metode pelepasan muatan, Waktu tunggu minimum, dan Pengendalian gas/termal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan penerbitan: (1) tentukan jenis sumber DC (baterai/PV/kapasitor); (2) lampirkan lembar prosedur discharge atau isolasi gelap; (3) lakukan job briefing terkait larangan busur DC dan jalur evakuasi; (4) verifikasi tegangan sisa setelah proses selesai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum penggantian papan driver IGBT inverter 300 kW, teknisi mengisi lampiran DC dengan waktu tunggu 10 menit, resistor bleed 1 kΩ berinsulasi, dan target tegangan sisa di bawah 24 V DC sebelum tangan melintasi RAB. Latihan: Rancang 5 baris checklist tambahan khusus sistem PV/baterai untuk formulir EEWP perusahaan. Sumber: NFPA 70E-2024 Art. 320 &amp; 390.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada addendum prosedur EEWP untuk sistem DC fasilitas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi arsitektur formulir EEWP Bab 3 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan formulir EEWP AC murni tanpa mencatat potensi tegangan naik V_oc PV atau muatan residu kapasitor.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kerja Bertegangan pada Sistem DC: Baterai, UPS, dan Panel Surya Gedung</h2></summary>
-
-<p><strong>Catatan:</strong> Sistem DC dapat mempertahankan busur tanpa lintasan arus melewati nol, sementara baterai dan kapasitor tetap menyimpan energi setelah sumber utama diputus. Bab ini membahas identifikasi bahaya, batas kerja, dan pengendalian khusus untuk baterai, UPS, PV gedung, serta rangkaian DC.</p>
+<summary><h2>Bab 15: Regulasi K3 Kelistrikan Indonesia dan Standar Internasional</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan keselarasan antara regulasi wajib di Indonesia (Permenaker No. 12 Tahun 2015, perubahannya, dan PUIL 2020) dengan kerangka standar kerja bertegangan internasional.</p>
 
   <details>
-  <summary><h3>A. Busur DC dan batas energi busur</h3></summary>
-
+  <summary><h3>A. Ketentuan Permenaker No. 12 Tahun 2015 dan Permenaker No. 33 Tahun 2015</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kerangka hukum K3 listrik di tempat kerja di Indonesia, kewajiban perencanaan/pemeliharaan aman, serta jadwal riksa-uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memahami mengapa busur DC dapat bertahan dan bagaimana energi insiden dinilai sebelum pekerjaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Arus DC tidak memiliki zero-crossing periodik seperti arus AC; busur dapat berlanjut sampai celah membesar, sumber terputus, atau kondisi busur berubah.</li>
-    <li>Daya busur sesaat dapat dinyatakan P_arc = V_arc × I_arc; P_arc,max dibatasi oleh daya yang tersedia dari sumber, tetapi bukan rumus energi insiden atau jarak aman.</li>
-    <li>Energi busur bergantung pada daya, durasi, geometri elektroda, jarak kerja, dan karakteristik sumber; gunakan metode analisis yang berlaku untuk sistem DC dan data peralatan.</li>
-    <li>Bila kondisi tidak memenuhi kriteria kerja normal atau analisis tidak tersedia, deenergisasikan, kunci-tag, verifikasi bebas tegangan, dan gunakan prosedur kerja berizin.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P_arc,max adalah batas atas daya yang dapat disalurkan ke busur berdasarkan kondisi rangkaian; nilainya tidak dapat ditetapkan hanya dari tegangan nominal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>P_arc = V_arc × I_arc; E_arc = ∫P_arc(t)dt. Untuk perkiraan daya batas, P_arc,max ≤ V_sumber × I_sumber, dengan parameter aktual dan model busur yang sesuai.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada bus DC 400 V, tegangan nominal saja tidak cukup untuk menentukan P_arc,max: arus gangguan, impedansi sumber, konfigurasi, dan waktu pemutusan harus diketahui. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai tabel kategori PPE AC atau persamaan AC sebagai pengganti analisis busur DC. Tetapkan batas pendekatan dan PPE dari penilaian risiko serta standar yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 14 dan mengantar ke Bab 15.B. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap busur padam sendiri saat arus melewati nol atau menetapkan energi busur hanya dari tegangan bus.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengutip dasar hukum kewajiban penerapan keselamatan kerja listrik dan riksa-uji di perusahaan.</p>
+  <h4>Poin bahasan</h4><p>Permenaker No. 12 Tahun 2015 (mencabut Kepmenakertrans KEP.75/MEN/2002), diubah Permenaker No. 33 Tahun 2015, kewajiban riksa berkala 1 tahun &amp; uji berkala 5 tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jadwal riksa-uji wajib: pemeriksaan berkala setiap 1 tahun; pengujian berkala setiap 5 tahun (termasuk uji ulang bila terjadi perubahan atau pasca-kecelakaan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kepatuhan fasilitas: (1) pastikan instalasi listrik memiliki sertifikat riksa-uji berkala aktif dari PJK3/Pengawas Ketenagakerjaan; (2) dokumentasikan hasil temuan riksa sebelum menerbitkan izin kerja bertegangan pada panel tua; (3) integrasikan standar SNI/PUIL terbaru dalam prosedur internal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum mengizinkan diagnostik bertegangan pada MDP pabrik berusia 12 tahun, manajer K3 memeriksa berkas uji berkala 5 tahunan dan memastikan tidak ada catatan kerusakan isolasi kritis yang belum diperbaiki. Latihan: Sebutkan 3 kewajiban utama pengusaha menurut Permenaker No. 12 Tahun 2015. Sumber: Permenaker No. 12 Tahun 2015; Permenaker No. 33 Tahun 2015.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas sanksi pidana ketenagakerjaan rinci atau tata cara birokrasi perizinan PJK3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi payung hukum nasional untuk seluruh Bab 1–14 dan Bab 16–20.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan catatan hasil riksa-uji tahunan saat menerbitkan izin kerja bertegangan pada panel berisiko tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Ruang baterai: listrik, elektrolit, dan hidrogen</h3></summary>
-
+  <summary><h3>B. Kewenangan Ahli K3 Listrik dan Teknisi K3 Listrik Berlisensi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan peran pembinaan, pengawasan, dan pelaksanaan teknis antara Ahli K3 Listrik dan Teknisi K3 Listrik di tempat kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengendalikan bahaya listrik dan kimia sekaligus bahaya atmosfer di ruang baterai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tegangan string baterai dan arus hubung singkat dapat menimbulkan busur serta luka bakar meskipun sumber AC sudah diputus.</li>
-    <li>Elektrolit baterai timbal-asam bersifat korosif; gunakan pelindung mata dan wajah, sarung tangan tahan bahan kimia, serta fasilitas pembilas yang sesuai prosedur lokasi.</li>
-    <li>Pengisian dapat menghasilkan hidrogen; ventilasi harus mencegah akumulasi gas dan sumber nyala harus dikendalikan.</li>
-    <li>Jangan memakai perhiasan konduktif; tutup terminal yang tidak sedang dikerjakan dan gunakan alat berisolasi dengan rating sesuai tegangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bahaya ganda ruang baterai adalah kombinasi bahaya listrik, paparan elektrolit, dan atmosfer mudah terbakar akibat gas hasil pengisian.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk gas hidrogen, 4% volume di udara merupakan batas bawah kemudahan menyala (LFL) yang lazim dirujuk; sasaran ventilasi dan alarm harus mengikuti desain serta ketentuan setempat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum inspeksi string timbal-asam, verifikasi ventilasi berfungsi, larangan nyala terbuka dipatuhi, terminal terlindung, dan perlengkapan tanggap tumpahan tersedia. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Nilai LFL bukan setpoint alarm universal. Ikuti desain ventilasi, pemantauan gas, lembar data keselamatan elektrolit, dan prosedur fasilitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15.A dan mengantar ke Bab 15.C. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pemutusan charger menghilangkan bahaya: baterai tetap menyimpan energi dan dapat menghasilkan gas selama kondisi tertentu.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan siapa yang berwenang melakukan pengawasan/evaluasi EEWP dan siapa yang boleh bekerja langsung pada instalasi.</p>
+  <h4>Poin bahasan</h4><p>Teknisi K3 Listrik (pelaksanaan pemasangan/pemeliharaan), Ahli K3 Listrik (perencanaan, pengawasan, audit; wajib bila pembangkitan di atas 200 kVA sesuai ketentuan Permenaker 12/2015), lisensi/SKP aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang kewajiban Ahli K3 Listrik internal: instalasi listrik dengan pembangkitan lebih dari 200 kVA wajib memiliki minimal satu Ahli K3 Listrik di perusahaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lisensi: (1) cek masa berlaku SKP &amp; lisensi K3 Listrik Kemnaker sebelum menugaskan pekerjaan bertegangan; (2) bedakan lisensi teknisi dari kewenangan pengawas; (3) catat nomor lisensi pada lembar persetujuan EEWP fasilitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik makanan dengan genset cadangan 500 kVA (lebih dari 200 kVA) wajib menunjuk Ahli K3 Listrik berlisensi untuk menyusun dan mengawasi prosedur izin kerja bertegangan. Latihan: Jelaskan pembagian tugas antara Ahli K3 Listrik dan Teknisi K3 Listrik saat pelaksanaan EEWP. Sumber: Permenaker No. 12 Tahun 2015.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kurikulum atau biaya sertifikasi PJK3 eksternal.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan erat dengan kriteria Qualified Person pada Bab 1 Subbab C dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menunjuk teknisi listrik umum tanpa lisensi K3 Listrik aktif untuk mengawasi dan mengesahkan pekerjaan bertegangan tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Isolasi string PV atap yang tetap terkena cahaya</h3></summary>
-
+  <summary><h3>C. Keterkaitan dengan PUIL 2020 (SNI 0225:2020)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan syarat keselamatan instalasi dalam PUIL 2020 dengan praktik aman pengoperasian dan pemeliharaan bertegangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengenali bagian PV yang tetap bertegangan ketika modul menerima cahaya dan mengatur isolasi secara aman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Modul PV menghasilkan tegangan saat terkena cahaya; membuka pemutus AC inverter tidak menghilangkan tegangan DC pada sisi modul dan kabel string.</li>
-    <li>Pemisah DC atau pemutus string hanya mengisolasi bagian sesuai posisi dan rancangan rangkaian; konduktor di sisi modul dapat tetap hidup.</li>
-    <li>Tentukan batas kerja dari diagram satu garis, label, konfigurasi string, titik pemisahan, dan prosedur pabrikan; cegah akses pihak lain ke area kerja atap.</li>
-    <li>Gunakan alat ukur dan probe yang sesuai kategori, tegangan maksimum, serta lingkungan; verifikasi tiap konduktor dengan metode uji alat sebelum dan sesudah pengukuran.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Isolasi PV adalah pemisahan sumber dan bagian rangkaian yang dikerjakan; keadaan gelap atau inverter berhenti bukan bukti rangkaian bebas tegangan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan string perkiraan: V_string = N × V_module; gunakan tegangan maksimum terkoreksi suhu dari rancangan, bukan hanya nilai nominal pada kondisi uji.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>String 12 modul dengan Voc 50 V per modul memiliki Voc nominal string sekitar 600 V; nilai desain pada suhu rendah dapat lebih tinggi dan harus diperiksa dari data sistem. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan membuka konektor DC di bawah beban kecuali perangkat dirancang dan prosedur mengizinkannya. Jangan mengandalkan penutup modul sebagai isolasi listrik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15.B dan mengantar ke Bab 15.D. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sakelar utama AC mematikan seluruh rangkaian PV atau menyentuh konektor string karena inverter telah berhenti.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menemukan kaitan antara pemenuhan persyaratan desain instalasi PUIL 2020 dan pengurangan risiko kerja.</p>
+  <h4>Poin bahasan</h4><p>PUIL 2020 (SNI 0225:2020), proteksi sentuh langsung/tidak langsung, identifikasi konduktor/warna fasa modern, ketersediaan diagram &amp; penandaan sirkuit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keselarasan teknis: ketidakjelasan identifikasi sirkuit (tidak sesuai PUIL 2020) meningkatkan risiko salah matikan/salah sentuh saat pekerjaan bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pemanfaatan PUIL 2020: (1) periksa kesesuaian warna fasa, label sirkuit, dan SLD sebelum membuka panel; (2) jika panel lama memakai kode warna transisi, catat peringatan tegas di Job Safety Plan; (3) pastikan penutup IP2X/IPXXB terpasang ulang seusai pekerjaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel gedung tua yang mencampur warna fasa lama (merah-kuning-hitam) dan baru (cokelat-hitam-abu-abu), PIC mencatat risiko salah identifikasi fasa secara eksplisit pada JSP dan mewajibkan pengujian tegangan langsung di setiap terminal. Latihan: Daftar 3 syarat dokumentasi panel menurut PUIL 2020 yang membantu keamanan kerja bertegangan. Sumber: SNI 0225:2020 (PUIL 2020); Permenaker No. 12 Tahun 2015.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan desain instalasi kabel/busbar secara menyeluruh (Buku 13 &amp; 14).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani standar instalasi (Buku 14) dengan prosedur kerja aman (Buku 20).</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan warna isolasi kabel saja tanpa pengujian langsung untuk memastikan kabel merupakan netral atau fasa.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kapasitor dan DC link pada UPS serta VFD</h3></summary>
-
+  <summary><h3>D. Perbandingan NFPA 70E-2024 vs EN 50110-1:2023 vs OSHA 1910.333</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan peta perbandingan struktur dokumen, penekanan izin tertulis, dan pendekatan batas jarak dari tiga acuan dunia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah sengatan dan busur dari energi tersimpan setelah sumber listrik diputus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kapasitor UPS dan DC link VFD dapat mempertahankan tegangan berbahaya setelah isolasi sumber; indikator padam bukan verifikasi bebas tegangan.</li>
-    <li>Ikuti waktu tunggu pelepasan muatan yang ditetapkan pabrikan, lalu ukur pada titik uji yang ditentukan dengan alat ukur berperingkat sesuai.</li>
-    <li>Verifikasi alat ukur sebelum dan sesudah pengujian; ukur polaritas dan titik yang ditentukan tanpa menyingkat terminal kapasitor.</li>
-    <li>Pelepasan muatan harus menggunakan rangkaian atau perangkat yang disetujui; jangan memakai obeng atau hubungan langsung sebagai metode pelepasan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Energi tersimpan kapasitor adalah energi listrik yang tetap berada pada kapasitor atau DC link setelah sumber pengisi diisolasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>E_C = ½CV²; energi meningkat sebanding dengan kapasitansi dan kuadrat tegangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kapasitor 2 mF pada 600 V menyimpan E = 0,5 × 0,002 × 600² = 360 J sebelum memperhitungkan perubahan tegangan dan rugi pelepasan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Waktu tunggu dan tegangan aman bergantung pada rancangan perangkat serta prosedur pabrikan; nilai hitungan energi tidak membuktikan komponen telah aman disentuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15.C dan mengantar ke Bab 15.E. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membuka penutup segera setelah pemutus dibuka atau mengandalkan lampu indikator sebagai satu-satunya bukti pelepasan muatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mensintesis praktik terbaik dari standar AS dan Eropa untuk diterapkan selaras dengan regulasi Indonesia.</p>
+  <h4>Poin bahasan</h4><p>OSHA 1910.333 (regulasi hukum AS wajib), NFPA 70E-2024 (standar konsensus teknis &amp; prosedur EEWP rinci), EN 50110-1:2023 (kerangka kerja Eropa berbasis peran &amp; zona D_L/D_V).</p>
+  <h4>Definisi &amp; notasi</h4><p>Matriks fokus: OSHA 1910.333 = 'apa kewajiban hukumnya'; NFPA 70E = 'bagaimana cara menghitung jarak &amp; menyusun EEWP'; EN 50110-1 = 'bagaimana tata kelola operasi &amp; metode kerjanya'.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur harmonisasi perusahaan multinasional: (1) tetapkan Permenaker 12/2015 &amp; PUIL 2020 sebagai batas hukum wajib minimum; (2) adopsi struktur formulir EEWP &amp; tabel batas NFPA 70E-2024; (3) terapkan definisi peran pengawasan EN 50110-1 bila korporasi induk berbasis Eropa; (4) pilih aturan paling ketat bila terjadi perbedaan nilai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika perusahaan minyak dan gas multinasional beroperasi di Indonesia, izin kerja bertegangan tetap mewajibkan tanda tangan Ahli K3 Listrik lokal (Permenaker 12/2015) sekaligus menerapkan format 9 elemen EEWP NFPA 70E-2024. Latihan: Bandingkan istilah batas pendekatan pada NFPA 70E (LAB/RAB) dan EN 50110-1 (D_V/D_L). Sumber: NFPA 70E-2024; EN 50110-1:2023; OSHA 29 CFR 1910.333.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan tingkat prinsip manajerial &amp; operasional, bukan opini hukum pengadilan lintas negara.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan referensi standar global dari Bab 1–14 ke dalam satu kerangka operasional.</p>
+  <h4>Kesalahan umum</h4><p>Memilih standar yang angkanya paling longgar dari negara berbeda untuk menekan biaya kepatuhan keselamatan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sistem DC floating dan pemilihan alat ukur</h3></summary>
-
+  <summary><h3>E. Integrasi Izin Kerja Panas Listrik dalam SMK3 Perusahaan</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan program kerja bertegangan dan EEWP sebagai bagian hidup dari Sistem Manajemen K3 (PP No. 50 Tahun 2012 / ISO 45001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengelola risiko pada sistem DC yang tidak dibumikan langsung serta memilih alat untuk tegangan tinggi DC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada sistem floating, kedua kutub dapat berada pada potensial terhadap tanah; gangguan pertama ke tanah dapat mengubah kondisi sistem dan gangguan berikutnya dapat membentuk lintasan arus berbahaya.</li>
-    <li>Jangan menyimpulkan satu konduktor aman hanya karena tidak ada hubungan langsung ke tanah; identifikasi kedua kutub, pemantauan isolasi, dan rujukan diagram sistem.</li>
-    <li>Alat berisolasi menurut IEC 60900 dirancang untuk pekerjaan pada sistem hingga 1.000 V AC atau 1.500 V DC; rating alat tidak menjadikan pekerjaan bertegangan otomatis aman.</li>
-    <li>Pilih multimeter, probe, kabel, dan aksesori dengan rating DC serta kategori pengukuran yang sesuai lokasi; periksa kondisi fisik sebelum digunakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem DC floating adalah sistem yang kutub aktifnya tidak dihubungkan langsung ke bumi, sehingga potensial terhadap tanah dapat berubah akibat gangguan atau kapasitansi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pembagi tegangan sederhana terhadap tanah, V_kutub-bumi bergantung pada impedansi isolasi dan kapasitansi ke bumi; tidak ada nilai tetap yang dapat diasumsikan tanpa pengukuran dan rancangan sistem.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada bus floating 1.500 V DC, alat tangan berisolasi berating 1.500 V DC tetap harus dipadukan dengan penghalang, prosedur, alat ukur yang tepat, dan evaluasi risiko. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rating 1.500 V DC IEC 60900 adalah batas desain alat tertentu, bukan izin kerja universal. Patuhi petunjuk pabrikan, standar setempat, dan batas kemampuan personel.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15.D dan mengantar ke Bab 15.F. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pembumian tidak ada berarti tidak ada bahaya, atau menggunakan alat berating 1.000 V AC tanpa memeriksa rating DC.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Penggantian string baterai secara berurutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi risiko arus silang, polaritas terbalik, dan hilangnya kontinuitas pada penggantian string baterai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sebelum pekerjaan, tinjau skema paralel, arus gangguan, urutan isolasi, kapasitas UPS, kebutuhan beban, dan cara mempertahankan redundansi.</li>
-    <li>Isolasi string yang dikerjakan sesuai desain, kunci-tag perangkat pemisah, verifikasi tegangan pada titik kerja, lalu tutup terminal terbuka pada string lain.</li>
-    <li>Lepas dan pasang sambungan mengikuti urutan serta torsi pabrikan; identifikasi kabel dan polaritas pada setiap tahap untuk mencegah salah sambung.</li>
-    <li>Setelah pemasangan, lakukan pemeriksaan polaritas, tegangan, sambungan, dan pemantauan sebelum string dihubungkan kembali ke bus.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggantian berurutan adalah penggantian satu string terisolasi pada satu waktu dengan string lain tetap dalam konfigurasi yang ditentukan prosedur.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk n string identik paralel, arus total ideal I_total = n × I_string; arus aktual dan kontribusi gangguan ditentukan impedansi, keadaan muatan, serta konfigurasi proteksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada bank tiga string paralel, prosedur fasilitas dapat mengisolasi satu string, menggantinya, lalu menguji dan mengembalikannya sebelum string berikutnya dikerjakan; urutan wajib mengikuti desain UPS. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 15.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan melepas string saat masih terhubung paralel kecuali peralatan dan prosedur secara eksplisit mengizinkan. Jangan menjanjikan beban tetap tersuplai tanpa verifikasi kapasitas dan redundansi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15.E dan mengantar ke Bab 16. Sumber: NFPA 70E-2024 Table 130.4(E)(b) &amp; Table 130.7(C)(15)(b); IEEE 1188/450.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pemisah string menghapus energi internal baterai atau mengerjakan beberapa string sekaligus tanpa analisis dampak pada bus dan beban.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang alur integrasi prosedur EEWP ke dalam dokumen manual SMK3 dan audit eksternal.</p>
+  <h4>Poin bahasan</h4><p>PP No. 50 Tahun 2012 (SMK3), ISO 45001:2018 (Klausul 8.1 pengendalian operasional), manajemen kontraktor, tinjauan manajemen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siklus PDCA SMK3: Plan (kebijakan ESWC &amp; prosedur EEWP), Do (briefing, eksekusi, izin), Check (audit lapangan &amp; KPI), Act (CAPA &amp; pembaruan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah integrasi: (1) cantumkan prosedur EEWP sebagai dokumen level 2 (SOP) di bawah kebijakan K3 perusahaan; (2) pastikan klausul kontrak pihak ketiga mewajibkan kepatuhan EEWP; (3) sajikan statistik jumlah EEWP yang disetujui vs ditolak dalam rapat tinjauan manajemen triwulanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum kontraktor listrik mulai proyek penambahan panel di gedung perkantoran, proses induksi K3 memvalidasi bukti kualifikasi mereka dan memperkenalkan formulir EEWP wajib perusahaan. Latihan: Susun 4 poin klausul kepatuhan kerja bertegangan untuk dimasukkan ke syarat teknis tender kontraktor listrik. Sumber: ISO 45001:2018; PP No. 50 Tahun 2012; NFPA 70E-2024 Art. 110.5.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada integrasi operasional izin listrik; tidak membahas seluruh 166 kriteria audit SMK3.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sistem dokumen Bab 3 ke evaluasi program berkelanjutan Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan kontraktor eksternal bekerja memakai prosedur sendiri tanpa diselaraskan dengan sistem PTW pemilik gedung.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Perencanaan Keselamatan Kerja (Job Safety Planning) dan Job Briefing</h2></summary>
-
-<p><strong>Catatan:</strong> Job Safety Planning (JSP) menetapkan bahaya, pengendalian, dan pembagian tanggung jawab sebelum pekerjaan kelistrikan dimulai. Job briefing memastikan seluruh anggota memahami rencana, batas kerja, komunikasi, dan tindakan bila kondisi berubah.</p>
+<summary><h2>Bab 16: Kualifikasi Personel, Pelatihan Praktik, dan Audit Kompetensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme pelatihan terukur, pembuktian profisiensi lapangan, pengawasan personel magang, serta penyimpanan bukti pelatihan sesuai persyaratan standar.</p>
 
   <details>
-  <summary><h3>A. Komponen wajib Job Safety Planning</h3></summary>
-
+  <summary><h3>A. Kualifikasi Spesifik Peralatan (Equipment-Specific Qualification)</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan bahwa seseorang dapat terkualifikasi pada panel tertentu namun tidak terkualifikasi pada jenis instalasi lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyusun rencana kerja yang menghubungkan tugas, bahaya listrik, pengendalian risiko, dan tanggung jawab personel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E-2024 110.5(I) mengatur job safety planning dan job briefing; lakukan perencanaan sebelum pekerjaan dimulai.</li>
-    <li>JSP mencakup deskripsi pekerjaan dan urutan tugas, identifikasi bahaya, penilaian risiko, serta prosedur kerja.</li>
-    <li>Tetapkan tindakan pencegahan khusus, pengendalian sumber energi, batas pendekatan, dan APD yang diperlukan.</li>
-    <li>Tentukan penanggung jawab, anggota tim, alat uji, alat kerja, komunikasi, serta respons terhadap keadaan darurat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Job Safety Planning adalah proses terdokumentasi untuk mengidentifikasi bahaya pekerjaan dan menetapkan pengendalian sebelum pelaksanaan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Risiko = kemungkinan kejadian × tingkat keparahan konsekuensi; gunakan hasil penilaian menurut metode yang ditetapkan perusahaan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk inspeksi panel, JSP mencatat identitas panel, kondisi kerja, bahaya sengatan dan arc flash, metode pembuktian bebas tegangan, penguncian sumber, APD, serta personel berwenang. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 16.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>JSP tidak menggantikan prosedur isolasi energi, izin kerja, atau energized electrical work permit (EEWP) apabila persyaratannya terpenuhi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 15 dan mengantar ke Bab 16.B. Sumber: NFPA 70E-2024 Pasal 110.5(I) (Job Safety Planning &amp; Briefing).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rencana umum tanpa mencocokkan kondisi aktual panel, sumber suplai, diagram, dan lingkup pekerjaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuat matriks kompetensi personel berdasarkan tegangan, jenis switchgear, dan tugas.</p>
+  <h4>Poin bahasan</h4><p>Equipment-specific qualification, voltage-class tier (LV ≤ 1 kV, MV 1–36 kV), kompetensi spesifik DC/PV/baterai, matriks otorisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi otorisasi: A(pekerja, peralatan_j) bernilai Mandiri, Tersupervisi, atau Dilarang. Matriks wajib diperbarui setiap ada instalasi jenis baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan matriks: (1) daftar semua kategori peralatan di fasilitas (LVMDP, VFD, kubikel 20 kV, UPS DC); (2) tetapkan syarat pelatihan &amp; ujian praktik tiap kategori; (3) tempelkan daftar personel berwenang di ruang kontrol/pengambilan kunci agar mudah diverifikasi sebelum EEWP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang teknisi yang mahir menguji MCB 400 V AC ditandai 'Dilarang Mandiri' pada kubikel SF6 20 kV dan string baterai Li-ion 480 V DC hingga ia menyelesaikan pelatihan spesifik dan uji praktik. Latihan: Susun matriks kompetensi 4 kolom × 4 baris untuk tim pemeliharaan gedung bertingkat. Sumber: NFPA 70E-2024, Art. 110.6(A)(1); OSHA 29 CFR 1910.332.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kualifikasi teknis keselamatan kerja; tidak membahas penilaian kinerja SDM umum.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam ketentuan Bab 1 Subbab C dan kewenangan Bab 15 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Membuat satu kartu izin 'Berlaku untuk Semua Tegangan' bagi setiap anggota tim listrik tanpa membedakan pengalaman.</p>
   </details>
 
   <details>
-  <summary><h3>B. Job briefing interaktif dua arah</h3></summary>
-
+  <summary><h3>B. Bukti Demonstrasi Profisiensi dan Pelatihan Penyegaran Berkala</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat pelatihan ulang (maksimal 3 tahun menurut NFPA 70E) serta penilaian praktik nyata di luar ujian tertulis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan setiap anggota memahami rencana dan mampu menyampaikan keraguan sebelum pekerjaan dimulai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penanggung jawab menjelaskan lingkup, urutan tugas, bahaya, pengendalian, batas kerja, dan kondisi penghentian.</li>
-    <li>Minta anggota mengulang bagian kritis dengan kata-kata sendiri; jangan hanya menanyakan apakah mereka paham.</li>
-    <li>Berikan kesempatan untuk bertanya, menyampaikan perubahan kondisi, dan menolak tugas di luar kompetensi atau otorisasi.</li>
-    <li>Ulangi briefing ketika lingkup, personel, kondisi peralatan, atau pengendalian berubah.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Job briefing interaktif adalah komunikasi pra-kerja dua arah yang menguji pemahaman dan menyelesaikan pertanyaan sebelum tim bekerja.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Briefing efektif = penjelasan + konfirmasi pemahaman + kesempatan bertanya + pencatatan perubahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pemimpin menunjukkan batas area kerja; tiap pekerja menyebutkan panel yang dikerjakan, pengendalian energi, dan cara menghentikan pekerjaan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 16.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Briefing bukan pengganti kualifikasi personel, izin kerja, atau pengawasan yang diwajibkan prosedur.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 16.A dan mengantar ke Bab 16.C. Sumber: NFPA 70E-2024 Pasal 110.5(I) (Job Safety Planning &amp; Briefing).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membacakan formulir satu arah lalu menganggap diamnya anggota sebagai bukti pemahaman.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang jadwal penyegaran pelatihan dan skenario uji praktik kerja bertegangan.</p>
+  <h4>Poin bahasan</h4><p>Demonstrated proficiency, retraining ≤ 3 tahun (NFPA 70E Art. 110.6(A)(3)), pemicu retraining lebih dini (audit gagal, prosedur baru, tugas jarang dilakukan ≥ 1 tahun).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas waktu penyegaran maksimum: T_refresh ≤ 36 bulan. Pemicu percepatan: ΔT = 0 (segera ulang) bila terjadi insiden/hampir celaka atau ditemukan pelanggaran prosedur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penilaian profisiensi: (1) uji teori tertulis (pemahaman batas jarak, 9 elemen EEWP, justifikasi); (2) uji praktik lapangan simulasi (pemasangan barikade, inspeksi alat IEC 60900, prove–test–prove); (3) tanda tangani lembar kelulusan oleh trainer kompeten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi senior yang tidak pernah menguji kubikel 20 kV selama 14 bulan (lebih dari 1 tahun) wajib menjalani penyegaran simulasi operasi dan deteksi tegangan sebelum diberi izin melakukan switching kembali. Latihan: Rancang skenario ujian praktik 15 menit untuk menguji kemampuan prove–test–prove dan penentuan LAB/RAB. Sumber: NFPA 70E-2024, Art. 110.6(A)(2)–(4).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pelatihan khusus pengelasan atau penyelamatan ketinggian.</p>
+  <h4>Keterkaitan</h4><p>Menjamin validitas personel saat mengisi tanda tangan job briefing Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap menonton video keselamatan berdurasi 30 menit tanpa uji praktik sudah cukup membuktikan profisiensi pekerja.</p>
   </details>
 
   <details>
-  <summary><h3>C. Checklist Go/No-Go pra-kerja 10 poin</h3></summary>
-
+  <summary><h3>C. Batasan Kerja Personel Magang dan Pengawasan Langsung</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur perlindungan hukum dan batas jarak bagi teknisi pemula/magang yang masih dalam tahap pengembangan kualifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memberi pemeriksaan lapangan yang konsisten sebelum personel mendekati atau membuka peralatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>1. Lingkup tugas, identitas panel, dan batas area telah dipastikan.</li>
-    <li>2. Diagram, sumber suplai, kemungkinan umpan balik, dan energi tersimpan telah ditinjau.</li>
-    <li>3. Status de-energized atau alasan kerja bertegangan telah ditetapkan dan disahkan.</li>
-    <li>4. Izin kerja yang diwajibkan, termasuk EEWP bila berlaku, telah disetujui.</li>
-    <li>5. Bahaya sengatan dan arc flash serta batas pendekatan telah ditentukan.</li>
-    <li>6. Isolasi, penguncian, penandaan, dan verifikasi bebas tegangan telah direncanakan.</li>
-    <li>7. APD sesuai penilaian risiko, dalam kondisi baik, dan tersedia.</li>
-    <li>8. Alat uji sesuai rating, diperiksa, dan akan diuji sebelum serta sesudah verifikasi.</li>
-    <li>9. Personel kompeten, peran, pengawas, komunikasi, dan respons darurat telah ditetapkan.</li>
-    <li>10. Area aman, akses terkendali, penutup dan penghalang tersedia, serta briefing selesai.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Go/No-Go adalah keputusan untuk memulai atau menunda pekerjaan berdasarkan pemenuhan kriteria keselamatan yang telah ditetapkan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>GO = seluruh 10 kriteria terpenuhi; jika satu kriteria kritis gagal atau belum diketahui, keputusan = NO-GO.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika sumber suplai sekunder belum teridentifikasi, hentikan persiapan, perbarui diagram dan JSP, lalu lakukan briefing ulang sebelum melanjutkan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 16.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Checklist ini merupakan alat verifikasi operasional; organisasi harus menyesuaikannya dengan prosedur, peraturan, dan jenis instalasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 16.B dan mengantar ke Bab 16.D. Sumber: NFPA 70E-2024 Pasal 110.5(I) (Job Safety Planning &amp; Briefing).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menandai semua butir terpenuhi tanpa pemeriksaan fisik atau tanpa memastikan siapa yang bertanggung jawab.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan jarak supervisi dan larangan tugas bagi personel yang sedang dilatih.</p>
+  <h4>Poin bahasan</h4><p>Unqualified trainee under direct supervision, rasio pengawasan, batas jarak kerja, larangan mengambil alih peran attendant tunggal pada risiko tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat pengawasan langsung: pembimbing Qualified Person wajib berada dalam jarak pandangan &amp; jangkauan suara instan (line-of-sight), dengan rasio ideal 1:1 saat bekerja di dekat bagian bertegangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penugasan magang: (1) batasi tugas magang di luar RAB (mis. membaca panduan, mencatat angka dari jauh); (2) larang memegang probe atau perkakas di dalam panel bertegangan terbuka secara mandiri; (3) lakukan debrief pasca-tugas untuk mempercepat pemahaman bahaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Teknisi magang baru boleh mencatat nilai arus yang dibacakan oleh Qualified Person dari luar pita barikade 1,1 m, dan tidak boleh menggantikan posisi Qualified Person di dalam zona RAB saat seniornya pergi mengambil alat. Latihan: Tuliskan 4 aturan tertulis bagi mentor lapangan saat membimbing teknisi baru di ruang MDP. Sumber: NFPA 70E-2024, Art. 110.6(A)(1)(a).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada supervisi K3 listrik; bukan kurikulum magang akademik universitas.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan batas akses Unqualified Person pada Bab 4 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan teknisi baru yang belum teruji bekerja sendiri pada panel aktif karena jadwal tim utama sedang penuh.</p>
   </details>
 
   <details>
-  <summary><h3>D. Komunikasi tiga arah (three-way communication)</h3></summary>
-
+  <summary><h3>D. Dokumentasi dan Retensi Rekaman Pelatihan Karyawan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan elemen wajib sertifikat dan basis data pelatihan yang harus disimpan selama masa kerja karyawan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi salah dengar dan salah tindakan saat memberikan instruksi kritis di area kerja listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengirim menyebut penerima, instruksi, identitas peralatan, dan tindakan yang diminta dengan jelas.</li>
-    <li>Penerima mengulang instruksi, termasuk nomor panel, posisi sakelar, atau batas kerja yang relevan.</li>
-    <li>Pengirim mengonfirmasi pengulangan itu benar atau mengoreksinya sebelum tindakan dilakukan.</li>
-    <li>Gunakan istilah baku; hentikan dan klarifikasi jika pesan terputus, ambigu, atau tidak sesuai kondisi lapangan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komunikasi tiga arah adalah pertukaran pesan pengirim–penerima–pengirim untuk memastikan instruksi diterima dan dipahami secara benar.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus = instruksi → read-back penerima → konfirmasi atau koreksi pengirim.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pengawas: “Jangan operasikan pemutus QF-12.” Pekerja: “Saya ulang, QF-12 tidak boleh dioperasikan.” Pengawas: “Benar.” Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 16.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Konfirmasi lisan tidak menggantikan penguncian fisik, penandaan, atau verifikasi kondisi peralatan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 16.C dan mengantar ke Bab 16.E. Sumber: NFPA 70E-2024 Pasal 110.5(I) (Job Safety Planning &amp; Briefing).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap pesan terkirim berarti pesan diterima, atau memakai kode dan singkatan yang tidak disepakati.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit kelengkapan berkas pelatihan tim sesuai ketentuan NFPA 70E-2024.</p>
+  <h4>Poin bahasan</h4><p>Training documentation (nama karyawan, tanggal pelatihan, isi/materi pelatihan, nama instruktur, bukti profisiensi), retensi sepanjang masa kerja (duration of employment).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelengkapan arsip: D_lengkap = (Nama ∧ Tanggal ∧ Isi/Topik ∧ Bukti Profisiensi ∧ Masa Berlaku). Kurang satu elemen = arsip tidak patuh audit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur administrasi: (1) simpan pindaian sertifikat, lembar uji praktik, dan daftar hadir dalam repositori terpusat; (2) aktifkan pengingat otomatis 90 hari sebelum jadwal penyegaran 3 tahunan; (3) pastikan kontraktor juga menyerahkan bukti serupa sebelum mulai kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat inspeksi mendadak, auditor meminta bukti pelatihan K3 listrik milik seorang teknisi kontraktor; karena hanya ada daftar hadir tanpa rincian materi dan tanggal uji praktik, izin kerjanya ditangguhkan hingga dokumen lengkap diterima. Latihan: Rancang 7 kolom wajib pada database pelacakan pelatihan K3 listrik. Sumber: NFPA 70E-2024, Art. 110.6(A)(5).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup tata cara penggajian atau arsip HR di luar K3 listrik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bahan bukti audit kepatuhan Bab 20 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menyimpan nama di lembar daftar hadir kertas tanpa mencatat materi spesifik dan bukti kelulusan praktik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Handover shift aman dan pengamanan panel</h3></summary>
-
+  <summary><h3>E. Audit Kompetensi Lapangan (In-Field Observation) Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah pekerja benar-benar menerapkan kebiasaan aman yang dipelajari di kelas saat bekerja di bawah kondisi nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga kesinambungan pengendalian bahaya ketika pekerjaan dilanjutkan oleh regu atau shift berikutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lakukan serah terima langsung antara penanggung jawab shift keluar dan masuk; tinjau JSP, izin, status isolasi, dan pekerjaan tersisa.</li>
-    <li>Catat kondisi panel, penghalang, label, penguncian, alat yang tertinggal, serta setiap perubahan atau anomali.</li>
-    <li>Pastikan penerima memahami batas kerja dan mengulang informasi kritis; perbarui JSP dan briefing sebelum melanjutkan.</li>
-    <li>Jangan meninggalkan panel terbuka tanpa pengawasan; amankan penutup atau penghalang, kendalikan akses, dan tinggalkan kondisi aman sesuai prosedur.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Handover shift adalah pemindahan tanggung jawab kerja dan informasi bahaya secara terverifikasi kepada personel pengganti.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Handover aman = status pekerjaan + pengendalian energi + kondisi panel + bahaya tersisa + konfirmasi penerima.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika pekerjaan belum selesai, hentikan pada kondisi aman, pasang penghalang dan identifikasi yang sesuai, amankan akses panel, lalu serahkan status tertulis dan lisan kepada shift berikutnya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 16.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan melepas penguncian, memulihkan energi, atau melanjutkan pekerjaan hanya berdasarkan catatan; ikuti prosedur resmi dan otorisasi yang berlaku.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 16.D dan mengantar ke Bab 17. Sumber: NFPA 70E-2024 Pasal 110.5(I) (Job Safety Planning &amp; Briefing).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Meninggalkan pintu panel terbuka, status isolasi tidak jelas, atau pekerjaan berjalan tanpa penerimaan tanggung jawab yang tegas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan observasi lapangan 15 menit secara objektif tanpa mengganggu konsentrasi pekerja.</p>
+  <h4>Poin bahasan</h4><p>Annual field audit (NFPA 70E Art. 110.5(M)(3)), observasi perilaku kerja bertegangan, umpan balik konstruktif, dokumentasi coaching.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target cakupan observasi tahunan: setiap Qualified Person diobservasi langsung minimal 1 kali per tahun saat menjalankan tugas listrik nyata atau simulasi terkontrol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur observasi: (1) beritahu pekerja tujuan observasi adalah keselamatan (bukan menjebak); (2) berdiri di luar barikade dan jangan mengajak bicara saat tangan pekerja berada di dalam RAB; (3) gunakan lembar checklist perilaku (inspeksi alat, posisi tubuh, batas jarak, prove–test–prove); (4) berikan umpan balik segera setelah pekerjaan selesai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Selama observasi tahunan, evaluator melihat seorang teknisi sangat rapi dalam memakai APD namun lupa menguji ulang multimeter pada proving unit setelah membaca 0 V. Sesi coaching langsung dilakukan pada hari itu juga. Latihan: Susun 6 poin perilaku kritis pada lembar observasi lapangan tahunan. Sumber: NFPA 70E-2024, Art. 110.5(M)(3).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada audit individu tahunan; audit sistem program perusahaan diuraikan di Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Mendukung budaya keselamatan Bab 18 dan tinjauan tahunan Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menegur atau mengejutkan pekerja tepat ketika ujung probe sedang menyentuh terminal busbar hidup.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Tanggap Darurat, Contact Release, Penanganan Luka Bakar, dan Kebakaran Listrik</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menetapkan urutan tindakan saat sengatan listrik, arc flash, luka bakar, atau kebakaran listrik terjadi ketika pekerjaan bertegangan berlangsung. Tanggap darurat hanya dilakukan oleh personel terlatih sesuai prosedur lokasi; penyelamatan tidak boleh menambah korban.</p>
+<summary><h2>Bab 17: Kesiapsiagaan Darurat, Pelepasan Korban, dan Komunikasi Krisis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur darurat spesifik saat terjadi insiden sengatan listrik atau busur dalam pekerjaan bertegangan, termasuk teknik contact release aman, pemutusan sumber darurat, dan simulasi tim siaga.</p>
 
   <details>
-  <summary><h3>A. Contact release, EPO, dan rescue hook</h3></summary>
-
+  <summary><h3>A. Rencana Tanggap Darurat Khusus Pekerjaan Bertegangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun informasi lokasi tepat, akses pemutus utama, jalur ambulans, dan nomor darurat yang siap diakses dalam hitungan detik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memutus paparan listrik pada korban tanpa menjadikan penolong korban berikutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hentikan pekerjaan, beri peringatan, dan minta petugas lain mengaktifkan EPO atau pemutus darurat yang telah diidentifikasi.</li>
-    <li>Pastikan sumber telah terisolasi sebelum menyentuh korban; EPO dapat tidak memutus sumber cadangan, UPS, atau rangkaian lain.</li>
-    <li>Jika isolasi segera tidak dapat dipastikan, jangan sentuh korban. Rescue hook hanya boleh digunakan personel terlatih, dengan alat berperingkat sesuai tegangan dan prosedur lokasi.</li>
-    <li>Setelah korban bebas dari kontak, nilai respons dan pernapasan; hubungi layanan medis darurat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contact release adalah pelepasan korban dari kontak listrik dengan terlebih dahulu menghilangkan sumber bahaya atau memakai metode penyelamatan berisolasi yang sesuai.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan respons: amankan sumber → bebaskan korban → nilai kondisi → panggil bantuan → lakukan pertolongan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Operator menekan EPO yang telah ditetapkan, mengonfirmasi indikator isolasi sesuai prosedur, lalu tim pertolongan mendekati korban. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>EPO bukan bukti tunggal bahwa seluruh konduktor bebas tegangan. Jangan memakai benda improvisasi atau rescue hook yang rating dan kondisinya tidak diketahui.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 16 dan mengantar ke Bab 17.B. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menarik korban dengan tangan sebelum isolasi, menganggap EPO memutus semua sumber, atau memakai rescue hook tanpa pelatihan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun kartu darurat lapangan satu halaman yang melekat pada papan kerja/EEWP.</p>
+  <h4>Poin bahasan</h4><p>Emergency response plan (ERP), lokasi E-Stop/breaker hulu, titik kumpul, alamat lengkap &amp; koordinat pintu masuk gedung untuk ambulans, nomor darurat internal/eksternal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu aktivasi target: pemberitahuan tim darurat internal dan pemutusan sumber daya listrik terjadi dalam hitungan detik (sebelum evakuasi medis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur kesiapan darurat: (1) identifikasi pemutus hulu terdekat sebelum memulai tugas; (2) pastikan pintu akses koridor tidak terkunci dari arah luar bagi petugas medis; (3) uji fungsi radio/telepon seluler di dalam ruang basement/gardu (area blank spot sinyal); (4) cantumkan nama personel bersertifikat CPR/AED di lokasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang gardu di lantai B2 tidak memiliki sinyal ponsel; tim membawa radio HT saluran darurat dan memastikan telepon kabel darurat di dinding ruang B2 berfungsi normal sebelum membuka panel MDP. Latihan: Buat template kartu darurat ukuran A5 untuk ditempel pada clipboard EEWP. Sumber: NFPA 70E-2024, Art. 110.6(C); OSHA 29 CFR 1910.332.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada rencana tanggap spesifik kerja bertegangan; tidak membahas manajemen bencana gempa/banjir gedung.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bagian wajib briefing darurat pada Bab 5 Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Baru mencari nomor telepon darurat klinik atau lokasi sakelar utama setelah kecelakaan terjadi.</p>
   </details>
 
   <details>
-  <summary><h3>B. RJP/CPR dan penggunaan AED</h3></summary>
-
+  <summary><h3>B. Prosedur Contact Release Menggunakan Hook/Tongkat Isolasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara aman memisahkan korban dari sumber bertegangan tanpa membuat penolong ikut tersengat arus listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memulai resusitasi dan defibrilasi sedini mungkin setelah korban aman dari bahaya listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pastikan lokasi aman dan korban telah dilepaskan dari sumber; periksa respons dan napas normal selama tidak lebih dari 10 detik.</li>
-    <li>Jika korban tidak responsif dan tidak bernapas normal, minta seseorang menghubungi layanan medis darurat serta mengambil AED; mulai RJP.</li>
-    <li>Untuk orang dewasa, lakukan kompresi 100–120 kali per menit dengan kedalaman 5–6 cm, biarkan dada kembali mengembang, dan minimalkan jeda.</li>
-    <li>Nyalakan AED, pasang pad sesuai diagram, ikuti instruksi suara, dan pastikan semua orang menjauh saat analisis maupun kejutan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>RJP adalah tindakan kompresi dada, dengan ventilasi bila penolong terlatih dan bersedia, untuk mempertahankan sirkulasi; AED menganalisis irama dan memberi kejutan bila diperlukan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus RJP dewasa oleh penolong terlatih: 30 kompresi : 2 ventilasi; penolong tanpa pelatihan atau tidak bersedia memberi ventilasi melakukan kompresi terus-menerus.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saksi memanggil bantuan, memulai kompresi, lalu petugas lain memasang AED segera setelah tersedia tanpa menghentikan kompresi lebih lama dari yang diperlukan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ikuti instruksi AED dan pelatihan pertolongan pertama yang berlaku. Jangan menunda RJP untuk mencari denyut nadi bila penolong awam tidak terlatih menilainya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17.A dan mengantar ke Bab 17.C. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memulai RJP ketika korban masih terhubung ke sumber, menunda AED, atau menyentuh korban saat AED menganalisis atau memberi kejutan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperagakan urutan penyelamatan pelepasan kontak (emergency contact release) secara aman dan tepat.</p>
+  <h4>Poin bahasan</h4><p>Insulated rescue hook (shepherd's hook), prinsip memutus sumber terlebih dahulu, larangan menyentuh korban langsung sebelum aman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prioritas penyelamatan 1–2–3: (1) Putus aliran listrik (paling aman), (2) Jika sakelar jauh/tak terjangkau, pisahkan korban memakai hook isolasi kering sesuai rating tegangan, (3) Setelah bebas arus, baru sentuh korban untuk P3K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penggunaan rescue hook: (1) pastikan penolong berdiri di atas lantai kering/karpet isolasi dan memakai sarung isolasi bila tersedia; (2) pegang ujung belakang tongkat di belakang batas pegangan; (3) kaitkan hook pada pakaian tebal, sabuk, atau bagian pinggang korban (hindari leher); (4) tarik lurus menjauh dari sumber bertegangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rescue hook fiberglass 2,4 m digantung jelas tepat di sebelah pintu masuk ruang MDP — tidak terkunci di dalam lemari gudang. Latihan: Urutkan tindakan attendant jika melihat teknisi tidak bisa melepaskan genggaman tangan dari busbar 380 V AC. Sumber: NFPA 70E-2024, Art. 110.6(C) (methods of release); standar pelatihan CPR/penyelamatan listrik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas detail medis anatomi resusitasi jantung paru (RJP) maupun penanganan luka bakar tingkat lanjut di rumah sakit.</p>
+  <h4>Keterkaitan</h4><p>Merupakan tugas kesiapan utama safety attendant yang diperkenalkan pada Bab 6 Subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Langsung berlari menarik lengan atau baju korban dengan tangan kosong saat korban masih menempel pada konduktor aktif.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertolongan pertama luka bakar busur listrik</h3></summary>
-
+  <summary><h3>C. Urutan Pemutusan Sumber Darurat (E-Stop dan Breaker Utama)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh tim dan attendant mengetahui posisi akurat tombol Emergency Stop, shunt-trip, dan sakelar pemutus hulu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi kerusakan jaringan dan mencegah kontaminasi serta hipotermia sambil menunggu tenaga medis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pastikan area aman, hentikan paparan, dan panggil bantuan medis; arc flash dapat menyebabkan cedera termal, mata, pendengaran, atau trauma lain.</li>
-    <li>Dinginkan luka bakar termal dengan air bersih mengalir yang sejuk selama 20 menit bila dapat dilakukan tanpa menunda evakuasi atau memperburuk kondisi.</li>
-    <li>Lepaskan perhiasan dan pakaian yang tidak melekat pada luka; jangan mengelupas bahan yang menempel pada kulit.</li>
-    <li>Tutup luka secara longgar dengan balutan steril nonmelekat; jaga korban tetap hangat dan pantau napas serta kesadarannya.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luka bakar busur listrik adalah cedera termal akibat energi panas busur; cedera dapat disertai luka akibat nyala api atau tekanan ledakan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pendinginan awal: air sejuk mengalir selama 20 menit; prioritas tetap keselamatan lokasi dan penanganan kondisi yang mengancam nyawa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Petugas mendinginkan luka lengan dengan air bersih, menutupnya dengan balutan steril, lalu menyerahkan korban kepada layanan medis. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan gunakan es, salep, atau bahan berminyak; jangan memecahkan lepuh. Luka luas, pada wajah atau tangan, maupun dugaan cedera inhalasi memerlukan penanganan medis segera.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17.B dan mengantar ke Bab 17.D. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengoleskan bahan rumahan, menarik pakaian yang melekat, atau menganggap luka kecil berarti tidak ada cedera internal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan titik isolasi darurat terdekat dan memahami keterbatasan tombol E-Stop lokal.</p>
+  <h4>Poin bahasan</h4><p>Emergency-off / E-Stop button, shunt-trip breaker, main incoming breaker, potensi sumber cadangan paralel (UPS/genset/PV) yang tetap aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keterbatasan E-Stop: tombol E-Stop kontrol mesin hanya mematikan rangkaian hilir kontaktor/drive — sisi masuk (line side) kontaktor atau busbar utama umumnya TETAP BERTEGANGAN.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemutusan darurat: (1) verifikasi label 'MAIN BREAKER / EMERGENCY OFF' jelas terbaca; (2) jika terjadi insiden di sisi incoming, langsung tekan shunt-trip atau putus breaker hulu (trafo/kubikel) dan periksa kemungkinan backfeed UPS/genset; (3) umumkan status 'DAYA SUDAH DIPUTUS' melalui radio.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat terjadi kontak pada terminal masuk MCC, menekan tombol E-Stop lokal di pintu motor hanya membuka kontaktor beban — busbar tetap aktif. Penolong harus menekan tombol Emergency Off ruang trafo atau memutus ACB utama. Latihan: Lakukan simulasi jalan kaki terukur dari panel terjauh ke pemutus hulu terdekat. Sumber: NFPA 70E-2024, Art. 110.6(C); praktik operasi fasilitas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan skematik rangkaian keamanan SIL/PL E-Stop mesin (teknik otomasi).</p>
+  <h4>Keterkaitan</h4><p>Selaras dengan identifikasi backfeed sumber ganda pada JSP Bab 5 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap menekan tombol merah 'Stop' kecil pada mesin selalu mematikan seluruh tegangan listrik di dalam panel.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pemilihan APAR CO₂ dan Dry Chemical ABC</h3></summary>
-
+  <summary><h3>D. Aktivasi Layanan Medis, P3K Awal, dan Penggunaan AED</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kewajiban pelatihan CPR/AED bagi penolong terdekat serta informasi penting yang wajib disampaikan kepada tenaga medis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih alat pemadam awal yang sesuai untuk kebakaran listrik dan kondisi lokasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Untuk peralatan listrik yang masih bertegangan, gunakan APAR berlabel sesuai bahaya listrik dan petunjuk produsennya; CO₂ tidak meninggalkan residu dan cocok untuk peralatan sensitif.</li>
-    <li>Dry Chemical ABC dapat memadamkan kebakaran kelas A, B, dan C sesuai klasifikasi pada label, tetapi serbuknya dapat mencemari atau merusak peralatan.</li>
-    <li>CO₂ dapat menurunkan kadar oksigen di ruang tertutup; hindari penggunaan yang membahayakan penghuni dan pastikan jalur keluar tetap tersedia.</li>
-    <li>Putuskan daya bila aman, bunyikan alarm, dan evakuasi bila api membesar, asap menghalangi jalan, atau pemadaman awal tidak berhasil.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>APAR CO₂ menggunakan karbon dioksida untuk memadamkan api; Dry Chemical ABC menggunakan serbuk kimia kering dengan klasifikasi pemadaman A, B, dan C sesuai label produk.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan penggunaan: kelas bahaya + status energi + label/rating APAR + jalur mundur yang aman.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Petugas terlatih memakai APAR CO₂ berlabel sesuai untuk api kecil pada panel, dari posisi dekat jalur keluar, setelah alarm dibunyikan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan memakai air atau busa pada peralatan yang masih bertegangan kecuali alat dan prosedur secara khusus mengizinkannya. APAR bukan alasan menunda evakuasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17.C dan mengantar ke Bab 17.E. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih APAR hanya berdasarkan ukuran api, menyemprot CO₂ di ruang sempit tanpa menilai risiko sesak, atau mengarahkan serbuk ke peralatan sensitif tanpa mempertimbangkan kerusakan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan informasi teknis yang krusial disampaikan kepada tim ambulans/dokter IGD.</p>
+  <h4>Poin bahasan</h4><p>CPR/AED response time, kewajiban medis setelah sengatan listrik (risiko aritmia tertunda), komunikasi tegangan/durasi kontak/lintasan arus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target waktu defibrilasi: peluang bertahan hidup korban henti jantung turun sekitar 7–10% setiap menit tanpa CPR/AED; penempatan AED dijangkau cepat (di bawah 3 menit).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur komunikasi medis: (1) segera hubungi nomor darurat sambil mulai CPR/AED setelah area aman dari tegangan; (2) laporkan 4 fakta utama ke paramedis: lokasi tepat, tegangan sistem (AC/DC), perkiraan durasi kontak, serta ada/tidaknya jatuh dari ketinggian atau luka bakar; (3) dampingi korban meski tampak sadar karena risiko gangguan irama jantung tertunda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang teknisi yang tersengat 220 V AC sesaat merasa 'baik-baik saja' dan ingin melanjutkan kerja; berdasarkan protokol keselamatan, ia wajib dihentikan, dipantau, dan dikirim untuk pemeriksaan medis (EKG) guna menyingkirkan aritmia tertunda. Latihan: Tulis skrip panggilan darurat 30 detik yang mencakup 4 informasi kunci korban listrik. Sumber: NFPA 70E-2024, Art. 110.6(C); AHA CPR/AED guidelines.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pelatihan medis bersertifikat; informasi terbatas pada koordinasi awal di lokasi kerja.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengetahuan bahaya fisiologis yang dijelaskan mendalam di Buku 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengizinkan korban sengatan listrik kembali bekerja sendiri atau menyetir pulang tanpa evaluasi medis.</p>
   </details>
 
   <details>
-  <summary><h3>E. Evakuasi asap HCl beracun</h3></summary>
-
+  <summary><h3>E. Pengamanan Lokasi dan Pelestarian Bukti Awal Pasca-Insiden</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keutuhan tempat kejadian setelah korban dievakuasi agar tidak memicu bahaya susulan dan memudahkan peninjauan penyebab.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah paparan gas iritan dan mengarahkan penghuni ke zona aman saat material listrik terbakar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Asap pembakaran PVC dan bahan berklorin dapat mengandung hidrogen klorida (HCl) yang mengiritasi mata dan saluran napas; perlakukan asap sebagai atmosfer berbahaya.</li>
-    <li>Aktifkan alarm dan evakuasi melalui rute yang menjauhi asap; bergerak ke arah melawan angin atau menyilang arah angin menuju titik kumpul yang ditetapkan.</li>
-    <li>Jangan memasuki kembali area berasap untuk menyelamatkan barang atau memadamkan api tanpa kewenangan, pelatihan, dan perlindungan pernapasan yang sesuai.</li>
-    <li>Korban yang terpapar harus dipindahkan ke udara segar tanpa membahayakan penolong dan segera dinilai tenaga medis.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>HCl adalah gas hidrogen klorida yang dapat terbentuk ketika bahan tertentu yang mengandung klorin terurai atau terbakar; gas ini bersifat korosif dan mengiritasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Arah evakuasi: menjauhi plume asap → menuju titik kumpul aman yang ditentukan petugas atau rencana lokasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Petugas melihat asap dari ruang kabel, membunyikan alarm, menutup akses sesuai prosedur, lalu mengarahkan penghuni ke titik kumpul di luar jalur asap. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mengandalkan bau untuk menilai kadar aman. Masuk kembali hanya setelah otoritas berwenang menyatakan area aman.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17.D dan mengantar ke Bab 17.F. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Berjalan menembus plume, berlindung di ruang yang terisi asap, atau mengirim penolong tanpa alat dan kompetensi yang sesuai.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan langkah isolasi tempat kejadian tanpa merusak posisi alat, tuas, atau dokumen izin.</p>
+  <h4>Poin bahasan</h4><p>Scene preservation, penghentian semua pekerjaan berdekatan, pengamanan formulir EEWP &amp; alat ukur yang terlibat, isolasi listrik menyeluruh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Larangan keras pasca-insiden: jangan mengubah posisi tuas breaker, membuang sekering gosong, membersihkan jelaga, atau mengembalikan alat ke tas sebelum didokumentasikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pengamanan: (1) pastikan korban sudah dalam penanganan medis dan daya sumber diputus &amp; dikunci; (2) perluas barikade untuk mencegah kerumunan; (3) foto kondisi awal dari beberapa sudut tanpa memasuki zona berbahaya; (4) kumpulkan formulir EEWP, JSP, dan alat terkait untuk tim peninjau.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah insiden percikan di panel 400 V AC, supervisor segera memasang pita barikade di seluruh ruang panel dan menyimpan formulir EEWP serta multimeter di kantong bukti tertutup untuk diperiksa oleh tim K3. Latihan: Sebutkan 5 barang bukti fisik/dokumen yang wajib diamankan setelah insiden kerja bertegangan. Sumber: praktik K3 listrik OSHA/ILO.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup pelestarian bukti awal di tempat kejadian; metode analisis RCA (5-Why/Fishbone) dibahas penuh di Buku 21.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan serah terima data awal menuju Buku 21 (Investigasi Kecelakaan Listrik).</p>
+  <h4>Kesalahan umum</h4><p>Segera merapikan lokasi dan mengganti komponen yang terbakar agar produksi kembali jalan sebelum bukti sempat dicatat.</p>
   </details>
 
   <details>
-  <summary><h3>F. Latihan darurat tahunan dan target waktu respons</h3></summary>
-
+  <summary><h3>F. Simulasi (Drill) dan Evaluasi Kesiapan Tim Siaga Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji rencana tanggap darurat secara berkala agar prosedur contact release, radio, dan jalur ambulans benar-benar berjalan mulus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menguji kesiapan personel, peralatan, komunikasi, dan jalur evakuasi melalui skenario yang terukur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Laksanakan latihan sekurang-kurangnya tahunan dan setelah perubahan besar pada tata letak, sistem listrik, atau prosedur; tetapkan frekuensi lebih tinggi bila penilaian risiko mensyaratkan.</li>
-    <li>Latih skenario contact release, EPO, pemanggilan bantuan, RJP/AED, penanganan luka bakar, pemilihan APAR, dan evakuasi asap.</li>
-    <li>Catat waktu dari alarm ke pengenalan bahaya, aktivasi EPO, panggilan bantuan, kedatangan AED, dimulainya kompresi, dan tercapainya titik kumpul.</li>
-    <li>Lakukan evaluasi setelah latihan; tetapkan penanggung jawab, tenggat perbaikan, dan verifikasi penutupan temuan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Latihan darurat adalah simulasi terencana untuk memeriksa kemampuan personel dan efektivitas prosedur tanpa menciptakan paparan listrik atau api nyata.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu respons terukur = waktu tindakan tercapai − waktu pemicu latihan; bandingkan tiap tahap dengan target internal yang disahkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Target internal dapat menetapkan alarm segera, EPO dalam 30 detik, dan AED dibawa ke lokasi dalam 3 menit; angka tersebut harus divalidasi terhadap tata letak dan sumber daya setempat. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 17.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak ada satu target waktu universal untuk semua fasilitas. Angka contoh bukan batas peraturan; sasaran wajib ditetapkan lewat penilaian risiko dan tidak boleh mendorong tindakan tidak aman.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17.E dan mengantar ke Bab 18. Sumber: NFPA 70E-2024 Pasal 110.6(C) (Emergency Response &amp; Contact Release); OSHA 29 CFR 1910.151.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur hanya waktu evakuasi, memakai simulasi bertegangan nyata, atau menutup latihan tanpa tindak lanjut temuan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang skenario latihan simulasi tahunan berdurasi 30 menit beserta kriteria evaluasi waktunya.</p>
+  <h4>Poin bahasan</h4><p>Annual emergency release drill (NFPA 70E Art. 110.6(C)), tabletop vs live mock drill (dengan panel padam/simulasi), log waktu respons, evaluasi hambatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indikator keberhasilan simulasi: waktu dari teriakan 'DARURAT', pemutusan simulasi, penarikan manekin dengan rescue hook, hingga pemanggilan ambulans (tercatat dalam detik/menit untuk dibandingkan setiap tahun).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelaksanaan drill: (1) gunakan manekin atau sukarelawan aman di depan panel mati/simulasi; (2) uji ketersediaan dan kondisi fisik rescue hook, APAR CO₂, dan sinyal radio; (3) catat setiap hambatan (pintu terkunci, lorong sempit); (4) terbitkan tindakan perbaikan dalam 14 hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat simulasi tahunan di ruang gardu lantai 3, tim menemukan bahwa tandu lipat darurat tidak dapat berbelok di tangga darurat yang sempit; temuan ini memicu penyiapan alat angkut evakuasi fleksibel khusus. Latihan: Rancang jadwal dan 5 poin evaluasi untuk drill pelepasan korban listrik tahunan. Sumber: NFPA 70E-2024, Art. 110.6(C).</p>
+  <h4>Batas Cakupan</h4><p>Pelatihan evakuasi dilakukan dalam kondisi aman/terisolasi, bukan di depan panel bertegangan nyata.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan siklus audit &amp; perbaikan berkelanjutan Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan simulasi hanya di atas kertas tanpa pernah mempraktikkan cara menarik korban dengan rescue hook.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Manajemen Kontraktor dan Koordinasi Pemilik Fasilitas (Host Employer)</h2></summary>
-
-<p><strong>Catatan:</strong> Pekerjaan listrik oleh kontraktor memerlukan pertukaran informasi bahaya, pembagian tanggung jawab, dan koordinasi izin sebelum pekerjaan dimulai. Host Employer dan Contractor Employer perlu memastikan pengendalian tetap berlaku selama pekerjaan, termasuk saat kondisi lapangan berubah dan setelah instalasi diserahkan kembali.</p>
+<summary><h2>Bab 18: Faktor Manusia, Tekanan Jadwal, dan Pengambilan Keputusan Stop-Work</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas sisi non-teknis yang paling sering memicu pelanggaran izin kerja bertegangan: normalisasi penyimpangan, tekanan produksi, kelelahan, dan keberanian menjalankan Stop-Work Authority.</p>
 
   <details>
-  <summary><h3>A. Pertukaran Informasi Bahaya dan Dokumen Fasilitas</h3></summary>
-
+  <summary><h3>A. Bias Normalisasi Penyimpangan (Normalization of Deviance)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana teknisi berpengalaman secara bertahap menganggap jalan pintas berbahaya sebagai 'hal biasa' setelah berulang kali lolos tanpa celaka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan kontraktor memahami bahaya listrik yang diketahui Host Employer sebelum menyusun metode kerja dan penilaian risiko.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E 110.3(A) mengatur pertukaran informasi keselamatan antara Host Employer dan Contractor Employer; dokumentasikan komunikasi sebelum pekerjaan dimulai.</li>
-    <li>Host Employer menyampaikan bahaya yang diketahui atau dapat diperkirakan, kondisi operasi, batas akses, prosedur darurat, diagram garis tunggal (SLD) terkini, serta label bahaya arc flash yang tersedia.</li>
-    <li>Contractor Employer menyampaikan bahaya yang dibawa atau ditimbulkan oleh pekerjaannya, metode kerja, dan perubahan kondisi yang dapat memengaruhi personel fasilitas.</li>
-    <li>Periksa kecocokan SLD dan label dengan peralatan aktual; tandai dokumen yang kedaluwarsa atau berbeda dari kondisi lapangan untuk verifikasi sebelum digunakan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Host Employer adalah pemilik atau pengelola fasilitas yang mengendalikan tempat kerja; Contractor Employer adalah pemberi kerja yang mengirim personel kontraktor ke fasilitas tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelengkapan paket informasi (%) = (jumlah dokumen wajib yang terverifikasi ÷ jumlah dokumen wajib) × 100%. Tetapkan 100% sebagai gerbang internal sebelum izin diterbitkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum pekerjaan pada panel distribusi, Host Employer memberikan SLD revisi terkini, label arc flash panel, batas area, dan prosedur isolasi; kontraktor mengonfirmasi penerimaan serta melaporkan sumber energi tambahan dari peralatan sementara. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 18.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>SLD atau label bukan pengganti verifikasi kondisi aktual, analisis bahaya, atau prosedur isolasi. Jangan menganggap data arc flash valid bila konfigurasi sistem telah berubah tanpa penilaian ulang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 17 dan mengantar ke Bab 18.B. Sumber: NFPA 70E-2024 Pasal 110.3(A)–(C) (Host &amp; Contractor Employer).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memberikan SLD tanpa memeriksa revisi, menganggap kontraktor otomatis memahami label, atau tidak mengomunikasikan bahaya yang baru diketahui selama pekerjaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali tanda awal normalisasi penyimpangan pada kebiasaan kerja tim harian.</p>
+  <h4>Poin bahasan</h4><p>Normalization of deviance, complacency (rasa terlalu percaya diri), shortcut drift ('sebentar saja kok'), efek keberhasilan palsu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola pergeseran risiko: penyimpangan kecil tanpa insiden (t = 1..n) menurunkan persepsi bahaya subjektif hingga ambang toleransi melampaui batas keamanan standar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur deteksi dini: (1) tinjau ulang apakah tim masih memakai barikade saat tugas 'cepat 5 menit'; (2) dengarkan kalimat peringatan seperti 'biasanya juga aman' atau 'dulu tidak pernah pakai izin'; (3) kembalikan disiplin audit perilaku objektif dengan mengacu pada teks standar tertulis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Karena sudah 20 kali membuka penutup panel 380 V AC tanpa sarung tangan isolasi saat mengecek tegangan dan tidak pernah terjadi apa-apa, teknisi menganggap langkah pemakaian sarung tangan hanya membuang waktu. Latihan: Identifikasi 3 kebiasaan jalan pintas lain yang berpotensi menjadi normalisasi penyimpangan di pabrik. Sumber: literatur faktor manusia keselamatan (Vaughan; NFPA 70E-2024 Art. 110.5(D) self-discipline).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan penyimpangan kerja bertegangan; tidak membahas psikologi klinis atau terapi perilaku (Bidang 12).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa audit perilaku tahunan Bab 16 Subbab E wajib dilakukan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap 'tidak ada kecelakaan selama 5 tahun' sebagai bukti bahwa seluruh prosedur jalan pintas tim sudah aman.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kualifikasi Personel dan Kesetaraan APD Kontraktor</h3></summary>
-
+  <summary><h3>B. Kewenangan Penuh Stop-Work Authority (SWA) Tanpa Sanksi</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa setiap personel — termasuk teknisi junior atau attendant — berhak dan wajib menghentikan pekerjaan ketika bahaya tidak terkendali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjamin personel kontraktor memiliki kompetensi dan perlindungan yang sesuai dengan bahaya serta standar fasilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contractor Employer memverifikasi bahwa pekerja berkualifikasi untuk tugas dan peralatan yang ditangani; kualifikasi harus sesuai lingkup pekerjaan, bukan sekadar jabatan atau sertifikat umum.</li>
-    <li>Host Employer menetapkan persyaratan fasilitas dan memeriksa bukti kompetensi, pengarahan bahaya, serta pemahaman prosedur darurat sebelum akses kerja diberikan.</li>
-    <li>APD kontraktor harus memenuhi tingkat perlindungan yang disyaratkan penilaian bahaya fasilitas; kesetaraan dinilai dari spesifikasi dan kondisi, bukan dari penampilan atau merek.</li>
-    <li>Periksa kesesuaian kategori/rating APD, kondisi fisik, inspeksi, masa uji yang berlaku, serta kompatibilitas seluruh perlengkapan yang dipakai bersamaan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kualifikasi adalah kompetensi yang dibuktikan untuk mengenali bahaya listrik dan menerapkan tindakan pencegahan sesuai tugas tertentu.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Indeks pemenuhan APD = nilai perlindungan APD yang tersedia dibandingkan persyaratan bahaya; pekerjaan hanya dilanjutkan bila setiap komponen wajib memenuhi atau melampaui persyaratan yang ditetapkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika penilaian fasilitas mensyaratkan pakaian berperingkat arc dan pelindung wajah tertentu, kontraktor menyerahkan spesifikasi produk dan bukti inspeksi; pengawas menolak perlengkapan yang rating atau kondisinya tidak dapat diverifikasi. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 18.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Jangan menyamakan kategori APD dengan energi insiden arc flash; pemilihan harus mengikuti metode penilaian yang berlaku dan dokumentasi peralatan. Kualifikasi pada satu jenis sistem tidak otomatis berlaku untuk semua tugas listrik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 18.A dan mengantar ke Bab 18.C. Sumber: NFPA 70E-2024 Pasal 110.3(A)–(C) (Host &amp; Contractor Employer).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerima bukti pelatihan tanpa memastikan ruang lingkupnya, meminjamkan APD tanpa pemeriksaan, atau membolehkan kontraktor memakai tingkat perlindungan lebih rendah daripada ketentuan fasilitas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan protokol komunikasi Stop-Work 4 langkah secara tenang dan profesional di lapangan.</p>
+  <h4>Poin bahasan</h4><p>Stop-Work Authority (SWA), kebijakan tanpa pembalasan (no-blame/no-retaliation), kondisi pemicu stop-work, verifikasi ulang sebelum mulai kembali.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip SWA universal: P(wewenang_hentikan) = 1 untuk seluruh level jabatan ketika ditemukan ancaman keselamatan nyata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah SWA (Stop–Notify–Investigate–Resume): (1) STOP: hentikan pekerjaan dengan tegas; (2) NOTIFY: sampaikan temuan spesifik kepada PIC dan tim; (3) INVESTIGATE: evaluasi risiko dan tetapkan kontrol perbaikan; (4) RESUME: lanjutkan hanya setelah seluruh anggota tim sepakat kondisi telah aman dan didokumentasikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang attendant baru menyadari kabel uji multimeter pelaksana terkelupas tipis di dekat gagang. Ia langsung memicu Stop-Work, menghentikan pengukuran selama 10 menit untuk mengganti probe, dan mendapat apresiasi dari manajer K3. Latihan: Tuliskan 3 kalimat tegas namun sopan untuk menghentikan pekerjaan saat atasan sendiri melanggar batas RAB. Sumber: NFPA 70E-2024; praktik budaya keselamatan industri.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perselisihan hubungan industrial atau mogok kerja di luar isu keselamatan langsung.</p>
+  <h4>Keterkaitan</h4><p>Terhubung dengan mekanisme suspend dokumen EEWP pada Bab 3 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menghukum atau menyindir pekerja yang menghentikan tugas sehingga tim memilih diam saat melihat kondisi berbahaya.</p>
   </details>
 
   <details>
-  <summary><h3>C. Koordinasi Izin, Isolasi, dan Group Lockbox</h3></summary>
-
+  <summary><h3>C. Manajemen Kelelahan, Shift Malam, dan Gangguan Konsentrasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi bagaimana kurang tidur, lembur berkepanjangan, dan gangguan ponsel menurunkan waktu reaksi di depan panel hidup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah konflik izin dan pelepasan isolasi yang tidak aman ketika beberapa kelompok bekerja pada sistem atau area yang saling terkait.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Host Employer menetapkan satu mekanisme koordinasi izin untuk area kerja, peralatan, dan jendela waktu yang beririsan; setiap izin mengidentifikasi batas pekerjaan serta penanggung jawabnya.</li>
-    <li>Sebelum penerbitan, cocokkan izin kerja listrik, izin pekerjaan lain, status operasi, isolasi, dan jadwal kontraktor untuk menemukan tumpang tindih atau konflik.</li>
-    <li>Untuk isolasi kelompok, gunakan prosedur group lockbox yang disetujui: setiap pekerja memasang kunci pribadinya sesuai prosedur fasilitas dan melepasnya sendiri setelah aman meninggalkan pekerjaan.</li>
-    <li>Perubahan lingkup, pergantian regu, atau penghentian sementara memerlukan peninjauan ulang izin dan status energi; komunikasi lisan saja tidak menggantikan pencatatan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Group lockbox adalah metode pengendalian isolasi kelompok ketika kunci isolasi dikendalikan melalui kotak kunci dan setiap pekerja yang terpapar memasang kunci pribadinya pada kotak tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlah konflik izin terbuka = jumlah pasangan izin aktif yang berbagi peralatan, batas isolasi, atau area tanpa koordinasi terdokumentasi; target sebelum mulai kerja: 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dua kontraktor dijadwalkan pada panel dan kabel keluaran yang sama. Koordinator menunda izin kedua sampai batas isolasi, urutan kerja, dan akses bersama ditetapkan serta dicatat pada briefing. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 18.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Group lockbox tidak menggantikan identifikasi semua sumber energi, verifikasi isolasi, atau prosedur penguncian fasilitas. Terapkan hanya sesuai prosedur tertulis dan aturan yang berlaku di lokasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 18.B dan mengantar ke Bab 18.D. Sumber: NFPA 70E-2024 Pasal 110.3(A)–(C) (Host &amp; Contractor Employer).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerbitkan izin terpisah tanpa memeriksa antarmuka, mengandalkan kunci milik satu pengawas untuk seluruh pekerja, atau melepas isolasi sebelum semua pihak menutup pekerjaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan batas kelelahan operasional sebelum mengizinkan tugas bertegangan kritis.</p>
+  <h4>Poin bahasan</h4><p>Fatigue risk management, efek kerja shift malam (circadian dip pukul 02.00–05.00), distraksi ponsel/interupsi, batas durasi kerja fokus tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panduan praktis risiko kelelahan: tugas bertegangan kritis sebaiknya dijadwalkan ulang bila pekerja telah bertugas lebih dari 12 jam berturut-turut atau tidur kurang dari 6 jam dalam 24 jam terakhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengendalian distraksi &amp; kelelahan: (1) lakukan check-in singkat kondisi kebugaran fisik saat job briefing; (2) wajibkan ponsel pribadi mode senyap di luar barikade (kecuali radio kerja darurat); (3) rotasi tugas setiap 45–60 menit untuk pekerjaan yang menuntut fokus tinggi; (4) tunda tugas non-darurat dari jam rawan dini hari ke shift pagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pukul 03.30 pagi setelah bekerja lembur 14 jam memperbaiki gangguan lini, seorang teknisi diminta mengganti modul pada panel hidup; PIC menilai tingkat kelelahan tinggi dan menunda pekerjaan hingga shift pagi masuk pukul 07.30. Latihan: Susun 4 pertanyaan cek kebugaran singkat yang bisa dimasukkan ke lembar JSP. Sumber: pedoman faktor manusia OSHA/HSE; NFPA 70E-2024.</p>
+  <h4>Batas Cakupan</h4><p>Bukan pembahasan manajemen jam kerja hukum ketenagakerjaan nasional.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan dengan batas masa berlaku izin per-shift pada Bab 3 Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan perbaikan bertegangan rumit pada pukul 03.00 pagi tanpa penerangan memadai dan dengan tim yang baru bekerja 16 jam.</p>
   </details>
 
   <details>
-  <summary><h3>D. Spot Check dan Hak Stop-Work</h3></summary>
-
+  <summary><h3>D. Komunikasi Tegas Saat Bernegosiasi dengan Pemilik Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Membekali insinyur/supervisor listrik dengan strategi berbasis data risiko saat menghadapi tekanan percepatan pemulihan produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendeteksi penyimpangan dari izin dan pengendalian yang telah disepakati, serta memberi kewenangan menghentikan pekerjaan saat kondisi tidak aman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Host Employer melakukan spot check berbasis risiko terhadap kondisi kerja, batas area, status izin, APD, isolasi, dan perubahan konfigurasi; hasil serta tindak lanjut dicatat.</li>
-    <li>Contractor Employer memastikan pekerja mengetahui bahwa setiap orang dapat menghentikan pekerjaan bila melihat bahaya, keraguan terhadap isolasi, atau kondisi berbeda dari izin.</li>
-    <li>Stop-Work berlaku tanpa menunggu terjadinya insiden; amankan area, beri tahu pengawas kedua pihak, dan jangan melanjutkan sampai penyebab dinilai serta pengendalian diperbaiki.</li>
-    <li>Mulai kembali pekerjaan setelah izin dan analisis bahaya ditinjau ulang, personel diberi pengarahan perubahan, dan pihak yang berwenang menyetujui dimulainya kembali.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Stop-Work adalah penghentian sementara pekerjaan untuk mengendalikan kondisi tidak aman atau ketidaksesuaian, tanpa penalti terhadap pelapor yang bertindak dengan itikad keselamatan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio penutupan temuan = temuan yang ditutup dan diverifikasi ÷ seluruh temuan spot check × 100%; temuan kritis harus ditutup sebelum pekerjaan terkait dilanjutkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pekerja melihat label panel tidak cocok dengan identitas peralatan di lapangan. Ia menghentikan tugas, mengamankan batas kerja, lalu meminta Host Employer memverifikasi identitas dan dokumen sebelum izin direvisi. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 18.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Spot check merupakan verifikasi tambahan, bukan pengganti pengawasan rutin, analisis bahaya, atau kewajiban pemberi kerja. Hak Stop-Work tidak mengizinkan pekerja melakukan tindakan teknis di luar kualifikasinya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 18.C dan mengantar ke Bab 18.E. Sumber: NFPA 70E-2024 Pasal 110.3(A)–(C) (Host &amp; Contractor Employer).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap spot check sebagai inspeksi formal tunggal, menekan pekerja agar tidak menghentikan pekerjaan, atau memulai kembali hanya berdasarkan instruksi lisan tanpa menyelesaikan temuan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merespons tekanan jadwal tanpa berkompromi pada persyaratan ESWC dan EEWP.</p>
+  <h4>Poin bahasan</h4><p>Framing risiko berbasis konsekuensi manusia, menawarkan opsi solusi (jadwal jendela pendek/genset sementara), eskalasi berjenjang ke manajemen puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teknik komunikasi asertif 3 lapis: (1) Akui urgensi produksi, (2) Jelaskan fakta risiko teknis &amp; pelanggaran standar, (3) Tawarkan alternatif aman beserta estimasi waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur negosiasi: (1) jangan menjawab dengan kemarahan atau defensif; (2) bawa bukti konkret (SLD, label tegangan/energi, klausul Permenaker/NFPA 70E); (3) minta tanda tangan risiko secara tertulis jika pihak operasi tetap mendesak; (4) jadwalkan jendela pemadaman paling efisien.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika manajer produksi mendesak perbaikan cepat bertegangan agar mesin tidak berhenti 2 jam, supervisor listrik menjawab: 'Saya mengerti target pengiriman sore ini; namun membuka busbar ini hidup melanggar izin keselamatan dan berisiko cedera berat. Saya bisa mengisolasi feeder ini saja selama 45 menit di jam istirahat makan siang.' Latihan: Susun dialog 3 kalimat untuk menolak tekanan verbal percepatan kerja. Sumber: praktik kepemimpinan K3 listrik; NFPA 70E-2024 Art. 130.2.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada komunikasi teknis keselamatan; bukan kursus negosiasi komersial umum.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kriteria penolakan izin pada Bab 2 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui kompromi 'kerjakan saja dulu setengah jam, izinnya nanti menyusul sore' demi meredam konflik dengan operasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Serah Terima As-Built dan Pembaruan Label</h3></summary>
-
+  <summary><h3>E. Budaya Pelaporan Near-Miss sebagai Peringatan Dini</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan laporan kejadian hampir celaka (nyaris salah sentuh, alat terlepas, kesalahan label) untuk menutup celah sebelum insiden fatal terjadi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga kesesuaian dokumentasi fasilitas dengan instalasi setelah pekerjaan kontraktor selesai atau mengalami perubahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contractor Employer menyerahkan gambar as-built, daftar perubahan, hasil pemeriksaan dan pengujian, serta identitas komponen yang diubah sebelum penutupan pekerjaan.</li>
-    <li>Host Employer meninjau kelengkapan, kesesuaian lapangan, dan dampak perubahan terhadap SLD, koordinasi proteksi, analisis bahaya arc flash, serta label peralatan.</li>
-    <li>Jika perubahan memengaruhi konfigurasi atau data yang menjadi dasar label, tandai label lama sebagai perlu evaluasi dan batasi pekerjaan terkait sampai validitas informasinya dipastikan.</li>
-    <li>Tetapkan pemilik tindakan, nomor revisi, tanggal berlaku, dan lokasi penyimpanan dokumen; tutup izin setelah serah terima teknis dan administrasi disetujui.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>As-built adalah dokumentasi akhir yang mencerminkan kondisi instalasi sebagaimana benar-benar terpasang setelah pekerjaan selesai.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tingkat kelengkapan serah terima (%) = (dokumen wajib yang diterima dan disetujui ÷ seluruh dokumen wajib dalam daftar serah terima) × 100%; penerimaan akhir mensyaratkan semua item kritis disetujui.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penggantian pemutus mengubah data perangkat proteksi. Kontraktor menyerahkan data pemutus dan gambar revisi; Host Employer mengevaluasi dampak pada studi arc flash dan memperbarui label bila hasil evaluasi mengharuskannya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 18.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembaruan label tidak boleh dilakukan hanya dengan menyalin nilai lama atau perkiraan. Penetapan ulang memerlukan data sistem dan metode analisis yang sesuai; pekerjaan penilaian dilakukan oleh personel kompeten.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 18.D dan mengantar ke Bab 19. Sumber: NFPA 70E-2024 Pasal 110.3(A)–(C) (Host &amp; Contractor Employer).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menutup pekerjaan sebelum as-built diterima, membiarkan SLD berbeda dari kondisi aktual, atau mempertahankan label ketika perubahan sistem dapat memengaruhi informasi keselamatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang alur pelaporan near-miss singkat yang mudah digunakan dan segera ditindaklanjuti.</p>
+  <h4>Poin bahasan</h4><p>Near-miss reporting, umpan balik cepat (close the loop), pembelajaran non-punitif, tren titik rawan berulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio peringatan dini (ilustrasi konsep piramida keselamatan): setiap insiden fatal umumnya didahului banyak kejadian hampir celaka yang tidak tertangani.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengelolaan near-miss: (1) sediakan kanal lapor 2 menit (formulir kertas sederhana atau kode QR); (2) fokuskan diskusi pada akar sistemik (label pudar, alat kurang, ruang gelap), bukan mencari kambing hitam; (3) umumkan perbaikan yang telah dilakukan kepada seluruh tim agar kepercayaan pelapor terjaga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang teknisi melaporkan bahwa dua MCB bersebelahan di panel SDP memiliki label yang tertukar. Perbaikan segera dilakukan hari itu juga, mencegah teknisi lain mematikan sirkuit yang salah saat pemeliharaan minggu berikutnya. Latihan: Tulis contoh laporan near-miss 4 baris mengenai ditemukannya barikade tidak memadai di area publik. Sumber: prinsip manajemen keselamatan proaktif ISO 45001:2018; OSHA.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup investigasi formal kecelakaan berat atau pelaporan asuransi (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menjadi indikator utama (leading indicator) dalam dasbor KPI Bab 20 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan laporan near-miss di laci tanpa pernah memperbaiki masalah yang dilaporkan sehingga teknisi berhenti melapor.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Regulasi K3 Kelistrikan Indonesia dan Harmonisasi Standar Internasional</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merangkum kerangka hukum K3 kelistrikan Indonesia, kompetensi personel, pemeriksaan berkala, dan hubungan PUIL dengan standar kerja aman internasional. Matriks disusun secara konservatif: ketentuan Indonesia dan penilaian risiko tempat kerja tetap menjadi dasar, sedangkan NFPA 70E dan OSHA dipakai sebagai pembanding teknis.</p>
+<summary><h2>Bab 19: Studi Kasus Terpadu: Pengajuan hingga Penutupan EEWP di Pabrik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggabungkan seluruh prinsip Bab 1–18 ke dalam tiga skenario nyata di fasilitas industri, dilengkapi matriks keputusan izin serta prosedur serah terima penutupan izin.</p>
 
   <details>
-  <summary><h3>A. Kerangka regulasi dan status ketentuan</h3></summary>
-
+  <summary><h3>A. Kasus 1: Diagnostik MCC 400 V AC pada Lini Produksi Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Memandu pembaca menilai kelayakan pengecualian EEWP tertulis vs kewajiban kontrol risiko pada tugas troubleshooting motor trip berulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi aturan utama K3 kelistrikan dan membaca perubahan peraturan secara tepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Permenaker No. 12 Tahun 2015 mengatur K3 listrik di tempat kerja dan mencabut KEP.75/MEN/2002.</li>
-    <li>Permenaker No. 33 Tahun 2015 mengubah Permenaker No. 12 Tahun 2015; rujukan kerja harus dibaca sebagai Permenaker 12/2015 jo. 33/2015.</li>
-    <li>Pencabutan parsial Pasal 1 angka 13 dan Pasal 10 ayat (1) dikaitkan dengan perubahan administratif pengawasan ketenagakerjaan terkait; pastikan naskah, tanggal pengundangan, dan ketentuan peralihannya pada JDIH sebelum menetapkan prosedur.</li>
-    <li>Jangan menyamakan pencabutan sebagian pasal dengan pencabutan seluruh Permenaker 12/2015.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Peraturan yang berlaku ialah ketentuan yang telah diundangkan, dibaca bersama perubahan dan pencabutan yang secara eksplisit ditetapkan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Status rujukan = aturan pokok + perubahan + pencabutan yang berlaku pada tanggal pekerjaan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Daftar regulasi perusahaan mencatat nomor pasal yang berubah, tanggal verifikasi JDIH, pemilik dokumen, dan revisi prosedur kerja. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Daftar URL rujukan bab ini memuat tautan Permenaker 12/2015, bukan naskah resmi Permenaker 11/2026; status perubahan 2026 wajib diverifikasi pada JDIH atau Berita Negara.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 18 dan mengantar ke Bab 19.B. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengutip Pasal 10 ayat (1) sebagai ketentuan aktif tanpa memeriksa perubahan yang disebutkan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan alur lengkap penilaian risiko, pengukuran aman, dan pencatatan pada studi kasus MCC nyata.</p>
+  <h4>Poin bahasan</h4><p>Skenario: motor pompa pendingin trip acak saat beban puncak; tegangan 400 V AC 3-fasa; tugas awal = ukur arus beban &amp; tegangan antar-fasa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter batas lapangan: tegangan 400 V AC (baris 151–750 V) dengan LAB tetap = 1,07 m (bulatkan 1,1 m); RAB = 0,30 m; multimeter minimum CAT III 600 V.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penyelesaian: (1) verifikasi pengecualian 130.2(B)(3) (murni diagnostik oleh Qualified Person, tanpa bongkar terminal); (2) susun JSP dan job briefing termasuk penempatan attendant; (3) pasang barikade 1,1 m, gunakan clamp meter &amp; probe ≤ 4 mm dengan sarung Class 00; (4) jika ditemukan kontaktor gosong, HENTIKAN dan jadwalkan shutdown ESWC untuk penggantian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Hasil pengukuran L1=402 V, L2=399 V, L3=375 V (ketidakseimbangan 6,2%), menandakan masalah koneksi di kontaktor hulu. Karena perbaikan fisik bukan diagnostik, pekerjaan digeser ke status ESWC (LOTO penuh). Latihan: Susun 4 langkah tindakan lanjutan bila ditemukan arus L3 melonjak 2× nominal. Sumber: integrasi NFPA 70E-2024 Art. 130.2(B)(3) &amp; 130.4.</p>
+  <h4>Batas Cakupan</h4><p>Kasus sintetis operasional untuk pelatihan; tidak menggantikan data label energi insiden nyata fasilitas Anda.</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan gabungan Bab 2, 3, 4, 5, 6, dan 10 dalam satu alur.</p>
+  <h4>Kesalahan umum</h4><p>Langsung membongkar dan mengganti kontaktor yang dicurigai rusak saat panel masih bertegangan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kompetensi dan sertifikasi personel K3 listrik</h3></summary>
-
+  <summary><h3>B. Kasus 2: Penggantian Beban Terisolasi pada Panel Distribusi 380/220 V</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana pemadaman parsial (hanya sisi cabang) menurunkan kebutuhan kerja bertegangan secara drastis sekaligus mengelola busbar hidup di sekitarnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan tugas kelistrikan diberikan kepada personel dengan kompetensi dan kewenangan yang sesuai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Permenaker 12/2015 mengatur personel K3 listrik, termasuk Teknisi K3 Listrik dan Ahli K3 Listrik.</li>
-    <li>Sertifikasi/pengesahan kompetensi melalui mekanisme Kemnaker harus sesuai skema, jenjang, dan ruang lingkup pekerjaan yang ditugaskan.</li>
-    <li>Penunjukan internal tidak menggantikan persyaratan kompetensi atau kewenangan yang diwajibkan peraturan.</li>
-    <li>Evaluasi kompetensi mencakup bahaya kejut, arc flash, isolasi energi, verifikasi bebas tegangan, dan respons darurat sesuai tugas.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Teknisi K3 Listrik dan Ahli K3 Listrik adalah personel dengan kompetensi K3 kelistrikan sesuai persyaratan dan ruang lingkup yang berlaku.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kesesuaian personel = kompetensi terverifikasi + kewenangan tugas + kondisi instalasi yang tercakup.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ahli K3 Listrik meninjau penilaian risiko dan sistem izin; teknisi yang kompeten melaksanakan pemeriksaan atau pekerjaan sesuai penugasan dan batas kewenangannya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sertifikat tidak memberi kewenangan otomatis untuk semua tegangan, jenis instalasi, atau pekerjaan bertegangan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19.A dan mengantar ke Bab 19.C. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sertifikat sebagai pengganti prosedur isolasi, pengawasan, atau verifikasi kompetensi aktual.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang paket dokumen EEWP lengkap saat teknisi wajib memasang pelindung sementara di dekat busbar utama aktif.</p>
+  <h4>Poin bahasan</h4><p>Skenario: penggantian MCB cabang 63 A yang mensuplai sistem pemanas ruang uji; panel utama tetap hidup untuk menjaga sistem alarm kebakaran gedung (Greater Hazard).</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter batas: tegangan 380 V AC; LAB = 1,1 m; RAB = 0,30 m; cover-up selimut isolasi Class 0 (1.000 V) &amp; perkakas IEC 60900.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penyelesaian: (1) buktikan Greater Hazard tertulis karena panel utama memberi daya alarm kebakaran tanpa transfer cadangan; (2) matikan dan kunci MCB cabang hulu (bila ada) atau terbitkan EEWP lengkap 9 elemen; (3) pasang selimut isolasi berurutan dari terdekat ke terjauh menutupi busbar utama; (4) pasang penandaan 1,1 m &amp; attendant, kerjakan dengan alat berinsulasi, lalu lepas selimut terbalik saat selesai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengisian EEWP mencantumkan nomor aset SDP-02-F04, tanda tangan 3 pihak independen (PIC, Ahli K3 Listrik, Manajer Fasilitas), masa berlaku pukul 09.00–12.00 pada hari pelaksanaan saja. Latihan: Identifikasi 2 langkah yang akan berubah jika panel memiliki sekat pemisah Form 4b. Sumber: integrasi NFPA 70E-2024 Art. 130.2(A)(1) &amp; (B); IEC 61112:2009.</p>
+  <h4>Batas Cakupan</h4><p>Desain pemisahan internal permanen panel Form 1–4b dibahas pada Buku 14.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 3 (EEWP), Bab 7 (alat), Bab 8 (cover-up), dan Bab 11 (metode insulating).</p>
+  <h4>Kesalahan umum</h4><p>Tidak menghitung dan memverifikasi ulang jumlah selimut/shroud isolasi yang dilepas sebelum pintu panel ditutup.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pemeriksaan, pengujian, dan interval berkala</h3></summary>
-
+  <summary><h3>C. Kasus 3: Penolakan EEWP Akibat Alasan Ekonomi Belaka</h3></summary>
+  <p><strong>Catatan:</strong> Mengilustrasikan alur penolakan profesional atas permohonan kerja bertegangan untuk pengencangan baut busbar dengan alasan mengejar target produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan pemeriksaan dan pengujian berdasarkan jenis objek serta interval yang diwajibkan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan dan pengujian harus dilakukan oleh personel atau lembaga yang memenuhi persyaratan, dengan hasil terdokumentasi.</li>
-    <li>Interval 1 tahun dan 5 tahun tidak boleh diterapkan secara seragam pada semua instalasi dan peralatan; cocokkan objek, dasar hukum, sertifikat, dan ketentuan sektoral.</li>
-    <li>Catat identitas instalasi, hasil uji, temuan, tindakan korektif, tanggal jatuh tempo, dan status laik operasi.</li>
-    <li>Perubahan signifikan, kerusakan, kejadian listrik, atau kondisi tidak aman memerlukan evaluasi dan pemeriksaan sebelum kembali digunakan, meskipun jadwal berkala belum jatuh tempo.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Riksa uji adalah pemeriksaan dan/atau pengujian teknis untuk menilai pemenuhan persyaratan keselamatan objek listrik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jatuh tempo berikutnya = tanggal pemeriksaan terakhir + interval yang diwajibkan untuk objek tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Register aset menandai pemeriksaan tahunan sebagai interval 1 tahun hanya untuk objek yang memang diwajibkan demikian; interval 5 tahun dicatat hanya bila dasar aturan atau dokumen laik operasi yang berlaku menetapkannya. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Permenaker 12/2015 dan perubahan yang berlaku harus diperiksa untuk memastikan interval tiap objek; angka 1 dan 5 tahun bukan satu ketentuan universal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19.B dan mengantar ke Bab 19.D. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan interval 5 tahun pada seluruh instalasi hanya karena tercantum pada sertifikat atau praktik untuk objek lain.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis catatan penolakan EEWP berbasis standar serta menawarkan opsi penjadwalan shutdown yang realistis.</p>
+  <h4>Poin bahasan</h4><p>Skenario: permohonan pengencangan baut lug incoming 1.250 A pada LVMDP pabrik kemasan dalam kondisi hidup agar mesin tidak berhenti selama 90 menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji justifikasi: D_risk(padam) = kerugian produksi 90 menit (non-keselamatan) lebih kecil dari D_risk(bertegangan) = risiko ledakan busur fatal. Putusan = DITOLAK.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penanganan: (1) centang kolom 'DITOLAK' pada EEWP beserta alasan: 'Tidak memenuhi NFPA 70E 130.2(A)(1) maupun (2)'; (2) sampaikan memo komunikasi tenang kepada manajer produksi; (3) koordinasikan jendela pemadaman 90 menit pada pergantian shift/akhir pekan lengkap dengan rencana LOTO (Buku 19); (4) arsipkan penolakan sebagai bukti kinerja K3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penolakan terdokumentasi tersebut pada akhirnya menghemat biaya downtime darurat ketika saat shutdown akhir pekan ditemukan satu isolator retak yang bisa meledak bila dipaksa dikencangkan dalam keadaan hidup. Latihan: Tulis 3 kalimat alasan teknis penolakan pada kotak 'Catatan Otoritas' formulir EEWP. Sumber: OSHA 29 CFR 1910.333(a)(1); NFPA 70E-2024 Art. 130.2(A).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kalkulasi penalti keterlambatan pengiriman komersial.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 2 Subbab E dan Bab 18 Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui pekerjaan pengencangan baut busbar besar dengan alasan 'teknisi kita sudah sangat berpengalaman'.</p>
   </details>
 
   <details>
-  <summary><h3>D. Keterkaitan Permenaker dengan PUIL 2020</h3></summary>
-
+  <summary><h3>D. Matriks Keputusan Izin dan Lembar Verifikasi Pra-Kerja Terpadu</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan satu tabel ringkas untuk memetakan jenis tugas ke keputusan akhir: ESWC Wajib, Diagnostik Dikecualikan, atau EEWP Penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghubungkan kewajiban K3 tempat kerja dengan persyaratan teknis instalasi listrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PUIL 2020 dikenal sebagai SNI 0225:2020 dan berisi persyaratan teknis instalasi listrik tegangan rendah dalam lingkupnya.</li>
-    <li>Permenaker menetapkan kerangka K3 di tempat kerja; PUIL memberi acuan teknis desain, pemilihan, pemasangan, dan verifikasi instalasi sesuai ruang lingkup standar.</li>
-    <li>Kepatuhan PUIL tidak dengan sendirinya membuktikan aman untuk setiap pekerjaan bertegangan; bahaya pekerjaan, kondisi aktual, dan pengendalian tetap dinilai.</li>
-    <li>Gunakan edisi, bagian, dan amandemen SNI yang berlaku pada proyek serta ketentuan teknis sektoral terkait.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Harmonisasi adalah penggunaan bersama ketentuan hukum K3 dan standar teknis tanpa menganggap keduanya saling menggantikan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria penerimaan = kewajiban hukum yang berlaku + standar teknis relevan + pengendalian risiko aktual.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pemeriksaan kesesuaian PUIL pada panel dilengkapi penilaian risiko pekerjaan, batas pendekatan, isolasi sumber, dan verifikasi bebas tegangan. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>PUIL bukan izin untuk bekerja bertegangan dan tidak menggantikan prosedur izin atau persyaratan personel Kemnaker.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19.C dan mengantar ke Bab 19.E. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan panel aman untuk disentuh hanya karena dokumen desain menyebut PUIL.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan matriks referensi cepat satu halaman saat mengevaluasi permintaan pekerjaan harian.</p>
+  <h4>Poin bahasan</h4><p>Matriks 4 kategori: (1) Visual di luar LAB/RAB; (2) Pengukuran/diagnostik; (3) Kerja mekanis dengan justifikasi sah; (4) Kerja mekanis tanpa justifikasi sah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Logika ringkas keputusan: Tanpa justifikasi sah berarti Wajib ESWC (LOTO penuh). Dengan justifikasi sah berarti Wajib EEWP penuh 9 elemen (kecuali tugas murni pengujian/pengukuran oleh Qualified Person).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penggunaan matriks: (1) tanyakan apakah tugas dapat dipadamkan tanpa meningkatkan bahaya jiwa; (2) jika bisa, tetapkan ESWC; (3) jika tidak, cek apakah murni diagnostik/pengukuran; (4) tetapkan kolom persyaratan APD, barikade, attendant, dan tanda tangan sesuai sel matriks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menggunakan matriks satu halaman di ruang maintenance menurunkan waktu perdebatan internal dari 45 menit menjadi di bawah 5 menit karena seluruh supervisor merujuk aturan baku yang sama. Latihan: Uji 5 permintaan kerja hipotetis menggunakan matriks ini. Sumber: sintesis NFPA 70E-2024 Art. 130.2 &amp; Permenaker No. 12 Tahun 2015.</p>
+  <h4>Batas Cakupan</h4><p>Matriks merupakan alat bantu penyaringan cepat dan tidak menggantikan penilaian risiko rinci untuk kasus kompleks.</p>
+  <h4>Keterkaitan</h4><p>Merangkum keseluruhan logika pengambilan keputusan Bab 1–18.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan matriks tanpa memeriksa kondisi fisik lapangan (mis. lantai basah atau panel rusak) yang bisa membatalkan kelayakan izin.</p>
   </details>
 
   <details>
-  <summary><h3>E. Matriks harmonisasi konservatif: RI, NFPA 70E-2024, dan OSHA 1910.333</h3></summary>
-
+  <summary><h3>E. Prosedur Penutupan Izin (Close-Out) dan Serah Terima Operasional</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada perkakas tertinggal, pelindung sementara tertanam, atau barikade terbuka saat mengembalikan panel ke operasi normal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan prinsip kerja aman tanpa menurunkan persyaratan hukum Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Indonesia: utamakan Permenaker yang berlaku, kompetensi personel, penilaian risiko, prosedur perusahaan, dan persyaratan teknis instalasi.</li>
-    <li>NFPA 70E-2024: EEWP diperlukan untuk kategori pekerjaan bertegangan tertentu; pengecualian dan alasan kerja harus ditetapkan menurut teks standar, bukan asumsi.</li>
-    <li>OSHA 1910.333: bagian bertegangan yang akan dikerjakan harus dinonaktifkan kecuali penonaktifan menimbulkan bahaya tambahan atau tidak layak secara desain/operasi; perlindungan tetap diwajibkan bila bekerja dalam kondisi bertegangan.</li>
-    <li>Aturan konservatif perusahaan: pilih de-energize dan verifikasi bebas tegangan; bila tetap bertegangan, minta justifikasi tertulis, izin yang berlaku, batas bahaya, personel kompeten, APD, alat sesuai, pengawas, dan rencana darurat.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks konservatif adalah perbandingan yang mempertahankan persyaratan paling protektif yang berlaku, bukan penyamaan status hukum standar.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Keputusan kerja = de-energize bila dapat dilakukan; jika tidak, dokumentasikan alasan dan seluruh pengendalian yang disyaratkan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk diagnosis panel, tim menilai kemungkinan memutus daya; jika ada pengecualian yang sah, izin kerja memuat ruang lingkup, bahaya kejut/arc flash, kontrol akses, APD, dan kondisi penghentian. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>NFPA 70E dan OSHA adalah rujukan pembanding, bukan pengganti hukum Indonesia. Nilai batas pendekatan dan APD harus diambil dari edisi standar yang berlaku serta studi bahaya instalasi, bukan disalin tanpa verifikasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19.D dan mengantar ke Bab 19.F. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap label kategori APD NFPA sebagai hasil penilaian arc flash atau memakai EEWP untuk membenarkan pekerjaan yang dapat dinonaktifkan.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Pelaporan kecelakaan dan pembelajaran keselamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memenuhi kewajiban pelaporan kecelakaan kerja dan memastikan bukti kejadian ditindaklanjuti.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kecelakaan kerja dilaporkan oleh pengurus kepada instansi yang berwenang sesuai tata cara dan tenggat dalam peraturan pelaporan kecelakaan kerja.</li>
-    <li>Tenggat pelaporan awal yang berlaku adalah 2 x 24 jam setelah kecelakaan; jangan menunda laporan sambil menunggu investigasi selesai.</li>
-    <li>Amankan lokasi, berikan pertolongan, cegah paparan lanjutan, dan pertahankan bukti sepanjang tidak menghambat penyelamatan.</li>
-    <li>Lakukan investigasi akar penyebab, tetapkan tindakan korektif, dan perbarui penilaian risiko serta prosedur izin kerja.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pelaporan kecelakaan adalah pemberitahuan resmi kejadian kerja kepada instansi berwenang dalam batas waktu dan bentuk yang ditentukan peraturan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas laporan awal = waktu kejadian + 2 x 24 jam.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setelah kejadian arc flash pada pukul 10.00, pengurus mengirim laporan awal paling lambat pukul 10.00 dua hari berikutnya, mengikuti kanal dan formulir resmi yang berlaku. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 19.F lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pelaporan awal tidak menggantikan laporan lanjutan, pemeriksaan, atau kewajiban kepada pihak lain yang ditetapkan peraturan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19.E dan mengantar ke Bab 20. Sumber: Permenaker RI No. 12 Tahun 2015 jo. Permenaker No. 33 Tahun 2015; PUIL 2020 / SNI 0225:2020; UU No. 1 Tahun 1970.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung tenggat dari saat investigasi selesai, bukan dari waktu terjadinya kecelakaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melaksanakan verifikasi akhir 6 langkah sebelum menandatangani penutupan EEWP.</p>
+  <h4>Poin bahasan</h4><p>Housekeeping &amp; tool count, verifikasi penutup dead-front/pintu terkunci, pelepasan barikade &amp; tanda sementara, komunikasi kembali ke operator area, tanda tangan close-out.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indikator penutupan tuntas: jumlah perkakas keluar = jumlah masuk; jumlah selimut/shroud keluar = jumlah masuk; pintu terkunci rapat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penutupan: (1) hitung seluruh perkakas dan pelindung sementara; (2) pasang ulang seluruh pelat dead-front dan kunci pintu panel; (3) bersihkan lantai dan bongkar barikade/tanda peringatan kerja aktif; (4) beri tahu operator/pengawas area bahwa pekerjaan tuntas; (5) lengkapi jam selesai &amp; tanda tangan close-out di EEWP; (6) serahkan lembar fisik untuk arsip.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung ulang peralatan menemukan 1 buah obeng kecil belum kembali ke tool roll — pencarian ulang dilakukan sebelum menghidupkan beban penuh, dan obeng ditemukan terselip di tepi rangka bawah panel. Latihan: Susun daftar periksa close-out 6 butir untuk ditandatangani PIC dan operator area. Sumber: NFPA 70E-2024 Art. 130.2(B); praktik PTW industri.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada penutupan EEWP; verifikasi pelepasan gembok LOTO dibahas penuh di Buku 19.</p>
+  <h4>Keterkaitan</h4><p>Menyerahkan rekaman final ke sistem arsip Bab 3 Subbab F dan analisis KPI Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan pintu panel tidak terkunci atau membiarkan label bahaya kerja aktif menggantung setelah pekerjaan tuntas.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 20: Audit Kepatuhan, Investigasi Near-Miss, dan Peta Jalan Eliminasi Hot Work</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menghubungkan verifikasi program kerja bertegangan dan EEWP dengan pembelajaran dari near-miss serta pengukuran kinerja. Hasil audit dan investigasi digunakan untuk memprioritaskan eliminasi paparan, bukan sekadar memperbaiki dokumen izin.</p>
+<summary><h2>Bab 20: Audit Program Kerja Bertegangan dan Peningkatan Berkelanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan sistem pengukuran kinerja, audit kepatuhan berkala, pengelolaan tindakan korektif (CAPA), serta peta jalan rekayasa untuk meminimalkan kebutuhan kerja bertegangan di masa depan.</p>
 
   <details>
-  <summary><h3>A. Audit program kerja bertegangan dan EEWP</h3></summary>
-
+  <summary><h3>A. Indikator Kinerja Utama (KPI) Keselamatan Kerja Bertegangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kesehatan program menggunakan kombinasi indikator pencegah dini (leading indicators) dan hasil insiden (lagging indicators).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan program keselamatan listrik, keputusan bekerja bertegangan, dan izin kerja bertegangan dapat dibuktikan serta dijalankan konsisten.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>NFPA 70E-2024 110.5(M) mensyaratkan audit program keselamatan listrik sekurang-kurangnya setiap 3 tahun; audit lapangan atas pekerjaan listrik sekurang-kurangnya setiap 1 tahun.</li>
-    <li>Uji sampel EEWP terhadap justifikasi pekerjaan, penilaian risiko kejut dan arc flash, batas pendekatan, PPE, personel berkualifikasi, persetujuan, dan briefing sebelum kerja.</li>
-    <li>Periksa apakah kondisi bebas tegangan dipilih bila memungkinkan; izin bukan pengganti analisis bahaya atau metode kerja aman.</li>
-    <li>Catat bukti objektif, ketidaksesuaian, penanggung jawab, tenggat, serta verifikasi efektivitas tindakan koreksi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Audit kepatuhan adalah penilaian sistematis terhadap kesesuaian program dan praktik kerja dengan persyaratan yang berlaku serta prosedur perusahaan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tingkat penutupan temuan tepat waktu (%) = temuan ditutup dan diverifikasi sebelum tenggat ÷ seluruh temuan jatuh tempo × 100%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Audit menemukan EEWP tanpa alasan spesifik mengapa bagian bertegangan harus tetap aktif; auditor menahan persetujuan pekerjaan sampai justifikasi dan alternatif pemadaman ditinjau ulang. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 20.A lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Persyaratan NFPA 70E berlaku sesuai edisi yang diadopsi dan yurisdiksi; audit internal tidak menggantikan kewajiban hukum atau penilaian teknis kompeten.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 19 dan mengantar ke Bab 20.B. Sumber: NFPA 70E-2024 Pasal 110.5(M) (Auditing) &amp; Pasal 110.5(H)(3) (Hierarki Pengendalian).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap formulir EEWP yang lengkap sebagai bukti bahwa risiko telah dikendalikan, atau menutup temuan hanya berdasarkan pernyataan tanpa verifikasi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang dasbor KPI bulanan yang akurat dan mendorong penurunan jumlah EEWP yang tidak perlu.</p>
+  <h4>Poin bahasan</h4><p>Leading KPI: jumlah audit EEWP, % penyelesaian pelatihan tepat waktu, jumlah laporan near-miss, rasio penolakan EEWP tak sah. Lagging KPI: jumlah insiden/cedera listrik, pelanggaran batas jarak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target tren positif: jumlah EEWP non-diagnostik menurun dari tahun ke tahun (target menuju nol melalui desain ulang dan jadwal shutdown yang lebih baik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelaporan KPI: (1) kumpulkan data dari register EEWP (Bab 3.F) dan hasil observasi tahunan (Bab 16.E); (2) tampilkan tren kuartalan dalam grafik sederhana; (3) bahas lonjakan EEWP di area/panel tertentu sebagai prioritas anggaran perbaikan; (4) hindari memberi insentif bonus yang mendorong pekerja menyembunyikan laporan insiden.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pabrik memantau 24 EEWP dalam kuartal 1 dan menemukan 70% berasal dari satu gedung lama. Setelah penggantian switchboard dan penambahan jendela IR, jumlah EEWP turun menjadi 5 di kuartal 4 (penurunan 79%). Latihan: Rancang tabel 5 KPI (3 leading, 2 lagging) lengkap dengan sumber data dan frekuensi tinjau. Sumber: ISO 45001:2018 Klausul 9.1; NFPA 70E-2024 Art. 110.5(M).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada KPI keselamatan kerja bertegangan; bukan indikator keandalan produksi OEE.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data arsip Bab 3 Subbab F dan near-miss Bab 18 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Hanya melacak angka 'hari tanpa kecelakaan' (lagging) tanpa memantau tren penurunan jumlah izin kerja bertegangan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Investigasi near-miss dan just culture</h3></summary>
-
+  <summary><h3>B. Inspeksi Mendadak dan Audit Kepatuhan Dokumen EEWP</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi keselarasan antara dokumen izin yang ditandatangani dengan praktik nyata di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengungkap faktor sistemik yang memungkinkan kejadian nyaris celaka agar pengendalian diperbaiki tanpa mendorong penyembunyian laporan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Amankan lokasi dan bukti, berikan pertolongan bila diperlukan, lalu kumpulkan urutan kejadian, kondisi peralatan, dokumen izin, dan keterangan saksi.</li>
-    <li>Gunakan 5-Why secara berurutan untuk menelusuri faktor penyebab; validasi setiap jawaban dengan bukti, bukan asumsi atau pencarian kambing hitam.</li>
-    <li>Bedakan kesalahan manusia yang tidak disengaja, perilaku berisiko yang dipengaruhi kondisi kerja, dan pelanggaran sadar; respons harus proporsional dan konsisten.</li>
-    <li>Tetapkan tindakan pada hierarki pengendalian, pemilik tindakan, tenggat, serta pemeriksaan efektivitas setelah implementasi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Near-miss adalah kejadian tidak diinginkan yang tidak menimbulkan cedera atau kerusakan, tetapi memiliki potensi menimbulkan dampak tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Penyelesaian tindakan investigasi (%) = tindakan selesai dan diverifikasi ÷ seluruh tindakan yang ditetapkan × 100%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi hampir menyentuh terminal yang tetap bertegangan; 5-Why menelusuri label isolasi yang tidak jelas hingga kelemahan pengendalian perubahan gambar dan verifikasi isolasi. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 20.B lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>5-Why merupakan alat penelusuran, bukan bukti tunggal sebab-akibat; kejadian kompleks dapat memerlukan analisis lebih luas dan keahlian lintas fungsi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 20.A dan mengantar ke Bab 20.C. Sumber: NFPA 70E-2024 Pasal 110.5(M) (Auditing) &amp; Pasal 110.5(H)(3) (Hierarki Pengendalian).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghentikan analisis pada jawaban “kurang hati-hati”, menghukum pelapor, atau menetapkan pelatihan sebagai satu-satunya tindakan koreksi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu melaksanakan audit sampling 10 berkas EEWP tertutup dan 2 inspeksi lapangan mendadak setiap kuartal.</p>
+  <h4>Poin bahasan</h4><p>Compliance audit (NFPA 70E Art. 110.5(M)(1)), sampling izin tertutup, verifikasi konsistensi tanda tangan/justifikasi/batas jarak, audit kelayakan alat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skor kepatuhan audit dokumen: S_doc = (Jumlah izin tanpa temuan mayor / Total izin diaudit) × 100%, target ≥ 95% (dan 100% pada syarat justifikasi sah).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pelaksanaan audit: (1) pilih acak 10 berkas EEWP dari 3 bulan terakhir; (2) periksa apakah 9 elemen wajib terisi lengkap tanpa placeholder; (3) lakukan verifikasi mendadak di lapangan (cek barikade, pencahayaan, kondisi alat IEC 60900); (4) terbitkan laporan audit faktual disertai bukti foto.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Audit sampling menemukan 3 dari 10 formulir EEWP mencantumkan tanda tangan persetujuan manajemen bertanggal 1 hari setelah pekerjaan dilakukan — temuan mayor yang langsung memicu perbaikan alur verifikasi. Latihan: Susun 6 pertanyaan audit dokumen untuk memeriksa keabsahan kolom justifikasi EEWP. Sumber: NFPA 70E-2024, Art. 110.5(M)(1).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan inspeksi resmi pengawas ketenagakerjaan pemerintah.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi audit kompetensi individu pada Bab 16 Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Memberi tahu tanggal inspeksi jauh-jauh hari sehingga kondisi lapangan yang diaudit hanya dirapikan sesaat.</p>
   </details>
 
   <details>
-  <summary><h3>C. KPI leading, tracking, dan lagging</h3></summary>
-
+  <summary><h3>C. Tren Temuan Audit dan Pengelolaan Tindakan Korektif (CAPA)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah setiap penyimpangan audit menjadi rencana aksi korektif dan preventif yang terukur hingga tuntas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membuat kinerja keselamatan listrik terukur dengan indikator yang mencakup pencegahan, pelaksanaan, dan akibat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Leading: persentase pekerjaan berisiko tinggi yang menjalani tinjauan pra-kerja dan verifikasi batas bahaya sebelum dimulai.</li>
-    <li>Tracking: jumlah EEWP, jam kerja bertegangan, persentase audit lapangan selesai, serta umur rata-rata temuan terbuka.</li>
-    <li>Lagging: jumlah sengatan, arc-flash, cedera, kerusakan peralatan, dan near-miss berpotensi tinggi; tafsirkan bersama tingkat pelaporan.</li>
-    <li>Tetapkan definisi, sumber data, pemilik, frekuensi tinjau, dan segmentasi lokasi atau jenis pekerjaan agar tren dapat dibandingkan.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>KPI leading mengukur aktivitas pencegahan; tracking memantau paparan dan pelaksanaan; lagging mencatat hasil atau kejadian yang telah terjadi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Frekuensi kejadian per 200.000 jam = jumlah kejadian tercatat × 200.000 ÷ total jam kerja terpapar; gunakan hanya bila definisi kejadian dan jam konsisten.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika terdapat 2 kejadian tercatat dalam 100.000 jam kerja terpapar, frekuensi ternormalisasi adalah 4 kejadian per 200.000 jam. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 20.C lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Angka kecil dan perubahan intensitas pelaporan dapat mengubah tren; jangan memakai satu KPI untuk menyimpulkan tingkat risiko atau membandingkan unit yang tidak setara.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 20.B dan mengantar ke Bab 20.D. Sumber: NFPA 70E-2024 Pasal 110.5(M) (Auditing) &amp; Pasal 110.5(H)(3) (Hierarki Pengendalian).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menetapkan target nol near-miss sehingga pekerja enggan melapor, atau memakai jumlah izin sebagai ukuran keberhasilan tanpa menilai risiko dan mutu pengendalian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun log CAPA berisi akar masalah, penanggung jawab, batas waktu, dan verifikasi efektivitas.</p>
+  <h4>Poin bahasan</h4><p>Corrective and Preventive Action (CAPA), skala prioritas risiko (kritis/mayor/minor), batas waktu penutupan (SLA), verifikasi efektivitas penutupan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target waktu penutupan SLA contoh: Kritis (risiko sengatan/busur langsung) = 0–24 jam (stop work); Mayor (prosedur/alat tidak patuh) = 14–30 hari; Minor (administrasi) = 60 hari.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur CAPA: (1) catat temuan secara objektif dengan rujukan pasal standar; (2) analisis mengapa celah itu terjadi (bukan sekadar 'kelalaian pekerja'); (3) tetapkan satu pemilik aksi (action owner) dan tenggat jelas; (4) verifikasi ulang di lapangan sebelum status diubah menjadi 'Tutup'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Temuan berulang 'pencahayaan kurang di ruang panel basement' tidak cukup ditutup dengan menegur teknisi; tindakan preventifnya adalah memasang lampu LED permanen dan menyiapkan dua headlamp non-konduktif di ruang kontrol. Latihan: Tulis 1 baris rencana CAPA lengkap untuk temuan 'selimut isolasi disimpan terlipat di dekat motor'. Sumber: ISO 45001:2018 Klausul 10.2; NFPA 70E-2024 Art. 110.5(M).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur klaim asuransi atau investigasi kecelakaan hukum (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan temuan dari audit dokumen (Subbab B) dan drill darurat (Bab 17 Subbab F).</p>
+  <h4>Kesalahan umum</h4><p>Menutup item CAPA segera setelah instruksi memo dikirim, tanpa memverifikasi apakah perubahan benar-benar berjalan di lapangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Peta jalan eliminasi pekerjaan bertegangan</h3></summary>
-
+  <summary><h3>D. Tinjauan Berkala Prosedur Sesuai Pembaruan Edisi Standar</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan dokumen SOP dan formulir EEWP perusahaan tetap relevan terhadap siklus revisi 3 tahunan NFPA 70E serta pembaruan regulasi nasional.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengurangi kebutuhan bekerja pada bagian bertegangan melalui perubahan desain, perencanaan pemeliharaan, dan pengendalian rekayasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mulai dengan inventaris pekerjaan bertegangan dan jam paparannya; urutkan menurut potensi keparahan, frekuensi, dan kemungkinan eliminasi melalui pemadaman terencana.</li>
-    <li>Sediakan jendela pemeliharaan terencana (planned outage window) yang terkoordinasi untuk inspeksi, pengujian, dan perbaikan dalam kondisi bebas tegangan.</li>
-    <li>Evaluasi dual-feed, interlock, dan sumber energi alternatif agar isolasi satu sumber tidak meninggalkan suplai balik; buktikan isolasi seluruh sumber sebelum kerja.</li>
-    <li>Kajilah ERMS (energy-reducing maintenance switching), remote racking, serta pemisahan kompartemen sebagai mitigasi rekayasa; verifikasi desain, prosedur, dan kinerja sesuai aplikasi.</li>
-    <li>Pertimbangkan switchgear dengan segregasi internal Form 3b atau Form 4b untuk membatasi paparan saat kompartemen lain beroperasi; segregasi bukan pengganti isolasi energi.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Peta jalan eliminasi adalah rencana bertahap yang mengalihkan pekerjaan dari kondisi bertegangan ke kondisi bebas tegangan melalui perubahan operasional dan rekayasa.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Reduksi jam paparan (%) = (jam paparan dasar − jam paparan periode kini) ÷ jam paparan dasar × 100%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Situs menjadwalkan inspeksi tahunan pada jendela pemadaman, menambah fasilitas isolasi dual-feed, lalu melacak penurunan jam kerja bertegangan per aset. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 20.D lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>ERMS dan remote racking mengurangi paparan tertentu, tetapi tidak menjadikan peralatan bebas bahaya; penilaian arc flash, batas pendekatan, prosedur, dan PPE tetap diperlukan sesuai risiko.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 20.C dan mengantar ke Bab 20.E. Sumber: NFPA 70E-2024 Pasal 110.5(M) (Auditing) &amp; Pasal 110.5(H)(3) (Hierarki Pengendalian).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap remote racking atau Form 4b menghapus kebutuhan analisis bahaya; mengabaikan sumber balik, energi tersimpan, atau kondisi aktual saat pemeliharaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan tinjauan celah (gap analysis) setiap kali edisi baru standar utama diterbitkan.</p>
+  <h4>Poin bahasan</h4><p>Document control cycle, siklus revisi NFPA 70E (3 tahunan: 2021, 2024, edisi berikutnya), pemantauan perubahan Permenaker/PUIL, manajemen perubahan (MOC).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jadwal tinjauan minimum: setiap 1 tahun (tinjauan ringan internal) dan setiap terbit edisi baru standar (gap analysis penuh dalam 90 hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembaruan dokumen: (1) bandingkan klausul berubah (mis. penambahan pasal EDLC/PV atau kriteria retraining); (2) revisi formulir EEWP, JSP, dan materi pelatihan; (3) beri nomor revisi baru dan tarik seluruh formulir cetakan lama dari ruang panel; (4) sosialisasikan perubahan dalam safety meeting.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat perusahaan beralih dari prosedur berbasis NFPA 70E-2018 ke NFPA 70E-2024, dilakukan gap analysis yang memperbarui penomoran pasal hierarki risiko (110.5(H)) serta menambahkan persyaratan tertulis penanganan risiko kapasitor/EDLC. Latihan: Buat checklist 5 langkah penarikan formulir EEWP versi lama di seluruh area pabrik. Sumber: NFPA 70E-2024; ISO 45001:2018 Klausul 7.5.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada tata kelola dokumen K3 listrik perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keakuratan rujukan standar Bab 15 dalam jangka panjang.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan fotokopi formulir EEWP lama berusia 8 tahun masih dipakai berdampingan dengan versi baru di meja kerja.</p>
   </details>
 
   <details>
-  <summary><h3>E. Budaya keselamatan listrik berkelanjutan</h3></summary>
-
+  <summary><h3>E. Peta Jalan Transisi Menuju Desain Panel Minim Kerja Bertegangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengimplementasikan kontrol rekayasa (H3) seperti jendela IR, port uji eksternal, pemisahan Form 4b, dan remote racking guna menekan paparan pekerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menanamkan pengambilan keputusan yang mengutamakan eliminasi bahaya, pelaporan terbuka, dan pembelajaran berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pimpinan menyediakan waktu pemadaman, anggaran rekayasa, kompetensi, serta kewenangan menghentikan pekerjaan yang tidak aman.</li>
-    <li>Pekerja dan pengawas menyepakati bahwa kondisi bebas tegangan menjadi pilihan utama; setiap pengecualian harus memiliki dasar, kendali, dan persetujuan yang dapat ditelusuri.</li>
-    <li>Bagikan pelajaran near-miss tanpa menyalahkan pelapor, lindungi mutu pelaporan, dan tinjau tren bersama teknisi, rekayasa, operasi, serta K3.</li>
-    <li>Tinjau ulang program setelah perubahan sistem, temuan audit, kejadian, atau perubahan persyaratan; ukur penurunan paparan sebagai hasil jangka panjang.</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Budaya keselamatan listrik berkelanjutan adalah pola nilai dan tindakan bersama yang mempertahankan pengendalian bahaya serta pembelajaran dari waktu ke waktu.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Indeks tindakan berkelanjutan (%) = tindakan perbaikan terverifikasi yang tetap efektif saat tinjau ulang ÷ seluruh tindakan yang ditinjau × 100%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rapat bulanan meninjau jam paparan dan tindakan near-miss; manajer operasi mengesahkan jendela pemadaman untuk menghapus pekerjaan bertegangan berulang. Latihan: susun satu kasus verifikasi kuantitatif untuk Bab 20.E lengkap dengan parameter batas lulus/gagal serta alasan teknisnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Budaya tidak dapat dinilai hanya dari slogan, jumlah pelatihan, atau ketiadaan laporan; perlu bukti keputusan, praktik lapangan, dan efektivitas tindakan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 20.D dan mengantar ke Daftar Pustaka dan penutupan program K3. Sumber: NFPA 70E-2024 Pasal 110.5(M) (Auditing) &amp; Pasal 110.5(H)(3) (Hierarki Pengendalian).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur komitmen dari kepatuhan administrasi semata atau menyamakan disiplin keselamatan dengan meniadakan hak pekerja untuk menghentikan pekerjaan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar prioritas peningkatan desain teknis (Safety-by-Design) dalam rencana anggaran modal tahunan.</p>
+  <h4>Poin bahasan</h4><p>Safety-by-Design (Prevention through Design), IR windows, permanent voltage test portals, voltage indicators, remote racking/switching, panel compartmentalization.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indikator efektivitas investasi: penurunan frekuensi pembukaan pintu bertegangan (%) = [(N_sebelum − N_sesudah) / N_sebelum] × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan peta jalan: (1) urutkan panel berdasarkan frekuensi pembukaan EEWP dan tingkat bahaya tertinggi; (2) petakan solusi rekayasa bertahap (jangka pendek: jendela IR &amp; portal uji; jangka menengah: indikator ketiadaan tegangan permanen &amp; penguncian interlock; jangka panjang: remote racking &amp; panel bersekat tinggi); (3) masukkan ke usulan CapEx tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pemasangan 6 jendela inspeksi IR dan 4 portal uji tegangan eksternal pada switchgear utama pabrik memangkas kebutuhan pembukaan pintu panel bertegangan dari 18 kali/tahun menjadi hanya 3 kali/tahun (penurunan 83,3%). Latihan: Urutkan 4 opsi investasi rekayasa berikut berdasarkan rasio kemudahan pemasangan vs pengurangan risiko paparan. Sumber: NFPA 70E-2024 Art. 110.5(H)(3) &amp; Informative Annex O (Safety-related Design Requirements).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rincian perhitungan kekuatan mekanik busbar atau spesifikasi produk komersial spesifik.</p>
+  <h4>Keterkaitan</h4><p>Menutup lingkaran hierarki pengendalian risiko yang dimulai di Bab 1 Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Terus menganggarkan pembelian APD mahal setiap tahun tanpa menyisihkan anggaran untuk perbaikan desain panel yang menghilangkan paparan.</p>
   </details>
 
 </details>
 
-<h2>Daftar Pustaka</h2>
-<ul>
-  <li>NFPA 70E-2024: Standard for Electrical Safety in the Workplace — Article 110, 120, dan 130 (Table 130.4(E)(a)/(b), Table 130.7(C)(15)(a)/(b)/(c), Annex J).</li>
-  <li>IEEE Std 1584-2018: Guide for Performing Arc-Flash Hazard Calculations.</li>
-  <li>IEC 60900:2018 (4th Edition): Live working — Hand tools for use up to 1 000 V AC and 1 500 V DC.</li>
-  <li>VDE 0682-201 / ASTM F1505: Standard Specification for Insulated and Insulating Hand Tools.</li>
-  <li>ASTM D120-24a / IEC 60903: Standard Specification for Rubber Insulating Gloves.</li>
-  <li>ASTM D1048 / IEC 61112: Standard Specification for Rubber Insulating Blankets.</li>
-  <li>IEC 61111:2009 / ASTM D178: Live working — Electrical insulating matting.</li>
-  <li>ASTM F1959 / F1959M: Standard Test Method for Determining the Arc Rating of Materials for Clothing.</li>
-  <li>ASTM F711: Standard Specification for Fiberglass-Reinforced Plastic (FRP) Rod and Tube Used in Live Line Tools.</li>
-  <li>IEC 61010-1: Safety requirements for electrical equipment for measurement, control, and laboratory use (CAT II/III/IV).</li>
-  <li>IEEE 1188 / IEEE 450: Recommended Practice for Maintenance, Testing, and Replacement of VRLA/Vented Lead-Acid Batteries.</li>
-  <li>OSHA 29 CFR 1910.333 (Selection and use of work practices), 1910.335 (Safeguards), 1910.137 (Electrical protective equipment), dan 1910.151 (Medical services).</li>
-  <li>Undang-Undang RI No. 1 Tahun 1970 tentang Keselamatan Kerja.</li>
-  <li>Peraturan Menteri Ketenagakerjaan RI No. 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja jo. Permenaker No. 33 Tahun 2015 — https://peraturan.bpk.go.id/Details/145984/permenaker-no-12-tahun-2015</li>
-  <li>JDIH Kementerian Ketenagakerjaan RI — Permenaker No. 12 Tahun 2015 — https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-ketenagakerjaan-nomor-12-tahun-2015</li>
-  <li>PUIL 2020 / SNI 0225:2020: Persyaratan Umum Instalasi Listrik.</li>
-  <li>NFPA Blog (30 September 2024): When Is an Energized Electrical Work Permit Required? — https://www.nfpa.org/news-blogs-and-articles/blogs/2024/09/30/when-is-an-energized-work-permit-required</li>
-  <li>SafetyIQ: The Definition of Energized Electrical Work Permit — https://www.safetyiq.com/glossary/energized-electrical-work-permit</li>
-</ul>
+<details>
+<summary><strong>Daftar Pustaka dan Standar Acuan Primer</strong></summary>
+<ol>
+  <li>National Fire Protection Association (NFPA). (2024). <em>NFPA 70E: Standard for Electrical Safety in the Workplace</em> (2024 Edition) — khususnya Pasal 100, 110.2–110.6, 120.5, 130.1–130.7, 320, 390, dan Tabel 130.4(E)(a).</li>
+  <li>Occupational Safety and Health Administration (OSHA). <em>29 CFR 1910.332–1910.335: Electrical Safety-Related Work Practices</em> dan <em>29 CFR 1926.1408: Power Line Safety (Cranes &amp; Derricks)</em>.</li>
+  <li>International Electrotechnical Commission (IEC). (2018). <em>IEC 60900:2018 (Ed. 4.0) — Live working: Hand tools for use up to 1 000 V a.c. and 1 500 V d.c.</em></li>
+  <li>ASTM International. (2026). <em>ASTM F1505-16(2026) — Standard Specification for Insulated and Insulating Hand Tools</em>.</li>
+  <li>CENELEC. (2023). <em>EN 50110-1:2023 — Operation of electrical installations — Part 1: General requirements</em> (menggantikan EN 50110-1:2013).</li>
+  <li>International Electrotechnical Commission (IEC). (2021). <em>IEC 61243-1:2021 (Ed. 3.0) — Live working: Voltage detectors — Part 1: Capacitive type to be used for voltages exceeding 1 kV a.c.</em></li>
+  <li>International Electrotechnical Commission (IEC). (2014). <em>IEC 61243-3:2014 — Live working: Voltage detectors — Part 3: Two-pole low-voltage type</em>.</li>
+  <li>International Electrotechnical Commission (IEC). (2010). <em>IEC 60832-1:2010 &amp; IEC 60832-2 — Live working: Insulating sticks and attachable devices</em>.</li>
+  <li>International Electrotechnical Commission (IEC). (2009). <em>IEC 61112:2009 (Ed. 2.0) — Live working: Electrical insulating blankets</em>.</li>
+  <li>International Electrotechnical Commission (IEC). (2009). <em>IEC 61111:2009 (Ed. 2.0) — Live working: Electrical insulating matting</em>.</li>
+  <li>International Electrotechnical Commission (IEC). (2002). <em>IEC 61229:1993/A2:2002 — Rigid protective covers for live working on a.c. installations</em>.</li>
+  <li>International Electrotechnical Commission (IEC). <em>IEC 61010-1 / IEC 61010-2-030 / IEC 61010-031 — Safety requirements for electrical equipment for measurement, control, and laboratory use</em>.</li>
+  <li>Kementerian Ketenagakerjaan Republik Indonesia. (2015). <em>Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja</em> (sebagaimana diubah dengan Permenaker No. 33 Tahun 2015).</li>
+  <li>Badan Standardisasi Nasional (BSN). (2020). <em>SNI 0225:2020 — Persyaratan Umum Instalasi Listrik (PUIL 2020)</em>.</li>
+  <li>International Organization for Standardization (ISO). (2018). <em>ISO 45001:2018 — Occupational health and safety management systems</em>.</li>
+  <li>Pemerintah Republik Indonesia. (2012). <em>Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3)</em>.</li>
+</ol>
+</details>
