@@ -8,7 +8,6 @@
 <ul>
   <li>ASTM International. <em>ASTM E10-23 (2023): Standard Test Method for Brinell Hardness of Metallic Materials</em>; <em>ASTM E18-25 (2025): Standard Test Methods for Rockwell Hardness of Metallic Materials</em>; <em>ASTM E92-23 (2023): Standard Test Methods for Vickers Hardness and Knoop Hardness of Metallic Materials</em>; <em>ASTM E384-22 (2022): Standard Test Method for Microindentation Hardness of Materials</em>; <em>ASTM E140-12b(2019)e1 / E140-26 (2026): Standard Hardness Conversion Tables for Metals</em>; dan <em>ASTM E23-23a (2023): Standard Test Methods for Notched Bar Impact Testing of Metallic Materials</em>.</li>
   <li>ISO. <em>ISO 6506-1:2014 (Brinell)</em>; <em>ISO 6508-1:2023 (Rockwell)</em>; <em>ISO 6507-1:2023 (Vickers)</em>; <em>ISO 148-1:2016 (Charpy pendulum impact test)</em>; dan <em>ISO/IEC 17025:2017 (General requirements for the competence of testing and calibration laboratories)</em>.</li>
-  <li>Biopdi &amp; ZwickRoell Technical References. <em>Rockwell, Brinell, Vickers Hardness Testing &amp; DAkkS Accreditation Calibration Standards</em>. https://biopdi.com/rockwell-hardness-test/</li>
 </ul>
 
 <details>
@@ -140,14 +139,14 @@
   <h4>Tujuan</h4><p>Menghitung ketebalan minimum pelat baja untuk uji Rockwell HRC, Brinell HBW, dan Vickers HV.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Aturan t ≥ 10 × d pada uji Brinell (ASTM E10-23 / ISO 6506-1:2014)</li>
+    <li>Aturan t ≥ 8 × h pada uji Brinell (ISO 6506-1:2014) atau pendekatan praktis t ≥ 10 × h (ASTM E10-23), bukan 10 × d</li>
     <li>Aturan t ≥ 10 × h pada uji Rockwell (ASTM E18-25 / ISO 6508-1:2023)</li>
     <li>Aturan t ≥ 1,5 × d_v pada uji Vickers (ISO 6507-1:2023)</li>
     <li>Gejala visual bekas indentasi tembus (<em>bulge/mark</em>) di sisi bawah spesimen</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Ketebalan spesimen t [mm]; kedalaman indentasi permanen Rockwell h [mm]; diameter bekas Brinell d [mm]; diagonal Vickers d_v [mm].</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketebalan spesimen t [mm]; kedalaman indentasi permanen Rockwell h [mm]; diameter bekas Brinell d [mm] dan kedalaman indentasi Brinell h = (D − √(D² − d²))/2 [mm]; diagonal Vickers d_v [mm].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Perkirakan kekerasan dan ukur ketebalan spesimen aktual. 2) Hitung syarat t_min sesuai standar metode. 3) Periksa sisi belakang spesimen setelah uji: jika ada tanda deformasi mengilap, hasil tidak sah dan wajib ganti ke beban/skala lebih kecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja dengan kekerasan HRC 40, kedalaman indentasi h ≈ 0,12 mm (karena h = (100 − 40) × 0,002 = 0,12 mm), sehingga syarat ketebalan minimum adalah t ≥ 1,2 mm. Latihan: hitung t_min untuk uji Brinell yang menghasilkan diameter indentasi d = 3,5 mm. (Rujukan: ASTM E10-23 (2023), Standard Test Method for Brinell Hardness of Metallic Materials; ISO 6508-1:2023, Metallic materials — Rockwell hardness test — Part 1: Test method).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja dengan kekerasan HRC 40, kedalaman indentasi h ≈ 0,12 mm (karena h = (100 − 40) × 0,002 = 0,12 mm), sehingga syarat ketebalan minimum adalah t ≥ 1,2 mm. Latihan: hitung kedalaman h dan t_min (8h ISO serta 10h ASTM) untuk uji Brinell bola D = 10 mm yang menghasilkan diameter indentasi d = 3,5 mm. (Rujukan: ASTM E10-23 (2023), Standard Test Method for Brinell Hardness of Metallic Materials; ISO 6508-1:2023, Metallic materials — Rockwell hardness test — Part 1: Test method).</p>
   <h4>Batas Cakupan</h4><p>Ketebalan lapisan pelapisan tipis dan gradien kekerasan dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4><p>Menentukan pemilihan skala superfisial Rockwell di Bab 6 jika spesimen tipis.</p>
   <h4>Kesalahan umum</h4><p>Menumpuk dua pelat tipis agar terlihat tebal—menyebabkan lendutan elastis dan hasil kekerasan jauh lebih rendah.</p>
@@ -185,7 +184,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kesejajaran (<em>parallelism</em>); sudut duduk <em>V-anvil</em>; <em>seating indentation</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Bersihkan permukaan <em>anvil</em> dan bagian bawah spesimen dengan kain bersih bebas serat. 2) Dudukkan sampel kokoh tanpa goyang saat ditekan jari. 3) Lakukan satu indentasi awal (<em>seating</em>) setelah mengganti <em>anvil</em> sebelum mulai mencatat data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu butir serpihan gerinda berdiameter 0,05 mm terjepit di bawah blok uji Rockwell akan melesatkan bacaan HRC turun hingga 8–12 poin akibat amblas elastis saat beban mayor diterapkan. Latihan: jelaskan mengapa dua <em>anvil</em> dengan permukaan bopeng tidak boleh dipakai untuk uji verifikasi. (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: spesimen poros panjang yang tidak disangga <em>jack rest</em> akan mengungkit saat pembebanan mayor dan menggeser dudukan <em>V-anvil</em> (analisis angka sensitivitas kotoran permukaan bawah disajikan khusus di Bab 15C). Latihan: jelaskan mengapa dua <em>anvil</em> dengan permukaan bopeng tidak boleh dipakai untuk uji verifikasi. (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials).</p>
   <h4>Batas Cakupan</h4><p>Koreksi matematis lengkungan silindris Rockwell disajikan terpisah di Bab 6.</p>
   <h4>Keterkaitan</h4><p>Mencegah kesalahan besar saat memverifikasi blok uji di Bab 10 dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memegang benda kerja miring dengan tangan kosong selama pembebanan mayor berlangsung.</p>
@@ -547,7 +546,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Ketebalan kritis t_c [mm]; rasio aman t/h ≥ 10.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Estimasi kekerasan dan ukur tebal t memakai mikrometer. 2) Cari skala dengan beban terbesar yang masih memenuhi t ≥ 10h. 3) Verifikasi tidak ada bekas tembus (<em>anvil mark</em>) di sisi bawah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pelat baja tahan karat <em>hard-rolled</em> setebal 0,40 mm dengan perkiraan 40 HRC menghasilkan h ≈ 0,012 mm di HR30N (perkiraan ~60 HR30N, h ≈ 0,040 mm), sehingga HR15N lebih aman karena t/h > 10. Latihan: pilih skala terbaik untuk pelat aluminium 0,8 mm lunak. (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pelat baja tahan karat <em>hard-rolled</em> setebal 0,40 mm dengan perkiraan 40 HRC (~60 HR30N) menghasilkan h ≈ 0,040 mm pada HR30N (t/h = 10, tepat di batas kritis), sehingga HR15N (~80 HR15N, h ≈ 0,020 mm, t/h = 20) jauh lebih aman. Latihan: pilih skala terbaik untuk pelat aluminium 0,8 mm lunak. (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup metode <em>cross-section microhardness</em> (dibahas di Bab 8).</p>
   <h4>Keterkaitan</h4><p>Mengurangi kesalahan efek <em>anvil</em> yang diperingatkan di Bab 2B dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memaksakan HR15N pada benda coran kasar padahal permukaan kasar akan mendominasi penetrasi dangkal.</p>
@@ -1523,7 +1522,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Matriks diagnosis akar masalah (<em>root-cause matrix</em>); bias proporsional vs konstan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Uji 3 blok standar (rendah, sedang, tinggi). 2) Amati apakah bias konstan sama di semua blok atau membesar di blok keras. 3) Gunakan matriks diagnosis untuk membedakan masalah indentor, gaya, atau skala optik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bias +0,2 HRC pada blok 25, +0,9 HRC pada blok 45, dan +2,1 HRC pada blok 62 merupakan pola klasik <strong>ujung kerucut intan aus/tumpul</strong> (bukan kesalahan gesekan gaya). Latihan: jika ketiga blok HBW (150, 300, 450 HBW) sama-sama membaca −4%, bagian mana yang paling mungkin bermasalah? (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials; ASTM E10-23 (2023), Standard Test Method for Brinell Hardness of Metallic Materials).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pola bias proporsional yang membesar di blok keras menandakan ujung kerucut intan aus/tumpul (lihat contoh numerik pada Bab 11C), sedangkan pergeseran persentase konstan di seluruh rentang Brinell atau Vickers menunjuk pada kesalahan kalibrasi skala optik atau beban. Latihan: jika ketiga blok HBW (150, 300, 450 HBW) sama-sama membaca −4%, bagian mana yang paling mungkin bermasalah? (Rujukan: ASTM E18-25 (2025), Standard Test Methods for Rockwell Hardness of Metallic Materials; ASTM E10-23 (2023), Standard Test Method for Brinell Hardness of Metallic Materials).</p>
   <h4>Batas Cakupan</h4><p>Tindakan perbaikan teknis internal merujuk pada manual OEM mesin.</p>
   <h4>Keterkaitan</h4><p>Sintesis dari materi kalibrasi dan inspeksi Bab 4, 10, dan 11.</p>
   <h4>Kesalahan umum</h4><p>Mengubah angka kalibrasi <em>software</em> untuk menyembunyikan gejala keausan fisik indentor.</p>
