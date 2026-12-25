@@ -9,6 +9,7 @@
   <li>ASM International. (1990). <em>ASM Handbook, Volume 1: Properties and Selection: Irons, Steels, and High-Performance Alloys</em>. ASM International.</li>
   <li>Ashby, M. F. (2016). <em>Materials Selection in Mechanical Design</em> (ed. ke-5). Butterworth-Heinemann. ISBN 978-0-08-100599-6.</li>
   <li>SAE International. (2018). <em>SAE J402: New Numbering System for Wrought or Rolled Steel</em>. SAE International.</li>
+  <li>Kou, S. (2020). <em>Welding Metallurgy</em> (ed. ke-3). John Wiley &amp; Sons. ISBN 978-1-119-52481-6. (Bab 16: Ekuivalen Karbon dan Mampu Las)</li>
 </ol>
 
 <h2>Daftar Bab Buku 34</h2>
@@ -56,7 +57,7 @@
     <li>Penguatan transformasi/dislokasi (martensit, bainit, dan pengerjaan dingin).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh keluarga baja di dunia, mulai dari baja bangunan murah hingga baja pesawat mahal, pada dasarnya adalah kombinasi cerdas dari keempat mekanisme penguatan tersebut.</p>
+  <p>Seluruh keluarga baja di dunia, mulai dari baja bangunan murah hingga baja pesawat mahal, dirancang dengan menggabungkan keempat mekanisme penguatan tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan Hall-Petch: $\sigma_y = \sigma_0 + k_y d^{-1/2}$ (penurunan ukuran butir $d$ menaikkan kekuatan sekaligus ketangguhan).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -156,8 +157,8 @@
   <ul>
     <li>Bab 1–3: fondasi baja, sistem penomoran AISI/SAE, dan baja karbon polos.</li>
     <li>Bab 4–7: efek unsur paduan, baja HSLA/TMCP, baja Q&amp;T struktural, dan baja karburisasi.</li>
-    <li>Bab 8–12: baja pegas, bantalan, baja perkakas, baja tahan cuaca/pipa, dan baja tahan karat.</li>
-    <li>Bab 13–18: baja tahan panas, mampu mesin, pengelasan singkat, studi kasus seleksi, latihan, dan glosarium.</li>
+    <li>Bab 8–11: baja pegas, bantalan, baja perkakas, baja tahan cuaca/pipa, dan baja tahan karat.</li>
+    <li>Bab 12–14: baja tahan panas, mampu mesin/manufaktur, dan integrasi seleksi; Bab 15–18: studi kasus seleksi, latihan, padanan lintas standar, dan glosarium.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Buku 34 menyatukan konsep transformasi las (Buku 32) dan <em>hardenability</em> (Buku 33) ke dalam pemahaman menyeluruh mengenai seluruh keluarga baja modern.</p>
@@ -498,7 +499,7 @@
 </details>
 <details>
 <summary><h3>C. Kromium (Cr), Molibdenum (Mo), dan Nikel (Ni)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Merangkum alasan mengapa trio Cr-Mo-Ni menjadi fondasi baja paduan struktural dan tahan korosi. Batas: Pendalaman korosi tahan karat dirangkum di Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Merangkum alasan mengapa trio Cr-Mo-Ni menjadi fondasi baja paduan struktural dan tahan korosi. Batas: Pendalaman korosi tahan karat dirangkum di Bab 11.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merangkum alasan mengapa trio Cr-Mo-Ni menjadi fondasi baja paduan struktural dan tahan korosi.</p>
@@ -516,7 +517,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Baja pipa uap pembangkit menggunakan <code>2,25Cr-1Mo</code> karena kromium menahan oksidasi dan molibdenum menjaga kekuatan terhadap mulur selama puluhan tahun. Latihan: kira-kira berapa kadar kromium minimum agar sebuah baja dapat digolongkan sebagai baja tahan karat (<em>stainless steel</em>)? Jawaban: sekitar 10,5% massa Cr.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pendalaman korosi tahan karat dirangkum di Bab 12.</p>
+  <p>Pendalaman korosi tahan karat dirangkum di Bab 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi penjelasan dasar bagi seri 41xx, 43xx, 51xx, dan 86xx. [Rujukan: Callister & Rethwisch (2018), Bab 11; Krauss (2015), Bab 1]</p>
   <h4>Kesalahan umum</h4>
@@ -1642,7 +1643,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ringkasan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek suhu ekstrem sebelum masuk ke aspek manufaktur (mampu mesin dan las) di Bab 13–14. [Rujukan: ASM Handbook Vol. 1 (1990); Ashby (2016)]</p>
+  <p>Menutup aspek suhu ekstrem sebelum masuk ke aspek mampu mesin serta manufaktur di Bab 13 dan integrasi seleksi di Bab 14. [Rujukan: ASM Handbook Vol. 1 (1990); Ashby (2016)]</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mengevaluasi kekuatan baja pada suhu ruang $25\,^\circ\text{C}$ untuk komponen luar ruang ekstrem.</p>
 </details>
@@ -2256,7 +2257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pola JIS: <code>SUP</code> = baja pegas, <code>SUJ</code> = baja bantalan, <code>SUS</code> = baja tahan karat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bantalan merek Eropa mencantumkan <code>100Cr6</code> sedangkan merek Jepang mencantumkan <code>SUJ2</code>, keduanya pada dasarnya sejawat dengan <code>AISI 52100</code>. Latihan: kode Jepang (JIS) apa yang setara dengan baja bantalan <code>AISI 52100</code>? Jawaban: <code>SUJ2</code>.</p>
+  <p>Bantalan merek Eropa mencantumkan <code>100Cr6</code> sedangkan merek Jepang mencantumkan <code>SUJ2</code>, keduanya merupakan padanan komposisi dekat untuk <code>AISI 52100</code>. Latihan: kode Jepang (JIS) apa yang setara dengan baja bantalan <code>AISI 52100</code>? Jawaban: <code>SUJ2</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Padanan bersifat pendekatan.</p>
   <h4>Keterkaitan</h4>
