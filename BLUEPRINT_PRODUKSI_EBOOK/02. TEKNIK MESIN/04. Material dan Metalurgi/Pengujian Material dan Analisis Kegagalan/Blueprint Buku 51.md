@@ -1,1285 +1,2015 @@
 <h1>SEM, EDS, dan Mikroskopi Lanjut</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin | Cabang 04. Material dan Metalurgi | Kelompok Pengujian Material dan Analisis Kegagalan | Blueprint Buku 51 | Cakupan 18 bab, 92 subbab | Bahasa Indonesia baku | Sistem satuan SI.</p>
-
-<p><strong>Batas Cakupan:</strong> Scanning electron microscope (SEM): prinsip, mode SE (topografi) dan BSE (komposisi); EDS: analisis unsur titik, line scan, mapping; TEM pengantar; AFM pengantar; pemilihan instrumen berdasarkan pertanyaan; artefak dan kesalahan interpretasi; contoh aplikasi: inklusi, lapisan, dan topografi permukaan patah (penafsiran morfologi patah ada di Buku 52 (Material dan Metalurgi)). TIDAK membahas metalografi optik (milik Buku 50 (Material dan Metalurgi)), dan tidak membahas analisis kimia dan XRD (milik Buku 55 (Material dan Metalurgi)).</p>
-
-<h2>Daftar Pustaka Utama</h2>
-<ul>
-<li><strong>Goldstein et al. (2018)</strong> — Joseph I. Goldstein, Dale E. Newbury, Joseph R. Michael, Nicholas W. M. Ritchie, John Henry J. Scott &amp; David C. Joy, <em>Scanning Electron Microscopy and X-Ray Microanalysis</em>, 4th ed., Springer, New York, 2018, ISBN 978-1-4939-6674-5.</li>
-<li><strong>Williams &amp; Carter (2009)</strong> — David B. Williams &amp; C. Barry Carter, <em>Transmission Electron Microscopy: A Textbook for Materials Science</em>, 2nd ed., Springer, New York, 2009, ISBN 978-0-387-76500-6.</li>
-<li><strong>ASM Handbook Vol. 10 (2019)</strong> — S. Lee Semiatin et al. (Ed.), <em>ASM Handbook, Volume 10: Materials Characterization</em>, ASM International, Materials Park, OH, 2019, ISBN 978-1-62708-181-8.</li>
-<li><strong>Eaton &amp; West (2010)</strong> — Peter Eaton &amp; Paul West, <em>Atomic Force Microscopy</em>, Oxford University Press, Oxford, 2010, ISBN 978-0-19-957045-4.</li>
-<li><strong>ASTM E1508-12a (2019)</strong> — ASTM International, <em>ASTM E1508-12a(2019): Standard Guide for Quantitative Analysis by Energy-Dispersive Spectroscopy</em>, West Conshohocken, PA, 2019.</li>
-</ul>
-
 <h2>Daftar Bab Buku 51</h2>
 
-<details>
-<summary><h2>Bab 1: Kedudukan Mikroskopi Lanjut dan Batas Resolusi</h2></summary>
-<p><strong>Catatan:</strong> Bab pengantar ini menjelaskan mengapa mata dan mikroskop optik terbentur batas difraksi cahaya sehingga elektron dan probe mekanis diperlukan.</p>
-<details>
-<summary><h3>A. Batas Difraksi Abbe dan Mengapa Elektron Diperlukan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 1 (Kedudukan Mikroskopi Lanjut dan Batas Resolusi): Fondasi fisika gelombang untuk seluruh Bab 2–14.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan secara kuantitatif batas resolusi mikroskop optik dibandingkan panjang gelombang elektron.</p>
-<h4>Poin bahasan</h4><p>Resolusi minimum mikroskop dibatasi difraksi gelombang. Untuk cahaya tampak (<code>λ ≈ 550 nm</code>) dan lensa minyak (<code>NA = 1,4</code>), batas resolusi teoritis terhenti di sekitar <code>200–240 nm</code> (<code>0,61 × 550 / 1,4 ≈ 239,6 nm</code>). Elektron yang dipercepat oleh tegangan <code>V</code> memiliki panjang gelombang de Broglie jauh lebih pendek sehingga mampu menembus skala nanometer.</p>
-<h4>Definisi &amp; notasi</h4><p>Persamaan Abbe: <code>d_min = 0,61 λ / NA</code>; panjang gelombang de Broglie non-relativistik: <code>λ ≈ 1,226 / √V</code> (<code>nm</code>, <code>V</code> dalam volt) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tentukan jenis gelombang dan energi sumber. 2. Hitung <code>λ</code> (koreksi relativistik wajib bila <code>V ≥ 100 kV</code>). 3. Bandingkan batas teoritis terhadap ukuran fitur target.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada <code>V = 20 kV</code>, <code>λ_e ≈ 0,0087 nm</code> (<code>~63.000×</code> lebih kecil dari cahaya hijau!). Di praktik SEM, aberasi lensa membatasi resolusi pada <code>~1–5 nm</code>, tetap <code>40–200×</code> lebih tajam dari optik. Latihan: berapa <code>λ_e</code> pada <code>V = 10 kV</code>? Jawaban: <code>1,226 / √10.000 = 0,0123 nm</code>.</p>
-<h4>Batas Cakupan</h4><p>Dasar pemilihan instrumen antara optik (Buku 50), SEM, TEM, dan AFM.</p>
-<h4>Keterkaitan</h4><p>Fondasi fisika gelombang untuk seluruh Bab 2–14.</p>
-<h4>Kesalahan umum</h4><p>Mengira perbesaran layar digital tinggi otomatis meningkatkan resolusi optik asli.</p>
-</details>
-<details>
-<summary><h3>B. Peta Perbandingan Instrumen: Optik, SEM, EDS, TEM, dan AFM</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 1 (Kedudukan Mikroskopi Lanjut dan Batas Resolusi): Peta besar yang merangkai SEM, EDS, TEM, dan AFM.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memetakan jenis informasi, skala resolusi, kedalaman fokus, dan kebutuhan preparasi tiap teknik mikroskopi.</p>
-<h4>Poin bahasan</h4><p>Tidak ada satu mikroskop yang unggul di segala hal. <strong>Optik</strong> cepat untuk struktur mikro makro (<code>μm–mm</code>); <strong>SEM</strong> unggul untuk topografi <code>3D</code> dan komposisi area mikro; <strong>EDS</strong> mengukur komposisi unsur lokal; <strong>TEM</strong> menembus struktur kisi atom (<code>&lt; 0,1 nm</code>); <strong>AFM</strong> mengukur tinggi permukaan nyata hingga skala sub-nanometer.</p>
-<h4>Definisi &amp; notasi</h4><p>Parameter pembanding utama: <em>resolusi lateral</em>, <em>kedalaman fokus (DOF)</em>, <em>sinyal keluaran</em>, dan <em>tebal sampel</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Definisikan pertanyaan analisis (morfologi, kimia, kristalografi, atau kekasaran <code>Z</code>). 2. Cocokkan ukuran fitur terhadap rentang resolusi instrumen. 3. Pastikan ketersediaan teknik preparasi sampel.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika ingin melihat endapan karbida <code>20 nm</code> di batas butir baja, mikroskop optik gagal; pilih <strong>SEM</strong> untuk distribusi permukaan atau <strong>TEM</strong> untuk struktur kristal endapan. Latihan: instrumen mana yang langsung memberi data kekasaran <code>Ra</code> pada skala <code>5 nm</code>? Jawaban: <strong>AFM</strong>.</p>
-<h4>Batas Cakupan</h4><p>Mengarahkan keputusan cepat sebelum Bab 15 (strategi pemilihan instrumen).</p>
-<h4>Keterkaitan</h4><p>Peta besar yang merangkai SEM, EDS, TEM, dan AFM.</p>
-<h4>Kesalahan umum</h4><p>Meminta uji TEM untuk mengukur panjang retak makro <code>20 mm</code> padahal cukup stereomikroskop.</p>
-</details>
-<details>
-<summary><h3>C. Kedalaman Fokus (<em>Depth of Field</em>) Tinggi pada SEM</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 1 (Kedudukan Mikroskopi Lanjut dan Batas Resolusi): Penting untuk citra fraktografi yang akan ditafsirkan pada Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan mengapa citra permukaan patah dan serbuk tampak tajam tiga dimensi di SEM.</p>
-<h4>Poin bahasan</h4><p>Mikroskop optik pada perbesaran <code>1.000×</code> memiliki kedalaman fokus kurang dari <code>1 μm</code> sehingga permukaan kasar tampak kabur. <strong>SEM</strong> memakai sudut divergensi berkas elektron yang sangat kecil (<code>α ≈ 2–10 mrad</code>), menghasilkan <strong>kedalaman fokus <code>100–500×</code> lebih besar</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Perkiraan DOF: <code>DOF ≈ d_resolusi / (2 · tan α)</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Perkecil bukaan <em>aperture</em> objektif (<code>α</code> turun). 2. Perbesar <em>working distance (WD)</em> bila diperlukan. 3. Catat kompromi turunnya arus berkas (<em>probe current</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <code>α = 5 mrad</code> dan ukuran piksel efektif <code>d = 0,2 μm</code>, maka <code>DOF ≈ 0,2 / (2 · 0,005) = 20 μm</code> (pada permukaan patah kasar, nilai praktis sering mencapai ratusan mikrometer saat perbesaran sedang). Latihan: bagaimana menaikkan DOF tanpa mengganti tegangan? Jawaban: memperbesar <em>WD</em> atau memperkecil diameter <em>aperture</em>.</p>
-<h4>Batas Cakupan</h4><p>Fokus hanya pada optika geometri berkas elektron.</p>
-<h4>Keterkaitan</h4><p>Penting untuk citra fraktografi yang akan ditafsirkan pada Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Menyetel <em>WD</em> terlalu pendek saat memotret permukaan patah curam sehingga separuh citra kabur.</p>
-</details>
-<details>
-<summary><h3>D. Skala Ukuran Fitur Teknik dari Milimeter ke Sub-Nanometer</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 1 (Kedudukan Mikroskopi Lanjut dan Batas Resolusi): Melengkapi verifikasi kualitas citra pada Bab 6 dan Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan fitur nyata logam dan polimer dengan rentang perbesaran efektif masing-masing alat.</p>
-<h4>Poin bahasan</h4><p>Rentang perbesaran berguna (<em>useful magnification</em>) ditentukan oleh resolusi instrumen dibandingkan batas resolusi mata manusia (<code>~0,1–0,2 mm</code>). Memperbesar citra melebihi batas ini hanya menghasilkan <strong>perbesaran kosong (empty magnification)</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Perbesaran berguna maksimum: <code>M_max ≈ 0,1 mm / d_instrumen</code> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Ketahui resolusi nyata alat (<code>d_instrumen</code>). 2. Hitung <code>M_max</code> agar tidak tertipu angka <code>100.000×</code> kosong. 3. Cantumkan selalu <em>scale bar</em> alih-alih hanya menulis perbesaran.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika SEM tungsten beroperasi dengan <code>d = 10 nm</code>, maka <code>M_max ≈ 100.000 nm / 10 nm = 10.000×</code>. Memotret pada <code>50.000×</code> hanya memperlebar buram! Latihan: berapa <code>M_max</code> untuk FE-SEM dengan <code>d = 1 nm</code>? Jawaban: <code>100.000×</code>.</p>
-<h4>Batas Cakupan</h4><p>Standar pelaporan citra mikroskop di industri dan akademik.</p>
-<h4>Keterkaitan</h4><p>Melengkapi verifikasi kualitas citra pada Bab 6 dan Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Menyimpan gambar tanpa <em>scale bar</em> sehingga ukuran objek mustahil diukur setelah dicetak.</p>
-</details>
-<details>
-<summary><h3>E. Batas Cakupan Buku 51 vs Buku 50, Buku 52, dan Buku 55</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 1 (Kedudukan Mikroskopi Lanjut dan Batas Resolusi): Menghubungkan erat dengan Buku 50, 52, dan 55.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menegaskan batas peran instrumen mikroskopi lanjut terhadap metalografi optik, fraktografi, dan XRD.</p>
-<h4>Poin bahasan</h4><p><strong>Buku 51</strong> membahas <strong>prinsip kerja, operasi, akuisisi sinyal, dan kendali artefak</strong> instrumen SEM, EDS, TEM, serta AFM. Metalografi optik konvensional dimiliki <strong>Buku 50</strong>, interpretasi mekanisme patah dimiliki <strong>Buku 52</strong>, dan uji kimia ruah/XRD dimiliki <strong>Buku 55</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Tiga sumbu pembeda: <em>prinsip alat</em> (Buku 51) vs <em>interpretasi kegagalan</em> (Buku 52) vs <em>difraksi ruah</em> (Buku 55) (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan Buku 51 untuk menyetel <code>kV</code>, <code>WD</code>, detektor <code>SE/BSE</code>, dan validasi <code>EDS</code>. 2. Gunakan Buku 52 untuk menentukan <em>cleavage</em> atau striasi lelah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh aplikasi inklusi di Bab 17 hanya menunjukkan cara membedakan kontras <code>BSE</code> dan puncak unsur <code>EDS</code>, bukan menyimpulkan akar kegagalan struktural penuh. Latihan: di buku mana <em>stacking fault</em> XRD ruah dibahas? Jawaban: Buku 55.</p>
-<h4>Batas Cakupan</h4><p>Penjaga fokus agar seluruh seri tidak tumpang tindih.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan erat dengan Buku 50, 52, dan 55.</p>
-<h4>Kesalahan umum</h4><p>Mencampuradukkan kesalahan setting instrumen SEM dengan bukti fisik kegagalan material.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 2: Arsitektur Kolom Elektron dan Sumber Elektron SEM</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan komponen utama kolom SEM dari senjata elektron hingga lensa elektromagnetik dan sistem vakum tinggi.</p>
-<details>
-<summary><h3>A. Perbandingan Sumber Elektron: Tungsten, LaB₆, dan FEG</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Arsitektur Kolom Elektron dan Sumber Elektron SEM): Memengaruhi kualitas sinyal SE/BSE di Bab 4 dan 5.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih jenis emitor elektron berdasarkan kecerahan (<em>brightness</em>), umur pakai, stabilitas arus, dan harga.</p>
-<h4>Poin bahasan</h4><p>Sumber elektron menentukan seberapa terang dan kecil berkas dapat difokuskan. <strong>Tungsten hairpin (<code>W</code>)</strong> murah dan tangguh tetapi kurang terang; <strong><code>LaB₆</code></strong> menawarkan kecerahan <code>10×</code> lebih tinggi; <strong>Field Emission Gun (<code>FEG</code>, Schottky atau Cold)</strong> menghasilkan berkas nano paling tajam untuk resolusi tinggi.</p>
-<h4>Definisi &amp; notasi</h4><p>Kecerahan berkas: <code>β = I_p / (A · Ω)</code> (<code>A/(cm²·sr)</code>); nilai tipikal <code>W ≈ 10⁵</code>, <code>LaB₆ ≈ 10⁶</code>, <code>FEG ≈ 10⁸–10⁹</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Sesuaikan target resolusi (<code>&gt; 10 nm</code> cukup <code>W</code>; <code>&lt; 2 nm</code> wajib <code>FEG</code>). 2. Evaluasi syarat vakum (<code>UHV</code> untuk <code>FEG</code>). 3. Cek biaya penggantian filamen tahunan.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk laboratorium QC rutin otomotif yang hanya mengecek lapisan cat dan inklusi <code>&gt; 1 μm</code>, <strong>tungsten</strong> sangat ekonomis. Untuk riset katalis nanopartikel <code>5 nm</code>, <strong>FEG-SEM</strong> wajib dipilih. Latihan: mengapa <code>FEG</code> tidak mudah dipakai pada vakum buruk? Jawaban: ion gas sisa merusak ujung tip ultra-tajamnya.</p>
-<h4>Batas Cakupan</h4><p>Dasar pemilihan perangkat keras laboratorium SEM.</p>
-<h4>Keterkaitan</h4><p>Memengaruhi kualitas sinyal SE/BSE di Bab 4 dan 5.</p>
-<h4>Kesalahan umum</h4><p>Menghidupkan filamen <code>LaB₆</code> tanpa menunggu tekanan vakum mencapai <code>&lt; 10⁻⁶ Torr</code>.</p>
-</details>
-<details>
-<summary><h3>B. Lensa Kondensor, Lensa Objektif, dan <em>Aperture</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Arsitektur Kolom Elektron dan Sumber Elektron SEM): Kunci pengoperasian SEM pada Bab 6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami peran lensa elektromagnetik dalam mengecilkan diameter berkas (<em>demagnification</em>) dan mengatur arus <em>probe</em>.</p>
-<h4>Poin bahasan</h4><p>Kolom SEM tidak memakai kaca, melainkan kumparan magnetik. <strong>Lensa kondensor</strong> mengecilkan berkas dan mengatur besar arus (<code>spot size</code>). <strong>Lensa objektif</strong> memfokuskan berkas tepat di permukaan sampel. <strong>Aperture</strong> memangkas sinar tepi untuk menekan aberasi sferis.</p>
-<h4>Definisi &amp; notasi</h4><p>Hubungan arus vs diameter titik ideal: <code>d_p ∝ √(I_p / β)</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pilih <em>spot size</em> kecil (<code>I_p</code> rendah) untuk resolusi <code>SE</code> maksimum. 2. Naikkan <em>spot size</em> (<code>I_p</code> tinggi) saat membutuhkan laju cacah <code>EDS</code> tinggi. 3. Pusatkan (<em>align</em>) <em>aperture</em> objektif sebelum memotret.</p>
-<h4>Contoh &amp; latihan</h4><p>Ketika beralih dari pemotretan <code>SE</code> resolusi tinggi ke peta <code>EDS</code>, menaikkan arus dari <code>50 pA</code> ke <code>1 nA</code> mempercepat akuisisi sinar-X hingga <code>20×</code>, tetapi diameter <em>probe</em> ikut melebar. Latihan: tanda visual <em>aperture</em> objektif belum terpusat saat memutar <em>focus knob</em>? Jawaban: gambar bergeser (<em>wobble</em>) ke kiri–kanan, bukan sekadar kabur–tajam.</p>
-<h4>Batas Cakupan</h4><p>Prinsip optika elektron praktis tanpa derivasi medan magnetik rumit.</p>
-<h4>Keterkaitan</h4><p>Kunci pengoperasian SEM pada Bab 6.</p>
-<h4>Kesalahan umum</h4><p>Mengabaikan <em>aperture wobble alignment</em> sehingga citra selalu kabur meski fokus optimal.</p>
-</details>
-<details>
-<summary><h3>C. Sistem Pemindaian (<em>Scan Coils</em>) dan Pembentukan Citra</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Arsitektur Kolom Elektron dan Sumber Elektron SEM): Berkaitan langsung dengan <em>frame integration</em> di Bab 6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan bagaimana berkas elektron disapu dalam pola <em>raster</em> untuk membentuk piksel citra digital.</p>
-<h4>Poin bahasan</h4><p>Kumparan defleksi (<em>scan coils</em>) menggerakkan berkas dari kiri ke kanan lalu turun baris demi baris (<em>raster</em>). Setiap titik <code>(x, y)</code> mencatat intensitas detektor selama <em>dwell time</em> tertentu. Rasio lebar sapuan di sampel terhadap lebar layar menghasilkan <em>perbesaran</em> (<code>M</code>).</p>
-<h4>Definisi &amp; notasi</h4><p>Perbesaran layar: <code>M = L_layar / L_sapuan</code>; waktu bingkai: <code>T_frame = N_x · N_y · t_dwell</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Atur resolusi piksel (<code>1024×768</code> atau <code>2048×1536</code>). 2. Pilih <code>t_dwell</code> cukup lama (<code>10–30 μs</code>) untuk menekan <em>noise</em>. 3. Hindari <em>charging</em> saat memindai sampel isolator.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk citra <code>1024 × 1024</code> piksel (<code>1.048.576</code> titik) dengan <code>t_dwell = 20 μs</code>, waktu tangkap satu bingkai murni sekitar <code>21,0 detik</code>. Latihan: jika lebar sapuan di sampel <code>50 μm</code> ditampilkan pada layar selebar <code>100 mm</code>, berapa perbesarannya? Jawaban: <code>100.000 / 50 = 2.000×</code>.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada proses digitalisasi <em>raster</em> dan <em>noise</em>.</p>
-<h4>Keterkaitan</h4><p>Berkaitan langsung dengan <em>frame integration</em> di Bab 6.</p>
-<h4>Kesalahan umum</h4><p>Menyimpan gambar buram akibat <em>scan speed</em> terlalu cepat tanpa <em>averaging</em>.</p>
-</details>
-<details>
-<summary><h3>D. Sistem Vakum Tinggi, <em>Low Vacuum</em>, dan <em>Environmental SEM</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Arsitektur Kolom Elektron dan Sumber Elektron SEM): Menghubungkan dengan teknik pencegahan <em>charging</em> di Bab 6 dan 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan kebutuhan tekanan ruang sampel antara logam konduktif dan sampel biologis/isolator lembap.</p>
-<h4>Poin bahasan</h4><p>Elektron cepat terserak oleh molekul udara sehingga kolom wajib bervakum tinggi (<code>10⁻⁵–10⁻⁷ Torr</code>). <strong>Mode Low Vacuum / VP-SEM</strong> memasukkan sedikit uap air atau nitrogen (<code>10–150 Pa</code>) di ruang sampel untuk menetralkan muatan listrik pada isolator tanpa pelapisan logam.</p>
-<h4>Definisi &amp; notasi</h4><p>Jarak bebas rata-rata elektron berkorelasi terbalik dengan tekanan gas <code>P</code> (<code>λ_mfp ∝ 1 / P</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <em>High Vacuum</em> untuk logam bersih dan resolusi tertinggi. 2. Pilih <em>Low Vacuum</em> untuk polimer, keramik, atau fosil tanpa <em>sputter coat</em>. 3. Gunakan detektor <code>GSED</code> atau <code>BSE</code> yang kompatibel tekanan rendah.</p>
-<h4>Contoh &amp; latihan</h4><p>Dalam mode <em>VP-SEM</em> (<code>50 Pa</code>), ion positif gas sisa tertarik ke permukaan polimer bermuatan negatif sehingga citra stabil tanpa <em>charging</em>, tetapi resolusi dan akurasi titik <code>EDS</code> sedikit menurun akibat efek <em>skirt</em> berkas. Latihan: mengapa detektor <em>Everhart-Thornley</em> biasa tidak dinyalakan penuh pada mode <em>VP</em>? Jawaban: tegangan tinggi kolektor (<code>+10 kV</code>) memicu loncatan busur listrik (<em>arcing</em>) di gas.</p>
-<h4>Batas Cakupan</h4><p>Panduan pemilihan atmosfer ruang sampel.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan dengan teknik pencegahan <em>charging</em> di Bab 6 dan 16.</p>
-<h4>Kesalahan umum</h4><p>Memasukkan sampel berminyak/basah ke ruang vakum tinggi sehingga mengontaminasi kolom.</p>
-</details>
-<details>
-<summary><h3>E. Aberasi Utama: Sferis, Kromatik, dan Astigmatisme</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Arsitektur Kolom Elektron dan Sumber Elektron SEM): Diperlukan sebelum akuisisi citra resolusi tinggi Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali ciri visual cacat optika elektron dan cara koreksinya lewat <em>stigmator</em>.</p>
-<h4>Poin bahasan</h4><p>Lensa elektromagnetik memiliki cacat bawaan: <strong>aberasi sferis (<code>C_s</code>)</strong> memfokuskan sinar tepi terlalu pendek; <strong>aberasi kromatik (<code>C_c</code>)</strong> muncul karena sebaran energi elektron; <strong>astigmatisme</strong> menarik berkas bulat menjadi elips sehingga citra memanjang ke arah tertentu.</p>
-<h4>Definisi &amp; notasi</h4><p>Ukuran kontribusi aberasi: <code>d_s = 0,5 C_s α³</code>, <code>d_c = C_c (ΔE / E₀) α</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Kurangi <code>α</code> untuk menekan <code>d_s</code> secara kubik! 2. Naikkan <code>E₀</code> agar <code>ΔE/E₀</code> mengecil (menekan <code>d_c</code>). 3. Putar <em>stigmator X–Y</em> hingga fitur tampak bulat tajam saat fokus.</p>
-<h4>Contoh &amp; latihan</h4><p>Memotong sudut <code>α</code> separuhnya saja menurunkan aberasi sferis <strong><code>d_s</code> sebesar <code>8×</code></strong> (<code>0,5³ = 0,125</code>)! Sebaliknya, astigmatisme tidak bisa dihilangkan oleh <em>focus knob</em> saja; ciri khasnya adalah arah tarikan garis memutar <code>90°</code> ketika melewati titik fokus (<em>underfocus → overfocus</em>). Latihan: komponen mana yang dikoreksi rutin oleh operator setiap kali ganti sampel? Jawaban: <em>astigmatisme</em> (via <em>stigmator</em>).</p>
-<h4>Batas Cakupan</h4><p>Diagnosa visual dan koreksi cepat di konsol SEM.</p>
-<h4>Keterkaitan</h4><p>Diperlukan sebelum akuisisi citra resolusi tinggi Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Mengira astigmatisme adalah getaran lantai dan membiarkan gambar tampak miring kabur.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 3: Interaksi Elektron dengan Materi dan Volume Interaksi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjadi jantung fisika SEM/EDS: bagaimana elektron menembus, kehilangan energi, dan membangkitkan sinyal <code>SE</code>, <code>BSE</code>, serta sinar-X.</p>
-<details>
-<summary><h3>A. Bentuk Volume Interaksi Berbentuk Tetes Air (<em>Teardrop</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Dipakai langsung dalam pemilihan <code>kV</code> EDS (Bab 8) dan koreksi lapisan tipis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami bagaimana hamburan elastis dan inelastis membentuk ruang sebaran elektron di bawah permukaan.</p>
-<h4>Poin bahasan</h4><p>Saat berkas elektron menghantam sampel, elektron mengalami ribuan tumbukan. <strong>Hamburan elastis</strong> (oleh inti atom) membelokkan arah tanpa hilang banyak energi; <strong>hamburan inelastis</strong> (oleh elektron atom) menyerap energi hingga berhenti. Material <strong><code>Z</code> rendah</strong> menghasilkan bentuk <em>teardrop</em> dalam; <strong><code>Z</code> tinggi</strong> menghasilkan bentuk setengah bola dangkal.</p>
-<h4>Definisi &amp; notasi</h4><p>Kedalaman penetrasi Kanaya–Okayama: <code>R_KO (μm) = 0,0276 · A · E₀^1,67 / (Z^0,89 · ρ)</code> (<code>E₀</code> dalam <code>keV</code>, <code>ρ</code> dalam <code>g/cm³</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Catat <code>A</code>, <code>Z</code>, <code>ρ</code> rata-rata material. 2. Masukkan tegangan percepatan <code>E₀</code> (<code>keV</code>). 3. Bandingkan <code>R_KO</code> terhadap ketebalan lapisan tipis atau ukuran inklusi.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada <strong>baja (<code>Fe</code>, <code>A=55,85, Z=26, ρ=7,87</code>)</strong> dengan <strong><code>E₀ = 20 keV</code></strong>: <code>R_KO ≈ 0,0276 × 55,85 × 148,9 / (18,17 × 7,87) ≈ 1,60 μm</code>. Pada <strong>aluminium (<code>Al</code>, <code>A=26,98, Z=13, ρ=2,70</code>)</strong>, <code>R_KO ≈ 4,2 μm</code>! Latihan: mengapa <code>E₀ = 20 keV</code> tidak cocok untuk mengukur lapisan tipis <code>TiN</code> setebal <code>0,5 μm</code>? Jawaban: elektron menembus jauh melewati lapisan hingga substrat.</p>
-<h4>Batas Cakupan</h4><p>Fondasi fisika penentuan <code>kV</code> pada seluruh pengukuran SEM/EDS.</p>
-<h4>Keterkaitan</h4><p>Dipakai langsung dalam pemilihan <code>kV</code> EDS (Bab 8) dan koreksi lapisan tipis.</p>
-<h4>Kesalahan umum</h4><p>Menganggap sinyal EDS hanya berasal dari satu titik nol di permukaan.</p>
-</details>
-<details>
-<summary><h3>B. Peta Zona Keluaran Sinyal: <code>SE</code>, <code>BSE</code>, dan Sinar-X Karakteristik</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Menghubungkan Bab 4, Bab 5, dan Bab 7.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan kedalaman asal sinyal <em>Secondary Electrons</em>, <em>Backscattered Electrons</em>, dan sinar-X.</p>
-<h4>Poin bahasan</h4><p>Meski volume interaksi bisa sedalam <code>1–4 μm</code>, tidak semua sinyal berhasil lolos keluar. <strong><code>SE</code></strong> berenergi sangat rendah (<code>&lt; 50 eV</code>) sehingga hanya lolos dari <strong><code>~5–50 nm</code> paling atas</strong>. <strong><code>BSE</code></strong> berenergi tinggi sehingga lolos dari kedalaman <code>~0,1–0,3 R_KO</code>. <strong>Sinar-X karakteristik</strong> menembus hampir seluruh volume interaksi.</p>
-<h4>Definisi &amp; notasi</h4><p>Hierarki resolusi lateral: <strong><code>SE</code> &gt; <code>BSE</code> &gt; Sinar-X (<code>EDS</code>)</strong> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>SE</code> untuk tepi tajam permukaan. 2. Gunakan <code>BSE</code> untuk membedakan fasa <code>Z</code> rata-rata. 3. Pastikan diameter partikel <code>&gt; 1–2 μm</code> untuk kuantifikasi <code>EDS</code> bebas sinyal substrat.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika menganalisis partikel oksida <code>200 nm</code> di atas baja pada <code>20 kV</code>, citra <strong><code>SE</code></strong> tampak tajam, namun spektrum <strong><code>EDS</code></strong> justru didominasi puncak <strong><code>Fe</code></strong> dari substrat baja di bawahnya! Latihan: sinyal mana yang paling dangkal asalnya? Jawaban: <strong>Secondary Electrons (<code>SE</code>)</strong> (selain elektron Auger).</p>
-<h4>Batas Cakupan</h4><p>Pemahaman asal sinyal untuk mencegah salah tafsir komposisi.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan Bab 4, Bab 5, dan Bab 7.</p>
-<h4>Kesalahan umum</h4><p>Mengukur komposisi nanopartikel dengan EDS pada <code>20 kV</code> dan melaporkan unsur substrat sebagai isi partikel.</p>
-</details>
-<details>
-<summary><h3>C. Pengaruh Tegangan Percepatan (<code>E₀</code>) terhadap Resolusi dan Penetrasi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Rujukan utama untuk prosedur Bab 6 dan Bab 8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyeimbangkan resolusi permukaan, rasio <em>edge effect</em>, dan eksitasi puncak sinar-X saat menyetel <code>kV</code>.</p>
-<h4>Poin bahasan</h4><p>Menaikkan <strong><code>E₀</code></strong> memang mengecilkan ukuran berkas ideal dan memampukan eksitasi kulit atom dalam (<code>Kα</code> unsur berat), tetapi <strong>memperbesar volume interaksi secara drastis</strong> (<code>∝ E₀^1,67</code>). Akibatnya, detail permukaan tipis justru hilang tenggelam dan <em>charging</em> memburuk pada isolator.</p>
-<h4>Definisi &amp; notasi</h4><p>Rasio penetrasi saat <code>E₀</code> turun dari <code>20</code> ke <code>5 keV</code>: <code>(5 / 20)^1,67 ≈ 0,099</code> (<code>~10×</code> lebih dangkal!) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <strong><code>1–5 kV</code></strong> untuk detail permukaan polimer, nanolapisan, dan meminimalkan <em>charging</em>. 2. Gunakan <strong><code>15–20 kV</code></strong> untuk EDS rutin logam (rasio <em>overvoltage</em> <code>U = E₀ / E_c ≈ 2–3</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja <code>SS 316L</code> (<code>E_c Fe Kα = 7,11 keV</code>), tegangan <code>20 kV</code> memberi <em>overvoltage</em> <code>U = 20 / 7,11 = 2,81</code> yang optimal untuk EDS. Namun untuk memotret pori membran polimer <code>50 nm</code>, turun ke <strong><code>2 kV</code></strong> menampilkan detail tajam tanpa menembus pori. Latihan: berapa rasio penetrasi jika <code>E₀</code> dinaikkan dari <code>10 kV</code> ke <code>20 kV</code>? Jawaban: <code>2^1,67 ≈ 3,18×</code> lebih dalam.</p>
-<h4>Batas Cakupan</h4><p>Aturan praktis pemilihan <code>kV</code> sesuai tujuan.</p>
-<h4>Keterkaitan</h4><p>Rujukan utama untuk prosedur Bab 6 dan Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Memakai <code>20 kV</code> untuk segala jenis sampel secara otomatis tanpa berpikir.</p>
-</details>
-<details>
-<summary><h3>D. Energi <em>Crossover</em> <code>E₂</code> dan Fenomena <em>Charging</em> pada Isolator</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Terkait erat dengan artefak <em>charging</em> Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan kapan elektron yang datang sama dengan elektron yang keluar sehingga isolator bebas muatan.</p>
-<h4>Poin bahasan</h4><p>Koefisien emisi elektron total <strong><code>δ + η</code></strong> (gabungan <code>SE + BSE</code>) bergantung pada <code>E₀</code>. Pada tegangan sangat rendah (<code>E₀ ≈ 0,5–2 kV</code>, titik <em>crossover</em> <code>E₂</code>), <strong>jumlah elektron keluar menyamai elektron masuk (<code>δ + η = 1</code>)</strong>, sehingga sampel isolator tetap netral tanpa pelapisan logam.</p>
-<h4>Definisi &amp; notasi</h4><p>Kondisi netral muatan: <code>δ + η = 1</code> pada <code>E₀ = E₂</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Turunkan <code>E₀</code> perlahan menuju <code>1–2 kV</code> pada <em>FE-SEM</em>. 2. Bila layar mulai bergaris putih terang (muatan negatif), turunkan <code>kV</code> lagi. 3. Jika tetap bermuatan, pakai <em>Low Vacuum</em> atau <em>sputter coating</em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sampel keramik <code>Al₂O₃</code> tanpa lapis karbon, <code>E₀ = 15 kV</code> membuat permukaan bermuatan negatif kuat hingga citra putih menyilaukan dan melenceng. Menurunkan ke <strong><code>1,2 kV</code></strong> menstabilkan citra jernih seketika! Latihan: apa yang terjadi bila <code>δ + η &lt; 1</code> pada sampel isolator? Jawaban: permukaan menumpuk muatan negatif (<em>negative charging</em>).</p>
-<h4>Batas Cakupan</h4><p>Solusi fisika langsung untuk mencitrakan sampel non-konduktif.</p>
-<h4>Keterkaitan</h4><p>Terkait erat dengan artefak <em>charging</em> Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Menaikkan tegangan <code>kV</code> saat melihat isolator menyala putih, yang justru memperparah muatan.</p>
-</details>
-<details>
-<summary><h3>E. Simulasi Monte Carlo (CASINO) sebagai Alat Verifikasi Kedalaman</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Mendukung studi kasus lapisan tipis di Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan simulasi lintasan elektron bebas untuk memperkirakan kedalaman sinyal sebelum menguji sampel berlapis.</p>
-<h4>Poin bahasan</h4><p>Untuk sistem berlapis atau partikel kompleks, rumus <code>R_KO</code> hanya memberi perkiraan kasar. Perangkat lunak simulasi <em>Monte Carlo</em> seperti <strong>CASINO</strong> menghitung ribuan lintasan elektron acak guna memvisualisasikan sebaran energi dan asal sinar-X secara akurat.</p>
-<h4>Definisi &amp; notasi</h4><p>Input utama: <em>ketebalan tiap lapis</em>, <em>komposisi kimia</em>, <code>E₀</code>, <em>sudut kemiringan</em>, dan <em>jumlah elektron</em> (<code>≥ 10.000</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Bangun model struktur lapisan sampel. 2. Uji beberapa nilai <code>E₀</code> (<code>5, 10, 15, 20 kV</code>). 3. Pilih <code>E₀</code> tertinggi yang sinar-X substratnya masih <code>&lt; 1–5%</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Saat menguji lapisan krom (<code>Cr</code>) <code>200 nm</code> di atas baja karbon, simulasi menunjukkan <code>20 kV</code> didominasi oleh substrat <code>Fe</code>, sedangkan <strong><code>5 kV</code></strong> menahan <code>&gt; 95%</code> energi interaksi tetap di dalam lapisan <code>Cr</code>. Latihan: mengapa simulasi memakai puluhan ribu elektron? Jawaban: menekan fluktuasi statistik distribusi ruang.</p>
-<h4>Batas Cakupan</h4><p>Pengantar praktis verifikasi komputasi tanpa perlu membuat kode sendiri.</p>
-<h4>Keterkaitan</h4><p>Mendukung studi kasus lapisan tipis di Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menebak ketebalan aman lapisan tipis hanya dari tampilan warna foto.</p>
-</details>
-<details>
-<summary><h3>F. Hamburan Balik pada Permukaan Miring (<em>Tilt</em>) dalam <code>SEM</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 3 (Interaksi Elektron dengan Materi dan Volume Interaksi): Menghubungkan langsung ke syarat <code>70°</code> <code>EBSD</code> di Bab 10.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami pergeseran arah keluarnya <code>BSE</code> dan perubahan bentuk volume interaksi saat sampel dimiringkan.</p>
-<h4>Poin bahasan</h4><p>Ketika panggung sampel dimiringkan tinggi (mis. <code>45°–70°</code>, seperti pada <strong><code>EBSD</code></strong>), volume interaksi menjadi <strong>asimetris miring ke depan</strong> dan koefisien <strong><code>η</code></strong> meningkat tajam mendekati <code>1</code>. Elektron memantul ke arah depan (<em>forward scattering</em>), sangat memperbesar efisiensi sinyal difraksi!</p>
-<h4>Definisi &amp; notasi</h4><p>Arah pantul dominan: sudut keluar mendekati sudut pantul cermin (<em>specular-like</em>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Manfaatkan <em>tilt <code>70°</code></em> saat menjalankan <code>EBSD</code>. 2. Waspadai pergeseran titik fokus dan pembengkakan <em>spot</em> vertikal (memanjang <code>1 / cos θ</code>!).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada kemiringan <code>70°</code>, <code>1 / cos 70° ≈ 2,92</code>, sehingga jejak berkas bulat di layar terentang menjadi elips <strong><code>~3×</code> lebih panjang</strong> sepanjang sumbu <em>tilt</em>! Latihan: mengapa perangkat lunak memiliki fitur <strong><code>tilt correction</code></strong> saat mengukur jarak pada sampel miring? Jawaban: mengompensasi pemendekan proyeksi vertikal akibat sudut <code>cos θ</code>.</p>
-<h4>Batas Cakupan</h4><p>Melengkapi teori volume interaksi Bab 3 dengan kondisi miring.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan langsung ke syarat <code>70°</code> <code>EBSD</code> di Bab 10.</p>
-<h4>Kesalahan umum</h4><p>Mengukur dimensi vertikal langsung pada foto miring <code>60°</code> tanpa mengaktifkan <em>tilt correction</em>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 4: Mode Secondary Electrons (SE) dan Kontras Topografi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas cara kerja detektor <code>SE</code> dan cara membaca terang–gelap permukaan sebagai bentuk tiga dimensi yang akurat.</p>
-<details>
-<summary><h3>A. Mekanisme Detektor <em>Everhart–Thornley</em> (ETD)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 4 (Mode Secondary Electrons (SE) dan Kontras Topografi): Pembanding langsung bagi detektor <em>in-lens</em> dan <em>BSE</em>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan bagaimana elektron berenergi rendah ditarik, dipercepat, dan diubah menjadi sinyal listrik.</p>
-<h4>Poin bahasan</h4><p>Detektor <strong>Everhart–Thornley (<code>ETD</code>)</strong> memiliki sangkar logam (<em>Faraday cage</em>) bermuatan positif lemah (<code>+200–300 V</code>) untuk menarik <strong><code>SE</code></strong> yang berbelok ke segala arah. Di dalamnya, elektron dipercepat oleh <code>+10–12 kV</code> menuju sintilator sehingga memancarkan kilatan cahaya yang diperkuat oleh <em>photomultiplier tube (PMT)</em>.</p>
-<h4>Definisi &amp; notasi</h4><p>Rentang energi <code>SE</code>: <code>&lt; 50 eV</code> (puncak distribusi <code>~2–5 eV</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan <em>collector bias</em> positif untuk mode <code>SE</code>. 2. Ubah bias menjadi negatif (<code>-50 V</code>) bila hanya ingin menolak <code>SE</code> dan menangkap <code>BSE</code> arah garis lurus. 3. Atur <em>brightness/contrast</em> agar tidak <em>clipping</em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Posisi fisik <code>ETD</code> di salah satu sisi ruang sampel menghasilkan efek pencahayaan samping alami: sisi yang menghadap detektor tampak terang, sedangkan sisi belakang tampak gelap berbayang! Latihan: mengapa <code>SE</code> dari balik lekukan masih bisa sampai ke detektor? Jawaban: medan listrik positif sangkar membelokkan lintasan <code>SE</code> berenergi rendah.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada prinsip deteksi <code>SE</code> standar.</p>
-<h4>Keterkaitan</h4><p>Pembanding langsung bagi detektor <em>in-lens</em> dan <em>BSE</em>.</p>
-<h4>Kesalahan umum</h4><p>Menghidupkan <code>ETD</code> dengan tegangan bias terlalu tinggi saat mode <em>Low Vacuum</em>.</p>
-</details>
-<details>
-<summary><h3>B. Klasifikasi <code>SE1</code>, <code>SE2</code>, dan <code>SE3</code> serta Dampaknya pada Ketajaman</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 4 (Mode Secondary Electrons (SE) dan Kontras Topografi): Dasar penggunaan detektor <em>In-Lens</em> pada <code>FE-SEM</code>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan elektron sekunder sejati di titik impact dari elektron sekunder pengiring akibat <code>BSE</code>.</p>
-<h4>Poin bahasan</h4><p>Tidak semua <code>SE</code> beresolusi nano. <strong><code>SE1</code></strong> dibangkitkan langsung oleh berkas primer di titik jatuh (resolusi sangat tajam). <strong><code>SE2</code></strong> dibangkitkan oleh <strong><code>BSE</code></strong> saat keluar kembali agak jauh dari titik jatuh (mengaburkan tepi). <strong><code>SE3</code></strong> muncul akibat <code>BSE</code> menabrak dinding ruang sampel.</p>
-<h4>Definisi &amp; notasi</h4><p>Kontribusi sinyal: <code>I_SE,total = I_SE1 + I_SE2 + I_SE3</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan detektor <strong>In-Lens / TLD</strong> untuk menangkap dominasi <strong><code>SE1</code></strong> resolusi nano. 2. Gunakan <strong><code>ETD</code></strong> untuk tampilan topografi makro yang terasa alami dan berbayang.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sampel logam <code>Z</code> tinggi seperti emas (<code>Au</code>), nilai <code>η</code> (<code>BSE</code>) besar sehingga porsi <strong><code>SE2</code></strong> dominan pada <code>ETD</code>; pada <strong><code>In-Lens</code></strong>, <em>filter</em> optika kolom menyaring <strong><code>SE1</code></strong> langsung sehingga tekstur butir nano tampak sangat jernih! Latihan: tipe <code>SE</code> mana yang memiliki resolusi lateral paling baik? Jawaban: <strong><code>SE1</code></strong>.</p>
-<h4>Batas Cakupan</h4><p>Pemahaman mendalam asal ketajaman citra resolusi tinggi.</p>
-<h4>Keterkaitan</h4><p>Dasar penggunaan detektor <em>In-Lens</em> pada <code>FE-SEM</code>.</p>
-<h4>Kesalahan umum</h4><p>Mengharapkan <code>ETD</code> konvensional bebas latar <code>SE2</code> pada sampel paduan <code>W</code> atau <code>Au</code>.</p>
-</details>
-<details>
-<summary><h3>C. Efek Tepi (<em>Edge Effect</em>) dan Sudut Kemiringan Permukaan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 4 (Mode Secondary Electrons (SE) dan Kontras Topografi): Sangat berguna saat menyiapkan citra fraktografi Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan mengapa sudut tajam, jarum, dan tepi retak selalu menyala putih terang pada citra <code>SE</code>.</p>
-<h4>Poin bahasan</h4><p>Semakin miring permukaan terhadap berkas (<code>θ</code> meningkat), semakin panjang lintasan elektron berada di zona dangkal (<code>5–50 nm</code>) sehingga <strong><code>SE</code> yang lolos melonjak tajam</strong>. Di sudut lancip, elektron keluar dari dua sisi sekaligus sehingga tepi tampak menyala putih (<em>edge effect</em>).</p>
-<h4>Definisi &amp; notasi</h4><p>Hubungan sudut kemiringan: <code>δ(θ) ≈ δ₀ / cos θ</code> (valid hingga sudut curam sedang) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Manfaatkan efek tepi untuk menonjolkan retak mikro atau step tipis. 2. Waspadai kejenuhan putih (<em>white clipping</em>) dengan menurunkan <em>contrast</em> atau <code>kV</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika permukaan miring <code>60°</code> (<code>cos 60° = 0,5</code>), emisi <code>SE</code> meningkat kira-kira <strong><code>2×</code> lebih terang</strong> dibanding permukaan datar <code>0°</code>! Latihan: apakah terang putih di tepi retak pada mode <code>SE</code> berarti ada unsur berat di tepi tersebut? Jawaban: tidak, itu murni efek geometri topografi (<em>edge effect</em>).</p>
-<h4>Batas Cakupan</h4><p>Kunci membaca citra topografi <code>SE</code> tanpa salah tafsir kimia.</p>
-<h4>Keterkaitan</h4><p>Sangat berguna saat menyiapkan citra fraktografi Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Menafsirkan garis terang di tepi retakan <code>SE</code> sebagai segregasi unsur berat.</p>
-</details>
-<details>
-<summary><h3>D. Pencitraan Resolusi Tinggi dengan Detektor <em>In-Lens</em> (<code>TLD</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 4 (Mode Secondary Electrons (SE) dan Kontras Topografi): Terkait langsung dengan protokol keselamatan operasi Bab 6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengoptimalkan jarak kerja pendek (<code>WD = 2–5 mm</code>) dan <code>kV</code> rendah untuk menangkap tekstur nano.</p>
-<h4>Poin bahasan</h4><p>Detektor <strong><code>In-Lens</code></strong> (di dalam lensa objektif) menangkap elektron berenergi rendah yang terisap balik oleh medan magnet kuat lensa. Pada jarak kerja sangat pendek (<code>WD = 2–5 mm</code>), efisiensi tangkap <strong><code>SE1</code></strong> mencapai puncak sehingga detail pori <code>&lt; 5 nm</code> terlihat tajam.</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat tipikal <code>In-Lens</code>: <code>WD ≈ 2–5 mm</code>, <code>E₀ ≈ 1–5 kV</code>, permukaan relatif datar (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Turunkan sampel dari permukaan kasar sebelum menggeser <code>WD</code> ke <code>&lt; 5 mm</code> (risiko tabrakan!). 2. Fokuskan ulang dan setel <em>stigmator</em>. 3. Matikan <code>In-Lens</code> bila menguji sampel magnetik kuat.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada nanopartikel katalis <code>Pt/C</code>, <code>ETD</code> di <code>WD = 10 mm</code> hanya menampakkan gumpalan kabur, sedangkan <strong><code>In-Lens</code> pada <code>WD = 3 mm, 2 kV</code></strong> memisahkan tiap bulatan <strong><code>Pt</code> (<code>3–5 nm</code>)</strong> secara jelas! Latihan: bahaya mekanis terbesar saat memakai mode <code>In-Lens</code>? Jawaban: <strong>tabrakan sampel kasar dengan moncong lensa objektif</strong>.</p>
-<h4>Batas Cakupan</h4><p>Prosedur aman pencitraan resolusi nano.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan protokol keselamatan operasi Bab 6.</p>
-<h4>Kesalahan umum</h4><p>Menaikkan panggung sampel terlalu cepat ke <code>WD = 2 mm</code> pada sampel patah bergerigi.</p>
-</details>
-<details>
-<summary><h3>E. Keterbatasan <code>SE</code> untuk Membaca Tinggi Mutlak (<code>Z</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 4 (Mode Secondary Electrons (SE) dan Kontras Topografi): Menjadi jembatan alami menuju Bab 14 (AFM).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan bahwa intensitas <code>SE</code> adalah bayangan kualitatif, bukan data ketinggian terkalibrasi.</p>
-<h4>Poin bahasan</h4><p>Meskipun citra <code>SE</code> tampak sangat <code>3D</code>, nilai piksel gelap–terangnya dipengaruhi oleh kemiringan, bayangan detektor, dan sedikit efek komposisi. Oleh sebab itu, <code>SE</code> <strong>tidak dapat langsung diukur</strong> untuk tinggi step nanometer tanpa metode <em>stereo pair</em> atau <strong>AFM</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Perbedaan utama: <code>SE</code> → citra intensitas <code>I(x, y)</code> vs <code>AFM</code> → peta tinggi kuantitatif <code>Z(x, y)</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>SE</code> untuk inspeksi visual cepat morfologi. 2. Gunakan <strong>potongan silang (<code>cross-section</code>)</strong> atau <strong>AFM</strong> (Bab 14) untuk ketebalan atau kekasaran <code>Ra</code> eksak.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk mengukur tinggi tonjolan <code>40 nm</code> pada wafer silikon, mengukur panjang bayangan <code>SE</code> sangat rawan galat. <strong>AFM</strong> langsung memberi angka <code>40,2 ± 0,8 nm</code>. Latihan: teknik mana dalam SEM jika tetap ingin profil <code>3D</code> kuantitatif? Jawaban: <em>stereo-pair photogrammetry</em> dari dua sudut <em>tilt</em> berbeda.</p>
-<h4>Batas Cakupan</h4><p>Penjelasan batas kuantifikasi citra <code>SE</code>.</p>
-<h4>Keterkaitan</h4><p>Menjadi jembatan alami menuju Bab 14 (AFM).</p>
-<h4>Kesalahan umum</h4><p>Melaporkan angka kekasaran permukaan <code>Ra</code> langsung dari nilai abu-abu foto <code>SE</code>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 5: Mode Backscattered Electrons (BSE) dan Kontras Komposisi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas fisika hamburan balik elektron sebagai kompas fasa kimia (<code>Z</code>-contrast) untuk membedakan inklusi, endapan, dan lapisan.</p>
-<details>
-<summary><h3>A. Hubungan Koefisien Hamburan Balik (<code>η</code>) dengan Nomor Atom (<code>Z</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 5 (Mode Backscattered Electrons (BSE) dan Kontras Komposisi): Terhubung langsung dengan Bab 17 (inklusi &amp; lapisan).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan mengapa daerah kaya unsur berat menyala lebih terang pada citra <code>BSE</code>.</p>
-<h4>Poin bahasan</h4><p>Elektron primer yang mendekati inti atom bermuatan besar mengalami tolakan Coulomb kuat sehingga lebih mungkin memantul kembali keluar sebagai <strong><code>BSE</code></strong>. Semakin tinggi <strong>nomor atom (<code>Z</code>)</strong>, semakin besar fraksi pantul <strong><code>η</code></strong>, sehingga area tersebut tampak terang di layar.</p>
-<h4>Definisi &amp; notasi</h4><p>Pendekatan Reuter: <code>η(Z) ≈ -0,0254 + 0,016 Z - 1,86×10⁻⁴ Z² + 8,3×10⁻⁷ Z³</code>; paduan: <code>η_mix = Σ c_i · η_i</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Hitung atau perkirakan <code>Z</code> rata-rata tiap fasa. 2. Urutkan kecerahan dari gelap (<code>Z</code> rendah) ke terang (<code>Z</code> tinggi). 3. Validasi fasa terang/gelap tersebut dengan uji titik <code>EDS</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Di dalam matriks <strong>baja karbon (<code>Fe</code>, <code>Z=26, η ≈ 0,28</code>)</strong>, inklusi <strong>aluminium oksida (<code>Al₂O₃</code>, <code>η ≈ 0,13</code>)</strong> tampak <strong>hitam gelap</strong>, sedangkan endapan <strong>tungsten karbida (<code>WC</code>, <code>η ≈ 0,48</code>)</strong> tampak <strong>putih terang menyala</strong>! Latihan: apakah rongga pori dan inklusi <code>SiO₂</code> mudah tertukar di citra <code>BSE</code>? Jawaban: ya, keduanya sama-sama gelap; wajib dicek memakai <strong><code>SE</code></strong> atau <strong><code>EDS</code></strong>.</p>
-<h4>Batas Cakupan</h4><p>Dasar fisika identifikasi fasa cepat sebelum uji <code>EDS</code>.</p>
-<h4>Keterkaitan</h4><p>Terhubung langsung dengan Bab 17 (inklusi &amp; lapisan).</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan warna putih di <code>BSE</code> pasti satu unsur tunggal tanpa cek <code>EDS</code>.</p>
-</details>
-<details>
-<summary><h3>B. Detektor <em>Solid-State</em> <code>BSE</code> (Cincin Terbagi) dan Mode Komposisi vs Topografi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 5 (Mode Backscattered Electrons (BSE) dan Kontras Komposisi): Penting untuk evaluasi lapisan di Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan pasangan segmen detektor <code>A + B</code> untuk menonjolkan kontras komposisi atau <code>A - B</code> untuk topografi.</p>
-<h4>Poin bahasan</h4><p>Detektor <strong><code>BSE</code> solid-state (<code>SSB</code>)</strong> dipasang melingkar tepat di bawah lensa objektif dan dibagi menjadi segmen simetris (<code>A, B, C, D</code>). <strong>Penjumlahan (<code>A + B</code>)</strong> saling meniadakan bayangan kemiringan sehingga menyisakan <strong>kontras komposisi (<code>COMPO</code>)</strong>; <strong>pengurangan (<code>A - B</code>)</strong> menguatkan kontras <strong>topografi (<code>TOPO</code>)</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Mode sinyal: <code>COMPO = A + B</code>; <code>TOPO = A - B</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan mode <code>A + B</code> pada sampel datar dipoles (metalografi) untuk memetakan fasa. 2. Gunakan <code>A - B</code> bila ingin menonjolkan undakan/kekasaran halus tanpa bias <code>SE</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Saat memeriksa antarmuka solder <code>Sn-Ag-Cu / Cu</code>, mode <strong><code>COMPO</code> (<code>A+B</code>)</strong> menampilkan batas fasa <em>intermetallic</em> (<code>Cu₆Sn₅</code> vs <code>Sn</code>) dengan tegas meski permukaan poles sedikit bergelombang. Latihan: mengapa sampel harus dipoles datar untuk analisis <code>Z-contrast</code> terbaik? Jawaban: relief tajam tetap menimbulkan bayangan parsial yang mengganggu nilai <code>η</code>.</p>
-<h4>Batas Cakupan</h4><p>Pemanfaatan praktis detektor multi-segmen <code>BSE</code>.</p>
-<h4>Keterkaitan</h4><p>Penting untuk evaluasi lapisan di Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Membaca beda terang di citra <code>BSE</code> permukaan kasar patah sebagai beda komposisi murni.</p>
-</details>
-<details>
-<summary><h3>C. Kontras Saluran Elektron (<em>Electron Channeling Contrast</em> / <code>ECC</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 5 (Mode Backscattered Electrons (BSE) dan Kontras Komposisi): Melengkapi batas dengan metalografi optik (Buku 50).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan kemunculan variasi abu-abu antar-butir pada sampel logam murni bebas perbedaan komposisi.</p>
-<h4>Poin bahasan</h4><p>Pada logam kristalin tunggal atau polikristalin yang dipoles sangat halus (bebas lapis deformasi), orientasi kisi kristal memengaruhi seberapa dalam elektron menembus sebelum memantul. Akibatnya, <strong>butir yang berbeda orientasi tampak berbeda derajat keabuannya di citra <code>BSE</code></strong> tanpa perlu etsa kimia!</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat utama <code>ECC</code>: permukaan dipoles koloidal silika, bebas regangan, dan <code>WD</code> stabil (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Poles spesimen hingga <em>mirror finish</em> bebas goresan. 2. Gunakan tegangan menengah (<code>10–20 kV</code>) dan arus besar. 3. Manfaatkan perbedaan abu-abu untuk mengukur ukuran butir secara langsung.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja tahan karat <code>SS 316L</code> hasil cetak AM atau lembaran tembaga ter-annealing, citra <code>BSE</code> menampilkan <strong>peta butir poligonal dan kembaran (twins)</strong> tanpa menyentuh asam etsa berbahaya! Latihan: apakah beda abu-abu antar-butir ini menunjukkan perubahan komposisi kimia? Jawaban: tidak, itu murni efek orientasi kisi kristal (<code>ECC</code>).</p>
-<h4>Batas Cakupan</h4><p>Aplikasi lanjut <code>BSE</code> untuk pengamatan butir tanpa etsa.</p>
-<h4>Keterkaitan</h4><p>Melengkapi batas dengan metalografi optik (Buku 50).</p>
-<h4>Kesalahan umum</h4><p>Melakukan EDS di dua butir beda warna <code>ECC</code> dan bingung mengapa spektrum kimianya identik.</p>
-</details>
-<details>
-<summary><h3>D. Sensitivitas Batas <code>ΔZ</code> dan Memisahkan Fasa Berdekatan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 5 (Mode Backscattered Electrons (BSE) dan Kontras Komposisi): Menghubungkan dengan kualitas citra Bab 6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengetahui seberapa kecil beda nomor atom rata-rata yang masih dapat dibedakan citra <code>BSE</code>.</p>
-<h4>Poin bahasan</h4><p>Dengan arus berkas cukup tinggi dan <em>noise</em> rendah (<em>slow scan</em>), detektor <code>BSE</code> modern mampu membedakan selisih <strong><code>ΔZ ≈ 0,1–0,5</code></strong> pada permukaan datar. Ini jauh lebih peka daripada perkiraan visual biasa.</p>
-<h4>Definisi &amp; notasi</h4><p>Kondisi kontras minimum: <code>I_signal / I_noise ≥ 5</code> (kriteria Rose) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Naikkan <em>probe current</em> atau <em>dwell time</em> untuk menekan <em>noise</em>. 2. Maksimalkan <em>contrast</em> digital pada rentang abu-abu sempit di antara kedua fasa.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja paduan dengan <code>Fe</code> (<code>Z=26</code>) dan karbida <code>Cr</code> (<code>Z≈24–25</code>), dengan <strong><code>dwell time</code> lambat</strong> dan <em>poles</em> datar, karbida tampak sedikit lebih gelap daripada matriks tanpa etsa! Latihan: mengapa menaikkan <code>brightness</code> terlalu tinggi justru menghilangkan kontras <code>ΔZ</code> kecil? Jawaban: kurva abu-abu menabrak batas jenuh putih (<em>clipping</em>).</p>
-<h4>Batas Cakupan</h4><p>Parameter penyetelan kontras rendah pada analisis fasa logam.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan dengan kualitas citra Bab 6.</p>
-<h4>Kesalahan umum</h4><p>Menganalisis fasa beda tipis dengan <em>fast scan</em> penuh bintik <em>noise</em>.</p>
-</details>
-<details>
-<summary><h3>E. Kombinasi <code>SE</code> + <code>BSE</code> untuk Membedakan Cacat Berlubang vs Inklusi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 5 (Mode Backscattered Electrons (BSE) dan Kontras Komposisi): Jembatan langsung menuju studi kasus inklusi Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerapkan alur silang cepat dua detektor pada lokasi sama agar tidak tertipu artefak gelap.</p>
-<h4>Poin bahasan</h4><p>Aturan emas pemeriksaan SEM: <strong>jangan menilai fitur hanya dari satu detektor</strong>. Dalam <strong><code>BSE</code></strong>, baik <em>lubang pori</em> maupun <em>inklusi oksida (<code>Al₂O₃</code>)</em> sama-sama terlihat gelap. Berpindah ke <strong><code>SE</code></strong> langsung memperlihatkan apakah fitur tersebut berlubang cekung dalam atau terisi padat.</p>
-<h4>Definisi &amp; notasi</h4><p>Matriks diagnosis: <em>Gelap di BSE + cekung/berbayang di SE</em> = <strong>pori</strong>; <em>Gelap di BSE + rata/cembung + puncak O/Al di EDS</em> = <strong>inklusi oksida</strong> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Ambil citra <code>BSE</code> dan <code>SE</code> pada bidang pandang identik. 2. Bandingkan titik gelap satu per satu. 3. Lakukan <code>EDS</code> titik hanya pada kandidat inklusi padat.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada potongan penampang besi cor atau aluminium die-casting, metode <em>side-by-side</em> <code>SE/BSE</code> memangkas kesalahan klasifikasi pori vs inklusi hingga mendekati nol dalam <code>&lt; 30 detik</code>. Latihan: bila fitur tampak putih terang di <code>BSE</code> dan rata di <code>SE</code>, apa dugaan awalnya? Jawaban: fasa/inklusi berunsur berat (<code>Z</code> tinggi, mis. <code>Pb</code>, <code>W</code>, <code>Mo</code>).</p>
-<h4>Batas Cakupan</h4><p>SOP verifikasi cepat di ruang SEM.</p>
-<h4>Keterkaitan</h4><p>Jembatan langsung menuju studi kasus inklusi Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menyebut setiap bintik hitam di foto <code>BSE</code> sebagai porositas gas.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Preparasi Sampel dan Prosedur Akuisisi Citra SEM</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan teknik preparasi sampel konduktif/non-konduktif serta urutan penyetelan kolom hingga citra bebas cacat.</p>
-<details>
-<summary><h3>A. Pemasangan Sampel, <em>Carbon Tape</em>, dan Pelapisan Logam (<em>Sputter Coating</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 6 (Preparasi Sampel dan Prosedur Akuisisi Citra SEM): Mencegah kesalahan besar <em>overlay</em> puncak EDS di Bab 8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyiapkan jalur listrik menuju <em>ground</em> agar sampel tidak terakumulasi muatan.</p>
-<h4>Poin bahasan</h4><p>Sampel SEM wajib kering, bebas minyak, dan terhubung listrik ke <em>stub</em> aluminium. <strong>Isolator</strong> (polimer, keramik, oksida tebal) memerlukan pelapisan tipis <strong><code>Au</code>, <code>Pt</code>, <code>Ir</code>, atau <code>Carbon</code> (<code>~5–15 nm</code>)</strong>. <strong>Penting:</strong> jangan melapisi <code>Au</code> bila ingin mengukur <code>EDS</code> unsur ringan atau <code>S/P</code> karena puncak <code>Au</code> tumpang tindih!</p>
-<h4>Definisi &amp; notasi</h4><p>Pilihan lapisan: <em>karbon</em> (<code>~10–15 nm</code>) untuk <strong><code>EDS</code></strong>, <em>Pt/Ir/Au-Pd</em> (<code>~3–8 nm</code>) untuk <strong>resolusi tinggi <code>SE</code></strong> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tempelkan sampel erat dengan <em>carbon tape</em> atau pasta perak (<em>Ag paint</em>). 2. Gunakan pelapis <strong>karbon</strong> bila prioritas utamanya <code>EDS</code>. 3. Simpan sampel bersih memakai sarung tangan nitril (bebas minyak jari).</p>
-<h4>Contoh &amp; latihan</h4><p>Pelapisan <strong><code>Au</code></strong> setebal <code>10 nm</code> mempermudah foto <code>SE</code> polimer, tetapi memunculkan puncak <strong><code>Au Mα</code> (<code>2,12 keV</code>)</strong> yang menimpa puncak <strong><code>S Kα</code> (<code>2,31 keV</code>)</strong> dan <strong><code>P Kα</code> (<code>2,01 keV</code>)</strong>! Gunakan <strong>lapisan karbon</strong> atau <strong><code>VP-SEM</code></strong> bila ingin mendeteksi sulfur/fosfor. Latihan: mengapa pasta perak sering dioleskan dari sisi sampel ke <em>stub</em>? Jawaban: membuat jembatan konduktif kuat bagi sampel isolator tebal.</p>
-<h4>Batas Cakupan</h4><p>Aturan preparasi wajib sebelum memasukkan sampel ke ruang vakum.</p>
-<h4>Keterkaitan</h4><p>Mencegah kesalahan besar <em>overlay</em> puncak EDS di Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Melapisi emas semua sampel rutin lalu melaporkan kandungan <code>Au</code> palsu di laporan EDS.</p>
-</details>
-<details>
-<summary><h3>B. Pembersihan Sampel dan Pencegahan Kontaminasi Karbon</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 6 (Preparasi Sampel dan Prosedur Akuisisi Citra SEM): Terkait langsung dengan rantai penanganan bukti Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghilangkan minyak, debu, dan residu pemotongan agar tidak mengotori ruang vakum dan memunculkan kotak hitam.</p>
-<h4>Poin bahasan</h4><p>Minyak atau sisa pelumas memicu <strong>deposit karbon</strong> di bawah sorotan elektron sehingga layar memunculkan <strong>kotak persegi hitam</strong> setiap kali perbesaran diturunkan. Bersihkan spesimen logam dengan <em>ultrasonic bath</em> dalam etanol/aseton murni lalu keringkan sempurna dengan udara hangat kering.</p>
-<h4>Definisi &amp; notasi</h4><p>Tanda klasik hidrokarbon: <em>darken scan raster box</em> saat <em>zoom out</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cuci spesimen logam dalam aseton lalu etanol di <em>ultrasonic cleaner</em> (<code>5–10 menit</code>). 2. Keringkan dengan <em>hot air</em> / desikator. 3. Hindari aseton pada polimer yang mudah larut!</p>
-<h4>Contoh &amp; latihan</h4><p>Satu sidik jari saja meninggalkan lapisan asam lemak tipis yang saat dipindai di SEM mengotori lensa objektif dan mengacaukan analisis <code>C</code> di EDS. Latihan: bolehkah permukaan patah terkorosi dicuci <em>ultrasonic</em> agresif dengan asam? Jawaban: <strong>tidak</strong>, bisa merusak bukti produk korosi dan morfologi patah!</p>
-<h4>Batas Cakupan</h4><p>Menjaga kebersihan kolom dan keutuhan bukti sampel.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan rantai penanganan bukti Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Menyentuh sampel kering langsung dengan jari telanjang sebelum masuk <em>chamber</em>.</p>
-</details>
-<details>
-<summary><h3>C. Urutan Penyetelan Kolom (<em>Alignment</em>): Fokus, <em>Wobble</em>, dan <em>Stigmator</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 6 (Preparasi Sampel dan Prosedur Akuisisi Citra SEM): Menghilangkan cacat buram optik sebelum dokumentasi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melakukan tiga langkah standar agar citra selalu tajam sebelum menekan tombol <em>save</em>.</p>
-<h4>Poin bahasan</h4><p>Banyak operator langsung menyalahkan instrumen padahal belum menyetel ulang kolom setelah mengganti ketinggian sampel. Urutan bakunya: <strong>(1) Fokus kasar &amp; WD</strong> → <strong>(2) Aperture Wobble Alignment</strong> → <strong>(3) Fine Focus &amp; Stigmator X–Y</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Tiga kontrol ketajaman: <em>Focus</em> (sumbu <code>Z</code>), <em>Aperture</em> (sentralitas berkas), <em>Stigmator</em> (bentuk bulat berkas) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Fokuskan pada fitur bulat kecil di perbesaran <code>2×</code> lebih tinggi dari target. 2. Setel <em>wobble</em> hingga gambar hanya mengembang–menciut di tengah. 3. Setel <em>stigmator</em> lalu fokus akhir.</p>
-<h4>Contoh &amp; latihan</h4><p>Penyetelan di perbesaran <code>2×</code> lebih tinggi memastikan ketajaman prima ketika diturunkan ke perbesaran target (<code>mis. setel di 10.000×, potret di 5.000×</code>). Latihan: bagaimana mengecek <em>stigmator</em> sudah sempurna? Jawaban: saat memutar <em>focus</em> sedikit maju dan mundur, fitur tampak kabur merata ke segala arah tanpa memanjang.</p>
-<h4>Batas Cakupan</h4><p>Disiplin kerja operator untuk hasil konsisten antar-pengguna.</p>
-<h4>Keterkaitan</h4><p>Menghilangkan cacat buram optik sebelum dokumentasi.</p>
-<h4>Kesalahan umum</h4><p>Mengambil foto di perbesaran <code>10.000×</code> setelah hanya menyetel fokus di <code>500×</code>.</p>
-</details>
-<details>
-<summary><h3>D. Optimasi <em>Signal-to-Noise Ratio</em> (<em>Scan Speed</em> dan <em>Frame Integration</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 6 (Preparasi Sampel dan Prosedur Akuisisi Citra SEM): Mendukung pencitraan nano <code>In-Lens</code> maupun pemetaan <code>EDS</code>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghasilkan citra bersih tanpa bintik pasir namun bebas <em>drift</em> dan <em>charging</em>.</p>
-<h4>Poin bahasan</h4><p>Bintik kasar (<em>shot noise</em>) muncul bila jumlah elektron terdeteksi per piksel terlalu sedikit. Memperlambat <em>dwell time</em> (<code>slow scan</code>) memperbaiki <code>SNR</code> tetapi rawan pergeseran panggung (<em>drift</em>) dan muatan pada isolator. Solusinya adalah <strong><code>frame integration/averaging</code></strong> dari beberapa pindaian cepat.</p>
-<h4>Definisi &amp; notasi</h4><p>Kenaikan <code>SNR</code>: <code>SNR ∝ √(I_p · t_total)</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Menaikkan waktu integrasi <code>4×</code> menggandakan <code>SNR</code> (<code>√4 = 2×</code>). 2. Untuk isolator, pakai <strong><code>frame averaging</code> (<code>16–32</code> frame cepat)</strong> alih-alih satu <em>slow scan</em> panjang.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <code>SNR</code> awal <code>10</code> pada <code>t = 5 s</code>, menaikkan waktu tangkap menjadi <code>20 s</code> (<code>4×</code>) meningkatkan <strong><code>SNR</code> menjadi <code>20</code></strong>! Latihan: mengapa <code>frame averaging</code> lebih aman pada sampel yang mudah terisi muatan? Jawaban: tiap sapuan berlangsung singkat sehingga muatan lokal sempat mereda sebelum sapuan berikut.</p>
-<h4>Batas Cakupan</h4><p>Kualitas fotografi ilmiah untuk publikasi dan laporan.</p>
-<h4>Keterkaitan</h4><p>Mendukung pencitraan nano <code>In-Lens</code> maupun pemetaan <code>EDS</code>.</p>
-<h4>Kesalahan umum</h4><p>Memakai <code>t_dwell</code> sangat lambat pada polimer tidak berlapis hingga gambar terdistorsi garis miring.</p>
-</details>
-<details>
-<summary><h3>E. Standar <em>Metadata</em>, <em>Scale Bar</em>, dan Kalibrasi Perbesaran</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 6 (Preparasi Sampel dan Prosedur Akuisisi Citra SEM): Terhubung langsung dengan dokumentasi bukti di Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan setiap berkas citra dapat diaudit, dibandingkan, dan diukur ulang secara presisi.</p>
-<h4>Poin bahasan</h4><p>Citra SEM ilmiah wajib mencantumkan <em>data bar</em> berisi <strong><code>E₀ (kV)</code></strong>, <strong><code>WD (mm)</code></strong>, <strong>detektor (<code>SE/BSE/In-Lens</code>)</strong>, <strong>perbesaran</strong>, dan <strong><code>scale bar</code></strong>. Lakukan kalibrasi perbesaran rutin menggunakan standar <em>grid</em> bersertifikat (mis. <code>Si</code> <em>pitch</em> <code>1 μm</code>) minimal sebulan sekali.</p>
-<h4>Definisi &amp; notasi</h4><p>Toleransi kalibrasi dimensi umum: <code>±1%–2%</code> terhadap standar <em>pitch</em> terukur (ASTM E1508-12a, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Simpan citra asli dalam format <em>lossless</em> (<code>TIFF</code> 8/16-bit, bukan <code>JPEG</code> terkompresi). 2. Periksa <em>data bar</em> selalu terbaca jelas sebelum masuk laporan.</p>
-<h4>Contoh &amp; latihan</h4><p>Mengukur tebal lapisan <code>Cr</code> dari citra <strong><code>JPEG</code> terkompresi tanpa <code>scale bar</code></strong> berisiko merusak batas piksel dan menghilangkan keabsahan data hukum dalam investigasi. Latihan: mengapa format <code>TIFF</code> wajib untuk analisis ukuran partikel? Jawaban: kompresi <em>lossless</em> tidak mengubah nilai intensitas piksel tepi.</p>
-<h4>Batas Cakupan</h4><p>Tata kelola data dan integritas pengukuran.</p>
-<h4>Keterkaitan</h4><p>Terhubung langsung dengan dokumentasi bukti di Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Memotong (<em>crop</em>) <em>scale bar</em> dari gambar ketika menyusun <em>slide</em> presentasi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 7: Fisika Sinar-X Karakteristik dan Detektor EDS</h2></summary>
-<p><strong>Catatan:</strong> Bab ini beralih ke spektroskopi: bagaimana interaksi elektron melahirkan sidik jari unsur sinar-X yang dibaca detektor <em>Energy-Dispersive X-Ray Spectroscopy (EDS)</em>.</p>
-<details>
-<summary><h3>A. Pembangkitan Sinar-X Karakteristik (<code>K</code>, <code>L</code>, <code>M</code>) vs <em>Bremsstrahlung</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Prasyarat langsung untuk Bab 8 dan Bab 9.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan puncak garis tajam identitas unsur dari spektrum latar menerus (<em>continuum</em>).</p>
-<h4>Poin bahasan</h4><p>Saat elektron primer menendang elektron kulit dalam atom (mis. kulit <code>K</code>), kekosongan itu segera diisi elektron dari kulit luar (<code>L</code> atau <code>M</code>). Selisih energi dilepas sebagai <strong>foton sinar-X karakteristik</strong> yang unik bagi tiap unsur! Bersamaan dengan itu, perlambatan elektron di dekat inti menciptakan latar menerus <strong><code>Bremsstrahlung</code></strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Hukum Moseley (pendekatan): <code>E_Kα ≈ 10,2 · (Z - 1)²</code> (<code>eV</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cocokkan energi puncak terhadap tabel <code>K/L/M</code>. 2. Pastikan <code>E₀</code> minimal <code>2–3×</code> lebih besar dari energi kritis <code>E_c</code> garis yang dicari (<em>overvoltage</em> <code>U</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk <strong><code>Fe</code> (<code>Z=26</code>)</strong>, energi <code>Fe Kα</code> terletak di <strong><code>6,40 keV</code></strong> (tepi serapan <code>7,11 keV</code>); pada <strong><code>Cu</code> (<code>Z=29</code>)</strong>, <strong><code>Cu Kα = 8,04 keV</code></strong>. Untuk unsur berat seperti <code>W</code> (<code>Z=74</code>, <code>Kα ≈ 59 keV</code>), kita tidak bisa mengeksitasi <code>Kα</code> pada SEM <code>20 kV</code>, sehingga beralih memakai garis <strong><code>W Lα</code> (<code>8,40 keV</code>)</strong> atau <strong><code>W Mα</code> (<code>1,78 keV</code>)</strong>! Latihan: mengapa garis <code>Fe Kα</code> tidak muncul jika <code>E₀ = 5 kV</code>? Jawaban: energi <code>5 keV</code> di bawah ambang eksitasi <code>Fe K</code> (<code>7,11 keV</code>).</p>
-<h4>Batas Cakupan</h4><p>Fondasi membaca spektrum <code>EDS</code> secara rasional.</p>
-<h4>Keterkaitan</h4><p>Prasyarat langsung untuk Bab 8 dan Bab 9.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan tidak ada unsur <code>Fe</code> padahal <code>E₀</code> disetel di bawah <code>7,11 keV</code>.</p>
-</details>
-<details>
-<summary><h3>B. Cara Kerja Detektor <em>Silicon Drift Detector</em> (<code>SDD</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Berperan besar dalam efisiensi <em>mapping</em> Bab 9.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan keunggulan <code>SDD</code> modern dibanding detektor <code>Si(Li)</code> lama berpendingin nitrogen cair.</p>
-<h4>Poin bahasan</h4><p>Detektor <strong><code>SDD</code></strong> memakai keping silikon ultra-murni dengan elektroda cincin melingkar yang menyalurkan awan muatan hasil foton sinar-X ke anoda mungil. Hasilnya: <strong>bebas nitrogen cair (<code>LN₂</code>)</strong> (cukup pendingin Peltier), mampu menahan <strong>laju cacah sangat tinggi (<code>&gt; 100.000 cps</code>)</strong>, serta resolusi energi prima (<code>~125–130 eV</code> pada <code>Mn Kα</code>).</p>
-<h4>Definisi &amp; notasi</h4><p>Energi pembuatan pasangan elektron–hole di <code>Si</code>: <code>ε ≈ 3,8 eV</code>; resolusi <code>FWHM</code> tipikal <code>Mn Kα (5,89 keV) ≈ 127 eV</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pantau nilai <strong><code>dead time</code></strong> (<code>20–40%</code> adalah rentang ideal). 2. Jaga jarak sampel pada <strong>analytical working distance</strong> (mis. <code>10 mm</code>) sesuai sudut <em>take-off</em> detektor.</p>
-<h4>Contoh &amp; latihan</h4><p>Dibanding <code>Si(Li)</code> yang mentok di <code>~10.000 cps</code>, <strong><code>SDD</code></strong> dapat mengumpulkan peta unsur penuh dalam <strong><code>1–3 menit</code></strong> dengan ketajaman energi jauh lebih baik! Latihan: mengapa <em>dead time</em> tidak boleh mencapai <code>80–90%</code>? Jawaban: sinyal terlalu padat sehingga terjadi tumpang tindih pulsa (<em>pulse pile-up</em>) dan puncak hantu.</p>
-<h4>Batas Cakupan</h4><p>Pemahaman perangkat keras spektroskopi modern.</p>
-<h4>Keterkaitan</h4><p>Berperan besar dalam efisiensi <em>mapping</em> Bab 9.</p>
-<h4>Kesalahan umum</h4><p>Menguji EDS dengan sampel sangat jauh atau terlalu dekat dari <em>analytical WD</em> sehingga sinar-X terhalang.</p>
-</details>
-<details>
-<summary><h3>C. Geometri <em>Take-Off Angle</em> (<code>TOA</code>) dan Efek Bayangan (<em>Shadowing</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Krusial bagi aplikasi fraktografi Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan mengapa sisi sampel patah yang membelakangi detektor EDS menghasilkan sinyal kosong.</p>
-<h4>Poin bahasan</h4><p>Detektor <code>EDS</code> terpasang pada sudut elevasi miring tertentu (<strong><code>take-off angle</code>, tipikal <code>35°</code></strong>). Foton sinar-X merambat lurus tanpa bisa dibelokkan medan listrik. Pada permukaan kasar, <strong>tonjolan bukit dapat menghalangi foton dari lembah di baliknya</strong> menuju detektor (<em>shadowing</em>).</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat bebas <em>shadowing</em>: arah permukaan lokal menghadap ke detektor <code>EDS</code> dan <code>WD = WD_analitik</code> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Putar atau miringkan panggung sampel (<em>stage tilt</em>) menghadap detektor bila menganalisis dasar lubang. 2. Bandingkan peta <code>EDS</code> terhadap citra <code>SE</code> untuk mengenali area bayangan hitam.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada peta unsur permukaan patah ulir baut, sisi ulir yang membelakangi detektor tampak <strong>hitam kosong</strong> di peta <code>EDS</code> — itu <strong>bukan</strong> daerah bebas logam, melainkan terhalang bukit ulir! Latihan: mengapa <code>SE</code> tetap bisa melihat bagian belakang bukit sementara <code>EDS</code> tidak? Jawaban: <code>SE</code> ditarik medan listrik positif sangkar detektor, sedangkan foton sinar-X berjalan lurus.</p>
-<h4>Batas Cakupan</h4><p>Mencegah kesalahan besar saat menganalisis sampel tidak datar.</p>
-<h4>Keterkaitan</h4><p>Krusial bagi aplikasi fraktografi Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan tidak ada lapisan pelindung di dasar cekungan padahal sinar-X terhalang dinding cekungan.</p>
-</details>
-<details>
-<summary><h3>D. Konsep <em>Dead Time</em> dan <em>Pulse Pile-Up</em> (<code>Sum Peaks</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Diperdalam pada Bab 16 (artefak spektrum).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali puncak buatan (<em>artifact peaks</em>) yang muncul bila laju cacah sinar-X terlalu tinggi.</p>
-<h4>Poin bahasan</h4><p>Ketika dua foton sinar-X menghantam detektor <code>SDD</code> dalam waktu bersamaan sebelum rangkaian selesai memproses foton pertama, sistem menjumlahkan energinya menjadi <strong>satu puncak palsu (sum peak)</strong> di <code>E₁ + E₂</code>! Puncak buatan lainnya adalah <strong><code>escape peak</code></strong> di <code>E - 1,74 keV</code> (energi <code>Si Kα</code>).</p>
-<h4>Definisi &amp; notasi</h4><p>Posisi puncak artefak: <code>E_sum = E₁ + E₂</code>; <code>E_escape = E_puncak - 1,74 keV</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cek kecurigaan puncak lemah di <code>2 × E_dominan</code> (mis. <code>Fe + Fe = 12,80 keV</code>). 2. Turunkan arus <em>probe</em> bila <code>dead time &gt; 50%</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sampel silikon murni (<code>Si Kα = 1,74 keV</code>) ber-<code>dead time</code> <code>65%</code>, sering muncul puncak palsu di <strong><code>3,48 keV</code></strong> (<code>1,74 + 1,74</code>) yang hampir berhimpit dengan <strong><code>Ca Kα</code> (<code>3,69 keV</code>)</strong> atau <strong><code>Sb Lα</code></strong>! Latihan: di mana letak <em>escape peak</em> untuk <strong><code>Fe Kα</code> (<code>6,40 keV</code>)</strong>? Jawaban: <code>6,40 - 1,74 = 4,66 keV</code> (berhimpit dekat <code>Ti Kα = 4,51 keV</code>!).</p>
-<h4>Batas Cakupan</h4><p>Penjaga kewaspadaan sebelum mempercayai tombol <em>Auto-ID</em> perangkat lunak.</p>
-<h4>Keterkaitan</h4><p>Diperdalam pada Bab 16 (artefak spektrum).</p>
-<h4>Kesalahan umum</h4><p>Mempercayai bulat-bulat laporan <em>Auto-ID</em> yang menyebut adanya unsur langka di posisi <em>sum peak</em>.</p>
-</details>
-<details>
-<summary><h3>E. Batas Deteksi (<code>LOD</code>) dan Keterbatasan Unsur Ringan (<code>H, He, Li, Be</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Menegaskan batas Buku 51 vs analisis kimia ruah Buku 55.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengetahui kapan <code>EDS</code> dapat mendeteksi jejak unsur dan mengapa unsur sangat ringan tidak tampak.</p>
-<h4>Poin bahasan</h4><p>Kepekaan <code>EDS</code> tidak sama dengan <code>ICP-OES</code> atau <code>WDS</code>. Batas deteksi praktisnya berkisar <strong><code>0,1–0,5 wt%</code></strong> untuk unsur sedang hingga berat, dan lebih buruk untuk unsur ringan (<code>C, N, O</code>). <strong><code>H</code>, <code>He</code>, dan <code>Li</code></strong> tidak dapat dideteksi oleh <code>EDS</code> konvensional berjendela (<em>windowed</em>) karena energi foton sinar-X terlalu rendah.</p>
-<h4>Definisi &amp; notasi</h4><p>Batas deteksi praktis <code>EDS</code>: <strong><code>~0,1–0,5 wt%</code></strong> (bukan <code>ppm</code>!) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jangan memakai <code>EDS</code> untuk memeriksa kadar jejak <code>P/S = 0,015%</code> di baja. 2. Gunakan <strong>ICP/OES</strong> (Buku 55) untuk unsur jejak <code>ppm</code> dan <strong>EELS/SIMS</strong> untuk <code>Li</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Spesifikasi baja struktural membatasi <code>S ≤ 0,035 wt%</code>. Karena angka ini <strong><code>10×</code> di bawah <code>LOD</code> <code>EDS</code></strong>, absennya puncak <code>S</code> pada spektrum <code>EDS</code> <strong>bukan</strong> bukti baja bebas sulfur! Latihan: mengapa analisis akurat kadar <strong>karbon (<code>C</code>)</strong> pada baja dengan <code>EDS</code> sangat sulit? Jawaban: energi <code>C Kα</code> sangat rendah (<code>0,28 keV</code>), mudah terserap, serta tercemar lapisan hidrokarbon vakum.</p>
-<h4>Batas Cakupan</h4><p>Mencegah klaim keliru tentang batas kandungan unsur.</p>
-<h4>Keterkaitan</h4><p>Menegaskan batas Buku 51 vs analisis kimia ruah Buku 55.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan <code>&#x27;0,02% C&#x27;</code> atau <code>&#x27;tidak mengandung S (&lt; 0,01%)&#x27;</code> hanya dari hasil <code>EDS</code>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 8: Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan cara kerja kuantifikasi <code>EDS</code> (<em>ZAF/φ(ρz)</em>), syarat geometri, serta tata cara mencegah salah baca puncak yang tumpang tindih.</p>
-<details>
-<summary><h3>A. Analisis Titik (<em>Point ID</em>) vs Area Terpilih (<em>Area Scan</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Persiapan langsung untuk <em>line scan</em> dan <em>mapping</em>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih ukuran area pengumpulan spektrum sesuai skala homogenitas fasa.</p>
-<h4>Poin bahasan</h4><p><strong>Point ID</strong> mengarahkan berkas ke satu titik spesifik (mis. inti inklusi <code>3 μm</code>). <strong>Area Scan</strong> memindai persegi luas guna mendapatkan komposisi rata-rata bulk lokal. Ingat bahwa karena efek volume interaksi (<code>1–3 μm</code>), <code>Point ID</code> pada benda <code>&lt; 1 μm</code> tetap ikut menyerap substrat!</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat <code>Point ID</code> murni: ukuran fitur minimal <code>≥ 3×</code> diameter volume interaksi (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Untuk inklusi kecil, turunkan <code>E₀</code> secukupnya (<code>10–12 kV</code>) agar volume interaksi tetap di dalam inklusi. 2. Selalu tandai titik dengan nomor di foto <code>BSE</code> acuan.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika menganalisis lapisan pasif oksida <code>500 nm</code>, <code>Point ID</code> di <code>20 kV</code> akan menghasilkan rasio palsu akibat penetrasi ke logam dasar. Gunakan <code>5–8 kV</code> pada penampang melintang! Latihan: kapan <em>Area Scan</em> lebih disarankan daripada satu <em>Point ID</em>? Jawaban: saat ingin mengukur komposisi rata-rata paduan berfasa ganda halus (mis. perlit/solder).</p>
-<h4>Batas Cakupan</h4><p>Prosedur dasar pengambilan data unsur lokal.</p>
-<h4>Keterkaitan</h4><p>Persiapan langsung untuk <em>line scan</em> dan <em>mapping</em>.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan komposisi serbuk nano dari satu <code>Point ID</code> <code>20 kV</code> di atas selotip karbon.</p>
-</details>
-<details>
-<summary><h3>B. Koreksi Kuantifikasi <code>ZAF</code> dan <code>φ(ρz)</code> pada Sampel Datar</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Membedakan kuantifikasi standar vs analisis cepat di lapangan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami faktor koreksi fisika yang mengubah tinggi puncak sinar-X menjadi persen berat (<code>wt%</code>).</p>
-<h4>Poin bahasan</h4><p>Perangkat lunak EDS tidak sekadar membagi luas puncak. Ia menerapkan tiga koreksi fisika (<strong><code>ZAF</code></strong>): <strong><code>Z</code> (Atomic Number)</strong> untuk perbedaan daya henti &amp; hamburan balik; <strong><code>A</code> (Absorption)</strong> untuk sinar-X yang terserap kembali sebelum keluar; <strong><code>F</code> (Fluorescence)</strong> untuk sinar-X energi tinggi yang memicu unsur lain.</p>
-<h4>Definisi &amp; notasi</h4><p>Rumus dasar: <code>C_i / C_(std) = (I_i / I_(std)) · Z · A · F</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. <strong>Syarat mutlak <code>ZAF</code>:</strong> sampel wajib <strong>datar, halus (poles), tebal, dan homogen</strong>. 2. Ingat bahwa <code>EDS</code> tanpa standar (<em>standardless</em>) memiliki ketidakpastian relatif <code>±2–5%</code> (lebih besar untuk unsur ringan).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja tahan karat <strong><code>SS 316L</code></strong>, sinar-X <code>Cr Kα</code> (<code>5,41 keV</code>) mudah diserap oleh <code>Fe</code> tetapi juga diperkuat oleh fluoresensi dari <code>Ni/Fe</code>. Tanpa koreksi <strong><code>ZAF</code></strong>, kadar <code>Cr</code> bisa meleset beberapa persen! Latihan: apakah angka <code>wt%</code> dari <em>EDS standardless</em> pada permukaan patah kasar boleh diperlakukan sebagai angka akurat <code>±0,1%</code>? Jawaban: <strong>tidak</strong> — sifatnya murni <strong>semi-kuantitatif</strong>!</p>
-<h4>Batas Cakupan</h4><p>Menjaga kejujuran ilmiah dalam pelaporan angka <code>EDS</code>.</p>
-<h4>Keterkaitan</h4><p>Membedakan kuantifikasi standar vs analisis cepat di lapangan.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan <code>&#x27;Fe = 68,423 wt%&#x27;</code> (tiga desimal palsu) dari permukaan patah kasar.</p>
-</details>
-<details>
-<summary><h3>C. Masalah Tumpang Tindih Puncak (<em>Peak Overlap</em>) yang Sering Terjadi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Terhubung langsung dengan Bab 16 dan Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali pasangan garis energi yang berhimpit sehingga sering menipu fitur <em>Auto-ID</em>.</p>
-<h4>Poin bahasan</h4><p>Resolusi <code>SDD</code> (<code>~127 eV</code>) tidak sanggup memisahkan dua garis yang jaraknya <code>&lt; 100 eV</code>. Pasangan klasik paling berbahaya adalah: <strong><code>S Kα</code> (<code>2,31 keV</code>) vs <code>Mo Lα</code> (<code>2,29 keV</code>)</strong>, <strong><code>Ti Kα</code> (<code>4,51 keV</code>) vs <code>Ba Lα</code> (<code>4,47 keV</code>)</strong>, <strong><code>W Mα</code> (<code>1,78 keV</code>) vs <code>Si Kα</code> (<code>1,74 keV</code>)</strong>, dan <strong><code>Pb Mα</code> (<code>2,34 keV</code>) vs <code>S/Mo</code></strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Jarak puncak <code>S Kα – Mo Lα</code> hanya <strong><code>~0,02 keV</code> (<code>20 eV</code>)</strong> — jauh di bawah <code>FWHM</code> <code>SDD</code> (<code>127 eV</code>)! (ASTM E1508-12a, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. <strong>Cek selalu garis keluarga lain!</strong> Jika benar <strong><code>Mo</code></strong>, wajib muncul <strong><code>Mo Kα</code> (<code>17,48 keV</code>)</strong> (bila <code>E₀ ≥ 25 kV</code>) atau periksa bentuk asimetri puncak dan rasio <code>Lβ</code>. 2. Jika benar <strong><code>S</code></strong>, tidak ada keluarga <code>Kβ</code> terpisah jauh.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja <code>SS 316L</code> (mengandung <strong><code>2–3% Mo</code></strong>), fitur <em>Auto-ID</em> sering <strong>salah mendeteksi <code>S</code> (<code>2,31 keV</code>)</strong> padahal itu adalah puncak <strong><code>Mo Lα</code> (<code>2,29 keV</code>)</strong>! Begitu pula <strong><code>Si Kα</code> (<code>1,74 keV</code>)</strong> sering bertabrakan dengan <strong><code>W Mα</code> (<code>1,78 keV</code>)</strong> pada baja perkakas. Latihan: bila muncul puncak di <code>4,5 keV</code>, bagaimana membedakan <code>Ti</code> vs <code>Ba</code>? Jawaban: cek garis <strong><code>Ti Kβ</code> (<code>4,93 keV</code>)</strong> vs <strong><code>Ba Lβ</code> (<code>4,83 keV</code>)</strong> dan konteks material.</p>
-<h4>Batas Cakupan</h4><p>Keahlian wajib analis EDS agar bebas salah identifikasi fatal.</p>
-<h4>Keterkaitan</h4><p>Terhubung langsung dengan Bab 16 dan Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menyalin hasil klik <em>Auto-ID</em> ke laporan tanpa memeriksa pasangan <em>overlap</em> klasik.</p>
-</details>
-<details>
-<summary><h3>D. Analisis <em>Line Scan</em> untuk Profil Difusi dan Ketebalan Lapisan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Melengkapi pemetaan <code>2D</code> pada Bab 9.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengukur gradien konsentrasi sepanjang satu garis melintasi antarmuka lapisan atau las.</p>
-<h4>Poin bahasan</h4><p><strong>Line scan</strong> mengumpulkan deretan spektrum pada titik-titik berjarak tetap sepanjang garis lurus memotong antarmuka. Ini sangat efektif untuk memvisualisasikan ketebalan <em>diffusion zone</em>, dekarburisasi, pelapisan <code>Cr/Ni</code>, serta pencampuran las beda logam (<em>dissimilar weld</em>).</p>
-<h4>Definisi &amp; notasi</h4><p>Resolusi spasial garis: dibatasi ukuran volume interaksi (<code>~1–2 μm</code> pada <code>15–20 kV</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tarik garis tegak lurus terhadap batas antarmuka. 2. Gunakan waktu integrasi cukup per titik agar kurva tidak bergerigi. 3. Hindari mengukur di area berpori atau terkelupas.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada lapisan galvanis <code>Zn</code> di atas baja karbon, <em>line scan</em> memperlihatkan zona transisi <code>Fe–Zn</code> (<em>intermetallic</em>) di mana kurva <code>Zn</code> turun perlahan sementara <code>Fe</code> naik bertahap. Latihan: mengapa kurva <em>line scan</em> melintasi batas tajam ideal tidak pernah berbentuk tangga <code>90°</code> tegak lurus? Jawaban: efek konvolusi ukuran volume interaksi elektron (<code>~1 μm</code>).</p>
-<h4>Batas Cakupan</h4><p>Aplikasi praktis pada penampang melintang lapisan dan sambungan.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pemetaan <code>2D</code> pada Bab 9.</p>
-<h4>Kesalahan umum</h4><p>Menarik <em>line scan</em> miring tidak tegak lurus antarmuka sehingga tebal lapisan tampak lebih besar.</p>
-</details>
-<details>
-<summary><h3>E. Standar Praktik Terbaik <code>ASTM E1508</code> untuk Analisis <code>EDS</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Melengkapi protokol dokumentasi Bab 6 dan Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengikuti alur kerja terstandar mulai dari kalibrasi energi detektor hingga pelaporan spektrum.</p>
-<h4>Poin bahasan</h4><p>Standar <strong><code>ASTM E1508-12a</code></strong> mengatur prosedur akuisisi, kalibrasi energi (memakai <code>Cu</code> atau <code>Al</code>), identifikasi puncak, serta pelaporan ketidakpastian pada spektroskopi <code>EDS</code>. Mengikuti standar ini membuat data laboratorium dapat diterima dalam audit mutu dan investigasi resmi.</p>
-<h4>Definisi &amp; notasi</h4><p>Titik cek kalibrasi rutin: pergeseran puncak <code>Cu Lα</code> (<code>0,93 keV</code>) dan <code>Cu Kα</code> (<code>8,04 keV</code>) harus <code>&lt; ±5–10 eV</code> (ASTM E1508-12a, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cek kalibrasi <code>Cu</code> di awal sesi. 2. Catat <code>kV</code>, <code>WD</code>, <em>dead time</em>, waktu hidup (<em>live time</em>), dan status standar/tanpa standar. 3. Sertakan spektrum penuh (<code>0–20 keV</code>) di lampiran laporan.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika puncak <strong><code>Cu Kα</code></strong> bergeser <code>+50 eV</code> ke <code>8,09 keV</code>, identifikasi seluruh puncak unsur di sebelahnya ikut kacau! Kalibrasi ulang <code>5 menit</code> dengan keping tembaga murni menyelamatkan seluruh sesi uji. Latihan: mengapa spektrum perlu ditampilkan minimal hingga <code>20 keV</code> saat <code>E₀ = 20 kV</code>? Jawaban: memastikan tidak ada garis <code>Kα</code> unsur berat yang terpotong.</p>
-<h4>Batas Cakupan</h4><p>Standarisasi mutu laboratorium mikroskopi elektron.</p>
-<h4>Keterkaitan</h4><p>Melengkapi protokol dokumentasi Bab 6 dan Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan tabel <code>wt%</code> tanpa pernah melampirkan grafik spektrum aslinya.</p>
-</details>
-<details>
-<summary><h3>F. Efek <em>Bremsstrahlung</em> dan Rasio <em>Peak-to-Background</em> (<code>P/B</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 8 (Analisis EDS: Titik, Line Scan, Kuantifikasi, dan Peta): Mendukung pemahaman peta <code>Net/Quant</code> di Bab 9.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai kualitas statistik spektrum dan memahami mengapa latar naik di daerah ber-<code>Z</code> berat.</p>
-<h4>Poin bahasan</h4><p>Intensitas latar <strong><code>Bremsstrahlung</code></strong> berbanding lurus dengan nomor atom rata-rata <strong><code>Z</code></strong>. Akibatnya, unsur minor yang sama (<code>1 wt%</code>) tampak lebih mudah dibaca pada matriks ringan (mis. <code>Al</code> atau <code>C</code>) dibandingkan matriks sangat berat (<code>W</code> atau <code>Au</code>) karena rasio <strong><code>P/B</code></strong> lebih tinggi.</p>
-<h4>Definisi &amp; notasi</h4><p>Hukum Kramers: <code>I_cont ∝ Z · (E₀ - E) / E</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Bandingkan rasio <code>P/B</code> saat mengevaluasi apakah sebuah puncak kecil nyata atau sekadar fluktuasi latar. 2. Gunakan waktu hitung (<em>live time</em>) lebih lama pada matriks <code>Z</code> berat.</p>
-<h4>Contoh &amp; latihan</h4><p>Kadar <strong><code>1 wt% Si</code></strong> menghasilkan puncak yang sangat menonjol di dalam <strong>aluminium (<code>Z=13</code>)</strong>, namun hampir tenggelam di dalam matriks <strong>emas (<code>Z=79</code>)</strong> akibat latar <em>Bremsstrahlung</em> yang <code>6×</code> lebih tinggi! Latihan: apa yang terjadi pada batas bawah spektrum <em>continuum</em> mendekati energi <code>0</code>? Jawaban: anjlok tajam ke nol akibat serapan foton oleh jendela detektor dan sampel sendiri.</p>
-<h4>Batas Cakupan</h4><p>Penjelasan kuantitatif di balik latar spektrum <code>EDS</code>.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman peta <code>Net/Quant</code> di Bab 9.</p>
-<h4>Kesalahan umum</h4><p>Mengecek keberadaan puncak <code>1 wt%</code> di sampel berat dengan <em>live time</em> hanya <code>5 detik</code>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 9: Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan cara menyusun peta sebaran unsur <code>2D</code> yang jernih, cepat, dan bebas warna palsu.</p>
-<details>
-<summary><h3>A. Prinsip Pemetaan Unsur <em>Hypermap</em> (<em>Spectral Imaging</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 9 (Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase): Memudahkan kerja sama antara analis SEM dan analis Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan keunggulan merekam spektrum penuh pada setiap piksel dibandingkan peta jendela energi sempit.</p>
-<h4>Poin bahasan</h4><p>Metode <em>mapping</em> lama hanya menyimpan cacah di jendela energi sempit (<em>windowed</em>). Sistem modern merekam <strong>spektrum <code>EDS</code> lengkap di tiap piksel <code>(x, y)</code></strong> (<em>spectral imaging / hypermap</em>). Keuntungannya luar biasa: analis dapat mengolah ulang, memilih unsur baru, atau mengekstrak spektrum dari satu pulau inklusi tanpa mengulang pemindaian di SEM!</p>
-<h4>Definisi &amp; notasi</h4><p>Ukuran data: <code>N_x × N_y × N_channel</code> (mis. <code>256 × 192 × 2048</code> kanal) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Simpan berkas proyek <em>hypermap</em> mentah. 2. Gunakan resolusi sedang (<code>256×192</code> atau <code>512×384</code>) agar cacah per piksel tetap memadai. 3. Cek ulang spektrum lokal untuk mengonfirmasi warna peta.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan <em>hypermap</em>, setelah sesi SEM selesai kita tetap bisa menarik kotak kecil di atas satu bintik putih berukuran <code>2 μm</code> lalu menghasilkan spektrum <code>Point ID</code> murninya! Latihan: mengapa menaikkan resolusi peta menjadi <code>2048×1536</code> tanpa menambah waktu rekam justru merusak hasil? Jawaban: jumlah foton terbagi ke terlalu banyak piksel sehingga peta penuh bintik kosong.</p>
-<h4>Batas Cakupan</h4><p>Strategi akuisisi data kaya untuk arsip investigasi.</p>
-<h4>Keterkaitan</h4><p>Memudahkan kerja sama antara analis SEM dan analis Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Hanya mengekspor gambar <code>PNG</code> peta warna tanpa menyimpan berkas <em>hypermap</em> mentah.</p>
-</details>
-<details>
-<summary><h3>B. Peta <em>Gross Counts</em> vs Peta <em>Quant/Net Intensity</em> (De-konvolusi)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 9 (Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase): Terkait langsung dengan pemisahan <em>overlap</em> Bab 8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencegah kemunculan warna palsu akibat latar <em>Bremsstrahlung</em> tinggi di daerah <code>Z</code> berat.</p>
-<h4>Poin bahasan</h4><p>Peta <strong><code>gross counts</code></strong> (mentah) menjumlahkan puncak ditambah latar <em>Bremsstrahlung</em>. Karena material <code>Z</code> tinggi memancarkan latar jauh lebih kuat, daerah berat sering <strong>menyala palsu di peta unsur lain yang sebenarnya tidak ada</strong>! Solusinya adalah beralih ke peta <strong><code>Net Intensity</code></strong> atau <strong><code>Quant Map</code></strong> yang mengurangkan latar dan memisahkan <em>overlap</em>.</p>
-<h4>Definisi &amp; notasi</h4><p>Sinyal bersih: <code>I_net = I_gross - I_background</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <em>Gross Map</em> hanya untuk pratinjau cepat saat akuisisi. 2. Wajib beralih ke <strong><code>Net / Quant Map</code></strong> sebelum menyimpulkan adanya segregasi unsur minor.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sampel solder <code>Pb–Sn</code>, peta <em>gross</em> <strong><code>Ti</code></strong> atau <strong><code>S</code></strong> bisa tampak menyala terang di seluruh area timbal (<code>Pb</code>) akibat tingginya latar <em>Bremsstrahlung</em> dan <em>overlap</em> <code>Pb Mα</code>, tetapi di <strong><code>Quant Map</code></strong> area tersebut langsung bersih kosong! Latihan: kapan latar <em>Bremsstrahlung</em> menjadi paling tinggi? Jawaban: pada matriks ber-<code>Z</code> tinggi dan energi rendah–menengah.</p>
-<h4>Batas Cakupan</h4><p>Aturan pencegahan artefak paling penting dalam pemetaan unsur.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan pemisahan <em>overlap</em> Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan suatu unsur tersebar merata hanya dari peta <em>gross</em> yang penuh latar putih.</p>
-</details>
-<details>
-<summary><h3>C. Peta Gabungan (<code>Layered Image</code>) dan Strategi Warna Kontras</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 9 (Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase): Mendukung studi kasus Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun overlay warna yang ramah dibaca tanpa saling menutupi atau membingungkan pembaca.</p>
-<h4>Poin bahasan</h4><p>Menumpuk <code>6</code> peta unsur sekaligus di atas citra <code>BSE</code> akan menghasilkan warna abu-abu keruh tak terbaca. Gunakan <strong>maksimal <code>3</code> warna primer berbeda tajam</strong> (mis. Merah–Hijau–Biru atau Sian–Magenta–Kuning) untuk tiap <em>layered image</em>, dan pisahkan sisanya menjadi panel kisi kecil (<em>montage</em>).</p>
-<h4>Definisi &amp; notasi</h4><p>Kaidah visualisasi: maks <code>3</code> kanal warna bertumpuk + selalu sertakan citra <code>BSE/SE</code> referensi di sampingnya (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pilih palet warna ramah buta warna (mis. <em>Cyan–Yellow–Magenta</em>). 2. Tampilkan <em>panel montage</em> untuk semua unsur relevan (<code>≥ 4</code> unsur). 3. Cantumkan label unsur &amp; <code>scale bar</code> di tiap panel.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada korosi baja tahan karat, menampilkan panel <code>SE/BSE</code>, <strong><code>Fe</code> (biru)</strong>, <strong><code>Cr</code> (hijau)</strong>, <strong><code>O</code> (merah)</strong>, dan <strong><code>Cl</code> (kuning)</strong> secara terpisah langsung memperlihatkan endapan klorida di dasar sumuran (<em>pit</em>). Latihan: mengapa <code>Cl</code> dan <code>O</code> sebaiknya dicek pula dalam spektrum lokal sumuran? Jawaban: memastikan warna <code>Cl</code> di dasar lubang bukan akibat <em>noise</em> latar rendah.</p>
-<h4>Batas Cakupan</h4><p>Standar penyajian visual laporan industri dan publikasi.</p>
-<h4>Keterkaitan</h4><p>Mendukung studi kasus Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menumpuk <code>8</code> warna unsur di satu gambar tanpa legenda dan mengklaim semuanya terlihat jelas.</p>
-</details>
-<details>
-<summary><h3>D. Peta Fasa (<em>Phase Mapping</em>) Berbasis Komposisi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 9 (Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase): Terkait dengan analisis inklusi Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengelompokkan piksel berspektrum serupa menjadi peta distribusi fasa otomatis beserta persen luasnya.</p>
-<h4>Poin bahasan</h4><p>Dari data <em>hypermap</em>, algoritma <em>clustering</em> dapat mengelompokkan jutaan piksel menjadi beberapa fasa diskret (mis. <em>Matriks Baja</em>, <em>Inklusi <code>MnS</code></em>, <em>Oksida <code>Al₂O₃</code></em>, <em>Pori</em>) sehingga diperoleh <strong>fraksi luas (%) tiap fasa</strong> secara otomatis.</p>
-<h4>Definisi &amp; notasi</h4><p>Validasi wajib: inspeksi spektrum rata-rata (<code>sum spectrum</code>) dari tiap kelompok fasa (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jalankan <em>phase clustering</em> pada area datar dipoles. 2. Verifikasi setiap klaster memiliki komposisi kimia yang masuk akal secara metalurgi. 3. Abaikan piksel tepi campuran (<em>boundary pixels</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Dalam evaluasi kebersihan baja, <em>phase mapping</em> pada area <code>500 × 400 μm</code> otomatis menghitung <strong><code>0,42%</code> luas inklusi <code>MnS</code></strong> dan <strong><code>0,15%</code> oksida <code>Al₂O₃</code></strong>. Latihan: apa penyebab munculnya &#x27;fasa palsu&#x27; tipis tepat di batas antara inklusi dan matriks? Jawaban: volume interaksi melintasi batas sehingga spektrumnya merupakan campuran keduanya.</p>
-<h4>Batas Cakupan</h4><p>Menjembatani EDS menuju analisis kuantitatif struktur mikro.</p>
-<h4>Keterkaitan</h4><p>Terkait dengan analisis inklusi Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menerima hasil klaster otomatis tanpa memeriksa spektrum masing-masing fasa.</p>
-</details>
-<details>
-<summary><h3>E. Mengatasi <em>Sample Drift</em> Saat Pemetaan Berdurasi Panjang</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 9 (Pemetaan Unsur (EDS Mapping) dan Kombinasi Fase): Melengkapi kualitas akuisisi Bab 6 dan Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengaktifkan fitur kompensasi pergeseran mekanis (<em>drift correction</em>) pada <em>mapping</em> resolusi tinggi.</p>
-<h4>Poin bahasan</h4><p>Pemetaan <code>EDS</code> beresolusi tinggi sering memakan waktu <code>15–60 menit</code>. Pergeseran panggung akibat pemuaian termal (<code>1–2 μm/jam</code>) membuat peta warna bergeser menjauh dari gambar <code>BSE</code> asli! Fitur <strong><code>drift correction</code></strong> secara berkala memotret ulang citra <code>SE/BSE</code> referensi lalu menggeser koordinat pemindaian agar tetap tepat sasaran.</p>
-<h4>Definisi &amp; notasi</h4><p>Indikator visual <em>drift</em>: kontur unsur bergeser miring menjauhi batas fisik partikel pada citra referensi (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Biarkan sampel dan suhu ruang stabil <code>10–15 menit</code> sebelum mulai. 2. Aktifkan <em>drift correction</em> tiap <code>1–2</code> <em>frame</em> peta. 3. Pastikan ada fitur sudut tegas di bidang pandang sebagai jangkar <em>tracking</em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika menganalisis lapisan tipis <code>500 nm</code> selama <code>30 menit</code>, <em>drift</em> sebesar <code>1 μm</code> saja langsung menggeser peta <strong><code>Cr</code></strong> keluar dari posisi lapisan aslinya! Latihan: mengapa sampel isolator yang <em>charging</em> menggagalkan <em>drift correction</em>? Jawaban: gambar referensi melompat acak sehingga algoritma pelacak kehilangan jejak fitur.</p>
-<h4>Batas Cakupan</h4><p>Praktik menjaga ketepatan posisi peta unsur.</p>
-<h4>Keterkaitan</h4><p>Melengkapi kualitas akuisisi Bab 6 dan Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Membiarkan <em>mapping</em> berjalan semalaman tanpa <em>drift correction</em> pada lapisan sub-mikrometer.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 10: WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan dua detektor lanjut yang sering dipasang bersama SEM: <em>WDS</em> untuk akurasi kimia jejak serta <em>EBSD</em> untuk peta orientasi kristal.</p>
-<details>
-<summary><h3>A. Prinsip <em>Wavelength-Dispersive Spectroscopy</em> (<code>WDS</code>) vs <code>EDS</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 10 (WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM): Menjelaskan batas deteksi Bab 7 dan <em>overlap</em> Bab 8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami mengapa <code>WDS</code> sanggup memisahkan puncak yang tumpang tindih dan mendeteksi kadar unsur <code>ppm</code>.</p>
-<h4>Poin bahasan</h4><p>Jika <code>EDS</code> memisahkan foton sinar-X berdasarkan <strong>energi listrik</strong> di <code>SDD</code>, maka <strong><code>WDS</code></strong> memakai <strong>kristal pendifraksi (hukum Bragg)</strong> untuk memilih satu panjang gelombang secara mekanis! Hasilnya: resolusi energi <strong><code>10×</code> lebih tajam (<code>~5–15 eV</code>)</strong> dan batas deteksi turun hingga <strong><code>~100 ppm</code></strong>, tetapi prosesnya jauh lebih lambat karena memindai satu unsur tiap kali.</p>
-<h4>Definisi &amp; notasi</h4><p>Hukum Bragg: <code>n · λ = 2 · d · sin θ</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>EDS</code> untuk survei cepat semua unsur sekaligus. 2. Gunakan <strong><code>WDS</code></strong> saat wajib memisahkan <strong><code>Mo Lα</code> vs <code>S Kα</code></strong> atau mengukur kadar <strong><code>C/N/O</code> rendah</strong>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja tahan karat <code>SS 316L</code>, <code>EDS</code> tidak bisa membedakan <code>S Kα (2,31 keV)</code> dari <code>Mo Lα (2,29 keV)</code> (jarak <code>~20 eV</code>), sedangkan <strong><code>WDS</code></strong> (<code>FWHM ~10 eV</code>) memisahkan keduanya menjadi dua puncak kembar terpisah jelas! Latihan: mengapa <code>WDS</code> tidak menggantikan <code>EDS</code> di semua laboratorium rutin? Jawaban: mahal, lambat, membutuhkan sampel datar sempurna dan kalibrasi standar ketat.</p>
-<h4>Batas Cakupan</h4><p>Pelengkap kimia presisi tinggi di luar jangkauan <code>EDS</code>.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan batas deteksi Bab 7 dan <em>overlap</em> Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Meminta analisis cepat <code>50</code> titik sekaligus pada permukaan kasar menggunakan <code>WDS</code>.</p>
-</details>
-<details>
-<summary><h3>B. Pengantar <em>Electron Backscatter Diffraction</em> (<code>EBSD</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 10 (WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM): Melengkapi <code>ECC</code> pada Bab 5.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan cara membaca pola pita Kikuchi untuk memetakan orientasi kristal dan ukuran butir.</p>
-<h4>Poin bahasan</h4><p>Pada <strong><code>EBSD</code></strong>, sampel dipoles sangat halus dan <strong>dimiringkan curam (<code>70°</code>)</strong> terhadap berkas elektron. Elektron terdifraksi membentuk pola pita garis terang (<strong>pita Kikuchi</strong>) di layar fosfor yang langsung menentukan struktur fasa kristal (mis. <em>BCC ferit</em> vs <em>FCC austenit</em>) dan sudut orientasi tiap butir.</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat wajib <code>EBSD</code>: <em>tilt</em> <strong><code>70°</code></strong>, poles koloidal silika bebas regangan plastis (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan sampel datar sempurna dan bebas lapis deformasi (<em>Beilby layer</em>). 2. Setel <code>E₀ = 20 kV</code>, arus tinggi (<code>nA</code>). 3. Petakan <em>Inverse Pole Figure (IPF)</em> dan batas butir (<em>LAGB/HAGB</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja <em>duplex stainless steel</em>, <code>EBSD</code> memisahkan dengan akurat rasio fasa <strong>austenit (<code>FCC</code>)</strong> terhadap <strong>ferit (<code>BCC</code>)</strong> sekaligus mendeteksi orientasi <em>texture</em> hasil pengerolan. Latihan: mengapa <code>EDS</code> saja sulit membedakan ferit vs austenit pada baja karbon murni? Jawaban: komposisi kimianya identik; pembedanya adalah <strong>struktur kristal</strong>!</p>
-<h4>Batas Cakupan</h4><p>Pengantar kristalografi mikro di dalam SEM.</p>
-<h4>Keterkaitan</h4><p>Melengkapi <code>ECC</code> pada Bab 5.</p>
-<h4>Kesalahan umum</h4><p>Memasukkan sampel hasil poles mekanik kasar ke <code>EBSD</code> lalu bingung pola Kikuchi tidak muncul.</p>
-</details>
-<details>
-<summary><h3>C. Membedakan Fasa Identik Kimia dengan <code>EBSD</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 10 (WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM): Rujukan silang ke XRD ruah (Buku 55).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan <code>EBSD</code> untuk menyelesaikan masalah polimorfisme logam, oksida, dan las.</p>
-<h4>Poin bahasan</h4><p>Dua fasa bisa memiliki komposisi unsur yang sama persis (<code>Ti</code> α-<em>HCP</em> vs β-<em>BCC</em>, atau <code>ZrO₂</code> monoklinik vs tetragonal) sehingga terlihat sama di <code>EDS</code>. <code>EBSD</code> langsung membedakan keduanya dari geometri pola Kikuchi.</p>
-<h4>Definisi &amp; notasi</h4><p>Kriteria identifikasi fasa: <code>MAD</code> (<em>Mean Angular Deviation</em>) <strong><code>&lt; 0,5°–1,0°</code></strong> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Siapkan <em>database</em> kandidat kristal fasa di perangkat lunak. 2. Cek nilai <code>MAD</code> untuk memastikan tidak salah indeks (<em>mis-indexing</em>). 3. Gabungkan peta <code>EBSD + EDS</code> bila fasa juga berbeda unsur.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sambungan las baja tahan karat, <code>EBSD</code> memverifikasi apakah retak panas terjadi di sepanjang batas butir <em>austenit</em> berenergi tinggi (<code>HAGB &gt; 15°</code>) atau batas kembaran (<em>twin</em>). Latihan: apakah <code>EBSD</code> dapat digunakan langsung pada permukaan patah kasar? Jawaban: tidak, permukaan patah kasar memotong lintasan difraksi Kikuchi.</p>
-<h4>Batas Cakupan</h4><p>Aplikasi lanjutan SEM untuk analisis kristalografi lokal.</p>
-<h4>Keterkaitan</h4><p>Rujukan silang ke XRD ruah (Buku 55).</p>
-<h4>Kesalahan umum</h4><p>Menganggap angka <code>MAD = 2,5°</code> sebagai hasil identifikasi fasa yang sah.</p>
-</details>
-<details>
-<summary><h3>D. Peta <em>Phase</em>, <em>Kernel Average Misorientation</em> (<code>KAM</code>), dan Regangan Lokal</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 10 (WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM): Mendukung evaluasi akar kerusakan pada Buku 52 dan Buku 56.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membaca derajat deformasi plastis dan kerapatan dislokasi secara kualitatif lewat <code>KAM</code>.</p>
-<h4>Poin bahasan</h4><p>Logam yang mengalami pengerjaan dingin atau kelelahan menyimpan distorsi kisi halus yang menggeser orientasi kristal lokal antar-piksel bertetangga. Peta <strong><code>KAM</code></strong> memvisualisasikan akumulasi regangan plastis tersebut tanpa merusak sampel.</p>
-<h4>Definisi &amp; notasi</h4><p>Rentang batas <code>KAM</code> umumnya dibatasi sudut <code>&lt; 5°</code> agar batas butir sejati tidak ikut dihitung (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>KAM</code> pada ukuran langkah (<em>step size</em>) seragam. 2. Bandingkan nilai <code>KAM</code> rata-rata area dekat las vs logam induk.</p>
-<h4>Contoh &amp; latihan</h4><p>Di sekitar zona terpengaruh panas (<em>HAZ</em>) baja pipa, peta <code>KAM</code> langsung menyoroti pita konsentrasi regangan tinggi yang rentan retak korosi tegangan. Latihan: mengapa <code>step size</code> berbeda tidak boleh dibandingkan mentah nilai <code>KAM</code>-nya? Jawaban: perubahan jarak piksel mengubah gradien sudut lokal yang terukur.</p>
-<h4>Batas Cakupan</h4><p>Pengenalan singkat indikator mikro-deformasi berbasis <code>EBSD</code>.</p>
-<h4>Keterkaitan</h4><p>Mendukung evaluasi akar kerusakan pada Buku 52 dan Buku 56.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan peta <code>KAM</code> hasil <code>step size</code> <code>0,1 μm</code> langsung terhadap <code>1,0 μm</code>.</p>
-</details>
-<details>
-<summary><h3>E. Kapan Memilih <code>EDS</code> vs <code>WDS</code> vs <code>EBSD</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 10 (WDS dan EBSD sebagai Pelengkap Utama di Kolom SEM): Menghubungkan ke strategi Bab 15.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Merangkum keputusan cepat kombinasi detektor tambahan di dalam satu ruang SEM.</p>
-<h4>Poin bahasan</h4><p>Gunakan <strong><code>EDS</code></strong> sebagai standar wajib pertama (cepat, semua unsur mayor/minor <code>&gt; 0,5 wt%</code>). Naik ke <strong><code>WDS</code></strong> bila terhambat <em>overlap</em> energi atau butuh kadar jejak <code>ppm</code>. Gunakan <strong><code>EBSD</code></strong> bila pertanyaannya adalah <strong>struktur kristal, tekstur, atau regangan lokal</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Aturan cepat: <em>Unsur cepat</em> → <code>EDS</code>; <em>Akurasi/jejak/overlap</em> → <code>WDS</code>; <em>Kristal/butir/regangan</em> → <code>EBSD</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan sampel datar dipoles sebelum menjadwalkan <code>WDS</code> atau <code>EBSD</code>. 2. Catat estimasi waktu uji (<code>EDS</code>: menit; <code>WDS/EBSD</code>: jam).</p>
-<h4>Contoh &amp; latihan</h4><p>Dalam kasus kegagalan karbida <code>WC–Co</code>, <code>EDS</code> cukup untuk mengecek sebaran <code>Co</code>, <code>WDS</code> dipakai bila butuh kadar <code>C</code> presisi, dan <code>EBSD</code> dipakai untuk memetakan distribusi ukuran butir <code>WC</code>. Latihan: detektor mana yang tetap bisa berjalan agak baik pada sampel sedikit miring/kasar? Jawaban: <strong><code>EDS</code></strong> (asal bebas <em>shadowing</em>).</p>
-<h4>Batas Cakupan</h4><p>Penutup teknis spektrum detektor di ruang SEM.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan ke strategi Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Meminta ketiga teknik dijalankan sekaligus tanpa memeriksa syarat preparasi permukaan.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 11: Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan <em>Transmission Electron Microscopy (TEM)</em> yang menembus sampel ultra-tipis untuk melihat dislokasi, endapan nano, dan susunan atom.</p>
-<details>
-<summary><h3>A. Prinsip Transmisi Elektron Berenergi Tinggi (<code>80–300 kV</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 11 (Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi): Pembanding langsung terhadap arsitektur SEM (Bab 2).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami mengapa sampel TEM wajib sangat tipis (<code>&lt; 100 nm</code>) agar elektron dapat menembusnya.</p>
-<h4>Poin bahasan</h4><p>Berbeda dari SEM yang menangkap elektron pantul dari permukaan, <strong><code>TEM</code></strong> menembakkan elektron berenergi <strong><code>80–300 keV</code></strong> <strong>menembus sampel ultra-tipis (<code>&lt; 100 nm</code>)</strong> lalu memproyeksikannya ke layar fosfor atau kamera <code>CMOS</code>. Resolusi atomiknya menembus <strong><code>&lt; 0,1 nm</code></strong>, cukup untuk melihat baris atom tunggal!</p>
-<h4>Definisi &amp; notasi</h4><p>Panjang gelombang relativistik elektron pada <code>200 kV</code>: <strong><code>λ ≈ 0,00251 nm</code></strong> (<code>2,51 pm</code>) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>200 kV</code> untuk logam/keramik standar. 2. Turunkan ke <code>80–120 kV</code> untuk polimer atau sampel biologis yang sensitif kerusakan radiasi (<em>beam damage</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Bila sampel baja terlalu tebal (<code>&gt; 200 nm</code>), hampir seluruh elektron terserap atau terserak inelastis sehingga citra tampak hitam pekat tak terbaca. Latihan: mengapa rumus non-relativistik tidak cukup tepat pada <code>200 kV</code>? Jawaban: pada <code>200 kV</code>, kecepatan elektron mencapai <code>~70%</code> kecepatan cahaya sehingga efek massa relativistik signifikan.</p>
-<h4>Batas Cakupan</h4><p>Pengantar fisika elektron transmisi tanpa formalisme kuantum berat.</p>
-<h4>Keterkaitan</h4><p>Pembanding langsung terhadap arsitektur SEM (Bab 2).</p>
-<h4>Kesalahan umum</h4><p>Mengirim spesimen potongan gergaji tebal <code>2 mm</code> ke operator TEM tanpa preparasi penipisan.</p>
-</details>
-<details>
-<summary><h3>B. Mode <em>Bright Field</em> (<code>BF</code>) vs <em>Dark Field</em> (<code>DF</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 11 (Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi): Dasar membaca dislokasi dan presipitat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan pembentukan kontras citra menggunakan berkas langsung versus berkas terdifraksi.</p>
-<h4>Poin bahasan</h4><p>Di dalam lensa objektif TEM terdapat <strong><code>objective aperture</code></strong>. Jika kita membiarkan hanya <strong>berkas transmisi langsung</strong> yang lewat, terbentuk citra <strong><code>Bright Field (BF)</code></strong> (lubang/tipis terang, endapan padat/difraksi gelap). Jika kita memilih satu <strong>berkas terdifraksi Bragg</strong>, terbentuk citra <strong><code>Dark Field (DF)</code></strong> yang menyalakan kristal/endapan berorientasi tertentu saja!</p>
-<h4>Definisi &amp; notasi</h4><p>Mekanisme kontras TEM utama: <em>mass-thickness contrast</em> (sampel amorf) dan <em>diffraction contrast</em> (sampel kristal) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>BF</code> untuk melihat gambaran umum morfologi, batas butir, dan dislokasi. 2. Pindah ke <code>DF</code> untuk memisahkan ukuran dan distribusi endapan koheren halus (<code>2–10 nm</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada paduan aluminium <code>Al–Cu</code> (<em>age-hardened</em>), citra <code>DF</code> menyorot endapan jarum <code>θ&#x27;</code> dengan sangat terang di atas latar hitam pekat sehingga distribusi panjangnya mudah dihitung! Latihan: mengapa daerah sampel yang sangat tipis tampak terang di <code>BF</code>? Jawaban: sedikit sekali elektron yang terhambur keluar dari bukaan <em>aperture</em>.</p>
-<h4>Batas Cakupan</h4><p>Dua mode pencitraan klasik TEM.</p>
-<h4>Keterkaitan</h4><p>Dasar membaca dislokasi dan presipitat.</p>
-<h4>Kesalahan umum</h4><p>Menafsirkan garis gelap kontras tekukan (<em>bend contour</em>) sebagai retak atau dislokasi.</p>
-</details>
-<details>
-<summary><h3>C. Pola Difraksi Elektron Area Terpilih (<em>SAED</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 11 (Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi): Pelengkap mikro bagi XRD makro (Buku 55).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membaca titik atau cincin difraksi untuk mengenali kristal tunggal, polikristal, atau amorf.</p>
-<h4>Poin bahasan</h4><p>Dengan menarik <em>intermediate lens</em> ke bidang fokus belakang, TEM langsung menampilkan pola <strong><code>SAED</code></strong> dari area kecil (<code>&lt; 1 μm</code>). <strong>Pola titik teratur</strong> menandakan kristal tunggal; <strong>cincin tajam konsentris</strong> menandakan polikristal nano; <strong>halo lebar kabur</strong> menandakan material amorf (kaca/polimer).</p>
-<h4>Definisi &amp; notasi</h4><p>Hubungan jari-jari cincin difraksi <code>R</code> ke jarak antar-bidang <code>d_hkl</code>: <code>R · d_hkl = L · λ</code> (<code>camera constant</code>) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Kalibrasi <code>L · λ</code> memakai standar emas (<code>Au</code>) atau silikon. 2. Ukur jari-jari cincin <code>R</code> atau jarak titik <code>R</code>. 3. Hitung <code>d_hkl</code> dan cocokkan ke kartu kristal (mis. <code>ICDD</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <code>L · λ = 2,00 Å·cm</code> dan cincin terdalam terukur <code>R = 0,98 cm</code>, maka <code>d_hkl = 2,00 / 0,98 = 2,04 Å</code> (cocok dengan bidang <code>Fe (110)</code>!). Latihan: bagaimana tampilan <code>SAED</code> lapisan karbon amorf pendukung <em>grid</em>? Jawaban: lingkaran halo samar yang kabur tanpa cincin tajam.</p>
-<h4>Batas Cakupan</h4><p>Kemampuan kristalografi nano yang tak tertandingi SEM.</p>
-<h4>Keterkaitan</h4><p>Pelengkap mikro bagi XRD makro (Buku 55).</p>
-<h4>Kesalahan umum</h4><p>Membaca pola <code>SAED</code> dari area terlalu tebal sehingga dipenuhi sinyal hamburan ganda tak tajam.</p>
-</details>
-<details>
-<summary><h3>D. Pencitraan Resolusi Tinggi (<code>HRTEM</code>) dan <em>Lattice Fringes</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 11 (Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi): Terkait dengan studi kasus lapisan nano Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami prinsip interferensi berkas langsung dan difraksi yang menampilkan baris kisi atom.</p>
-<h4>Poin bahasan</h4><p><strong><code>HRTEM</code></strong> membuka <em>aperture</em> objektif lebar agar berkas langsung dan berkas terdifraksi saling berinterferensi (<em>phase contrast</em>). Hasilnya adalah <strong>pita-pita periodik (lattice fringes)</strong> yang jaraknya mewakili jarak antar-bidang atom <code>d_hkl</code> langsung pada skala <code>0,2 nm</code>!</p>
-<h4>Definisi &amp; notasi</h4><p>Jarak kisi atom khas logam: <code>d_111(Au) ≈ 0,235 nm</code>; <code>d_110(Fe) ≈ 0,203 nm</code> (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Luruskan orientasi kristal tepat sejajar sumbu zona (<em>zone axis</em>) via <em>double-tilt holder</em>. 2. Pastikan sampel amat tipis (<code>&lt; 20–30 nm</code>) agar interpretasi <em>phase contrast</em> valid.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk memastikan lapisan penghalang oksida <code>Al₂O₃</code> pada sambungan nano benar-benar kristalin atau amorf, <code>HRTEM</code> langsung memperlihatkan ketiadaan garis kisi (<em>amorf</em>) atau keteraturan atom (<em>kristalin</em>). Latihan: apakah setiap titik putih pada <code>HRTEM</code> selalu berarti satu atom? Jawaban: tidak selalu; tergantung ketebalan dan <em>defocus</em> lensa objektif!</p>
-<h4>Batas Cakupan</h4><p>Pengenalan batas kemampuan pencitraan skala atom.</p>
-<h4>Keterkaitan</h4><p>Terkait dengan studi kasus lapisan nano Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan posisi atom eksak dari <code>HRTEM</code> tanpa simulasi <em>contrast transfer function</em>.</p>
-</details>
-<details>
-<summary><h3>E. Melihat Dislokasi dan Presipitat Koheren di TEM</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 11 (Pengantar TEM: Arsitektur, Mode Citra, dan Difraksi): Menjelaskan keunggulan mutlak TEM atas SEM untuk cacat internal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan kondisi <em>two-beam</em> dan kriteria tak terlihat (<code>g · b = 0</code>) untuk karakterisasi cacat kristal.</p>
-<h4>Poin bahasan</h4><p>Dislokasi menimbulkan medan regangan kisi lokal yang membelokkan berkas elektron sehingga tampak sebagai <strong>garis hitam melengkung</strong> di <code>BF</code>. Dengan memiringkan kristal hingga hanya satu berkas difraksi kuat aktif (<em>two-beam</em>), dislokasi dengan vektor Burgers <code>b</code> tegak lurus vektor difraksi <code>g</code> akan menghilang (<code>g · b = 0</code>).</p>
-<h4>Definisi &amp; notasi</h4><p>Kriteria pemadaman dislokasi tepi: <strong><code>g · b = 0</code></strong> (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Amati kerapatan dislokasi pada baja hasil <em>cold work</em> vs <em>annealed</em>. 2. Gunakan variasi arah <em>tilt</em> agar tidak ada dislokasi yang tersembunyi.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja tahan karat yang diuji lelah, TEM memperlihatkan pembentukan <strong>dinding sel dislokasi</strong> (<em>dislocation cells</em>) dan jalur geser terlokalisasi — petunjuk penting mekanisme pengerasan siklik. Latihan: mengapa dislokasi tidak dapat dilihat di SEM standar? Jawaban: resolusi dan mekanisme kontras <code>SE/BSE</code> tidak peka terhadap medan regangan garis kisi <code>~1 nm</code>.</p>
-<h4>Batas Cakupan</h4><p>Aplikasi puncak TEM untuk ilmu material logam.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan keunggulan mutlak TEM atas SEM untuk cacat internal.</p>
-<h4>Kesalahan umum</h4><p>Menghitung kerapatan dislokasi hanya dari satu sudut pandang tunggal (<code>b</code> sejajar kondisi padam).</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 12: Teknik Preparasi Sampel TEM dan STEM–EDS</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas tantangan terbesar TEM — menyiapkan irisan setebal rambut dibagi seribu — serta mode pemindaian <code>STEM</code>.</p>
-<details>
-<summary><h3>A. Metode <em>Electropolishing</em> (<em>Twin-Jet</em>) untuk Logam</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 12 (Teknik Preparasi Sampel TEM dan STEM–EDS): Pembanding terhadap metode <code>FIB</code> dan <em>ion milling</em>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyiapkan cakram logam tipis berlubang dengan tepi transparan elektron secara cepat.</p>
-<h4>Poin bahasan</h4><p>Untuk logam konduktif ruah, cakram <code>Ø 3 mm</code> ditipiskan mekanik hingga <code>~50–100 μm</code> lalu ditembak dua pancaran elektrolit dingin (<em>twin-jet electropolishing</em>). Begitu muncul lubang mikro di tengah, <strong>area tepi sekeliling lubang</strong> umumnya cukup tipis (<code>&lt; 100 nm</code>) untuk TEM!</p>
-<h4>Definisi &amp; notasi</h4><p>Tahapan standar: <em>potong</em> → <em>ampelas ke <code>80 μm</code></em> → <em>punch <code>3 mm</code></em> → <em>twin-jet</em> hingga <em>auto-stop</em> sensor cahaya (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan suhu elektrolit dingin (<code>-20°C</code> s.d. <code>-40°C</code> dengan es kering/LN₂). 2. Bilas cepat di metanol/etanol murni setelah lubang terbentuk. 3. Periksa keamanan bahan kimia (hindari asam perklorat tanpa lemari asam khusus!).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baja paduan homogen, <em>twin-jet</em> menghasilkan area pengamatan TEM luas dan <strong>bebas kerusakan ion</strong> dalam <code>&lt; 10 menit</code>. Latihan: kelemahan utama <em>electropolishing</em> pada paduan dua fasa sangat berbeda? Jawaban: satu fasa lebih cepat larut (<em>preferential etching</em>) sehingga fasa lainnya menonjol tebal.</p>
-<h4>Batas Cakupan</h4><p>Metode klasik terbaik untuk logam paduan ruah.</p>
-<h4>Keterkaitan</h4><p>Pembanding terhadap metode <code>FIB</code> dan <em>ion milling</em>.</p>
-<h4>Kesalahan umum</h4><p>Mencelup cakram <code>Ø 3 mm</code> terlalu lama setelah lubang terbentuk sehingga seluruh tepi tipis larut habis.</p>
-</details>
-<details>
-<summary><h3>B. <em>Focused Ion Beam</em> (<code>FIB</code>) untuk <em>Site-Specific Lift-Out</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 12 (Teknik Preparasi Sampel TEM dan STEM–EDS): Terkait langsung dengan artefak Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengekstrak irisan TEM tepat dari satu lokasi cacat spesifik seperti batas butir atau retak mikro.</p>
-<h4>Poin bahasan</h4><p>Ketika kita ingin memeriksa <strong>tepat satu lapisan <code>10 nm</code> di bawah goresan</strong> atau <strong>tepat ujung retak mikro</strong>, <em>electropolishing</em> buta tidak bisa dipakai. <strong><code>FIB</code> (berkas ion <code>Ga⁺</code>)</strong> memahat sampel mikro di dalam ruang SEM, mengangkatnya memakai <em>micromanipulator</em>, menempelkannya di <em>grid</em>, lalu menipiskannya hingga <code>&lt; 80 nm</code>!</p>
-<h4>Definisi &amp; notasi</h4><p>Tahapan wajib <em>FIB</em>: <em>lapisan pelindung <code>Pt/C</code></em> → <em>trench cut</em> → <em>lift-out</em> → <em>thinning</em> → <em>low-kV final polish (<code>2–5 kV</code>)</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Selalu endapkan strip pelindung <code>Pt</code> di atas area target agar tidak terkikis ion. 2. Akhiri pemolesan pada energi ion rendah (<code>2–5 kV</code>) untuk memangkas lapisan amorf <code>Ga⁺</code>!</p>
-<h4>Contoh &amp; latihan</h4><p><code>FIB</code> adalah standar emas industri semikonduktor untuk mengiris tepat satu transistor yang rusak dari jutaan transistor di wafer. Latihan: artefak khas sampel TEM buatan <code>FIB</code>? Jawaban: lapisan amorf permukaan dan <strong>implantasi ion <code>Ga</code></strong> (muncul puncak <code>Ga</code> pada <code>EDS</code>!).</p>
-<h4>Batas Cakupan</h4><p>Menjelaskan fleksibilitas pemilihan lokasi mikro.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan artefak Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Lupa melapisi pelindung <code>Pt</code> di awal <code>FIB</code> sehingga lapisan permukaan atas yang dicari langsung terhapus.</p>
-</details>
-<details>
-<summary><h3>C. Pemolesan Ion (<em>PIPS</em>) dan <em>Ultramicrotomy</em> untuk Keramik/Polimer</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 12 (Teknik Preparasi Sampel TEM dan STEM–EDS): Menegaskan bahwa preparasi adalah <code>70%</code> kunci keberhasilan TEM.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyiapkan irisan tipis bagi material non-konduktif keras (keramik) atau lunak (polimer).</p>
-<h4>Poin bahasan</h4><p>Keramik tidak dapat di-<em>electropolish</em> sehingga ditipiskan dengan tembakan ion <strong><code>Ar⁺</code></strong> berenergi rendah (<em>Precision Ion Polishing System / PIPS</em>) dari sudut landai (<code>4°–8°</code>). Sebaliknya, <strong>polimer lunak</strong> dan jaringan biologis diiris menggunakan pisau intan ultra-tajam (<strong><code>ultramicrotomy</code></strong>, sering pada suhu kriogenik).</p>
-<h4>Definisi &amp; notasi</h4><p>Sudut tembak <code>PIPS</code>: <code>4°–8°</code> agar pemanasan dan kerusakan kisi minimum (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Untuk keramik getas, gunakan pendingin nitrogen cair di <em>PIPS</em>. 2. Untuk polimer ber-<code>T_g</code> rendah (mis. karet), wajib pakai <strong><code>cryo-ultramicrotomy</code></strong> agar sampel membeku keras saat diiris.</p>
-<h4>Contoh &amp; latihan</h4><p>Memotong karet silikon di suhu ruang hanya membuatnya melar tertekan pisau; membekukannya di <code>-120°C</code> menghasilkan pita irisan rapi setebal <code>70 nm</code>! Latihan: mengapa keramik tidak bisa memakai <em>twin-jet</em> elektrolit? Jawaban: keramik bersifat isolator listrik sehingga tidak dapat dilalui arus anodik.</p>
-<h4>Batas Cakupan</h4><p>Melengkapi peta teknik preparasi untuk semua kelas material.</p>
-<h4>Keterkaitan</h4><p>Menegaskan bahwa preparasi adalah <code>70%</code> kunci keberhasilan TEM.</p>
-<h4>Kesalahan umum</h4><p>Mengiris sampel elastomer di suhu ruang lalu mengira garis robekan pisau sebagai struktur mikro asli.</p>
-</details>
-<details>
-<summary><h3>D. Mode <strong><code>STEM</code></strong> dan Detektor <strong><code>HAADF</code></strong> (<em>Z-Contrast</em> Skala Atom)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 12 (Teknik Preparasi Sampel TEM dan STEM–EDS): Menghubungkan <code>BSE</code> (SEM) dengan analog resolusi atomnya di TEM.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggabungkan pemindaian titik seperti SEM dengan transmisi elektron guna menghasilkan peta <code>Z</code> atomik.</p>
-<h4>Poin bahasan</h4><p>Dalam mode <strong><code>STEM</code> (Scanning TEM)</strong>, berkas elektron difokuskan menjadi titik sekecil <strong><code>0,1 nm</code></strong> lalu dipindai di atas sampel tipis. Detektor <strong><code>HAADF</code> (High-Angle Annular Dark Field)</strong> menangkap elektron pantul elastis sudut besar, menghasilkan kontras <strong>hampir murni proporsional terhadap <code>Z^1,7–2</code></strong>!</p>
-<h4>Definisi &amp; notasi</h4><p>Intensitas <code>HAADF</code>: <strong><code>I ∝ Z^1,7–2</code></strong> (<em>incoherent Z-contrast</em>, jauh lebih tegas dari <code>BSE</code>!) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>HAADF-STEM</code> untuk memetakan atom berat (<code>Pt, Au, Pd</code>) di atas penyangga ringan (<code>C, Al₂O₃</code>). 2. Gabungkan dengan <code>EDS</code> dan <code>EELS</code> serentak di setiap piksel.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada katalis <code>Pt/Al₂O₃</code>, atom tunggal <strong><code>Pt</code> (<code>Z=78</code>)</strong> menyala seperti bintang putih terang di atas latar gelap abu-abu aluminium oksida (<code>Z_eff ≈ 10</code>)! Latihan: mengapa <code>HAADF-STEM</code> sangat disukai dibanding <code>HRTEM</code> untuk nanopartikel bimetal? Jawaban: <code>HAADF</code> bebas pembalikan kontras akibat <em>defocus</em> sehingga daerah terang pasti ber-<code>Z</code> lebih tinggi.</p>
-<h4>Batas Cakupan</h4><p>Pengenalan teknologi mikroskopi elektron transmisi paling mutakhir.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan <code>BSE</code> (SEM) dengan analog resolusi atomnya di TEM.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan partikel tebal <code>Al</code> pasti atom berat tanpa menimbang efek ketebalan sampel.</p>
-</details>
-<details>
-<summary><h3>E. <code>STEM–EDS</code> dan Pengantar <em>Electron Energy-Loss Spectroscopy</em> (<code>EELS</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 12 (Teknik Preparasi Sampel TEM dan STEM–EDS): Menjawab keterbatasan <code>EDS</code> unsur ringan di Bab 7.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membandingkan spektroskopi sinar-X vs kehilangan energi elektron pada resolusi nanometer.</p>
-<h4>Poin bahasan</h4><p>Karena sampel TEM amat tipis (<code>&lt; 100 nm</code>), <strong>volume interaksi menyusut drastis</strong> — resolusi spasial <strong><code>STEM–EDS</code></strong> mencapai <strong><code>~1–5 nm</code></strong> (dibanding <code>~1 μm</code> pada SEM!). Untuk unsur sangat ringan (<code>Li, B, C, N, O</code>) dan <strong>status valensi kimia (<code>Fe²⁺</code> vs <code>Fe³⁺</code>)</strong>, kita memakai <strong><code>EELS</code></strong> yang mengukur energi yang hilang dari elektron transmisi.</p>
-<h4>Definisi &amp; notasi</h4><p>Keunggulan <code>EELS</code>: resolusi energi <strong><code>~0,5–1 eV</code></strong> (lebih dari <code>100×</code> lebih tajam dibanding <code>EDS</code>!) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>STEM–EDS</code> untuk peta unsur cepat <code>&gt; 2 nm</code>. 2. Gunakan <strong><code>EELS</code></strong> bila wajib membedakan <strong><code>Fe²⁺</code> vs <code>Fe³⁺</code></strong> atau mendeteksi <strong><code>Li</code> pada baterai</strong>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada lapisan katoda baterai <code>Li-ion</code>, <code>EDS</code> tidak bisa melihat <code>Li</code>, tetapi <strong><code>EELS</code></strong> memetakan distribusi <code>Li</code> dan perubahan bilangan oksidasi <strong><code>Ni/Co</code></strong> dalam skala nanometer! Latihan: mengapa <code>EELS</code> mensyaratkan sampel lebih tipis lagi (<code>&lt; 50 nm</code>)? Jawaban: bila terlalu tebal, elektron mengalami hamburan majemuk (<em>plural scattering</em>) yang mengaburkan tepi serapan.</p>
-<h4>Batas Cakupan</h4><p>Batas tertinggi karakterisasi kimia nano.</p>
-<h4>Keterkaitan</h4><p>Menjawab keterbatasan <code>EDS</code> unsur ringan di Bab 7.</p>
-<h4>Kesalahan umum</h4><p>Mencoba mengukur <code>Li</code> menggunakan <code>EDS</code> konvensional padahal harus memakai <code>EELS</code>.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas risiko radiasi elektron berenergi tinggi pada sampel sensitif serta praktik menjaga sampel tetap utuh selama pengamatan.</p>
-<details>
-<summary><h3>A. Mekanisme <em>Knock-On Damage</em> vs <em>Radiolysis</em> (Ionisasi)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 13 (Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM): Melengkapi pembahasan batas <code>TEM</code>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan kerusakan akibat tumbukan atom langsung pada logam dari pemutusan ikatan kimia pada polimer.</p>
-<h4>Poin bahasan</h4><p>Elektron <code>200 kV</code> membawa energi cukup besar untuk merusak material melalui dua cara: <strong><code>knock-on damage</code></strong> (menendang atom keluar dari posisi kisinya; dominan pada <strong>logam ringan/karbon/graphene</strong> di tegangan tinggi) dan <strong><code>radiolysis</code></strong> (memutus ikatan kovalen akibat ionisasi; dominan pada <strong>polimer, oksida ionik, &amp; sampel bio</strong>).</p>
-<h4>Definisi &amp; notasi</h4><p>Ambang <code>knock-on</code> karbon/graphene: <strong><code>~80–86 kV</code></strong> (di atas <code>80 kV</code> atom karbon cepat terlempar!) (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Untuk <em>graphene/CNT</em>, turunkan tegangan ke <strong><code>60–80 kV</code></strong> untuk mencegah <em>knock-on</em>. 2. Untuk polimer/bio, gunakan dosis rendah (<em>low-dose</em>), pendingin <strong><code>cryo-TEM</code></strong>, dan jangan berlama-lama di satu titik.</p>
-<h4>Contoh &amp; latihan</h4><p>Ketika mengamati kristal <strong><code>NaCl</code></strong> atau zeolit pada <code>200 kV</code>, titik fokus <code>STEM</code> dalam hitungan detik dapat melubangi sampel seperti bor laser! Latihan: mengapa menaikkan tegangan <code>kV</code> kadang justru <strong>mengurangi</strong> <em>radiolysis</em> pada sampel organik? Jawaban: elektron lebih cepat menembus sehingga peluang tumbukan ionisasi per satuan panjang turun.</p>
-<h4>Batas Cakupan</h4><p>Kesadaran keselamatan sampel sebelum memfokuskan berkas kuat.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pembahasan batas <code>TEM</code>.</p>
-<h4>Kesalahan umum</h4><p>Menaikkan dosis berkas maksimal saat memfokuskan sampel polimer lalu heran bentuknya meleleh.</p>
-</details>
-<details>
-<summary><h3>B. Pemanasan Lokal dan Perubahan Fasa Induksi Berkas</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 13 (Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM): Terhubung langsung dengan Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencegah pemanasan lokal yang mengubah struktur kristal atau melebur partikel nano selama observasi.</p>
-<h4>Poin bahasan</h4><p>Elektron inelastis mentransfer sebagian energinya menjadi panas lokal. Pada konduktor buruk (oksida, keramik, polimer) yang menempel di <em>grid</em> tipis, suhu titik fokus dapat naik puluhan hingga ratusan derajat sehingga memicu <strong>rekristalisasi atau reduksi oksida</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Indikator visual: pertumbuhan butir spontan, pergeseran batas, atau hilangnya <em>lattice fringes</em> seiring waktu (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Turunkan arus <em>probe</em> (<em>spot size</em>). 2. Gunakan <strong><code>cryo-holder</code></strong> untuk sampel sensitif. 3. Ambil foto pertama segera setelah masuk area baru (<em>fresh area</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada nanopartikel <strong><code>CuO</code></strong>, pemindaian terlalu lama di vakum tinggi TEM dapat mereduksinya menjadi <strong><code>Cu₂O</code> atau <code>Cu</code> logam</strong>! Latihan: cara cepat membuktikan fitur berubah karena berkas? Jawaban: bandingkan foto di detik ke-1 dan detik ke-60 pada posisi yang sama persis.</p>
-<h4>Batas Cakupan</h4><p>Pengendalian artefak akibat perubahan energi selama observasi.</p>
-<h4>Keterkaitan</h4><p>Terhubung langsung dengan Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Mengambil <code>10</code> menit untuk fokus pada area yang akan difoto alih-alih fokus di area tetangga.</p>
-</details>
-<details>
-<summary><h3>C. Keterbatasan Statistik Area Pandang Kecil (<em>Sampling Bias</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 13 (Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM): Jembatan menuju strategi kombinasi alat Bab 15.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyadari bahwa total volume sampel yang dilihat TEM tidak sampai satu butir debu.</p>
-<h4>Poin bahasan</h4><p>Area transparan TEM biasanya hanya seluas beberapa puluh mikrometer persegi dengan ketebalan <code>&lt; 100 nm</code> — setara dengan <strong><code>~10⁻¹² cm³</code></strong> material! Sangat berbahaya jika langsung mengklaim <strong>seluruh batch pipa sepanjang <code>1 km</code> bersifat homogen</strong> hanya dari satu foto TEM!</p>
-<h4>Definisi &amp; notasi</h4><p>Urutan skala karakterisasi wajib: <strong>Makro/Optik (mm)</strong> → <strong>SEM (μm)</strong> → <strong>TEM (nm)</strong> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Lakukan selalu survei luas di optik dan SEM sebelum memilih lokasi TEM. 2. Amati minimal <code>3–5</code> area/partikel terpisah untuk tiap kesimpulan kuantitatif.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika melaporkan ukuran rata-rata nanopartikel hanya dari <strong><code>5</code> partikel</strong> di satu foto <code>HRTEM</code>, ketidakpastian statistiknya amat besar. Ukurlah minimal <strong><code>100–200</code> partikel</strong> dari banyak bingkai! Latihan: mengapa istilah <code>&#x27;finding a needle in a haystack&#x27;</code> melekat pada TEM? Jawaban: resolusinya tertinggi tetapi bidang pandangnya paling sempit.</p>
-<h4>Batas Cakupan</h4><p>Kaidah kehati-hatian ilmiah dalam menyimpulkan data skala nano.</p>
-<h4>Keterkaitan</h4><p>Jembatan menuju strategi kombinasi alat Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan satu foto <code>TEM</code> tanpa data <code>SEM/optik</code> sebagai satu-satunya bukti akar kegagalan pabrik.</p>
-</details>
-<details>
-<summary><h3>D. Pengenalan <em>Cryo-TEM</em> untuk Sampel Lunak dan Hidrasi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 13 (Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM): Melengkapi Bab 11–12.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membekukan sampel cair secara ultra-cepat (vitrifikasi) agar struktur aslinya terjaga di vakum tinggi.</p>
-<h4>Poin bahasan</h4><p>Sampel cairan, suspensi nanopartikel, atau protein akan rusak dan kering saat masuk vakum TEM. <strong><code>Cryo-TEM</code></strong> membekukan lapisan cairan tipis secara kilat (<code>&gt; 10⁴ °C/s</code> dalam etana cair) membentuk <strong>es amorf (vitrified ice)</strong> tanpa kristal es merusak, sehingga struktur asli tetap utuh diamati pada <code>-180°C</code>.</p>
-<h4>Definisi &amp; notasi</h4><p>Laju pendinginan vitrifikasi: menghindari kristalisasi es heksagonal yang menusuk membran lunak (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pertahankan suhu <em>grid</em> selalu di bawah <code>-160°C</code> selama transfer. 2. Gunakan kamera <em>direct electron detector</em> dosis ultra-rendah.</p>
-<h4>Contoh &amp; latihan</h4><p>Teknologi <em>cryo-TEM</em> memungkinkan visualisasi langsung nanopartikel lipid vaksin <code>mRNA</code> dalam bentuk aslinya tanpa dikeringkan atau diwarnai logam berat. Latihan: mengapa pembekuan biasa di <em>freezer</em> <code>-20°C</code> merusak sampel biologis? Jawaban: pembekuan lambat menumbuhkan kristal es tajam yang merobek struktur nano.</p>
-<h4>Batas Cakupan</h4><p>Wawasan perluasan aplikasi TEM di luar logam keras.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Bab 11–12.</p>
-<h4>Kesalahan umum</h4><p>Mengeringkan suspensi liposom di suhu ruang lalu mengira bentuk pipih keriput adalah bentuk aslinya.</p>
-</details>
-<details>
-<summary><h3>E. Daftar Periksa Persiapan Sebelum Mengajukan Uji TEM</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 13 (Kerusakan Berkas (Beam Damage) dan Batas Pengukuran TEM): Rujukan praktis sebelum Bab 15.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun informasi wajib yang mempercepat sesi uji dan menghemat biaya sewa instrumen mahal.</p>
-<h4>Poin bahasan</h4><p>Biaya operasional TEM per jam sangat tinggi. Sebelum mengajukan sampel, siapkan <strong>(1) pertanyaan ilmiah spesifik</strong>, <strong>(2) bukti citra optik/SEM sebelumnya</strong>, <strong>(3) komposisi perkiraan &amp; sensitivitas berkas</strong>, serta <strong>(4) batas target ketebalan/area (<code>FIB</code> vs twin-jet)</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Prinsip efisiensi: <em>selesaikan semua yang bisa dijawab optik/SEM terlebih dahulu</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Lampirkan foto lokasi target dengan koordinat <code>marker</code>. 2. Tentukan apakah perlu <code>BF/DF</code>, <code>SAED</code>, <code>HRTEM</code>, atau <code>STEM–EDS</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Peneliti yang datang membawa peta <code>SEM</code> bertanda panah jelas dapat menyelesaikan <em>FIB lift-out</em> dan pengamatan <code>STEM</code> dalam setengah waktu dibanding yang datang tanpa data pendahuluan. Latihan: apa kerugian utama jika mengajukan uji TEM tanpa mengetahui unsur mayor sampel? Jawaban: sulit memilih elektrolit preparasi dan rentang <code>kV</code> yang aman.</p>
-<h4>Batas Cakupan</h4><p>Panduan manajemen laboratorium karakterisasi.</p>
-<h4>Keterkaitan</h4><p>Rujukan praktis sebelum Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Memesan sesi <code>TEM</code> mahal untuk sekadar mengecek apakah suatu partikel berbentuk bulat.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 14: Pengantar Atomic Force Microscopy (AFM)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan mikroskop tanpa lensa dan tanpa vakum yang &#x27;meraba&#x27; permukaan dengan jarum nano untuk menghasilkan peta tinggi <code>Z</code> sejati.</p>
-<details>
-<summary><h3>A. Prinsip Kerja <em>Cantilever</em>, <em>Tip</em> Nano, dan <em>Laser Optical Lever</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 14 (Pengantar Atomic Force Microscopy (AFM)): Menjawab keterbatasan <code>Z</code> kualitatif SEM di Bab 4.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan bagaimana pembengkokan lengan pegas mikro dibaca menjadi profil tinggi sub-nanometer.</p>
-<h4>Poin bahasan</h4><p><strong><code>AFM</code></strong> tidak memakai berkas cahaya maupun elektron! Ia menggeser <strong>jarum ultra-tajam (tip, radius ujung <code>~2–20 nm</code>)</strong> di ujung lengan pegas lentur (<strong><code>cantilever</code></strong>). Gaya atomik tarik/tolak (van der Waals) membengkokkan <em>cantilever</em>, yang dideteksi secara sangat peka lewat pantulan <strong>sinar laser</strong> menuju detektor fotodioda empat kuadran (<em>PSPD</em>).</p>
-<h4>Definisi &amp; notasi</h4><p>Hukum Hooke gaya sentuh: <code>F = k · Δz</code> (<code>k</code> tipikal <code>0,01–40 N/m</code>) (Eaton &amp; West, 2010).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pilih <em>tip</em> keras (<code>k</code> tinggi) untuk mode <em>tapping</em> pada logam/keramik. 2. Pilih <em>tip</em> lunak (<code>k</code> rendah) untuk sampel lunak polimer/sel agar tidak tergores. 3. Pastikan alat berada di atas meja peredam getaran.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan <em>cantilever</em> <code>k = 0,2 N/m</code> dan pembelokan <code>Δz = 5 nm</code>, gaya sentuh ke sampel hanya <strong><code>F = 0,2 × 5 = 1,0 nN</code></strong> (satu per semiliar newton!). Latihan: mengapa <code>AFM</code> tidak memerlukan vakum atau pelapisan konduktif? Jawaban: karena bekerja dengan gaya mekanik permukaan langsung, bukan berkas elektron bermuatan.</p>
-<h4>Batas Cakupan</h4><p>Fondasi fisika <code>SPM</code> (Scanning Probe Microscopy).</p>
-<h4>Keterkaitan</h4><p>Menjawab keterbatasan <code>Z</code> kualitatif SEM di Bab 4.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan <em>cantilever</em> pegas kaku <code>40 N/m</code> mode kontak pada film polimer lunak hingga sampel terbajak.</p>
-</details>
-<details>
-<summary><h3>B. Tiga Mode Operasi: <em>Contact</em>, <em>Non-Contact</em>, dan <em>Tapping Mode</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 14 (Pengantar Atomic Force Microscopy (AFM)): Terkait erat dengan pengukuran kekasaran <code>Ra/Rq</code>.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih mode pindaian yang menyeimbangkan ketajaman data, umur jarum, dan keamanan sampel.</p>
-<h4>Poin bahasan</h4><p>Pada <strong><code>Contact Mode</code></strong>, jarum menyeret langsung di permukaan (cepat tetapi gaya geser lateral mudah merusak polimer/sel). <strong><code>Tapping Mode</code> (Intermittent Contact)</strong> menggetarkan <em>cantilever</em> dekat frekuensi resonansinya sehingga hanya <strong>menyentuh ringan permukaan sesaat</strong> per siklus. <strong><code>Non-Contact Mode</code></strong> melayang sedikit di atas permukaan untuk mencegah kontak total.</p>
-<h4>Definisi &amp; notasi</h4><p>Rentang gaya dominan: <em>repulsif</em> (Contact), <em>bolak-balik tarik–tolak</em> (Tapping), <em>atraktif van der Waals</em> (Non-Contact) (Eaton &amp; West, 2010).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jadikan <strong><code>Tapping Mode</code></strong> pilihan bawaan utama untuk hampir semua sampel. 2. Gunakan <em>Contact</em> hanya untuk sampel keras rata (mis. kaca/Si) atau pengukuran gesekan (<em>LFM</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada film tipis <em>photoresist</em> atau graphene di atas <code>SiO₂</code>, <em>Contact Mode</em> sering menggulung film, sedangkan <strong><code>Tapping Mode</code></strong> merekam topografi <code>3D</code> utuh bebas goresan! Latihan: keuntungan lain <em>Tapping Mode</em> pada sampel berfasa ganda (keras vs lunak)? Jawaban: sinyal <strong><code>Phase Imaging</code></strong> langsung membedakan kekerasan/viskoelastisitas lokal!</p>
-<h4>Batas Cakupan</h4><p>SOP pemilihan mode harian di alat AFM.</p>
-<h4>Keterkaitan</h4><p>Terkait erat dengan pengukuran kekasaran <code>Ra/Rq</code>.</p>
-<h4>Kesalahan umum</h4><p>Menjalankan <em>Contact Mode</em> pada serat nano lepas sehingga seluruh serat tersapu keluar bidang pindai.</p>
-</details>
-<details>
-<summary><h3>C. Mengukur Kekasaran Permukaan Kuantitatif (<code>Ra</code>, <code>Rq</code>, <code>Rmax</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 14 (Pengantar Atomic Force Microscopy (AFM)): Menjadi tolok ukur kuantitatif dibandingkan citra <code>SE</code> (Bab 4).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung parameter kekasaran <code>3D</code> terkalibrasi dari matriks tinggi <code>Z(x, y)</code> asli AFM.</p>
-<h4>Poin bahasan</h4><p>Keunggulan mutlak AFM adalah tiap piksel menyimpan nilai <strong>tinggi eksak <code>Z</code> (satuan <code>nm</code>)</strong>. Dari sana perangkat lunak langsung menghitung <strong><code>Ra</code> (rata-rata deviasi mutlak)</strong>, <strong><code>Rq</code> (<code>RMS</code>, akar kuadrat rata-rata kuadrat)</strong>, dan <strong><code>Rmax</code> (<code>peak-to-valley</code>)</strong> pada area terdefinisi.</p>
-<h4>Definisi &amp; notasi</h4><p>Rumus: <code>Ra = (1/N) Σ |z_i - z̄|</code>; <code>Rq = √[(1/N) Σ (z_i - z̄)²]</code> (Eaton &amp; West, 2010).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Selalu lakukan <strong><code>plane fit / flattening</code></strong> orde-1 untuk menghilangkan kemiringan alas sampel! 2. Catat ukuran area pindai (<code>scan size</code>, mis. <code>5 × 5 μm</code>) bersama nilai <code>Ra/Rq</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebuah wafer silikon poles memiliki <strong><code>Rq = 0,25 nm</code></strong> pada area <code>2 × 2 μm</code>, sedangkan lapisan tipis <code>TiN</code> hasil <em>sputtering</em> memiliki <strong><code>Rq = 4,8 nm</code></strong>. Nilai <code>Rq</code> selalu <strong><code>≥ Ra</code></strong>! Latihan: mengapa melaporkan <code>&#x27;Ra = 5 nm&#x27;</code> tanpa mencantumkan ukuran <em>scan</em> tidak lengkap? Jawaban: kekasaran permukaan bersifat skala-dependen (area lebih luas cenderung memberi <code>Ra</code> lebih besar).</p>
-<h4>Batas Cakupan</h4><p>Aplikasi metrologi paling umum AFM di industri.</p>
-<h4>Keterkaitan</h4><p>Menjadi tolok ukur kuantitatif dibandingkan citra <code>SE</code> (Bab 4).</p>
-<h4>Kesalahan umum</h4><p>Lupa melakukan <em>plane leveling</em> sebelum menghitung <code>Ra</code> sehingga nilai kekasaran membengkak palsu.</p>
-</details>
-<details>
-<summary><h3>D. Artefak Konvolusi Jarum (<em>Tip Convolution</em>) dan <em>Parachute Effect</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 14 (Pengantar Atomic Force Microscopy (AFM)): Melengkapi pembahasan artefak Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali pelebaran palsu partikel nano akibat bentuk ujung jarum tidak berupa titik nol.</p>
-<h4>Poin bahasan</h4><p>Jarum AFM memiliki <strong>radius kelengkungan ujung <code>R_tip</code> (<code>~5–20 nm</code>)</strong> dan bentuk piramida. Saat meraba partikel bulat nano atau dinding parit curam, sisi jarum menyentuh objek lebih dulu sebelum ujungnya. Akibatnya, <strong>tinggi <code>Z</code> tetap akurat, namun lebar lateral (<code>X–Y</code>) tampak melebar semu (tip broadening)</strong>!</p>
-<h4>Definisi &amp; notasi</h4><p>Perkiraan lebar terukur partikel bulat jari-jari <code>r</code>: <code>W ≈ 4 · √(R_tip · r)</code> (bila <code>r ≤ R_tip</code>) (Eaton &amp; West, 2010).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. <strong>Gunakan tinggi <code>Z</code> (bukan lebar <code>X–Y</code>)</strong> untuk mengukur diameter nanopartikel bulat di atas substrat datar! 2. Ganti <em>tip</em> bila pola objek mulai berulang membentuk bayangan segitiga identik (<em>tip artifact</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <em>tip</em> tumpul ber-radius <strong><code>R_tip = 20 nm</code></strong> memindai nanopartikel bulat <strong><code>r = 5 nm</code></strong> (<code>D = 10 nm</code>), tinggi terukurnya tetap <strong><code>~10 nm</code></strong>, tetapi lebar lateral semu terbaca <strong><code>W ≈ 4 × √(20 × 5) = 40 nm</code></strong> (<code>4×</code> lebih lebar!)! Latihan: bagaimana mengenali bahwa <em>tip</em> AFM sudah patah/tercemar saat memindai? Jawaban: muncul banyak bentuk segitiga/kotak identik berulang di seluruh gambar (<em>tip imaging</em>).</p>
-<h4>Batas Cakupan</h4><p>Pencegahan salah tafsir dimensi lateral pada skala nano.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pembahasan artefak Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Mengukur diameter horizontal nanopartikel dari foto AFM lalu mengabaikan pelebaran jarum.</p>
-</details>
-<details>
-<summary><h3>E. Batas Jangkauan <code>Z</code> dan Pengukuran Lapisan Fungsional (<em>KPFM</em>, <em>MFM</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 14 (Pengantar Atomic Force Microscopy (AFM)): Menutup rangkaian empat instrumen utama sebelum sintesis Bab 15.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengetahui kapan AFM gagal karena permukaan terlalu kasar serta pengenalan mode gaya listrik/magnet.</p>
-<h4>Poin bahasan</h4><p>Piezo pemindai <code>Z</code> AFM umumnya terbatas hingga <strong><code>~5–15 μm</code></strong>. Karena itu, AFM <strong>tidak cocok untuk permukaan patah logam yang kasar</strong> (<code>&gt; 100 μm</code>!). Namun pada permukaan datar, AFM dapat diperluas ke <strong><code>KPFM</code></strong> (potensial permukaan listrik) dan <strong><code>MFM</code></strong> (domain magnetik).</p>
-<h4>Definisi &amp; notasi</h4><p>Batas praktis kekasaran AFM: <code>ΔZ &lt; ~2–5 μm</code> dan bebas lereng menggantung (<em>undercut</em>) (Eaton &amp; West, 2010).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Periksa kekasaran awal di mikroskop optik sebelum mendekatkan <em>tip</em> AFM. 2. Pindah ke SEM atau <em>profilometer optik</em> bila <code>ΔZ &gt; 10 μm</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk mengamati domain magnetik pada <em>hard disk</em> atau lapisan <code>CoFe</code>, mode <strong><code>MFM</code></strong> dengan jarum berlapis kobalt memetakan kutub utara–selatan sekaligus topografinya. Latihan: mengapa AFM tidak bisa membaca rongga berbibir menggantung (<em>undercut</em>)? Jawaban: jarum vertikal tidak mampu masuk menyamping di bawah atap rongga.</p>
-<h4>Batas Cakupan</h4><p>Penjelasan batas jangkauan mekanis AFM.</p>
-<h4>Keterkaitan</h4><p>Menutup rangkaian empat instrumen utama sebelum sintesis Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Mencoba memindai permukaan patah baja <em>cup-and-cone</em> di AFM hingga <em>cantilever</em> langsung patah.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 15: Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum alur pengambilan keputusan praktis untuk memilih alat paling tepat, cepat, dan hemat biaya.</p>
-<details>
-<summary><h3>A. Matriks Keputusan Cepat: Topografi vs Kimia vs Struktur vs Tinggi <code>Z</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 15 (Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis): Menghubungkan Bab 1–14 menjadi satu peta kerja.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih kombinasi instrumen terpendek berdasarkan pertanyaan inti sampel.</p>
-<h4>Poin bahasan</h4><p>Penghematan biaya laboratorium terbesar lahir dari ketepatan urutan uji. Jangan pernah langsung ke TEM sebelum SEM/EDS menjawab apa yang dapat dijawab lebih murah.</p>
-<h4>Definisi &amp; notasi</h4><p>Panduan ringkas: <em>Topografi 3D luas</em> → <strong><code>SEM-SE</code></strong>; <em>Kontras fasa</em> → <strong><code>SEM-BSE</code></strong>; <em>Unsur &gt; 0,5%</em> → <strong><code>EDS</code></strong>; <em>Overlap/jejak</em> → <strong><code>WDS</code></strong>; <em>Orientasi butir</em> → <strong><code>EBSD</code></strong>; <em>Struktur atom/dislokasi</em> → <strong><code>TEM</code></strong>; <em>Kekasaran <code>nm</code> datar</em> → <strong><code>AFM</code></strong> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Tulis 1 kalimat pertanyaan teknis. 2. Tentukan ukuran fitur (<code>μm</code> vs <code>nm</code>) dan sifat sampel (datar vs kasar, konduktif vs isolator). 3. Pilih urutan termurah ke termahal.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk memeriksa <strong>tebal lapisan cat <code>15 μm</code> di atas baja</strong>, cukup <em>cross-section</em> optik/SEM-BSE + <code>EDS line scan</code>. Untuk memeriksa <strong>lapisan oksida pasif <code>5 nm</code> pada <code>SS 316L</code></strong>, barulah <code>FIB</code> + <code>STEM–EDS</code> dibenarkan. Latihan: alat terbaik mengukur beda orientasi <code>100</code> butir baja? Jawaban: <strong><code>EBSD</code></strong> (atau <code>ECC</code> cepat untuk kualitatif).</p>
-<h4>Batas Cakupan</h4><p>Alur keputusan lintas seluruh Buku 51.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan Bab 1–14 menjadi satu peta kerja.</p>
-<h4>Kesalahan umum</h4><p>Memesan paket uji <em>SEM + TEM + AFM</em> sekaligus tanpa pertanyaan spesifik.</p>
-</details>
-<details>
-<summary><h3>B. Alur Uji Berjenjang (<em>Triage Workflow</em>) dari Makro ke Nano</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 15 (Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis): Beririsan positif dengan alur dokumentasi Buku 52.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjaga konteks makro agar sampel nano tidak lepas dari akar masalah nyata.</p>
-<h4>Poin bahasan</h4><p>Selalu mulai dari <strong>mata &amp; stereomikroskop</strong> (<code>1×–50×</code>), turun ke <strong>mikroskop optik</strong> (<code>50×–1.000×</code>, Buku 50), lanjut <strong>SEM/EDS</strong> (<code>100×–50.000×</code>), dan hanya bila masih ada teka-teki nano baru masuk ke <strong>TEM</strong> atau <strong>AFM</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Prinsip piramida investigasi: <em>luas bidang turun, informasi detail naik, biaya naik</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Dokumentasikan koordinat lokasi di tiap tingkat perbesaran agar mudah dicocokkan ulang. 2. Berhenti segera begitu pertanyaan teknis terjawab tuntas!</p>
-<h4>Contoh &amp; latihan</h4><p>Pada investigasi kegagalan sel surya atau bilah turbin, pendekatan berjenjang ini memotong biaya uji laboratorium hingga <code>60%</code> sekaligus mempercepat waktu pelaporan. Latihan: risiko terbesar jika langsung melompat ke <code>50.000×</code> tanpa memotret <code>500×</code>? Jawaban: kehilangan konteks distribusi cacat (lokal tunggal vs merata).</p>
-<h4>Batas Cakupan</h4><p>Disiplin metodologi riset dan investigasi industri.</p>
-<h4>Keterkaitan</h4><p>Beririsan positif dengan alur dokumentasi Buku 52.</p>
-<h4>Kesalahan umum</h4><p>Tidak mengambil foto <em>low magnification overview</em> sebelum melakukan zoom ekstrem.</p>
-</details>
-<details>
-<summary><h3>C. Pemilihan Mode untuk Sampel Polimer, Keramik, dan Biologis</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 15 (Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis): Mendukung aplikasi Bab 17.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyesuaikan strategi tegangan rendah, <em>VP-SEM</em>, atau <em>AFM</em> agar sampel lunak tidak rusak.</p>
-<h4>Poin bahasan</h4><p>Sampel non-konduktif peka panas dan mudah <em>charging</em>. Opsi terbaik berurutan: <strong>(1) <code>AFM</code> Tapping</strong> (bila datar &amp; butuh tinggi <code>Z</code>), <strong>(2) <code>FE-SEM</code> tegangan rendah (<code>0,5–2 kV</code>)</strong>, <strong>(3) <code>VP-SEM / Low Vacuum</code></strong>, atau <strong>(4) sputter coat karbon/Pt tipis</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Pilihan pelapis: <code>Carbon</code> bila butuh <code>EDS</code>; <code>Pt/Ir</code> bila fokus <code>SE</code> resolusi tinggi (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cek sensitivitas sampel terhadap vakum (uap air/minyak). 2. Uji apakah sampel datar (bisa <code>AFM</code>) atau kasar (wajib <code>SEM</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk membran filtrasi polimer berpori <code>80 nm</code>, <strong><code>FE-SEM</code> <code>1,5 kV</code> + <code>In-Lens</code></strong> dengan lapis tipis <code>Pt</code> <code>3 nm</code> menampilkan pori tajam tanpa melelehkan serat! Latihan: mengapa <code>Au</code> tebal <code>20 nm</code> buruk untuk memotret pori <code>10 nm</code>? Jawaban: ukuran butir lapisan <code>Au</code> sendiri menutupi pori asli!</p>
-<h4>Batas Cakupan</h4><p>Panduan praktis lintas material non-logam.</p>
-<h4>Keterkaitan</h4><p>Mendukung aplikasi Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Memakai <code>20 kV</code> langsung pada membran polimer hingga berlubang terbakar.</p>
-</details>
-<details>
-<summary><h3>D. Menentukan Anggaran Waktu dan Estimasi Biaya Preparasi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 15 (Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis): Pelengkap praktis untuk insinyur R&amp;D maupun QC.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membandingkan waktu siklus preparasi dan analisis tiap instrumen untuk perencanaan proyek.</p>
-<h4>Poin bahasan</h4><p>Waktunya sering bukan habis di dalam mikroskop, melainkan di meja <strong>preparasi</strong>. <code>SEM</code> kering logam siap dalam <code>&lt; 15 menit</code>; <code>EDS mapping</code> butuh <code>10–30 menit</code>; <code>AFM</code> butuh <code>30–60 menit</code>; <strong><code>TEM + FIB</code></strong> bisa memakan <strong><code>4–8 jam</code> hanya untuk satu irisan</strong>!</p>
-<h4>Definisi &amp; notasi</h4><p>Rasio waktu preparasi:analisis tipikal — <code>SEM</code> (<code>1:2</code>), <code>EBSD</code> (<code>2:1</code>), <code>TEM</code> (<code>4:1</code>) (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Rencanakan jadwal preparasi jauh sebelum jadwal mesin. 2. Kelompokkan sampel serupa agar penggantian kondisi (<code>kV</code>, <em>holder</em>) minimal.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika jadwal uji 10 sampel logam harus selesai dalam satu hari kerja, <strong>SEM/BSE + EDS titik</strong> amat realistis; <strong><code>10</code> irisan <code>FIB-TEM</code></strong> butuh minimal <strong>1–2 minggu</strong>! Latihan: mengapa preparasi <code>EBSD</code> butuh waktu lebih lama dari <code>SEM</code> biasa? Jawaban: harus melewati <em>final polishing</em> koloidal silika bebas regangan plastis.</p>
-<h4>Batas Cakupan</h4><p>Realitas manajemen proyek pengujian material.</p>
-<h4>Keterkaitan</h4><p>Pelengkap praktis untuk insinyur R&amp;D maupun QC.</p>
-<h4>Kesalahan umum</h4><p>Menjanjikan hasil <code>TEM-FIB</code> <code>10</code> sampel selesai dalam satu sore.</p>
-</details>
-<details>
-<summary><h3>E. Menggabungkan Data dengan Buku 50, 52, dan 55 (Triangulasi)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 15 (Strategi Pemilihan Instrumen Berdasarkan Pertanyaan Analisis): Sinergi antar-buku seri Pengujian Material.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan kesimpulan material selalu didukung minimal dua bukti fisik yang saling menguatkan.</p>
-<h4>Poin bahasan</h4><p>Data lokal dari <strong>SEM/EDS/TEM</strong> perlu divalidasi oleh metode skala ruah atau mekanis (mis. <strong>XRD/ICP</strong> di Buku 55, <strong>metalografi optik</strong> di Buku 50, dan <strong>fraktografi</strong> di Buku 52). Triangulasi menghapus risiko salah baca akibat artefak instrumen tunggal.</p>
-<h4>Definisi &amp; notasi</h4><p>Contoh triangulasi: <em>Kontras <code>BSE</code></em> + <em>Puncak <code>EDS</code></em> + <em>Difraksi <code>XRD/SAED</code></em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Cek konsistensi kimia <code>EDS</code> area luas terhadap sertifikat <code>ICP</code> pabrik. 2. Cek apakah fasa yang terlihat di <code>TEM</code> memang dominan menurut <code>XRD</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Ketika <code>EDS</code> menemukan <code>Ti</code> dan <code>N</code> di permukaan pahat, <code>cross-section</code> <strong><code>SEM-BSE</code></strong> memverifikasi tebalnya (<code>3 μm</code>), dan <strong><code>XRD</code></strong> mengonfirmasi struktur kristalnya benar <strong><code>TiN</code> kubik</strong>. Latihan: apa kelemahan mengandalkan <code>EDS</code> tunggal untuk memastikan senyawa adalah <code>TiN</code>? Jawaban: <code>EDS</code> hanya melihat keberadaan unsur <code>Ti</code> dan <code>N</code>, bukan ikatan/struktur kristalnya!</p>
-<h4>Batas Cakupan</h4><p>Menutup kerangka kerja pemilihan instrumen.</p>
-<h4>Keterkaitan</h4><p>Sinergi antar-buku seri Pengujian Material.</p>
-<h4>Kesalahan umum</h4><p>Mengumumkan ditemukannya senyawa baru hanya dari perbandingan puncak <code>EDS</code> tanpa uji difraksi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 16: Katalog Artefak dan Kesalahan Interpretasi Klasik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini adalah panduan &#x27;detektif kesalahan&#x27; untuk mencegah tipuan visual dari <em>charging</em>, kontaminasi, puncak hantu <code>EDS</code>, hingga jarum <code>AFM</code>.</p>
-<details>
-<summary><h3>A. Artefak <em>Charging</em> dan Distorsi Citra di SEM</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 16 (Katalog Artefak dan Kesalahan Interpretasi Klasik): Menghubungkan kembali dengan <em>crossover</em> <code>E₂</code> Bab 3.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali pola garis putih, lompatan gambar, dan pergeseran koordinat akibat muatan statis.</p>
-<h4>Poin bahasan</h4><p>Sampel isolator yang menumpuk elektron memantulkan berkas primer secara liar. Ciri visualnya: <strong>garis terang mendatar (streaking)</strong>, <strong>kilau putih menyilaukan</strong>, <strong>citra bergeser tiba-tiba</strong>, atau <strong>pola gelap-terang bergelombang</strong> yang berubah tiap kali <em>scan speed</em> diubah.</p>
-<h4>Definisi &amp; notasi</h4><p>Uji cepat: ubah kecepatan <em>scan</em> atau putar posisi <code>90°</code> — bila pola cacat ikut berubah/berpindah, itu <strong>artefak muatan</strong>, bukan struktur nyata! (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Turunkan <code>E₀</code> mendekati <code>E₂</code> (<code>0,8–2 kV</code>). 2. Gunakan <strong><code>frame averaging</code></strong> cepat. 3. Aktifkan <em>Low Vacuum</em> atau tambahkan jembatan pasta <code>Ag</code> / lapis karbon.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada serbuk keramik <code>SiC</code>, <em>charging</em> sering membuat partikel terlihat bergetar dan meninggalkan ekor putih ke kanan. Menurunkan ke <strong><code>1,5 kV</code></strong> + mode <code>VP 40 Pa</code> langsung membekukan citra tajam! Latihan: mengapa <code>EDS</code> pada sampel <em>charging</em> sering memiliki <em>cutoff</em> energi lebih rendah dari <code>E₀</code>? Jawaban: potensial negatif permukaan mengerem elektron datang (mis. setel <code>20 kV</code> namun efektif tiba hanya <code>14 kV</code>!).</p>
-<h4>Batas Cakupan</h4><p>Diagnosa cepat masalah paling sering di SEM.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan kembali dengan <em>crossover</em> <code>E₂</code> Bab 3.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan garis putih miring akibat <em>charging</em> sebagai retak atau serat nano baru.</p>
-</details>
-<details>
-<summary><h3>B. Kontaminasi Karbon (<em>Dark Box</em>) dan Debu <em>Stub</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 16 (Katalog Artefak dan Kesalahan Interpretasi Klasik): Terkait langsung dengan preparasi Bab 6.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan kotak hitam bekas sapuan berkas elektron dari noda material sejati.</p>
-<h4>Poin bahasan</h4><p>Saat <em>zoom</em> diperkecil dari <code>20.000×</code> ke <code>2.000×</code>, sering terlihat <strong>kotak persegi hitam tajam</strong> di tengah layar. Itu adalah <strong>polimerisasi karbon</strong> dari uap hidrokarbon vakum atau minyak jari yang terpanggang oleh berkas elektron!</p>
-<h4>Definisi &amp; notasi</h4><p>Tanda pasti: selalu berbentuk persegi sempurna sejajar layar dan tepat di area bekas <em>zoom</em> lama (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Bersihkan sampel ultrasonik sebelum masuk <em>chamber</em>. 2. Gunakan sarung tangan nitril. 3. Pindah ke area segar (<em>fresh area</em>) sebelum memotret <code>overview</code> dan hindari <em>zoom in</em> berlama-lama di titik yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika mengukur kadar <strong><code>C</code></strong> di <code>EDS</code> tepat di tengah kotak hitam bekas fokus <code>10 menit</code>, kadar karbon dapat melonjak <strong><code>+15–30 wt%</code> palsu</strong>! Latihan: bagaimana urutan memotret yang benar agar <em>dark box</em> tidak mengganggu foto perbesaran rendah? Jawaban: potret <strong>perbesaran rendah dulu</strong>, baru <em>zoom</em> ke perbesaran tinggi!</p>
-<h4>Batas Cakupan</h4><p>Pencegahan artefak kebersihan ruang vakum.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan preparasi Bab 6.</p>
-<h4>Kesalahan umum</h4><p>Menganggap kotak hitam kontaminasi adalah fasa karbida berbentuk persegi sempurna.</p>
-</details>
-<details>
-<summary><h3>C. Artefak Spektrum EDS: <em>Sum Peak</em>, <em>Escape Peak</em>, dan Puncak <em>Ghost</em></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 16 (Katalog Artefak dan Kesalahan Interpretasi Klasik): Melengkapi pembahasan Bab 7 dan Bab 8.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyaring puncak palsu perangkat lunak agar tidak melaporkan unsur khayalan.</p>
-<h4>Poin bahasan</h4><p>Tiga sumber unsur khayalan di <code>EDS</code>: <strong>(1) <code>Sum peak</code></strong> di <code>E₁ + E₂</code> (saat <em>dead time</em> tinggi), <strong>(2) <code>Escape peak</code></strong> di <code>E - 1,74 keV</code> (di detektor <code>Si</code>), dan <strong>(3) Puncak sistem</strong> (<code>Al/C</code> dari <em>stub</em> atau <code>Cu/Au</code> dari pelapis/panggung).</p>
-<h4>Definisi &amp; notasi</h4><p>Verifikasi cepat: cek <code>dead time &lt; 40%</code>, hitung <code>2×E_utama</code> dan <code>E_utama - 1,74 keV</code> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jika ada puncak lemah asing di spektrum <code>Al</code> murni (<code>1,49 keV</code>), cek <code>2 × 1,49 = 2,98 keV</code> (<strong><code>sum peak</code></strong>, hampir berhimpit <code>Ag Lα</code>!). 2. Turunkan arus <em>probe</em> — puncak asli tetap konstan rasio, sedangkan <strong><code>sum peak</code> menyusut drastis!</strong></p>
-<h4>Contoh &amp; latihan</h4><p>Puncak <code>Al</code> palsu pada sampel kecil baja sering berasal dari <strong><code>stub</code> aluminium</strong> di bawah sampel akibat elektron <em>stray</em> atau tembus tepi. Letakkan sampel di atas <em>carbon tape</em> tebal atau <em>plate</em> karbon! Latihan: apa uji paling cepat untuk membuktikan sebuah puncak lemah adalah <code>sum peak</code>? Jawaban: <strong>turunkan arus berkas hingga <code>dead time</code> turun separuh</strong> — jika rasio tinggi puncak anjlok, pasti <code>sum peak</code>!</p>
-<h4>Batas Cakupan</h4><p>Prosedur audit mandiri spektrum <code>EDS</code>.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pembahasan Bab 7 dan Bab 8.</p>
-<h4>Kesalahan umum</h4><p>Menyalin semua label <em>Auto-ID</em> termasuk <code>Ag</code>, <code>Ti</code>, atau <code>Os</code> palsu dari <em>sum/escape peak</em>.</p>
-</details>
-<details>
-<summary><h3>D. Artefak <code>FIB/TEM</code>: Implantasi <code>Ga</code>, <em>Curtaining</em>, dan Lapisan Amorf</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 16 (Katalog Artefak dan Kesalahan Interpretasi Klasik): Terkait langsung dengan Bab 12.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali jejak proses pengikisan ion <code>Ga⁺</code> agar tidak dianggap bagian dari material asli.</p>
-<h4>Poin bahasan</h4><p>Saat mengiris dengan <strong><code>FIB</code></strong>, ion <strong><code>Ga⁺</code></strong> sebagian tertanam di permukaan irisan sehingga memunculkan puncak <strong><code>Ga</code> palsu (<code>~1–5%</code>)</strong> di <code>STEM–EDS</code>! Jika permukaan atas kasar atau berpori, perbedaan laju kikis menghasilkan garis vertikal mirip tirai (<strong><code>curtaining</code></strong>).</p>
-<h4>Definisi &amp; notasi</h4><p>Pencegahan utama: <em>protective Pt cap</em> tebal + <em>final low-kV clean (<code>2 kV</code>)</em> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Abaikan/catat <code>Ga</code> sebagai artefak bila sampel dipreparasi <code>FIB</code> dan tidak mengandung galium. 2. Gunakan <em>rocking polish</em> atau <em>gentle milling</em> untuk menekan <em>curtaining</em>.</p>
-<h4>Contoh &amp; latihan</h4><p>Garis-garis belang vertikal berjarak teratur di irisan <code>FIB</code> menembus batas lapisan merupakan ciri klasik <em>curtaining</em>, bukan struktur kolom kristal. Latihan: mengapa <em>grid TEM</em> <code>Cu</code> memunculkan puncak <code>Cu</code> besar pada <code>STEM–EDS</code>? Jawaban: hamburan sinar-X/elektron menyamping mengenai batang penyangga <em>grid</em> <code>Cu</code>!</p>
-<h4>Batas Cakupan</h4><p>Kesadaran artefak preparasi pada resolusi nano.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan Bab 12.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan adanya kontaminasi logam <code>Ga</code> dari pabrik pada sampel baja padahal berasal dari <code>FIB</code>.</p>
-</details>
-<details>
-<summary><h3>E. Daftar Cek Anti-Salah Tafsir Sebelum Mengirim Laporan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 16 (Katalog Artefak dan Kesalahan Interpretasi Klasik): Menutup rangkaian diagnosa Bab 16.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjalankan 5 pertanyaan saringan terakhir pada setiap gambar dan spektrum sebelum dipublikasikan.</p>
-<h4>Poin bahasan</h4><p>Sebelum laporan ditandatangani, periksa lima hal: <strong>(1) Apakah ada scale bar &amp; metadata lengkap?</strong> <strong>(2) Apakah sudah cek <code>SE</code> vs <code>BSE</code> pada posisi sama?</strong> <strong>(3) Apakah <code>EDS</code> bebas overlap &amp; sum peak?</strong> <strong>(4) Apakah artefak charging/dark box tersingkir?</strong> <strong>(5) Apakah area sampel cukup mewakili?</strong></p>
-<h4>Definisi &amp; notasi</h4><p>Prinsip kendali mutu: <em>bukti tak terlihat dua kali pada metode berbeda wajib dicurigai sebagai artefak</em> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Putar sudut pandang atau geser ke area sebelah untuk memverifikasi fitur aneh. 2. Simpan berkas asli mentah (<code>TIFF</code> + <em>hypermap</em>) sebagai bukti audit.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebanyak <code>&gt; 80%</code> revisi laporan karakterisasi industri berasal dari pelaporan <code>scale bar</code> hilang, <code>Auto-ID</code> salah <em>overlap</em> (<code>Mo/S</code>), atau angka <code>wt%</code> terlalu banyak desimal dari sampel kasar. Latihan: tindakan terbaik jika melihat satu fitur aneh tak masuk akal di <code>SE</code>? Jawaban: cek <strong><code>BSE</code></strong>, cek <strong><code>EDS</code></strong>, dan cek apakah fitur bergerak saat mengubah <em>scan speed</em>!</p>
-<h4>Batas Cakupan</h4><p>Benteng terakhir integritas data laboratorium.</p>
-<h4>Keterkaitan</h4><p>Menutup rangkaian diagnosa Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Langsung menyusun teori baru dari satu bintik aneh tanpa pernah mengecek ulang di area tetangga.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 17: Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyatukan seluruh teknik SEM, EDS, TEM, dan AFM dalam studi kasus teknik dunia nyata.</p>
-<details>
-<summary><h3>A. Identifikasi Inklusi Non-Logam dalam Baja (<code>MnS</code>, <code>Al₂O₃</code>, <code>TiN</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 17 (Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah): Relevan erat dengan analisis kegagalan Buku 52 dan Buku 56.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerapkan alur <em>cross-check</em> <code>BSE + EDS</code> untuk mengelompokkan inklusi perusak umur kelelahan baja.</p>
-<h4>Poin bahasan</h4><p>Inklusi menentukan ketangguhan dan umur lelah baja. Di citra <strong><code>BSE</code></strong> pada sampel poles datar, <strong><code>Al₂O₃</code></strong> tampak hitam gelap dan bersudut tajam (keras/getas), <strong><code>MnS</code></strong> tampak abu-abu gelap memanjang (<em>stringer</em> mengikuti arah rol), dan <strong><code>TiN</code></strong> tampak kubus/persegi cokelat-keemasan di optik (abu-abu gelap di <code>BSE</code> + puncak tajam <code>Ti/N</code>).</p>
-<h4>Definisi &amp; notasi</h4><p>Verifikasi kombinasi: <code>BSE</code> (kontras <code>Z</code> &amp; bentuk) + <code>EDS</code> (puncak <strong><code>Al/O</code></strong>, <strong><code>Mn/S</code></strong>, <strong><code>Ti/N</code></strong>) (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan <em>low-mag</em> <code>BSE</code> untuk mencari inklusi gelap secara cepat. 2. Cek <code>SE</code> agar tidak tertukar dengan lubang pori. 3. Ambil <code>EDS Point ID</code> di inti inklusi (<code>10–15 kV</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Di baja poros engkol, inklusi <strong><code>Al₂O₃</code> berukuran <code>15 μm</code></strong> di dekat permukaan memiliki risiko inisiasi retak jauh lebih tinggi dibanding <strong><code>MnS</code></strong> lunak. Konfirmasi <strong><code>EDS</code></strong>: puncak <code>Al (1,49 keV)</code> dan <code>O (0,52 keV)</code> tanpa puncak <code>Fe</code> dominan! Latihan: mengapa <code>EDS</code> inklusi <code>MnS</code> di atas baja tetap sering menampilkan puncak <code>Fe</code>? Jawaban: ukuran inklusi sempit sehingga volume interaksi merembes ke matriks baja di sekitarnya.</p>
-<h4>Batas Cakupan</h4><p>Aplikasi langsung Bab 5, 8, dan 9.</p>
-<h4>Keterkaitan</h4><p>Relevan erat dengan analisis kegagalan Buku 52 dan Buku 56.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan semua garis hitam memanjang pada penampang baja adalah retak tanpa cek <code>EDS Mn/S</code>.</p>
-</details>
-<details>
-<summary><h3>B. Pengukuran Ketebalan dan Komposisi Lapisan Tipis &amp; Pelapisan</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 17 (Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah): Memakai aturan <em>line scan</em> Bab 8 dan <em>drift correction</em> Bab 9.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengukur tebal lapisan <code>Cr</code>, <code>Zn</code>, <code>TiN</code>, atau <em>coating</em> termal lewat penampang melintang dan <em>line scan</em>.</p>
-<h4>Poin bahasan</h4><p>Untuk lapisan <strong><code>&gt; 1 μm</code></strong>, potong sampel tegak lurus (<em>cross-section</em>), poles datar, lalu ukur langsung di <strong><code>SEM-BSE</code></strong> dengan bantuan <strong><code>EDS line scan</code></strong>. Untuk lapisan nano (<strong><code>&lt; 500 nm</code></strong>), gunakan <strong><code>FIB</code> + <code>STEM–EDS</code></strong> atau simulasi <em>Monte Carlo</em> tegangan rendah.</p>
-<h4>Definisi &amp; notasi</h4><p>Syarat potong: tegak lurus <code>90°</code> terhadap permukaan (jika miring <code>θ</code>, tebal terukur membesar <code>t_app = t_asli / cos θ</code>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Lakukan pemasangan <em>mounting resin</em> berpenopang tepi (<em>edge retention</em>) agar lapisan tipis tidak terbulatkan saat dipoles. 2. Ukur minimal di <code>5</code> titik terpisah untuk nilai rata-rata ± simpangan baku.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika lapisan pelindung <code>Ni</code> sebenarnya <code>10 μm</code> tetapi sampel terpotong miring <code>30°</code>, pembacaan di SEM membengkak menjadi <strong><code>10 / cos 30° = 11,5 μm</code></strong> (<code>+15%</code> galat!). Latihan: detektor mana yang paling tegas menampakkan batas lapisan <code>Ni</code> di atas baja <code>Fe</code>? Jawaban: <strong><code>BSE</code> mode <code>COMPO</code></strong> (beda nomor atom <code>Z=28</code> vs <code>Z=26</code>).</p>
-<h4>Batas Cakupan</h4><p>Penerapan praktis metrologi industri pelapisan.</p>
-<h4>Keterkaitan</h4><p>Memakai aturan <em>line scan</em> Bab 8 dan <em>drift correction</em> Bab 9.</p>
-<h4>Kesalahan umum</h4><p>Mengukur ketebalan lapisan tipis dari foto tampak atas (<em>top-down</em>) menggunakan <code>EDS</code> <code>20 kV</code>.</p>
-</details>
-<details>
-<summary><h3>C. Pengamatan Topografi Permukaan Patah sebagai Input Buku 52</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 17 (Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah): Menjaga batas peran Buku 51 (instrumen) vs Buku 52 (fraktografi).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyiapkan citra <code>SE</code> dan <code>EDS</code> permukaan patah berkualitas tinggi tanpa melanggar batas interpretasi fraktografi.</p>
-<h4>Poin bahasan</h4><p>Tugas analis <strong>SEM</strong> pada sampel patah adalah menangkap <strong>morfologi topografi sejernih mungkin</strong> (mulai <em>overview</em> <code>10–20×</code> hingga resolusi tinggi <code>1.000–20.000×</code> di zona inisiasi) sekaligus memetakan <strong>kontaminasi/produk korosi (<code>Cl, S, O, Na</code>)</strong> memakai <strong><code>EDS</code></strong>. Penafsiran lanjut mekanisme patah (<em>cleavage</em>, striasi lelah, <em>SCC</em>) dibahas tuntas di <strong>Buku 52</strong>!</p>
-<h4>Definisi &amp; notasi</h4><p>Pengaturan standar permukaan patah logam: <strong><code>SE (ETD)</code></strong>, <code>E₀ = 15–20 kV</code>, <code>WD = 10–15 mm</code> (untuk <em>DOF</em> besar!) (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Bersihkan secara ringan (hindari asam!). 2. Potret <em>panorama low-mag</em> dulu untuk memetakan area patah. 3. Miringkan <em>stage</em> bila memeriksa lubang curam dengan <code>EDS</code> (cegah <em>shadowing</em>).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baut patah yang diduga korosi tegangan, <strong><code>EDS</code></strong> pada area gelap di dekat inisiasi mengungkap endapan <strong><code>Cl</code> dan <code>O</code></strong> — bukti kimia kuat bagi analis fraktografi Buku 52! Latihan: mengapa <code>WD</code> agak panjang (<code>12–15 mm</code>) sering lebih baik daripada <code>3 mm</code> untuk memotret permukaan patah kasar? Jawaban: menghasilkan <strong>kedalaman fokus (<code>DOF</code>) lebih luas</strong> dan mencegah tabrakan sampel bergerigi ke lensa!</p>
-<h4>Batas Cakupan</h4><p>Penghubung operasional langsung menuju Buku 52.</p>
-<h4>Keterkaitan</h4><p>Menjaga batas peran Buku 51 (instrumen) vs Buku 52 (fraktografi).</p>
-<h4>Kesalahan umum</h4><p>Menyetel <code>WD = 2 mm</code> pada sampel patah baut curam atau mengabaikan <code>shadowing</code> saat <code>EDS</code>.</p>
-</details>
-<details>
-<summary><h3>D. Karakterisasi Katalis dan Nanopartikel (<code>FE-SEM</code> + <code>STEM–HAADF</code> + <code>AFM</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 17 (Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah): Mengintegrasikan Bab 4, 12, dan 14.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun kombinasi multi-skala untuk mengukur ukuran, dispersi, dan tinggi nanopartikel.</p>
-<h4>Poin bahasan</h4><p>Pada nanopartikel <strong><code>&lt; 20 nm</code></strong>, <code>FE-SEM In-Lens</code> memberi gambaran dispersi luas di atas penyangga, <strong><code>STEM–HAADF</code></strong> mengukur ukuran &amp; struktur inti–kulit (<em>core–shell</em>) hingga atomik, dan <strong><code>AFM</code> (Tapping)</strong> memverifikasi tinggi vertikal <code>Z</code> bebas <em>tip broadening</em>.</p>
-<h4>Definisi &amp; notasi</h4><p>Aturan pelaporan ukuran: minimal <code>N ≥ 100</code> partikel untuk distribusi rata-rata dan simpangan baku (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Pastikan suspensi serbuk terdispersi ultrasonik agar tidak menggumpal sebelum diteteskan ke <em>grid/wafer</em>. 2. Gunakan <strong><code>Z</code>-height</strong> pada <code>AFM</code>, bukan lebar <code>X–Y</code>!</p>
-<h4>Contoh &amp; latihan</h4><p>Pada nanopartikel <code>Au</code> di atas <code>TiO₂</code>, <code>HAADF-STEM</code> langsung menyorot titik emas (<code>Z=79</code>) dengan kontras sangat tinggi dibanding substrat <code>TiO₂</code> sehingga distribusi <code>2,4 ± 0,5 nm</code> terukur presisi. Latihan: mengapa <code>FE-SEM</code> standar <code>20 kV</code> sering gagal melihat partikel <code>Pt</code> berukuran <code>2 nm</code>? Jawaban: ukuran berkas dan sinyal <code>SE2</code> menutupi partikel mungil tersebut.</p>
-<h4>Batas Cakupan</h4><p>Contoh sintesis lintas instrumen canggih.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan Bab 4, 12, dan 14.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan diameter rata-rata dari hanya <code>3</code> partikel terbesar yang tampak di tengah layar.</p>
-</details>
-<details>
-<summary><h3>E. Pemeriksaan Kegagalan Elektronik dan Sambungan Solder (<code>IMC</code>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 17 (Aplikasi Nyata: Inklusi, Lapisan Tipis, dan Topografi Patah): Menunjukkan kekuatan gabungan <code>BSE</code> + <code>EDS</code> pada komponen miniatur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan <code>BSE</code>, <code>EDS</code>, dan <code>FIB</code> untuk mendeteksi pertumbuhan berlebih lapisan <em>intermetallic</em> (<code>Cu₆Sn₅</code>, <code>Cu₃Sn</code>).</p>
-<h4>Poin bahasan</h4><p>Sambungan solder elektronik menua akibat difusi membentuk lapisan <strong><code>IMC</code> (<code>Cu₆Sn₅</code> dan <code>Cu₃Sn</code>)</strong> yang getas di antarmuka tembaga–timah. Di <strong><code>SEM-BSE</code></strong> penampang melintang, lapisan <code>IMC</code> terlihat jelas sebagai pita kerang (<em>scallop</em>) abu-abu menengah di antara <strong><code>Cu</code> gelap</strong> dan <strong><code>Sn</code> terang</strong>. Tebal <code>&gt; 5–8 μm</code> meningkatkan risiko retak kejut.</p>
-<h4>Definisi &amp; notasi</h4><p>Urutan kecerahan <code>BSE</code> di sambungan solder: <strong><code>Cu</code> (<code>Z=29</code>, gelap) &lt; <code>Cu₃Sn</code>/<code>Cu₆Sn₅</code> (sedang) &lt; <code>Sn</code> (<code>Z=50</code>, terang)</strong> (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Gunakan poles sangat hati-hati (solder <code>Sn</code> lunak mudah menahan pasir abrasif). 2. Cek apakah terdapat rongga <em>Kirkendall voids</em> di batas <code>Cu–Cu₃Sn</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada pengujian <em>thermal cycling</em>, <code>SEM-BSE</code> menyingkap deretan <strong>rongga mikro Kirkendall</strong> selebar <code>~200 nm</code> di batas <code>Cu₃Sn</code> yang memicu putusnya koneksi paket <code>BGA</code>. Latihan: mengapa partikel <code>SiC</code> poles sering nyangkut di solder lunak dan menipu sebagai inklusi? Jawaban: periksa di <code>EDS</code> — puncak tajam <strong><code>Si</code></strong> di atas solder hampir selalu berasal dari residu amplas/poles!</p>
-<h4>Batas Cakupan</h4><p>Contoh aplikasi industri semikonduktor dan manufaktur elektronik.</p>
-<h4>Keterkaitan</h4><p>Menunjukkan kekuatan gabungan <code>BSE</code> + <code>EDS</code> pada komponen miniatur.</p>
-<h4>Kesalahan umum</h4><p>Melaporkan kontaminasi <code>Si</code> dari kertas amplas <code>SiC</code> sebagai cacat pabrik solder.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 18: Sintesis, Standar Pelaporan, dan Daftar Periksa Uji</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup merangkum standar pelaporan data mikroskopi lanjut agar siap diaudit, dipublikasikan, dan dijadikan dasar keputusan rekayasa.</p>
-<details>
-<summary><h3>A. Struktur Laporan Karakterisasi Mikroskopi yang Kredibel</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis, Standar Pelaporan, dan Daftar Periksa Uji): Meningkatkan mutu handover ke Buku 52 dan Buku 56.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun laporan ringkas namun lengkap yang memuat parameter alat, bukti visual, spektrum, dan kesimpulan terukur.</p>
-<h4>Poin bahasan</h4><p>Laporan mikroskopi profesional selalu memuat lima blok: <strong>(1) Tujuan &amp; Identitas Sampel</strong>, <strong>(2) Parameter Alat (<code>kV</code>, <code>WD</code>, detektor, pelapisan, <code>live time</code>, standar <code>ASTM E1508</code>)</strong>, <strong>(3) Citra Berjenjang (overview → detail)</strong>, <strong>(4) Bukti Spektrum/Difraksi Asli</strong>, dan <strong>(5) Kesimpulan Terbatas pada Bukti</strong>.</p>
-<h4>Definisi &amp; notasi</h4><p>Kelengkapan minimum gambar: <em>scale bar</em>, <em>detektor</em>, <em>tegangan <code>kV</code></em>, <em>WD</em>, dan label panah fitur (ASTM E1508-12a, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Lampirkan minimal 1 spektrum penuh (<code>0–20 keV</code>) untuk tiap jenis inklusi/fasa yang dilaporkan. 2. Hindari mencampur fakta observasi dengan opini penyebab akar.</p>
-<h4>Contoh &amp; latihan</h4><p>Laporan yang memisahkan kalimat <strong>observasi</strong> (<em>&#x27;ditemukan partikel gelap BSE kaya Al dan O berukuran 12 μm&#x27;</em>) dari <strong>interpretasi</strong> (<em>&#x27;konsisten dengan inklusi oksida Al₂O₃&#x27;</em>) jauh lebih kebal terhadap bantahan teknis! Latihan: mengapa kalimat <code>&#x27;bukti menunjukkan 0% sulfur&#x27;</code> dilarang bila hanya diuji <code>EDS</code>? Jawaban: batas deteksi <code>EDS</code> sekitar <code>0,1–0,5 wt%</code>.</p>
-<h4>Batas Cakupan</h4><p>Standar komunikasi hasil laboratorium teknik.</p>
-<h4>Keterkaitan</h4><p>Meningkatkan mutu handover ke Buku 52 dan Buku 56.</p>
-<h4>Kesalahan umum</h4><p>Menaruh tabel persen berat <code>EDS</code> tanpa gambar posisi titik pengukuran ataupun spektrumnya.</p>
-</details>
-<details>
-<summary><h3>B. Pengelolaan Berkas Data Mentah (<em>TIFF</em>, <em>Hypermap</em>, <em>Curve</em>)</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis, Standar Pelaporan, dan Daftar Periksa Uji): Menjamin kesiapan audit ISO/IEC 17025.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjamin keterlacakan data (<em>traceability</em>) agar dapat diukur ulang bertahun-tahun kemudian.</p>
-<h4>Poin bahasan</h4><p>Simpan selalu <strong>data mentah tanpa kompresi merusak</strong>: <strong><code>TIFF</code> 8/16-bit</strong> untuk citra <code>SE/BSE/TEM</code>, <strong>berkas proyek hypermap</strong> untuk <code>EDS/EBSD</code>, dan <strong>data ketinggian <code>Z(x, y)</code> asli</strong> (bukan sekadar <em>screenshot</em> <code>3D</code>) untuk <code>AFM</code>. Gunakan penamaan berkas sistematis: <code>Tanggal_Sampel_Lokasi_Detektor_Mag</code>.</p>
-<h4>Definisi &amp; notasi</h4><p>Format arsip dianjurkan: <code>TIFF/OME-TIFF</code> (citra), <code>EMSA/MSA</code> (spektrum), <code>BCF/HDF5</code> (<em>hypermap</em>) (Goldstein et al., 2018).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Buat cadangan ke <em>cloud</em>/server laboratorium. 2. Jangan menimpa berkas mentah saat menambahkan panah/anotasi presentasi.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika 6 bulan kemudian klien menanyakan ukuran partikel <code>TiN</code> atau mencari unsur <strong><code>P</code></strong> yang semula tidak dicentang, berkas <em>hypermap</em> dan <code>TIFF</code> asli memungkinkan jawaban dalam <code>5 menit</code> tanpa mengulang sewa SEM! Latihan: bahaya terbesar menyimpan gambar hanya dalam format <code>JPEG</code>? Jawaban: artefak kompresi merusak ketajaman tepi dan menghapus skala piksel terkalibrasi.</p>
-<h4>Batas Cakupan</h4><p>Tata kelola data penelitian dan uji mutu.</p>
-<h4>Keterkaitan</h4><p>Menjamin kesiapan audit ISO/IEC 17025.</p>
-<h4>Kesalahan umum</h4><p>Menamai berkas <code>IMG_001.jpg</code>, <code>foto_baru_final2.jpg</code> tanpa metadata lokasi.</p>
-</details>
-<details>
-<summary><h3>C. Keselamatan Kerja Ruang Vakum, Bahan Kimia, dan Sinar-X</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis, Standar Pelaporan, dan Daftar Periksa Uji): Melengkapi prosedur operasional Bab 6 dan Bab 12.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali bahaya utama di laboratorium mikroskopi elektron dan cara mitigasinya.</p>
-<h4>Poin bahasan</h4><p>Meskipun tampak bersih, ruang SEM/TEM mengandung beberapa bahaya: <strong>tegangan tinggi (<code>1–300 kV</code>)</strong>, <strong>kebocoran sinar-X sekunder</strong> (perisai logam &amp; <em>interlock</em>), <strong>nitrogen cair (<code>LN₂</code>, risiko sesak napas/asfiksia &amp; luka beku)</strong>, serta <strong>pelarut mudah terbakar/asam preparasi</strong> (etanol, aseton, asam perklorat).</p>
-<h4>Definisi &amp; notasi</h4><p>Tiga lapis kendali: <em>interlock pintu otomatis</em>, <em>monitor radiasi dosimeter</em>, dan <em>ventilasi/sensor <code>O₂</code></em> di ruang <code>LN₂</code> (Williams &amp; Carter, 2009).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jangan pernah membuka paksa pelindung radiasi atau mem-bypass <em>interlock</em>. 2. Kenakan sarung tangan kriogenik dan kacamata pelindung saat menuang <code>LN₂</code>. 3. Pastikan <em>chamber</em> sudah <em>vent</em> penuh ke tekanan ruang sebelum dibuka.</p>
-<h4>Contoh &amp; latihan</h4><p>Pengisian <code>LN₂</code> ke <em>cold trap</em> TEM di ruangan sempit tanpa ventilasi dapat menurunkan kadar oksigen di bawah batas aman <code>19,5%</code> tanpa bau maupun warna! Latihan: mengapa pintu ruang SEM tidak boleh dibuka dengan mencongkel saat indikator vakum masih aktif? Jawaban: perbedaan tekanan atmosfer menahan pintu dengan gaya ratusan kilogram dan dapat merusak <em>O-ring</em> serta komponen kolom.</p>
-<h4>Batas Cakupan</h4><p>Kewajiban keselamatan dasar di fasilitas karakterisasi.</p>
-<h4>Keterkaitan</h4><p>Melengkapi prosedur operasional Bab 6 dan Bab 12.</p>
-<h4>Kesalahan umum</h4><p>Memakai sarung tangan kain biasa saat menuang <code>LN₂</code> sehingga cairan beku menempel di kulit.</p>
-</details>
-<details>
-<summary><h3>D. Latihan Terpadu: Merancang Paket Uji Lengkap untuk Kasus Industri</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis, Standar Pelaporan, dan Daftar Periksa Uji): Menutup keterkaitan ke Buku 52 (analisis retak/peel) dan Buku 56.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerapkan seluruh materi Buku 51 untuk memecahkan satu skenario kegagalan lapisan dan inklusi secara efisien.</p>
-<h4>Poin bahasan</h4><p>Sebuah pabrik komponen hidrolik mendapati <strong>batang silinder berlapis krom keras (<code>Cr</code>, target <code>25 μm</code>) mengelupas</strong> setelah uji tekan awal, disertai <strong>bintik gelap</strong> di baja dasarnya. Tugas Anda adalah menyusun paket uji paling ringkas dari hulu ke hilir!</p>
-<h4>Definisi &amp; notasi</h4><p>Rangkaian uji terpadu: <em>Makro/Optik</em> → <em>Cross-section <code>SEM-BSE</code></em> → <em><code>EDS line scan</code></em> → <em><code>Point ID</code> bintik gelap</em> → (opsional) <em><code>AFM/TEM</code></em> bila antarmuka <code>&lt; 100 nm</code> (ASM Handbook Vol. 10, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Potong tegak lurus zona pengelupasan (<code>Edge retention mounting</code>). 2. Ukur tebal <code>Cr</code> di <code>5</code> titik pada <code>BSE</code>. 3. Tarik <em>line scan</em> melintasi batas <code>Cr/Fe</code> untuk mengecek keberadaan oksida (<code>O</code>) atau kontaminan (<code>S/Cl</code>). 4. Cek komposisi bintik gelap baja (<code>Al₂O₃</code> vs <code>MnS</code> vs pori).</p>
-<h4>Contoh &amp; latihan</h4><p>Hasil simulasi menunjukkan: tebal <strong><code>Cr</code> hanya <code>14,2 ± 1,1 μm</code></strong> (di bawah spek <code>25 μm</code>), <strong><code>EDS line scan</code></strong> menemukan puncak <strong><code>O</code> dan <code>C</code></strong> di antarmuka <code>Cr/Fe</code> (indikasi pembersihan <em>degreasing</em> buruk sebelum <em>plating</em>!), dan bintik gelap teridentifikasi sebagai pori + <strong><code>MnS</code></strong>. Latihan: perlu tidaknya uji <code>TEM</code> pada kasus ini? Jawaban: <strong>tidak perlu</strong> — akar masalah ketebalan dan kontaminasi antarmuka sudah terbukti jelas di <code>SEM/EDS</code>!</p>
-<h4>Batas Cakupan</h4><p>Sintesis seluruh alur kerja Buku 51.</p>
-<h4>Keterkaitan</h4><p>Menutup keterkaitan ke Buku 52 (analisis retak/peel) dan Buku 56.</p>
-<h4>Kesalahan umum</h4><p>Langsung mengajukan <code>FIB-TEM</code> mahal sebelum memeriksa ketebalan lapisan <code>25 μm</code> di optik/SEM.</p>
-</details>
-<details>
-<summary><h3>E. Checklist Akhir Penguasaan <code>SEM</code>, <code>EDS</code>, <code>TEM</code>, dan <code>AFM</code></h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis, Standar Pelaporan, dan Daftar Periksa Uji): Bekal langsung memasuki Buku 52 (<em>Fraktografi</em>).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memverifikasi lima kompetensi inti yang wajib dikuasai pembaca setelah menyelesaikan Buku 51.</p>
-<h4>Poin bahasan</h4><p>Lima indikator penguasaan Buku 51: <strong>(1)</strong> mampu menghitung <code>R_KO</code> dan memilih <code>kV</code> aman; <strong>(2)</strong> mampu membedakan kontras <code>SE</code> vs <code>BSE</code> vs <code>ECC</code>; <strong>(3)</strong> mampu mengenali <em>overlap</em> <code>EDS</code> (<code>Mo/S</code>, <code>Ti/Ba</code>, <code>W/Si</code>) dan batas <code>LOD</code>; <strong>(4)</strong> memahami kapan butuh <code>WDS</code>, <code>EBSD</code>, <code>TEM</code>, atau <code>AFM</code>; serta <strong>(5)</strong> mampu mengaudit dan menghindari artefak klasik.</p>
-<h4>Definisi &amp; notasi</h4><p>Target kelulusan praktis: mampu memilih instrumen tepat, membaca spektrum tanpa <em>blind Auto-ID</em>, dan menyusun laporan <em>audit-ready</em> (Goldstein et al., 2018; ASTM E1508-12a, 2019).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Uji kemampuan pada minimal <code>3</code> sampel nyata berbeda (logam, lapisan, isolator). 2. Lakukan <em>peer review</em> laporan terhadap <em>checklist</em> Bab 16/E dan Bab 18/A.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika seorang teknisi diberi citra <code>BSE</code> berbintik hitam + spektrum <code>EDS</code> <code>SS 316L</code> berlabel <em>&#x27;S = 2,4%&#x27;</em>, lulusan Buku 51 langsung mengenali dua jebakan: <strong>(a)</strong> wajib cek <code>SE</code> untuk memisahkan pori vs oksida, dan <strong>(b)</strong> label <code>&#x27;S&#x27;</code> tersebut kemungkinan besar <strong><code>Mo Lα</code> (<code>2,29 keV</code>)</strong>! Latihan: dari empat alat (<code>SEM</code>, <code>EDS</code>, <code>TEM</code>, <code>AFM</code>), mana pasangan paling cepat untuk identifikasi inklusi <code>10 μm</code>? Jawaban: <strong><code>SEM-BSE</code> + <code>EDS</code></strong>.</p>
-<h4>Batas Cakupan</h4><p>Rangkuman kompetensi penutup Buku 51.</p>
-<h4>Keterkaitan</h4><p>Bekal langsung memasuki Buku 52 (<em>Fraktografi</em>).</p>
-<h4>Kesalahan umum</h4><p>Menganggap penguasaan mikroskopi hanya soal menekan tombol <em>Auto-Focus</em> dan <em>Save</em>.</p>
-</details>
+<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN | Cabang 04. Material dan Metalurgi | Rumpun Pengujian Material dan Analisis Kegagalan | Blueprint Buku 51.md</p>
+<p><strong>Batas Cakupan:</strong> Scanning electron microscope (SEM): prinsip, mode SE (topografi) dan BSE (komposisi); EDS: analisis unsur titik, line scan, mapping; TEM pengantar; AFM pengantar; pemilihan instrumen berdasarkan pertanyaan; artefak dan kesalahan interpretasi; contoh aplikasi: inklusi, lapisan, dan topografi permukaan patah (penafsiran morfologi patah ada di Buku 52 (Material dan Metalurgi)). TIDAK membahas metalografi optik (milik Buku 50 (Material dan Metalurgi)), dan tidak membahas analisis kimia dan XRD (milik Buku 55 (Material dan Metalurgi)).</p>
+
+<p><strong>Pustaka Acuan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Goldstein, J. I., Newbury, D. E., Michael, J. R., Ritchie, N. W. M., Scott, J. H. J., &amp; Joy, D. C. (2018). <em>Scanning Electron Microscopy and X-Ray Microanalysis</em> (4th ed.). New York, NY: Springer. ISBN <code>978-1-4939-6674-5</code> (eBook <code>978-1-4939-6676-9</code>).</li>
+  <li><strong>[S2]</strong> Williams, D. B., &amp; Carter, C. B. (2009). <em>Transmission Electron Microscopy: A Textbook for Materials Science</em> (2nd ed.). New York, NY: Springer. ISBN <code>978-0-387-76500-6</code> (hardcover), <code>978-0-387-76502-0</code> (softcover).</li>
+  <li><strong>[S3]</strong> ASTM International. (2019). <em>ASTM E1508-12a(2019): Standard Guide for Quantitative Analysis by Energy-Dispersive Spectroscopy</em>. West Conshohocken, PA: ASTM. DOI <code>10.1520/E1508-12AR19</code>.</li>
+  <li><strong>[S4]</strong> Eaton, P., &amp; West, P. (2018). <em>Atomic Force Microscopy</em> (softcover ed.). Oxford: Oxford University Press. ISBN <code>978-0-19-882628-6</code>.</li>
+</ul>
+
+<details>
+<summary><h2>Bab 1: Peta Mikroskopi Lanjut dan Batas Cakupan</h2></summary>
+<p><strong>Catatan:</strong> Menempatkan SEM, EDS, TEM, dan AFM dalam spektrum karakterisasi material serta menetapkan batas terhadap metalografi optik dan XRD.</p>
+  <details>
+  <summary><h3>A. Mengapa Mikroskopi Elektron dan Probe Melampaui Optik</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan batas difraksi cahaya tampak terhadap panjang gelombang elektron de Broglie.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang gelombang elektron de Broglie (pendekatan non-relativistik untuk SEM ≤ 30 kV) dan membandingkannya dengan resolusi mikroskop optik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Batas resolusi difraksi Abbe (~200 nm untuk cahaya hijau 550 nm) membatasi pengamatan fitur submikron seperti presipitat halus, retak awal, atau tekstur lapisan tipis [S1]. Berkas elektron yang dipercepat pada 1–30 kV memiliki panjang gelombang jauh lebih pendek sehingga resolusi lateral SEM mencapai skala nanometer [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang gelombang elektron λ; tegangan pemercepat V_0 (kV); bukaan numerik NA; resolusi Abbe d_min = 0,61·λ / NA.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan pendekatan non-relativistik untuk SEM (V_0 ≤ 30 kV): λ (nm) ≈ 1,226 / √V_0 (dengan V_0 dalam Volt). Bandingkan hasilnya dengan cahaya tampak (~550 nm).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada V_0 = 20 kV = 20.000 V, λ ≈ 1,226 / √20.000 ≈ 0,00867 nm (8,67 pm) — ribuan kali lebih pendek daripada cahaya tampak 550 nm [S1]. Latihan: hitung λ untuk V_0 = 5 kV = 5.000 V (λ ≈ 0,0173 nm atau 17,3 pm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konstruksi lensa kaca atau teknik etsa metalografi optik (Buku 50).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan fisika gelombang untuk seluruh Bab 2–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira resolusi nyata SEM langsung sama dengan panjang gelombang elektron (nyatanya dibatasi aberasi lensa dan volume interaksi).</p>
+  </details>
+  <details>
+  <summary><h3>B. Spektrum Skala Instrumen: Optik, SEM, AFM, dan TEM</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan rentang perbesaran, resolusi lateral/vertikal, dan kedalaman informasi tiap instrumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih posisi SEM, TEM, dan AFM pada sumbu resolusi ruang dan kebutuhan preparasi sampel.</p>
+  <h4>Poin bahasan</h4>
+  <p>Setiap mikroskop unggul pada jendela skala tertentu: SEM unggul pada resolusi 1–10 nm dengan depth of field besar untuk permukaan masif [S1]; TEM unggul hingga skala sub-angstrom untuk film tipis transparan elektron (di bawah 100 nm) [S2]; AFM unggul pada resolusi tinggi vertikal sub-nanometer di udara maupun cairan [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resolusi lateral (nm); resolusi vertikal (nm); depth of field (DOF); ketebalan sampel t (nm).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun matriks perbandingan: (1) ukuran fitur target, (2) kondisi permukaan/ketebalan, (3) kebutuhan komposisi unsur, dan (4) lingkungan operasi (vakum vs atmosfer).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengukur kekasaran permukaan Ra wafer silikon sebesar 0,4 nm, AFM paling tepat karena resolusi vertikalnya sub-nanometer; SEM standar tidak mampu membedakan undulasi sekecil itu secara kuantitatif [S4]. Latihan: tentukan instrumen utama untuk melihat batas butir berukuran 20 nm di dalam foil paduan aluminium (TEM).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas difraksi sinar-X untuk parameter kisi kristal bulk (Buku 55).</p>
+  <h4>Keterkaitan</h4>
+  <p>Dirujuk kembali secara praktis pada Bab 15 tentang pemilihan instrumen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai TEM untuk survei permukaan patah makroskopis yang seharusnya diamati dengan SEM.</p>
+  </details>
+  <details>
+  <summary><h3>C. Peran Standar ASTM E1508 dalam Mikroanalisis Kuantitatif</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan panduan baku analisis EDS kuantitatif pada SEM dan EPMA.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan ruang lingkup ASTM E1508-12a(2019) dan alasan panduan tersebut mengecualikan TEM-EDS.</p>
+  <h4>Poin bahasan</h4>
+  <p>ASTM E1508-12a(2019) memberikan panduan resmi untuk analisis unsur kuantitatif menggunakan EDS pada SEM atau EPMA dengan satuan SI [S3]. Standar ini secara tegas menyatakan tidak mencakup EDS pada transmission electron microscope (TEM) karena geometri sampel tipis menghilangkan koreksi matriks bulk yang sama [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>EDS (Energy-Dispersive Spectroscopy); EPMA (Electron Probe Microanalyzer); k-ratio; live time; real time; dead time.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa kesesuaian metode: untuk sampel padat datar terpoles pada SEM/EPMA gunakan protokol koreksi matriks ZAF atau φ(ρz) sesuai ASTM E1508; untuk foil tipis TEM gunakan pendekatan Cliff-Lorimer [S2] [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat menguji komposisi baja tahan karat masif terpoles di SEM pada 20 kV, laboratorium wajib mencatat live time dan arus berkas sesuai ASTM E1508 agar k-ratio dapat direproduksi [S3]. Latihan: sebutkan mengapa ASTM E1508 tidak berlaku untuk foil Cu-Zr setebal 60 nm di TEM (interaksi bulk berbeda; tidak berlaku koreksi serapan tebal konvensional).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan manual pengoperasian instrumen vendor atau standar klasifikasi inklusi penuh (ASTM E2142).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan Bab 7–9 tentang akuisisi dan kuantifikasi EDS.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengutip ASTM E1508 sebagai dasar analisis kuantitatif TEM-EDS.</p>
+  </details>
+  <details>
+  <summary><h3>D. Alur Kerja Investigasi Berbasis Pertanyaan Rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Menstrukturkan tahapan dari perumusan masalah hingga kesimpulan mikrostruktur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun urutan kerja lima tahap sebelum membawa spesimen ke ruang vakum SEM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Investigasi mikroskopi yang efektif dimulai dari pertanyaan rekayasa yang spesifik, bukan langsung memotret pada perbesaran tinggi [S1]. Urutannya: perumusan hipotesis, screening skala rendah, penentuan sinyal (SE/BSE/EDS), pengumpulan bukti kuantitatif, dan verifikasi artefak [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Screening makro-ke-mikro; field of view (FOV); artefak; representativitas sampel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan aturan 'low mag first': selalu ambil citra konteks pada perbesaran rendah (50×–200×) sebelum memperbesar area lokal (≥ 5.000×) agar lokasi fitur dapat dilacak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada komponen poros patah, teknisi merekam peta makro posisi retak terlebih dahulu, lalu memilih 3 titik representatif untuk SEM SE/BSE sehingga kesimpulan tidak bias pada satu anomali lokal [S1]. Latihan: tuliskan satu risiko utama bila langsung mengambil foto 50.000× tanpa peta lokasi (kehilangan konteks spasial dan risiko menilai kotoran acak sebagai cacat utama).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik fraktografi mendalam untuk penentuan modus beban lelah (Buku 52).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kerangka kerja untuk studi kasus di Bab 17–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil foto perbesaran sangat tinggi tanpa skala bar yang jelas atau referensi lokasi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Keselamatan Vakum, Tegangan Tinggi, dan Radiasi Sinar-X</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau aspek K3 dasar saat mengoperasikan instrumen berkas elektron.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan sumber radiasi sinar-X bremsstrahlung dan prinsip perlindungan interlock pada kolom SEM/TEM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Berkas elektron berenergi tinggi yang menumbuk spesimen atau komponen kolom menghasilkan sinar-X bremsstrahlung (radiasi pengereman) selain sinar-X karakteristik [S1] [S3]. Ruang vakum instrumen dirancang dengan perisai timbal/logam dan interlock pintu sehingga operator terlindungi selama seluruh panel utuh [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bremsstrahlung; interlock keselamatan; tekanan vakum (Pa atau mbar); HV (High Voltage).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa status indikator vakum, penutupan rapat pintu chamber, serta log pemeriksaan kebocoran radiasi berkala sebelum mengaktifkan tegangan pemercepat HV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada SEM 30 kV, dinding ruang spesimen baja tebal menyerap foton bremsstrahlung hingga energi maksimum 30 keV; namun pada TEM 200–300 kV, perisai jauh lebih tebal dan pemantauan dosimeter rutin wajib diterapkan [S2]. Latihan: sebutkan batas energi maksimum spektrum bremsstrahlung jika berkas dipercepat pada 15 kV (15 keV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan regulasi keselamatan radiasi nuklir/BAPETEN nasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar operasional sebelum Bab 2 tentang arsitektur kolom elektron.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melepas stiker segel atau memodifikasi jendela kaca ruang vakum tanpa sertifikasi pabrikan.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta Batas Cakupan: Buku 50, 51, 52, dan 55</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan pembagian tanggung jawab materi dengan buku tetangga dalam kelompok Pengujian Material dan Analisis Kegagalan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan topik uji ke nomor buku yang tepat tanpa tumpang tindih.</p>
+  <h4>Poin bahasan</h4>
+  <p>Buku 51 memfokuskan bahasan pada SEM, EDS, pengantar TEM, pengantar AFM, pemilihan instrumen, dan artefak. Metalografi optik berada di Buku 50, penafsiran morfologi patah (fraktografi) berada di Buku 52, sedangkan analisis kimia bulk dan XRD berada di Buku 55 [S1] [S2] [S3] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Boundary ownership; metalografi optik (Buku 50); fraktografi (Buku 52); XRD/kimia bulk (Buku 55).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan checklist pemilahan: jika topik membahas struktur kristal bulk → Buku 55; jika membahas pola garis pantai kelelahan pada patahan → Buku 52; jika membahas sinyal SE/BSE/EDS/TEM/AFM → Buku 51.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Foto SEM sebuah permukaan patah baja dapat dipakai di Buku 51 untuk menjelaskan kontras topografi SE dan bayangan detektor, sedangkan penafsiran apakah patahan itu ulet atau getas diserahkan ke Buku 52. Latihan: tentukan buku tujuan untuk pengukuran fraksi fase ferit-perlit dengan mikroskop optik terkalibrasi (Buku 50).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup rincian eksperimen dari buku tetangga di luar antarmuka input/output.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat konsistensi seluruh Bab 2–18 dalam Buku 51.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan bab panjang prosedur poles-etsa optik atau Rietveld XRD di dalam Buku 51.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Arsitektur Kolom SEM dan Sumber Elektron</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan komponen utama SEM mulai dari electron gun, lensa kondensor/objektif, aperture, hingga koil pemindai.</p>
+  <details>
+  <summary><h3>A. Perbandingan Sumber Elektron: Tungsten, LaB6, dan FEG</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan mekanisme emisi termionik dan field emission beserta kecerahan dan umur pakainya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan ukuran sumber, brightness, dan kebutuhan vakum antara filamen W, kristal LaB6, dan Schottky/Cold FEG.</p>
+  <h4>Poin bahasan</h4>
+  <p>Emisi termionik memanaskan filamen tungsten (W) atau kristal LaB6 hingga elektron melewati fungsi kerja material; sementara FEG (Field Emission Gun) menarik elektron dengan medan listrik sangat kuat dari ujung jarum tungsten tajam [S1]. Kecerahan (brightness) FEG beberapa orde lebih tinggi daripada W sehingga menghasilkan resolusi tinggi pada tegangan rendah [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Brightness β (A·cm⁻²·sr⁻¹); fungsi kerja Φ (eV); virtual source size d_s (nm); vakum UHV (~10⁻⁷–10⁻⁸ Pa).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih sumber berdasarkan kebutuhan: W untuk survei rutin ekonomis; LaB6 untuk kontras BSE/EDS lebih stabil; FEG untuk fitur nano (di bawah 5 nm) dan operasi kV rendah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah FEG memiliki ukuran sumber efektif hanya beberapa nanometer dibandingkan filamen tungsten puluhan mikrometer, sehingga tidak memerlukan pengecilan berkas (demagnification) ekstrem yang menghabiskan arus [S1]. Latihan: sebutkan mengapa Cold FEG menuntut vakum jauh lebih tinggi daripada filamen tungsten (mencegah adsorpsi gas yang mengacaukan arus emisi di ujung tajam).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fisika terowongan kuantum mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan kualitas probe yang masuk ke lensa pada Bab 2.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tegangan pemercepat maksimal terus-menerus pada filamen LaB6 tanpa menunggu stabilisasi vakum.</p>
+  </details>
+  <details>
+  <summary><h3>B. Lensa Kondensor, Objektif, dan Pengendalian Spot Size</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peran medan magnet lensa elektromagnetik dalam memfokuskan berkas elektron.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi perubahan arus berkas dan diameter probe saat eksitasi lensa kondensor diperbesar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lensa elektromagnetik di kolom SEM mengatur dua parameter utama: lensa kondensor mengatur jumlah elektron yang lolos melalui aperture (arus berkas/spot size), sedangkan lensa objektif memfokuskan probe akhir tepat pada permukaan spesimen pada working distance tertentu [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arus berkas I_b (pA–nA); diameter probe d_p (nm); working distance WD (mm); spot size.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Atur trade-off: perkecil spot size (eksitasi kondensor kuat) untuk resolusi SE maksimal pada I_b kecil (pA); perbesar spot size (I_b besar dalam nA) saat membutuhkan laju cacah sinar-X tinggi untuk EDS [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat berpindah dari pencitraan SE beresolusi tinggi (I_b ≈ 50 pA) ke pemetaan EDS cepat (I_b ≈ 2 nA), diameter probe membesar dan dead time detektor meningkat sehingga fokus wajib dicek ulang [S1] [S3]. Latihan: sebutkan efek menaikkan eksitasi lensa kondensor terhadap arus berkas di permukaan sampel (arus berkas menurun).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan persamaan trayektori paraksial lensa magnetik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan ukuran probe dengan volume interaksi pada Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil peta EDS menggunakan arus pencitraan SE kecil sehingga waktu akuisisi berjam-jam tanpa cacah memadai.</p>
+  </details>
+  <details>
+  <summary><h3>C. Working Distance, Depth of Field, dan Bukaan Objektif</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi hubungan antara WD, ukuran aperture objektif, dan ketajaman fokus vertikal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perkiraan depth of field (DOF) dari sudut konvergensi setengah α.</p>
+  <h4>Poin bahasan</h4>
+  <p>Keunggulan ikonik SEM dibanding mikroskop optik adalah depth of field (DOF) yang sangat besar karena sudut konvergensi berkas elektron (α) sangat kecil (orde miliradian) [S1]. Memperbesar WD atau memperkecil diameter aperture objektif mengecilkan α sehingga DOF meningkat drastis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Working distance WD (mm); diameter aperture D_a (μm); sudut setengah α ≈ D_a / (2·WD); depth of field DOF.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung estimasi sudut setengah α = D_a / (2·WD). Untuk permukaan kasar, pilih WD sedang–panjang (10–15 mm) dan aperture kecil (20–30 μm).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika aperture D_a = 30 μm dan WD = 10 mm = 10.000 μm, maka α ≈ 30 / 20.000 = 1,5 mrad. Pada perbesaran 1.000×, seluruh puncak dan lembah kekasaran puluhan mikrometer dapat tampak tajam bersamaan [S1]. Latihan: hitung perubahan α apabila WD diperpendek menjadi 5 mm dengan aperture tetap (α naik dua kali menjadi 3,0 mrad sehingga DOF mengecil).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi aberasi kromatik atau sferis aktif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berperan langsung dalam optimasi sudut lepas sinar-X EDS pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai WD terlalu pendek saat memiringkan sampel kasar hingga spesimen berisiko menabrak kutub lensa (pole piece).</p>
+  </details>
+  <details>
+  <summary><h3>D. Koil Pemindai (Scan Coils), Stigmator, dan Resolusi Digital</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana rastering membentuk citra piksel dan fungsi koreksi astigmatisme.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi tanda astigmatisme pada citra dan menentukan ukuran piksel dari FOV.</p>
+  <h4>Poin bahasan</h4>
+  <p>Koil pemindai menggerakkan berkas dalam pola raster baris-demi-baris di atas spesimen; posisi X-Y sinkron langsung dengan piksel layar [S1]. Stigmator menggunakan medan kuadrupol untuk membulatkan penampang berkas yang lonjong akibat ketidaksempurnaan mekanis kolom atau pengisian muatan lokal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Field of view FOV (μm); ukuran piksel p = FOV / N_px; dwell time per piksel (μs); astigmatisme.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek fokus melewati titik optimal (under-focus ke over-focus): jika fitur tampak meregang ke satu arah lalu berputar 90° saat melewati fokus, sesuaikan stigmator X dan Y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk citra 1.024 × 768 piksel dengan FOV horizontal 100 μm, ukuran satu piksel adalah 100 / 1.024 ≈ 0,098 μm (98 nm). Fitur lebih kecil daripada 2–3 piksel (kriteria Nyquist) tidak akan tergambar jelas [S1]. Latihan: hitung ukuran piksel jika FOV diperkecil menjadi 20 μm pada resolusi 1.024 piksel (≈ 19,5 nm/piksel).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma kompresi citra digital.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan pengaturan scanning yang meminimalkan drift pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah perbesaran digital di luar batas ukuran probe efektif sehingga citra hanya tampak buram.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mode Vakum Tinggi, Variable Pressure (VPSEM), dan ESEM</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan operasi vakum konvensional terhadap SEM tekanan variabel untuk sampel isolator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih mode vakum yang sesuai untuk sampel logam konduktif, polimer, atau sampel lembap.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada SEM vakum tinggi, sampel non-konduktif harus dilapisi tipis logam/karbon agar tidak mengalami charging [S1]. Pada Variable Pressure SEM (VPSEM), sedikit gas (seperti N_2 atau uap air, 10–150 Pa) dimasukkan ke ruang spesimen sehingga ion gas positif menetralkan muatan negatif di permukaan isolator tanpa pelapisan [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>High vacuum (HV); variable pressure (VPSEM); skirt effect; tekanan ruang P (Pa).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan HV untuk resolusi puncak sampel logam; beralih ke VPSEM hanya jika sampel isolator tidak boleh dilapisi konduktif dan masih menerima sedikit penurunan ketajaman akibat hamburan gas (beam skirt).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Analisis potongan polimer medis tanpa coating dapat dilakukan pada VPSEM pada 50 Pa sehingga tidak menyembunyikan kontras unsur asli di bawah lapisan emas [S1]. Latihan: sebutkan dampak buruk mode VPSEM terhadap analisis EDS lokal titik kecil (sebagian elektron berkas dihamburkan gas membentuk beam skirt yang memicu sinyal sinar-X palsu dari area sekitarnya).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sistem pompa turbomolekular atau krio-SEM biologis mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan preparasi sampel non-konduktif pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap spektrum EDS pada VPSEM memiliki ketelitian spasial setajam vakum tinggi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Interaksi Berkas Elektron dengan Spesimen</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis volume interaksi (interaction volume), kedalaman penetrasi elektron, dan variasi sinyal fisik yang dipancarkan.</p>
+  <details>
+  <summary><h3>A. Pembentukan Volume Interaksi dan Hukum Kanaya-Okayama</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan seberapa jauh dan lebar elektron primer menembus material berdasarkan kV dan nomor atom Z.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jangkauan penetrasi elektron R_KO menggunakan rumus Kanaya-Okayama untuk logam berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <p>Elektron primer mengalami hamburan elastis (membelokkan arah) dan inelastis (kehilangan energi) membentuk volume interaksi berbentuk buah pir pada nomor atom Z rendah dan lebih setengah bola pada Z tinggi [S1]. Semakin tinggi tegangan pemercepat E_0, semakin dalam jangkauan elektron; semakin besar densitas ρ, semakin dangkal penetrasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jangkauan elektron R_KO (μm); nomor atom Z; massa atom A (g/mol); densitas ρ (g/cm³); energi berkas E_0 (keV).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan persamaan Kanaya-Okayama: R_KO (μm) = (0,0276 · A · E_0^1,67) / (Z^0,89 · ρ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk besi murni (A = 55,85; Z = 26; ρ = 7,87 g/cm³) pada E_0 = 20 keV: E_0^1,67 ≈ 148,7; Z^0,89 ≈ 18,16; sehingga R_KO ≈ (0,0276 × 55,85 × 148,7) / (18,16 × 7,87) ≈ 1,60 μm [S1]. Latihan: perkirakan arah perubahan R_KO jika sampel diganti menjadi aluminium (A = 26,98; Z = 13; ρ = 2,70 g/cm³) pada 20 kV (penetrasi jauh lebih dalam, R_KO ≈ 4,19 μm atau sekitar 4,2 μm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus Monte Carlo penuh secara komputasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar penting untuk memahami resolusi EDS pada Bab 7–8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sinyal sinar-X EDS hanya berasal dari satu titik permukaan berdiameter 2 nm (padahal berasal dari volume mikrometer).</p>
+  </details>
+  <details>
+  <summary><h3>B. Hamburan Elastis vs Inelastis dan Sinyal Turunan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kedalaman asal sinyal Auger, SE, BSE, dan sinar-X karakteristik di dalam volume interaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurutkan kedalaman lolos sinyal dari yang paling dangkal hingga paling dalam.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dari interaksi berkas elektron dengan atom spesimen lahir beberapa sinyal berbeda: elektron Auger (di bawah 5 nm), Secondary Electrons/SE (~5–50 nm), Backscattered Electrons/BSE (ratusan nm), serta sinar-X karakteristik dan bremsstrahlung (~0,5–3 μm pada logam di 20 kV) [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedalaman lolos (escape depth); hamburan elastis; hamburan inelastis; sinar-X karakteristik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sesuaikan sinyal dengan pertanyaan: untuk morfologi permukaan terluar pilih SE; untuk variasi komposisi lapisan sub-permukaan pilih BSE; untuk identitas unsur pilih sinar-X EDS.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lapisan oksida tipis setebal 20 nm di atas baja masih dapat terlihat perbedaannya oleh SE atau kV rendah, tetapi pada EDS 20 kV sinyal baja di bawahnya jauh lebih dominan sehingga komposisi oksida tampak terencerkan [S1]. Latihan: urutkan SE, BSE, dan sinar-X dari kedalaman informasi terdangkal ke terdalam (SE, BSE, sinar-X).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas spektroskopi elektron Auger (AES) atau katodoluminesensi (CL) secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka pembahasan detail mode SE di Bab 4 dan BSE di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menginterpretasikan warna gelap pada BSE sebagai kotoran permukaan tanpa mengecek komposisi Z.</p>
+  </details>
+  <details>
+  <summary><h3>C. Efek Tegangan Pemercepat (kV) terhadap Resolusi Permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa menurunkan kV justru menajamkan detail permukaan tipis dan mengurangi charging.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi pergeseran kedalaman penetrasi bila tegangan diturunkan dari 20 kV ke 5 kV.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada E_0 rendah (1–5 kV), eksponen 1,67 pada hukum Kanaya-Okayama menyebabkan volume interaksi menyusut drastis lebih dari sepuluh kali lipat [S1]. Ini menampakkan detail halus permukaan, mengurangi efek tepi (edge effect) berlebihan, dan menurunkan risiko kerusakan termal sampel polimer.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Low-kV imaging (1–5 kV); edge effect; overvoltage.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Turunkan kV saat memotret lapisan nano tipis atau polimer sensitif; naikkan kV (15–20 kV) saat memerlukan energi cukup untuk mengeksitasi puncak sinar-X unsur berat di EDS [S1] [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada besi murni, menurunkan E_0 dari 20 kV ke 5 kV menurunkan R_KO dari ~1,60 μm menjadi ~0,16 μm — penyusutan sekitar 10 kali lipat sehingga lapisan pelapis 200 nm dapat diamati tanpa tertembus ke substrat [S1]. Latihan: sebutkan syarat minimum energi berkas bila ingin menganalisis garis Fe Kα pada 6,40 keV (minimal sekitar 10–15 keV agar overvoltage memadai).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik deceleration/beam landing energy khusus vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat relevan pada studi lapisan tipis di Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai 30 kV untuk mengamati film karbon ultra-tipis sehingga permukaan tampak transparan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengisian Muatan (Charging) pada Spesimen Isolator</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan neraca arus masuk dan keluar (SE + BSE) serta munculnya artefak terang-gelap akibat akumulasi muatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala charging dan menyebutkan minimal dua cara mitigasinya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika arus elektron masuk I_b tidak sama dengan jumlah arus keluar (I_SE + I_BSE + arus ke ground), spesimen isolator akan mengakumulasi muatan permukaan [S1]. Akumulasi negatif membelokkan berkas dan memicu distorsi citra, pita horizontal terang, atau pergeseran bidang pandang tiba-tiba.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koefisien emisi total σ = δ + η (SE + BSE); titik netral E_1 dan E_2; charging negatif/positif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Atasi charging dengan: (1) pelapisan tipis Au/Pt/C konduktif, (2) pencarian tegangan E_2 di mana σ ≈ 1 (biasanya 0,5–2 kV), atau (3) beralih ke mode VPSEM [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Permukaan kaca kuarsa atau keramik Al_2O_3 murni sering memancarkan garis putih menyilaukan pada 15 kV di vakum tinggi; saat dilapisi karbon 10 nm atau diamati pada ~1 kV, permukaan kembali terbaca jernih [S1]. Latihan: sebutkan mengapa pelapis karbon lebih disukai daripada emas bila sampel akan dilanjutkan ke analisis EDS (karbon memiliki Z rendah dan tidak menutupi puncak unsur berat seperti S atau Au).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail sputtering plasma ion.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar preparasi spesimen isolator di Bab 6.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan detektor rusak saat melihat pita putih bergeser akibat charging sampel.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kerusakan Berkas dan Kontaminasi Hidrokarbon</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana berkas elektron mempolimerisasi uap hidrokarbon menjadi lapisan karbon hitam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kotak hitam (carbon deposition box) bekas pemindaian dan cara mencegahnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Di dalam ruang vakum, molekul hidrokarbon sisa (dari oli pompa, lem, atau tangan tanpa sarung tangan) bergerak di permukaan sampel dan terpecah oleh berkas elektron membentuk lapisan karbon padat gelap tepat di area raster [S1]. Fenomena ini menyamarkan detail permukaan dan menambah sinyal C palsu pada EDS.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontaminasi hidrokarbon; plasma cleaning; outgassing; radiolysis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tangani sampel selalu dengan sarung tangan bebas bedak, lakukan pembersihan ultrasonik/plasma sebelum masuk ruang, dan hindari menyorot satu titik kecil terlalu lama pada perbesaran tinggi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika operator berfokus pada kotak 2 × 2 μm selama 3 menit lalu memperkecil perbesaran, akan tampak persegi hitam tajam yang bukan bagian dari cacat material [S1]. Latihan: sebutkan dampak kontaminasi ini terhadap hasil EDS baja karbon (kadar karbon terbaca jauh lebih tinggi daripada nilai asli substrat).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kerusakan kisi kristalin dosis tinggi di TEM (dibahas di Bab 12).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan Bab 16 tentang artefak interpretasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kotak hitam hasil pemindaian sebelumnya sebagai fasa karbida alami di baja.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Pencitraan Secondary Electron (SE) untuk Topografi</h2></summary>
+<p><strong>Catatan:</strong> Mengupas pembentukan kontras topografi, detektor Everhart-Thornley, dan optimalisasi pencahayaan untuk permukaan 3D.</p>
+  <details>
+  <summary><h3>A. Mekanisme Emisi dan Kedalaman Lolos SE</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan elektron sekunder energi rendah (SE1, SE2, SE3) dan dominasi informasi permukaannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perbedaan asal sinyal SE1 yang tajam dan SE2 yang sedikit lebih kabur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Secondary electrons (SE) adalah elektron spesimen yang terlepas akibat tumbukan inelastis dengan energi kinetik umumnya di bawah 50 eV [S1]. SE1 muncul tepat di titik jatuh berkas primer (membawa resolusi tertinggi), sedangkan SE2 dipicu oleh elektron BSE yang keluar agak jauh dari titik jatuh [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SE1, SE2, SE3; energi kinetik E_SE (di bawah 50 eV); koefisien hasil SE δ.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan sinyal SE1 sebanyak mungkin (tegangan rendah dan detektor in-lens bila tersedia) untuk mengamati partikel nano atau tekstur lapisan tipis dengan ketajaman maksimum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada logam masif ber-Z tinggi pada 20 kV, proporsi SE2 cukup besar sehingga tepi partikel tampak dikelilingi halo lebih lebar dibanding citra detektor in-lens pada 2 kV [S1]. Latihan: sebutkan sumber elektron SE3 (tumbukan elektron BSE terhadap dinding ruang spesimen atau pole piece).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas spektrum distribusi energi elektron sekunder secara kuantum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pemahaman kontras topografi pada Bab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh sinyal yang diterima detektor SE berasal tepat dari titik 1 nm di bawah berkas.</p>
+  </details>
+  <details>
+  <summary><h3>B. Prinsip Kerja Detektor Everhart-Thornley (ET)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan peran sangkar Faraday, sintilator, pipa cahaya, dan photomultiplier tube (PMT).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa memberi bias positif pada sangkar Faraday mengumpulkan SE sementara bias negatif menolaknya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Detektor Everhart-Thornley (ET) dilengkapi sangkar Faraday bertegangan sekitar +200 hingga +300 V untuk membelokkan dan menarik elektron SE berenergi rendah ke arah sintilator bertegangan ~10 kV [S1]. Percikan cahaya kemudian diteruskan melalui pipa cahaya ke PMT untuk diubah menjadi sinyal listrik citra.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sangkar Faraday (+300 V / −50 V); sintilator (+10 kV); PMT; efisiensi pengumpulan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah bias sangkar menjadi −50 V hanya jika ingin menolak SE dan membiarkan sebagian BSE garis lurus masuk ke detektor ET.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Posisi detektor ET yang miring di satu sisi ruang menciptakan ilusi 'pencahayaan samping' mirip cahaya matahari menyinari lembah dan bukit; sisi yang menghadap detektor tampak terang, sisi sebaliknya berbayang [S1]. Latihan: sebutkan apa yang terjadi jika bias sangkar Faraday diturunkan ke −50 V (SE tertolak dan hanya elektron berenergi tinggi/BSE yang searah garis pandang mencapai sintilator).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rangkaian penguat arus PMT secara elektronika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu menafsirkan efek bayangan dan kemiringan pada Bab 4.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan sisi gelap akibat posisi detektor sebagai cekungan atau pori dalam yang sebenarnya hanya terbayang.</p>
+  </details>
+  <details>
+  <summary><h3>C. Efek Kemiringan (Tilt) dan Efek Tepi (Edge Effect)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara geometris mengapa sudut miring dan tepi tajam memancarkan SE jauh lebih terang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung peningkatan relatif emisi SE terhadap sudut kemiringan permukaan θ.</p>
+  <h4>Poin bahasan</h4>
+  <p>Semakin miring permukaan terhadap berkas elektron, semakin panjang jalur elektron primer yang berada di dalam zona dangkal kedalaman lolos SE, sehingga hasil SE meningkat mengikuti pendekatan hukum sekans δ(θ) ≈ δ_0 / cos(θ) [S1]. Tepi tajam atau bubungan menampakkan garis terang menyolok (edge effect).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut kemiringan θ (derajat); δ_0 pada θ = 0°; edge effect.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan model pendekatan cosinus untuk mengestimasi sensitivitas topografi: pada θ = 60°, cos(60°) = 0,5 sehingga sinyal SE naik mendekati 2 kali lipat permukaan datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada retakan tajam atau serat berdiameter 1 μm, elektron dapat keluar dari kedua sisi sekaligus sehingga bagian tepi berkilau putih terang pada foto SE [S1]. Latihan: hitung perbandingan δ(45°) terhadap δ_0 (1 / cos 45° ≈ 1,41 kali lebih besar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pemodelan numerik sudut ganda pada permukaan sangat kasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat berguna untuk studi kasus permukaan patah pada Bab 17.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan kontras terlalu agresif hingga tepi terang (edge effect) kehilangan detail (clipping putih).</p>
+  </details>
+  <details>
+  <summary><h3>D. Detektor In-Lens / Through-the-Lens (TTL) untuk Resolusi Nano</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan detektor in-lens di dalam kolom terhadap detektor ET samping untuk sampel beresolusi ultra-tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antara detektor ET dan in-lens sesuai target kedalaman bayangan vs detail permukaan nano.</p>
+  <h4>Poin bahasan</h4>
+  <p>Detektor in-lens berada tepat di atas atau di dalam lensa objektif sehingga sangat efisien menangkap elektron SE1 yang bergerak ke atas secara spiral dalam medan magnet kuat pada WD pendek [S1]. Detektor ini sangat unggul untuk nanopartikel dan film tipis, namun kurang menampilkan efek bayangan 3D makro seperti detektor ET.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>In-lens detector; TTL (Through-the-Lens); WD pendek (2–5 mm).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan in-lens pada WD pendek (2–5 mm) dan kV rendah (1–5 kV) untuk nanopartikel; kembali ke ET pada WD lebih panjang untuk tampilan topografi makro 3D.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengamatan lapisan oksida nano setebal 15 nm pada pelat baja lebih tajam dengan detektor in-lens 2 kV WD 3 mm dibanding ET 20 kV WD 12 mm yang cenderung didominasi SE2 [S1]. Latihan: sebutkan mengapa detektor in-lens kurang cocok untuk spesimen yang masih mengandung magnet kuat tak terbungkus (medan magnet sampel mengganggu lensa imersi dan lintasan elektron).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas merek atau paten lensa spesifik vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi referensi perbandingan terhadap detektor BSE pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai detektor in-lens pada sampel serbuk magnetik (seperti NdFeB) yang dapat tersedot ke dalam lensa.</p>
+  </details>
+  <details>
+  <summary><h3>E. Optimasi Kecerahan, Kontras, dan Waktu Pindai Citra SE</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pengaturan sinyal-ke-derau (SNR), histogram piksel, dan pencegahan clipping saat perekaman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengatur brightness, contrast, dan frame integration agar data kuantitatif citra tidak terpotong.</p>
+  <h4>Poin bahasan</h4>
+  <p>Citra SE yang baik menempatkan rentang abu-abu di tengah histogram 8-bit (0–255) tanpa menumpuk di hitam pekat (0) atau putih jenuh (255). Meningkatkan dwell time atau rata-rata multi-frame (frame averaging) memperbaiki rasio sinyal-ke-derau (SNR) secara proporsional terhadap akar waktu [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Signal-to-noise ratio SNR; dwell time; frame averaging; clipping histogram.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung peningkatan SNR ideal: menggandakan jumlah frame dari N_1 ke N_2 menaikkan SNR sebesar √(N_2 / N_1). Gunakan kalibrasi bar skala otomatis setiap kali mengganti perbesaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika 1 frame memiliki SNR = 10, melakukan averaging 16 frame menaikkan SNR menjadi 10 × √16 = 40 (dengan asumsi sampel tidak mengalami drift atau charging) [S1]. Latihan: sebutkan tanda utama sampel mengalami drift selama frame averaging lambat (citra tampak berbayang ganda atau garis tepi miring).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengeditan kosmetik citra yang melanggar etika ilmiah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan standar kualitas citra sebelum analisis morfologi pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan pemrosesan penajaman (sharpening) berlebihan yang memunculkan artefak halo di sekitar partikel.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Pencitraan Backscattered Electron (BSE) untuk Kontras Komposisi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan mekanisme hamburan balik elastis, ketergantungan pada nomor atom Z, dan penerapan untuk inklusi serta lapisan.</p>
+  <details>
+  <summary><h3>A. Fisika Hamburan Balik Elastis dan Koefisien η(Z)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa atom bernomor atom besar (Z tinggi) memantulkan elektron lebih banyak dan tampak terang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan urutan tingkat kecerahan fasa berdasarkan nomor atom efektif Z_eff.</p>
+  <h4>Poin bahasan</h4>
+  <p>Backscattered electrons (BSE) adalah elektron berkas primer yang dipantulkan kembali keluar dari spesimen setelah mengalami satu atau lebih tumbukan elastis besar dengan inti atom [S1]. Koefisien hamburan balik η meningkat monoton terhadap nomor atom Z, sehingga unsur berat tampak terang sedangkan unsur ringan/pori tampak gelap [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koefisien BSE η; nomor atom rata-rata/efektif Z_eff; fraksi massa C_i.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung nomor atom efektif campuran: Z_eff = Σ (C_i · Z_i), di mana C_i adalah fraksi massa unsur ke-i dan Z_i nomor atomnya. Gunakan η(Z) ≈ −0,0254 + 0,016·Z − 1,86×10⁻⁴·Z² + 8,3×10⁻⁷·Z³ untuk estimasi cepat [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk Fe murni (Z = 26), η ≈ 0,28; sedangkan untuk Al murni (Z = 13), η ≈ 0,15; dan untuk W (Z = 74), η ≈ 0,48 [S1]. Oleh sebab itu partikel karbida tungsten (WC) pada matriks baja akan tampak sangat putih terang pada mode BSE. Latihan: urutkan inklusi MnS, Al_2O_3, dan matriks Fe dari paling gelap ke paling terang pada citra BSE (Al_2O_3 paling gelap, MnS sedang-gelap, Fe paling terang).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas difraksi BSE (EBSD) yang memerlukan kamera fosfor khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berperan langsung dalam pemetaan inklusi pada Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perbedaan terang-gelap pada citra BSE pada sampel kasar pasti berasal dari perbedaan komposisi (padahal bisa berasal dari kemiringan topografi).</p>
+  </details>
+  <details>
+  <summary><h3>B. Detektor BSE Annular Solid-State dan Pemisahan Sinyal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan struktur detektor cincin multi-kuadran di bawah pole piece untuk memisahkan kontras komposisi vs topografi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perbedaan mode jumlah (A + B) untuk komposisi dan mode selisih (A − B) untuk topografi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Detektor BSE solid-state dipasang melingkar tepat di bawah lensa objektif sehingga simetris terhadap sumbu berkas [S1]. Dengan membagi permukaan menjadi beberapa segmen/kuadran (A dan B), penjumlahan sinyal (A + B) memperkuat kontras komposisi Z sementara pengurangan sinyal (A − B) menonjolkan kontras kemiringan topografi [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Detektor solid-state annular; mode COMPO (A + B); mode TOPO (A − B).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan mode COMPO (A + B) pada permukaan poles datar untuk mengukur perbedaan fasa Z; gunakan mode TOPO (A − B) jika ingin melihat relief mikro tipis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada antarmuka lapisan seng galvanis di atas baja, mode COMPO membedakan dengan jelas fasa intermetalik Fe-Zn tanpa terlalu terganggu goresan poles tipis; sebaliknya mode TOPO mempertegas alur goresan halus [S1]. Latihan: sebutkan syarat preparasi terpenting agar mode COMPO bebas artefak topografi (permukaan spesimen harus dipoles sangat datar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas elektronika penguat silikon solid-state.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat utama pemisahan lapisan di Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan mode BSE pada tegangan terlalu rendah (di bawah 3 kV) di mana detektor solid-state tradisional kehilangan sensitivitas.</p>
+  </details>
+  <details>
+  <summary><h3>C. Sensitivitas Kontras ΔZ dan Persyaratan Arus Berkas</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kontras minimum antara dua fasa berdekatan dan menentukan kebutuhan arus I_b.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kontras BSE C = |η_2 − η_1| / η_2 dan menilai keterdeteksian dua paduan berdekatan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membedakan dua fasa dengan selisih nomor atom efektif ΔZ besar (misal Al_2O_3 dalam baja) sangat mudah; namun membedakan dua fasa dengan ΔZ kecil (misal fasa σ vs austenit) menuntut arus berkas lebih tinggi, dwell time lebih lama, dan permukaan bebas goresan [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontras komposisi C = |η_2 − η_1| / η_2; kriteria Rose (SNR ≥ 5).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung nilai η untuk kedua fasa lalu nilai C. Jika C sangat kecil (di bawah 5%), naikkan arus berkas I_b atau lakukan rata-rata frame agar kriteria Rose terpenuhi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Membedakan besi (Z = 26, η ≈ 0,28) dengan tembaga (Z = 29, η ≈ 0,30) memberi kontras hanya ~6,7%, sedangkan besi dengan oksida aluminium (Z_eff ≈ 10,6, η ≈ 0,12) memberi kontras besar ~57% [S1]. Latihan: sebutkan mengapa partikel Cu sangat sulit langsung dibedakan dari matriks Fe di mode BSE cepat (selisih Z kecil sehingga perlu integrasi sinyal lebih lama atau bantuan EDS).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrosesan segmentasi gambar lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kontras BSE dengan survei cepat pra-EDS pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih target titik EDS hanya dari satu perbedaan kecerahan tipis tanpa menguji spektrum kontrol.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbedaan Aplikasi Mode SE vs BSE Secara Berdampingan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kekuatan penggabungan foto SE dan BSE pada koordinat yang persis sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan pasangan citra SE-BSE untuk membedakan lubang/pori dari inklusi ber-Z rendah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pori kosong dan inklusi berunsur ringan (seperti oksida Al_2O_3 atau pengotor karbon) keduanya tampak gelap pada citra BSE. Dengan membandingkan foto SE pada posisi yang persis sama, pori memperlihatkan kedalaman tepi cekung terang (edge effect), sedangkan inklusi datar memperlihatkan pengisi padat [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Split-screen SE/BSE; korelasi lokasi sama (co-registered imaging).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu rekam pasangan SE dan BSE pada FOV serta WD identik saat menginspeksi spesimen poles yang mengandung bintik hitam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bintik hitam bulat pada penampang las baja tampak serupa di BSE; di mode SE ternyata satu bintik adalah lubang gas (gas porosity) dengan dinding dalam berbayang, sedangkan bintik lainnya adalah terak silika padat [S1]. Latihan: sebutkan perbedaan tampilan serpihan perak (Z = 47) tipis di atas tembaga (Z = 29) antara mode SE dan BSE (di BSE langsung terlihat terang mencolok meski tipis datar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pencampuran saluran warna palsu artistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi praktik baku inspeksi inklusi pada Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil gambar SE dan BSE pada perbesaran atau fokus sedikit berbeda sehingga gagal dicocokkan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengaruh Kotoran, Pori, dan Topografi pada Sinyal BSE</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali potensi salah tafsir akibat goresan poles atau bayangan partikel tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi artefak bayangan (shadowing) pada citra BSE di sekitar partikel timbul.</p>
+  <h4>Poin bahasan</h4>
+  <p>Walaupun detektor BSE berada di atas sampel, partikel menonjol yang tinggi dapat menghalangi sebagian elektron pantul dari dasar lembah mencapai cincin detektor (shadowing). Efek ini menciptakan lingkaran gelap di sekitar partikel yang sering disangka zona deplesi unsur [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Shadowing; relief poles; edge darkening.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa ulang setiap area gelap tipis yang melingkari partikel timbul dengan memutar panggung spesimen atau membandingkan foto SE.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada lapisan keramik semprot termal berpori kasar, cekungan dalam selalu terlihat hitam di BSE meski komposisinya identik dengan dataran di atasnya karena elektron pantul terserap dinding pori [S1]. Latihan: sebutkan cara sederhana membedakan artefak bayangan dari perbedaan komposisi nyata (memverifikasi menggunakan garis pindai/titik EDS atau memutar sampel 180°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi bayangan berbasis tomografi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut pada katalog artefak menyeluruh di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan adanya korosi batas butir kimia hanya dari garis gelap parit hasil etsa dalam di citra BSE.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Preparasi Spesimen untuk SEM, TEM, dan AFM</h2></summary>
+<p><strong>Catatan:</strong> Membahas teknik mounting, pelapisan konduktif, pembersihan, serta ringkasan penipisan sampel khusus TEM dan fiksasi AFM.</p>
+  <details>
+  <summary><h3>A. Penanganan, Pembersihan, dan Mounting Spesimen SEM</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan prosedur penyiapan sampel agar bebas kontaminasi minyak, stabil mekanis, dan terhubung listrik ke stub.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih media perekat konduktif (pita karbon, pasta perak) untuk spesimen padat maupun serbuk.</p>
+  <h4>Poin bahasan</h4>
+  <p>Spesimen SEM harus bersih dari lemak/air (menggunakan ultrasonik aseton atau etanol diikuti pengeringan udara bersih) serta dipasang kokoh di stub aluminium agar tidak bergeser atau menimbulkan outgassing di ruang vakum [S1]. Jalur konduktif ke stub sangat penting agar muatan elektron dapat mengalir ke ground.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stub aluminium; double-sided carbon tape; silver paste; outgassing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk sampel padat kecil, oleskan sedikit pasta perak/karbon di sambungan tepi agar hambatan listrik ke stub serendah mungkin; untuk sampel serbuk, sebar sangat tipis di atas pita karbon dan tiup sisa lepas dengan gas kering.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sampel patahan baja yang hanya diletakkan di atas pita karbon berisiko miring atau charging di titik tinggi; menambahkan jembatan cat perak konduktif ke stub menstabilkan citra SE pada 20 kV [S1]. Latihan: sebutkan bahaya utama menyemprot sisa serbuk longgar tidak bersih sebelum masuk SEM (serbuk tersedot pompa vakum atau merusak detektor/aperture).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas resep etsa metalografi kimia optik (Buku 50).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat operasional sebelum Bab 4–9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh spesimen SEM dengan tangan telanjang setelah dicuci aseton.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penampang Lintang (Cross-Section) untuk Lapisan dan Inklusi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip pemotongan dan pemolesan penampang agar sudut antarmuka lurus tanpa pembulatan tepi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah efek edge rounding saat menyiapkan spesimen lapisan tipis untuk pengukuran ketebalan SEM/EDS.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengukuran ketebalan lapisan (seperti pelapis nikel atau PVD) menuntut penampang tegak lurus (90°) tanpa pembulatan tepi (edge rounding) atau celah resin [S1]. Pemotongan berkecepatan rendah diikuti resin keras berfiller atau pelapis pelindung membantu mempertahankan tepi tajam.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cross-section; edge rounding; mounting resin konduktif; sudut potong θ_cut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika pemotongan menyimpang sebesar sudut φ dari tegak lurus, ketebalan terbaca t_meas = t_true / cos(φ). Pastikan posisi miring tegak lurus saat memotong dan memasang di klip.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika lapisan tebal sebenarnya 10,0 μm tetapi sampel terpotong miring φ = 30°, ketebalan semu yang terukur di SEM adalah 10,0 / cos(30°) ≈ 11,55 μm — meleset +15,5% [S1]. Latihan: hitung galat ketebalan semu bila deviasi sudut sebesar 10° (1 / cos 10° ≈ 1,015, galat +1,5%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup detail mesin poles otomatis (Buku 50).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kritis untuk studi kasus lapisan di Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur ketebalan lapisan tanpa memastikan spesimen berdiri tepat tegak lurus terhadap sumbu berkas.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pelapisan Konduktif (Sputter Coating &amp; Carbon Evaporation)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan lapisan Au/Pt/Pd terhadap karbon dari sisi ukuran butir dan gangguan puncak EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih bahan pelapis konduktif yang tidak menutupi informasi topografi nano maupun puncak sinar-X.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sampel non-konduktif (keramik, polimer, oksida tebal) memerlukan lapisan konduktif tipis 5–20 nm. Emas (Au) mudah disemprot tetapi memiliki butiran kasar dan puncak EDS Mα (2,12 keV) yang bertumpang tindih dengan unsur P/S/Zr; sementara karbon (C) bebas artefak butiran kasar dan tidak menutupi puncak logam berat [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sputter coating; carbon coater; ketebalan lapisan t_c (nm); interferensi puncak EDS.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Au-Pd atau Pt ultra-tipis (2–5 nm) hanya untuk pencitraan SE nano murni; gunakan evaporasi karbon (~10 nm) bila spesimen akan dianalisis komposisinya dengan EDS [S1] [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada sampel keramik sulfat atau baja dengan inklusi MnS, pelapisan emas menyebabkan puncak Au Mα (2,12 keV) menimpa puncak S Kα (2,31 keV) sehingga mengacaukan identifikasi sulfida [S1]. Latihan: sebutkan dampak buruk pelapisan Au terlalu tebal (50 nm) terhadap fitur retak nano selebar 10 nm (retak tertutup oleh lapisan emas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik metallisasi mikroelektronika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi solusi charging pada Bab 3.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira puncak Au atau Pt dari proses coating berasal dari komposisi asli paduan sampel.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengantar Preparasi Spesimen TEM: Penipisan Foil &amp; FIB</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan gambaran ringkas mengapa spesimen TEM harus transparan elektron (di bawah 100 nm) dan metode pembuatannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan tiga metode penipisan utama spesimen TEM logam dan semikonduktor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Agar berkas elektron TEM (80–300 kV) dapat menembus spesimen tanpa hamburan ganda berlebih, ketebalan ideal berada di kisaran 20–100 nm (semakin tipis untuk HRTEM) [S2]. Metode penipisan utama meliputi electropolishing (logam), ion milling (keramik/multilapis), serta Focused Ion Beam (FIB) untuk area lokal spesifik [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketebalan transparan elektron (nm); electropolishing; ion milling; FIB lift-out.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih metode: suspensi nanopartikel diteteskan ke grid Cu berlapis karbon; logam masif memakai twin-jet electropolishing; antarmuka spesifik (misal satu lapisan oksida) diekstrak dengan FIB.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengekstrak satu retak mikro selebar 50 nm tepat di bawah permukaan bantalan gagal tidak mungkin dilakukan dengan electropolishing acak; metode FIB lift-out memungkinkan pemotongan lamella TEM tepat di lokasi target [S2]. Latihan: sebutkan satu risiko utama penggunaan ion Ga⁺ pada FIB (penanaman ion galium dan amorfisasi tipis permukaan lamella).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merinci protokol operasional mesin FIB atau resep elektrolit berbahaya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar praktis untuk pengantar TEM pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memasukkan sampel padat masif setebal milimeter langsung ke holder TEM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Preparasi Sampel AFM: Kebersihan dan Kekakuan Dudukan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat dasar fiksasi sampel datar untuk pemindaian probe mekanis AFM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyiapkan substrat datar yang bebas debu agar ujung tip AFM tidak patah atau menyeret partikel.</p>
+  <h4>Poin bahasan</h4>
+  <p>Berbeda dari SEM, AFM tidak mewajibkan sampel konduktif maupun vakum; namun sampel wajib terpasang sangat kaku pada puck logam/kaca dan bebas partikel longgar besar karena gaya geser tip dapat menyeret kotoran tersebut melintasi seluruh gambar [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Magnetic puck; mica/silicon wafer substrate; kebersihan partikulat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan fiksasi mekanis atau perekat keras tipis pada substrat datar (seperti mika yang baru dikelupas atau wafer Si), lalu tiup debu dengan nitrogen murni sebelum dipasang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Partikel debu tunggal berukuran 2 μm di atas wafer silikon datar dapat menempel ke tip silikon berjari-jari 10 nm, langsung merusak ketajaman citra dan menciptakan artefak tip ganda [S4]. Latihan: sebutkan keuntungan besar AFM dibanding SEM untuk sampel polimer lunak basah (tidak perlu pelapisan logam maupun vakum tinggi).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsionalisasi kimia ujung tip untuk bio-AFM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar praktis untuk Bab 13 tentang AFM.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempelkan sampel tipis memakai pita lunak elastis yang ikut bergetar saat pemindaian.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Prinsip Kerja Energy-Dispersive Spectroscopy (EDS)</h2></summary>
+<p><strong>Catatan:</strong> Membahas fisika emisi sinar-X karakteristik, detektor Silicon Drift Detector (SDD), resolusi energi, dan optimasi akuisisi.</p>
+  <details>
+  <summary><h3>A. Emisi Sinar-X Karakteristik (K, L, M) dan Hukum Moseley</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan transisi kulit elektron atom yang menghasilkan sidik jari energi khas tiap unsur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca kode garis Kα, Lα, dan Mα serta memperkirakan urutan energinya menurut nomor atom Z.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ketika elektron primer melontarkan elektron kulit dalam (misal kulit K), kekosongan tersebut diisi elektron dari kulit luar (misal L → K menghasilkan sinar-X Kα). Energi foton ini khas untuk setiap nomor atom Z sesuai hukum Moseley: √E ∝ (Z − σ) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis Kα, Kβ, Lα, Mα; energi eksitasi kritis E_c (keV); hukum Moseley.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk memunculkan puncak yang akurat, pastikan tegangan berkas E_0 memenuhi rasio overvoltage U = E_0 / E_c ≥ 2 (minimal 1,5–2) agar cacah sinar-X cukup tinggi [S1] [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Besi memiliki energi eksitasi kritis kulit K sebesar E_c = 7,11 keV dengan garis Kα di 6,40 keV. Jika SEM dioperasikan pada 5 kV (U di bawah 1), puncak Fe Kα <strong>tidak akan muncul sama sekali</strong>; hanya Fe Lα di 0,70 keV yang terlihat [S1]. Latihan: hitung tegangan berkas minimum ideal untuk mengeksitasi Ti Kα (E_c ≈ 4,97 keV; ideal E_0 ≥ 10 kV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas spektroskopi WDS (Wavelength-Dispersive Spectroscopy) resolusi ultra-tinggi secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar untuk memahami tumpang tindih puncak pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan baja tidak mengandung kromium atau besi hanya karena beroperasi pada tegangan terlalu rendah (5 kV).</p>
+  </details>
+  <details>
+  <summary><h3>B. Detektor Silicon Drift Detector (SDD) dan Resolusi Energi</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan keunggulan detektor SDD modern dibanding detektor Si(Li) generasi lama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengartikan nilai resolusi energi FWHM pada puncak Mn Kα (5,89 keV).</p>
+  <h4>Poin bahasan</h4>
+  <p>Silicon Drift Detector (SDD) modern mengumpulkan awan muatan elektron secara cepat menuju anoda sangat kecil, sehingga mampu bekerja tanpa pendingin nitrogen cair (memakai pendingin Peltier) dan menangani laju cacah puluhan hingga ratusan ribu cps [S1]. Resolusi energi diukur dari lebar setengah puncak (FWHM) garis Mn Kα (5,89 keV), lazimnya ~125–135 eV [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SDD; FWHM (Full Width at Half Maximum, eV); cps (counts per second); shaping time.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan shaping time lebih panjang untuk resolusi puncak tajam (mengurai tumpang tindih), atau shaping time lebih pendek untuk laju cacah peta cepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena FWHM detektor SDD ~130 eV sedangkan perbedaan energi puncak Ti Kα (4,51 keV) dan V Kα (4,95 keV) ~440 eV, keduanya dapat dipisahkan cukup baik; namun S Kα (2,31 keV) dan Mo Lα (2,29 keV) hanya berselisih ~20 eV sehingga bertumpang tindih sempurna di EDS [S1]. Latihan: sebutkan batas fisik utama EDS dibanding WDS (resolusi energi EDS ~130 eV jauh lebih lebar dibanding WDS ~5–10 eV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perakitan kriostat Si(Li) lama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan kemampuan pemisahan puncak pada Bab 8–9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai spektrum EDS standar untuk membedakan pasti dua puncak yang terpisah kurang dari 30 eV tanpa verifikasi tambahan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Geometri Take-Off Angle dan Pengaruh Kekasaran Permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sudut lepas sinar-X menuju jendela detektor dan bahaya bayangan permukaan kasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan spesimen berada pada WD analitis tepat agar jalur sinar-X tidak terhalang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Setiap sistem SEM-EDS dirancang dengan working distance (WD) analitis optimal (biasanya 8–15 mm) sehingga berkas jatuh tepat di persilangan sumbu detektor dengan sudut take-off angle ψ baku (~30°–35°) [S1] [S3]. Jika permukaan miring tak terduga atau terlalu kasar, foton berenergi rendah terserap dinding permukaan sendiri.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Take-off angle ψ (derajat); analytic WD (mm); X-ray absorption shadowing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu posisikan permukaan sampel pada WD analitis kalibrasi pabrik sebelum menjalankan analisis EDS kuantitatif [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada permukaan patah cekung menghadap menjauh dari detektor EDS, unsur ringan seperti O (0,52 keV) dan C (0,28 keV) terserap hampir habis sehingga komposisi oksida terlihat jauh lebih rendah dari sebenarnya [S1]. Latihan: sebutkan salah satu alasan mengapa permukaan patah kasar tidak cocok untuk analisis kuantitatif persentase berat presisi (lintasan serapan sinar-X tidak diketahui pasti).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma rekonstruksi tomografi sinar-X.</p>
+  <h4>Keterkaitan</h4>
+  <p>Relevan untuk Bab 17.C tentang analisis permukaan patah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan pengukuran EDS pada WD 4 mm saat geometri detektor dikalibrasi untuk WD 10 mm.</p>
+  </details>
+  <details>
+  <summary><h3>D. Live Time, Real Time, Dead Time, dan Laju Cacah Optimal</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi waktu aktif pemrosesan sinyal agar tidak terjadi kehilangan cacah atau sum peak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung dead time dan mengatur arus berkas agar berada pada rentang kerja optimal detektor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ketika foton sinar-X tiba saat prosesor pulsa masih sibuk menghitung foton sebelumnya, sistem mengabaikan foton baru tersebut (dead time) [S3]. Persentase dead time ditentukan oleh DT = (Real Time − Live Time) / Real Time × 100%, dengan rentang kerja lazim SDD ~10–40% (atau mengikuti spesifikasi vendor) [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Real time (s); live time (s); dead time DT (%); pile-up / sum peak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung DT = (RT − LT) / RT × 100%. Jika DT melampaui ~50% dan mulai muncul sum peak, turunkan arus berkas atau perpendek shaping time.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika operator merekam spektrum selama Real Time = 100 detik dan sistem mencatat Live Time = 72 detik, maka DT = (100 − 72) / 100 × 100% = 28% (rentang sehat untuk akuisisi cepat dan akurat) [S3]. Latihan: hitung DT bila RT = 60 s dan LT = 30 s (50%, mulai terlalu tinggi — sebaiknya arus berkas diturunkan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma pulse pile-up rejection elektronik internal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian wajib protokol akuisisi pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatur arus berkas maksimal hingga DT mencapai 80–90% dengan anggapan akan mendapat data lebih cepat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Volume Interaksi EDS dan Batas Resolusi Spasial</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan resolusi citra SE (~nm) terhadap volume asal sinyal sinar-X (~μm).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan ukuran fitur minimum yang masih bebas gangguan sinyal matriks sekitarnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Meskipun citra SEM tampak tajam pada skala nanometer, sinar-X karakteristik yang digunakan EDS terpancar dari sebagian besar volume interaksi (biasanya 0,5–2 μm pada 20 kV untuk baja) [S1]. Akibatnya, menembak partikel berdiameter 200 nm di atas matriks baja pada 20 kV akan turut memunculkan puncak besi kuat dari sekitarnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spatial resolution EDS; lateral excitation spread; sinyal matriks.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan diameter fitur d_fitur dengan jangkauan R_KO (Bab 3.A): jika d_fitur jauh lebih kecil daripada R_KO, gunakan kV lebih rendah (misal 5–8 kV untuk garis L/K energi rendah) atau konfirmasi dengan TEM-EDS.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menembak presipitat TiC selebar 300 nm di dalam baja tahan karat pada 20 kV menghasilkan spektrum campuran Ti, C, ditambah Fe, Cr, dan Ni yang berasal dari matriks tepat di bawah dan samping partikel [S1]. Latihan: sebutkan strategi paling sederhana di SEM untuk mengurangi proporsi sinyal substrat saat menganalisis inklusi tipis (menurunkan kV hingga cukup sedikit di atas E_c puncak unsur yang dicari).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas simulasi Monte Carlo CASINO langkah demi langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah tafsir komposisi inklusi halus pada Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan kadar Fe 70% di dalam inklusi oksida kecil seolah-olah inklusi tersebut kaya besi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Strategi Akuisisi EDS: Titik, Line Scan, dan Mapping</h2></summary>
+<p><strong>Catatan:</strong> Mengatur dan menafsirkan tiga mode utama pengumpulan data unsur beserta koreksi tumpang tindih spektrum.</p>
+  <details>
+  <summary><h3>A. Analisis Titik (Point &amp; Area ID) dan Statistik Cacah</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan memakai pemindaian kotak area kecil vs titik tunggal untuk komposisi lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung simpangan baku Poisson √N untuk menilai keandalan statistik sebuah puncak unsur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Analisis titik cocok untuk inklusi atau fasa homogen diskret, sedangkan pemindaian area kotak lebih representatif untuk fasa agak heterogen atau mengurangi kontaminasi titik tunggal [S1]. Jumlah cacah foton N mematuhi statistik Poisson sehingga ketidakpastian relatifnya sebesar 1 / √N [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Point ID; area scan; cacah foton N; ketidakpastian relatif √N / N = 1 / √N.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk memverifikasi unsur minor dengan presisi relatif ≤ 5%, pastikan puncak bersih memiliki cacah cukup: N ≥ (1 / 0,05)² = 400 cacah di atas background.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah puncak nikel hanya mencatat N = 25 cacah bersih, simpangan baku Poissonnya ±5 cacah (ketidakpastian relatif ±20%); jika akuisisi diperpanjang hingga N = 2.500 cacah, ketidakpastian turun tajam menjadi ±2% [S1]. Latihan: hitung ketidakpastian relatif jika puncak hanya berisi 100 cacah bersih (±10%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penentuan batas deteksi trace element tingkat ppm (ranah ICP/EPMA).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari interpretasi kuantitatif pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat kesimpulan keberadaan unsur minor hanya dari tonjolan kecil 10–20 cacah di atas derau latar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Analisis Garis (Line Scan) untuk Gradien Difusi dan Lapisan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan teknik pemindaian satu dimensi melintasi antarmuka lapisan atau batas butir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih jumlah titik, panjang garis, dan dwell time per titik sesuai lebar antarmuka target.</p>
+  <h4>Poin bahasan</h4>
+  <p>Line scan merekam profil intensitas atau konsentrasi unsur sepanjang satu lintasan garis, sangat efektif untuk memeriksa tebal lapisan, zona difusi, atau korosi batas butir [S1]. Jarak antar titik tidak boleh lebih lebar daripada sepertiga ukuran fitur transisi yang ingin diamati.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Step size Δx (μm); dwell time per titik; profil gradien; konvolusi volume interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan step size ≤ lebar zona transisi / 3. Ingat bahwa profil tajam ideal akan tampak sedikit miring/landai karena lebar volume interaksi sinar-X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah lapisan oksida tajam setebal 2,0 μm di atas baja bila dipindai dengan garis 20 μm dan 100 titik memiliki Δx = 0,2 μm/titik; namun profil O-Fe di tepi tetap tampak sedikit landai selebar ~0,5–1 μm akibat volume interaksi 15 kV [S1]. Latihan: hitung step size bila garis panjang 30 μm dibagi menjadi 60 titik (0,5 μm/titik).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pemodelan matematis koefisien difusi Fick.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung dengan analisis ketebalan lapisan pada Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik kesimpulan terjadi difusi kimia dalam sebesar 1 μm pada lapisan tajam padahal itu hanya efek pelebaran berkas kV tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemetaan Unsur (Elemental Mapping) dan Resiko Derau</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan distribusi spasial dua dimensi unsur dan cara menghindari warna semu dari bremsstrahlung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan peta intensitas mentah (raw counts) dari peta terkoreksi latar (net/deconvolved map).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan EDS menyimpan satu spektrum penuh di tiap piksel (hypermap) sehingga memungkinkan pengolahan pasca-akuisisi [S1]. Peta intensitas mentah (ROI window) sering menyesatkan karena bagian ber-Z tinggi menghasilkan latar bremsstrahlung lebih terang yang tampak seperti 'kehadiran' unsur ringan palsu [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hypermap/spectral imaging; ROI raw map vs net/quantified map; matriks piksel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu aktifkan dekonvolusi dan pengurangan latar belakang (background subtraction) sebelum mempresentasikan peta unsur, terutama jika terdapat perbedaan Z tajam antar fasa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada komposit WC-Co, wilayah butiran tungsten berat memiliki latar bremsstrahlung jauh lebih tinggi sehingga peta ROI mentah unsur oksigen kerap ikut menyala terang padahal sebenarnya tidak ada oksida [S1]. Latihan: sebutkan mengapa peningkatan resolusi peta dari 128×128 ke 512×512 tanpa menambah waktu menyebabkan gambar makin berbintik (jumlah piksel naik 16× sehingga cacah per piksel turun ke 1/16).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik PCA/multivariate statistical analysis otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat diagnostik visual pada Bab 17.A–B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan peta warna palsu yang diperhalus filter Gaussian tanpa mencantumkan peta SE/BSE pendamping.</p>
+  </details>
+  <details>
+  <summary><h3>D. Identifikasi Puncak Tumpang Tindih (Peak Overlap) Umum</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan pasangan garis sinar-X yang sering menipu perangkat lunak auto-ID.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali pasangan tumpang tindih klasik di teknik mesin seperti S-Mo, Ti-Ba, dan Si-W.</p>
+  <h4>Poin bahasan</h4>
+  <p>Resolusi energi SDD (~130 eV) tidak mampu memisahkan secara visual garis yang berselisih di bawah ~50 eV. Auto-ID perangkat lunak kerap salah memilih unsur yang sebenarnya tidak ada pada material tersebut apabila pengguna tidak memeriksa garis keluarga kedua (seperti Kβ atau Lβ) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peak overlap; auto-ID error; family line check (Kα/Kβ, Lα/Lβ).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek selalu seluruh garis keluarga: bila menduga Mo (Lα 2,29 keV), konfirmasi garis Mo Kα di 17,48 keV (bila E_0 cukup) atau konteks sejarah paduan; jika tidak muncul, pertimbangkan S Kα (2,31 keV).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada keramik atau lapisan elektronik yang mengandung barium dan titanium, puncak Ti Kα (4,51 keV) dan Ba Lα (4,47 keV) hanya berselisih ~40 eV sehingga bertumpang tindih di EDS standar; konfirmasi garis keluarga lain (misalnya Ti Kβ 4,93 keV atau Ba Lβ 4,83 keV) maupun konteks formulasi material diperlukan [S1]. Latihan: sebutkan pasangan tumpang tindih klasik antara silikon dan tungsten pada baja perkakas atau pelapis (Si Kα 1,74 keV berdekatan dengan W Mα 1,77 keV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan tabel lengkap seluruh 100 unsur periodik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat penting bagi validasi spektrum pada Bab 9 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai bulat-bulat daftar label unsur auto-ID tanpa memverifikasi kecocokan garis energi kedua.</p>
+  </details>
+  <details>
+  <summary><h3>E. Escape Peak, Sum Peak, dan Batas Deteksi Unsur Ringan</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali puncak artefak elektronik detektor dan kendala analisis unsur Z rendah (B, C, N, O).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi posisi energi escape peak (E − 1,74 keV) dan sum peak (2·E).</p>
+  <h4>Poin bahasan</h4>
+  <p>Sebagian foton sinar-X dapat mengeksitasi atom silikon di dalam kristal SDD sehingga foton yang keluar kehilangan 1,74 keV (Si Kα), memunculkan <strong>escape peak</strong> palsu di posisi E − 1,74 keV [S1]. Selain itu dua foton yang tiba bersamaan menghasilkan <strong>sum peak</strong> pada 2·E (terutama pada laju cacah/dead time tinggi).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Escape peak (E − 1,74 keV); sum peak (2·E); unsur ringan (Z ≤ 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika muncul puncak aneh kecil di sebelah kiri puncak utama sangat kuat, hitung selisih energinya: jika ≈ 1,74 keV → escape peak Si; jika berada tepat di 2× energi puncak utama → sum peak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada analisis aluminium atau besi sangat pekat, puncak Fe Kα (6,40 keV) yang kuat dapat memunculkan escape peak di 6,40 − 1,74 = 4,66 keV (sering disalahartikan sebagai Ti Kα di 4,51 keV!) serta sum peak di 12,80 keV [S1]. Latihan: hitung posisi energi sum peak dari puncak Al Kα di 1,49 keV (2,98 keV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas spektroskopi windowless khusus lithium/berilium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan katalog artefak di Bab 16.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan adanya unsur titanium jejak pada baja karbon murni akibat tidak mengenali escape peak Fe Kα.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Kuantifikasi EDS, Koreksi ZAF, dan Pelaporan</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan konsep k-ratio, koreksi matriks ZAF/φ(ρz), analisis standardless vs terstandar, dan keterbatasannya.</p>
+  <details>
+  <summary><h3>A. Konsep k-Ratio dan Koreksi Matriks ZAF / φ(ρz)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mengapa perbandingan intensitas mentah tidak langsung sama dengan persen berat komposisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan arti faktor koreksi Z (nomor atom), A (serapan), dan F (fluoresensi).</p>
+  <h4>Poin bahasan</h4>
+  <p>Dalam kuantifikasi EDS menurut ASTM E1508, rasio intensitas sampel terhadap standar murni disebut <strong>k-ratio</strong> [S3]. Namun k-ratio tidak langsung sama dengan fraksi massa karena perbedaan daya henti dan hamburan balik elektron (Z), penyerapan foton di dalam spesimen (A), serta fluoresensi sekunder antar unsur (F) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>k-ratio = I_unknown / I_std; C_i = k_i · Z · A · F (konsep); koreksi φ(ρz).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan perangkat lunak kuantifikasi berbasis standar (atau model φ(ρz) modern) yang memperhitungkan tegangan E_0 dan take-off angle ψ yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada paduan Fe-Cr (baja tahan karat), sinar-X Fe Kα (6,40 keV) memiliki energi sedikit di atas tepi serapan Cr K (5,99 keV) sehingga sebagian foton Fe memicu fluoresensi sekunder Cr, menaikkan cacah Cr melampaui proporsi massa aslinya jika tidak dikoreksi faktor F [S1] [S3]. Latihan: sebutkan faktor koreksi yang paling dominan memengaruhi foton energi rendah seperti O Kα (0,52 keV) (faktor A/absorption).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan persamaan integral distribusi kedalaman ionisasi φ(ρz).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan ketelitian pelaporan angka pada Bab 9.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan tinggi puncak spektrum langsung sebagai persen berat unsur tanpa koreksi matriks.</p>
+  </details>
+  <details>
+  <summary><h3>B. Analisis Standardless vs Dengan Standar Terkalibrasi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kecepatan analisis standardless terhadap ketepatan metode standar baku ASTM E1508.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih pendekatan standardless atau berbasis standar sesuai tingkat akurasi yang dituntut.</p>
+  <h4>Poin bahasan</h4>
+  <p>Analisis <em>standardless</em> menghitung intensitas teoretis secara matematis dan langsung menormalisasi total menjadi 100%, sehingga sangat cepat untuk identifikasi kualitatif/semi-kuantitatif [S1] [S3]. Namun normalisasi paksa menyembunyikan galat pengukuran (misal unsur ringan yang terlewat). Pengukuran terstandar menggunakan arus berkas stabil dan standar murni terukur memberi hasil total mentah (analytical total) sebagai uji kualitas [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Standardless normalization (100%); analytical total (98–102 wt%); standar internal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk verifikasi klaim spesifikasi atau sengketa hukum kegagalan, gunakan analisis terstandar sesuai ASTM E1508 dan laporkan total analitis sebelum normalisasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika spesimen oksida besi (Fe_2O_3) dianalisis <em>standardless</em> dengan menonaktifkan oksigen, sistem akan memaksa total Fe menjadi 100% sehingga tampak seperti baja murni. Pada mode terstandar tak dinormalisasi, total analitis hanya ~70% — langsung memperingatkan analis bahwa ada unsur tak terukur (oksigen) [S3]. Latihan: sebutkan rentang wajar analytical total analisis terstandar yang sehat (sekitar 98–102 wt%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sertifikasi material acuan CRM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kontrol mutu data di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menormalisasi hasil EDS sampel berpori atau teroksidasi menjadi 100% lalu menyebut angkanya 'sangat akurat'.</p>
+  </details>
+  <details>
+  <summary><h3>C. Keterbatasan Kuantifikasi Unsur Ringan (C, N, O)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sumber galat besar pada oksigen dan karbon akibat serapan tinggi dan kontaminasi permukaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa kadar karbon hasil EDS SEM tidak boleh dipakai menentukan grade baja.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sinar-X unsur ringan (C Kα 0,28 keV; O Kα 0,52 keV) sangat mudah terserap oleh kontaminasi hidrokarbon permukaan, lapisan oksida alami, dan jendela detektor [S1]. Oleh sebab itu ketidakpastian relatif karbon/oksigen di EDS jauh lebih besar daripada unsur logam transisi, sehingga tidak dapat membedakan baja 0,2% C vs 0,4% C [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mass absorption coefficient; kontaminasi karbon; batas deteksi (MDL ~0,1–0,5 wt% unsur berat).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan EDS untuk memverifikasi adanya oksida/karbida secara kualitatif atau rasio kasar; serahkan kuantifikasi kadar C, S, O presisi grade baja kepada metode kimia bulk (Buku 55).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baja tahan karat 304L (C ≤ 0,03 wt%) yang terpapar uap hidrokarbon vakum dapat menunjukkan puncak karbon setara 2–5 wt% di EDS SEM — sangat menyesatkan bila dilaporkan sebagai grade baja [S1]. Latihan: sebutkan mengapa perbedaan antara 304L dan 304 tidak dapat ditetapkan memakai SEM-EDS (kadar C jauh di bawah batas keandalan dan tertutup kontaminasi permukaan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode OES/combustion analysis (Buku 55).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas tegas antara Buku 51 dan Buku 55.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan angka kadar karbon 0,183 wt% dengan tiga desimal dari spektrum EDS <em>standardless</em>.</p>
+  </details>
+  <details>
+  <summary><h3>D. Konversi Persen Berat (wt%) ke Persen Atom (at%) untuk Stoikiometri</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung rasio atom untuk menguji apakah suatu fasa cocok dengan rumus kimia (misal Al_2O_3 atau TiN).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah data wt% menjadi at% dan mengecek rasio stoikiometri inklusi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Untuk membandingkan temuan EDS dengan rumus kimia senyawa (stoikiometri), persen berat (wt%) wajib dikonversi ke persen atom (at%) dengan membagi terhadap massa atom relatif (Ar) masing-masing unsur [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fraksi atom X_i = (wt%_i / Ar_i) / Σ (wt%_j / Ar_j) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi setiap wt% unsur dengan Ar-nya untuk mendapat mol relatif, jumlahkan seluruh mol relatif, lalu bagi masing-masing terhadap totalnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah inklusi menghasilkan EDS 52,9 wt% Al (Ar = 26,98) dan 47,1 wt% O (Ar = 16,00). Mol relatif Al = 52,9 / 26,98 ≈ 1,96; mol relatif O = 47,1 / 16,00 ≈ 2,94. Rasio O/Al = 2,94 / 1,96 = 1,50 → at% Al 40% dan O 60%, tepat sesuai Al_2O_3 [S1]. Latihan: hitung rasio atom kasar untuk senyawa 77,4 wt% Fe (Ar 55,85) dan 22,6 wt% O (Ar 16,00) (Fe ≈ 1,39 mol; O ≈ 1,41 mol → rasio ~1:1, cocok FeO).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas verifikasi fasa kristal dengan difraksi elektron atau XRD (Buku 55).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prosedur wajib studi kasus identifikasi inklusi di Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan langsung rasio persen berat (53:47) dengan indeks rumus kimia Al_2O_3 (2:3).</p>
+  </details>
+  <details>
+  <summary><h3>E. Angka Penting, Ketidakpastian, dan Standar Pelaporan EDS</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan tata cara penulisan hasil EDS agar jujur terhadap batas ketelitian fisika instrumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan hasil EDS lengkap dengan tegangan pemercepat, jumlah desimal wajar, dan kondisi sampel.</p>
+  <h4>Poin bahasan</h4>
+  <p>Melaporkan hasil EDS dengan terlalu banyak desimal (misal 18,437 wt% Cr) memberikan kesan ketelitian palsu [S3]. Sesuai praktik terbaik ASTM E1508, nyatakan kondisi operasi (kV, WD, metode koreksi, apakah dinormalisasi/standardless, serta ketidakpastian) dan batasi ketelitian umumnya pada satu desimal atau angka bulat untuk unsur minor [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Significant figures; metadata akuisisi; pernyataan metode (standardless vs standard-based).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sertakan selalu 5 elemen metadata pada tabel/laporan EDS: (1) tegangan kV, (2) jenis mode (titik/area/line), (3) metode koreksi/normalisasi, (4) status pelapisan konduktif, dan (5) catatan batas deteksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Alih-alih menulis 'Fe: 69,482%, Cr: 18,214%, Ni: 8,304%', laporan yang jujur secara ilmiah menuliskan 'Fe 69,5 ± 0,7 wt%, Cr 18,2 ± 0,4 wt%, Ni 8,3 ± 0,3 wt% (EDS 20 kV, area, standardless, dinormalisasi)' [S3]. Latihan: sebutkan satu item metadata penting bila sampel keramik dilapisi karbon 10 nm (cantumkan bahwa lapisan C berasal dari preparasi sehingga puncak C dieksklusikan dari interpretasi substrat).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas format pelaporan akreditasi ISO/IEC 17025 secara hukum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi format baku penyajian laporan akhir di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan tabel persen komposisi EDS tanpa mencantumkan tegangan kV dan lokasi titik uji.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Kalibrasi, Standar Acuan, dan Kontrol Mutu SEM-EDS</h2></summary>
+<p><strong>Catatan:</strong> Menjamin keakuratan perbesaran, fokus resolusi, serta kestabilan energi detektor sebelum analisis kritis.</p>
+  <details>
+  <summary><h3>A. Kalibrasi Perbesaran dan Skala Bar di SEM</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa ketepatan pembacaan skala panjang menggunakan kisi standar (calibration grating).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung faktor koreksi skala jika dimensi kisi standar terbaca melenceng dari nilai sertifikat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Akurasi pengukuran lebar lapisan atau ukuran inklusi sangat bergantung pada kalibrasi perbesaran kolom dan Working Distance [S1]. Pemeriksaan berkala memakai kisi replika standar (misal pitch 0,463 μm atau 10 μm) memastikan penyimpangan tetap dalam batas toleransi laboratorium (lazim ≤ 1–2%) [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pitch standar p_cert (μm); pitch terukur p_meas (μm); faktor koreksi f = p_cert / p_meas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur minimal 10 jarak kisi sejajar sumbu X dan Y secara terpisah untuk mendeteksi distorsi aspek rasio (non-square pixels).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika kisi bersertifikat p_cert = 10,00 μm terbaca pada citra sebagai p_meas = 10,25 μm (galat +2,5%), maka seluruh panjang garis sumbu tersebut dikalikan faktor f = 10,00 / 10,25 ≈ 0,976 sebelum kalibrasi ulang teknisi [S1]. Latihan: hitung galat persen jika p_cert = 2,00 μm dan terbaca p_meas = 1,94 μm (−3,0%, di luar toleransi ketat 2%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sertifikasi metrologi nasional (KAN/NIST).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan erat dengan validitas pengukuran lapisan pada Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur ketebalan lapisan presisi mikrometer tanpa pernah mengecek akurasi perbesaran pada sumbu X dan Y.</p>
+  </details>
+  <details>
+  <summary><h3>B. Uji Resolusi dan Stigma Memakai Emas di Atas Karbon</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sampel standar Au-on-C atau Sn-on-C untuk menilai performa kolom SEM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengecek keruncingan tepi nanopartikel emas sebagai tolok ukur resolusi harian.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sampel standar nanopartikel emas atau timah di atas substrat karbon datar memungkinkan evaluasi ketajaman probe dan astigmatisme [S1]. Celah antar partikel nanometer yang masih terpisah jelas menjadi indikator praktis kesiapan alat sebelum memotret sampel berharga.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji celah (gap test); standar Au-on-C; ketajaman profil tepi (edge rise 20–80%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Fokuskan pada perbesaran ≥ 50.000×, optimalkan stigmator X/Y, dan ukur lebar transisi terang-gelap tepi partikel (rise distance).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah SEM FEG yang dinyatakan lolos spesifikasi resolusi mampu memisahkan celah di bawah 2 nm antar pulau emas pada 15–20 kV; jika terlihat lonjong satu arah, astigmatisme wajib disetel ulang [S1]. Latihan: sebutkan perbedaan penyebab antara citra kabur seragam segala arah (defokus/getaran/probe terlalu besar) dan citra lonjong memutar 90° saat melewati fokus (astigmatisme).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan Fourier Ring Correlation otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi optimasi fokus pada Bab 2.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa resolusi SEM memakai permukaan sampel kotor penuh polimer lunak yang cepat mengalami charging.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kalibrasi Energi dan Resolusi Detektor EDS (Cu/Al Standard)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan posisi kanal energi puncak SDD tepat menggunakan sampel acuan tembaga atau aluminium.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi zero-offset (strobe peak) dan gain kalibrasi dari puncak Cu Kα dan Cu Lα.</p>
+  <h4>Poin bahasan</h4>
+  <p>Detektor EDS harus selalu terkalibrasi secara energi agar tidak salah melabeli puncak (misal menggeser Fe ke Co). Puncak acuan standar adalah Cu Kα (8,04 keV) dan Cu Lα (0,93 keV) atau Al Kα (1,49 keV) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Zero peak (0 eV); gain calibration (eV/channel); Cu Kα (8,040 keV); Cu Lα (0,930 keV).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rekam spektrum tembaga murni terpoles pada 20 kV: cek posisi puncak Cu Kα tepat berada pada 8,04 ± 0,01 keV dan Cu Lα tepat pada 0,93 ± 0,01 keV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pergeseran gain sebesar hanya +1% akan memindahkan puncak Fe Kα (6,40 keV) menjadi ~6,46 keV — cukup dekat untuk mengacaukan dekonvolusi otomatis pada paduan kompleks [S3]. Latihan: sebutkan mengapa kalibrasi dua titik (rendah seperti Cu Lα dan tinggi seperti Cu Kα) jauh lebih aman dibanding satu titik saja (memastikan zero-offset dan kemiringan/gain sama-sama benar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup prosedur penggantian jendela ultra-thin detektor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat mutu untuk seluruh akuisisi Bab 8–9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peringatan pergeseran puncak energi lebih dari 30 eV sebelum menjalankan auto-ID.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pemantauan Arus Berkas (Beam Current) dengan Faraday Cup</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur stabilitas arus berkas absolut menggunakan cawan Faraday sebelum analisis kuantitatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan fungsi Faraday cup dan pentingnya stabilitas arus pada analisis terstandar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada analisis kuantitatif berbasis standar sesuai ASTM E1508, arus berkas I_b harus diukur tepat sebelum dan sesudah akuisisi sampel menggunakan Faraday cup dan picoammeter [S3]. Perubahan drift arus melebihi ±1–2% akan menghasilkan rasio k-ratio yang melenceng [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faraday cup; picoammeter; drift arus berkas (%/jam).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Arahkan berkas ke lubang Faraday cup, catat arus awal I_1, rekam spektrum standar &amp; sampel, lalu catat arus akhir I_2; hitung drift = |I_2 − I_1| / I_1 × 100%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika arus berkas awal I_1 = 1,00 nA dan turun menjadi I_2 = 0,94 nA dalam 1 jam (drift −6%), data k-ratio yang didapat wajib dinormalisasi ulang terhadap arus interpolasi atau diulangi [S3]. Latihan: sebutkan jenis sumber elektron yang paling sering mengalami sedikit penurunan arus bertahap dari waktu ke waktu (Cold FEG akibat adsorpsi gas mikro pada tip).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rangkaian kalibrasi picoammeter elektronik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin reproduksibilitas standar pada Bab 9.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan laju cacah detektor sebagai pengganti pengukuran arus berkas absolut.</p>
+  </details>
+  <details>
+  <summary><h3>E. Buku Log Operasional dan Audit Kesiapan Instrumen</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan riwayat vakum, filament hour, serta sampel terakhir untuk penelusuran masalah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun checklist pra-operasi yang menghemat waktu sesi SEM dan mencegah kerusakan ruang vakum.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sesi mikroskopi di laboratorium bersama rentan terhadap kontaminasi silang dari sampel pengguna sebelumnya. Buku log yang mencatat tekanan vakum dasar, jam pakai filamen, jenis sampel terakhir, dan status kalibrasi mempercepat pelacakan gangguan [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Log book instrumen; filament hours; tekanan dasar (Pa); checklist pra-sesi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa 4 item sebelum memasukkan sampel: (1) tekanan ruang normal, (2) status suhu pendingin/Peltier SDD stabil, (3) riwayat sampel sebelumnya bebas bahan korosif/mudah menguap, dan (4) kalibrasi skala terbaru masih berlaku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Peningkatan mendadak tekanan vakum ruang dari 1×10⁻⁴ Pa ke 5×10⁻³ Pa setelah sampel polimer baru dimasukkan merupakan indikasi kuat adanya outgassing pelarut yang perlu dikeluarkan sebelum mengaktifkan filamen [S1]. Latihan: sebutkan satu dampak positif mencatat posisi WD kalibrasi terakhir di buku log (mempercepat pengecekan ulang jika muncul galat skala atau EDS).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manajemen aset perangkat lunak LIMS laboratorium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian operasional SEM-EDS sebelum masuk ke pengantar TEM di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sampel lembap atau lem belum kering tanpa izin pengelola ruang vakum.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Pengantar Transmission Electron Microscopy (TEM)</h2></summary>
+<p><strong>Catatan:</strong> Mengenalkan arsitektur optik transmisi, interaksi elektron berenergi tinggi (80–300 kV), dan mode pencitraan dasar.</p>
+  <details>
+  <summary><h3>A. Perbedaan Mendasar Kolom TEM vs SEM</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan berkas paralel transmisi terhadap berkas pemindai permukaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan tiga perbedaan arsitektur utama antara SEM dan TEM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada TEM, berkas elektron berenergi sangat tinggi (80–300 kV) menembus seluruh ketebalan sampel ultra-tipis (di bawah 100 nm) secara paralel/hampir paralel dan membentuk citra sekaligus melalui sistem lensa proyektor ke layar fosfor atau kamera CMOS [S2]. Ini berbeda dengan SEM yang memindai permukaan sampel masif titik demi titik [S1] [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tegangan pemercepat TEM (80–300 kV); ketebalan sampel t (di bawah 100 nm); kamera CMOS/CCD; lensa proyektor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan perbandingan: bila pertanyaan menyangkut struktur dalam nanometer (dislokasi, presipitat koheren, bidang atom) → TEM; bila menyangkut permukaan luas/topografi → SEM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada V_0 = 200 kV dengan koreksi relativistik, panjang gelombang elektron TEM hanya λ ≈ 0,00251 nm (2,51 pm), memungkinkan resolusi kisi kristal atom hingga di bawah 0,1 nm pada instrumen modern [S2]. Latihan: sebutkan alasan utama sampel baja padat 5 mm tidak dapat langsung diamati di dalam TEM (elektron 200 kV diserap habis jauh sebelum menembus ketebalan mm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas korektor aberasi sferis Cs tingkat lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pemetaan skala Bab 1.B menuju analisis struktur mikro Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira TEM menghasilkan gambar 3D topografi permukaan dengan bayangan samping seperti SE SEM.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kontras Massa-Ketebalan (Mass-Thickness Contrast)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana perbedaan Z dan ketebalan lokal memodulasi kecerahan citra TEM bright-field.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi wilayah mana yang tampak gelap atau terang pada citra TEM bright-field (BF).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada sampel amorf atau non-kristalin (dan dasar umum BF-TEM), daerah yang <strong>lebih tebal</strong> atau memiliki <strong>nomor atom Z lebih tinggi</strong> menghamburkan elektron lebih kuat ke luar aperture objektif sehingga tampak <strong>lebih gelap</strong> pada citra Bright-Field [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bright-Field (BF); aperture objektif; hamburan elastis sudut besar; kontras massa-ketebalan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prinsip praktis BF-TEM: intensitas transmisi menurun eksponensial terhadap produk ketebalan dan kerapatan hamburan: I ≈ I_0 · exp(−t / Λ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Partikel katalis platina (Z = 78) berukuran 5 nm yang tersebar di atas film karbon tipis (Z = 6) langsung tampak sebagai bintik hitam tajam di atas latar abu-abu terang pada citra BF-TEM [S2]. Latihan: jika dua titik sama-sama terbuat dari karbon amorf tetapi titik B dua kali lebih tebal daripada titik A, manakah yang tampak lebih gelap di BF-TEM (titik B).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan penampang lintang hamburan Rutherford diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar interpretasi awal sebelum kontras difraksi pada Bab 11.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan area gelap pada kristal TEM selalu sebagai unsur berat padahal bisa jadi sekadar orientasi difraksi Bragg atau daerah lebih tebal.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kontras Difraksi: Bright-Field (BF) vs Dark-Field (DF)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami pemilihan berkas transmisi langsung vs berkas terdefleksi Bragg menggunakan aperture objektif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tujuan citra BF dan DF untuk memetakan fasa atau cacat kristal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada material kristalin (logam/keramik), elektron terdifraksi mengikuti hukum Bragg (2d·sin θ = nλ). Jika aperture objektif hanya meloloskan berkas langsung pusat, terbentuk citra <strong>Bright-Field (BF)</strong>; jika digeser untuk hanya meloloskan satu berkas terdifraksi tertentu, terbentuk citra <strong>Dark-Field (DF)</strong> di mana hanya kristal pada orientasi itu yang menyala terang [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hukum Bragg 2d·sin θ = nλ; BF vs DF; aperture objektif; bidang orientasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan mode DF untuk menyoroti presipitat halus atau sub-butir tertentu dengan kontras tinggi di atas latar belakang gelap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada paduan aluminium pengerasan presipitasi, citra DF dari titik difraksi presipitat langsung membuat seluruh nanopresipitat berorientasi seragam menyala terang seperti bintang di atas latar hitam matriks [S2]. Latihan: sebutkan perbedaan tampilan dislokasi antara BF dan DF (pada kondisi dua berkas yang tepat, garis dislokasi tampak gelap di BF dan terang di DF).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori kinematis dan dinamis Bloch wave.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung dengan pola difraksi SAED pada Bab 12.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh titik gelap pada citra BF baja sebagai inklusi asing tanpa memeriksa dengan tilting atau DF.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengantar High-Resolution TEM (HRTEM) dan Lattice Fringes</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep kontras fasa yang menampilkan baris bidang atom pada perbesaran ratusan ribu kali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur jarak antar bidang kisi d_hkl dari garis kisi (lattice fringes) citra HRTEM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ketika berkas langsung dan beberapa berkas terdifraksi sama-sama diloloskan aperture objektif besar, interferensi fasa gelombang elektron menghasilkan pola garis terang-gelap periodik (<strong>lattice fringes</strong>) yang mencerminkan jarak antar bidang atom kristal d_hkl [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontras fasa; lattice fringes; jarak antar bidang d_hkl (nm atau Å); FFT (Fast Fourier Transform).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur total jarak L melintasi N spasi garis paralel (gunakan profil intensitas atau FFT) lalu hitung d_hkl = L / N untuk mengurangi galat pembacaan satu baris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika 10 spasi garis kisi pada sebuah kristal silikon terukur sepanjang L = 3,14 nm, maka d_hkl = 3,14 / 10 = 0,314 nm (3,14 Å), sangat cocok dengan jarak bidang Si (111) sebesar 0,3135 nm [S2]. Latihan: hitung d_hkl bila 20 spasi garis terukur 4,18 nm (0,209 nm atau 2,09 Å).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas simulasi citra HRTEM multislice.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi karakterisasi struktur nano pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap titik putih pada citra HRTEM selalu tepat berada di lokasi inti atom (kontras bisa berbalik tergantung defokus dan ketebalan!).</p>
+  </details>
+  <details>
+  <summary><h3>E. Mode STEM dan Detektor HAADF (Z-Contrast)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan penggabungan prinsip pemindaian SEM dengan energi transmisi TEM untuk pemetaan unsur skala atom.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan keunggulan detektor HAADF-STEM dalam membedakan atom berat dan ringan secara langsung.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada mode Scanning TEM (STEM), berkas difokuskan menjadi probe sangat kecil (bahkan sub-angstrom) lalu dipindai melintasi foil tipis [S2]. Detektor High-Angle Annular Dark-Field (HAADF) menangkap elektron terhambur sudut sangat besar yang intensitasnya kira-kira sebanding dengan Z^1,7 hingga Z^2 — memberikan kontras komposisi Z langsung (atom berat terang) tanpa sensitivitas tinggi pada defokus [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>STEM; HAADF (High-Angle Annular Dark-Field); Z-contrast (~Z^1,7–Z^2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan HAADF-STEM saat memetakan batas butir segregasi unsur berat atau partikel inti-kulit (core-shell) bersama pemetaan EDS resolusi nanometer.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada katalis bimetal Au-Cu berukuran 10 nm, citra HAADF-STEM langsung menampakkan apakah emas (Z = 79) berada di inti atau melapisi kulit luar tembaga (Z = 29) dari kecerahan sinyal ~Z^2 [S2]. Latihan: sebutkan perbedaan kecerahan Z antara HAADF-STEM dan BF-TEM (pada HAADF atom berat terang di atas latar gelap; pada BF atom berat cenderung gelap di atas latar terang).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi aberasi EELS (Electron Energy Loss Spectroscopy) lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan ke analisis kimia resolusi nano Bab 12.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira TEM konvensional tidak bisa dipadukan dengan EDS atau mode scanning.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Pola Difraksi Elektron (SAED) dan Aplikasi Dasar TEM</h2></summary>
+<p><strong>Catatan:</strong> Membahas pembacaan pola titik/cincin SAED, pengantar TEM-EDS, serta keterbatasan kerusakan berkas.</p>
+  <details>
+  <summary><h3>A. Selected Area Electron Diffraction (SAED): Titik vs Cincin</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan pola difraksi kristal tunggal, polikristal nano, dan material amorf.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali jenis kristalinitas sampel dari bentuk visual pola SAED.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dengan menempatkan aperture pembatas area terpilih (SAED aperture), TEM dapat menghasilkan pola difraksi dari wilayah hanya ratusan nanometer [S2]. Kristal tunggal menampilkan pola titik teratur, polikristal berbutir sangat halus menampilkan cincin konsentris tajam, sedangkan material amorf hanya menampilkan lingkaran kabur (halo) [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SAED; konstanta kamera L·λ (nm·piksel atau Å·mm); jari-jari cincin/titik R.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung jarak bidang kristal dari SAED: d_hkl = (L · λ) / R. Selalu kalibrasi nilai L·λ menggunakan standar emas atau aluminium pada tegangan yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika konstanta kamera terkalibrasi L·λ = 20,0 mm·Å dan jarak titik difraksi pertama ke berkas pusat terukur R = 8,55 mm, maka d_hkl = 20,0 / 8,55 ≈ 2,34 Å (sesuai dengan bidang Al (111) ≈ 2,338 Å) [S2]. Latihan: hitung R untuk bidang berjarak d = 2,00 Å dengan L·λ = 20,0 mm·Å (R = 10,0 mm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan identifikasi fase bulk XRD untuk statistik seluruh volume sampel (Buku 55).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman kontras difraksi Bab 11.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan pola SAED dari satu butir 200 nm untuk mengklaim seluruh komponen besar berstatus kristal tunggal.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pengantar TEM-EDS dan Pendekatan Cliff-Lorimer</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa analisis unsur di TEM jauh lebih tajam secara spasial dan tidak memakai koreksi ZAF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio konsentrasi dua unsur memakai faktor Cliff-Lorimer k_AB.</p>
+  <h4>Poin bahasan</h4>
+  <p>Karena foil TEM sangat tipis (di bawah 100 nm), berkas elektron tidak sempat melebar seperti di SEM bulk sehingga resolusi spasial EDS TEM mencapai skala nanometer [S2]. Akibat tipisnya sampel, efek serapan (A) dan fluoresensi (F) biasanya diabaikan (thin-foil approximation) dan kuantifikasi menggunakan rasio Cliff-Lorimer: C_A / C_B = k_AB · (I_A / I_B) [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cliff-Lorimer k-factor (k_AB); thin-foil approximation; intensitas I_A, I_B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ingat batasan ASTM E1508: standar E1508 khusus SEM/EPMA bulk dan mengecualikan TEM-EDS [S3]. Gunakan k-factor terkalibrasi dari standar tipis instrumen TEM terkait.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada foil Al-Cu tipis dengan k_CuAl = 1,40 dan rasio intensitas terukur I_Cu / I_Al = 0,25, rasio fraksi berat adalah C_Cu / C_Al = 1,40 × 0,25 = 0,35 (artinya sekitar 25,9 wt% Cu dan 74,1 wt% Al) [S2]. Latihan: hitung C_A / C_B bila k_AB = 1,20 dan I_A / I_B = 0,50 (0,60).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi serapan tebal Zeta-factor lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali batas cakupan ASTM E1508 pada Bab 1.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai koreksi matriks bulk ZAF dari SEM untuk menganalisis spektrum foil tipis TEM.</p>
+  </details>
+  <details>
+  <summary><h3>C. Contoh Aplikasi TEM pada Dislokasi dan Presipitat Nano</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan nilai unik TEM dalam melihat cacat kisi yang tidak mungkin terlihat di SEM maupun optik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan kapan pengamatan dislokasi dan presipitat koheren menuntut penggunaan TEM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Presipitat pengeras penuaan (misal fasa θ' pada paduan Al-Cu atau γ' halus pada superalloy) dan jaringan dislokasi memiliki ukuran puluhan nanometer atau tebal beberapa lapisan atom [S2]. Hanya TEM/STEM yang mampu memetakan morfologi, kerapatan, dan hubungan koherensi dengan matriksnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerapatan dislokasi ρ_d (m⁻²); antarmuka koheren vs inkoheren; presipitat GP-zone.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk estimasi kerapatan dislokasi 2D sederhana pada foil ketebalan diketahui t, gunakan jumlah perpotongan N terhadap panjang garis acak L: ρ_d = 2N / (L·t) [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika garis uji total sepanjang L = 4 μm memotong N = 12 garis dislokasi di dalam foil berketebalan t = 0,10 μm, maka ρ_d ≈ (2 × 12) / (4 × 0,10) = 60 μm⁻² = 6,0×10¹³ m⁻² [S2]. Latihan: sebutkan dampak menaikkan kerapatan dislokasi baja dari 10¹¹ menjadi 10¹⁵ m⁻² (pengerasan regangan atau peningkatan kekuatan luluh drastis).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori pengerasan Orowan/Hall-Petch secara mekanis penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan struktur mikroskopis dalam dengan pengujian mekanis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira goresan hasil penipisan ion atau lengkungan kontur (bend contour) selalu merupakan dislokasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Artefak Khas TEM: Bend Contours, Moiré Fringes, dan Ion Damage</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali pola kontras semu akibat kelengkungan foil atau tumpang tindih dua kisi kristal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan bend contour yang bergeser saat sampel dimiringkan dari cacat batas butir nyata.</p>
+  <h4>Poin bahasan</h4>
+  <p>Foil TEM sangat tipis sehingga mudah sedikit melengkung di bawah tegangan internal, menghasilkan pita gelap lebar yang disebut <strong>bend contours</strong> [S2]. Jika sampel dimiringkan (tilt) sedikit saja, bend contour langsung bergerak melintasi gambar sementara cacat struktural sejati tetap berada di tempatnya [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bend contours; thickness fringes; Moiré fringes; radiolysis/knock-on damage.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan uji tilt kecil (±2°–5°): fitur yang bergerak cepat dan berubah bentuk adalah kontras difraksi kelengkungan; fitur yang tetap menempel adalah presipitat, pori, atau retak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pola garis sejajar periodik lebar (Moiré fringes) kerap muncul saat dua lapisan kristal bertumpuk sedikit terputar, sering disalahartikan sebagai jarak kisi raksasa [S2]. Latihan: sebutkan risiko menembak berkas TEM 300 kV terlalu lama ke sampel polimer atau oksida sensitif (degradasi radiolysis dan knock-on atom merusak struktur asli).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemodelan simulasi kerusakan radiasi atom.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pembahasan artefak komprehensif di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengeklaim pita hitam bend contour sebagai lapisan batas butir berunsur pengotor.</p>
+  </details>
+  <details>
+  <summary><h3>E. Keterbatasan Sampel Kecil dan Bias Representativitas TEM</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan risiko generalisasi berlebih akibat luas pengamatan TEM yang sangat sempit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa pengamatan TEM wajib didampingi survei SEM/optik yang lebih luas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Volume yang benar-benar diamati dalam satu sesi TEM biasanya jauh di bawah satu mikrometer kubik — ibarat menilai isi satu kota besar hanya dari satu halaman rumah [S2]. Oleh sebab itu kesimpulan dari TEM selalu harus dikalibrasi terhadap foto konteks SEM atau karakterisasi bulk agar tidak terjebak bias pemilihan area.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Field of view TEM (nm–μm); volume teramati; bias representativitas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan hierarki bukti: gunakan optik/SEM untuk memastikan fitur benar-benar tersebar luas (statistik populasi), lalu gunakan TEM hanya untuk menyingkap mekanisme atom/nano pada fitur representatif tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menemukan satu presipitat berfasa aneh di ujung lamella FIB tidak membuktikan seluruh paduan komponen turbin mengandung fasa tersebut dalam porsi besar [S2]. Latihan: sebutkan pasangan instrumen yang paling tepat untuk memverifikasi apakah struktur fasa nano di TEM juga dominan secara rata-rata bulk (XRD di Buku 55).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas statistik spasial tomografi elektron.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat strategi pemilihan instrumen pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis laporan kegagalan hanya bermodal dua foto HRTEM tanpa konteks lokasi SEM.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Pengantar Atomic Force Microscopy (AFM)</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan mekanisme probe mekanis kantilever, mode kontak vs tapping, serta pengukuran kekasaran permukaan kuantitatif.</p>
+  <details>
+  <summary><h3>A. Prinsip Kerja Kantilever, Tip, dan Umpan Balik Laser</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana defleksi kantilever mikro diubah menjadi peta ketinggian 3D sejati.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambarkan jalur optik laser-fotodioda (PSD) yang mengukur defleksi skala sub-nanometer.</p>
+  <h4>Poin bahasan</h4>
+  <p>AFM meraba permukaan sampel menggunakan ujung tajam (tip berjari-jari ~2–20 nm) di ujung kantilever lentur sambil digerakkan pemindai piezoelektrik dalam arah X, Y, dan Z [S4]. Sinar laser yang dipantulkan punggung kantilever menuju fotodioda sensitif posisi (PSD) mendeteksi gaya interaksi sangat kecil (pN–nN), lalu loop umpan balik menjaga gaya/amplitudo tetap untuk memetakan ketinggian Z sejati [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kantilever (spring constant k, N/m); jari-jari ujung tip R_tip (nm); PSD (Position-Sensitive Detector); piezo scanner.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah parameter kecepatan pindai dan gain umpan balik hingga kurva <em>trace</em> (maju) dan <em>retrace</em> (mundur) saling berimpit rapat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika garis profil maju (trace) dan mundur (retrace) terpisah jauh pada undakan tajam, hal itu menandakan gain umpan balik terlalu rendah atau kecepatan pindai terlalu cepat sehingga tip 'tertinggal' atau melompat [S4]. Latihan: sebutkan keunggulan AFM dibanding SEM untuk sampel kaca dan polimer (tidak butuh lapisan konduktif dan dapat bekerja di udara atau cairan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fisika gaya Casimir atau desain kontrol PID elektronik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi perbandingan instrumen skala nano Bab 1.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu foto 3D AFM tanpa memverifikasi kesesuaian kurva trace dan retrace.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbandingan Mode Contact, Tapping (AC), dan Non-Contact</h3></summary>
+  <p><strong>Catatan:</strong> Memilih mode operasi AFM yang tepat berdasarkan kekerasan dan kerentanan permukaan sampel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih mode AFM untuk wafer silikon keras, film polimer lunak, maupun partikel lepas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada <strong>Contact mode</strong>, tip terus bersentuhan dan terseret di permukaan (memberi resolusi tajam namun gaya geser lateral tinggi dapat menggores sampel lunak atau melepas partikel) [S4]. Pada <strong>Tapping/AC mode</strong>, kantilever digetarkan dekat frekuensi resonansinya dan hanya menyentuh permukaan sesaat di titik terbawah ayunan — menekan gaya geser lateral hampir ke nol [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contact mode; tapping/intermittent-contact mode; frekuensi resonansi f_0 (kHz); setpoint amplitude.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Contact mode untuk bahan keras rata; jadikan Tapping mode sebagai default aman untuk polimer, lapisan organik, dan partikel halus; gunakan Non-Contact mode di vakum untuk permukaan ultra-sensitif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengukur tinggi nanopartikel polimer lunak berdiameter 15 nm dengan Contact mode berisiko menggeser partikel membentuk goresan lurus panjang di gambar; beralih ke Tapping mode menjaga partikel tetap utuh di tempatnya [S4]. Latihan: sebutkan mengapa tip di Contact mode jauh lebih cepat tumpul dibandingkan Tapping mode (adanya gaya gesekan lateral terus-menerus selama pemindaian).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mode Force Spectroscopy (kurva F-d) atau Kelvin Probe (KPFM) lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan profil kekuatan adhesi pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan Contact mode dengan gaya tekan besar pada lapisan cat lunak sehingga citra hanya merekam parit buatan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengukuran Ketinggian Z Sejati dan Kekasaran (Ra, Rq, Rz)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung parameter kekasaran permukaan kuantitatif dari matriks data ketinggian AFM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung deviasi kekasaran rata-rata (Ra) dan RMS (Rq) dari deretan data ketinggian sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Berbeda dari SE-SEM yang menghasilkan citra bayangan semu, AFM menghasilkan matriks ketinggian fisik Z(x, y) langsung dalam nanometer atau mikrometer [S4]. Parameter utama kekasaran meliputi Ra (rata-rata nilai mutlak simpangan dari garis rata-rata) dan Rq/RMS (akar rata-rata kuadrat simpangan) [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ra = (1/N)·Σ|z_i − z̄|; Rq = √((1/N)·Σ(z_i − z̄)²); bidang scan (μm × μm).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu sebutkan ukuran area scan (misal 2×2 μm atau 10×10 μm) saat melaporkan Ra/Rq, karena nilai kekasaran bergantung kuat pada skala panjang pengukuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk lima titik ketinggian terpusat [−2, −1, 0, +1, +2] nm (z̄ = 0), Ra = (2+1+0+1+2)/5 = 1,20 nm, sedangkan Rq = √((4+1+0+1+4)/5) = √2 ≈ 1,41 nm (selalu Rq ≥ Ra untuk permukaan tak seragam) [S4]. Latihan: hitung Ra untuk profil [−1, +1, −1, +1] nm (1,00 nm; Rq juga 1,00 nm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi kemiringan polinomial tingkat tinggi (plane fit order &gt; 2) yang berlebihan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi data pelengkap topografi lapisan tipis Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan angka Ra dari scan 1×1 μm dengan Ra profilometer stylus 5 mm seolah keduanya setara.</p>
+  </details>
+  <details>
+  <summary><h3>D. Artefak Konvolusi Ujung Tip (Tip Convolution)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara geometris mengapa lebar lateral fitur nano selalu terbaca lebih besar dari aslinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan galat lebar lateral akibat jari-jari ujung tip terhadap akurasi tinggi vertikal Z.</p>
+  <h4>Poin bahasan</h4>
+  <p>Citra AFM adalah hasil konvolusi matematis antara bentuk asli permukaan dengan geometri ujung tip [S4]. Untuk partikel bulat atau tepi curam, sisi kerucut tip menyentuh dinding samping terlebih dahulu sehingga fitur tampak <strong>lebih lebar</strong> secara lateral, sementara ketinggian puncaknya (Z) tetap sangat akurat [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tip convolution; tip radius R_tip (nm); tinggi fitur H; lebar tampak W.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan formula pendekatan partikel sferis (jari-jari R_p) dengan tip bulat (jari-jari R_tip): lebar tampak dasar dapat diperkirakan mendekati 2·√(4·R_p·R_tip) pada kontak puncak-alas — selalu ukur tinggi Z untuk memperkirakan diameter partikel sferis yang duduk di substrat datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah nanopartikel bulat berdiameter asli 10 nm (R_p = 5 nm) yang dipindai tip AFM berjari-jari R_tip = 10 nm akan memiliki <strong>tinggi Z akurat 10 nm</strong>, namun lebar lateralnya tampak jauh lebih besar (~28 nm akibat konvolusi) [S4]. Latihan: sebutkan gejala visual pada gambar AFM bila ujung tip sudah rusak terbelah dua (muncul 'double tip', setiap partikel bulat kecil menampilkan bayangan kembar berorientasi sama).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma rekonstruksi dekonvolusi tip buta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi katalog artefak lintas instrumen di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan diameter partikel nano dari pengukuran lebar horizontal AFM tanpa memperhitungkan konvolusi tip.</p>
+  </details>
+  <details>
+  <summary><h3>E. Artefak Piezo Drift, Bowing, dan Perataan Citra (Leveling)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali lengkungan dasar (scanner bow) dan garis lompat horizontal sebelum menghitung kekasaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih perataan garis/bidang dasar (first-order plane fit) secara etis tanpa memalsukan data.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemindai tabung piezoelektrik rentan mengalami efek melengkung (<em>bowing</em>), <em>creep</em>, serta pergeseran termal (<em>thermal drift</em>) selama pemindaian lambat [S4]. Perataan dasar (<em>plane fit</em> orde 1 atau <em>line leveling</em>) diperlukan untuk menghapus kemiringan sampel, namun wajib menyisakan bentuk fisik asli undakan/fitur [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Scanner bow; thermal drift; plane fit orde 1; masking fitur tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan <em>mask</em> (pengecualian) pada partikel/undakan tinggi saat melakukan <em>line leveling</em> agar perangkat lunak tidak menarik lembah buatan (artifact shadowing) di kiri-kanan partikel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah wafer datar dengan satu pilar tinggi di tengah diratakan baris-demi-baris tanpa <em>masking</em>, baris yang melewati pilar akan terdorong ke bawah membentuk pita gelap palsu di kiri-kanan pilar tersebut [S4]. Latihan: sebutkan indikator utama terjadinya <em>thermal drift</em> vertikal pada gambar AFM (pita kemiringan latar bertahap dari baris bawah ke baris atas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrosesan filter FFT penghapus noise frekuensi listrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian pengantar AFM sebelum perbandingan instrumen Bab 14–15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai perataan polinomial orde tinggi secara sembarangan untuk memaksakan permukaan bergelombang terlihat rata sempurna.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Karakterisasi Lapisan Tipis dan Nanomekanika Permukaan (Pengantar)</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan kemampuan SEM/EDS, TEM, dan AFM untuk mengevaluasi ketebalan, kekasaran, dan kontras fasa permukaan.</p>
+  <details>
+  <summary><h3>A. Phase Imaging di AFM untuk Membedakan Kekakuan Material</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pergeseran fasa osilasi kantilever dalam Tapping mode untuk memetakan sifat viskoelastik lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menginterpretasikan peta fasa AFM untuk membedakan daerah lunak dan keras pada komposit polimer.</p>
+  <h4>Poin bahasan</h4>
+  <p>Saat tip bergetar dalam Tapping mode, perbedaan kekakuan, adhesi, atau disipasi energi pada permukaan menyebabkan pergeseran fasa (phase lag) antara sinyal penggerak piezo dan respons kantilever [S4]. Peta fasa ini menampilkan batas fasa keras vs lunak dengan jelas bahkan ketika permukaannya hampir rata tanpa perbedaan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Phase imaging (derajat fase); viskoelastisitas; disipasi energi; domain keras vs lunak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu tampilkan peta fasa <strong>berdampingan</strong> dengan peta topografi tinggi pada area scan yang sama agar efek lereng tepi tidak disalahartikan sebagai perbedaan kekerasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada campuran polimer kopolimer blok atau pelapis dengan pengisi silika nano, peta tinggi AFM mungkin tampak landai seragam, namun peta fasa langsung mempertegas partikel silika keras di tengah matriks polimer lunak [S4]. Latihan: sebutkan batas utama peta fasa AFM (bersifat kualitatif/komparatif, tidak langsung memberikan angka modulus Young GPa tanpa kalibrasi kurva gaya).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemodelan kontak JKR/DMT kuantitatif penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi aplikasi Tapping mode dari Bab 13.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan sudut fasa AFM langsung sebagai nilai kekerasan Vickers atau modulus elastis absolut.</p>
+  </details>
+  <details>
+  <summary><h3>B. Strategi Gabungan SEM-EDS dan AFM untuk Lapisan Tipis</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan kekasaran vertikal AFM dengan ketebalan penampang dan komposisi SEM-EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membagi peran tiap alat dalam audit kualitas lapisan PVD, CVD, atau electroplating.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tidak ada satu mikroskop pun yang memberi seluruh jawaban kualitas lapisan tipis: AFM mengukur kekasaran permukaan nano (Ra/Rq) dan pin-hole dangkal [S4]; SEM penampang mengukur ketebalan total dan kerapatan struktur kolom [S1]; sementara EDS mengonfirmasi keberadaan unsur pelapis atau difusi antarmuka [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Struktur kolumnar; pin-hole; antarmuka substrat-lapisan; kekasaran nano.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari AFM (non-destruktif) pada permukaan atas sebelum sampel dipotong untuk SEM penampang dan EDS line scan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk memvalidasi lapisan TiN setebal 2 μm di atas baja perkakas: AFM membuktikan kekasaran awal Ra = 4,2 nm (menjamin gesekan rendah), lalu SEM cross-section mengonfirmasi ketebalan merata 2,0 ± 0,1 μm, dan EDS line scan mengonfirmasi keberadaan Ti &amp; N tanpa kontaminasi oksigen berlebih [S1] [S4]. Latihan: sebutkan mengapa urutan uji sebaiknya AFM dulu sebelum pemotongan SEM (pengukuran AFM non-destruktif menjaga permukaan asli).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas uji adhesi gores (scratch test) atau XRD tegangan sisa lapisan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diperluas dalam studi kasus Bab 17.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong sampel sebelum pengujian permukaan atas non-destruktif selesai.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pendekatan Analisis Multiskala Inklusi dan Pengotor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sinergi pemindaian luas BSE dengan penargetan fokus TEM/FIB pada inklusi kritis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan alur kerja cepat dari survei ratusan inklusi hingga analisis struktur skala nano.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dalam evaluasi baja bersih, BSE-SEM secara otomatis menandai seluruh inklusi ber-Z berbeda di area milimeter persegi [S1], EDS mengukur komposisi unsur utamanya [S3], dan hanya jika dibutuhkan struktur kristal internal atau lapisan reaksi nano di sekitar inklusi, satu potongan lamella diambil memakai FIB untuk diamati di TEM [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Survei populasi otomatis; klasifikasi kimia; lamella lokal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan pernah melompat ke TEM sebelum memetakan distribusi ukuran dan kelas kimia inklusi di SEM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ratusan bintik inklusi MnS dan Al_2O_3 pada rel baja terpetakan hanya dalam 30 menit melalui survei BSE+EDS otomatis; satu inklusi kompleks dengan lapisan antarmuka aneh kemudian dikirim ke TEM untuk analisis fasa [S1] [S2]. Latihan: sebutkan satu risiko utama jika analis langsung menganalisis inklusi menggunakan TEM tanpa survei SEM (melewatkan kelas inklusi yang paling sering memicu retak).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas standar penghitungan inklusi optik (Buku 50).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan studi kasus inklusi pada Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai TEM untuk menghitung persentase luas inklusi rata-rata dalam sebuah pelat baja.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan Lingkungan Operasi: Vakum vs Udara vs Cairan</h3></summary>
+  <p><strong>Catatan:</strong> Menilai sensitivitas sampel terhadap pengeringan vakum tinggi sebelum memilih instrumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi jenis sampel yang berubah struktur bila dipaksa masuk ke ruang vakum tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <p>SEM dan TEM konvensional menuntut vakum tinggi sehingga sampel berair, gel, atau polimer sangat mudah menguap akan menyusut, retak, atau berubah bentuk [S1] [S2]. AFM bekerja leluasa di udara kamar maupun langsung terendam cairan penyangga; alternatif SEM adalah mode VPSEM bertekanan gas terkendali [S1] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dehidrasi vakum; shrinking crack; pemindaian dalam cairan (liquid AFM).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila spesimen sensitif pengeringan, prioritaskan AFM udara/cairan atau VPSEM sebelum mempertimbangkan preparasi beku/krio khusus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Membran filter polimer hidrogel yang mengembang di air akan menciut drastis dan menutup porinya jika dikeringkan untuk SEM vakum tinggi; pencitraan AFM terendam air mempertahankan ukuran pori sejatinya [S4]. Latihan: sebutkan satu alasan sampel biologis basah dapat merusak pompa vakum SEM standar (uap air berlebihan merusak kondisi vakum dan filamen panas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas protokol cryo-EM biologis kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi matriks pemilihan instrumen di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap retakan kering akibat vakum pada sampel gel sebagai cacat produksi asli.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi Biaya, Waktu Sesi, dan Aksesibilitas Instrumen</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi sumber daya laboratorium antara SEM-EDS, AFM, dan TEM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun argumen kelayakan teknis dan waktu preparasi saat mengajukan anggaran uji.</p>
+  <h4>Poin bahasan</h4>
+  <p>Waktu dan biaya per sampel meningkat tajam mengikuti kerumitan preparasi dan vakum: SEM-EDS rutin umumnya membutuhkan preparasi cepat (menit–jam) dengan throughput tinggi; AFM membutuhkan penyetelan probe hati-hati tetapi tanpa vakum; sedangkan TEM dengan penipisan FIB memakan waktu preparasi paling panjang dan biaya sesi tertinggi [S1] [S2] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Throughput; lead time preparasi; biaya per jam instrumen; nilai keputusan teknik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan prinsip eskalasi bertahap: selesaikan pertanyaan pada tingkat instrumen tercepat dan termurah yang masih memadai sebelum naik ke instrumen berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk memverifikasi ketebalan lapisan pelapis 15 μm pada jalur produksi harian, SEM-EDS atau mikroskop optik (Buku 50) sangat efisien; mengajukan analisis TEM justru memboroskan waktu dan biaya tanpa menambah informasi relevan [S1] [S2]. Latihan: urutkan SEM-EDS rutin, AFM udara, dan FIB-TEM dari total waktu tunggu (lead time) tersingkat ke terlama pada mayoritas sampel logam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup angka tarif komersial tetap antar vendor laboratorium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka kerangka keputusan praktis di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengajukan uji TEM mahal hanya karena alasan prestise laporan padahal data SEM-EDS sudah menjawab tuntas.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Matriks Pemilihan Instrumen Berdasarkan Pertanyaan</h2></summary>
+<p><strong>Catatan:</strong> Menyusun pohon keputusan operasional untuk mencocokkan jenis cacat, skala ukuran, dan informasi target ke instrumen tepat.</p>
+  <details>
+  <summary><h3>A. Pohon Keputusan Berdasarkan Skala Fitur Target</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik masuk instrumen dari skala ratusan mikrometer hingga skala sub-nanometer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan instrumen primer berdasarkan ukuran terkecil fitur dan FOV yang diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Gunakan ukuran fitur sebagai saringan pertama: &gt; 10 μm → optik (Buku 50) atau SEM rendah; 50 nm – 10 μm → SEM; 1–50 nm permukaan → FE-SEM atau AFM; di bawah 5 nm struktur dalam/kisi atom → TEM/STEM [S1] [S2] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saringan ukuran d_fitur; rentang FOV; instrumen primer vs konfirmasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa pula apakah fitur hanya berada di permukaan bebas atau terpendam di dalam volume padat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika retakan rambut selebar 300 nm menjalar sepanjang 2 mm di permukaan roda gigi, SEM paling ideal karena mampu menyusuri panjang 2 mm sekaligus memperbesar tepat di lebar 300 nm tanpa merusak spesimen [S1]. Latihan: pilih instrumen untuk melihat ukuran butir nanokristalin 8 nm di dalam serbuk tipis (TEM/SAED).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian tak merusak ultrasonik/radiografi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan Bab 15.B tentang jenis pertanyaan fisika-kimia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan luas FOV sehingga memilih instrumen beresolusi tinggi yang tidak sanggup menemukan cacat jarang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pohon Keputusan Berdasarkan Jenis Informasi Target</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan kebutuhan topografi, komposisi unsur, kekasaran vertikal, dan struktur kristal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memasangkan satu pertanyaan rekayasa spesifik dengan sinyal/detektor tepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Topografi permukaan 3D → SE-SEM; kontras perbedaan Z → BSE-SEM; identitas unsur lokal → EDS (atau TEM-EDS bila nano); kekasaran vertikal Z sub-nm → AFM; jarak bidang kristal lokal → SAED/HRTEM; struktur fasa bulk → XRD (Buku 55) [S1] [S2] [S3] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jenis informasi (morphological, chemical, topographic, crystallographic).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika satu masalah butuh dua jenis data (misal lokasi + unsur), pilih kombinasi ko-terdaftar seperti SE+BSE+EDS pada ruang vakum yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tim ingin memastikan apakah noda di atas kontak emas merupakan kotoran organik (C/O) atau terkelupasnya lapisan emas hingga menyingkap substrat nikel (Ni). Pasangan BSE + EDS langsung menjawab keduanya dalam hitungan menit [S1] [S3]. Latihan: sebutkan mengapa XRD bulk (Buku 55) bukan instrumen tepat untuk menguji komposisi satu partikel asing 3 μm di atas cetakan (sinyal partikel tertutup total oleh substrat).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas XPS atau spektroskopi Raman secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi batas cakupan terhadap Buku 55.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminta analisis EDS ketika pertanyaan sebenarnya adalah apakah baja berfasa austenit atau martensit (komposisi kimianya identik!).</p>
+  </details>
+  <details>
+  <summary><h3>C. Matriks Kasus Khusus: Inklusi, Lapisan, Serbuk, dan Polimer</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan panduan cepat pemilihan mode untuk empat kelas sampel paling lazim di teknik mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang rencana sesi uji satu halaman untuk sampel logam atau polimer nyata.</p>
+  <h4>Poin bahasan</h4>
+  <p>Inklusi baja: cross-section poles datar → BSE + EDS point/map [S1] [S3]. Lapisan tipis PVD: AFM permukaan + SEM-EDS cross-section [S1] [S4]. Serbuk logam: pita karbon → SE bentuk + BSE inklusi + EDS lokal [S1]. Polimer isolator: VPSEM kV rendah atau AFM Tapping mode [S1] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rencana sesi uji; preparasi; sinyal utama; waktu akuisisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cantumkan selalu tegangan pemercepat kV, status coating, dan minimal satu citra konteks perbesaran rendah dalam rencana uji.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat meninjau keluhan lapisan cat otomotif mengelupas, rencana terbaik menggabungkan foto konteks SEM, BSE cross-section untuk melihat ketebalan tiap lapis primer-base-clear coat, dan EDS line scan di batas pengelupasan guna mencari kontaminasi silikon atau garam [S1] [S3]. Latihan: tentukan mode pilihan untuk mengamati retak pada serat karbon dalam komposit epoksi (SE setelah coating tipis karbon atau VPSEM).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas uji mekanik lelah atau korosi elektrokimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi template bagi studi kasus Bab 17–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun rencana uji SEM tanpa mencantumkan strategi pencegahan charging pada sampel isolator.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kapan Harus Berhenti dan Beralih ke Instrumen Lain?</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi sinyal merah bahwa instrumen saat ini sudah mencapai batas fisiknya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala mentok teknis sehingga tidak membuang jam sesi alat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tanda wajib beralih instrumen: (1) puncak EDS bertumpang tindih sempurna (misal S-Mo) → beralih ke WDS atau konfirmasi garis energi tinggi; (2) fitur di bawah 5 nm pada matriks padat → beralih ke FIB-TEM; (3) butuh membedakan fasa polimorf berkomposisi kimia sama → beralih ke EBSD/SAED/XRD (Buku 55) [S1] [S2] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stop criteria; eskalasi instrumen; batas resolusi/deteksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan kriteria penghentian sebelum sesi dimulai: bila dua kali optimasi masih gagal memisahkan puncak atau menampilkan fitur, hentikan dan eskalasi metode.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menganalisis kadar klorin jejak 50 ppm pada baja tahan karat retak korosi tegangan tidak mungkin terdeteksi oleh SEM-EDS rutin (batas deteksi ~1.000 ppm atau 0,1 wt%); analis harus langsung beralih ke teknik sensitivitas trace sesuai kebutuhan [S1]. Latihan: sebutkan batas fisik EDS ketika harus membedakan Fe_2O_3 dari Fe_3O_4 secara pasti (rasio O/Fe sangat dekat dan dipengaruhi serapan; perlu SAED/XRD/Raman).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas spesifikasi alat alternatif yang tidak masuk cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah klaim berlebihan di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan penaikan perbesaran digital 200.000× di SEM tungsten konvensional untuk mencari kisi atom.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyusun Ringkasan Permintaan Pengujian (Test Request Brief)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan komunikasi teknis efektif antara insinyur lapangan dan operator laboratorium mikroskopi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis lembar permintaan uji ringkas yang jelas tujuan, lokasi, dan batas risikonya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Operator mikroskopi menghasilkan bukti terbaik saat menerima konteks yang jernih: latar belakang masalah, dugaan unsur yang hadir, lokasi area target (ditandai foto optik makro), ukuran fitur kira-kira, apakah sampel tahan vakum, dan apakah boleh dilapisi konduktif/dipotong (destruktif vs non-destruktif) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Test request brief; destruktif vs non-destruktif; area of interest (AOI).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sertakan selalu foto makro dengan panah penanda area of interest (AOI) agar operator tidak menghabiskan waktu mencari lokasi retak di ruang vakum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Permintaan kabur seperti 'tolong difoto SEM dan di-EDS' sering berujung pada pengambilan 5 foto acak yang tidak menjawab masalah; permintaan tajam seperti 'konfirmasi ada tidaknya lapisan oksida Cr dan ketebalannya di tepi retak AOI-A, boleh dipotong' langsung menghasilkan data keputusan [S1] [S3]. Latihan: sebutkan satu risiko utama jika tidak menginfokan sampel mengandung bahan magnetik (bisa merusak lensa dan membahayakan detektor).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur pembelian jasa laboratorium eksternal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pemahaman instrumen dengan kualitas analisis Bab 16–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim sampel utuh berharga tinggi ke laboratorium tanpa memberi tanda apakah boleh dipotong atau dilapisi emas.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Katalog Artefak dan Kesalahan Interpretasi</h2></summary>
+<p><strong>Catatan:</strong> Mengumpulkan artefak visual dan spektral paling sering menjebak analis pada SEM, EDS, TEM, dan AFM.</p>
+  <details>
+  <summary><h3>A. Artefak Pencitraan SEM: Charging, Drift, dan Kontaminasi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum ciri visual cacat akuisisi citra SEM agar tidak tertukar dengan struktur asli.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali tiga artefak citra SEM klasik dan menghubungkannya dengan penyebab operasional.</p>
+  <h4>Poin bahasan</h4>
+  <p>Gejala khas: <strong>charging</strong> menampilkan pita terang/gelap melompat atau lengkungan garis; <strong>drift</strong> menyebabkan tepi partikel tampak miring/berbayang saat pemindaian lambat; <strong>kontaminasi hidrokarbon</strong> meninggalkan kotak hitam tepat di bekas area raster perbesaran tinggi [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Charging streak; thermal/stage drift; carbon contamination box; astigmation blur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu bandingkan citra pindai lambat dengan pindai cepat: bila bentuk garis berubah atau bergeser saat diulang, curigai charging atau drift — bukan fitur fisik tetap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat mengambil foto deretan serat karbon epoksi, garis horizontal putih tajam yang terputus di tengah foto hampir selalu menandakan pelepasan muatan sesaat (charging flash) bukan retakan serat sejati [S1]. Latihan: sebutkan penyebab kotak hitam kecil yang muncul saat perbesaran diperkecil setelah analisis titik EDS selama 5 menit (dekomposisi hidrokarbon permukaan oleh berkas elektron).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perbaikan perangkat keras listrik kolom.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum peringatan praktis dari Bab 2–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengedit garis charging menggunakan software olah gambar alih-alih memperbaiki grounding dan mengambil ulang foto.</p>
+  </details>
+  <details>
+  <summary><h3>B. Artefak Spektral EDS: Overlap, Escape, Sum, dan Artefak Coating</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun checklist diagnostik untuk menyaring puncak palsu di spektrum EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit daftar puncak unsur sebuah spektrum EDS sebelum menulis kesimpulan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sumber puncak palsu utama: (1) <strong>peak overlap</strong> (S vs Mo, Au vs S/P), (2) <strong>escape peak</strong> pada E − 1,74 keV, (3) <strong>sum peak</strong> pada 2·E saat dead time tinggi, (4) <strong>puncak dari coating</strong> (Au/Pt/C), dan (5) <strong>puncak lingkungan</strong> seperti Al dari stub atau C dari pita karbon [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist validasi spektrum; stub/tape background; spurious peaks.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan audit 4 langkah pada setiap puncak tak terduga: cek energi escape (E_utama − 1,74 keV), cek sum peak (2·E_utama), cek unsur preparasi/stub, lalu cek garis keluarga kedua (Kβ/Lα).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada analisis serbuk logam tipis yang ditaburkan di atas pita karbon pada stub aluminium, munculnya puncak Al, C, dan O kuat sering berasal dari berkas elektron yang menembus celah antar butiran serbuk hingga mengenai pita/stub [S1]. Latihan: sebutkan cara sederhana menghindari sinyal Al stub saat menganalisis serbuk sangat halus (taburkan di lapisan agak rapat atau gunakan stub berbahan berbeda seperti grafit/tembaga).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kalibrasi internal prosesor sinyal FPGA.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengkonsolidasikan peringatan EDS dari Bab 7–9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan unsur aluminium dan karbon sebagai pengotor paduan nikel padahal berasal dari stub dan pita perekat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Artefak Efek Geometri: Shadowing, Edge Effect, dan Volume Spread</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana bentuk tiga dimensi sampel menyesatkan kontras BSE dan komposisi EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi area terbayang dan kontaminasi sinyal substrat pada fitur kasar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Efek geometri sering menghasilkan salah tafsir paling fatal: tepi lancip berkilau di SE bukan berarti berbeda komposisi [S1]; bayangan gelap di sekitar butiran tinggi di BSE bukan berarti korosi batas butir [S1]; dan analisis titik EDS pada film tipis di 20 kV justru memunculkan unsur substrat secara dominan [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Geometry shadowing; topography-induced BSE contrast; through-thickness excitation.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konfirmasi selalu perbedaan kecerahan lokal menggunakan pasangan SE + BSE dan cek apakah fitur cukup tebal dibanding jangkauan Kanaya-Okayama R_KO.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ketika menganalisis serpihan cat setebal 1 μm di atas baja dengan EDS 20 kV, sinyal besi yang sangat besar berasal dari penetrasi berkas menembus cat ke pelat baja — bukan karena cat mengandung besi [S1]. Latihan: sebutkan tindakan terbaik bila ingin mengukur hanya lapisan cat 1 μm tersebut dari sisi atas (turunkan kV hingga volume interaksi lebih kecil daripada 1 μm, misal 3–5 kV).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup rekonstruksi stereomikroskopi 3D otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Relevan untuk analisis permukaan patah di Bab 17.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan partikel oksida mengandung Fe tinggi hanya karena ukurannya lebih kecil daripada volume interaksi kV tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Artefak Khusus TEM dan AFM dalam Satu Ringkasan</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan jebakan interpretasi dari pengantar TEM dan AFM agar pembaca waspada lintas instrumen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan bend contour/Moiré (TEM) serta tip convolution/double tip (AFM).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada TEM, kelengkungan foil menciptakan <em>bend contour</em> gelap yang bergerak saat tilt, dan tumpang tindih dua kisi menghasilkan <em>Moiré fringes</em> [S2]. Pada AFM, jari-jari ujung tip melebarkan dimensi lateral partikel (<em>tip convolution</em>), tip tumpul/patah menghasilkan <em>double tip</em>, dan <em>leveling</em> tanpa <em>mask</em> menciptakan bayangan palsu [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bend contour; Moiré pattern; tip convolution; double tip.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan uji konfirmasi cepat: tilt ±2°–5° pada TEM; putar arah pindai 90° atau ganti tip baru pada AFM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila pola segitiga serupa terlihat mengulang pada setiap partikel bulat di gambar AFM, hampir pasti bentuk tersebut adalah <strong>replikasi bentuk tip AFM yang sudah rompal</strong> (tip imaging artifact), bukan bentuk asli partikel! [S4] Latihan: sebutkan cara termudah membuktikan apakah suatu bentuk berulang di AFM adalah artefak tip (memutar sampel 90° secara fisik: artefak tip tidak ikut berputar, fitur asli ikut berputar 90°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik pencitraan krio-TEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan kewaspadaan Bab 12.D dan Bab 13.D–E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan partikel bulat sebagai berbentuk piramida runcing akibat memotret memakai tip AFM yang rusak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Bias Konfirmasi dan Etika Visual dalam Mikroskopi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga objektivitas ilmiah saat memilih foto representatif dan menyunting kontras citra.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghindari praktik cherry-picking area dan manipulasi citra yang menyesatkan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Di dunia mikroskopi, sangat mudah menemukan satu area kecil anomali yang kebetulan mendukung hipotesis awal (cherry-picking). Praktik ilmiah menuntut pemilihan area acak/sistematis yang representatif, pencatatan jumlah lokasi yang diamati, dan pembatasan olah gambar hanya pada penyesuaian linear kecerahan/kontras seluruh bidang [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cherry-picking; representativitas; penyesuaian linear global; integritas citra.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dokumentasikan lokasi tiap foto di peta konteks makro dan simpan selalu berkas mentah asli (RAW/TIFF tanpa teks) sebagai arsip audit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika dari 10 retakan hanya 1 yang menunjukkan jejak sulfur sedikit sementara 9 lainnya bersih, menampilkan hanya 1 foto tersebut sebagai bukti mutlak korosi sulfida adalah bias konfirmasi yang membahayakan keputusan teknik [S1]. Latihan: sebutkan satu perubahan olah gambar yang melanggar integritas data mikroskopi (menghapus bintik debu atau garis charging secara manual di satu area tertentu).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum hak cipta publikasi jurnal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar etika untuk laporan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan hanya file JPEG beresolusi rendah tanpa metadata skala bar atau berkas mentah.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Contoh Aplikasi: Inklusi, Lapisan, dan Topografi Permukaan Patah</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan seluruh rangkaian SEM-EDS (serta AFM/TEM bila perlu) pada tiga kelas aplikasi inti sesuai Batas Cakupan.</p>
+  <details>
+  <summary><h3>A. Karakterisasi Inklusi Non-Logam pada Baja</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan identifikasi morfologi dan rasio stoikiometri oksida/sulfida menggunakan BSE dan EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengklasifikasikan inklusi MnS, Al_2O_3, dan Ca-aluminat secara terpadu dari citra BSE + data EDS.</p>
+  <h4>Poin bahasan</h4>
+  <p>Inklusi non-logam memiliki nomor atom efektif jauh lebih rendah daripada matriks baja sehingga langsung menonjol gelap pada citra BSE sampel poles datar [S1]. Pasangan citra SE memastikan inklusi tersebut padat (bukan lubang pori), lalu titik EDS dan konversi at% mengungkap identitas unsurnya (Mn-S, Al-O, Si-O, atau inklusi kompleks) [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Inklusi tipe sulfida vs oksida; BSE COMPO; konversi wt% ke at%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kV sedang (15–20 kV) pada inklusi besar (&gt; 3 μm); untuk inklusi kecil (di bawah 1 μm) turunkan kV atau catat adanya sinyal Fe matriks yang ikut terbaca.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada sampel poros baja tempa, bintik gelap memanjang di BSE ternyata menampilkan puncak Mn (5,90 keV) dan S (2,31 keV) kuat dengan rasio atom mendekati 1:1 — konsisten dengan MnS memanjang akibat pengerolan; sedangkan kluster bulat keras di dekatnya kaya Al dan O (Al_2O_3) [S1] [S3]. Latihan: sebutkan alasan mengapa inklusi Al_2O_3 keras berbentuk sudut tajam lebih berbahaya bagi umur lelah daripada MnS lunak (menimbulkan konsentrasi tegangan tinggi di matriks).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penentuan indeks kebersihan baja optik JK/ASTM E45 (Buku 50).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan konsep Bab 5, Bab 8.A, dan Bab 9.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan sinyal Fe substrat saat mengklasifikasikan inklusi oksida sangat halus berdiameter 0,5 μm.</p>
+  </details>
+  <details>
+  <summary><h3>B. Evaluasi Lapisan Tipis dan Antarmuka Pelapis</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur ketebalan lapisan, memeriksa cacat retak/delaminasi, dan melacak gradien unsur dengan line scan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun urutan inspeksi lengkap untuk lapisan galvanis, nikel elektroless, atau PVD.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penampang lintang lapisan terpoles rapi diamati memakai BSE COMPO agar setiap sub-lapisan intermetalik atau oksida terpisah tajam [S1]. Ketebalan diukur di minimal 5 posisi untuk memperoleh rata-rata dan simpangan baku, diikuti EDS line scan tegak lurus antarmuka guna memeriksa kontinuitas dan difusi [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketebalan lapisan rata-rata t̄ ± s (μm); sub-lapisan intermetalik; EDS line scan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan tepi penampang tidak miring/terbulatkan (Bab 6.B) dan gunakan kalibrasi skala terbaru (Bab 10.A). Jika kekasaran permukaan atas skala nano penting, padukan dengan AFM (Bab 13.C).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pelat baja berlapis seng celup panas (hot-dip galvanizing), citra BSE membedakan lapisan luar η (seng murni paling terang) dari sub-lapisan paduan Fe-Zn di bawahnya; line scan EDS menunjukkan penurunan bertahap Zn seiring naiknya Fe ke arah substrat [S1]. Latihan: sebutkan mengapa celah hitam tipis di sepanjang antarmuka lapisan PVD sebaiknya diperiksa ulang di SE (memastikan apakah itu delaminasi udara nyata atau sekadar goresan/relief poles).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur pengujian korosi semprot garam atau adhesi mekanik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan konsep Bab 6.B, Bab 8.B, dan Bab 14.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan ketebalan lapisan hanya dari satu garis ukur tanpa simpangan baku atau pengecekan sudut potong.</p>
+  </details>
+  <details>
+  <summary><h3>C. Topografi Permukaan Patah dalam Perspektif Instrumen SEM</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan optimasi WD, tilt, dan sinyal SE untuk merekam relief permukaan patah kasar tanpa mengklaim fraktografi penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengatur SEM untuk memotret permukaan patah secara tajam serta mengetahui batas penyerahan ke Buku 52.</p>
+  <h4>Poin bahasan</h4>
+  <p>Permukaan patah memiliki relief vertikal besar sehingga memerlukan <strong>depth of field</strong> SEM yang luas (WD sedang 10–15 mm, aperture kecil) serta mode <strong>SE</strong> untuk menampilkan kontras topografi jelas [S1]. Apabila tampak endapan asing atau produk korosi di permukaan patah, EDS titik cepat membantu mendeteksi unsur asing (seperti Cl atau S) meski hasil kuantitatifnya dipengaruhi kekasaran [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>DOF permukaan patah; tilting angle; pengamatan SE vs BSE; batas fraktografi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rekam secara berurutan dari perbesaran rendah (peta makro patahan) ke area mikro terpilih; tandai posisi detektor ET bila ingin menonjolkan kemiringan puncak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Patahan baut patah yang memiliki kerak korosi di satu sisi diamati di 15 kV WD 12 mm SE untuk ketajaman relief, lalu titik EDS di zona kerak menunjukkan keberadaan Cl dan O kuat — mengindikasikan lingkungan korosif; <strong>sedangkan penafsiran pola morfologi patah (dimple ulet, cleavage getas, beachmark lelah) dilakukan di Buku 52</strong> [S1]. Latihan: sebutkan satu risiko utama saat menjalankan EDS kuantitatif persentase berat pada lembah dalam permukaan patah (serapan sinar-X tidak seragam akibat bayangan geometri).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penafsiran morfologi patah/fraktografi (dimple, striation, cleavage) — seluruhnya milik Buku 52.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas tegas cakupan terhadap Buku 52 (Material dan Metalurgi).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan kV terlalu tinggi pada permukaan patah bersih berujung tipis hingga edge effect menyilaukan detail.</p>
+  </details>
+  <details>
+  <summary><h3>D. Aplikasi Gabungan pada Kegagalan Korosi Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan alur identifikasi produk korosi di dalam celah sempit menggunakan pasangan SE/BSE/EDS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi jenis unsur pemicu korosi lokal sambil menghindari artefak geometri lubang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Di dalam sumuran korosi (pitting), produk oksida/garam tampak gelap di BSE dibanding logam dasar di sekitarnya [S1]. EDS titik di beberapa titik dalam dan tepi sumuran dapat mengungkap unsur pengotor agresif seperti klorida (Cl) atau belerang (S) yang sering hilang jika spesimen dicuci terlalu keras sebelum diuji [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk korosi; pitting; retensi endapan; artefak geometri dalam sumuran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hindari pembersihan ultrasonik agresif bila tujuan utama adalah mendeteksi residu garam larut air di dalam retak/sumuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pipa penukar kalor baja tahan karat, pemeriksaan langsung tanpa pencucian pelarut berat menampilkan kristal garam kaya Cl dan Na di dinding sumuran — petunjuk kuat keterlibatan ion klorida [S1] [S3]. Latihan: sebutkan alasan mengapa kadar O dalam sumuran dalam bisa terbaca terlalu rendah di EDS (foton O Kα berenergi rendah terserap dinding sumuran sebelum mencapai detektor).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan laju korosi elektrokimia atau perlindungan katodik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri sumuran dengan catatan artefak Bab 16.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencuci bersih permukaan patah/korosi dengan air sabun sehingga bukti ion klorida hilang sebelum masuk SEM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Contoh Pemetaan Antarmuka Beresolusi Tinggi (Menuju TEM/AFM)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kapan temuan SEM-EDS pada lapisan/inklusi perlu dikonfirmasi lebih dalam oleh AFM atau TEM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keterbatasan skala SEM dan merumuskan tindak lanjut spesifik untuk TEM atau AFM.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika lapisan reaksi antarmuka terlalu tipis (misal 15 nm) untuk dipecahkan oleh volume interaksi EDS SEM, atau bila pertanyaan berfokus pada kekasaran skala sub-nm dari substrat sebelum pelapisan, analis harus mencatat batas tersebut dan menyerahkan tindak lanjut ke FIB-TEM atau AFM [S2] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lapisan reaksi nano; batas resolusi antarmuka; eskalasi spesifik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tuliskan pertanyaan lanjutan terarah (misal 'ukur tebal lapisan oksida native dan identifikasi kristalinitas via SAED'), bukan sekadar 'perlu dicek TEM'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sambungan solder atau lapisan pasivasi baja tahan karat (ketebalan beberapa nanometer) tidak mungkin diukur langsung dari citra SEM-EDS 15 kV; eskalasi ke STEM-EDS/HRTEM menjadi satu-satunya jalan memperoleh bukti struktural langsung [S2]. Latihan: sebutkan satu keunggulan menambahkan uji AFM pada permukaan substrat sebelum pelapisan PVD (memastikan tidak ada puncak kekasaran mikro yang menembus lapisan tipis).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembuatan lamella FIB langkah demi langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan praktis ke penyusunan laporan akhir Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim tebal lapisan pasivasi 4 nm berhasil diukur akurat memakai garis line scan EDS pada 20 kV.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Penyusunan Laporan Teknis dan Studi Kasus Terintegrasi</h2></summary>
+<p><strong>Catatan:</strong> Merumuskan standar laporan investigasi mikroskopi yang dapat diaudit, transparan, dan terintegrasi lintas buku.</p>
+  <details>
+  <summary><h3>A. Struktur Laporan Mikroskopi yang Dapat Diaudit</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan bagian laporan dari konteks makro hingga kesimpulan bukti berbatas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis laporan SEM-EDS/TEM/AFM yang lengkap dengan parameter akuisisi dan daftar keterbatasan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Laporan teknis mikroskopi profesional minimal memuat: (1) tujuan &amp; latar belakang masalah, (2) deskripsi sampel &amp; metode preparasi (coating/potong), (3) daftar instrumen &amp; parameter akuisisi (kV, WD, detektor, mode), (4) bukti visual dengan skala bar &amp; peta lokasi, (5) data spektral/tabel EDS lengkap metadata, (6) evaluasi artefak, serta (7) kesimpulan dan rekomendasi batas bukti [S1] [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metadata gambar (scale bar, HV, WD, detektor, mag); audit trail; keterbatasan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan setiap klaim di bagian kesimpulan memiliki referensi silang langsung ke nomor gambar (misal Gambar 3b) atau nomor spektrum (Spektrum 2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laporan yang menampilkan foto SEM tanpa skala bar atau tanpa menyertakan spektrum asli EDS (hanya tabel angka persen) tidak dapat diaudit ulang oleh insinyur lain untuk memverifikasi kemungkinan <em>peak overlap</em> [S3]. Latihan: sebutkan tiga informasi wajib yang harus terbaca pada infobar bawah setiap foto SEM (skala bar μm/nm, tegangan pemercepat kV, dan jenis detektor SE/BSE).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas format sertifikasi laboratorium ISO/IEC 17025 penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan standar pelaporan EDS dari Bab 9.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan foto yang dipotong hingga menghilangkan skala bar dan metadata instrumen.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyajikan Bukti Terintegrasi: Foto, Spektrum, dan Tabel</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur tata letak visual agar pembaca non-spesialis langsung memahami hubungan lokasi dan komposisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memberi label titik spektrum konsisten di atas foto SEM sehingga mudah ditelusuri ke tabel data.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kejelasan laporan sangat terbantu oleh penandaan nomor titik/kotak langsung pada citra BSE/SE (misal S1, S2, S3) yang cocok 1-ke-1 dengan grafik spektrum dan baris tabel komposisi [S1] [S3]. Jangan memisahkan label angka dari konteks lokasi asalnya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penomoran ko-terdaftar (co-registered labeling); spektrum beranotasi; tabel ringkas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tampilkan garis energi puncak utama langsung pada spektrum dan beri tanda bintang bila puncak berasal dari lapisan coating (misal Au atau C).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada satu gambar penampang lapisan pelapis nikel cacat, memberi tanda 'Titik 1: matriks baja', 'Titik 2: lapisan Ni', dan 'Titik 3: inklusi gelap di antarmuka' langsung menjelaskan alur pembuktian tanpa paragraf panjang berbelit [S1]. Latihan: sebutkan mengapa menyertakan spektrum mentah (bukan hanya tabel wt%) sangat membantu peninjau sejawat (peninjau dapat langsung memeriksa rasio sinyal-ke-derau dan potensi puncak tumpang tindih).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain grafis penerbitan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung etika transparansi visual dari Bab 16.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan satu tabel EDS gabungan tanpa keterangan titik mana pada foto yang diwakili setiap baris.</p>
+  </details>
+  <details>
+  <summary><h3>C. Checklist Audit Artefak Sebelum Laporan Ditandatangani</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan daftar periksa terakhir untuk mencegah kesalahan interpretasi lolos ke tangan manajemen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meninjau draf laporan rekan menggunakan daftar periksa 8 butir bebas artefak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sebelum laporan disahkan, periksa ulang: (1) apakah sampel non-konduktif bebas charging? (2) apakah skala bar terkalibrasi? (3) apakah kV cukup untuk seluruh puncak target? (4) apakah DT dalam rentang wajar? (5) apakah tumpang tindih S-Mo/Au-S sudah diperiksa? (6) apakah escape/sum peak tersaring? (7) apakah efek volume interaksi pada fitur kecil dicatat? (8) apakah kesimpulan tetap di dalam batas cakupan bukti [S1] [S3]?</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peer-review checklist; validasi pra-terbit; batas bukti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika satu butir kritis belum terpenuhi (misal puncak S/Mo belum terverifikasi atau sampel miring saat mengukur tebal lapisan), tulis status sebagai <em>indikasi awal</em> dan cantumkan uji lanjutan yang disarankan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Proses <em>peer review</em> internal berhasil mencegah salah klaim besar ketika peninjau menyadari puncak kecil di 2,98 keV pada paduan aluminium murni saat dead time tinggi bukan 'kontaminasi argon/perak' melainkan sum peak dua foton Al Kα (2 × 1,49 keV) [S1]. Latihan: sebutkan satu butir checklist yang wajib ditambah bila laporan memuat data AFM (memverifikasi kurva trace/retrace serta mengecek tidak adanya artefak double tip).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur hukum penyelesaian sengketa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh pencegahan artefak Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menerbitkan laporan otomatis hasil auto-ID perangkat lunak tanpa tinjauan analis manusia.</p>
+  </details>
+  <details>
+  <summary><h3>D. Studi Kasus Terpadu: Investigasi Lapisan Pelindung Gagal</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan citra SE/BSE, line scan EDS, kekasaran AFM, dan batas serah-terima lintas buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkai satu kesimpulan teknis utuh dari empat jenis bukti berbeda tanpa melompati batas disiplin.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada studi kasus komponen katup industri berlapis kromium keras yang mengalami pengelupasan dini: AFM (permukaan utuh) menunjukkan retak mikro dan kekasaran awal; SEM cross-section BSE menampakkan celah delaminasi di antara lapisan Cr dan baja serta inklusi gelap di bawah permukaan; EDS line scan membuktikan tidak adanya oksida tebal kecuali jejak O di rongga celah [S1] [S3] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sintesis multi-modal; bukti konvergen; penyerahan lintas buku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan dengan tegas antara <strong>fakta teramati</strong> (tebal lapisan, unsur terdeteksi, celah), <strong>interpretasi proses</strong> (dugaan adhesi buruk), dan <strong>rujukan lintas buku</strong> (analisis modus patah ke Buku 52; uji fasa/kekerasan bulk ke Buku 55/50).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bukti konvergen dari AFM (permukaan bersih), SEM-BSE (lapisan Cr rata 25 μm namun terlepas tepat di batas inklusi oksida Al_2O_3), dan EDS mengarahkan rekomendasi teknis ke perbaikan persiapan permukaan substrat — bukan mengubah komposisi cairan plating [S1] [S3] [S4]. Latihan: sebutkan instrumen tambahan dari buku tetangga bila tim ingin memverifikasi kadar karbon baja dasar (analisis kimia bulk OES/combustion di Buku 55).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan analisis desain tegangan kontak atau fraktografi penuh (Buku 52).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan seluruh Bab 1–17 dalam satu alur kerja nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan penyebab kegagalan mekanis hanya dari satu foto tanpa mengintegrasikan bukti penampang dan komposisi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penutup dan Jembatan ke Karakterisasi Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum peta jalan penguasaan mikroskopi lanjut dan keterkaitan lanjutan dalam seri pengujian material.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan hasil Buku 51 ke metalografi optik (Buku 50), fraktografi (Buku 52), dan analisis kimia/XRD (Buku 55).</p>
+  <h4>Poin bahasan</h4>
+  <p>Buku 51 melengkapi kemampuan karakterisasi material insinyur mesin pada skala mikro hingga atomik. Dengan memahami fisika sinyal, batas resolusi, validasi standar ASTM E1508, dan kewaspadaan terhadap artefak, pembaca siap membaca struktur mikro secara objektif dan berkolaborasi dengan laboratorium mikroskopi modern [S1] [S2] [S3] [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrasi lintas buku; literasi karakterisasi; pembelajaran berlanjut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau kembali proyek Anda menggunakan pertanyaan kunci: <em>apakah bukti mikroskopi ini mendukung keputusan desain, proses, atau pemeliharaan secara proporsional dan jujur terhadap ketidakpastiannya?</em></p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tim analisis kegagalan yang matang memulai dengan optik makro/metalografi (Buku 50), melanjutkan SEM-EDS untuk lokasi dan unsur (Buku 51), menafsirkan morfologi patah secara sistematis (Buku 52), serta memvalidasi grade paduan/fasa kristal dengan kimia bulk dan XRD (Buku 55). Latihan: buat peta ringkas satu halaman yang merangkum kapan Anda akan memakai SE, BSE, EDS, TEM, dan AFM pada proyek rekayasa Anda berikutnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang penjelasan teori dari buku tetangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 51 dan menghubungkannya ke seluruh seri Pengujian Material dan Analisis Kegagalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan satu teknik karakterisasi tunggal untuk menyelesaikan masalah rekayasa multi-skala.</p>
+  </details>
 </details>
