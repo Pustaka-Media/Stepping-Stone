@@ -37,7 +37,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada alasan rekayasa dan alur besar; teori transformasi fasa dibahas di Buku 26 dan Buku 27.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 1 serta ASM Handbook Vol. 4A (2013) bagian <em>Introduction to Steel Heat Treating</em>.</p>
+  <p>Melanjutkan pembahasan dari peta cakupan pada awal buku dan menjadi landasan menuju Subbab 1.B. Merujuk Krauss (2015) Bab 1 serta ASM Handbook Vol. 4A (2013) bagian <em>Introduction to Steel Heat Treating</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira sifat baja hanya ditentukan oleh kode paduan (misal <code>AISI 4140</code>) tanpa mencantumkan kondisi perlakuan panas pada gambar teknik.</p>
 </details>
@@ -63,7 +63,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan kinetika pertumbuhan butir maupun diagram TTT/CCT secara rinci (lihat Buku 27).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 1 dan Bab 10 mengenai hubungan pemrosesan-struktur-sifat.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.A dan menjadi landasan menuju Subbab 1.C. Merujuk Callister & Rethwisch (2018) Bab 1 dan Bab 10 mengenai hubungan pemrosesan-struktur-sifat.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menuliskan nilai kekerasan maksimum tanpa memperhatikan batas keuletan atau ketangguhan impak minimum.</p>
 </details>
@@ -89,7 +89,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya menjelaskan navigasi seri tanpa mendalami isi teknis buku lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) kata pengantar mengenai pembagian materi dasar, pengerasan, tempering, dan atmosfer.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.B dan menjadi landasan menuju Subbab 1.D. Merujuk Totten (2006) kata pengantar mengenai pembagian materi dasar, pengerasan, tempering, dan atmosfer.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menyelesaikan masalah desain tungku vakum hanya dengan panduan pengantar di Buku 60.</p>
 </details>
@@ -115,7 +115,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>age hardening</em> aluminium atau <em>heat treatment</em> paduan super (lihat Buku 41 dan Buku 68).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) Bab 1 mengenai klasifikasi baja karbon dan efek unsur paduan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.C dan menjadi landasan menuju Subbab 1.E. Merujuk Totten (2006) Bab 1 mengenai klasifikasi baja karbon dan efek unsur paduan.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengeraskan baja karbon rendah <code>AISI 1018</code> melalui <em>quenching</em> langsung dan mengharapkan kekerasan <code>55 HRC</code>.</p>
 </details>
@@ -141,7 +141,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar penerimaan spesifik kedirgantaraan (<code>AMS 2750</code>) secara rinci (lihat Buku 69).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian spesifikasi dan kontrol mutu perlakuan panas.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.D dan menjadi landasan menuju Subbab 1.F. Merujuk ASM Handbook Vol. 4A (2013) bagian spesifikasi dan kontrol mutu perlakuan panas.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan target kekerasan satu titik tunggal seperti <code>40 HRC</code> tanpa toleransi, sehingga menyulitkan inspeksi penerimaan.</p>
 </details>
@@ -167,7 +167,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfungsi sebagai panduan navigasi internal buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk struktur pembelajaran terpadu dari Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 1.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.E dan menjadi landasan menuju Subbab 2.A. Merujuk struktur pembelajaran terpadu dari Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 1.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke studi kasus Bab 17 tanpa memahami definisi suhu kritis dan perbedaan <em>annealing</em> versus <em>normalizing</em>.</p>
 </details>
@@ -198,7 +198,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rumus konversi bersifat empiris untuk baja karbon/paduan rendah dan tidak berlaku untuk besi cor maupun baja tahan karat austenitik.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 6 mengenai korelasi kekerasan dan kekuatan tarik.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.F dan menjadi landasan menuju Subbab 2.B. Merujuk Callister & Rethwisch (2018) Bab 6 mengenai korelasi kekerasan dan kekuatan tarik.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan faktor <code>3,45</code> untuk memperkirakan kekuatan paduan aluminium atau baja austenitik.</p>
 </details>
@@ -224,7 +224,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme dislokasi tingkat lanjut saat rekristalisasi (dibahas di Buku 26).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 mengenai perlakuan pelunakan baja karbon.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.A dan menjadi landasan menuju Subbab 2.C. Merujuk Krauss (2015) Bab 13 mengenai perlakuan pelunakan baja karbon.</p>
   <h4>Kesalahan umum</h4>
   <p>Melanjutkan penarikan dalam (<em>deep drawing</em>) pada pelat yang sudah mengeras regangan tanpa proses pelunakan antara.</p>
 </details>
@@ -250,7 +250,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses pelapisan PVD/CVD maupun karburisasi mendalam secara terperinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) Bab 1 dan ASM Handbook Vol. 4A (2013) tentang pemilihan sifat aus.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.B dan menjadi landasan menuju Subbab 2.D. Merujuk Totten (2006) Bab 1 dan ASM Handbook Vol. 4A (2013) tentang pemilihan sifat aus.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kekerasan tertinggi selalu terbaik tanpa mempertimbangkan risiko patah tepi akibat getas.</p>
 </details>
@@ -276,7 +276,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas stabilisasi kriogenik mendalam untuk austenit sisa (dijelaskan singkat di Buku 61/62).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 20 mengenai tegangan sisa, distorsi, dan stabilitas dimensi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.C dan menjadi landasan menuju Subbab 2.E. Merujuk Krauss (2015) Bab 20 mengenai tegangan sisa, distorsi, dan stabilitas dimensi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyelesaikan pemesinan presisi akhir sebelum proses perlakuan panas sehingga ukuran meleset akibat distorsi.</p>
 </details>
@@ -302,7 +302,7 @@
   <h4>Batas Cakupan</h4>
   <p>Prosedur detail spesifik baja paduan tahan panas tidak diuraikan penuh di subbab pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief Heat Treating of Steel</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.D dan menjadi landasan menuju Subbab 3.A. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief Heat Treating of Steel</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mendinginkan komponen hasil <em>stress relief</em> dengan semburan udara paksa atau air sehingga tegangan sisa justru kembali muncul.</p>
 </details>
@@ -333,7 +333,7 @@
   <h4>Batas Cakupan</h4>
   <p>Klasifikasi ini dikhususkan untuk baja karbon dan baja paduan rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 13.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.E dan menjadi landasan menuju Subbab 3.B. Merujuk Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan <em>normalizing</em> dengan <em>full annealing</em> padahal media pendinginannya berbeda (udara tenang vs tungku tertutup).</p>
 </details>
@@ -359,7 +359,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail kurva pendinginan tiga tahap (<em>vapor blanket, nucleate boiling, convection</em>) dibahas lengkap di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian <em>Quenching and Quenching Technology</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.A dan menjadi landasan menuju Subbab 3.C. Merujuk Totten (2006) bagian <em>Quenching and Quenching Technology</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mendinginkan baja perkakas paduan tinggi di dalam air dingin sehingga timbul retak kejut (<em>quench crack</em>).</p>
 </details>
@@ -385,7 +385,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mekanisme presipitasi karbida dan warna temper dibahas tuntas di Buku 62.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 17 mengenai <em>Tempering of Steel</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.B dan menjadi landasan menuju Subbab 3.D. Merujuk Krauss (2015) Bab 17 mengenai <em>Tempering of Steel</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan benda kerja hasil <em>quench</em> bermalam di lantai bengkel sebelum masuk ke tungku <em>tempering</em>.</p>
 </details>
@@ -411,7 +411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>austempering</em> dan <em>martempering</em> (dibahas di Buku 67).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief</em> dan <em>Annealing</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.C dan menjadi landasan menuju Subbab 3.E. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief</em> dan <em>Annealing</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Memanaskan baja untuk <em>stress relief</em> melewati $A_1$ sehingga secara tak sengaja mengubah struktur dan dimensi komponen.</p>
 </details>
@@ -437,7 +437,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengantar seleksi; studi kasus mendetail dibahas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 1 dan Totten (2006) Bab 1.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.D dan menjadi landasan menuju Subbab 4.A. Merujuk Krauss (2015) Bab 1 dan Totten (2006) Bab 1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih proses <em>hardening</em> penuh untuk rangka mesin las yang tidak menerima beban aus dan membutuhkan stabilitas dimensi.</p>
 </details>
@@ -468,7 +468,7 @@
   <h4>Batas Cakupan</h4>
   <p>Belum mencakup pemrograman kontrol PID tungku (dibahas di Buku 69).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian <em>Fundamental Concepts in Steel Heat Treatment</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.E dan menjadi landasan menuju Subbab 4.B. Merujuk Totten (2006) bagian <em>Fundamental Concepts in Steel Heat Treatment</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung waktu <em>soak</em> sejak pintu tungku ditutup, padahal komponen belum mencapai suhu sasaran.</p>
 </details>
@@ -494,7 +494,7 @@
   <h4>Batas Cakupan</h4>
   <p>Nilai tersebut adalah batas elastis teoritis untuk menunjukkan sensitivitas gradien suhu.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian praktik pemanasan dan pengendalian distorsi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 4.A dan menjadi landasan menuju Subbab 4.C. Merujuk ASM Handbook Vol. 4A (2013) bagian praktik pemanasan dan pengendalian distorsi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan balok baja perkakas dingin langsung ke tungku <code>1.050 °C</code> tanpa tahap <em>preheat</em>.</p>
 </details>
@@ -520,7 +520,7 @@
   <h4>Batas Cakupan</h4>
   <p>Variasi perhitungan berdasarkan tata letak beban tungku diulas lanjut di Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 8 dan Totten (2006) bagian <em>Austenitizing</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 4.B dan menjadi landasan menuju Subbab 4.D. Merujuk Krauss (2015) Bab 8 dan Totten (2006) bagian <em>Austenitizing</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menahan baut kecil berdiameter <code>10 mm</code> selama <code>4 jam</code> pada suhu tinggi hanya karena mengikuti jadwal beban pelat tebal.</p>
 </details>
@@ -546,7 +546,7 @@
   <h4>Batas Cakupan</h4>
   <p>Sistem aliran tangki quench industri dibahas lebih lanjut di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quenching Practices</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 4.C dan menjadi landasan menuju Subbab 4.E. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quenching Practices</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjatuhkan poros panjang secara horizontal ke tangki quench dangkal sehingga mengalami bengkok permanen.</p>
 </details>
@@ -572,7 +572,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem manajemen mutu laboratorium terakreditasi (<code>ISO/IEC 17025</code>).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian dokumentasi dan kendali proses.</p>
+  <p>Melanjutkan pembahasan dari Subbab 4.D dan menjadi landasan menuju Subbab 5.A. Merujuk ASM Handbook Vol. 4A (2013) bagian dokumentasi dan kendali proses.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan ingatan operator untuk menetapkan suhu dan durasi batch tanpa pencatatan tertulis.</p>
 </details>
@@ -603,7 +603,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan diagram fasa Fe-Fe3C secara termodinamis (dibahas di Buku 26).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 8 dan Bab 13 mengenai suhu kritis $Ac_1$ dan $Ac_3$.</p>
+  <p>Melanjutkan pembahasan dari Subbab 4.E dan menjadi landasan menuju Subbab 5.B. Merujuk Krauss (2015) Bab 8 dan Bab 13 mengenai suhu kritis $Ac_1$ dan $Ac_3$.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan satu suhu universal <code>850 °C</code> untuk semua jenis baja tanpa memeriksa pergeseran $Ac_3$ oleh unsur paduan.</p>
 </details>
@@ -625,11 +625,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sebelum memasukkan angka dari dokumen asing ke <em>controller</em> tungku, konversi satuan dan lakukan cek kewajaran (<code>1.550 °F</code> harus berada di kisaran <code>840-845 °C</code>, bukan ribuan °C).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Spesifikasi <em>tempering</em> baja tertulis <code>1.000 °F</code>. Konversinya adalah $(1.000 - 32) \times 5/9 = 968 \times 5/9 \approx 538\,^\circ\text{C}$. Latihan: Konversikan suhu <em>austenitizing</em> <code>1.550 °F</code> ke °C! Jawaban: $(1.550-32)\times 5/9 \approx 843\,^\circ\text{C}$.</p>
+  <p>Spesifikasi <em>tempering</em> baja tertulis <code>1.000 °F</code>. Konversinya adalah $(1.000 - 32) \times 5/9 = 968 \times 5/9 \approx 538\,^\circ\text{C}$. Latihan: Konversikan suhu <em>austenitizing</em> <code>1.600 °F</code> ke °C! Jawaban: $(1.600-32)\times 5/9 \approx 871\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sejarah metrologi suhu internasional (<code>ITS-90</code>).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) lampiran tabel konversi suhu dan konstanta umum.</p>
+  <p>Melanjutkan pembahasan dari Subbab 5.A dan menjadi landasan menuju Subbab 5.C. Merujuk Totten (2006) lampiran tabel konversi suhu dan konstanta umum.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan angka Fahrenheit langsung ke pengendali tungku bersatuan Celsius sehingga benda kerja terbakar atau meleleh.</p>
 </details>
@@ -655,7 +655,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain jaringan kabel kompensasi dan transmitter industri dibahas di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian pengukuran dan pengendalian suhu.</p>
+  <p>Melanjutkan pembahasan dari Subbab 5.B dan menjadi landasan menuju Subbab 5.D. Merujuk ASM Handbook Vol. 4A (2013) bagian pengukuran dan pengendalian suhu.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan angka pada layar panel tungku otomatis sama dengan suhu inti setiap benda kerja di dalam tumpukan.</p>
 </details>
@@ -681,7 +681,7 @@
   <h4>Batas Cakupan</h4>
   <p>Prosedur sertifikasi lengkap <code>AMS 2750</code> dibahas di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian kontrol kualitas dan keseragaman tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 5.C dan menjadi landasan menuju Subbab 5.E. Merujuk Totten (2006) bagian kontrol kualitas dan keseragaman tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Memadatkan tungku hingga ke dekat pintu baja yang lebih dingin sehingga sebagian komponen mengalami <em>under-heating</em>.</p>
 </details>
@@ -707,7 +707,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metalografi kuantitatif ukuran butir ASTM E112 secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 8 mengenai pertumbuhan butir austenit dan cacat suhu berlebih.</p>
+  <p>Melanjutkan pembahasan dari Subbab 5.D dan menjadi landasan menuju Subbab 6.A. Merujuk Krauss (2015) Bab 8 mengenai pertumbuhan butir austenit dan cacat suhu berlebih.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan suhu <em>austenitizing</em> secara asal untuk mempercepat produksi tanpa memikirkan pertumbuhan butir.</p>
 </details>
@@ -738,7 +738,7 @@
   <h4>Batas Cakupan</h4>
   <p>Model ini merupakan aturan praktis rekayasa untuk baja karbon/paduan rendah sebelum verifikasi <em>load thermocouple</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) dan ASM Handbook Vol. 4A (2013) bagian aturan waktu penahanan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 5.E dan menjadi landasan menuju Subbab 6.B. Merujuk Totten (2006) dan ASM Handbook Vol. 4A (2013) bagian aturan waktu penahanan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan diameter luar <code>200 mm</code> untuk menghitung waktu tahan pipa tipis berdinding <code>10 mm</code>.</p>
 </details>
@@ -764,7 +764,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan solusi deret Fourier transien perpindahan panas secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian <em>Thermal Modeling and Heating Rates</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 6.A dan menjadi landasan menuju Subbab 6.C. Merujuk Totten (2006) bagian <em>Thermal Modeling and Heating Rates</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira pelat tebal baja tahan karat ($k$ rendah) memanas secepat baja karbon murni.</p>
 </details>
@@ -790,7 +790,7 @@
   <h4>Batas Cakupan</h4>
   <p>Analisis efisiensi energi mendalam dibahas lebih lanjut di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Furnace Loading Practices</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 6.B dan menjadi landasan menuju Subbab 6.D. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Furnace Loading Practices</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuangkan ratusan baut secara menumpuk ke satu kotak tertutup lalu memakai waktu pemanasan satu baut tunggal.</p>
 </details>
@@ -816,7 +816,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas simulasi elemen hingga (<em>FEM</em>) perpindahan panas transien.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 20 tentang distorsi akibat perbedaan penampang.</p>
+  <p>Melanjutkan pembahasan dari Subbab 6.C dan menjadi landasan menuju Subbab 6.E. Merujuk Krauss (2015) Bab 20 tentang distorsi akibat perbedaan penampang.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung waktu tahan berdasarkan rata-rata ketebalan tanpa memperhatikan risiko ketidaksamaan suhu.</p>
 </details>
@@ -842,7 +842,7 @@
   <h4>Batas Cakupan</h4>
   <p>Data detail suhu dan waktu baja perkakas spesifik dibahas pada seri baja perkakas (Buku 40).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 24 dan Totten (2006) tentang pelarutan karbida baja paduan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 6.D dan menjadi landasan menuju Subbab 7.A. Merujuk Krauss (2015) Bab 24 dan Totten (2006) tentang pelarutan karbida baja paduan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai jadwal penahanan singkat baja karbon untuk mengeraskan baja perkakas paduan tinggi sehingga kekerasan jauh di bawah spesifikasi.</p>
 </details>
@@ -873,7 +873,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengendalian kimia potensial karbon dan reaksi keseimbangan gas dibahas lengkap di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) Bab 7 mengenai <em>Heat Treatment with Gaseous Atmospheres</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 6.E dan menjadi landasan menuju Subbab 7.B. Merujuk Totten (2006) Bab 7 mengenai <em>Heat Treatment with Gaseous Atmospheres</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Memanaskan roda gigi presisi tanpa kelonggaran gerinda di udara terbuka pada <code>850 °C</code> dan berharap permukaan tetap keras bersih.</p>
 </details>
@@ -899,7 +899,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya pengantar pilihan; spesifikasi teknis sistem vakum dan generator gas ada di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Furnace Atmospheres</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 7.A dan menjadi landasan menuju Subbab 7.C. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Furnace Atmospheres</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tungku vakum untuk setiap komponen struktural kasar berbiaya rendah tanpa evaluasi kelayakan ekonomi.</p>
 </details>
@@ -925,7 +925,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti sistem atmosfer terkendali untuk produksi massal presisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) praktik pengendalian permukaan skala produksi dan bengkel.</p>
+  <p>Melanjutkan pembahasan dari Subbab 7.B dan menjadi landasan menuju Subbab 7.D. Merujuk Totten (2006) praktik pengendalian permukaan skala produksi dan bengkel.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengelas atau melipat kantong <em>foil</em> secara longgar sehingga udara tetap masuk selama pemanasan.</p>
 </details>
@@ -951,7 +951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Keselamatan sistem perpipaan atmosfer penuh dibahas di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Safety in Heat Treating</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 7.C dan menjadi landasan menuju Subbab 7.E. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Safety in Heat Treating</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mematikan <em>exhaust fan</em> di ruang tungku gas demi menghemat listrik atau mengurangi suara bising.</p>
 </details>
@@ -977,7 +977,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengukuran metalografi dekarburisasi standar <code>ASTM E1077</code> diringkas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 19 dan ASM Handbook Vol. 4A (2013).</p>
+  <p>Melanjutkan pembahasan dari Subbab 7.D dan menjadi landasan menuju Subbab 8.A. Merujuk Krauss (2015) Bab 19 dan ASM Handbook Vol. 4A (2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima batch sebagai 'lulus' hanya karena kekerasan tengah bagus, padahal permukaan kerja lunak terdekarburisasi.</p>
 </details>
@@ -1008,7 +1008,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>diffusion annealing</em> (homogenisasi coran suhu sangat tinggi &gt;1.100 °C) secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 tentang <em>Full Annealing</em> baja karbon.</p>
+  <p>Melanjutkan pembahasan dari Subbab 7.E dan menjadi landasan menuju Subbab 8.B. Merujuk Krauss (2015) Bab 13 tentang <em>Full Annealing</em> baja karbon.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka lebar pintu tungku segera setelah pemanasan selesai sehingga baja mendingin terlalu cepat seperti <em>normalizing</em>.</p>
 </details>
@@ -1034,7 +1034,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan hukum Avrami rekristalisasi secara matematis (lihat Buku 26).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 7 dan Bab 10 tentang rekristalisasi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 8.A dan menjadi landasan menuju Subbab 8.C. Merujuk Callister & Rethwisch (2018) Bab 7 dan Bab 10 tentang rekristalisasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <em>process annealing</em> dapat menghilangkan struktur kasar bekas pengecoran suhu tinggi.</p>
 </details>
@@ -1060,7 +1060,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail siklus osilasi spesifik baja bantalan <code>52100</code> dibahas di literatur khusus baja perkakas.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 tentang <em>Spheroidizing</em> baja karbon tinggi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 8.B dan menjadi landasan menuju Subbab 8.D. Merujuk Krauss (2015) Bab 13 tentang <em>Spheroidizing</em> baja karbon tinggi.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan <em>full annealing</em> biasa pada baja <code>1,0% C</code> yang tetap menyisakan jaringan sementit batas butir getas.</p>
 </details>
@@ -1086,7 +1086,7 @@
   <h4>Batas Cakupan</h4>
   <p>Strategi penghematan energi menyeluruh diuraikan pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian praktik <em>Annealing</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 8.C dan menjadi landasan menuju Subbab 8.E. Merujuk ASM Handbook Vol. 4A (2013) bagian praktik <em>Annealing</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <em>spheroidizing</em> selama <code>20 jam</code> hanya untuk beberapa kilogram benda kerja di dalam tungku besar.</p>
 </details>
@@ -1112,7 +1112,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup <em>annealing</em> baja tahan karat atau paduan non-fero.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 dan Totten (2006).</p>
+  <p>Melanjutkan pembahasan dari Subbab 8.D dan menjadi landasan menuju Subbab 9.A. Merujuk Krauss (2015) Bab 13 dan Totten (2006).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <em>process annealing</em> untuk melunakkan baja perkakas karbon tinggi sebelum dibubut.</p>
 </details>
@@ -1143,7 +1143,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhatian: baja paduan berhardenability tinggi dapat mengeras secara tak terduga saat <em>normalizing</em> (lihat Buku 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 tentang <em>Normalizing</em> baja karbon dan paduan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 8.E dan menjadi landasan menuju Subbab 9.B. Merujuk Krauss (2015) Bab 13 tentang <em>Normalizing</em> baja karbon dan paduan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menumpuk komponen panas berhimpitan di lantai sehingga bagian tengah mendingin lambat dan sifatnya tidak seragam.</p>
 </details>
@@ -1169,7 +1169,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>thermomechanical controlled processing</em> (<code>TMCP</code>).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 7 mengenai penguatan batas butir.</p>
+  <p>Melanjutkan pembahasan dari Subbab 9.A dan menjadi landasan menuju Subbab 9.C. Merujuk Callister & Rethwisch (2018) Bab 7 mengenai penguatan batas butir.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung mengeraskan poros hasil tempa kasar tanpa <em>normalizing</em> sehingga ketangguhan impak rendah.</p>
 </details>
@@ -1191,11 +1191,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan perbandingan teknis: jika toleransi kekerasan spesifikasi menerima rentang <code>180-220 HB</code>, pilih <em>normalizing</em> dibanding <em>full annealing</em> untuk menghemat jam tungku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika <em>full annealing</em> menahan tungku selama <code>16 jam</code> per batch sedangkan <em>normalizing</em> hanya <code>4 jam</code> per batch, maka satu tungku dapat menyelesaikan <code>4</code> kali lebih banyak batch dengan <em>normalizing</em>. Latihan: Berapa peningkatan kapasitas batch harian dalam contoh tersebut? Jawaban: Dari <code>1,5 batch/hari</code> menjadi <code>6 batch/hari</code> (<code>400%</code>).</p>
+  <p>Jika <em>full annealing</em> menahan tungku selama <code>16 jam</code> per batch sedangkan <em>normalizing</em> hanya <code>4 jam</code> per batch, maka satu tungku dapat menyelesaikan <code>4</code> kali lebih banyak batch dengan <em>normalizing</em>. Latihan: Berapa peningkatan kapasitas batch harian dalam contoh tersebut? Jawaban: Menjadi <code>6 batch/hari</code> (4 kali lipat dari semula, atau meningkat sebesar <code>300%</code>).</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan biaya menyeluruh dengan variabel energi dan tenaga kerja dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Normalizing of Steel</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 9.B dan menjadi landasan menuju Subbab 9.D. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Normalizing of Steel</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Tetap memilih <em>full annealing</em> secara kebiasaan padahal spesifikasi komponen sudah terpenuhi oleh <em>normalizing</em>.</p>
 </details>
@@ -1221,7 +1221,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan hardenability kuantitatif dibahas di Buku 33.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 dan Bab 16 mengenai respon baja paduan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 9.C dan menjadi landasan menuju Subbab 9.E. Merujuk Krauss (2015) Bab 13 dan Bab 16 mengenai respon baja paduan.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan <em>normalizing</em> pada baja perkakas <code>D2</code> lalu mencoba mengebornya tanpa proses pelunakan.</p>
 </details>
@@ -1247,7 +1247,7 @@
   <h4>Batas Cakupan</h4>
   <p>Analisis distorsi spesifik media quench dibahas di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) praktik pengendalian distorsi sebelum pengerasan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 9.D dan menjadi landasan menuju Subbab 10.A. Merujuk Totten (2006) praktik pengendalian distorsi sebelum pengerasan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus tahap <em>normalizing</em> pada komponen tempa kritis hanya demi memotong satu langkah awal, lalu membayar lebih mahal pada biaya pelurusan.</p>
 </details>
@@ -1278,7 +1278,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengukuran tegangan sisa difraksi sinar-X (<code>XRD</code>) tidak dibahas secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief Heat Treating of Steel</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 9.E dan menjadi landasan menuju Subbab 10.B. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief Heat Treating of Steel</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyangka komponen hasil las sudah bebas tegangan karena terlihat lurus dari luar.</p>
 </details>
@@ -1304,7 +1304,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>PWHT</em> bejana tekan kode <code>ASME Section VIII</code> secara hukum penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 17 dan Bab 20 tentang relaksasi tegangan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 10.A dan menjadi landasan menuju Subbab 10.C. Merujuk Krauss (2015) Bab 17 dan Bab 20 tentang relaksasi tegangan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan poros <em>Q&T</em> ber-temper <code>250 °C</code> ke tungku <em>stress relief</em> <code>600 °C</code> sehingga kekerasannya jatuh drastis.</p>
 </details>
@@ -1330,7 +1330,7 @@
   <h4>Batas Cakupan</h4>
   <p>Laju spesifik kode konstruksi bejana tekan mengacu pada dokumen <code>ASME</code> yang berlaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) tentang prosedur <em>Stress-Relief</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 10.B dan menjadi landasan menuju Subbab 10.D. Merujuk ASM Handbook Vol. 4A (2013) tentang prosedur <em>Stress-Relief</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyemprot rangka las panas dari <code>600 °C</code> dengan air untuk mempercepat pengosongan tungku.</p>
 </details>
@@ -1356,7 +1356,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik <em>vibratory stress relief</em> mekanis.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) tentang pengendalian distorsi manufaktur.</p>
+  <p>Melanjutkan pembahasan dari Subbab 10.C dan menjadi landasan menuju Subbab 10.E. Merujuk Totten (2006) tentang pengendalian distorsi manufaktur.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <em>stress relief</em> setelah <em>finish machining</em> selesai sehingga ukuran presisi bergeser keluar toleransi.</p>
 </details>
@@ -1382,7 +1382,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fenomena <em>temper embrittlement</em> dibahas lengkap di Buku 62.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 19 mengenai fenomena penggetasan baja.</p>
+  <p>Melanjutkan pembahasan dari Subbab 10.D dan menjadi landasan menuju Subbab 11.A. Merujuk Krauss (2015) Bab 19 mengenai fenomena penggetasan baja.</p>
   <h4>Kesalahan umum</h4>
   <p>Menumpu komponen baja panjang tanpa penyangga tengah selama <em>stress relief</em> suhu tinggi.</p>
 </details>
@@ -1413,7 +1413,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail mekanisme <em>austenitizing</em> dan kurva pendinginan dibahas tuntas di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 16 dan Bab 17 serta ASM Handbook Vol. 4A (2013).</p>
+  <p>Melanjutkan pembahasan dari Subbab 10.E dan menjadi landasan menuju Subbab 11.B. Merujuk Krauss (2015) Bab 16 dan Bab 17 serta ASM Handbook Vol. 4A (2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Mematikan tungku temper atau membiarkannya dingin ketika benda kerja sudah dicelup sehingga jeda tunggu terlalu lama.</p>
 </details>
@@ -1439,7 +1439,7 @@
   <h4>Batas Cakupan</h4>
   <p>Metode uji Jominy dan kurva <em>hardenability</em> dibahas lengkap di Buku 33.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 11 dan Krauss (2015) Bab 16.</p>
+  <p>Melanjutkan pembahasan dari Subbab 11.A dan menjadi landasan menuju Subbab 11.C. Merujuk Callister & Rethwisch (2018) Bab 11 dan Krauss (2015) Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan operator tungku karena baja <code>AISI 1018</code> gagal mencapai <code>55 HRC</code> setelah <em>oil quench</em>.</p>
 </details>
@@ -1465,7 +1465,7 @@
   <h4>Batas Cakupan</h4>
   <p>Proses pengerasan permukaan kimia/energi dibahas rinci pada kelompok lain (serta ASM Handbook Vol. 4A).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) pengantar metode pengerasan permukaan dan tembus.</p>
+  <p>Melanjutkan pembahasan dari Subbab 11.B dan menjadi landasan menuju Subbab 11.D. Merujuk Totten (2006) pengantar metode pengerasan permukaan dan tembus.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <em>through hardening</em> <code>62 HRC</code> pada poros transmisi panjang sehingga rentan patah kejut.</p>
 </details>
@@ -1491,7 +1491,7 @@
   <h4>Batas Cakupan</h4>
   <p>Analisis mendalam cacat <em>quench</em> dan pencegahan retak dibahas di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 20 dan ASM Handbook Vol. 4A (2013).</p>
+  <p>Melanjutkan pembahasan dari Subbab 11.C dan menjadi landasan menuju Subbab 11.E. Merujuk Krauss (2015) Bab 20 dan ASM Handbook Vol. 4A (2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap retak <em>quench</em> hanya kesalahan pendinginan tanpa memeriksa adanya sudut tajam dan takik pada gambar kerja.</p>
 </details>
@@ -1517,7 +1517,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail warna temper, kurva kekerasan-suhu, dan <em>temper embrittlement</em> dibahas lengkap di Buku 62.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 17 tentang hubungan suhu temper dan sifat mekanik.</p>
+  <p>Melanjutkan pembahasan dari Subbab 11.D dan menjadi landasan menuju Subbab 12.A. Merujuk Krauss (2015) Bab 17 tentang hubungan suhu temper dan sifat mekanik.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih temper <code>200 °C</code> untuk baut struktural jembatan dengan anggapan lebih keras berarti lebih aman.</p>
 </details>
@@ -1548,7 +1548,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan <em>transformation plasticity</em> tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 20 mengenai distorsi perlakuan panas.</p>
+  <p>Melanjutkan pembahasan dari Subbab 11.E dan menjadi landasan menuju Subbab 12.B. Merujuk Krauss (2015) Bab 20 mengenai distorsi perlakuan panas.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan penyusutan fasa seragam dengan bengkok akibat peletakan benda kerja yang miring.</p>
 </details>
@@ -1574,7 +1574,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar penuh <code>ASTM E1077</code> dirangkum pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Decarburization</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 12.A dan menjadi landasan menuju Subbab 12.C. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Decarburization</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menguji kekerasan di tengah potongan melintang dan menyatakan seluruh batch bebas dekarburisasi.</p>
 </details>
@@ -1600,7 +1600,7 @@
   <h4>Batas Cakupan</h4>
   <p>Proses kimia pelapisan dan <em>pickling</em> industri tidak diulas rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian oksidasi dan pembersihan permukaan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 12.B dan menjadi landasan menuju Subbab 12.D. Merujuk Totten (2006) bagian oksidasi dan pembersihan permukaan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menembakkan <em>indentor</em> uji kekerasan langsung ke atas permukaan berkerak tebal sehingga bacaan kekerasan meleset rendah.</p>
 </details>
@@ -1626,7 +1626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain paduan tahan panas untuk <em>fixture</em> industri dibahas di Buku 41 dan Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 20 dan ASM Handbook Vol. 4A (2013).</p>
+  <p>Melanjutkan pembahasan dari Subbab 12.C dan menjadi landasan menuju Subbab 12.E. Merujuk Krauss (2015) Bab 20 dan ASM Handbook Vol. 4A (2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan media quench saat poros melengkung, padahal poros sudah melorot sejak dipanaskan tanpa penyangga.</p>
 </details>
@@ -1652,7 +1652,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>press quenching</em> khusus roda gigi presisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian pencegahan dan koreksi distorsi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 12.D dan menjadi landasan menuju Subbab 13.A. Merujuk Totten (2006) bagian pencegahan dan koreksi distorsi.</p>
   <h4>Kesalahan umum</h4>
   <p>Meluruskan poros baja keras <code>60 HRC</code> secara paksa dengan palu atau press dingin sebelum proses temper.</p>
 </details>
@@ -1683,7 +1683,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalibrasi blok standar uji kekerasan secara metrologi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 6 mengenai prinsip uji kekerasan.</p>
+  <p>Melanjutkan pembahasan dari Subbab 12.E dan menjadi landasan menuju Subbab 13.B. Merujuk Callister & Rethwisch (2018) Bab 6 mengenai prinsip uji kekerasan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji sampel tipis <code>0,8 mm</code> dengan Rockwell C standar sehingga hasilnya meleset akibat efek landasan.</p>
 </details>
@@ -1705,11 +1705,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika gambar menyebut <code>32-36 HRC</code>, lakukan pengujian langsung dalam <code>HRC</code>, bukan menguji <code>HB</code> lalu mengonversi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Baja yang terukur <code>300 HB</code> diperkirakan memiliki kekerasan sekitar <code>32 HRC</code> dan $\text{UTS} \approx 3{,}45 \times 300 = 1.035\text{ MPa}$. Latihan: Mengapa angka <code>15 HRC</code> tidak disarankan untuk diterima atau dikonversi? Jawaban: Karena berada di bawah batas bawah akurasi normal skala <code>HRC</code> (<code>20 HRC</code>); gunakan <code>HRB</code> atau <code>HB</code>.</p>
+  <p>Merujuk faktor estimasi pada Subbab 2.A, baja yang terukur <code>400 HB</code> diperkirakan memiliki kekerasan sekitar <code>43 HRC</code> dan $\text{UTS} \approx 3{,}45 \times 400 = 1.380\text{ MPa}$. Latihan: Mengapa angka <code>15 HRC</code> tidak disarankan untuk diterima atau dikonversi? Jawaban: Karena berada di bawah batas bawah akurasi normal skala <code>HRC</code> (<code>20 HRC</code>); gunakan <code>HRB</code> atau <code>HB</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup titik acuan ringkas; tabel penuh merujuk <code>ASTM E140</code>.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) lampiran tabel konversi kekerasan baja.</p>
+  <p>Melanjutkan pembahasan dari Subbab 13.A dan menjadi landasan menuju Subbab 13.C. Merujuk Totten (2006) lampiran tabel konversi kekerasan baja.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil konversi <code>HB</code> ke <code>HRC</code> seakurat pengukuran langsung untuk menolak atau meloloskan barang kritis.</p>
 </details>
@@ -1735,7 +1735,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rancangan statistik <code>AQL</code> ISO 2859 secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian rencana sampling dan inspeksi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 13.B dan menjadi landasan menuju Subbab 13.D. Merujuk ASM Handbook Vol. 4A (2013) bagian rencana sampling dan inspeksi.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menguji 1 buah komponen yang paling mudah diambil di tepi depan keranjang dan menganggap seluruh batch lulus.</p>
 </details>
@@ -1761,7 +1761,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mikroskopi elektron (<code>SEM/TEM</code>) maupun analisis <code>XRD</code>.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 1 tentang mikrostruktur dan analisis metalografi baja.</p>
+  <p>Melanjutkan pembahasan dari Subbab 13.C dan menjadi landasan menuju Subbab 13.E. Merujuk Krauss (2015) Bab 1 tentang mikrostruktur dan analisis metalografi baja.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan uji etsa <code>Nital</code> pada permukaan kasar tanpa pemolesan sehingga tidak ada struktur yang bisa diidentifikasi.</p>
 </details>
@@ -1787,7 +1787,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur audit pelanggan otomotif (<code>CQI-9</code>).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality Control and Troubleshooting</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 13.D dan menjadi landasan menuju Subbab 14.A. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality Control and Troubleshooting</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan <em>re-hardening</em> berulang kali tanpa memeriksa apakah sertifikat bahan bakunya ternyata salah grade.</p>
 </details>
@@ -1818,7 +1818,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan manual K3 resmi pabrik atau standar <code>NFPA 86</code>.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Safety in Heat Treating</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 13.E dan menjadi landasan menuju Subbab 14.B. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Safety in Heat Treating</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kelembapan atau genangan air di permukaan benda kerja sebelum dicelup ke bak oli atau garam panas.</p>
 </details>
@@ -1844,7 +1844,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar uji laboratorium kain tahan api tidak dibahas di buku pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian praktik keselamatan operator.</p>
+  <p>Melanjutkan pembahasan dari Subbab 14.A dan menjadi landasan menuju Subbab 14.C. Merujuk ASM Handbook Vol. 4A (2013) bagian praktik keselamatan operator.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka pintu tungku <code>900 °C</code> sambil berdiri tepat di depannya tanpa <em>face shield</em> dan perlindungan lengan.</p>
 </details>
@@ -1870,7 +1870,7 @@
   <h4>Batas Cakupan</h4>
   <p>Sistem pemadam otomatis <code>NFPA</code> untuk tangki industri besar diulas di panduan keselamatan pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian <em>Quench Oil Safety</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 14.B dan menjadi landasan menuju Subbab 14.D. Merujuk Totten (2006) bagian <em>Quench Oil Safety</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan benda kerja panas terendam sebagian saja di permukaan oli sehingga uap panas terus menyala di udara.</p>
 </details>
@@ -1896,7 +1896,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan mekanik <em>overhead crane</em> industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian penanganan material panas.</p>
+  <p>Melanjutkan pembahasan dari Subbab 14.C dan menjadi landasan menuju Subbab 14.E. Merujuk ASM Handbook Vol. 4A (2013) bagian penanganan material panas.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai benda kerja 'sudah dingin' hanya karena warnanya tidak lagi merah menyala.</p>
 </details>
@@ -1922,7 +1922,7 @@
   <h4>Batas Cakupan</h4>
   <p>Prosedur pemeliharaan tahunan tungku diulas di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) praktik operasi dan perawatan tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 14.D dan menjadi landasan menuju Subbab 15.A. Merujuk Totten (2006) praktik operasi dan perawatan tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pengecekan <em>safety interlock</em> pintu dan alarm gas karena mengejar target waktu produksi.</p>
 </details>
@@ -1953,7 +1953,7 @@
   <h4>Batas Cakupan</h4>
   <p>Neraca energi rinci tungku gas recuperative/regenerative dibahas di Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Energy Efficiency in Heat Treating</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 14.E dan menjadi landasan menuju Subbab 15.B. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Energy Efficiency in Heat Treating</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya memikirkan daya pemanas besar tanpa menimbang seberapa banyak panas hilang melalui segel pintu bocor.</p>
 </details>
@@ -1979,7 +1979,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi penjadwalan <em>ERP</em> pabrik multi-tungku.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) tentang efisiensi biaya operasi tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 15.A dan menjadi landasan menuju Subbab 15.C. Merujuk Totten (2006) tentang efisiensi biaya operasi tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan tungku produksi <code>500 kg</code> hanya untuk mengeraskan <code>2</code> buah poros kecil berulang kali.</p>
 </details>
@@ -2005,7 +2005,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan faktor pandang radiasi kompleks di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) praktik efisiensi operasi tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 15.B dan menjadi landasan menuju Subbab 15.D. Merujuk ASM Handbook Vol. 4A (2013) praktik efisiensi operasi tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka pintu tungku <code>850 °C</code> terlalu dini sementara operator masih mencari <em>tongs</em> atau membersihkan area lantai.</p>
 </details>
@@ -2031,7 +2031,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain bata tahan api bertingkat dibahas pada Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) bagian pemeliharaan tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 15.C dan menjadi landasan menuju Subbab 15.E. Merujuk Totten (2006) bagian pemeliharaan tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan celah pintu bocor berbulan-bulan lalu terus menaikkan konsumsi gas untuk mempertahankan suhu.</p>
 </details>
@@ -2057,7 +2057,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas akuntansi biaya pabrik secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality & Economics</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 15.D dan menjadi landasan menuju Subbab 16.A. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality & Economics</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda kalibrasi termokopel demi menghemat biaya kecil, namun akhirnya membayar mahal akibat satu batch besar gagal uji.</p>
 </details>
@@ -2081,13 +2081,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $T(^{\circ}\text{C}) = (T(^{\circ}\text{F}) - 32)\times 5/9$ dan $T(\text{K}) = T(^{\circ}\text{C}) + 273{,}15$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: Sebuah spesifikasi menulis <em>austenitizing</em> <code>1.550 °F</code> dan <em>tempering</em> <code>950 °F</code>. Konversikan keduanya ke °C (bulatkan ke bilangan bulat terdekat), lalu tentukan rentang toleransi <code>±10 °C</code> untuk <em>austenitizing</em> dan nilai Kelvin untuk <em>tempering</em>. <strong>Jawaban:</strong> $T_a = (1.550-32)\times 5/9 = 843\,^\circ\text{C}$ (rentang <code>833-853 °C</code>); $T_t = (950-32)\times 5/9 = 510\,^\circ\text{C} = 783\text{ K}$.</p>
+  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: Konversikan <code>1.100 °F</code> ke °C dan Kelvin! Jawaban: $(1.100-32)\times 5/9 = 593\,^\circ\text{C}$ dan $866\text{ K}$.</p>
+  <p>Hitung: Sebuah spesifikasi menulis <em>austenitizing</em> <code>1.550 °F</code> dan <em>tempering</em> <code>950 °F</code>. Konversikan keduanya ke °C (bulatkan ke bilangan bulat terdekat), lalu tentukan rentang toleransi <code>±10 °C</code> untuk <em>austenitizing</em> dan nilai Kelvin untuk <em>tempering</em>. <strong>Jawaban:</strong> $T_a = (1.550-32)\times 5/9 = 843\,^\circ\text{C}$ (rentang <code>833-853 °C</code>); $T_t = (950-32)\times 5/9 = 510\,^\circ\text{C} = 783\text{ K}$. Latihan mandiri: Konversikan <code>1.100 °F</code> ke °C dan Kelvin! Jawaban: $(1.100-32)\times 5/9 = 593\,^\circ\text{C}$ dan $866\text{ K}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Semua nilai dibulatkan ke bilangan bulat °C/K sesuai resolusi panel tungku.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) lampiran konversi suhu dan Krauss (2015).</p>
+  <p>Melanjutkan pembahasan dari Subbab 15.E dan menjadi landasan menuju Subbab 16.B. Merujuk Totten (2006) lampiran konversi suhu dan Krauss (2015).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengurangkan <code>32</code> sebelum mengalikan dengan <code>5/9</code> saat mengonversi Fahrenheit ke Celsius.</p>
 </details>
@@ -2106,13 +2106,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $t_s = (d_e/25) \times 60$ menit; $r_h = (T_2 - T_1)/t_{\text{heat}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: Poros baja <code>AISI 4140</code> berdiameter maksimum <code>62,5 mm</code> dipanaskan dari <code>25 °C</code> ke <code>845 °C</code> dalam <code>2 jam</code>. Hitung laju pemanasan rata-rata (<code>°C/jam</code>), estimasi waktu <em>soak</em> aturan praktis, dan total waktu sampai siap <em>quench</em>. <strong>Jawaban:</strong> $r_h = (845-25)/2 = 410\,^\circ\text{C/jam}$; $t_s = (62{,}5/25)\times 60 = 150\text{ menit} = 2{,}5\text{ jam}$; total waktu $= 2 + 2{,}5 = 4{,}5\text{ jam}$.</p>
+  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: Jika poros lain berdiameter <code>100 mm</code> dipanaskan dengan laju <code>200 °C/jam</code> dari <code>25 °C</code> ke <code>825 °C</code>, berapa total waktu hingga siap <em>quench</em>? Jawaban: Waktu naik $= 800/200 = 4\text{ jam}$; <em>soak</em> $= 100/25 = 4\text{ jam}$; total $= 8\text{ jam}$.</p>
+  <p>Hitung: Poros baja <code>AISI 4140</code> berdiameter maksimum <code>62,5 mm</code> dipanaskan dari <code>25 °C</code> ke <code>845 °C</code> dalam <code>2 jam</code>. Hitung laju pemanasan rata-rata (<code>°C/jam</code>), estimasi waktu <em>soak</em> aturan praktis, dan total waktu sampai siap <em>quench</em>. <strong>Jawaban:</strong> $r_h = (845-25)/2 = 410\,^\circ\text{C/jam}$; $t_s = (62{,}5/25)\times 60 = 150\text{ menit} = 2{,}5\text{ jam}$; total waktu $= 2 + 2{,}5 = 4{,}5\text{ jam}$. Latihan mandiri: Jika poros lain berdiameter <code>100 mm</code> dipanaskan dengan laju <code>200 °C/jam</code> dari <code>25 °C</code> ke <code>825 °C</code>, berapa total waktu hingga siap <em>quench</em>? Jawaban: Waktu naik $= 800/200 = 4\text{ jam}$; <em>soak</em> $= 100/25 = 4\text{ jam}$; total $= 8\text{ jam}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Verifikasi akhir di produksi tetap menggunakan termokopel beban bila muatan padat.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian aturan waktu <em>soaking</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 16.A dan menjadi landasan menuju Subbab 16.C. Merujuk ASM Handbook Vol. 4A (2013) bagian aturan waktu <em>soaking</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung waktu <em>soak</em> menggunakan diameter bahu kecil bukan diameter terbesar poros.</p>
 </details>
@@ -2131,13 +2131,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $\bar{H} = (H_1+H_2+H_3)/3$, $R_H = H_{\max} - H_{\min}$, dan $\text{UTS (MPa)} \approx 3{,}45 \times \bar{H}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: Hasil uji Brinell pada baja <em>normalized</em> <code>AISI 1045</code> adalah <code>202</code>, <code>208</code>, dan <code>214 HB</code> dengan syarat spesifikasi <code>190-220 HB</code>. Hitung rata-rata, rentang, status lulus, dan perkiraan <code>UTS</code>. <strong>Jawaban:</strong> $\bar{H} = 208\text{ HB}$; $R_H = 12\text{ HB}$; status <strong>LULUS</strong> (semua titik dalam <code>190-220 HB</code>); $\text{UTS} \approx 3{,}45 \times 208 = 718\text{ MPa}$.</p>
+  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: Hitung perkiraan <code>UTS</code> jika rata-rata uji adalah <code>260 HB</code>! Jawaban: $3{,}45 \times 260 = 897\text{ MPa}$.</p>
+  <p>Hitung: Hasil uji Brinell pada baja <em>normalized</em> <code>AISI 1045</code> adalah <code>202</code>, <code>208</code>, dan <code>214 HB</code> dengan syarat spesifikasi <code>190-220 HB</code>. Hitung rata-rata, rentang, status lulus, dan perkiraan <code>UTS</code>. <strong>Jawaban:</strong> $\bar{H} = 208\text{ HB}$; $R_H = 12\text{ HB}$; status <strong>LULUS</strong> (semua titik dalam <code>190-220 HB</code>); $\text{UTS} \approx 3{,}45 \times 208 = 718\text{ MPa}$. Latihan mandiri: Hitung perkiraan <code>UTS</code> jika rata-rata uji adalah <code>260 HB</code>! Jawaban: $3{,}45 \times 260 = 897\text{ MPa}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Faktor <code>3,45</code> hanya valid sebagai estimasi kasar baja karbon dan paduan rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 6.</p>
+  <p>Melanjutkan pembahasan dari Subbab 16.B dan menjadi landasan menuju Subbab 16.D. Merujuk Callister & Rethwisch (2018) Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan hasil rata-rata saja untuk meloloskan batch padahal salah satu titik berada jauh di luar batas toleransi.</p>
 </details>
@@ -2156,13 +2156,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $Q = m c_p \Delta T$ (<code>kJ</code>); $E (\text{kWh}) = Q (\text{kJ}) / 3.600$; $\eta = E_{\text{beban}}/E_{\text{meter}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: Beban <code>400 kg</code> baja ($c_p = 0{,}50\text{ kJ/kgK}$) dipanaskan dari <code>25 °C</code> ke <code>825 °C</code> ($\Delta T = 800\text{ K}$). Meteran listrik mencatat <code>160 kWh</code>. Hitung $Q_{\text{beban}}$ dalam <code>kWh</code>, efisiensi termal beban, dan energi spesifik <code>kWh/kg</code>. <strong>Jawaban:</strong> $Q = 400 \times 0{,}50 \times 800 = 160.000\text{ kJ}$; $E_{\text{beban}} = 160.000/3.600 \approx 44{,}4\text{ kWh}$; $\eta = 44{,}4/160 \times 100\% \approx 27{,}8\%$; $\text{SEC} = 160/400 = 0{,}40\text{ kWh/kg}$.</p>
+  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: Jika beban <code>200 kg</code> dipanaskan pada $\Delta T = 800\text{ K}$ dengan konsumsi meteran <code>120 kWh</code>, berapa efisiensi termalnya? Jawaban: $E_{\text{beban}} = 80.000/3.600 \approx 22{,}2\text{ kWh}$; $\eta = 22{,}2/120 \times 100\% \approx 18{,}5\%$.</p>
+  <p>Hitung: Beban <code>400 kg</code> baja ($c_p = 0{,}50\text{ kJ/kgK}$) dipanaskan dari <code>25 °C</code> ke <code>825 °C</code> ($\Delta T = 800\text{ K}$). Meteran listrik mencatat <code>160 kWh</code>. Hitung $Q_{\text{beban}}$ dalam <code>kWh</code>, efisiensi termal beban, dan energi spesifik <code>kWh/kg</code>. <strong>Jawaban:</strong> $Q = 400 \times 0{,}50 \times 800 = 160.000\text{ kJ}$; $E_{\text{beban}} = 160.000/3.600 \approx 44{,}4\text{ kWh}$; $\eta = 44{,}4/160 \times 100\% \approx 27{,}8\%$; $\text{SEC} = 160/400 = 0{,}40\text{ kWh/kg}$. Latihan mandiri: Pada siklus <em>tempering</em> beban <code>350 kg</code> dari <code>25 °C</code> ke <code>525 °C</code> ($\Delta T = 500\text{ K}$) dengan konsumsi meteran <code>80 kWh</code>, berapa efisiensi termalnya? Jawaban: $Q = 350 \times 0{,}50 \times 500 = 87.500\text{ kJ}$; $E_{\text{beban}} = 87.500/3.600 \approx 24{,}3\text{ kWh}$; $\eta = 24{,}3/80 \times 100\% \approx 30{,}4\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan nilai rata-rata kapasitas panas baja $c_p \approx 0{,}50\text{ kJ/kgK}$ untuk estimasi rekayasa cepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian efisiensi energi.</p>
+  <p>Melanjutkan pembahasan dari Subbab 16.C dan menjadi landasan menuju Subbab 16.E. Merujuk ASM Handbook Vol. 4A (2013) bagian efisiensi energi.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dengan <code>3.600</code> saat mengubah kilojoule menjadi kilowatt-jam.</p>
 </details>
@@ -2181,13 +2181,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus: $\Delta E_{\text{tahun}} = (\text{SEC}_1 - \text{SEC}_2) \times M_{\text{tahun}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung: Sebuah bengkel memproses <code>50.000 kg</code> baja per tahun. Dengan <em>batching</em> yang lebih baik, <code>SEC</code> turun dari <code>0,85 kWh/kg</code> menjadi <code>0,60 kWh/kg</code>. Jika tarif listrik Rp1.500/kWh, hitung penghematan energi dan biaya tahunan. <strong>Jawaban:</strong> $\Delta E = (0{,}85-0{,}60) \times 50.000 = 12.500\text{ kWh/tahun}$; penghematan biaya $= 12.500 \times 1.500 = \text{Rp}18.750.000\text{/tahun}$.</p>
+  <p>Langkah prosedur: (1) identifikasi seluruh besaran masukan beserta satuannya dari soal, (2) substitusikan nilai ke persamaan dasar terkait, (3) hitung hasil antara dengan ketelitian memadai, lalu (4) bulatkan sesuai resolusi alat/standar dan evaluasi terhadap batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: Jika produksi meningkat menjadi <code>80.000 kg/tahun</code> dengan selisih <code>SEC</code> yang sama, berapa penghematan kWh-nya? Jawaban: <code>20.000 kWh/tahun</code>.</p>
+  <p>Hitung: Sebuah bengkel memproses <code>50.000 kg</code> baja per tahun. Dengan <em>batching</em> yang lebih baik, <code>SEC</code> turun dari <code>0,85 kWh/kg</code> menjadi <code>0,60 kWh/kg</code>. Jika tarif listrik Rp1.500/kWh, hitung penghematan energi dan biaya tahunan. <strong>Jawaban:</strong> $\Delta E = (0{,}85-0{,}60) \times 50.000 = 12.500\text{ kWh/tahun}$; penghematan biaya $= 12.500 \times 1.500 = \text{Rp}18.750.000\text{/tahun}$. Latihan mandiri: Jika produksi meningkat menjadi <code>80.000 kg/tahun</code> dengan selisih <code>SEC</code> yang sama, berapa penghematan kWh-nya? Jawaban: <code>20.000 kWh/tahun</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi mutu dan keseragaman suhu tetap terjaga pada muatan yang lebih penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) tentang ekonomi operasi tungku.</p>
+  <p>Melanjutkan pembahasan dari Subbab 16.D dan menjadi landasan menuju Subbab 17.A. Merujuk Totten (2006) tentang ekonomi operasi tungku.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengejar <code>SEC</code> serendah mungkin dengan menumpuk beban terlalu padat hingga mutu batch jatuh.</p>
 </details>
@@ -2218,7 +2218,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan detail laju pendinginan di oli diulas di Buku 61.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 16 dan Bab 18 mengenai sifat baja <em>Q&T</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 16.E dan menjadi landasan menuju Subbab 17.B. Merujuk Krauss (2015) Bab 16 dan Bab 18 mengenai sifat baja <em>Q&T</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan <em>finish machining</em> sebelum <em>Q&T</em> sehingga toleransi bantalan meleset akibat distorsi.</p>
 </details>
@@ -2244,7 +2244,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>annealing</em> kontinu lini pabrik baja (<em>CAL</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Callister & Rethwisch (2018) Bab 7 dan Krauss (2015) Bab 12.</p>
+  <p>Melanjutkan pembahasan dari Subbab 17.A dan menjadi landasan menuju Subbab 17.C. Merujuk Callister & Rethwisch (2018) Bab 7 dan Krauss (2015) Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <em>full annealing</em> <code>900 °C</code> yang mahal dan memicu kerak tebal untuk pelat tipis hasil <em>cold drawing</em>.</p>
 </details>
@@ -2270,7 +2270,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar kode konstruksi <code>ASME/AWS</code> dirujuk sesuai kontrak proyek.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 17.B dan menjadi landasan menuju Subbab 17.D. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Stress-Relief</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengelas rangka kembali setelah pemesinan akhir selesai tanpa <em>stress relief</em> ulang.</p>
 </details>
@@ -2296,7 +2296,7 @@
   <h4>Batas Cakupan</h4>
   <p>Siklus <em>hardening</em> spesifik <code>52100</code> dibahas di Buku 61 dan 62.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 mengenai <em>Spheroidizing</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 17.C dan menjadi landasan menuju Subbab 17.E. Merujuk Krauss (2015) Bab 13 mengenai <em>Spheroidizing</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira baja <code>AISI 52100</code> cacat hanya karena sulit dibubut dalam kondisi belum di-<em>spheroidize</em>.</p>
 </details>
@@ -2322,7 +2322,7 @@
   <h4>Batas Cakupan</h4>
   <p>Studi kasus kegagalan kompleks retak/kelelahan dibahas lebih luas di cabang Pengujian Material.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) dan ASM Handbook Vol. 4A (2013) bagian <em>Troubleshooting</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 17.D dan menjadi landasan menuju Subbab 18.A. Merujuk Totten (2006) dan ASM Handbook Vol. 4A (2013) bagian <em>Troubleshooting</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung mengulang proses <em>Q&T</em> pada seluruh batch tanpa mencari penyebab ketidakseragaman awal.</p>
 </details>
@@ -2354,7 +2354,7 @@
   <h4>Batas Cakupan</h4>
   <p>Cakupan glosarium dibatasi pada istilah inti Buku 60.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) glosarium dan Callister & Rethwisch (2018).</p>
+  <p>Melanjutkan pembahasan dari Subbab 17.E dan menjadi landasan menuju Subbab 18.B. Merujuk ASM Handbook Vol. 4A (2013) glosarium dan Callister & Rethwisch (2018).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerjemahkan istilah <em>hardenability</em> menjadi sekadar 'kekerasan' sehingga menimbulkan salah tafsir spesifikasi.</p>
 </details>
@@ -2381,7 +2381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup istilah khusus tungku vakum tingkat lanjut (lihat Buku 69).</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Totten (2006) glosarium dan Krauss (2015).</p>
+  <p>Melanjutkan pembahasan dari Subbab 18.A dan menjadi landasan menuju Subbab 18.C. Merujuk Totten (2006) glosarium dan Krauss (2015).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan <em>soaking time</em> dengan <em>total furnace cycle time</em> pada lembar instruksi kerja.</p>
 </details>
@@ -2408,7 +2408,7 @@
   <h4>Batas Cakupan</h4>
   <p>Nilai suhu bersifat indikatif untuk baja karbon; baja paduan tinggi wajib merujuk lembar data pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015) Bab 13 & Bab 17 serta ASM Handbook Vol. 4A (2013).</p>
+  <p>Melanjutkan pembahasan dari Subbab 18.B dan menjadi landasan menuju Subbab 18.D. Merujuk Krauss (2015) Bab 13 & Bab 17 serta ASM Handbook Vol. 4A (2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamaratakan suhu <code>Ac3</code> baja karbon untuk baja tahan karat atau baja perkakas.</p>
 </details>
@@ -2434,7 +2434,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku umum untuk lini perlakuan panas skala kecil hingga menengah.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality Control</em>.</p>
+  <p>Melanjutkan pembahasan dari Subbab 18.C dan menjadi landasan menuju Subbab 18.E. Merujuk ASM Handbook Vol. 4A (2013) bagian <em>Quality Control</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pengisian lembar periksa dengan alasan sudah berpengalaman puluhan tahun.</p>
 </details>
@@ -2460,7 +2460,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penutup sintesis seri pengantar perlakuan panas.</p>
   <h4>Keterkaitan</h4>
-  <p>Merujuk Krauss (2015), Totten (2006), ASM Handbook Vol. 4A (2013), dan Callister & Rethwisch (2018).</p>
+  <p>Melanjutkan pembahasan dari Subbab 18.D dan menjadi landasan menuju penerapan di buku lanjutan seri ini. Merujuk Krauss (2015), Totten (2006), ASM Handbook Vol. 4A (2013), dan Callister & Rethwisch (2018).</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti belajar pada definisi umum tanpa melanjutkan ke parameter teknis pengerasan dan tempering di buku berikutnya.</p>
 </details>
