@@ -1091,7 +1091,7 @@
 <li>Komposisi aktual, keadaan austenit, dan data termodinamik atau kurva khusus paduan diperlukan untuk kuantifikasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam mô hình sederhana, a<sub>C</sub> = f<sub>C</sub>x<sub>C</sub>, dengan x<sub>C</sub> fraksi mol karbon dan f<sub>C</sub> koefisien aktivitas. Pada sistem paduan nyata, f<sub>C</sub> dipengaruhi suhu serta komposisi unsur lain; bentuk fraksi dan keadaan standar harus konsisten dengan data yang digunakan.</p>
+<p>Dalam model sederhana, a<sub>C</sub> = f<sub>C</sub>x<sub>C</sub>, dengan x<sub>C</sub> fraksi mol karbon dan f<sub>C</sub> koefisien aktivitas. Pada sistem paduan nyata, f<sub>C</sub> dipengaruhi suhu serta komposisi unsur lain; bentuk fraksi dan keadaan standar harus konsisten dengan data yang digunakan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Ukur atau dapatkan komposisi baja, tetapkan suhu austenitisasi, lalu gunakan basis data termodinamik atau kurva potensial karbon khusus mutu baja. Hitung a<sub>C</sub> atmosfer dari komposisi gas dan K<sub>p</sub>; konversi ke kadar karbon kesetimbangan memakai model yang sesuai untuk paduan tersebut. Jangan menerapkan faktor koreksi tunggal untuk seluruh baja Cr–Mn–Ni–Si. Jika data tidak tersedia, laporkan hasil sebagai aktivitas atau indeks atmosfer dan validasi C permukaan dengan spesimen uji.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1282,7 +1282,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk sel ideal, E = (RT/4F) ln(pO<sub>2,ref</sub>/pO<sub>2,sampel</sub>). Gunakan T dalam kelvin, tekanan parsial dalam satuan yang sama, dan ln sebagai logaritma natural. Langkah pemeriksaan: pastikan suhu aktual stabil; konfirmasi gas acuan yang ditetapkan pabrikan; periksa polaritas dan kondisi sambungan; kemudian bandingkan mV terukur dengan estimasi persamaan. Selisih tidak boleh langsung “dikoreksi” pada kontroler sebelum penyebabnya ditelusuri. Gas referensi, konstruksi probe, serta batas operasinya harus mengikuti dokumentasi pabrikan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Pada T = 1000 °C = 1273,15 K, pO<sub>2,ref</sub> = 0,2095 atm dan pO<sub>2,sampel</sub> = 0,0100 atm. Dengan konvensi di atas, E = (8,314462618 × 1273,15)/(4 × 96485,33212) × ln(20,95) = 0,0826 V, atau 82,6 mV. <strong>Latihan:</strong> Pada suhu sama, hitung E bila pO<sub>2,sampel</sub> = 0,0200 atm dan acuan tetap 0,2095 atm. <em>(Petunjuk/kunci: sekitar 64,5 mV.)</em></p>
+<p><strong>Contoh:</strong> Pada T = 1000 °C = 1273,15 K, pO<sub>2,ref</sub> = 0,2095 atm dan pO<sub>2,sampel</sub> = 0,0100 atm. Dengan konvensi di atas, E = (8,314462618 × 1273,15)/(4 × 96485,33212) × ln(20,95) = 0,0834 V, atau 83,4 mV. <strong>Latihan:</strong> Pada suhu sama, hitung E bila pO<sub>2,sampel</sub> = 0,0200 atm dan acuan tetap 0,2095 atm. <em>(Petunjuk/kunci: sekitar 64,4 mV.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas prinsip sel dan pemeriksaan kewajaran tegangan, bukan rancangan tungku, teori lengkap pembakaran, atau pelatihan K3 penuh. Pengoperasian tetap tunduk pada prosedur fasilitas dan ketentuan keselamatan yang relevan, termasuk [S3].</p>
 <h4>Keterkaitan</h4>
@@ -2250,7 +2250,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung kebutuhan kapasitas efektif, lalu tetapkan bobot faktor yang jumlahnya 1. Untuk pilihan <em>j</em>, hitung skor tertimbang <em>S</em><sub>j</sub> = jumlah dari (<em>w</em><sub>i</sub> × <em>s</em><sub>ij</sub>). Buat matriks terpisah untuk skenario produksi normal dan perubahan permintaan; dokumentasikan asumsi waktu siklus, pergantian resep, utilisasi, dan luas seluruh sel. Tolak pilihan yang gagal memenuhi batas wajib mutu, kapasitas, keselamatan, atau ruang sebelum membandingkan skornya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Pabrik memberi bobot volume 0,35, keragaman baja 0,30, fleksibilitas 0,20, dan jejak lantai 0,15. Skor batch berturut-turut 3, 5, 5, 2 menghasilkan 3,95. Skor kontinu 5, 3, 2, 4 menghasilkan 3,65. Dengan asumsi skor penilaian tersebut, batch unggul 0,30 poin, tetapi tetap harus lulus pemeriksaan kapasitas dan teknis. <strong>Latihan:</strong> Jika bobot keragaman diubah menjadi 0,40 dan bobot volume menjadi 0,25, hitung ulang skor dengan bobot lain tetap. <em>(Petunjuk/kunci: batch 4,15; kontinu 3,45.)</em></p>
+<p><strong>Contoh:</strong> Pabrik memberi bobot volume 0,35, keragaman baja 0,30, fleksibilitas 0,20, dan jejak lantai 0,15. Skor batch berturut-turut 3, 5, 5, 2 menghasilkan 3,85. Skor kontinu 5, 3, 2, 4 menghasilkan 3,65. Dengan asumsi skor penilaian tersebut, batch unggul 0,20 poin, tetapi tetap harus lulus pemeriksaan kapasitas dan teknis. <strong>Latihan:</strong> Jika bobot keragaman diubah menjadi 0,40 dan bobot volume menjadi 0,25, hitung ulang skor dengan bobot lain tetap. <em>(Petunjuk/kunci: batch 4,05; kontinu 3,45.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Bagian ini membatasi diri pada penyaringan keputusan konfigurasi; tidak merancang reaksi pembakaran, komposisi atmosfer, atau sistem keselamatan penuh. Persyaratan pyrometri dan keselamatan harus ditelaah terhadap dokumen yang berlaku dan desain fasilitas.</p>
 <h4>Keterkaitan</h4>
@@ -2328,7 +2328,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tetapkan batas peralatan dan periode observasi. Hitung <em>A</em>, susun Pareto waktu henti menurut penyebab, lalu urutkan komponen berdasarkan dampak pada keselamatan, mutu, dan produksi. Tetapkan tingkat stok, pemilik, masa pengadaan, dan jadwal inspeksi. Untuk kebutuhan kapasitas cadangan, bandingkan permintaan dengan kapasitas yang tersisa saat satu unit tidak tersedia; jangan menganggap dua tungku sebagai redundan jika keduanya berbagi utilitas atau sistem kendali yang sama-sama dapat gagal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Dalam bulan dengan 720 jam operasi terjadwal, tungku mengalami 18 jam henti tak terencana. Ketersediaan teramati = (720 − 18) / 720 = 702 / 720 = 0,975, atau 97,5%. Angka ini tidak mencakup penilaian mutu produk dan tidak membuktikan bahwa kapasitas cadangan mencukupi. <strong>Latihan:</strong> Jika pada bulan berikutnya waktu henti menjadi 12 jam dari 720 jam terjadwal, hitung ketersediaannya. <em>(Petunjuk/kunci: 98,33% jika dibulatkan dua angka desimal.)</em></p>
+<p><strong>Contoh:</strong> Dalam bulan dengan 600 jam operasi terjadwal, tungku mengalami 12 jam henti tak terencana. Ketersediaan teramati = (720 − 18) / 720 = 588 / 600 = 0,980, atau 98,0%. Angka ini tidak mencakup penilaian mutu produk dan tidak membuktikan bahwa kapasitas cadangan mencukupi. <strong>Latihan:</strong> Jika pada bulan berikutnya waktu henti menjadi 12 jam dari 600 jam terjadwal, hitung ketersediaannya. <em>(Petunjuk/kunci: 98,33% jika dibulatkan dua angka desimal.)</em></p>
 <h4>Batas Cakupan</h4>
 <p>Perhitungan ketersediaan sederhana tidak memodelkan distribusi kegagalan, kegagalan bersama, atau dampak mutu. Bagian ini bukan analisis bahaya atau prosedur perbaikan. Pekerjaan pada sistem pembakaran, atmosfer, dan interlock harus mengikuti desain, kompetensi, serta persyaratan keselamatan yang berlaku, termasuk [S3].</p>
 <h4>Keterkaitan</h4>
