@@ -7,9 +7,9 @@
 <h2>Daftar Pustaka Utama</h2>
 <ul>
 <li><strong>Goldstein et al. (2018)</strong> — Joseph I. Goldstein, Dale E. Newbury, Joseph R. Michael, Nicholas W. M. Ritchie, John Henry J. Scott &amp; David C. Joy, <em>Scanning Electron Microscopy and X-Ray Microanalysis</em>, 4th ed., Springer, New York, 2018, ISBN 978-1-4939-6674-5.</li>
-<li><strong>Williams &amp;amp; Carter (2009)</strong> — David B. Williams &amp; C. Barry Carter, <em>Transmission Electron Microscopy: A Textbook for Materials Science</em>, 2nd ed., Springer, New York, 2009, ISBN 978-0-387-76500-6.</li>
+<li><strong>Williams &amp; Carter (2009)</strong> — David B. Williams &amp; C. Barry Carter, <em>Transmission Electron Microscopy: A Textbook for Materials Science</em>, 2nd ed., Springer, New York, 2009, ISBN 978-0-387-76500-6.</li>
 <li><strong>ASM Handbook Vol. 10 (2019)</strong> — S. Lee Semiatin et al. (Ed.), <em>ASM Handbook, Volume 10: Materials Characterization</em>, ASM International, Materials Park, OH, 2019, ISBN 978-1-62708-181-8.</li>
-<li><strong>Eaton &amp;amp; West (2010)</strong> — Peter Eaton &amp; Paul West, <em>Atomic Force Microscopy</em>, Oxford University Press, Oxford, 2010, ISBN 978-0-19-957045-4.</li>
+<li><strong>Eaton &amp; West (2010)</strong> — Peter Eaton &amp; Paul West, <em>Atomic Force Microscopy</em>, Oxford University Press, Oxford, 2010, ISBN 978-0-19-957045-4.</li>
 <li><strong>ASTM E1508-12a (2019)</strong> — ASTM International, <em>ASTM E1508-12a(2019): Standard Guide for Quantitative Analysis by Energy-Dispersive Spectroscopy</em>, West Conshohocken, PA, 2019.</li>
 </ul>
 
@@ -502,7 +502,7 @@
 <p><strong>Catatan:</strong> Konteks Bab 7 (Fisika Sinar-X Karakteristik dan Detektor EDS): Menegaskan batas Buku 51 vs analisis kimia ruah Buku 55.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengetahui kapan <code>EDS</code> dapat mendeteksi jejak unsur dan mengapa unsur sangat ringan tidak tampak.</p>
-<h4>Poin bahasan</h4><p>Kepekaan <code>EDS</code> tidak sama dengan <code>ICP-OES</code> atau <code>WDS</code>. Batas deteksi praktisnya berkisar <strong><code>0,1–0,5 wt%</code></strong> untuk unsur sedang hingga berat, dan lebih buruk untuk unsur ringan (<code>C, N, O</code>). <strong><code>H</code>, <code>He</code>, dan <code>Li</code></strong> pada dasarnya tidak dapat diukur oleh <code>EDS</code> konvensional (<em>windowed</em>).</p>
+<h4>Poin bahasan</h4><p>Kepekaan <code>EDS</code> tidak sama dengan <code>ICP-OES</code> atau <code>WDS</code>. Batas deteksi praktisnya berkisar <strong><code>0,1–0,5 wt%</code></strong> untuk unsur sedang hingga berat, dan lebih buruk untuk unsur ringan (<code>C, N, O</code>). <strong><code>H</code>, <code>He</code>, dan <code>Li</code></strong> tidak dapat dideteksi oleh <code>EDS</code> konvensional berjendela (<em>windowed</em>) karena energi foton sinar-X terlalu rendah.</p>
 <h4>Definisi &amp; notasi</h4><p>Batas deteksi praktis <code>EDS</code>: <strong><code>~0,1–0,5 wt%</code></strong> (bukan <code>ppm</code>!) (Goldstein et al., 2018).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Jangan memakai <code>EDS</code> untuk memeriksa kadar jejak <code>P/S = 0,015%</code> di baja. 2. Gunakan <strong>ICP/OES</strong> (Buku 55) untuk unsur jejak <code>ppm</code> dan <strong>EELS/SIMS</strong> untuk <code>Li</code>.</p>
 <h4>Contoh &amp; latihan</h4><p>Spesifikasi baja struktural membatasi <code>S ≤ 0,035 wt%</code>. Karena angka ini <strong><code>10×</code> di bawah <code>LOD</code> <code>EDS</code></strong>, absennya puncak <code>S</code> pada spektrum <code>EDS</code> <strong>bukan</strong> bukti baja bebas sulfur! Latihan: mengapa analisis akurat kadar <strong>karbon (<code>C</code>)</strong> pada baja dengan <code>EDS</code> sangat sulit? Jawaban: energi <code>C Kα</code> sangat rendah (<code>0,28 keV</code>), mudah terserap, serta tercemar lapisan hidrokarbon vakum.</p>
@@ -768,7 +768,7 @@
 <h4>Poin bahasan</h4><p>Dengan menarik <em>intermediate lens</em> ke bidang fokus belakang, TEM langsung menampilkan pola <strong><code>SAED</code></strong> dari area kecil (<code>&lt; 1 μm</code>). <strong>Pola titik teratur</strong> menandakan kristal tunggal; <strong>cincin tajam konsentris</strong> menandakan polikristal nano; <strong>halo lebar kabur</strong> menandakan material amorf (kaca/polimer).</p>
 <h4>Definisi &amp; notasi</h4><p>Hubungan jari-jari cincin difraksi <code>R</code> ke jarak antar-bidang <code>d_hkl</code>: <code>R · d_hkl = L · λ</code> (<code>camera constant</code>) (Williams &amp; Carter, 2009).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Kalibrasi <code>L · λ</code> memakai standar emas (<code>Au</code>) atau silikon. 2. Ukur jari-jari cincin <code>R</code> atau jarak titik <code>R</code>. 3. Hitung <code>d_hkl</code> dan cocokkan ke kartu kristal (mis. <code>ICDD</code>).</p>
-<h4>Contoh &amp; latihan</h4><p>Jika <code>L · λ = 2,00 nm·cm</code> dan cincin terdalam terukur <code>R = 0,98 cm</code>, maka <code>d_hkl = 2,00 / 0,98 = 2,04 Å</code> (cocok dengan bidang <code>Fe (110)</code>!). Latihan: bagaimana tampilan <code>SAED</code> lapisan karbon amorf pendukung <em>grid</em>? Jawaban: lingkaran halo samar yang kabur tanpa cincin tajam.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika <code>L · λ = 2,00 Å·cm</code> dan cincin terdalam terukur <code>R = 0,98 cm</code>, maka <code>d_hkl = 2,00 / 0,98 = 2,04 Å</code> (cocok dengan bidang <code>Fe (110)</code>!). Latihan: bagaimana tampilan <code>SAED</code> lapisan karbon amorf pendukung <em>grid</em>? Jawaban: lingkaran halo samar yang kabur tanpa cincin tajam.</p>
 <h4>Batas Cakupan</h4><p>Kemampuan kristalografi nano yang tak tertandingi SEM.</p>
 <h4>Keterkaitan</h4><p>Pelengkap mikro bagi XRD makro (Buku 55).</p>
 <h4>Kesalahan umum</h4><p>Membaca pola <code>SAED</code> dari area terlalu tebal sehingga dipenuhi sinyal hamburan ganda tak tajam.</p>
