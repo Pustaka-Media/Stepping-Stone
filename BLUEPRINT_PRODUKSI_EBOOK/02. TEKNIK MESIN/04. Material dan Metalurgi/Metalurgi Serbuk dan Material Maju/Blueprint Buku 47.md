@@ -868,7 +868,7 @@
   <h4>Poin bahasan</h4><p>Untuk komponen kritis seperti rel dan implan, nilai kekuatan tarik tinggi harus didampingi ketangguhan retak memadai agar tidak patah mendadak. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>ASTM E8 (tarik); ASTM E23 (Charpy); ASTM E399 (K_Ic).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih geometri spesimen standar sesuai tebal produk. 2. Laporkan suhu uji dan arah orientasi spesimen (L/T).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengukuran K_Ic memastikan ukuran retak kritis a_c = (K_Ic / [Y×sigma])^2 / pi masih cukup besar agar dapat dideteksi saat inspeksi berkala. Contoh terhitung: untuk K_Ic = 50 MPa·m^1/2, sigma = 400 MPa, dan Y = 1,12, diperoleh a_c = (50 / [1,12 × 400])^2 / pi = (0,1116)^2 / 3,1416 ≈ 0,00397 m (3,97 mm). Hitung a_c apabila tegangan kerja dinaikkan menjadi 500 MPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengukuran K_Ic memastikan ukuran retak kritis a_c = (K_Ic / [Y×sigma])^2 / pi masih cukup besar agar dapat dideteksi saat inspeksi berkala. Contoh terhitung: untuk K_Ic = 50 MPa·m^1/2, sigma = 400 MPa, dan Y = 1,12, diperoleh a_c = (50 / [1,12 × 400])^2 / pi = (0,1116)^2 / 3,1416 ≈ 0,003965 m (3,96 mm). Hitung a_c apabila tegangan kerja dinaikkan menjadi 500 MPa.</p>
   <h4>Batas Cakupan</h4><p>Pengantar parameter uji standar; kalibrasi alat dibahas di Buku 48.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 11C secara kuantitatif.</p>
   <h4>Kesalahan umum</h4><p>Mengira ketangguhan Charpy selalu berbanding lurus dengan elongasi tarik.</p>
@@ -1270,7 +1270,7 @@
   <h4>Poin bahasan</h4><p>Pembaca diminta memadukan metode seleksi Ashby, pemilihan material ruah/permukaan, identifikasi mode gagal, dan daftar uji kualifikasi standar. (Ashby, 2016)</p>
   <h4>Definisi &amp; notasi</h4><p>Studi kasus evaluasi mandiri menyeluruh.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih satu komponen kritis (misal cakram rem kereta cepat atau katup turbin uap). 2. Tetapkan dua kendala wajib, satu indeks kinerja, satu kandidat utama + pelapis, mode gagal utama, dan dua metode NDT/uji verifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada fluks panas q = 1,2 MW/m^2, tebal t = 250 mikrometer (2,5×10^-4 m), dan k = 1,5 W/(m·K), diperoleh Delta T = (1,2×10^6 × 2,5×10^-4) / 1,5 = 200 °C (memenuhi target tepat di batas desain). Hitung tebal minimum apabila target penurunan suhu dinaikkan menjadi 240 °C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung (penerapan lanjut Bab 6A): pada fluks q = 1,2 MW/m^2, k = 1,5 W/(m·K), dan target Delta T = 240 °C, tebal minimum top coat adalah t = (240 × 1,5) / 1,2×10^6 = 3,0×10^-4 m (300 mikrometer). Hitung tebal minimum bila k berhasil diturunkan menjadi 1,2 W/(m·K).</p>
   <h4>Batas Cakupan</h4><p>Penutup keseluruhan Buku 47.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 47.</p>
   <h4>Kesalahan umum</h4><p>Memberi rekomendasi material tunggal tanpa memikirkan risiko kegagalan dan metode verifikasinya.</p>
