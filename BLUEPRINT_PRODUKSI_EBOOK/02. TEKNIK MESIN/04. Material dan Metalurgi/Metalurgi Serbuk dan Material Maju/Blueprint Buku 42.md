@@ -18,7 +18,7 @@
   <li>Bab 12: Aplikasi Biomedis dan Implan Ortopedi Paduan Titanium</li>
   <li>Bab 13: Aplikasi Dirgantara, Otomotif Performa, dan Struktur Ringan</li>
   <li>Bab 14: Keterbatasan Manufaktur: Pemesinan dan Pembentukan</li>
-  <li>Bab 15: Metalurgi Serbuk dan Manufaktur Aditif Titanium & Aluminium</li>
+  <li>Bab 15: Metalurgi Serbuk dan Manufaktur Aditif Titanium &amp; Aluminium</li>
   <li>Bab 16: Analisis Biaya, Keberlanjutan, dan Ekonomi Seleksi Material</li>
   <li>Bab 17: Inspeksi, Pengujian, dan Verifikasi Mutu Komponen</li>
   <li>Bab 18: Sintesis: Matriks Seleksi dan Keputusan Desain Terpadu</li>
@@ -732,7 +732,7 @@
   <p><strong>Catatan:</strong> Mengapa Al 7075-T6 sulit dilas fusi secara struktural.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penyebab retak pembekuan (hot cracking) dan pelunakan HAZ pada seri 7xxx.</p>
-  <h4>Poin bahasan</h4><p>Rentang suhu pembekuan lebar dan eutektik titik lebur rendah membuat Al 7075 sangat rentan hot cracking. Panas las juga melarutkan atau melakukan overaging presipitat di HAZ sehingga kekuatan sambungan jatuh drastis (Callister & Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Rentang suhu pembekuan lebar dan eutektik titik lebur rendah membuat Al 7075 sangat rentan hot cracking. Panas las juga melarutkan atau melakukan overaging presipitat di HAZ sehingga kekuatan sambungan jatuh drastis (Kalpakjian &amp; Schmid, 2021, Bab 30–32).</p>
   <h4>Definisi &amp; notasi</h4><p>Retak pembekuan (hot cracking); pelunakan HAZ; las fusi vs solid-state.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hindari las busur konvensional untuk struktur primer Al 7075. 2. Gunakan baut/keling, perekat struktural, atau FSW. 3. Bila terpaksa las fusi, lakukan perlakuan panas penuh ulang pasca-las.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rangka sepeda balap yang dilas TIG memakai Al 6061 atau 7005 yang ramah las — bukan Al 7075-T6. Latihan: Sebutkan dua alasan metalurgi mengapa HAZ las Al 7075-T6 jauh lebih lemah dari logam induknya.</p>
@@ -745,7 +745,7 @@
   <p><strong>Catatan:</strong> Menyambung seri 7xxx dan Al-Li tanpa peleburan logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip FSW dan keunggulannya terhadap porositas dan kekuatan sambungan.</p>
-  <h4>Poin bahasan</h4><p>FSW memakai tool berputar yang menghasilkan panas gesek hingga logam bersifat plastis tanpa pernah mencair (solid-state). Tanpa pencairan, retak pembekuan, porositas hidrogen, dan oksidasi parah pada Al 7075 serta Al-Li 2195 dapat dihindari (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>FSW memakai tool berputar yang menghasilkan panas gesek hingga logam bersifat plastis tanpa pernah mencair (solid-state). Tanpa pencairan, retak pembekuan, porositas hidrogen, dan oksidasi parah pada Al 7075 serta Al-Li 2195 dapat dihindari (Kalpakjian &amp; Schmid, 2021, Bab 30–32).</p>
   <h4>Definisi &amp; notasi</h4><p>FSW (solid-state joining); stir zone; TMAZ (Thermo-Mechanically Affected Zone).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan geometri mendukung gaya tekan aksial tinggi dan backing anvil. 2. Optimalkan kecepatan putar dan laju maju untuk mencegah cacat tunnel. 3. Pertimbangkan aging pasca-las untuk memulihkan kekuatan HAZ.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki propelan roket berbahan Al-Li 2195 disambung memakai FSW sehingga menghasilkan sambungan kuat dan bebas porositas dibanding las fusi. Latihan: Mengapa porositas gas jauh lebih jarang pada las FSW?</p>
@@ -758,7 +758,7 @@
   <p><strong>Catatan:</strong> Mengapa sedikit oksigen atau nitrogen di zona las membuat sambungan titanium retas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan warna oksida indikator kualitas perisai gas inert dan kebutuhan trailing/backing shield.</p>
-  <h4>Poin bahasan</h4><p>Titanium cair dan panas (>400 °C) segera menyerap O₂, N₂, dan H₂ dari udara. Pengelasan wajib memakai argon/helium kemurnian tinggi lewat trailing shield dan backing purge hingga mendingin di bawah ~300–400 °C (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Titanium cair dan panas (>400 °C) segera menyerap O₂, N₂, dan H₂ dari udara. Pengelasan wajib memakai argon/helium kemurnian tinggi lewat trailing shield dan backing purge hingga mendingin di bawah ~300–400 °C (Kalpakjian &amp; Schmid, 2021, Bab 30–32).</p>
   <h4>Definisi &amp; notasi</h4><p>Trailing shield; backing purge; indikator warna las (perak = baik, biru/putih = terkontaminasi).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bersihkan zona sambung dari minyak dan oksida. 2. Alirkan gas argon di depan, belakang, dan jalur dingin. 3. Tolak las bila berwarna biru tua/abu-abu/putih kapur karena getas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sambungan pipa Ti-6Al-4V berwarna putih kapur menandakan kegagalan perisai argon sehingga retak getas hampir pasti terjadi pada layanan siklik. Latihan: Mengapa gas nozzle standar las baja tidak cukup melindungi las titanium?</p>
@@ -771,7 +771,7 @@
   <p><strong>Catatan:</strong> Pilihan penyambungan paling andal untuk struktur Al 7xxx dan rakitan hibrida Al–Ti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi bearing stress dan jarak tepi pada rakitan pelat tipis.</p>
-  <h4>Poin bahasan</h4><p>Sambungan baut/keling dominan untuk Al 7075 dan hibrida Al–Ti. Hindari kegagalan bearing, shear-out, serta korosi galvanik dengan sealant basah dan jarak tepi e/D ≥ 2 (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Sambungan baut/keling dominan untuk Al 7075 dan hibrida Al–Ti. Hindari kegagalan bearing, shear-out, serta korosi galvanik dengan sealant basah dan jarak tepi e/D ≥ 2 (Kalpakjian &amp; Schmid, 2021, Bab 30–32).</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan tumpu σ_b = F / (D·t); jarak tepi minimum e/D ≥ 2; Hi-Lok / titanium fastener.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung σ_b = F / (D · t). 2. Periksa jarak tepi e ≥ 2D dan jarak antar-lubang ≥ 4D. 3. Terapkan wet installation memakai sealant penyekat elektrolit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat Al 7075 tebal 4 mm berlubang baut D = 6 mm menerima gaya geser F = 10 kN menghasilkan σ_b = 10.000/(6×4) = 416,7 MPa dengan jarak tepi minimum e ≥ 12 mm. Latihan: Hitung σ_b bila pelat dipertebal menjadi 6 mm.</p>
@@ -784,7 +784,7 @@
   <p><strong>Catatan:</strong> Metode penyatuan struktur titanium berongga kompleks tanpa baut maupun cairan las.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip dasar SPF/DB pada lembaran Ti-6Al-4V.</p>
-  <h4>Poin bahasan</h4><p>Pada ~900–925 °C dengan laju regangan sangat lambat, lembaran Ti-6Al-4V berbutir halus dapat meregang superplastis ratusan persen. Dikombinasikan dengan diffusion bonding vakum, terbentuk struktur sandwich berongga ringan dan kaku (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Pada ~900–925 °C dengan laju regangan sangat lambat, lembaran Ti-6Al-4V berbutir halus dapat meregang superplastis ratusan persen. Dikombinasikan dengan diffusion bonding vakum, terbentuk struktur sandwich berongga ringan dan kaku (Kalpakjian &amp; Schmid, 2021, Bab 30–32).</p>
   <h4>Definisi &amp; notasi</h4><p>SPF (Superplastic Forming); DB (Diffusion Bonding); wide-chord hollow fan blade.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan lembaran Ti-6Al-4V berbutir halus (&lt;10 μm). 2. Terapkan stop-off maskant di area tak menyatu. 3. Tekan dengan argon panas untuk membentuk dan menyatukan antarmuka padat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Wide-chord hollow fan blade mesin turbofan dibuat lewat SPF/DB untuk memangkas massa dan sambungan baut. Latihan: Mengapa SPF/DB menarik di dirgantara meski biaya perkakasnya tinggi?</p>
@@ -942,7 +942,7 @@
   <p><strong>Catatan:</strong> Tiga musuh utama pemotongan titanium: panas terjebak, work hardening, dan spring-back.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan strategi pemesinan CNC aman dan ekonomis untuk Ti-6Al-4V.</p>
-  <h4>Poin bahasan</h4><p>Karena konduktivitas termal rendah (~6,7 W/(m·K)), panas pemotongan terkonsentrasi di ujung pahat. Bersama reaktivitas kimia terhadap karbida dan work hardening, kecepatan potong Ti-6Al-4V dijaga rendah (~40–60 m/min) dengan pendingin bertekanan tinggi (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Karena konduktivitas termal rendah (~6,7 W/(m·K)), panas pemotongan terkonsentrasi di ujung pahat. Bersama reaktivitas kimia terhadap karbida dan work hardening, kecepatan potong Ti-6Al-4V dijaga rendah (~40–60 m/min) dengan pendingin bertekanan tinggi (Kalpakjian &amp; Schmid, 2021, Bab 21–23).</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan potong V_c (m/min); feed per tooth f_z (mm/z); pendingin tekanan tinggi; climb milling.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pahat karbida tajam dan kaku dengan overhang minimal. 2. Jaga V_c rendah (40–60 m/min) tetapi f_z stabil (0,05–0,15 mm/z). 3. Alirkan pendingin HP kontinu tanpa terputus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Endmill karbida Ø10 mm pada V_c = 50 m/min memerlukan putaran spindel N = (1.000 × 50)/(π × 10) ≈ 1.592 RPM — jauh lebih pelan dibanding aluminium. Latihan: Jelaskan bahaya menghentikan aliran pendingin di tengah pemotongan Ti-6Al-4V.</p>
@@ -955,7 +955,7 @@
   <p><strong>Catatan:</strong> Tantangan utama Al 7075 bukanlah keausan pahat melainkan pelengkungan tegangan sisa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan strategi pemesinan simetris guna mencegah distorsi komponen CNC aluminium.</p>
-  <h4>Poin bahasan</h4><p>Al 7075 sangat mudah dipotong pada kecepatan tinggi. Masalah utamanya ialah pelepasan tegangan sisa rolling/quenching saat >80% massa dibuang, yang melengkungkan rib tipis. Pencegahannya memakai pelat -T651, pemesinan simetris dua sisi, dan finishing terpisah (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Al 7075 sangat mudah dipotong pada kecepatan tinggi. Masalah utamanya ialah pelepasan tegangan sisa rolling/quenching saat >80% massa dibuang, yang melengkungkan rib tipis. Pencegahannya memakai pelat -T651, pemesinan simetris dua sisi, dan finishing terpisah (Kalpakjian &amp; Schmid, 2021, Bab 21–23).</p>
   <h4>Definisi &amp; notasi</h4><p>Pembuangan massa simetris; high-speed machining (HSM); tegangan sisa bulk.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih stok stress-relieved (-T651 / -T7451). 2. Lakukan roughing merata sisi atas dan bawah bergantian. 3. Sisakan kelonggaran finishing 0,5–1,0 mm pasca-relaksasi penjepit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bingkai optik tipis Al 7075-T651 di-rough dua sisi hingga sisa 1 mm, dilepas agar tegangan rileks, lalu di-finish ringan. Latihan: Mengapa membuang habis satu sisi pocket dalam terlebih dahulu sering melengkungkan pelat?</p>
@@ -968,7 +968,7 @@
   <p><strong>Catatan:</strong> Tebal dinding, rasio kedalaman lubang, radius sudut dalam, dan toleransi realistis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan aturan geometri DFM guna menekan biaya pemesinan Ti-6Al-4V.</p>
-  <h4>Poin bahasan</h4><p>Aturan DFM praktis titanium meliputi: tebal dinding ≥ 1,0–1,5 mm, rasio kedalaman lubang buntu L/D ≤ 5:1, radius sudut dalam pocket ≥ 1,0 mm, serta membatasi toleransi ketat (±0,01 mm) hanya pada fitur fungsional (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Aturan DFM praktis titanium meliputi: tebal dinding ≥ 1,0–1,5 mm, rasio kedalaman lubang buntu L/D ≤ 5:1, radius sudut dalam pocket ≥ 1,0 mm, serta membatasi toleransi ketat (±0,01 mm) hanya pada fitur fungsional (Kalpakjian &amp; Schmid, 2021, Bab 21–23).</p>
   <h4>Definisi &amp; notasi</h4><p>Tebal dinding minimum; rasio L/D lubang; radius corner internal; toleransi fungsional.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ubah lubang buntu dalam menjadi lubang tembus bila mungkin. 2. Perbesar radius sudut dalam agar pahat lebih kaku masuk. 3. Hindari kontur 5-sumbu dekoratif non-fungsional.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memperbesar radius pojok pocket dari 0,5 mm ke 2,0 mm memungkinkan endmill berdiameter 4× lebih besar sehingga waktu siklus turun tajam. Latihan: Sebutkan tiga fitur desain yang paling cepat melambungkan harga CNC Ti-6Al-4V.</p>
@@ -981,7 +981,7 @@
   <p><strong>Catatan:</strong> Risiko kebakaran serpihan titanium (Class D fire) dan debu aluminium.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan prosedur keselamatan bengkel saat menangani serpihan dan debu Ti atau Al.</p>
-  <h4>Poin bahasan</h4><p>Serpihan tipis dan debu titanium mudah terbakar dan bereaksi hebat dengan air/CO₂ biasa bila aktif menyala. Bengkel wajib memakai APAR Kelas D (serbuk kering khusus logam) dan vakum basah untuk debu gerinda (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Serpihan tipis dan debu titanium mudah terbakar dan bereaksi hebat dengan air/CO₂ biasa bila aktif menyala. Bengkel wajib memakai APAR Kelas D (serbuk kering khusus logam) dan vakum basah untuk debu gerinda (NFPA 484, 2022).</p>
   <h4>Definisi &amp; notasi</h4><p>Kebakaran logam Kelas D; larangan pemadam air/CO₂ pada api titanium; manajemen debu aluminium.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bersihkan serpihan berkala dan simpan di drum logam tertutup. 2. Sediakan APAR Kelas D dekat mesin. 3. Jaga aliran pendingin agar serpihan tetap dingin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menyiram api serpihan titanium dengan air justru memecah uap air menjadi hidrogen dan memicu ledakan percikan; wajib memakai media Kelas D atau pasir kering. Latihan: Mengapa debu halus gerinda aluminium juga berisiko meledak?</p>
@@ -994,7 +994,7 @@
   <p><strong>Catatan:</strong> Mengapa penekukan dingin pelat Ti-6Al-4V dan Al 7075-T6 menuntut radius besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kecenderungan spring-back dari rasio σ_y/E.</p>
-  <h4>Poin bahasan</h4><p>Besar spring-back elastis sebanding dengan σ_y/E. Karena Ti-6Al-4V anil (0,0077) dan Al 7075-T6 (0,0070) jauh melampaui baja lunak (0,00125), penekukan membutuhkan over-bending besar atau pembentukan di kondisi -O/-W sebelum aging (Al 7075) (Callister &amp; Rethwisch, 2018, §11.3).</p>
+  <h4>Poin bahasan</h4><p>Besar spring-back elastis sebanding dengan σ_y/E. Merujuk pada hasil perhitungan ε_y = σ_y/E di Bab 13D, Ti-6Al-4V anil (0,0077) dan Al 7075-T6 (0,0070) jauh melampaui baja lunak (0,00125), penekukan membutuhkan over-bending besar atau pembentukan di kondisi -O/-W sebelum aging (Al 7075) (Kalpakjian &amp; Schmid, 2021, Bab 16).</p>
   <h4>Definisi &amp; notasi</h4><p>Spring-back; rasio σ_y/E; pembentukan kondisi lunak (-O/-W) lalu aging.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi radius tekuk minimum dari lembar data. 2. Terapkan over-bending kompensasi spring-back. 3. Untuk Al 7075 kompleks, bentuk pada kondisi -O/-W lalu selesaikan T6.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penekukan siku 90° pelat Al 7075-T6 tebal 2 mm beradius terlalu kecil (&lt;6–8 mm) meretakkan serat luar sehingga dibentuk dalam kondisi -O lalu di-aging. Latihan: Urutkan besar spring-back dari kecil ke besar: baja lunak, Al 7075-T6, Ti-6Al-4V.</p>
@@ -1005,7 +1005,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 15: Metalurgi Serbuk dan Manufaktur Aditif Titanium & Aluminium</h2></summary>
+<summary><h2>Bab 15: Metalurgi Serbuk dan Manufaktur Aditif Titanium &amp; Aluminium</h2></summary>
 <p><strong>Catatan:</strong> Solusi near-net-shape untuk memangkas buy-to-fly ratio dan biaya serpihan.</p>
   <details>
   <summary><h3>A. Motivasi metalurgi serbuk (PM): memangkas buy-to-fly ratio</h3></summary>
@@ -1025,7 +1025,7 @@
   <p><strong>Catatan:</strong> Cetak 3D logam lapis demi lapis untuk geometri berongga, lattice, dan implan personal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan mikrostruktur, kekasaran permukaan, dan tegangan sisa antara LPBF dan EBM.</p>
-  <h4>Poin bahasan</h4><p>LPBF memakai laser di atmosfer argon (pendinginan ~10⁶ K/s → martensit α' halus, resolusi tinggi, tegangan sisa tarik tinggi). EBM memakai berkas elektron dalam vakum suhu alas tinggi (~650–700 °C → tegangan sisa rendah, struktur α+β halus, permukaan lebih kasar) (Ashby, 2016, Bab 7).</p>
+  <h4>Poin bahasan</h4><p>LPBF memakai laser di atmosfer argon (pendinginan ~10⁶ K/s → martensit α' halus, resolusi tinggi, tegangan sisa tarik tinggi). EBM memakai berkas elektron dalam vakum suhu alas tinggi (~650–700 °C → tegangan sisa rendah, struktur α+β halus, permukaan lebih kasar) (Gibson dkk., 2021, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p>LPBF; EBM; suhu alas (bed temp) vs tegangan sisa.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih LPBF untuk detail halus; EBM untuk komponen masif rendah tegangan sisa. 2. Rancang support structure pembuang panas. 3. Lakukan stress-relief sebelum memotong dari build plate.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Implan pinggul berstruktur lattice mikro dibuat dengan LPBF/EBM sesuai anatomi CT-scan pasien. Latihan: Mengapa Ti-6Al-4V hasil LPBF wajib di-stress-relief sebelum dilepas dari build plate?</p>
@@ -1038,7 +1038,7 @@
   <p><strong>Catatan:</strong> Meningkatkan umur fatik komponen cor atau cetak 3D mendekati material tempa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan efek suhu tinggi dan tekanan argon isostatik terhadap rongga internal.</p>
-  <h4>Poin bahasan</h4><p>HIP memanaskan komponen titanium (~900–920 °C) di bawah tekanan argon merata (~100 MPa) selama 2–4 jam untuk menutup porositas gas tertutup secara difusi dan deformasi plastis (Ashby, 2016, Bab 7).</p>
+  <h4>Poin bahasan</h4><p>HIP memanaskan komponen titanium (~900–920 °C) di bawah tekanan argon merata (~100 MPa) selama 2–4 jam untuk menutup porositas gas tertutup secara difusi dan deformasi plastis (ASTM F3001, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>HIP; tekanan isostatik (~100 MPa); porositas tertutup vs terbuka.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan rongga tidak terhubung terbuka ke permukaan luar. 2. Jalankan siklus di daerah α+β (di bawah T_β). 3. Verifikasi dengan CT-scan atau metalografi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pasca-HIP, kepadatan Ti-6Al-4V cetak 3D maupun cor presisi mendekati >99,9% dengan sebaran umur fatik lebih sempit. Latihan: Mengapa HIP gagal menutup pori yang menembus hingga permukaan luar?</p>
@@ -1051,7 +1051,7 @@
   <p><strong>Catatan:</strong> Mengapa AlSi10Mg mudah dicetak sedangkan Al 7075 asli sulit tanpa modifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penyebab retak kolumnar LPBF Al 7075 dan solusi inokulan nanopartikel.</p>
-  <h4>Poin bahasan</h4><p>Al 7075 asli memiliki rentang pembekuan lebar sehingga retak panas intergranular saat LPBF. Solusinya adalah menambahkan inokulan nanopartikel (ZrH₂, Sc, TiB₂) agar butir berubah dari kolumnar menjadi ekuiax halus bebas retak (Ashby, 2016, Bab 7).</p>
+  <h4>Poin bahasan</h4><p>Al 7075 asli memiliki rentang pembekuan lebar sehingga retak panas intergranular saat LPBF. Solusinya adalah menambahkan inokulan nanopartikel (ZrH₂, Sc, TiB₂) agar butir berubah dari kolumnar menjadi ekuiax halus bebas retak (Gibson dkk., 2021, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p>Butir kolumnar vs ekuiax; inokulan nukleasi heterogen (Zr/Sc); Al-Mg-Sc-Zr.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih AlSi10Mg bila kekuatan sedang mencukupi. 2. Untuk kekuatan tinggi (~500 MPa), pilih Al-Mg-Sc-Zr atau Al 7075 berinokulan. 3. Keringkan serbuk ketat guna mencegah porositas hidrogen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Serbuk Al-Mg-Sc-Zr mendekati kekuatan tempa seri 7xxx tanpa retak panas berkat nukleasi Al₃Sc halus. Latihan: Mengapa serbuk aluminium butuh kontrol kelembapan ruang cetak ketat?</p>
@@ -1064,7 +1064,7 @@
   <p><strong>Catatan:</strong> Mengapa serbuk titanium yang dipakai berulang makin getas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memantau kenaikan kadar oksigen dan distribusi ukuran partikel saat daur ulang serbuk.</p>
-  <h4>Poin bahasan</h4><p>Setiap siklus daur ulang serbuk titanium berisiko menaikkan kadar oksigen (oxygen pickup) dan menurunkan kebulatan partikel akibat spatter. Begitu melewati batas standar (O > 0,13% untuk ELI), serbuk harus dicampur baru atau dipensiunkan (Ashby, 2016, Bab 7).</p>
+  <h4>Poin bahasan</h4><p>Setiap siklus daur ulang serbuk titanium berisiko menaikkan kadar oksigen (oxygen pickup) dan menurunkan kebulatan partikel akibat spatter. Begitu melewati batas standar (O > 0,13% untuk ELI), serbuk harus dicampur baru atau dipensiunkan (ASTM F3001, 2021).</p>
   <h4>Definisi &amp; notasi</h4><p>Distribusi ukuran partikel (PSD 15–45 μm); flowability; oxygen pickup.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ayak serbuk bekas membuang partikel spatter kasar. 2. Uji kadar O/N dan aliran berkala. 3. Catat jumlah siklus daur ulang tiap lot serbuk.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Serbuk Ti-6Al-4V ELI awal O = 0,09% dapat melewati batas 0,13% setelah pemakaian berulang tanpa refresh sehingga tidak lagi lolos ASTM F136. Latihan: Sebutkan dua dampak buruk spatter yang tidak terayak saat cetak ulang.</p>
@@ -1178,7 +1178,7 @@
   <p><strong>Catatan:</strong> Cara cepat memastikan pelat Al 7075 benar-benar berstatus T73, bukan tertukar T6.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan kombinasi kekerasan dan konduktivitas eddy current untuk verifikasi temper Al.</p>
-  <h4>Poin bahasan</h4><p>Konduktivitas listrik (% IACS) membedakan temper T6 (~30–36% IACS) vs T73 (~38–43% IACS) secara cepat dan non-destruktif karena perubahan ukuran/distribusi presipitat (ASTM, 2023, B348/F136).</p>
+  <h4>Poin bahasan</h4><p>Konduktivitas listrik (% IACS) membedakan temper T6 (~30–36% IACS) vs T73 (~38–43% IACS) secara cepat dan non-destruktif karena perubahan ukuran/distribusi presipitat (SAE AMS 2658, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Konduktivitas listrik (% IACS); kekerasan Brinell/Rockwell B; verifikasi temper.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur % IACS dengan eddy current meter pada permukaan bersih. 2. Ukur kekerasan secara paralel. 3. Plot terhadap kriteria AMS 2658.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Komponen Al 7075-T6 yang terkena panas berlebih akan melonjak konduktivitasnya ke >40% IACS disertai turunnya kekerasan. Latihan: Mengapa uji kekerasan tunggal tidak cukup membedakan T73 vs T6 sedikit underaged?</p>
@@ -1238,7 +1238,7 @@
   <h4>Poin bahasan</h4><p>Indeks batang tarik ringan = σ_y/ρ; panel lentur elastik = E^(1/3)/ρ; kolom tekuk langsing = E^(1/2)/ρ. Pada panel lentur kaku, aluminium maju sering mengalahkan titanium (Ashby, 2016, Bab 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Indeks σ_y/ρ; E^(1/3)/ρ; E^(1/2)/ρ.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi geometri dan batasan desain dominan. 2. Hitung nilai indeks tiap kandidat lolos screening. 3. Bandingkan terhadap penalti biaya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel lentur datar (E^(1/3)/ρ), Al-Li (77^(1/3)/2,71 ≈ 1,57) dan Al 7075 (71,7^(1/3)/2,81 ≈ 1,48) mengalahkan Ti-6Al-4V (114^(1/3)/4,43 ≈ 1,10). Latihan: Hitung indeks kolom tekuk E^(1/2)/ρ untuk Ti-6Al-4V vs Al 7075-T6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel lentur datar (E^(1/3)/ρ), Al-Li (77^(1/3)/2,71 ≈ 1,57) dan Al 7075 (71,7^(1/3)/2,81 ≈ 1,48) mengalahkan Ti-6Al-4V (114^(1/3)/4,43 ≈ 1,09). Latihan: Hitung indeks kolom tekuk E^(1/2)/ρ untuk Ti-6Al-4V vs Al 7075-T6.</p>
   <h4>Batas Cakupan</h4><p>Asumsi ketebalan bebas; bila ruang dibatasi ketat gunakan σ_y atau E absolut.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan keunggulan seleksi kuantitatif dibanding intuisi semata.</p>
   <h4>Kesalahan umum</h4><p>Memakai titanium mahal untuk pelat lebar kaku suhu ruang.</p>
@@ -1288,7 +1288,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memvalidasi seluruh keputusan material, temper, DFM, NDT, dan rantai pasok dalam satu tinjauan akhir.</p>
   <h4>Poin bahasan</h4><p>Sebelum rilis produksi komponen Ti-6Al-4V, Al 7xxx, atau Al-Li, tinjau lima pilar: kesesuaian standar & MTC, bukti perlindungan suhu/korosi, kelayakan manufaktur DFM, kecukupan NDT terhadap retak kritis a_c, serta kesiapan pemilahan scrap daur ulang (Ashby, 2016, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daftar periksa rilis produksi (*design release gate*); MTC; a_c vs deteksi NDT.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar periksa rilis produksi (<em>design release gate</em>); MTC; a_c vs deteksi NDT.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi kesesuaian kode standar di gambar kerja dan PO. 2. Konfirmasi toleransi DFM serta ketiadaan instruksi kontradiktif. 3. Pastikan jalur inspeksi NDT dan rencana daur ulang scrap siap dijalankan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum merilis produksi bracket Al 7050-T7451, tim memastikan konduktivitas % IACS masuk jendela T7451, FPI 100% dijadwalkan, dan wadah serpihan Al 7xxx terpisah disiapkan. Latihan: Susun tiga pertanyaan tinjauan akhir sebelum merilis gambar implan Ti-6Al-4V ELI.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan audit mutu formal AS9100 atau ISO 13485.</p>
@@ -1303,4 +1303,9 @@
   <li><strong>Ashby, M. F. (2016).</strong> <em>Materials Selection in Mechanical Design</em> (5th ed.). Oxford: Butterworth-Heinemann. ISBN <code>978-0-08-100599-6</code>. <a href="https://shop.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6">https://shop.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6</a></li>
   <li><strong>International Organization for Standardization. (2016).</strong> <em>ISO 5832-3:2016: Implants for surgery — Metallic materials — Part 3: Wrought titanium 6-aluminium 4-vanadium alloy</em>. Geneva: ISO. <a href="https://www.iso.org/standard/66637.html">https://www.iso.org/standard/66637.html</a></li>
   <li><strong>ASTM International. (2023).</strong> <em>ASTM B348/B348M &amp; ASTM F136: Titanium and Titanium Alloy Standards</em>. West Conshohocken, PA: ASTM. <a href="https://www.astm.org/">https://www.astm.org/</a></li>
+  <li><strong>Kalpakjian, S., &amp; Schmid, S. R. (2021).</strong> <em>Manufacturing Engineering and Technology</em> (8th ed.). Hoboken, NJ: Pearson. ISBN <code>978-0-13-521142-7</code>. <a href="https://www.pearson.com/en-us/subject-catalog/p/manufacturing-engineering-and-technology/P200000003217/9780135211427">https://www.pearson.com/en-us/subject-catalog/p/manufacturing-engineering-and-technology/P200000003217/9780135211427</a></li>
+  <li><strong>Gibson, I., Rosen, D., Stucker, B., &amp; Khorasani, M. (2021).</strong> <em>Additive Manufacturing Technologies</em> (3rd ed.). Cham: Springer. ISBN <code>978-3-030-56126-0</code>. <a href="https://doi.org/10.1007/978-3-030-56127-7">https://doi.org/10.1007/978-3-030-56127-7</a></li>
+  <li><strong>National Fire Protection Association. (2022).</strong> <em>NFPA 484: Standard for Combustible Metals</em>. Quincy, MA: NFPA. ISBN <code>978-1-4559-2799-9</code>. <a href="https://www.nfpa.org/product/nfpa-484-standard/p0484code">https://www.nfpa.org/product/nfpa-484-standard/p0484code</a></li>
+  <li><strong>ASTM International. (2021).</strong> <em>ASTM F3001-14(2021): Standard Specification for Additive Manufacturing Titanium-6 Aluminum-4 Vanadium ELI (Extra Low Interstitial) with Powder Bed Fusion</em>. West Conshohocken, PA: ASTM. <a href="https://doi.org/10.1520/F3001-14R21">https://doi.org/10.1520/F3001-14R21</a></li>
+  <li><strong>SAE International. (2016).</strong> <em>AMS 2658: Hardness and Conductivity Inspection of Wrought Aluminum Alloy Parts</em>. Warrendale, PA: SAE International. <a href="https://www.nasa.gov/wp-content/uploads/2026/11/prc-2002-rev-j-for-signature.pdf">https://www.nasa.gov/wp-content/uploads/2026/11/prc-2002-rev-j-for-signature.pdf</a></li>
 </ol>
