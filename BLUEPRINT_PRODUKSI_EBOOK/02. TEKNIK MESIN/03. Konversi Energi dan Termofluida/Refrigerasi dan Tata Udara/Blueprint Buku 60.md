@@ -731,7 +731,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk R-32 (LFL = 0,307 kg/m3) pada unit dinding (h_0 = 1,8 m) di kamar A = 16 m2: LFL^(1,25) = 0,228; sehingga m_max = 2,5 x 0,228 x 1,8 x 4 = 4,10 kg. Latihan: Unit AC wall-mounted (h_0 = 1,8 m) menggunakan R-32 (LFL = 0,307 kg/m^3) dipasang di kamar tidur seluas A = 16 m^2. Hitung m_max. Kunci jawaban: 0,307^1,25 = 0,228; sqrt(16) = 4; m_max = 2,5 * 0,228 * 1,8 * 4 = 4,10 kg.</p>
+  <p>Contoh: Untuk R-32 (LFL = 0,307 kg/m3) pada unit dinding (h_0 = 1,8 m) di kamar A = 16 m2: LFL^(1,25) = 0,228; sehingga m_max = 2,5 x 0,228 x 1,8 x 4 = 4,10 kg. Latihan: Unit AC tipe plafon (ceiling-mounted, h_0 = 2,2 m) menggunakan R-32 (LFL = 0,307 kg/m^3) dipasang di ruang kantor seluas A = 25 m^2. Hitung m_max. Kunci jawaban: 0,307^1,25 = 0,2285; sqrt(25) = 5; m_max = 2,5 * 0,2285 * 2,2 * 5 = 6,28 kg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai batas praktis ini selalu tidak boleh melebihi batas mutlak standar (m_2 / m_3).</p>
