@@ -11,6 +11,7 @@
   <li>ASM International. (2013). <em>ASM Handbook, Volume 4A: Steel Heat Treating Fundamentals and Processes</em>. ASM International. ISBN 978-1-62708-011-8.</li>
   <li>Grossmann, M. A., &amp; Bain, E. C. (1964). <em>Principles of Heat Treatment</em> (ed. ke-5). American Society for Metals.</li>
   <li>SAE International. (2018). <em>SAE J1268: Hardenability Bands for Carbon and Alloy H Steels</em>. SAE International.</li>
+  <li>Kou, S. (2020). <em>Welding Metallurgy</em> (ed. ke-3). John Wiley &amp; Sons. ISBN 978-1-119-52481-6. (Bab 16: Retak Dingin dan Mampu Las)</li>
 </ol>
 
 <h2>Daftar Bab Buku 33</h2>
@@ -60,9 +61,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekerasan puncak martensit yang baru dicelup hampir seluruhnya dikendalikan oleh kadar karbon dalam larutan padat interstisial kisi BCT (<em>body-centered tetragonal</em>), bukan oleh unsur paduan seperti Cr, Ni, atau Mo.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pendekatan empiris kekerasan maksimum 100% martensit: $HRC_{\max} \approx 35 + 40(\%\text{C})$ untuk kisaran $0,20\text{--}0,60\%\text{ C}$ (perkiraan edukatif).</p>
+  <p>Pendekatan empiris kekerasan maksimum 100% martensit: $HRC_{\max} \approx 35 + 52(\%\text{C})$ untuk kisaran $0,20\text{--}0,60\%\text{ C}$ (perkiraan edukatif).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Baja 1040 dan baja 4340 keduanya memiliki sekitar $0,40\%\text{ C}$, sehingga kekerasan puncak maksimum pada permukaan yang didinginkan amat cepat sama-sama mendekati $56\text{--}57\text{ HRC}$. Latihan: jika kadar karbon 1040 dan 4140 sama-sama $0,40\%$, mengapa spesifikasi desain sering memilih 4140? Jawaban: karena 4140 memiliki <em>hardenability</em> jauh lebih tinggi untuk penampang tebal.</p>
+  <p>Baja 1040 dan baja 4340 keduanya memiliki sekitar $0,40\%\text{ C}$, sehingga pendekatan rumus memberi $HRC_{\max} \approx 35 + 52(0,40) = 55,8\text{ HRC}$ (mendekati nilai eksperimen $56\text{--}57\text{ HRC}$). Latihan: jika kadar karbon 1040 dan 4140 sama-sama $0,40\%$, mengapa spesifikasi desain sering memilih 4140? Jawaban: karena 4140 memiliki <em>hardenability</em> jauh lebih tinggi untuk penampang tebal.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup baja karbon dan paduan rendah; tidak membahas pengerasan sekunder karbida baja perkakas.</p>
   <h4>Keterkaitan</h4>
@@ -568,7 +569,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan Andrews (linear, dalam $^\circ\text{C}$): $M_s = 539 - 423\text{C} - 30,4\text{Mn} - 17,7\text{Ni} - 12,1\text{Cr} - 7,5\text{Mo}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Roda gigi berkarburisasi dengan karbon permukaan $1,0\%$ dan paduan tinggi dapat menyisakan lebih dari $15\%$ <em>retained austenite</em> yang menurunkan kekerasan akhir menjadi ~58 HRC. Latihan: jika kadar Mn dan Ni naik, apakah suhu $M_s$ meningkat atau menurun? Jawaban: menurun.</p>
+  <p>Untuk baja AISI 4340 ($0,40\%\text{ C}, 0,70\%\text{ Mn}, 1,80\%\text{ Ni}, 0,80\%\text{ Cr}, 0,25\%\text{ Mo}$), persamaan Andrews memberi $M_s = 539 - 423(0,40) - 30,4(0,70) - 17,7(1,80) - 12,1(0,80) - 7,5(0,25) = 539 - 169,2 - 21,28 - 31,86 - 9,68 - 1,88 \approx 305\,^\circ\text{C}$. Roda gigi berkarburisasi berkarbon permukaan $1,0\%$ dan paduan tinggi memiliki $M_s$ jauh lebih rendah sehingga dapat menyisakan lebih dari $15\%$ <em>retained austenite</em>. Latihan: jika kadar Mn dan Ni naik, apakah suhu $M_s$ meningkat atau menurun? Jawaban: menurun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses kriogenik cair secara mendetail.</p>
   <h4>Keterkaitan</h4>
@@ -642,7 +643,7 @@
   <ul>
     <li>Mengapa butir kasar memiliki lebih sedikit tempat nukleasi ferit-perlit dibanding butir halus.</li>
     <li>Definisi angka ukuran butir ASTM $G$: makin besar angka $G$, makin halus butirnya.</li>
-    <li>Rumus standar ASTM $N = 2^{G-1}$ pada perbesaran $100\times$.</li>
+    <li>Rumus standar ASTM $N = 2^{G-1}$ (jumlah butir per $\text{in}^2$ pada perbesaran $100\times$).</li>
     <li>Dampak menaikkan suhu austenitisasi terhadap pertumbuhan butir.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -650,7 +651,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hubungan ukuran butir: $G\text{ turun (butir kasar)} \rightarrow \text{luas batas butir turun} \rightarrow D_I\text{ naik}$ (namun ketangguhan turun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Baja yang diaustenitisasi pada $950\,^\circ\text{C}$ memiliki butir lebih kasar ($G=4$) dan kurva Jominy lebih tinggi dibanding baja yang sama pada $840\,^\circ\text{C}$ ($G=8$), tetapi sifat impaknya lebih getas. Latihan: mana yang memiliki <em>hardenability</em> lebih tinggi, ukuran butir ASTM 5 atau ASTM 8? Jawaban: ASTM 5 karena butirnya lebih kasar.</p>
+  <p>Baja yang diaustenitisasi pada $950\,^\circ\text{C}$ memiliki butir lebih kasar ($G=4$, $N = 2^{3} = 8\text{ butir/in}^2$) dibanding $840\,^\circ\text{C}$ ($G=8$, $N = 2^{7} = 128\text{ butir/in}^2$, atau $16\times$ lebih banyak butir), sehingga kurva Jominy $G=4$ lebih tinggi tetapi sifat impaknya lebih getas. Latihan: mana yang memiliki <em>hardenability</em> lebih tinggi, ukuran butir ASTM 5 atau ASTM 8? Jawaban: ASTM 5 karena butirnya lebih kasar.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur pengukuran intercept Heyn secara rinci.</p>
   <h4>Keterkaitan</h4>
@@ -2032,7 +2033,7 @@
   <p>Merangkum seluruh rumus, faktor konversi, dan kaidah kunci dari Bab 1 hingga Bab 15 dalam satu halaman referensi cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>$HRC_{\max} \approx 35 + 40(\%\text{C})$ (pendekatan $0,20\text{--}0,60\%\text{ C}$).</li>
+    <li>$HRC_{\max} \approx 35 + 52(\%\text{C})$ (pendekatan $0,20\text{--}0,60\%\text{ C}$).</li>
     <li>Jarak Jominy: $1/16\text{ in} = 1,5875\text{ mm}$.</li>
     <li>Metode Grossmann: $D_I = D_{I,\text{base}}(C, G) \times \prod f_i(\%i)$.</li>
     <li>Konversi geometri: pelat $D_{\text{ek}} \approx 1,5 T$; persegi $D_{\text{ek}} \approx 1,08 S$.</li>
@@ -2088,7 +2089,7 @@
   <p>Melatih perhitungan <em>step-by-step</em> nilai $D_I$ baja karbon-mangan dengan dan tanpa perlindungan boron aktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hitung $D_I$ untuk baja $0,30\%\text{ C}, 0,80\%\text{ Mn}, 0,20\%\text{ Si}$ tanpa boron.</li>
+    <li>Hitung $D_I$ untuk baja $0,30\%\text{ C}, 0,80\%\text{ Mn}, 0,20\%\text{ Si}$ (asumsi ukuran butir austenit $G=5$, $D_{I,\text{base}} \approx 0,217\text{ in}$) tanpa boron.</li>
     <li>Ulangi perhitungan dengan asumsi faktor pengali boron aktif sebesar $2,0$.</li>
     <li>Bandingkan seberapa besar penghematan unsur Cr/Mo yang bisa digantikan oleh dosis mikro boron.</li>
     <li>Jelaskan syarat kimia wajib agar angka faktor boron tersebut benar-benar valid.</li>
@@ -2098,7 +2099,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah cek: nilai $D_I$ baru = $D_{I,\text{tanpa B}} \times f_B$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $D_I$ awal adalah $0,9\text{ in}$, penambahan boron aktif sebesar $f_B = 2,0$ langsung menggandakannya menjadi $1,8\text{ in}$ tanpa menaikkan harga bahan secara drastis. Latihan: mengapa perhitungan faktor boron menjadi tidak berlaku jika baja tidak diikat Ti/Al? Jawaban: karena nitrogen bebas akan membentuk BN sehingga boron tidak aktif.</p>
+  <p>Dengan $D_{I,\text{base}} = 0,217\text{ in}$, $f_{\text{Mn}} = 1 + 3,333(0,80) = 3,667$, dan $f_{\text{Si}} = 1 + 0,70(0,20) = 1,14$, diperoleh $D_I$ awal $= 0,217 \times 3,667 \times 1,14 \approx 0,91\text{ in}$; penambahan boron aktif $f_B = 2,0$ langsung menggandakannya menjadi sekitar $1,82\text{ in}$ tanpa menaikkan harga bahan secara drastis. Latihan: mengapa perhitungan faktor boron menjadi tidak berlaku jika baja tidak diikat Ti/Al? Jawaban: karena nitrogen bebas akan membentuk BN sehingga boron tidak aktif.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai $f_B$ bersifat ilustratif; standar ASTM A255 memakai tabel khusus sesuai kadar C.</p>
   <h4>Keterkaitan</h4>
@@ -2232,7 +2233,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Estimasi kasar lapangan: $t_{\text{soak}} \approx (1\text{ jam}) \times (T_{\text{mm}} / 25\text{ mm})$, diukur mulai saat permukaan/tungku stabil pada suhu target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Batang baja paduan 4140 berdiameter $75\text{ mm}$ memerlukan waktu pemanasan dan tahan yang jauh lebih lama dibanding batang $15\text{ mm}$ agar inti benar-benar berubah ke austenit seragam. Latihan: dua akibat negatif apa yang muncul bila waktu austenitisasi terlalu lama? Jawaban: pertumbuhan butir austenit kasar dan dekarburisasi/kerak oksida berlebih.</p>
+  <p>Batang baja paduan 4140 berdiameter $75\text{ mm}$ memerlukan waktu tahan sekitar $75/25 = 3\text{ jam}$ (setelah suhu tungku stabil), jauh lebih lama dibanding batang $15\text{ mm}$ yang hanya memerlukan sekitar $15/25 = 0,6\text{ jam}$ ($36\text{ menit}$). Latihan: dua akibat negatif apa yang muncul bila waktu austenitisasi terlalu lama? Jawaban: pertumbuhan butir austenit kasar dan dekarburisasi/kerak oksida berlebih.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya aturan praktis estimasi awal.</p>
   <h4>Keterkaitan</h4>
