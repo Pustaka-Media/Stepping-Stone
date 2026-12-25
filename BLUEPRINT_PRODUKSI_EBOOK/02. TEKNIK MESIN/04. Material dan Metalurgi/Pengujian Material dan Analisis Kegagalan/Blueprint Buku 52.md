@@ -8,8 +8,8 @@
 <ul>
 <li><strong>ASM Handbook Vol. 12 (1987)</strong> — Kathleen Mills et al. (Ed.), <em>ASM Handbook, Volume 12: Fractography</em>, ASM International, Materials Park, OH, 1987 (reprint 2010), ISBN 978-0-87170-018-6.</li>
 <li><strong>ASM Handbook Vol. 11 (2021)</strong> — Daniel P. Dennies et al. (Ed.), <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em>, ASM International, Materials Park, OH, 2021, ISBN 978-1-62708-294-5.</li>
-<li><strong>Wulpi &amp;amp; Miller (2013)</strong> — Donald J. Wulpi &amp; Brett Miller, <em>Understanding How Components Fail</em>, 3rd ed., ASM International, Materials Park, OH, 2013, ISBN 978-1-62708-014-9.</li>
-<li><strong>Brooks &amp;amp; Choudhury (2002)</strong> — Charlie R. Brooks &amp; Ashok Choudhury, <em>Failure Analysis of Engineering Materials</em>, McGraw-Hill, New York, 2002, ISBN 978-0-07-135758-6.</li>
+<li><strong>Wulpi &amp; Miller (2013)</strong> — Donald J. Wulpi &amp; Brett Miller, <em>Understanding How Components Fail</em>, 3rd ed., ASM International, Materials Park, OH, 2013, ISBN 978-1-62708-014-9.</li>
+<li><strong>Brooks &amp; Choudhury (2002)</strong> — Charlie R. Brooks &amp; Ashok Choudhury, <em>Failure Analysis of Engineering Materials</em>, McGraw-Hill, New York, 2002, ISBN 978-0-07-135758-6.</li>
 <li><strong>ASTM E2332 (2018)</strong> — ASTM International, <em>ASTM E2332-18: Standard Practice for Investigation and Analysis of Physical Component Failures</em>, West Conshohocken, PA, 2018.</li>
 </ul>
 
@@ -132,7 +132,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami kemiringan tepi <code>45°</code> pada ujung pelat patah dan arti ketebalannya.</p>
 <h4>Poin bahasan</h4><p>Di tepi luar pelat tipis yang mengalami patah tarik, kondisi <em>plane stress</em> memaksa bidang geser berorientasi <code>45°</code> membentuk pita miring mengilap (<strong><code>shear lips</code></strong>). <strong>Semakin lebar pita shear lips</strong>, semakin ulet perilaku material pada kondisi suhu dan laju beban tersebut.</p>
-<h4>Definisi &amp; notasi</h4><p>Hubungan kualitatif: <em><code>100%</code> permukaan datar + tanpa </em>shear lip = patah getas murni; <em>shear lip</em> tebal <code>≈ setengah tebal pelat</code> = ulet penuh (<em>slant fracture</em>) (ASM Handbook Vol. 12, 1987).</p>
+<h4>Definisi &amp; notasi</h4><p>Hubungan kualitatif: <code>100%</code> permukaan datar tanpa <em>shear lip</em> = patah getas murni; <em>shear lip</em> tebal <code>≈ setengah tebal pelat</code> = ulet penuh (<em>slant fracture</em>) (ASM Handbook Vol. 12, 1987).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Ukur rasio lebar total <em>shear lips</em> terhadap tebal pelat (<code>t</code>). 2. Catat bila <em>shear lips</em> hanya ada di tepi sementara bagian tengah datar getas.</p>
 <h4>Contoh &amp; latihan</h4><p>Pelat baja kapal yang patah pada suhu dingin <code>-20°C</code> sering memperlihatkan tengah datar ber-<em>chevron</em> dengan <strong>shear lip tipis (<code>&lt; 1 mm</code>)</strong>, menandakan perilaku transisi getas–ulet (<em>DBTT</em>). Latihan: apakah <em>shear lip</em> biasanya lebih sering ditemukan di zona akhir patah atau di awal retak lelah? Jawaban: di tepi <strong>zona patah akhir (final overload)</strong>.</p>
 <h4>Batas Cakupan</h4><p>Indikator cepat tingkat keuletan makroskopis.</p>
@@ -153,17 +153,17 @@
 <h4>Kesalahan umum</h4><p>Menganggap tiap garis <em>ratchet mark</em> sendiri sebagai lokasi titik asal retak (padahal origin berada di <strong>antara</strong> dua <em>ratchet marks</em>).</p>
 </details>
 <details>
-<summary><h3>F. Pengukuran <em>Shear Lip</em> dan Transisi Datar ke Miring pada Makrofraktografi</h3></summary>
-<p><strong>Catatan:</strong> Konteks Bab 2 (Makrofraktografi: Membaca Pola Patah dengan Mata dan Stereomikroskop): Terkait langsung dengan <code>DBTT</code> di Bab 12.</p>
+<summary><h3>F. Tanda Oksidasi Termal dan Warna Makro (<em>Heat Tinting</em>)</h3></summary>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Makrofraktografi: Membaca Pola Patah dengan Mata dan Stereomikroskop): Melengkapi pengamatan makrofraktografi Bab 2 dan pemetaan kronologi Bab 9.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan perbandingan zona datar vs miring <code>45°</code> untuk memperkirakan perubahan suhu atau ketebalan komponen.</p>
-<h4>Poin bahasan</h4><p>Pada pelat dengan tebal berbeda, pelat tipis cenderung patah <strong>miring penuh (<code>100% slant / shear</code>)</strong> karena kondisi <em>plane stress</em>, sedangkan pelat sangat tebal patah <strong>datar di inti tengah (<code>plane strain</code>)</strong> dengan <em>shear lips</em> tipis hanya di kedua sisi luar. Penurunan suhu drastis juga menyusutkan lebar <em>shear lips</em>!</p>
-<h4>Definisi &amp; notasi</h4><p>Hubungan geometri: <em>tebal naik / suhu turun</em> → fraksi area <strong>datar (<code>plane strain</code>)</strong> meningkat (ASM Handbook Vol. 12, 1987).</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Ukur lebar <em>shear lip</em> di kedua tepi pelat dan bandingkan terhadap ketebalan total (<code>t</code>). 2. Catat bila <em>shear lip</em> hilang total di sepanjang retak.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada pelat baja tebal <code>20 mm</code>, kemunculan <em>shear lip</em> selebar <code>2 mm</code> di tiap sisi berarti <strong><code>80%</code> bagian tengah</strong> bekerja pada kondisi <em>plane strain</em> yang jauh lebih rentan patah getas! Latihan: kondisi mana yang lebih menguntungkan ketangguhan — <em>plane stress</em> atau <em>plane strain</em>? Jawaban: <strong>plane stress</strong> (pelat tipis) karena memungkinkan deformasi plastis lebih luas sebelum patah.</p>
-<h4>Batas Cakupan</h4><p>Melengkapi pengamatan makrofraktografi pelat dan dinding tangki.</p>
-<h4>Keterkaitan</h4><p>Terkait langsung dengan <code>DBTT</code> di Bab 12.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan lebar <em>shear lip</em> pelat <code>3 mm</code> langsung dengan pelat <code>30 mm</code> tanpa menimbang efek ketebalan.</p>
+<h4>Tujuan</h4><p>Membaca variasi warna oksida (<em>temper colors</em>) pada permukaan patah untuk melacak perbedaan waktu atau suhu.</p>
+<h4>Poin bahasan</h4><p>Baja yang terekspos udara panas atau waktu lama setelah retak terbuka membentuk lapisan oksida tipis berwarna khas (<strong><code>heat tinting</code></strong>): kuning jerami (<code>~220°C</code>), ungu (<code>~280°C</code>), biru tua (<code>~310°C</code>), hingga abu-abu hitam tebal (<code>&gt; 450°C</code>). Pada patah bertahap, zona retak lama tampak lebih gelap teroksidasi dibanding zona patah akhir yang masih mengilap perak!</p>
+<h4>Definisi &amp; notasi</h4><p>Prinsip warna interferensi oksida: ketebalan film <code>Fe₂O₃/Fe₃O₄</code> naik seiring suhu dan durasi paparan (ASM Handbook Vol. 12, 1987).</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Ambil foto warna asli makro di bawah cahaya putih netral <strong>sebelum</strong> membersihkan atau memotong sampel. 2. Bandingkan gradasi warna di zona inisiasi vs zona patah akhir (<code>FFZ</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada poros turbin gas yang patah bertahap, area retak awal berwarna <strong>biru–ungu gelap</strong> akibat paparan gas panas berbulan-bulan, sedangkan <code>FFZ</code> akhir berwarna <strong>abu-abu keperakan segar</strong>! Latihan: mengapa pemeriksaan warna makro wajib memakai kamera warna, bukan hanya <code>SEM</code>? Jawaban: citra <code>SEM</code> bersifat monokrom sehingga tidak merekam beda warna oksida termal.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas indikasi warna oksida makro; analisis kimia unsur oksida dibahas di Buku 51 (EDS) dan penentuan <em>creep</em> lanjut di Bab 12.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pengamatan makrofraktografi Bab 2 dan pemetaan kronologi Bab 9.</p>
+<h4>Kesalahan umum</h4><p>Mencuci permukaan patah dengan larutan asam sebelum mengambil foto warna <em>heat tinting</em>.</p>
 </details>
 </details>
 <details>
@@ -326,7 +326,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membaca arah gerak retak di dalam <strong>satu butir kristal</strong> dari penggabungan anak sungai (<em>river lines</em>).</p>
 <h4>Poin bahasan</h4><p>Saat retak <em>cleavage</em> memotong ulir dislokasi (<em>screw dislocations</em>) atau batas sub-butir, permukaan faset datar memunculkan undakan tipis (<strong><code>cleavage steps</code></strong>). Undakan-undakan kecil ini bergabung layaknya <strong>anak sungai menjadi sungai utama (<code>river pattern</code>)</strong> — selalu <strong>searah dengan arah rambat retak lokal!</strong></p>
-<h4>Definisi &amp; notasi</h4><p>Kaidah arah: Cabang kecil bergabung → Sungai besar = <strong>Arah gerak retak</strong> (kebalikan <em>chevron</em> makro? Perhatian: sama! <em>River</em> mengalir ke hilir mengikuti retak!) (ASM Handbook Vol. 12, 1987).</p>
+<h4>Definisi &amp; notasi</h4><p>Kaidah arah: Cabang kecil bergabung → Sungai besar = <strong>Arah gerak retak</strong> (searah <strong>bukaan</strong> huruf <code>V</code> pada <em>chevron marks</em> makro, berlawanan dengan ujung lancip <code>V</code> yang menunjuk mundur ke origin) (ASM Handbook Vol. 12, 1987).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cari faset datar berkilau pada perbesaran <code>SEM</code> <strong><code>500–3.000×</code></strong>. 2. Ikuti cabang kecil yang menyatu menjadi satu garis tebal untuk menentukan ke mana retak bergerak.</p>
 <h4>Contoh &amp; latihan</h4><p>Dengan melacak <strong><code>river patterns</code></strong> dari satu butir ke butir sebelahnya secara mundur, analis dapat menunjuk tepat <strong>satu butir cacat atau inklusi <code>TiN</code> besar</strong> tempat patah getas bermula! Latihan: kapan <code>river lines</code> berubah menjadi bentuk kipas (<strong><code>fan-shaped</code></strong>)? Jawaban: ketika retak baru saja menembus satu batas butir ke butir tetangga.</p>
 <h4>Batas Cakupan</h4><p>Alat pelacak arah retak skala mikro paling presisi.</p>
@@ -628,9 +628,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan mana komponen yang lebih dahulu rusak saat sebuah mesin hancur berantakan.</p>
 <h4>Poin bahasan</h4><p>Pada kerusakan berantai (mis. batang penghubung mesin patah, menghancurkan blok dan piston), analisa <strong>bukti umur relatif</strong> pada setiap patahan: <strong>retak primer</strong> umumnya menunjukkan <strong>kelelahan (beach marks), oksidasi/korosi tua, atau cacat manufaktur awal</strong>, sedangkan patah sekunder tampak <strong>segar, bersih mengilap, dan murni overload bengkok/impak</strong>!</p>
-<h4>Definisi &amp; notasi</h4><p>Petunjuk umur relatif: <em>Permukaan teroksidasi/kotoran tua + </em>beach marks<strong> mendahului Permukaan segar bersih dimples/cleavage</strong> (Wulpi &amp; Miller, 2013).</p>
+<h4>Definisi &amp; notasi</h4><p>Petunjuk umur relatif: permukaan teroksidasi/kotoran tua + <em>beach marks</em> mendahului permukaan segar bersih <em>dimples/cleavage</em> (Wulpi &amp; Miller, 2013).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Inventarisasi seluruh pecahan dan tandai nomor unik sebelum dicuci. 2. Prioritaskan permukaan yang tampak <strong>lebih kusam/gelap</strong> untuk pencarian origin primer!</p>
-<h4>Contoh &amp; latihan</h4><p>Pada baut penghubung turbin yang patah berjamaah (<code>12</code> baut), <code>1</code> baut memiliki <strong>karat tua + beach marks <code>70%</code></strong>, sedangkan <code>11</code> baut lain patah segar <em>cup-and-cone</em> akibat menanggung sisa beban! Latihan: mengapa mencuci bersih seluruh pecahan di larutan pembersih kuat sebelum difoto sangat berisiko? Jawaban: menghapus perbedaan warna oksidasi yang menjadi petunjuk umur relatif!</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kerusakan fatal mesin diesel, <strong>batang penghubung (connecting rod)</strong> memiliki retak lelah gelap teroksidasi pada kaki bautnya (<strong>primer</strong>), sedangkan dinding blok dan piston yang hancur tampak mengilap bengkok/sobek segar (<strong>sekunder</strong>)! Latihan: mengapa mencuci bersih seluruh pecahan di larutan pembersih kuat sebelum difoto sangat berisiko? Jawaban: menghapus perbedaan warna oksidasi yang menjadi petunjuk umur relatif!</p>
 <h4>Batas Cakupan</h4><p>Keahlian krusial pada analisis kecelakaan mesin nyata.</p>
 <h4>Keterkaitan</h4><p>Terkait langsung dengan rantai penanganan bukti Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Menganggap baut yang paling mudah dijangkau sebagai penyebab utama kecelakaan.</p>
@@ -1093,14 +1093,14 @@
 <h4>Kesalahan umum</h4><p>Mengganti poros ke baja lebih keras tanpa memperbaiki radius <em>fillet</em> dan <em>alignment</em>.</p>
 </details>
 <details>
-<summary><h3>B. Kasus 2: Baut <em>Flange</em> <code>Grade 12.9</code> Patah Tertunda (<em>Hydrogen Embrittlement</em>)</h3></summary>
+<summary><h3>B. Kasus 2: Pin Engsel Baja <code>AISI 4340</code> Patah Tertunda (<em>Hydrogen Embrittlement</em>)</h3></summary>
 <p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Klasik I: Poros, Baut, dan Komponen Berputar): Kunci diagnosa kegagalan baut berkekuatan tinggi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan patah getas tertunda akibat <code>H</code> dari kelelahan maupun <em>overload</em> pemasangan.</p>
-<h4>Poin bahasan</h4><p>Tiga dari <code>24</code> baut <em>flange</em> baja kuat (<code>Grade 12.9</code>, berlapis seng <em>electroplated</em>) patah sendiri <code>48 jam</code> setelah dikencangkan dengan kunci torsi sesuai spesifikasi. Tidak ada <em>necking</em>, permukaan tampak datar abu-abu berkilau tanpa <em>beach marks</em> dan tanpa karat tebal.</p>
-<h4>Definisi &amp; notasi</h4><p>Uji kunci: <strong><code>SEM</code> <code>1.000×</code></strong> menyingkap <strong><code>100%</code> faset intergranular (rock candy)</strong> + <em>hairline cracks</em>; uji kekerasan inti menunjukkan <strong><code>HRC 43</code></strong> (di atas batas aman <em>plating</em>!) (ASM Handbook Vol. 11, 2021).</p>
+<h4>Poin bahasan</h4><p>Satu pin engsel baja paduan berkekuatan ultra tinggi (<code>AISI 4340</code>, berlapis kadmium <em>electroplated</em>) retak patah sendiri <code>72 jam</code> setelah perakitan di bawah beban tarik statis rak. Tidak ada <em>necking</em>, permukaan tampak datar abu-abu berkilau tanpa <em>beach marks</em> dan tanpa karat tebal.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji kunci: <strong><code>SEM</code> <code>1.000×</code></strong> menyingkap <strong><code>100%</code> faset intergranular (rock candy)</strong> + <em>hairline cracks</em>; uji kekerasan inti menunjukkan <strong><code>HRC 46</code></strong> (di atas batas aman <em>plating</em>!) (ASM Handbook Vol. 11, 2021).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cek sertifikat pelapisan pemasok (ditemukan <strong>tidak ada catatan hydrogen bake-out <code>200°C</code></strong>!). 2. Lakukan uji <code>EDS</code> untuk memastikan absennya produk korosi <code>Cl/S</code> signifikan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Diagnosis akhir:</strong> Kegagalan getas tertunda akibat <strong>Hydrogen Embrittlement (<code>HE</code>)</strong> karena baut terlalu keras (<code>HRC 43</code>) dilapis seng <em>electroplating</em> tanpa proses <em>baking</em> pelepas hidrogen. Latihan: mengapa baut <em>Grade 8.8</em> (<code>HRC ~26–30</code>) hampir kebal terhadap masalah serupa? Jawaban: kekuatan dan kerentanan <em>perangkap hidrogen</em> di bawah ambang <code>HRC 32–34</code> jauh lebih rendah!</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Diagnosis akhir:</strong> Kegagalan getas tertunda akibat <strong>Hydrogen Embrittlement (<code>HE</code>)</strong> karena baut terlalu keras (<code>HRC 46</code>) dilapis seng <em>electroplating</em> tanpa proses <em>baking</em> pelepas hidrogen. Latihan: mengapa baut <em>Grade 8.8</em> (<code>HRC ~26–30</code>) hampir kebal terhadap masalah serupa? Jawaban: kekuatan dan kerentanan <em>perangkap hidrogen</em> di bawah ambang <code>HRC 32–34</code> jauh lebih rendah!</p>
 <h4>Batas Cakupan</h4><p>Sintesis Bab 6, 12, dan 14.</p>
 <h4>Keterkaitan</h4><p>Kunci diagnosa kegagalan baut berkekuatan tinggi.</p>
 <h4>Kesalahan umum</h4><p>Hanya mengecek ulang torsi kunci pasang tanpa memeriksa kekerasan dan riwayat <em>baking</em> baut.</p>
