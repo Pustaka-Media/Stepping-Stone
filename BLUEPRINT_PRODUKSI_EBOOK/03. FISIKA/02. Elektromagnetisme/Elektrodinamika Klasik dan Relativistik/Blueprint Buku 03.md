@@ -172,7 +172,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Perkiraan orde: |∂A/∂t| / |∇V| ~ (ωL/c)² = (2πL/λ)² untuk distribusi muatan-arus koheren.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada papan PCB berukuran L = 10 cm, frekuensi f = 50 Hz memberi λ = 6.000 km sehingga (2πL/λ)² ≈ 1,1×10⁻¹⁴ (kuasi-statik murni). Pada f = 2,4 GHz (λ = 12,5 cm), 2πL/λ ≈ 5,0 sehingga suku −∂A/∂t dominan dan radiasi wajib diperhitungkan. Latihan: cari frekuensi batas agar 2πL/λ = 0,1 untuk L = 30 cm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain gelombang mikro atau antena secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas elektrostatika (Buku 18+) dengan persamaan gelombang penuh (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas elektrostatika (rumpun Elektrostatika) dengan persamaan gelombang penuh (Bab 8).</p>
   <p><strong>Sumber:</strong> Zangwill (2013, Bab 14.12); Jackson (1999, Bab 5 &amp; 6).</p>
   </details>
 </details>
@@ -309,7 +309,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan Lagrangian partikel bermuatan L(r, v, t) dan momentum kanoniknya.</p>
   <h4>Poin bahasan</h4><p>Gaya Lorentz bergantung kecepatan sehingga tidak berasal dari potensial skalar biasa; potensial tergeneralisasi U = q(V − v · A); momentum kanonik p = mv + qA berbeda dari momentum kinetik mv.</p>
   <h4>Definisi &amp; notasi</h4><p>L: Lagrangian (J); p = ∂L/∂v: momentum kanonik (kg·m/s); H: Hamiltonian (J).</p>
-  <h4>Rumus &amp; prosedur</h4><p>L = ½mv² − qV + q(v · A); p = mv + qA; H = (p − qA)²/(2m) + qV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara skematis, L = ½mv² − qV + q(v · A) dengan suku kopling linear terhadap (V, A) sehingga momentum kanonik p = mv + qA; derivasi lengkap persamaan Euler–Lagrange, transformasi Legendre ke H, dan invariansi gauge diberikan pada Bab 15A.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk elektron (q = −e) dalam medan magnet B = 1 T dengan A = ½(B × r), pada jari-jari r = 1 mm suku potensial |qA| = (1,602×10⁻¹⁹)(0,5×10⁻³) = 8,01×10⁻²³ kg·m/s—sebanding dengan momentum elektron berenergi ≈ 22 keV! Latihan: turunkan gaya Lorentz F = q(E + v × B) dari persamaan Euler–Lagrange.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau partikel non-relativistik; Lagrangian relativistik masuk ke Buku 07.</p>
   <h4>Keterkaitan</h4><p>Menjadi prasyarat langsung untuk efek Aharonov–Bohm pada Bab 16.</p>
@@ -322,7 +322,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menentukan kriteria praktis kapan sebaiknya bekerja langsung dengan (E, B).</p>
   <h4>Poin bahasan</h4><p>Gelombang bidang homogen (simetri bidang) lebih ringkas dengan (E, B); hukum Gauss dan Ampère integral sederhana; ketidakunikan gauge yang merepotkan pada masalah tanpa syarat batas bersih.</p>
   <h4>Definisi &amp; notasi</h4><p>Ambang efisiensi: pilih metode dengan jumlah persamaan/derajat kebebasan efektif terkecil dan syarat batas paling alami.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria praktis: pakai (E, B) langsung jika hukum integral simetris menyelesaikan masalah dalam 1 baris; pakai (V, A) jika ada banyak sumber, batas kompleks, energi variasiona, atau simulasi FEM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria praktis: pakai (E, B) langsung jika hukum integral simetris menyelesaikan masalah dalam 1 baris; pakai (V, A) jika ada banyak sumber, batas kompleks, energi variasional, atau simulasi FEM.</p>
   <h4>Contoh &amp; latihan</h4><p>Menghitung E di luar bola bermuatan seragam q memerlukan 1 baris dengan hukum Gauss, sementara menghitung V lalu menurunkan −∇V memerlukan 2 langkah. Sebaliknya, memodelkan medan di sekitar inti motor listrik 3D hampir tidak mungkin dilakukan secara langsung dengan B tanpa potensial A. Latihan: bandingkan langkah untuk gelombang bidang linier di vakum.</p>
   <h4>Batas Cakupan</h4><p>Bersifat panduan metodologis; bukan larangan memakai salah satu formulasi.</p>
   <h4>Keterkaitan</h4><p>Menutup bahasan motivasi potensial sebelum masuk ke kebebasan gauge pada Bab 5.</p>
@@ -644,7 +644,7 @@
   <p><strong>Catatan:</strong> Menunjukkan secara eksplisit bagaimana komponen longitudinal dari A_C menghapus bagian sesaat V_C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menurunkan persamaan −∂A_C/∂t yang membatalkan −∇V_C di luar kerucut cahaya.</p>
-  <h4>Poin bahasan</h4><p>Menggunakan transformasi explícit Jackson (2002) dari gauge Lorenz ke gauge Coulomb; bentuk fungsi gauge χ_C(r,t); pembatalan eksak E_sesaat pada t &lt; ℛ/c.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan transformasi eksplisit Jackson (2002) dari gauge Lorenz ke gauge Coulomb; bentuk fungsi gauge χ_C(r,t); pembatalan eksak E_sesaat pada t &lt; ℛ/c.</p>
   <h4>Definisi &amp; notasi</h4><p>χ_C(r,t): fungsi gauge penghubung dari potensial Lorenz (V_L, A_L) ke Coulomb (V_C, A_C).</p>
   <h4>Rumus &amp; prosedur</h4><p>A_C = A_L + ∇χ_C dan V_C = V_L − ∂χ_C/∂t, sehingga ∇²χ_C = −∇·A_L = (1/c²)∂_t V_L. Dalam satuan SI (Jackson 2002, Pers. 3.12), fungsi gauge eksplisit dari gauge Lorenz ke gauge Coulomb adalah χ_C(r,t) = −(1/4πε₀) ∫ (d³r'/ℛ) ∫_{t−ℛ/c}^{t} ρ(r',t') dt', yang memenuhi ∂_t χ_C = V_L − V_C serta ∇²(∂_t χ_C) = (1/c²)∂_t² V_L secara eksak.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk arus impulsif pendek di titik asal pada t = 0, bagian sesaat pada E_C = −∇V_C berbanding 1/r³ dan muncul seketika. Suku −∂A_C/∂t memiliki komponen berbanding −1/r³ tepat berlawanan tanda pada semua t &lt; r/c sehingga jumlahnya persis nol! Latihan: periksa syarat agar ∇ · A_C = 0 terpenuhi dari transformasi χ_C.</p>
@@ -883,7 +883,7 @@
   <h4>Poin bahasan</h4><p>Rumus V(r,t) dan A(r,t); kaitan langsung A = (v/c²) V dalam gauge Lorenz; evaluasi pada posisi terlambat w(t_r).</p>
   <h4>Definisi &amp; notasi</h4><p>v = ẇ(t_r): kecepatan muatan tepat pada waktu terlambat t_r.</p>
   <h4>Rumus &amp; prosedur</h4><p>V(r,t) = (q / 4πε₀) [ 1 / (ℛ (1 − n̂ · β)) ];  A(r,t) = (v/c²) V(r,t).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk muatan q = 1 μC bergerak konstan v = 0,6c x̂ yang melintas di asal pada t = 0, pada titik r = 0,3 m ŷ saat t = 1 ns (sinyal keluar pada t_r &lt; 0), kita cari t_r dari c(t − t_r) = √((v t_r)² + y²). Latihan: selesaikan persamaan kuadrat untuk t_r pada kasus ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk muatan q = 1 μC bergerak konstan v = 0,6c x̂ yang melintas di asal pada t = 0, pada titik r = 0,3 m ŷ saat t = 1 ns (sinyal keluar pada t_r &lt; 0), kita cari t_r dari c(t − t_r) = √((v t_r)² + y²), yakni 0,64(ct_r)² − 2(0,2998)ct_r + (0,2998² − 0,3²) = 0. Hasil fisik (t_r &lt; t) ialah t_r ≈ −6,92 × 10⁻¹³ s (akar kedua t_r ≈ 3,13 ns ditolak karena t_r &gt; t), memberi ℛ ≈ 0,300 m, κ = 1 − n̂·β ≈ 0,9998, V ≈ 29,97 kV, dan A_x = (v/c²)V ≈ 59,97 μT·m. Latihan: ulangi perhitungan pada t = 2 ns saat muatan telah menjauh dari sumbu y.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan daya radiasi Larmor–Liénard atau radiasi sinkrotron penuh (milik buku radiasi/Buku 07).</p>
   <h4>Keterkaitan</h4><p>Contoh paling terkenal kegunaan gauge Lorenz pada fisika partikel klasik.</p>
   <p><strong>Sumber:</strong> Griffiths (2024, Bab 10.3.1); Zangwill (2013, Bab 23).</p>
@@ -937,14 +937,14 @@
   <p><strong>Catatan:</strong> Menurunkan kekontinuan V melintasi antarmuka bermuatan dan kaitannya dengan loncatan komponen normal medan listrik E.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan syarat batas potensial skalar V dan turunan normalnya pada antarmuka dua medium dielektrik atau konduktor serta menafsirkan konsekuensi fisik lapisan dwikutub permukaan.</p>
-  <h4>Poin bahasan</h4><p>Integrasi garis E = −∇V − ∂A/∂t melintasi kotak tipis antarmuka; syarat batas kesinambungan V₁ = V₂ untuk medan berhingga; loncatan ε₁(∂V₁/∂n) − ε₂(∂V₂/∂n) = σ_f pada batas bebas-arus; kasus khusus lapisan dwikutub permukaan τ(r_s) yang menimbulkan loncatan V₁ − V₂ = −τ/ε₀; hubungan kondisi Dirichlet dan Neumann pada persamaan Laplace dan Poisson.</p>
+  <h4>Poin bahasan</h4><p>Integrasi garis E = −∇V − ∂A/∂t melintasi kotak tipis antarmuka; syarat batas kesinambungan V₁ = V₂ untuk medan berhingga; loncatan ε₁(∂V₁/∂n) − ε₂(∂V₂/∂n) = −σ_f (dengan n̂ mengarah dari medium 2 ke medium 1) pada batas bebas-arus; kasus khusus lapisan dwikutub permukaan τ(r_s) yang menimbulkan loncatan V₁ − V₂ = +τ/ε₀; hubungan kondisi Dirichlet dan Neumann pada persamaan Laplace dan Poisson.</p>
   <h4>Definisi &amp; notasi</h4><p>n̂ menyatakan vektor satuan normal antarmuka mengarah dari medium 2 ke medium 1; σ_f adalah rapat muatan bebas permukaan (C/m²); τ adalah kerapatan momen dwikutub permukaan (C/m); ε₁, ε₂ adalah permitivitas listrik (F/m); V₁, V₂ adalah potensial skalar di sisi 1 dan sisi 2 antarmuka (V).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk antarmuka tanpa lapisan dwikutub dan ∂A/∂t berhingga: V₁|_S = V₂|_S. Dari ∇·D = ρ_f pada kasus statis atau kuasistatis: ε₁ (∂V₁/∂n) − ε₂ (∂V₂/∂n) = −σ_f (dengan tanda mengikuti arah n̂ dari medium 2 ke medium 1). Bila terdapat lapisan dwikutub permukaan τ: V₁ − V₂ = τ/ε₀.</p>
   <h4>Contoh &amp; latihan</h4><p>Antarmuka datar z = 0 memisahkan udara (ε₁ = ε₀) dan dielektrik (ε₂ = 4ε₀) dengan rapat muatan bebas σ_f = 2,0 × 10⁻⁶ C/m² serta medan di dielektrik E₂ = −1,0 × 10⁴ ẑ V/m (∂V₂/∂z = 1,0 × 10⁴ V/m). Diperoleh ∂V₁/∂z = ε₂(∂V₂/∂z)/ε₁ − σ_f/ε₀ = 4,0 × 10⁴ − 2,26 × 10⁵ ≈ −1,86 × 10⁵ V/m, sementara V₁ = V₂ tetap kontinu di z = 0 karena tidak ada lapisan dwikutub permukaan. Latihan: turunkan loncatan ∂V/∂r pada silinder dielektrik berlapis dengan σ_f seragam.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada potensial skalar antarmuka dalam kerangka elektrodinamika makroskopik dan kondisi kuasistatis; pembahasan mikroskopik pita energi permukaan atau efek kuasi-Fermi berada di luar cakupan buku ini. Rumpun Elektrostatika membahas pemisahan variabel elektrostatika elementer.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan definisi potensial dinamis dari Bab 2 dan mempersiapkan syarat batas potensial vektor pada subbab 13B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap V tetap kontinu ketika terdapat lapisan dwikutub permukaan ideal; padahal integral garis medan listrik melintasi lapisan berketebalan δ → 0 menghasilkan loncatan V sebesar τ/ε₀.</p>
-  <p><strong>Sumber:</strong> Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 2 &amp; Bab 4; Zangwill, A. (2013). Modern Electrodynamics, Cambridge University Press, Bab 3 &amp; Bab 6.</p>
+  <p><strong>Sumber:</strong> Griffiths (2024, Bab 2 &amp; 4); Zangwill (2013, Bab 3 &amp; 6).</p>
   </details>
   <details>
   <summary><h3>B. Syarat Batas Potensial Vektor A dan Arus Permukaan K</h3></summary>
@@ -958,7 +958,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas histeresis feromagnetik tak-linear penuh atau domain Weiss; permeabilitas μ dianggap isotropik linear per bagian (piecewise linear).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan sifat geometris fluks A dari Bab 3 dan menjadi landasan utama untuk syarat batas elemen hingga pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa A⊥ selalu kontinu untuk semua gauge; tanpa kondisi gauge seperti ∇·A = 0, fungsi gauge χ yang berbeda gradien normalnya dapat menimbulkan diskontinuitas pada A⊥.</p>
-  <p><strong>Sumber:</strong> Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 5; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 2.</p>
+  <p><strong>Sumber:</strong> Jackson (1999, Bab 5); Jin (2014, Bab 2).</p>
   </details>
   <details>
   <summary><h3>C. Syarat Batas Konduktor Sempurna (PEC) dan Permukaan Magnetik Sempurna (PMC)</h3></summary>
@@ -968,11 +968,11 @@
   <h4>Poin bahasan</h4><p>Kondisi n̂ × E = 0 dan n̂ · B = 0 pada konduktor sempurna (PEC); kondisi potensial PEC n̂ × A = 0 dan V = konstan (biasanya V = 0 untuk acuan bumi); kondisi permukaan magnetik sempurna (PMC) n̂ × H = 0 dan n̂ · D = 0; translasi PMC menjadi n̂ × (∇ × A) = 0 dan ∂V/∂n = 0; pasangan syarat batas campuran dalam bidang simetri geometri untuk memangkas domain komputasi.</p>
   <h4>Definisi &amp; notasi</h4><p>PEC (Perfect Electric Conductor) adalah model batas ideal dengan konduktivitas σ → ∞ sehingga E_t = 0 dan B_n = 0 di permukaan; PMC (Perfect Magnetic Conductor) adalah dual ideal dengan H_t = 0 dan D_n = 0; n̂ adalah normal luar domain komputasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada permukaan PEC: V|_S = V_0 (konstan), n̂ × A|_S = 0, dan dalam gauge Lorenz/Coulomb dengan V_0 = 0 diperoleh ∂(n̂·A)/∂n = 0 pada batas datar. Pada permukaan PMC: ∂V/∂n|_S = 0 dan n̂ × [(1/μ)(∇ × A)]|_S = 0 (kondisi Neumann alami).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah kumparan simetris terhadap bidang z = 0 yang membawa arus melingkar di bidang xy, tentukan apakah z = 0 bertindak sebagai PEC (n̂ × A = 0) atau PMC (n̂ × H = 0) bagi potensial vektor A_φ. Hitung penghematan jumlah elemen komputasi bila dua bidang simetri dipakai. Latihan: tuliskan syarat batas PEC untuk penampang rongga persegi panjang dalam 2D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah kumparan simetris terhadap bidang z = 0 yang membawa arus melingkar di bidang xy, tentukan apakah z = 0 bertindak sebagai PEC (n̂ × A = 0) atau PMC (n̂ × H = 0) bagi potensial vektor A_φ. Hitung penghematan jumlah elemen komputasi bila dua bidang simetri dipakai. Hasil: bidang z = 0 bertindak sebagai PMC (medan B tegak lurus bidang dan A_φ simetris genap, ∂A_φ/∂z = 0); pemakaian dua bidang simetri memangkas domain menjadi ¼ volume sehingga jumlah elemen turun ~75%. Latihan: tuliskan syarat batas PEC untuk penampang rongga persegi panjang dalam 2D.</p>
   <h4>Batas Cakupan</h4><p>PEC dan PMC adalah idealisasi batas; efek kedalaman kulit hingga dan rugi permukaan konduktor nyata dianalisis dalam Bab 18 melalui formulasi arus eddy.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan syarat batas antarmuka subbab 13A–13B ke formulasi lemah FEM pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Memasang n̂ × A = 0 secara sembarangan pada batas pemotongan simetri kumparan di mana medan B sebenarnya tegak lurus terhadap bidang simetri (yang seharusnya merupakan batas PMC bagi A_φ).</p>
-  <p><strong>Sumber:</strong> Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 7; Zangwill, A. (2013). Modern Electrodynamics, Cambridge University Press, Bab 19.</p>
+  <p><strong>Sumber:</strong> Jin (2014, Bab 7); Zangwill (2013, Bab 19).</p>
   </details>
   <details>
   <summary><h3>D. Syarat Batas Impedansi dan Efek Arus Eddy Tipis</h3></summary>
@@ -1000,7 +1000,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas penurunan matematis koordinat kompleks peregangan PML secara penuh; detail implementasi diskret PML diberikan pada literatur FEM gelombang penuh.</p>
   <h4>Keterkaitan</h4><p>Menutup bahasan syarat batas potensial dan menghubungkan solusi gelombang Bab 11–12 dengan domain hingga simulasi Bab 17–18.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan batas Dirichlet A = 0 terlalu dekat (misalnya R = 0,5λ) pada simulasi radiasi sehingga menciptakan gelombang berdiri buatan dan mendistorsi impedansi antena.</p>
-  <p><strong>Sumber:</strong> Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 9; Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 9.</p>
+  <p><strong>Sumber:</strong> Jin (2014, Bab 9); Jackson (1999, Bab 9).</p>
   </details>
 </details>
 
@@ -1015,7 +1015,7 @@
   <h4>Poin bahasan</h4><p>Penurunan kerja perakitan muatan ke dalam U_e = ½ ∫ ρV d³r; transformasi melalui hukum Gauss ρ = ε₀∇·E dan identitas divergensi; hilangnya suku permukaan ∮ V E·dS di tak hingga; perbandingan energi diri (self-energy) bola bermuatan; diskusi mengapa lokasi kerapatan energi fisik diwakili u_e = ½ε₀E² yang bebas gauge.</p>
   <h4>Definisi &amp; notasi</h4><p>U_e adalah energi elektrostatis total (J); u_e = ½ε₀E² adalah kerapatan energi medan listrik (J/m³); ρ adalah rapat muatan (C/m³); V adalah potensial skalar listrik (V).</p>
   <h4>Rumus &amp; prosedur</h4><p>U_e = ½ ∫_Ω ρV d³r = −½ε₀ ∫_Ω V (∇²V) d³r = ½ε₀ ∫_Ω |∇V|² d³r − ½ε₀ ∮_{∂Ω} V (∇V)·dS. Untuk distribusi muatan terbatas dan V(∞) = 0, suku batas lenyap sehingga U_e = ½ε₀ ∫ E² d³r.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung energi elektrostatis bola bermuatan seragam berjari-jari R dan muatan total Q menggunakan (a) integral sumber ½ ∫ ρV d³r dengan V(r) = (Q/8πε₀R)(3 − r²/R²) dan (b) integral medan ½ε₀ ∫ E² d³r. Pastikan keduanya menghasilkan U_e = 3Q²/(20πε₀R). Latihan: periksa apakah pergeseran gauge konstan V → V + V₀ mengubah nilai U_e untuk sistem muatan total Q ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung energi elektrostatis bola bermuatan seragam berjari-jari R dan muatan total Q menggunakan (a) integral sumber ½ ∫ ρV d³r dengan V(r) = (Q/8πε₀R)(3 − r²/R²) dan (b) integral medan ½ε₀ ∫ E² d³r. Pastikan keduanya menghasilkan U_e = 3Q²/(20πε₀R). Hasil verifikasi: (a) ½ ∫₀^R ρV·4πr² dr = (3Q²/8πε₀R⁴) ∫₀^R (3r² − r⁴/R²) dr = 3Q²/(20πε₀R); (b) ½ε₀[∫₀^R (Qr/4πε₀R³)²·4πr² dr + ∫_R^∞ (Q/4πε₀r²)²·4πr² dr] = Q²/(8πε₀R)(⅕ + 1) = 3Q²/(20πε₀R). Latihan: periksa apakah pergeseran gauge konstan V → V + V₀ mengubah nilai U_e untuk sistem muatan total Q ≠ 0.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk sistem elektrostatis dengan rapat energi terhingga dan V = 0 di tak hingga; energi diri muatan titik divergen dan memerlukan teori renormalisasi di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan definisi potensial skalar Bab 2 dan membuka jalan menuju energi magnetostatis berbasis J·A pada subbab 14B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ½ρV adalah kerapatan energi lokal di ruang; kenyataannya di luar bola bermuatan ρ = 0 tetapi energi medan listrik u_e = ½ε₀E² ≠ 0 tetap tersimpan.</p>
@@ -1029,11 +1029,11 @@
   <h4>Poin bahasan</h4><p>Kerja penyalaan arus listrik melawan ggl induksi ε_ind = −dΦ/dt; penurunan U_m = ½ ∫ J·A d³r; pembuktian kesetaraan dengan (1/2μ₀) ∫ B² d³r melalui identitas ∇·(A × B) = B·(∇ × A) − A·(∇ × B); peran syarat batas di tak hingga; pembuktian bahwa perubahan gauge A → A + ∇χ mengubah integral sebesar ½ ∮ χ J·dS yang nol hanya untuk lup arus tertutup (∇·J = 0).</p>
   <h4>Definisi &amp; notasi</h4><p>U_m adalah energi magnetostatis total (J); u_m = B²/(2μ₀) adalah kerapatan energi medan magnet (J/m³); J adalah rapat arus listrik (A/m²); A adalah potensial vektor magnetik (Wb/m); L adalah induktansi diri (H).</p>
   <h4>Rumus &amp; prosedur</h4><p>U_m = ½ ∫_Ω J·A d³r = (1/2μ₀) ∫_Ω |∇ × A|² d³r − (1/2μ₀) ∮_{∂Ω} (A × B)·dS. Di bawah transformasi gauge A' = A + ∇χ: ΔU_m = ½ ∫_Ω J·∇χ d³r = ½ ∮_{∂Ω} χ J·dS − ½ ∫_Ω χ(∇·J) d³r.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah solenoida panjang berjari-jari R, panjang l ≫ R, lilitan per satuan panjang n, dan arus I memiliki A_φ = ½μ₀nIr untuk r &lt; R dan A_φ = ½μ₀nIR²/r untuk r &gt; R. Hitung energi magnetik per satuan panjang via (a) ½ ∫ J·A d³r pada dinding kawat r = R dan (b) (1/2μ₀) ∫ B² d³r di dalam solenoida; pastikan keduanya menghasilkan ½μ₀n²I²πR². Latihan: buktikan bahwa rumus induktansi timbal balik Neumann M₁₂ = (μ₀/4π) ∬ (dl₁·dl₂)/r₁₂ berasal dari suku silang ∫ J₁·A₂ d³r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah solenoida panjang berjari-jari R, panjang l ≫ R, lilitan per satuan panjang n, dan arus I memiliki A_φ = ½μ₀nIr untuk r &lt; R dan A_φ = ½μ₀nIR²/r untuk r &gt; R. Hitung energi magnetik per satuan panjang via (a) ½ ∫ J·A d³r pada dinding kawat r = R dan (b) (1/2μ₀) ∫ B² d³r di dalam solenoida; pastikan keduanya menghasilkan ½μ₀n²I²πR². Hasil verifikasi: (a) per satuan panjang ½ K_φ A_φ(R)·2πR = ½(nI)(½μ₀nIR)(2πR) = ½μ₀n²I²πR²; (b) (1/2μ₀)(μ₀nI)²·πR² = ½μ₀n²I²πR². Latihan: buktikan bahwa rumus induktansi timbal balik Neumann M₁₂ = (μ₀/4π) ∬ (dl₁·dl₂)/r₁₂ berasal dari suku silang ∫ J₁·A₂ d³r.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada medium magnetik linear dan arus stasioner (∇·J = 0); media feromagnetik non-linear memerlukan integral kerja δU_m = ∫ H·dB d³r.</p>
   <h4>Keterkaitan</h4><p>Berhubungan langsung dengan energi induksi kumparan dan formulasi energi fungsional FEM pada Bab 15 dan Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan ungkapan ½ ∫ J·A d³r untuk segmen kawat terbuka tanpa menutup lintasan arus; hasil tersebut akan bergantung pada gauge yang dipilih dan tidak bernilai fisik.</p>
-  <p><strong>Sumber:</strong> Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 5; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 7.</p>
+  <p><strong>Sumber:</strong> Jackson (1999, Bab 5); Griffiths (2024, Bab 7).</p>
   </details>
   <details>
   <summary><h3>C. Energi Interaksi Dinamis dan Teorema Poynting dalam Bentuk Potensial</h3></summary>
@@ -1043,11 +1043,11 @@
   <h4>Poin bahasan</h4><p>Kerja per satuan waktu pada muatan J·E = −J·∇V − J·∂_t A; eliminasi J·∇V menggunakan persamaan kontinuitas ∇·J + ∂_t ρ = 0; perbandingan vektor Poynting standar S = (E × B)/μ₀ terhadap definisi alternatif yang memuat potensial (mis. S' = ρV v atau bentuk Slepian); sifat bahwa hanya ∇·S dan integral tertutup ∮ S·dS yang bermakna bagi laju perubahan energi lokal terukur.</p>
   <h4>Definisi &amp; notasi</h4><p>S = (E × B)/μ₀ adalah vektor Poynting standar (W/m²); u_em = ½ε₀E² + B²/(2μ₀) adalah kerapatan energi elektromagnetik (J/m³); ∂_t u_em + ∇·S = −J·E adalah teorema Poynting lokal.</p>
   <h4>Rumus &amp; prosedur</h4><p>−J·E = J·∇V + J·∂_t A = ∇·(VJ) + V∂_t ρ + J·∂_t A. Untuk sumber harmonik maupun umum, perubahan gauge pada S tidak boleh mengubah integral daya keluar total ∮ S·dS pada permukaan tertutup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kabel koaksial lurus yang menyalurkan arus searah I dengan beda potensial ΔV antar konduktor, bandingkan prediksi aliran energi S = (E × B)/μ₀ (yang mengalir di dielektrik) dengan definisi alternatif S_alt = V J (yang mengalir di dalam konduktor). Hitung total daya pada penampang penuh kabel dan buktikan keduanya sama-sama menghasilkan P = I ΔV. Latihan: tunjukkan bahwa selisih S − S_alt merupakan sebuah curl ∇ × G untuk kasus arus stasioner.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kabel koaksial lurus yang menyalurkan arus searah I dengan beda potensial ΔV antar konduktor, bandingkan prediksi aliran energi S = (E × B)/μ₀ (yang mengalir di dielektrik) dengan definisi alternatif S_alt = V J (yang mengalir di dalam konduktor). Hitung total daya pada penampang penuh kabel dan buktikan keduanya sama-sama menghasilkan P = I ΔV. Hasil verifikasi: ∫_dielektrik (E × B)/μ₀·dS = ∫_a^b (ΔV/(r ln(b/a)))(μ₀I/2πr)(2πr dr)/μ₀ = I ΔV, sedangkan ∫_konduktor V J·dS = V_dalam(I) + V_luar(−I) = I(V_dalam − V_luar) = I ΔV. Latihan: tunjukkan bahwa selisih S − S_alt merupakan sebuah curl ∇ × G untuk kasus arus stasioner.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas tensor energi-momentum kovarian Minkowski vs Abraham dalam medium dispersif; fokus pada ruang bebas dan medium isotropik linear nondispersif.</p>
   <h4>Keterkaitan</h4><p>Memperluas subbab 14A–14B ke rezim dinamis dan menghubungkan analisis energi ke momentum elektromagnetik subbab 14D.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa perbedaan antara S dan S_alt membuat vektor Poynting salah; hanya bentuk S = (E × B)/μ₀ yang konsisten dengan kerapatan energi dan momentum radiasi ruang bebas.</p>
-  <p><strong>Sumber:</strong> Zangwill, A. (2013). Modern Electrodynamics, Cambridge University Press, Bab 15; Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 6.</p>
+  <p><strong>Sumber:</strong> Zangwill (2013, Bab 15); Jackson (1999, Bab 6).</p>
   </details>
   <details>
   <summary><h3>D. Momentum Elektromagnetik Potensial qA dalam Mekanika Klasik</h3></summary>
@@ -1061,7 +1061,7 @@
   <h4>Batas Cakupan</h4><p>Kesetaraan P_em = qA_C berlaku ketat dalam gauge Coulomb untuk muatan diam dan sumber arus stasioner; untuk muatan relativistik atau gauge umum, tambahan suku divergensi dan efek retardasi harus disertakan.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan paradoks momentum tersembunyi (14E) dan perumusan Lagrangian/Hamiltonian partikel bermuatan (Bab 15).</p>
   <h4>Kesalahan umum</h4><p>Menganggap momentum mekanik p_mech = mv selalu kekal saat medan magnet berosilasi; hukum kekekalan momentum yang berlaku adalah d(p_mech + P_em)/dt = 0.</p>
-  <p><strong>Sumber:</strong> Konopinski, E. J. (1978). What the electromagnetic vector potential describes. Am. J. Phys., 46(5), 499–502; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 8.</p>
+  <p><strong>Sumber:</strong> Konopinski (1978); Griffiths (2024, Bab 8).</p>
   </details>
   <details>
   <summary><h3>E. Paradoks Momentum Tersembunyi (Hidden Momentum) dan Penyelesaiannya</h3></summary>
@@ -1090,11 +1090,11 @@
   <h4>Poin bahasan</h4><p>Bentuk Lagrangian L(r, v, t) = ½mv² − q(V − v·A); derivasi eksplisit persamaan Euler–Lagrange yang menghasilkan m a = q(E + v × B); invariansi aksi S = ∫ L dt hingga turunan total waktu d(qχ)/dt di bawah transformasi gauge; momentum kanonik p = ∂L/∂v = mv + qA; transformasi Legendre menghasilkan Hamiltonian kopling minimal H = (p − qA)²/(2m) + qV.</p>
   <h4>Definisi &amp; notasi</h4><p>L adalah Lagrangian partikel (J); H adalah Hamiltonian partikel (J); p = ∂L/∂v adalah momentum kanonik (kg·m/s); mv = p − qA adalah momentum kinetik/mekanik; χ(r,t) adalah fungsi gauge skalar.</p>
   <h4>Rumus &amp; prosedur</h4><p>L = ½mv² − qV + qv·A. Persamaan Euler–Lagrange: d/dt(∂L/∂v) = ∂L/∂r ⇒ d/dt(mv + qA) = −q∇V + q∇(v·A) ⇒ m a = q(−∇V − ∂A/∂t) + q(v × (∇ × A)) = q(E + v × B). Hamiltonian: H = p·v − L = (p − qA)²/(2m) + qV.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gunakan Hamiltonian H = (p − qA)²/(2m) + qV dengan gauge Landau A = (0, Bx, 0) dan V = 0 untuk menunjukkan bahwa momentum p_y kekal dan gerak partikel tereduksi menjadi osilator harmonik 1D dengan frekuensi siklotron ω_c = |q|B/m. Latihan: buktikan bahwa perubahan gauge L' = L + q(dχ/dt) tidak mengubah persamaan gerak Euler–Lagrange.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan Hamiltonian H = (p − qA)²/(2m) + qV dengan gauge Landau A = (0, Bx, 0) dan V = 0 untuk menunjukkan bahwa momentum p_y kekal dan gerak partikel tereduksi menjadi osilator harmonik 1D dengan frekuensi siklotron ω_c = |q|B/m. Hasil: H = (p_x² + p_z²)/(2m) + ½mω_c²(x − x₀)² dengan pusat pemandu x₀ = p_y/(qB) dan ∂H/∂y = 0 sehingga p_y konstan. Latihan: buktikan bahwa perubahan gauge L' = L + q(dχ/dt) tidak mengubah persamaan gerak Euler–Lagrange.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada partikel nonrelativistik (v ≪ c) dengan medan latar (V, A) yang ditentukan; persamaan gerak relativistik kovarian dirujuk ke Buku 07 (Elektromagnetisme).</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan makna momentum qA dari Bab 14D dan menjadi landasan langsung bagi persamaan Schrödinger efek Aharonov–Bohm pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menukar momentum kinetik mv dengan momentum kanonik p pada Hamiltonian sehingga menulis H = p²/(2m) + qV − qv·A secara tidak konsisten.</p>
-  <p><strong>Sumber:</strong> Goldstein, H., Poole, C., &amp; Safko, J. (2002). Classical Mechanics (3rd ed.), Addison-Wesley, Bab 1 &amp; Bab 8; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 10.</p>
+  <p><strong>Sumber:</strong> Goldstein et al. (2002, Bab 1 &amp; 8); Griffiths (2024, Bab 10).</p>
   </details>
   <details>
   <summary><h3>B. Rapat Lagrangian Medan Elektromagnetik dalam Variabel Potensial</h3></summary>
@@ -1104,11 +1104,11 @@
   <h4>Poin bahasan</h4><p>Bentuk rapat Lagrangian ℒ = ½ε₀|−∇V − ∂_t A|² − (1/2μ₀)|∇ × A|² − ρV + J·A; mengapa dua persamaan Maxwell homogen (∇·B = 0, ∇ × E + ∂_t B = 0) otomatis terpenuhi oleh representasi potensial; variasi δS = 0 terhadap V menghasilkan ∇·E = ρ/ε₀; variasi terhadap A menghasilkan ∇ × B − μ₀ε₀∂_t E = μ₀J; kendala kebebasan gauge dan degenerasi momentum kanonik π_V = ∂ℒ/∂(∂_t V) = 0.</p>
   <h4>Definisi &amp; notasi</h4><p>ℒ adalah rapat Lagrangian medan (J/m³); S = ∫ ℒ d³r dt adalah aksi (J·s); π_V = ∂ℒ/∂(∂_t V) dan π_A = ∂ℒ/∂(∂_t A) = −ε₀E adalah kerapatan momentum kanonik medan.</p>
   <h4>Rumus &amp; prosedur</h4><p>ℒ = ½ε₀(∇V + ∂_t A)² − (1/2μ₀)(∇ × A)² − ρV + J·A. Variasi terhadap V: ∇·(∂ℒ/∂∇V) − ∂ℒ/∂V = 0 ⇒ ∇·E = ρ/ε₀. Variasi terhadap A: ∂_t(∂ℒ/∂(∂_t A)) + ∇ × (∂ℒ/∂(∇ × A)) − ∂ℒ/∂A = 0 ⇒ −ε₀∂_t E + (1/μ₀)∇ × B − J = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji variasi δS = 0 dengan mengganti V → V + δV yang lenyap di batas ruang-waktu, dan verifikasi setiap tanda pada suku integrasi parsial untuk memperoleh hukum Gauss. Latihan: periksa dimensi SI dari setiap suku pada ℒ dan pastikan semuanya berdimensi J/m³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji variasi δS = 0 dengan mengganti V → V + δV yang lenyap di batas ruang-waktu, dan verifikasi setiap tanda pada suku integrasi parsial untuk memperoleh hukum Gauss. Hasil: dari ℒ = ½ε₀(−∇V − ∂A/∂t)² − (1/2μ₀)(∇ × A)² − ρV + J·A, variasi terhadap V memberi ε₀∇·(−∇V − ∂A/∂t) − ρ = 0, yakni ∇·E = ρ/ε₀. Latihan: periksa dimensi SI dari setiap suku pada ℒ dan pastikan semuanya berdimensi J/m³.</p>
   <h4>Batas Cakupan</h4><p>Disajikan dalam notasi vektor 3D klasik untuk menjaga konsistensi buku tanpa membahas tensor F_{μν} kovarian relativistik (milik Buku 07).</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan dari mekanika analitik partikel (15A) menuju prinsip variasional stasioner statis dan harmonik (15C–15E).</p>
   <h4>Kesalahan umum</h4><p>Berusaha menurunkan hukum Faraday dan ∇·B = 0 dari variasi ℒ terhadap (V, A); kedua persamaan tersebut adalah identitas diferensial dari definisi potensial, bukan persamaan Euler–Lagrange.</p>
-  <p><strong>Sumber:</strong> Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 12; Zangwill, A. (2013). Modern Electrodynamics, Cambridge University Press, Bab 24.</p>
+  <p><strong>Sumber:</strong> Jackson (1999, Bab 12); Zangwill (2013, Bab 24).</p>
   </details>
   <details>
   <summary><h3>C. Fungsional Energi Elektrostatis F(V) dan Prinsip Minimum Thomson</h3></summary>
@@ -1119,10 +1119,10 @@
   <h4>Definisi &amp; notasi</h4><p>F(V) adalah fungsional energi bebas elektrostatis (J); Ω adalah domain ruang 3D; H¹(Ω) adalah ruang Sobolev fungsi terintegralkan kuadrat beserta turunan pertamanya; δV adalah variasi uji yang bernilai 0 pada batas Dirichlet Γ_D.</p>
   <h4>Rumus &amp; prosedur</h4><p>F(V) = ∫_Ω [½ε|∇V|² − ρV] d³r. Variasi pertama: δF = ∫_Ω [ε∇V·∇δV − ρδV] d³r = −∫_Ω [∇·(ε∇V) + ρ]δV d³r + ∮_{Γ_N} ε(∂V/∂n)δV dS = 0. Variasi kedua: δ²F = ∫_Ω ε|∇δV|² d³r &gt; 0 untuk δV ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk kapasitor keping sejajar 1D (0 ≤ x ≤ d, V(0) = 0, V(d) = V₀, ρ = 0), uji fungsi kuadratik V_α(x) = V₀(x/d) + αx(d−x) pada fungsional F(V_α) yang menghasilkan F(V_α) = ½ε(V₀²/d) + ⅙εα²d³, sehingga nilai minimum tercapai tepat di α = 0 (solusi linier eksak). Latihan: hitung galat energi apabila α = 0,5 V₀/d².</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada medium dielektrik isotropik linier positif (ε &gt; 0) tanpa rugi konduksi; dielektrik non-linear atau anisometrik dispersif memerlukan modifikasi fungsional.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada medium dielektrik isotropik linier positif (ε &gt; 0) tanpa rugi konduksi; dielektrik non-linear atau anisotropik dispersif memerlukan modifikasi fungsional.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan syarat batas Bab 13A dan secara langsung menjadi prototipe formulasi lemah FEM pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan variasi uji δV ≠ 0 pada batas Dirichlet Γ_D; hal tersebut merusak pembuktian persamaan Euler–Lagrange dan menghasilkan syarat batas Neumann palsu.</p>
-  <p><strong>Sumber:</strong> Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 3 &amp; Bab 4; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 3.</p>
+  <p><strong>Sumber:</strong> Jin (2014, Bab 3 &amp; 4); Griffiths (2024, Bab 3).</p>
   </details>
   <details>
   <summary><h3>D. Fungsional Energi Magnetostatis F(A) dan Masalah Kernel Operator Curl</h3></summary>
@@ -1136,7 +1136,7 @@
   <h4>Batas Cakupan</h4><p>Pada 2D planar dengan hanya satu komponen A_z(x,y), ∇·A = ∂A_z/∂z = 0 otomatis terpenuhi sehingga null space gradien hilang; masalah singularitas sepenuhnya muncul dalam 3D penuh.</p>
   <h4>Keterkaitan</h4><p>Menjadi alasan utama perlunya penguncian gauge atau elemen tepi Nédélec dalam FEM 3D pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menambahkan suku penalti ½α|∇·A|² dengan elemen nodal 3D di dekat sudut tajam material berkonduktivitas atau permeabilitas kontras tinggi; pada kondisi tersebut singularitas fisik A menimbulkan galat besar karena div(A) yang sebenarnya tidak nol akibat loncatan μ.</p>
-  <p><strong>Sumber:</strong> Bíró, O., &amp; Preis, K. (1989). On the use of the magnetic vector potential in the finite-element analysis of three-dimensional eddy currents. IEEE Trans. Magn., 25(4), 3145–3159; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 7.</p>
+  <p><strong>Sumber:</strong> Bíró &amp; Preis (1989); Jin (2014, Bab 7).</p>
   </details>
   <details>
   <summary><h3>E. Prinsip Variasional untuk Persamaan Gelombang Harmonik (Vector Helmholtz)</h3></summary>
@@ -1146,7 +1146,7 @@
   <h4>Poin bahasan</h4><p>Persamaan curl-curl harmonik ∇ × (μ_r⁻¹ ∇ × A) − k₀² ε_r A = μ₀ J (dalam gauge A* atau setelah eliminasi V); fungsional F(A) = ½ ∫ [μ_r⁻¹|∇ × A|² − k₀² ε_r|A|²] d³r − μ₀ ∫ J·A d³r; mengapa tanda minus pada k₀² ε_r menyebabkan fungsional bersifat tak-definit (indefinite) dan solusinya merupakan titik stasioner, bukan minimum global; keberadaan frekuensi resonansi rongga dan mode semu (spurious modes).</p>
   <h4>Definisi &amp; notasi</h4><p>k₀ = ω√(μ₀ε₀) adalah bilangan gelombang vakum (rad/m); μ_r, ε_r adalah permeabilitas dan permitivitas relatif; mode semu (spurious modes) adalah solusi non-fisik dengan ∇ × A = 0 pada ω ≠ 0 akibat kegagalan ruang uji menangkap ker(curl).</p>
   <h4>Rumus &amp; prosedur</h4><p>F(A) = ½ ∫_Ω [μ_r⁻¹ (∇ × A)·(∇ × A) − k₀² ε_r A·A] d³r − μ₀ ∫_Ω J·A d³r (untuk bentuk simetris kompleks, tanpa konjugasi pada perkalian dalam Ritz). Variasi pertama δF = 0 menghasilkan ∇ × (μ_r⁻¹ ∇ × A) − k₀² ε_r A = μ₀ J.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rongga udara 1D berpanjang L (0 ≤ x ≤ L) dengan A = A_y(x)ŷ dan k₀ = ω/c, tunjukkan bahwa untuk k₀ &gt; π/L fungsional F(A_y) dapat bernilai negatif maupun positif tergantung fungsi uji, membuktikan sifat tak-definitnya. Latihan: tuliskan syarat batas alami yang muncul dari δF = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rongga udara 1D berpanjang L (0 ≤ x ≤ L) dengan A = A_y(x)ŷ dan k₀ = ω/c, tunjukkan bahwa untuk k₀ &gt; π/L fungsional F(A_y) dapat bernilai negatif maupun positif tergantung fungsi uji, membuktikan sifat tak-definitnya. Hasil: untuk fungsi uji A_y = sin(πx/L) pada F(A_y) = ∫₀^L [(dA_y/dx)² − k₀²A_y²] dx, diperoleh F = ½L[(π/L)² − k₀²], bernilai negatif untuk k₀ &gt; π/L dan positif untuk k₀ &lt; π/L (mis. harmonik ketiga 3π/L memberi F = ½L[(3π/L)² − k₀²] &gt; 0 untuk k₀ &lt; 3π/L). Latihan: tuliskan syarat batas alami yang muncul dari δF = 0.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemecah sistem linier tak-definit berskala besar (seperti preconditioner multigrid); fokus pada struktur variasional fungsional Helmholtz.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan analisis spurious modes dan elemen tepi Nédélec pada Bab 17C.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa fungsional vektor Helmholtz selalu definit positif seperti magnetostatika dan menyelesaikannya dengan metode Conjugate Gradient standar tanpa penyesuaian.</p>
@@ -1160,11 +1160,11 @@
   <h4>Poin bahasan</h4><p>Prosedur residu berbobot Galerkin: kalikan PDE dengan fungsi uji W dan integrasikan pada Ω; reduksi orde turunan kedua menjadi orde pertama melalui teorema Green/divergensi; pemisahan syarat batas esensial (Dirichlet) dari syarat batas alami (Neumann/Robin); definisi ruang fungsi uji H¹(Ω) untuk potensial skalar V dan H(curl; Ω) untuk potensial vektor A; kesetaraan antara titik stasioner variasional dan formulasi lemah Galerkin untuk operator simetris.</p>
   <h4>Definisi &amp; notasi</h4><p>W adalah fungsi uji (test function); R(A) adalah residu PDE; H(curl; Ω) = {v ∈ [L²(Ω)]³ : ∇ × v ∈ [L²(Ω)]³} adalah ruang fungsi vektor yang memiliki curl terintegralkan kuadrat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bentuk lemah curl-curl: cari A ∈ H(curl; Ω) sehingga ∀ W ∈ H(curl; Ω) (dengan n̂ × W = 0 di Γ_D) berlaku ∫_Ω ν(∇ × W)·(∇ × A) d³r + ∫_Ω jωσ W·A d³r = ∫_Ω W·J_s d³r + ∮_{Γ_N} W·[n̂ × (ν∇ × A)] dS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Turunkan secara lengkap bentuk lemah untuk persamaan difusi potensial magnetik 1D −d/dx(ν dA_z/dx) + jωσ A_z = J_s pada [0, L] dengan syarat batas Dirichlet A_z(0) = 0 dan Neumann dA_z/dx(L) = 0. Latihan: tunjukkan mengapa fungsi uji W harus memenuhi W(0) = 0 namun bebas di x = L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Turunkan secara lengkap bentuk lemah untuk persamaan difusi potensial magnetik 1D −d/dx(ν dA_z/dx) + jωσ A_z = J_s pada [0, L] dengan syarat batas Dirichlet A_z(0) = 0 dan Neumann dA_z/dx(L) = 0. Hasil: ∫₀^L [ν (dW/dx)(dA_z/dx) + jωσ W A_z] dx = ∫₀^L W J_s dx, karena suku batas −[ν W (dA_z/dx)]₀^L lenyap akibat W(0) = 0 dan dA_z/dx(L) = 0. Latihan: tunjukkan mengapa fungsi uji W harus memenuhi W(0) = 0 namun bebas di x = L.</p>
   <h4>Batas Cakupan</h4><p>Bab ini menutup pembahasan teoretis variasional sebelum memasuki diskretisasi elemen hingga berbasis mesh dan fungsi basis di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi langsung Bab 17 (Elemen Hingga dan Elemen Tepi Nédélec).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan ruang fungsi uji H¹(Ω) kontinu di semua komponen untuk potensial vektor pada antarmuka permeabilitas berbeda; ruang yang sesuai secara matematis adalah H(curl; Ω) yang hanya mewajibkan kekontinuan komponen tangensial.</p>
-  <p><strong>Sumber:</strong> Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 3 &amp; Bab 7; Bíró, O., &amp; Preis, K. (1989). On the use of the magnetic vector potential in the finite-element analysis of three-dimensional eddy currents. IEEE Trans. Magn., 25(4), 3145–3159.</p>
+  <p><strong>Sumber:</strong> Jin (2014, Bab 3 &amp; 7); Bíró &amp; Preis (1989).</p>
   </details>
 </details>
 
@@ -1179,7 +1179,7 @@
   <h4>Poin bahasan</h4><p>Substitusi kopling minimal p → −iℏ∇ − qA ke dalam Hamiltonian mekanika klasik Bab 15A; persamaan Schrödinger dengan potensial (V, A); transformasi gauge A' = A + ∇χ dan V' = V − ∂_t χ; keharusan transformasi fase lokal ψ' = e^{iqχ/ℏ}ψ agar rapat probabilitas |ψ|² dan arus probabilitas J_prob invarian; kaitan prinsip gauge lokal dengan asal-usul interaksi elektromagnetik.</p>
   <h4>Definisi &amp; notasi</h4><p>ψ(r,t) adalah fungsi gelombang partikel bermuatan q; ℏ = h/(2π) ≈ 1,05457 × 10⁻³⁴ J·s adalah konstanta Planck tereduksi; J_prob = (1/m) Re[ψ*(−iℏ∇ − qA)ψ] adalah rapat arus probabilitas (m⁻²·s⁻¹).</p>
   <h4>Rumus &amp; prosedur</h4><p>iℏ ∂ψ/∂t = [(−iℏ∇ − qA)²/(2m) + qV] ψ. Di bawah transformasi A' = A + ∇χ, V' = V − ∂_t χ, dan ψ' = exp(iqχ/ℏ) ψ, berlaku (−iℏ∇ − qA')ψ' = exp(iqχ/ℏ)(−iℏ∇ − qA)ψ sehingga bentuk persamaan Schrödinger tetap identik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Buktikan secara aljabar bahwa rapat arus probabilitas J_prob = (1/m) Re[ψ*(−iℏ∇ − qA)ψ] tidak berubah sama sekali ketika A → A + ∇χ dan ψ → exp(iqχ/ℏ)ψ. Latihan: periksa perubahan yang terjadi bila seseorang salah tanda pada eksponensial fase menjadi exp(−iqχ/ℏ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Buktikan secara aljabar bahwa rapat arus probabilitas J_prob = (1/m) Re[ψ*(−iℏ∇ − qA)ψ] tidak berubah sama sekali ketika A → A + ∇χ dan ψ → exp(iqχ/ℏ)ψ. Hasil: (−iℏ∇ − qA')ψ' = e^{iqχ/ℏ}(−iℏ∇ + q∇χ − qA − q∇χ)ψ = e^{iqχ/ℏ}(−iℏ∇ − qA)ψ; faktor fase saling meniadakan dengan ψ'* = e^{−iqχ/ℏ}ψ* sehingga J_prob' = J_prob. Latihan: periksa perubahan yang terjadi bila seseorang salah tanda pada eksponensial fase menjadi exp(−iqχ/ℏ).</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada mekanika kuantum nonrelativistik partikel tunggal tanpa spin; perluasan Dirac/QED berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti Hamiltonian Bab 15A dan menjadi dasar penurunan pergeseran fase Aharonov–Bohm (16B).</p>
   <h4>Kesalahan umum</h4><p>Menganggap bahwa pergeseran fase lokal ψ → e^{iqχ/ℏ}ψ dapat dilakukan pada sistem bebas (A = 0) tanpa mengubah persamaan gerak; turunan spasial terhadap fase lokal justru memunculkan suku yang persis membutuhkan medan gauge A.</p>
@@ -1197,7 +1197,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan memusatkan perhatian pada geometri terhubung ganda ideal; kebocoran fluks (fringing field) dan dekoherensi eksperimental diulas secara ringkas pada subbab 16D.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat topologis potensial vektor A dari Bab 3 dan invariansi gauge Bab 5 ke fenomena kuantum terukur.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa efek Aharonov–Bohm melanggar invariansi gauge karena A tampak langsung; nyatanya yang teramati adalah integral garis tertutup ∮ A·dl = Φ_B yang sepenuhnya invarian gauge.</p>
-  <p><strong>Sumber:</strong> Aharonov, Y., &amp; Bohm, D. (1959). Significance of Electromagnetic Potentials in the Quantum Theory. Phys. Rev., 115(3), 485–491; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 10.</p>
+  <p><strong>Sumber:</strong> Aharonov &amp; Bohm (1959); Griffiths (2024, Bab 10).</p>
   </details>
   <details>
   <summary><h3>C. Efek Aharonov–Bohm Listrik dan Kesetaraan Fisis Potensial Skalar V</h3></summary>
@@ -1221,7 +1221,7 @@
   <h4>Poin bahasan</h4><p>Eksperimen awal Chambers (1960) menggunakan kumis besi (iron whisker) dan kritik mengenai kemungkinan kebocoran fluks di ujung kumis; solusi definitif Tonomura dkk. (1986) memakai mikrotoroid feromagnetik (permalloy) yang dilapisi perisai superkonduktor niobium (efek Meissner) dan tembaga untuk memastikan B = 0 di luar torus; hasil pergeseran fase tepat π untuk fluks setengah-kuantum h/(2e) pada cincin superkonduktor; implikasi bagi interpretasi realitas fisik potensial dan holonomi gauge.</p>
   <h4>Definisi &amp; notasi</h4><p>Torus permalloy-niobium adalah cincin magnetik berukuran mikrometer yang tertutup rapat oleh cangkang superkonduktor Nb agar garis medan B terkurung penuh; holografi elektron adalah teknik pencitraan fase gelombang elektron.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk torus terlindung superkonduktor, fluks terperangkap terkuantisasi sebagai Φ_B = n (h/2e) dengan n bilangan bulat, sehingga pergeseran fase elektron tunggal Δφ = −(e/ℏ) Φ_B = −nπ (genap → sefase, ganjil → berlawanan fase).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Tonomura dkk. (1986), bandingkan pola frinji interferensi di dalam lubang torus terhadap di luar torus untuk n = genap dan n = ganjil. Jelaskan mengapa pengamatan loncatan setengah-pita (π) secara meyakinkan menyingkirkan hipotesis kebocoran medan B. Latihan: sebutkan dua sumber ketidakpastian yang harus ditekan dalam eksperimen interferometri elektron modern.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Tonomura dkk. (1986), bandingkan pola frinji interferensi di dalam lubang torus terhadap di luar torus untuk n = genap dan n = ganjil. Jelaskan mengapa pengamatan loncatan setengah-pita (π) secara meyakinkan menyingkirkan hipotesis kebocoran medan B. Hasil: untuk n ganjil (Φ = (2k+1)Φ₀/2) frinji di dalam lubang bergeser tepat setengah periode (π rad) dibanding di luar, sedangkan untuk n genap (Φ = kΦ₀) pergeseran menjadi 2πk sehingga frinji segaris sempurna. Latihan: sebutkan dua sumber ketidakpastian yang harus ditekan dalam eksperimen interferometri elektron modern.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas rincian teknis pembuatan mikroskop elektron holografi atau kriogenik niobium; fokus pada validasi bukti fisika potensial.</p>
   <h4>Keterkaitan</h4><p>Secara langsung mempersiapkan pembahasan kuantisasi fluks magnetik pada superkonduktor di subbab 16E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap bahwa eksperimen Chambers (1960) sudah sepenuhnya bebas kritik; komunitas fisika baru menerima bukti tak terbantahkan secara luas setelah torus terlindung superkonduktor Tonomura (1986).</p>
@@ -1239,7 +1239,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika sambungan Josephson (persamaan RCSJ) atau fisika mikroskopik BCS; fokus pada kuantisasi fluks berbasis potensial vektor A.</p>
   <h4>Keterkaitan</h4><p>Menutup blok teori fisika dasar dan efek kuantum (Bab 1–16) sebelum memasuki metode numerik praktis FEM (Bab 17–18).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan Φ₀ = h/e untuk cincin superkonduktor; karena pembawa muatan superkonduktor adalah pasangan Cooper (2e), kuantum fluks terukur tepat setengahnya, yaitu h/(2e).</p>
-  <p><strong>Sumber:</strong> Tinkham, M. (2004). Introduction to Superconductivity (2nd ed.), Dover Publications, Bab 4; Jackson, J. D., &amp; Okun, L. B. (2001). Historical roots of gauge invariance. Rev. Mod. Phys., 73(3), 663–680.</p>
+  <p><strong>Sumber:</strong> Tinkham (2004, Bab 4); Jackson &amp; Okun (2001).</p>
   </details>
 </details>
 
@@ -1254,7 +1254,7 @@
   <h4>Poin bahasan</h4><p>Enam langkah standar FEM: (1) definisi geometri, material, dan syarat batas; (2) pemilihan formulasi potensial (V, A, atau A–V); (3) diskretisasi mesh (segitiga 2D, tetrahedron/heksahedron 3D); (4) pemilihan fungsi basis dan perakitan matriks lokal → global; (5) penyelesaian sistem linier (langsung atau iteratif); (6) pasca-pemrosesan medan B = ∇ × A, E = −∇V − ∂A/∂t, dan gaya/energi.</p>
   <h4>Definisi &amp; notasi</h4><p>Mesh adalah partisi domain komputasi Ω menjadi elemen-elemen kecil tak tumpang tindih; DOF (Degree of Freedom) adalah variabel tak diketahui (nilai potensial nodal atau sirkulasi tepi); matriks kekakuan [K] adalah matriks global hasil integrasi fungsi basis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sistem aljabar linier global: [K]{x} = {b}, dengan {x} vektor DOF potensial dan entri matriks elemen K_{ij}^e = ∫_{Ω_e} ν(∇ × N_i)·(∇ × N_j) d³r (untuk formulasi vektor) atau K_{ij}^e = ∫_{Ω_e} ε(∇φ_i)·(∇φ_j) d³r (untuk formulasi skalar).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah model kapasitor 2D yang dibagi menjadi 200 elemen segitiga linier dengan ~121 simpul (node) dan 22 simpul berada pada batas Dirichlet, tentukan ukuran matriks sistem tereduksi [K]{V} = {b} serta perkirakan kepadatan (sparsity) matriks tersebut. Latihan: sebutkan dua metrik kualitas elemen segitiga/tetrahedron (mis. aspect ratio, skewness) yang memengaruhi bilangan kondisi matriks [K].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah model kapasitor 2D yang dibagi menjadi 200 elemen segitiga linier dengan ~121 simpul (node) dan 22 simpul berada pada batas Dirichlet, tentukan ukuran matriks sistem tereduksi [K]{V} = {b} serta perkirakan kepadatan (sparsity) matriks tersebut. Hasil: matriks tereduksi berukuran 99 × 99 (121 − 22 simpul bebas); pada triangulasi grid teratur 11×11 tiap simpul interior terhubung ke maksimal 6 tetangga sehingga terdapat ≤ 7 entri tak-nol per baris (kepadatan ~7,1%, sparsity ~92,9%). Latihan: sebutkan dua metrik kualitas elemen segitiga/tetrahedron (mis. aspect ratio, skewness) yang memengaruhi bilangan kondisi matriks [K].</p>
   <h4>Batas Cakupan</h4><p>Bab ini merupakan pengantar formulasi FEM berbasis potensial, bukan panduan kode lengkap pustaka perangkat lunak tertentu (seperti COMSOL, ANSYS Maxwell, atau FEniCS).</p>
   <h4>Keterkaitan</h4><p>Menerapkan bentuk lemah Galerkin dari Bab 15F dan syarat batas dari Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Melakukan penyempurnaan mesh seragam di seluruh domain hingga kehabisan memori, padahal galat terbesar terkonsentrasi di sudut tajam konduktor dan lapisan kedalaman kulit δ.</p>
@@ -1296,11 +1296,11 @@
   <h4>Poin bahasan</h4><p>Mengapa formulasi A–V diperlukan di daerah konduktor (E = −jωA − ∇V) agar kontinuitas arus ∇·J = 0 terjaga akurat; formulasi A tunggal di daerah non-konduktor (σ = 0); metode penguncian gauge tree-cotree (mengeset nol DOF tepi pada pohon rentang graf mesh) yang menghilangkan singularitas matriks statis secara eksak; perbandingan jumlah iterasi konvergensi CG/BiCGSTAB antara formulasi ber-gauge dan tanpa gauge (ungauged).</p>
   <h4>Definisi &amp; notasi</h4><p>Tree-cotree gauging adalah teknik menetapkan a_k = 0 pada seluruh tepi pohon rentang (spanning tree) dari graf mesh sehingga tidak ada vektor gradien tak-nol tersisa di ker(curl); Ω_c adalah subdomain konduktor; Ω_n adalah subdomain non-konduktor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Di Ω_c (konduktor, harmonik waktu): ∇ × (ν∇ × A) + σ(jωA + ∇V) = 0 dan ∇·[σ(jωA + ∇V)] = 0. Di Ω_n (non-konduktor): ∇ × (ν∇ × A) = J_s. Pada batas antar-domain Γ_{cn}, syarat kontinuitas arus n̂·σ(jωA + ∇V) = 0 berlaku alami.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah kubus sederhana yang dibagi menjadi 1 mesh tetrahedron (4 simpul, 6 tepi), pilih satu pohon rentang (3 tepi) dan tunjukkan mengapa tersisa tepat 3 tepi cotree yang independen untuk merepresentasikan medan rotasional. Latihan: jelaskan mengapa pada daerah konduktor (jωσ ≠ 0) keberadaan suku massa σjωA membuat matriks tidak singular meski tanpa gauging eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sebuah kubus sederhana yang dibagi menjadi 1 mesh tetrahedron (4 simpul, 6 tepi), pilih satu pohon rentang (3 tepi) dan tunjukkan mengapa tersisa tepat 3 tepi cotree yang independen untuk merepresentasikan medan rotasional. Hasil: N_tepi − (N_simpul − 1) = 6 − 3 = 3 tepi cotree; ketiga tepi tersebut bebas membentuk sirkulasi tertutup independen sehingga menyingkirkan ruang nol gradien ∇V dari matriks kekakuan. Latihan: jelaskan mengapa pada daerah konduktor (jωσ ≠ 0) keberadaan suku massa σjωA membuat matriks tidak singular meski tanpa gauging eksplisit.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas formulasi potensial magnetik skalar T–Ω–Ω; fokus utama tetap pada rumpun potensial vektor A dan skalar V sesuai cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan kebebasan gauge Bab 5 dan 10A (gauge temporal) secara langsung ke arsitektur kode FEM industri.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan tree-cotree gauging pada masalah frekuensi tinggi penuh di luar rezim magnetostatika tanpa memperhitungkan perlambatan konvergensi solver iteratif; pada kasus arus eddy ungauged yang konsisten (∇·J_s = 0), solver Conjugate Gradient sering kali justru lebih cepat konvergen.</p>
-  <p><strong>Sumber:</strong> Bíró, O., &amp; Preis, K. (1989). On the use of the magnetic vector potential in the finite-element analysis of three-dimensional eddy currents. IEEE Trans. Magn., 25(4), 3145–3159; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 7.</p>
+  <p><strong>Sumber:</strong> Bíró &amp; Preis (1989); Jin (2014, Bab 7).</p>
   </details>
   <details>
   <summary><h3>E. Ekstraksi Besaran Fisik (E, B, Gaya, Induktansi) dari Solusi Potensial Numerik</h3></summary>
@@ -1333,7 +1333,7 @@
   <h4>Batas Cakupan</h4><p>Mengasumsikan konduktivitas σ konstan (mengabaikan kopling perubahan suhu termal-listrik); efek transien pemadaman mendadak tidak dimodelkan.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan syarat batas kulit Bab 13D dan formulasi FEM A–V–A Bab 17D.</p>
   <h4>Kesalahan umum</h4><p>Memakai satu elemen tebal pada seluruh ketebalan pelat tembaga 10 mm di frekuensi 1 kHz; interpolasi linier tidak mampu menangkap peluruhan eksponensial arus eddy sehingga rugi Joule meleset tajam.</p>
-  <p><strong>Sumber:</strong> Bíró, O., &amp; Preis, K. (1989). On the use of the magnetic vector potential in the finite-element analysis of three-dimensional eddy currents. IEEE Trans. Magn., 25(4), 3145–3159; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 7.</p>
+  <p><strong>Sumber:</strong> Bíró &amp; Preis (1989); Jin (2014, Bab 7).</p>
   </details>
   <details>
   <summary><h3>B. Studi Kasus 2: Pemetaan Medan dan Induktansi Kumparan Helmholtz serta Solenoida</h3></summary>
@@ -1347,7 +1347,7 @@
   <h4>Batas Cakupan</h4><p>Penampang kawat diasumsikan berbentuk persegi panjang rapat arus seragam (mengabaikan efek kedekatan frekuensi tinggi / proximity effect).</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan rumus ekstraksi energi/induktansi dari Bab 17E dan syarat batas sumbu simetri aksisimetrik.</p>
   <h4>Kesalahan umum</h4><p>Lupa menerapkan syarat batas Dirichlet A_φ = 0 tepat di sumbu r = 0 pada simulasi aksisimetrik; hal itu menyebabkan divergensi suku 1/r dan menghancurkan nilai medan di dekat sumbu.</p>
-  <p><strong>Sumber:</strong> Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 5; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 4.</p>
+  <p><strong>Sumber:</strong> Griffiths (2024, Bab 5); Jin (2014, Bab 4).</p>
   </details>
   <details>
   <summary><h3>C. Studi Kasus 3: Perisai Magnetik Feromagnetik dan Pengurangan Medan Bocor</h3></summary>
@@ -1361,7 +1361,7 @@
   <h4>Batas Cakupan</h4><p>Tidak memodelkan kurva B–H tak-linear saturasi atau histeresis secara penuh; simulasi diasumsikan berada pada rezim linear di bawah B_sat.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan syarat batas lompatan μ pada Bab 13B dan visualisasi garis fluks dari Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menganggap perisai magnetik bekerja dengan 'memantulkan' medan statis seperti cermin optik; perisai statis justru menarik dan menyalurkan garis fluks B melalui dinding bereluktansi rendah.</p>
-  <p><strong>Sumber:</strong> Jackson, J. D. (1999). Classical Electrodynamics (3rd ed.), John Wiley &amp; Sons, Bab 5; Jin, J.-M. (2014). The Finite Element Method in Electromagnetics (3rd ed.), Wiley-IEEE Press, Bab 4.</p>
+  <p><strong>Sumber:</strong> Jackson (1999, Bab 5); Jin (2014, Bab 4).</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi Numerik, Analisis Konvergensi Mesh, dan Uji Kekonsistenan Gauge</h3></summary>
@@ -1385,7 +1385,7 @@
   <h4>Poin bahasan</h4><p>Keortogonalan garis ekwipotensial V terhadap garis medan listrik E pada elektrostatika; keimpitan kontur A_z = konstan dengan garis medan B pada magnetostatika 2D; jebakan membandingkan plot magnitudo |A| dari dua perangkat lunak FEM berbeda yang memakai gauge berbeda; panduan skala warna linier vs logaritmik untuk rentang dinamis besar; penandaan lokasi batas pemotongan domain (truncation) dan singularitas sudut.</p>
   <h4>Definisi &amp; notasi</h4><p>Kontur ekwipotensial adalah himpunan titik dengan V(r) = konstan atau A_z(r) = konstan; colormap perseptual seragam (mis. viridis) adalah skala warna yang menjaga linearitas visual besaran fisik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sifat ortogonal elektrostatika 2D: ∇V · dl = 0 sepanjang kontur V = konstan ⇒ E · dl = 0. Sifat sejajar magnetostatika 2D: ∇A_z · B = ∇A_z · (∇A_z × ẑ) = 0 ⇒ B menyinggung kurva A_z = konstan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua simulasi FEM 3D untuk sebuah transformator memberikan nilai fluks inti Φ dan rugi inti P identik dalam 0,1%, namun plot warna |A| di udara luar tampak sangat berbeda. Jelaskan secara ringkas mengapa kedua hasil tersebut sama-sama sahih secara fisika akibat kebebasan gauge A' = A + ∇χ. Latihan: identifikasi tiga artefak plot kontur akibat interpolasi pada mesh segitiga terlalu kasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua simulasi FEM 3D untuk sebuah transformator memberikan nilai fluks inti Φ dan rugi inti P identik dalam 0,1%, namun plot warna |A| di udara luar tampak sangat berbeda. Jelaskan secara ringkas mengapa kedua hasil tersebut sama-sama sahih secara fisika akibat kebebasan gauge A' = A + ∇χ. Hasil: transformasi gradien menambah suku ∇χ pada A sehingga mengubah nilai titik-demi-titik |A|, tetapi karena ∇ × (∇χ) = 0, medan B = ∇ × A, fluks Φ, dan rugi inti tetap identik secara eksak. Latihan: identifikasi tiga artefak plot kontur akibat interpolasi pada mesh segitiga terlalu kasar.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman perangkat lunak visualisasi grafis 3D; berfokus pada interpretasi fisis yang benar.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kembali ke pelajaran dasar kebebasan gauge Bab 5 dalam konteks visualisasi rekayasa modern.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan nilai maksimum |A| dalam 3D sebagai spesifikasi fisik perancangan kabel atau trafo tanpa menyatakan gauge dan batas referensi A = 0 yang dipakai.</p>
@@ -1399,11 +1399,11 @@
   <h4>Poin bahasan</h4><p>Rekapitulasi empat pilar buku: (1) efisiensi reduksi variabel dari 6 medan ke 4 potensial (Bab 1–4); (2) kebebasan gauge, kausalitas, dan gelombang terlambat (Bab 5–12); (3) syarat batas, energi, momentum tersembunyi, dan realitas kuantum Aharonov–Bohm (Bab 13–16); (4) komputasi rekayasa FEM berbasis elemen tepi (Bab 17–18); matriks pemilihan gauge berdasarkan masalah (statis → Coulomb, radiasi/gelombang → Lorenz, arus eddy → temporal/A*, atom → multipol); jembatan konseptual menuju 4-potensial A^μ = (V/c, A) pada Buku 07 (Elektromagnetisme).</p>
   <h4>Definisi &amp; notasi</h4><p>A^μ = (V/c, A) adalah jembatan notasi singkat menuju potensial empat-vektor relativistik (dibahas penuh di Buku 07); tidak ada penurunan transformasi Lorentz atau tensor F^{μν} di sini.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ringkasan aturan gauge praktis: (i) Coulomb: ∇·A = 0 (statis, kuantisasi energi transversal); (ii) Lorenz: ∇·A + (1/c²)∂_t V = 0 (gelombang terlambat, kausalitas eksplisit); (iii) Temporal/A*: V = 0 (arus eddy harmonik/FEM konduktor).</p>
-  <h4>Contoh &amp; latihan</h4><p>Susun tabel keputusan untuk 4 masalah nyata: (a) kapasitor plat sejajar, (b) antena dipol 2,4 GHz, (c) pemanas induksi 50 kHz, dan (d) interferometri elektron mengelilingi solenoida nano. Pilih potensial/gauge paling efisien beserta justifikasi fisisnya. Latihan: rancang ringkasan 1 paragraf yang menghubungkan potensial terlambat Bab 12 dengan kebutuhan kovariansi ruang-waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Susun tabel keputusan untuk 4 masalah nyata: (a) kapasitor plat sejajar, (b) antena dipol 2,4 GHz, (c) pemanas induksi 50 kHz, dan (d) interferometri elektron mengelilingi solenoida nano. Pilih potensial/gauge paling efisien beserta justifikasi fisisnya. Hasil ringkas: (a) V elektrostatis (∇²V = −ρ/ε); (b) (V, A) gauge Lorenz (persamaan Helmholtz terpisah); (c) A–V kuasistatis gauge Coulomb/tree-cotree (eliminasi propagasi tak relevan); (d) potensial vektor A dalam fase Aharonov–Bohm (interaksi lokal tanpa medan B). Latihan: rancang ringkasan 1 paragraf yang menghubungkan potensial terlambat Bab 12 dengan kebutuhan kovariansi ruang-waktu.</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan buku, penurunan relativitas khusus, transformasi Lorentz untuk (V, A), serta formulasi kovarian tensor F^{μν} sepenuhnya diserahkan kepada Buku 07 (Elektromagnetisme).</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian 18 bab Buku 03 dan menjadi pengantar konseptual langsung menuju Buku 07 dalam rumpun Elektrodinamika Klasik dan Relativistik.</p>
   <h4>Kesalahan umum</h4><p>Menganggap satu gauge selalu unggul untuk segala situasi; keahlian elektrodinamika justru terletak pada memilih gauge yang paling menyederhanakan geometri, syarat batas, dan metode numerik masalah tersebut.</p>
-  <p><strong>Sumber:</strong> Jackson, J. D. (2002). From Lorenz to Coulomb and other explicit gauge transformations. Am. J. Phys., 70(9), 917–928; Griffiths, D. J. (2024). Introduction to Electrodynamics (5th ed.), Cambridge University Press, Bab 10 &amp; Bab 12.</p>
+  <p><strong>Sumber:</strong> Jackson (2002); Griffiths (2024, Bab 10 &amp; 12).</p>
   </details>
 </details>
 
