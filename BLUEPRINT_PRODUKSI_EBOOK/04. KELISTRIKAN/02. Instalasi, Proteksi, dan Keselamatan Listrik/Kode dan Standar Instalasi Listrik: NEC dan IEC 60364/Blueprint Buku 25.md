@@ -117,7 +117,7 @@
   <h4>Poin bahasan</h4><p>Cakupan tegangan nominal: tidak melebihi 1.000 V AC (nilai efektif/RMS) atau 1.500 V DC; frekuensi acuan yang diutamakan pada Ed. 6.0 (2025) adalah 50 Hz dan 60 Hz (Ed. 5.0 sebelumnya juga mencantumkan 400 Hz), dengan catatan penggunaan frekuensi lain untuk keperluan khusus tidak dikecualikan; nilai puncak tegangan AC sinusoidal untuk 1.000 V RMS adalah sekitar 1.414 V puncak. Sumber: [S1] Klausul 1.1.2; [S2] Klausul 11.2; [S11].</p>
   <h4>Definisi &amp; notasi</h4><p>U_n = tegangan nominal sistem (V); U_rms = nilai efektif tegangan AC (V); U_peak = tegangan puncak AC sinusoidal (U_rms × √2); LV (Low Voltage) = tegangan rendah ≤ 1.000 V AC atau ≤ 1.500 V DC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji kelayakan cakupan tegangan: (1) pastikan sumber utama memiliki U_n AC ≤ 1.000 V atau U_n DC ≤ 1.500 V; (2) periksa frekuensi kerja f (50 Hz atau 60 Hz sebagai acuan utama; verifikasi dampak impedansi dan kinerja proteksi bila f berada di luar nilai tersebut); (3) hitung tegangan puncak untuk verifikasi koordinasi isolasi awal dengan U_peak = U_rms × √2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem distribusi DC untuk string surya PV bertegangan sirkuit terbuka maksimum 1.450 V DC masih berada di dalam cakupan tegangan rendah IEC 60364 (≤ 1.500 V DC). Untuk jaringan AC 3-fasa 400/230 V, 50 Hz, tegangan puncak fasa-netral adalah 230 × 1,414 = 325,3 V dan fasa-fasa adalah 400 × 1,414 = 565,7 V. Latihan: Tentukan apakah sistem (a) 690 V AC 50 Hz, (b) 1.600 V DC, dan (c) 400 V AC 400 Hz pada fasilitas bandara termasuk dalam cakupan Ed. 6.0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem distribusi DC untuk string surya PV bertegangan sirkuit terbuka maksimum 1.450 V DC masih berada di dalam cakupan tegangan rendah IEC 60364 (≤ 1.500 V DC). Untuk jaringan AC 3-fasa 400/230 V, 50 Hz, tegangan puncak fasa-netral adalah 230 × √2 ≈ 325,3 V dan fasa-fasa adalah 400 × √2 ≈ 565,7 V. Latihan: Tentukan apakah sistem (a) 690 V AC 50 Hz, (b) 1.600 V DC, dan (c) 400 V AC 400 Hz pada fasilitas bandara termasuk dalam cakupan Ed. 6.0.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas koordinasi isolasi tegangan menengah/tinggi (di atas 1.000 V AC / 1.500 V DC) ataupun rancangan array PV rinci (IEC 62548).</p>
   <h4>Keterkaitan</h4><p>Menjadi syarat pintu masuk sebelum mempelajari pengelompokan Band I dan Band II pada Bab 11. Merujuk [S1], [S2], dan [S11].</p>
   <h4>Kesalahan umum</h4><p>Memakai tegangan nominal 1.000 V puncak alih-alih 1.000 V RMS, atau mengira semua instalasi DC di atas 1.000 V sudah termasuk tegangan menengah.</p>
@@ -1211,7 +1211,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi skema: (1) periksa titik sumber (trafo/generator) apakah titik netral/referensi dibumikan langsung (T) atau tidak (I); (2) periksa ke mana bodi logam peralatan (exposed-conductive-part) dihubungkan (elektroda bumi sendiri = T, atau konduktor balik ke titik netral sumber = N); (3) bila huruf kedua N, periksa apakah N dan PE terpisah penuh (S), digabung penuh (C), atau digabung lalu dipisah (C-S).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada gardu distribusi PLN ke rumah tinggal, titik bintang trafo dibumikan di gardu (T), sementara di rumah dipasang batang pembumian lokal untuk menghubungkan bodi peralatan logam tanpa tersambung ke netral sumber (T) — membentuk sistem TT. Latihan: Tentukan kode skema jika titik bintang trafo dihubungkan ke bumi melalui resistor 1.000 Ω dan bodi motor dihubungkan ke elektroda bumi lokal.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung resistansi elektroda pembumian maupun impedansi loop gangguan Z_s (Buku 26 dan Buku 27).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan definisi konduktor PE/PEN di Bab 4.B dengan pembahasan detail sistem TN, TT, dan IT pada subbab B–D. Merujuk [S1] dan [S2].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan definisi konduktor PE/PEN di Bab 4.C dengan pembahasan detail sistem TN, TT, dan IT pada subbab B–D. Merujuk [S1] dan [S2].</p>
   <h4>Kesalahan umum</h4><p>Menganggap huruf T kedua selalu berarti tidak ada pembumian sama sekali di sisi trafo sumber.</p>
   </details>
 
@@ -1225,7 +1225,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan emas instalasi TN-C-S: (1) pemisahan PEN menjadi PE dan N dilakukan satu kali di titik masuk/panel utama (MSB); (2) terminal PE menerima PEN terlebih dahulu lalu dihubungkan ke terminal N melalui jembatan/busbar; (3) di hilir titik pemisahan, seluruh sirkuit cabang memperlakukan instalasi sebagai TN-S (N dan PE terpisah penuh, tidak pernah terhubung ulang).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah gedung perkantoran menerima saluran distribusi 4-kawat (L1, L2, L3, PEN) dari gardu trafo internal (TN-C), lalu pada Panel Utama (MDP) konduktor PEN dipecah menjadi busbar PE dan busbar N terpisah untuk seluruh panel lantai (TN-S). Jika teknisi di lantai 3 menyatukan ulang N dan PE di dalam stopkontak, arus balik beban akan mengalir melalui bodi logam dan rangka bangunan. Latihan: Mengapa RCD standar tidak berfungsi dengan benar pada bagian instalasi murni TN-C?</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung arus hubung singkat fasa-ke-bumi atau waktu pemutusan otomatis MCB (Buku 26).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pemahaman risiko arus balik struktural dan EMC dari Bab 9.D serta terminologi Bab 4.B. Merujuk [S1] dan [S2].</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pemahaman risiko arus balik struktural dan EMC dari Bab 9.D serta terminologi Bab 4.C. Merujuk [S1] dan [S2].</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan kembali konduktor N dan PE di panel cabang (sub-panel) setelah keduanya dipisahkan di panel utama pada sistem TN-C-S.</p>
   </details>
 
@@ -1239,7 +1239,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Estimasi ilustrasi arus gangguan bumi sederhana: I_d ≈ U_0 / (R_A + R_B). Untuk tegangan fasa-netral U_0 = 230 V, jika R_A = 10 Ω dan R_B = 5 Ω, maka I_d ≈ 230 / 15 ≈ 15,3 A — terlalu kecil untuk trip magnetik instan MCB tipe C 16 A (80–160 A). Dengan RCD I_Δn = 30 mA (0,03 A), tegangan sentuh terbatas pada U_L = R_A × I_Δn = 10 × 0,03 = 0,3 V (jauh di bawah 50 V AC).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah rumah tinggal di daerah tanah berpasir memiliki R_A = 20 Ω dan trafo PLN memiliki R_B = 5 Ω pada sistem TT 230 V. Saat kawat fasa menyentuh bodi mesin cuci, arus gangguan hanya 230 / 25 = 9,2 A, sehingga MCB 16 A tidak trip sama sekali sementara bodi mesin cuci bertegangan 9,2 × 20 = 184 V! Pemasangan RCD 30 mA memutus gangguan dalam milidetik. Latihan: Hitung arus gangguan perkiraan jika R_A = 15 Ω dan R_B = 10 Ω pada U_0 = 230 V.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas verifikasi syarat R_A × I_Δn ≤ 50 V secara rinci untuk seluruh kondisi instalasi atau pengujian elektroda (Buku 26 dan Buku 27).</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan langsung batas tegangan sentuh Bab 8.B dan fungsi proteksi tambahan Bab 7.D. Merujuk [S1], [S2], dan [S10].</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan langsung batas tegangan sentuh Bab 7.E dan Bab 11.C serta fungsi proteksi tambahan Bab 7.D. Merujuk [S1], [S2], dan [S10].</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan MCB standar semata untuk proteksi gangguan bumi pada instalasi sistem TT tanpa RCD.</p>
   </details>
 
@@ -1267,7 +1267,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan skema DC: (1) pastikan apakah sistem DC dirancang mengambang (IT) atau dibumikan pada satu kutub/titik tengah (TN/TT); (2) bila dibumikan, identifikasi konduktor yang direferensikan ke bumi (L+, L-, atau M) dan tandai secara jelas; (3) pastikan perangkat proteksi arus sisa (jika ada) sesuai untuk jenis arus DC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem penyimpanan energi baterai (BESS) 800 V DC sering kali dirancang sebagai sistem IT (tidak dibumikan di kedua kutub) agar gangguan isolasi tunggal tidak segera menghasilkan arus busur api DC berenergi tinggi, tetapi wajib dilengkapi pemantau isolasi DC (IMD). Latihan: Sebutkan dua alasan mengapa RCD Tipe AC konvensional tidak boleh dipasang sebagai proteksi utama pada sirkuit DC mulus.</p>
   <h4>Batas Cakupan</h4><p>Tidak merancang proteksi spesifik PV (IEC 60364-7-712) atau EV (IEC 60364-7-722) (ranah Buku 28+ / Part 7).</p>
-  <h4>Keterkaitan</h4><p>Memperluas konsep batas tegangan DC Bab 5.B dan cakupan Ed. 6.0 prosuming Bab 1.B. Merujuk [S1] dan [S2].</p>
+  <h4>Keterkaitan</h4><p>Memperluas konsep batas tegangan DC Bab 2.A dan Bab 11.A serta cakupan Ed. 6.0 prosuming Bab 2.C dan Bab 3.C. Merujuk [S1] dan [S2].</p>
   <h4>Kesalahan umum</h4><p>Menerapkan diagram pembumian AC 3-fasa secara mentah-mentah ke instalasi baterai DC tanpa memperhatikan polaritas dan jenis detektor arus sisa.</p>
   </details>
 
@@ -1281,7 +1281,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Peta konsep perubahan istilah: (1) pada Ed. 5.0 (2005), sistem TN-C/TN-S/TN-C-S mendeskripsikan pemisahan/penggabungan antara N dan PE; (2) pada Ed. 6.0 (2025), kerangka konseptual diperluas untuk mencakup instalasi AC tanpa netral dan instalasi DC modern melalui konsep SRC, sehingga aturan pemisahan/penggabungan konsisten di seluruh topologi daya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada jaringan distribusi DC 2-kawat dengan kutub negatif L- dibumikan, tidak terdapat konduktor netral 'N'. Dengan kerangka SRC pada Ed. 6.0, kutub L- berperan jelas sebagai konduktor referensi sistem tanpa menimbulkan kebingungan terminologi antara dokumen instalasi AC dan DC. Latihan: Jelaskan mengapa pergeseran istilah dari 'neutral' ke konsep 'system-referencing-conductor' penting bagi standar instalasi yang mencakup PV dan baterai DC.</p>
   <h4>Batas Cakupan</h4><p>Tidak mereproduksi diagram Tabel 3 IEC 60364-1:2025 berhak cipta secara penuh; hanya menjelaskan prinsip dan fungsi konseptualnya.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi perbandingan Ed. 5.0 vs Ed. 6.0 di Bab 2.C dan menjadi jembatan ke kode proteksi fisik Bab 17. Merujuk [S1].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan Ed. 5.0 vs Ed. 6.0 di Bab 3.E dan menjadi jembatan ke kode proteksi fisik Bab 17. Merujuk [S1].</p>
   <h4>Kesalahan umum</h4><p>Menganggap istilah SRC sebagai konduktor fisik tambahan baru yang harus ditarik selain PE, N, dan L — padahal SRC adalah istilah klasifikasi fungsional.</p>
   </details>
 
@@ -1300,7 +1300,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur dekode kode IP: (1) pisahkan digit pertama (benda padat + akses jari/alat); (2) pisahkan digit kedua (air); (3) periksa huruf tambahan A–D (A = punggung tangan 50 mm, B = jari 12 mm, C = perkakas 2,5 mm, D = kawat 1,0 mm); (4) periksa huruf pelengkap H/M/S/W jika ada.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Enklosur panel listrik berlabel IP2XC berarti proteksi benda padat tingkat 2 (benda ≥ 12,5 mm), proteksi air tidak ditentukan/tidak diuji (X), namun diuji secara khusus agar perkakas berdiameter 2,5 mm tidak dapat menyentuh bagian berbahaya (huruf C). Latihan: Uraikan arti penuh label IP65 dan IPX4.</p>
   <h4>Batas Cakupan</h4><p>Tidak memaparkan prosedur pengujian laboratorium ruang debu atau nozel semprot air secara terperinci (ranah IEC 60529 lengkap).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan syarat proteksi dasar penghalang/enklosur Bab 7.B dengan spesifikasi standar enklosur yang dapat diverifikasi. Merujuk [S5].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan syarat proteksi dasar penghalang/enklosur Bab 6.C dengan spesifikasi standar enklosur yang dapat diverifikasi. Merujuk [S5].</p>
   <h4>Kesalahan umum</h4><p>Menafsirkan kode IPX4 sebagai 'tidak ada proteksi sama sekali terhadap benda padat' — padahal X berarti kriteria tersebut tidak diuji/tidak ditentukan dalam kode.</p>
   </details>
 
@@ -1314,7 +1314,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan cepat digit pertama berdasarkan risiko lingkungan: area kering dalam ruang terkunci/operator ahli (minimal IP2X atau sesuai desain); area umum dalam ruang (IP2X–IP3X, permukaan atas ≥ IP4X); bengkel/pabrik berdebu normal (IP5X); lingkungan tepung, semen, silika, atau debu konduktif halus (wajib IP6X).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah panel kontrol mesin diletakkan di gudang penggilingan tepung (debu halus mudah masuk dan berpotensi memicu busur api). Memilih panel IP44 tidak memadai karena celah 1 mm tetap meloloskan tepung; diperlukan enklosur IP6X (mis. IP65 atau IP66). Latihan: Sebutkan batas ukuran benda uji dalam mm untuk IP1X, IP2X, IP3X, dan IP4X.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup standar khusus area berbahaya gas/debu mudah meledak (Ex/ATEX/IEC 60079).</p>
-  <h4>Keterkaitan</h4><p>Selaras langsung dengan persyaratan permukaan horizontal IPXXD (IP4X) di Bab 7.B. Merujuk [S5].</p>
+  <h4>Keterkaitan</h4><p>Selaras langsung dengan persyaratan permukaan horizontal IPXXD (IP4X) di Bab 6.C. Merujuk [S5].</p>
   <h4>Kesalahan umum</h4><p>Memilih enklosur IP20 untuk area produksi berdebu tinggi hanya karena 'di dalam gedung'.</p>
   </details>
 
@@ -1400,10 +1400,10 @@
   <h4>Tujuan</h4><p>Membedakan lima subkode Kategori B dan dampak langsungnya terhadap pemilihan proteksi listrik.</p>
   <h4>Poin bahasan</h4><p>Subkode Kategori B IEC 60364-5-51: BA — kompetensi manusia (BA1 orang biasa/awam, BA2 anak-anak, BA3 penyandang disabilitas, BA4 orang terlatih/instructed, BA5 orang ahli/skilled); BB — resistansi listrik tubuh manusia (BB1 kering/normal, BB2 basah, BB3 terendam air); BC — kontak dengan potensial bumi (BC1 tidak ada hingga BC4 terus-menerus); BD — kondisi evakuasi darurat (BD1 kepadatan rendah mudah dievakuasi hingga BD4 kepadatan tinggi dan sulit dievakuasi); BE — sifat material yang diproses/disimpan (BE1 dapat diabaikan, BE2 risiko kebakaran, BE3 risiko ledakan, BE4 risiko kontaminasi). Sumber: [S7].</p>
   <h4>Definisi &amp; notasi</h4><p>BA4 (instructed person) = orang yang diberi arahan cukup oleh tenaga ahli untuk menghindari bahaya listrik; BA5 (skilled person) = orang berpengetahuan teknis dan pengalaman memadai untuk menganalisis risiko listrik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan desain berbasis Kategori B: bila pengguna adalah BA1/BA2 (awam/anak-anak), dilarang menggunakan metode proteksi yang hanya boleh diakses tenaga ahli (seperti obstacles atau placing out of reach — lihat Bab 7.B); bila BD3/BD4 (gedung tinggi padat/rumah sakit), instalasi wajib meningkatkan kehandalan sistem pencahayaan darurat dan pemisahan jalur kabel tahan api.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan desain berbasis Kategori B: bila pengguna adalah BA1/BA2 (awam/anak-anak), dilarang menggunakan metode proteksi yang hanya boleh diakses tenaga ahli (seperti obstacles atau placing out of reach — lihat Bab 6.D); bila BD3/BD4 (gedung tinggi padat/rumah sakit), instalasi wajib meningkatkan kehandalan sistem pencahayaan darurat dan pemisahan jalur kabel tahan api.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di ruang ganti kolam renang (BB2/BB3, kulit basah dan kontak lantai basah BC3/BC4), ambang batas bahaya arus sentuh turun drastis sehingga diperlukan SELV/PELV atau RCD sensitivitas tinggi sesuai aturan lokasi khusus (Part 7). Sebaliknya, di ruang gardu induk terkunci yang hanya dimasuki teknisi BA5, metode penghalang tertentu diperbolehkan. Latihan: Mengapa klasifikasi BD4 pada stadion atau mall memengaruhi desain jalur kabel layanan keselamatan?</p>
   <h4>Batas Cakupan</h4><p>Tidak membedah rincian aturan khusus kolam renang (IEC 60364-7-702) atau ruang medis (ranah Part 7 / Buku 28+).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi konsep kompetensi pengguna dan batas bahaya tubuh manusia pada Bab 5.B dan Bab 7.B. Merujuk [S1], [S7], dan [S9].</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konsep kompetensi pengguna pada Bab 4.F dan Bab 6.D serta bahaya kejut listrik pada Bab 5.A. Merujuk [S1], [S7], dan [S9].</p>
   <h4>Kesalahan umum</h4><p>Menyamakan tingkat proteksi stopkontak di ruang kelas sekolah dasar (BA2) dengan ruang uji laboratorium yang hanya dimasuki insinyur listrik (BA5).</p>
   </details>
 
@@ -1417,7 +1417,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prinsip mitigasi Kategori C: pada bangunan kayu mudah terbakar (CA2), kotak sambungan dan panel harus tahan nyala api dan tidak mudah menyulut material sekelilingnya; pada struktur rawan gempa/muai (CB3), jalur kabel/busduct yang melintasi sambungan muai wajib menggunakan konduit fleksibel atau loop ekspansi agar konduktor tidak tertarik putus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah gudang modern menggunakan dinding panel kayu/komposit (CA2) dan bentang panjang dengan dua sambungan muai struktur (CB3). Instalasi pipa PVC kaku yang dipasang menerus melintasi sambungan muai akan patah saat terjadi gempa ringan atau pergeseran termal, merusak isolasi kabel di dalamnya dan berisiko memicu kebakaran. Latihan: Sebutkan kode CA dan CB untuk gedung beton bertulang bertingkat tinggi yang memiliki shaft utilitas vertikal panjang.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung rating ketahanan api (fire-stop) dinding atau standar seismik struktur (ranah standar proteksi kebakaran dan sipil).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan prinsip proteksi terhadap efek termal dan kebakaran Bab 8.C. Merujuk [S1] dan [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip proteksi terhadap efek termal dan kebakaran Bab 8.A dan Bab 5.B. Merujuk [S1] dan [S7].</p>
   <h4>Kesalahan umum</h4><p>Memasang peralatan berpotensi menimbulkan percikan api langsung di atas permukaan kayu mudah terbakar (CA2) tanpa pelindung tahan api.</p>
   </details>
 
@@ -1431,7 +1431,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Checklist tinjauan lingkungan berwawasan jangka panjang: (1) periksa histori suhu puncak lokal untuk penentuan AA margin; (2) periksa peta banjir/elevasi lantai panel terhadap potensi genangan; (3) pastikan jalur ventilasi panel luar ruang memiliki ruang bayangan matahari langsung; (4) evaluasi rugi-rugi daya pada konduktor yang terlalu panas (rugi I²R meningkat seiring kenaikan resistansi akibat suhu).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Panel inverter surya luar ruang yang dipasang di dinding menghadap barat tanpa kanopi di iklim tropis dapat mengalami suhu permukaan internal melebihi 55 °C meski suhu udara luar 36 °C. Menambahkan naungan dan memperhatikan kategori AA6 mencegah derating daya inverter serta memperpanjang umur komponen elektronik. Latihan: Mengapa kenaikan suhu konduktor tembaga sebesar 25 °C turut meningkatkan rugi-rugi daya listrik (I²R)?</p>
   <h4>Batas Cakupan</h4><p>Tidak melakukan pemodelan finansial efisiensi energi (kWh/tahun) maupun analisis iklim meteorologis regional.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan prinsip efisiensi energi Bab 1.B/9.F dengan realitas evaluasi lingkungan di lapangan. Merujuk [S1] dan [S7].</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip efisiensi energi Bab 2.C dan Bab 3.C dengan realitas evaluasi lingkungan di lapangan. Merujuk [S1] dan [S7].</p>
   <h4>Kesalahan umum</h4><p>Menetapkan lokasi panel distribusi utama (MDP) di lantai basemen terendah tanpa evaluasi riwayat banjir atau proteksi kenaikan muka air.</p>
   </details>
 
@@ -1492,7 +1492,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tiga langkah pengecekan yurisdiksi sebelum konstruksi: (1) pastikan edisi standar nasional mana yang sedang berlaku secara hukum di lokasi proyek (mis. edisi PUIL aktif); (2) periksa kode warna isolasi konduktor L1/L2/L3/N/PE dan aturan pembumian lokal; (3) pastikan sertifikasi dan izin kelayakan operasi mengikuti regulator setempat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Warna isolasi konduktor fasa, netral, dan PE atau ketentuan pembumian minimum antara jaringan distribusi publik Indonesia dan negara Eropa dapat memiliki detail penerapan berbeda meski prinsip dasarnya sama-sama merujuk IEC 60364. Latihan: Mengapa spesifikasi proyek internasional tidak boleh hanya menyalin 'sesuai IEC 60364-1' tanpa mencantumkan edisi dan peraturan nasional yang berlaku?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas pasal demi pasal PUIL atau standar nasional spesifik lainnya (ranah Buku 28+).</p>
-  <h4>Keterkaitan</h4><p>Menutup keterkaitan global dari Bab 1.C dan memperjelas batas terhadap seri buku regulasi lokal berikutnya. Merujuk [S1] dan [S2].</p>
+  <h4>Keterkaitan</h4><p>Menutup keterkaitan global dari Bab 1.D dan memperjelas batas terhadap seri buku regulasi lokal berikutnya. Merujuk [S1] dan [S2].</p>
   <h4>Kesalahan umum</h4><p>Menggunakan asumsi kode warna kabel atau skema pembumian dari literatur luar negeri tanpa memverifikasi regulasi nasional yang berlaku di lokasi proyek.</p>
   </details>
 
@@ -1520,7 +1520,7 @@
   <li><strong>[S2] IEC 60364-1:2005 (Ed. 5.0)</strong> — <em>Low-voltage electrical installations — Part 1: Fundamental principles, assessment of general characteristics, definitions</em> (Klausul 11, 13, 131–134, 31–36, 312.2). URL: https://cdn.standards.iteh.ai/samples/12975/697b4abdacae4a148b43900964c55a37/IEC-60364-1-2005.pdf</li>
   <li><strong>[S3] IEC 61140:2016 (Ed. 4.0)</strong> — <em>Protection against electric shock — Common aspects for installation and equipment</em> (Basic Safety Publication: Kelas peralatan 0, I, II, III; struktur basic protection, fault protection, dan additional protection). URL: https://standards.iteh.ai/catalog/standards/iec/4a8d46c1-eafd-48ff-8727-18c1faef3aec/iec-61140-2016</li>
   <li><strong>[S4] IEC 60050-826 / IEC 60050-195:2021</strong> — <em>International Electrotechnical Vocabulary (IEV) — Part 826: Electrical installations &amp; Part 195: Earthing and protection against electric shock</em> (definisi resmi live part, exposed/extraneous-conductive-part, SELV, PELV, FELV, PE, PEN, PEM, PEL). URL: https://products.iec.ch/view/glossary/17e7cfd3fe5d723be2b917962d27408b</li>
-  <li><strong>[S5] IEC 60529:1989+AMD1:1999+AMD2:2013</strong> — <em>Degrees of protection provided by enclosures (IP Code)</em> (digit pertama 0–6, digit kedua 0–9 termasuk IPX9, huruf tambahan A–D, dan pelengkap H/M/S/W; perbedaan terhadap ISO 20653 untuk IPX9K). URL: https://www.unitechnik.com/en/solutions/switchgear-construction/control-panel-construction-standards/ip-protection-classes.html</li>
+  <li><strong>[S5] IEC 60529:1989+AMD1:1999+AMD2:2013</strong> — <em>Degrees of protection provided by enclosures (IP Code)</em> (digit pertama 0–6, digit kedua 0–9 termasuk IPX9, huruf tambahan A–D, dan pelengkap H/M/S/W; perbedaan terhadap ISO 20653 untuk IPX9K). URL: https://webstore.iec.ch/publication/2452</li>
   <li><strong>[S6] IEC 62262:2002+AMD1:2021</strong> — <em>Degrees of protection provided by enclosures for electrical equipment against external mechanical impacts (IK code)</em> (skala IK00 hingga IK10, energi benturan 0,14 J hingga 20 J).</li>
   <li><strong>[S7] IEC 60364-5-51:2005</strong> — <em>Electrical installations of buildings — Part 5-51: Selection and erection of electrical equipment — Common rules</em> (klasifikasi kode pengaruh eksternal kategori A lingkungan, B pemanfaatan, dan C konstruksi).</li>
   <li><strong>[S8] IEC 61558-2-6</strong> — <em>Safety of transformers, reactors, power supply units and combinations thereof — Part 2-6: Particular requirements and tests for safety isolating transformers</em> (persyaratan sumber SELV dan PELV).</li>
