@@ -752,8 +752,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$R = \frac{\sigma_f (1 - \nu)}{E \alpha}$ dan $R' = k \cdot R = \frac{k \sigma_f (1 - \nu)}{E \alpha}$ [S1, S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung $R$ untuk alumina ($\sigma_f = 350\text{ MPa}$, $\nu = 0,22$, $E = 380\text{ GPa}$, $\alpha = 8 \times 10^{-6}/\text{K}$): $R = (350 \times 0,78) / (380.000 \times 8 \times 10^{-6}) = 273 / 3,04 \approx 90\text{ K}$. Bandingkan dengan $Si_3N_4$ ($\sigma_f = 700\text{ MPa}$, $
-u = 0,25$, $E = 310\text{ GPa}$, $\alpha = 3 	imes 10^{-6}/\text{K}$): $R = (700 	imes 0,75)/(310.000 	imes 3 	imes 10^{-6}) \approx 565\text{ K}$ (jauh lebih kebal kejut termal!) [S1]. Latihan: hitung $R$ untuk kaca soda-lime ($\sigma_f = 70$, $\nu = 0,22$, $E = 70$, $\alpha = 9 \times 10^{-6}$; hasil ≈ 87 K).</p>
+  <p>Hitung $R$ untuk alumina ($\sigma_f = 350\text{ MPa}$, $\nu = 0,22$, $E = 380\text{ GPa}$, $\alpha = 8 \times 10^{-6}/\text{K}$): $R = (350 \times 0,78) / (380.000 \times 8 \times 10^{-6}) = 273 / 3,04 \approx 90\text{ K}$. Bandingkan dengan $Si_3N_4$ ($\sigma_f = 700\text{ MPa}$, $\nu = 0,25$, $E = 310\text{ GPa}$, $\alpha = 3 \times 10^{-6}/\text{K}$): $R = (700 \times 0,75)/(310.000 \times 3 \times 10^{-6}) \approx 565\text{ K}$ (jauh lebih kebal kejut termal!) [S1]. Latihan: hitung $R$ untuk kaca soda-lime ($\sigma_f = 70\text{ MPa}$, $\nu = 0,22$, $E = 70\text{ GPa}$, $\alpha = 9 \times 10^{-6}/\text{K}$; hasil ≈ 87 K).</p>
   <h4>Batas Cakupan</h4>
   <p>Model elastis linier homogen; geometri dinding tebal atau perpindahan panas konveksi spesifik memakai bilangan Biot.</p>
   <h4>Keterkaitan</h4>
