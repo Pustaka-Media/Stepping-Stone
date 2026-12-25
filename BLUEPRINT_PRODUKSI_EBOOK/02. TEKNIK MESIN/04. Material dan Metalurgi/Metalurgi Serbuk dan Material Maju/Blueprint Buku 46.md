@@ -12,7 +12,7 @@
   <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Batas skala nano 1 hingga 100 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan nanomaterial berdasarkan ISO/TS 80004 dan membandingkan ukurannya terhadap atom, virus, dan rambut manusia.</p>
-  <h4>Poin bahasan</h4><p>Material diklasifikasikan sebagai nanomaterial apabila minimal satu dimensinya berada pada rentang 1 hingga 100 nm dan menunjukkan sifat yang berbeda dari bentuk ruahnya. (Vollath, 2013)</p>
+  <h4>Poin bahasan</h4><p>Material diklasifikasikan sebagai nanomaterial apabila minimal satu dimensinya berada pada rentang 1 hingga 100 nm dan menunjukkan sifat yang berbeda dari bentuk ruahnya. (ISO/TS 80004-1:2023; Vollath, 2013)</p>
   <h4>Definisi &amp; notasi</h4><p>d = dimensi karakteristik (nm); 1 nm = 10^-9 m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Konversi ukuran partikel dari mikrometer ke nanometer (×1000) dan bandingkan terhadap panjang ikatan khas (~0,25 nm).</p>
   <h4>Contoh &amp; latihan</h4><p>Partikel Au berdiameter 10 nm tersusun dari sekitar 30.000 atom, jauh lebih kecil dari sel darah merah (~7.000 nm). Hitung rasio diameter rambut (70 mikrometer) terhadap nanopartikel 35 nm.</p>
@@ -935,7 +935,7 @@
   <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Jalur paparan dan mekanisme toksisitas nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga jalur masuk utama (inhalasi, dermal, ingesti) dan risiko stres oksidatif.</p>
-  <h4>Poin bahasan</h4><p>Ukuran yang sangat kecil memungkinkan partikel tertentu menembus alveolus paru-paru dan memicu reaksi peradangan akibat luas permukaan reaktif tinggi. (Vollath, 2013)</p>
+  <h4>Poin bahasan</h4><p>Ukuran yang sangat kecil memungkinkan partikel tertentu menembus alveolus paru-paru dan memicu reaksi peradangan akibat luas permukaan reaktif tinggi. (OECD, 2012-2023; Vollath, 2013)</p>
   <h4>Definisi &amp; notasi</h4><p>ROS = Reactive Oxygen Species; rasio aspek tinggi (risiko menyerupai serat asbes pada CNT kaku panjang tertentu).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan prinsip kehati-hatian (precautionary principle) saat menangani bubuk nano kering berpotensi terhirup.</p>
   <h4>Contoh &amp; latihan</h4><p>Penelitian menunjukkan bahwa nanotube karbon yang sangat panjang, lurus, dan biopersisten dapat memicu peradangan menyerupai serat asbes bila terhirup. Mengapa partikel nano yang terikat erat dalam matriks polimer jauh lebih aman daripada bubuk lepas?</p>
