@@ -1,2471 +1,2587 @@
-<h1>Blueprint Buku 39: Metal Injection Molding (MIM) dan Serbuk Polimer</h1>
+<h1>Metal Injection Molding (MIM) dan Serbuk Polimer</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas proses <em>Metal Injection Molding</em> (MIM) secara menyeluruh beserta pengantar serbuk polimer sebagai pengikat (<em>binder</em>) maupun material fungsional: keunggulan MIM dibanding <em>press-and-sinter</em> PM konvensional dan <em>investment casting</em>, karakteristik serbuk logam halus (&lt;20 mikrometer), formulasi <em>binder</em> polimer-lilin, pencampuran <em>feedstock</em> dan uji reologi, cetak injeksi bertekanan, penghilangan pengikat (<em>debinding</em> pelarut, katalitik, dan termal), <em>sintering</em> menuju densitas 96-99%, penyusutan linier (~15-20%) dan kendali toleransi, sifat mekanis standar MPIF 35, cacat khas MIM, serta aplikasi medis, otomotif, dan elektronik. Tidak mencakup rincian pembuatan paduan keras tungsten karbida/PM tool steel (dirujuk ke Buku 40) atau superalloy nikel turbin (dirujuk ke Buku 41).</p>
-
-<h2>Daftar Rujukan Utama</h2>
-<ol>
-  <li>German, R. M., &amp; Bose, A. (1997). <em>Injection Molding of Metals and Ceramics</em>. Metal Powder Industries Federation (MPIF). ISBN 978-1-878954-61-9.</li>
-  <li>Heaney, D. F. (Ed.). (2012). <em>Handbook of Metal Injection Molding</em>. Woodhead Publishing. ISBN 978-0-85709-066-9.</li>
-  <li>German, R. M. (2016). <em>Sintering: From Empirical Observations to Scientific Principles</em>. Butterworth-Heinemann. ISBN 978-0-12-401682-8.</li>
-  <li>Metal Powder Industries Federation. (2018). <em>MPIF Standard 35: Materials Standards for Metal Injection Molded Parts</em>. MPIF.</li>
-  <li>Callister, W. D., &amp; Rethwisch, D. G. (2018). <em>Materials Science and Engineering: An Introduction</em> (ed. ke-10). John Wiley &amp; Sons. ISBN 978-1-119-40549-8.</li>
-</ol>
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>German, R. M., dan Bose, A. (1997). Injection Molding of Metals and Ceramics. Princeton: Metal Powder Industries Federation.</li>
+  <li>Heaney, D. F. (2012). Handbook of Metal Injection Molding. Cambridge: Woodhead Publishing.</li>
+  <li>International Organization for Standardization (ISO). (2012). ISO 22068:2012 Sintered-Metal Injection-Moulded Materials - Specifications. Geneva: ISO.</li>
+  <li>Metal Powder Industries Federation (MPIF). (2025). MPIF Standard 35: Materials Standards for Metal Injection Molded Parts (2025 Edition). Princeton: MPIF.</li>
+  <li>German, R. M. (2014). Sintering: From Empirical Observations to Scientific Principles. Oxford: Butterworth-Heinemann.</li>
+  <li>Callister, W. D., dan Rethwisch, D. G. (2020). Materials Science and Engineering: An Introduction (Edisi ke-10). Hoboken: John Wiley &amp; Sons.</li>
+  <li>ASM International. (2015). ASM Handbook Volume 7: Powder Metallurgy. Materials Park: ASM International.</li>
+  <li>Groover, M. P. (2020). Fundamentals of Modern Manufacturing: Materials, Processes, and Systems (Edisi ke-7). Hoboken: John Wiley &amp; Sons.</li>
+  <li>Osswald, T., Turng, L. S., dan Gramann, P. (2008). Injection Molding Handbook (Edisi ke-2). Munich: Hanser.</li>
+  <li>Gibson, I., Rosen, D., Stucker, B., dan Khorasani, M. (2021). Additive Manufacturing Technologies (Edisi ke-3). Cham: Springer.</li>
+</ul>
 
 <h2>Daftar Bab Buku 39</h2>
 
+<p><strong>Batas Cakupan:</strong> Alur MIM: feedstock (serbuk halus + binder), injection molding, debinding, sintering; toleransi dan finishing; aplikasi (medis, otomotif, senjata api); serbuk polimer mikro untuk coating dan AM (penggunaan serbuk polimer pada AM ada di Buku 14 (Material dan Metalurgi) di Teknik Produksi dan Manufaktur, di sini produksi dan sifat serbuknya); kapan MIM lebih unggul dari pemesinan. TIDAK membahas injection molding polimer biasa (milik Buku 81 (Material dan Metalurgi)), tidak membahas proses AM (milik Teknik Produksi dan Manufaktur), tidak membahas pemadatan press-and-sinter konvensional (milik Buku 38), dan tidak membahas detail paduan keras WC-Co (milik Buku 40).</p>
+
+<ol>
+  <li>Bab 1: Pengantar Metal Injection Molding (MIM) dan Peta Alur Proses (5 subbab)</li>
+  <li>Bab 2: Serbuk Logam Halus untuk MIM: Produksi dan Karakteristik (5 subbab)</li>
+  <li>Bab 3: Sistem Binder dan Reologi Feedstock MIM (5 subbab)</li>
+  <li>Bab 4: Pencetakan Injeksi Green Part dan Desain Cetakan MIM (5 subbab)</li>
+  <li>Bab 5: Debinding: Mengeluarkan Binder Tanpa Merusak Struktur (5 subbab)</li>
+  <li>Bab 6: Sintering MIM: Densifikasi Tinggi dan Atmosfer Kontrol (5 subbab)</li>
+  <li>Bab 7: Toleransi Dimensi, Kekasaran Permukaan, dan Finishing MIM (5 subbab)</li>
+  <li>Bab 8: Aplikasi MIM di Industri Medis dan Kedokteran Gigi (5 subbab)</li>
+  <li>Bab 9: Aplikasi MIM di Otomotif, Senjata Api, dan Konsumen (5 subbab)</li>
+  <li>Bab 10: Kapan MIM Lebih Unggul dari Pemesinan CNC dan Investment Casting (6 subbab)</li>
+  <li>Bab 11: Pengenalan Bagian Kedua: Serbuk Polimer Mikro dan Aplikasinya (5 subbab)</li>
+  <li>Bab 12: Metode Produksi Serbuk Polimer Mikro (5 subbab)</li>
+  <li>Bab 13: Karakterisasi Morfologi, Termal, dan Sifat Alir Serbuk Polimer (5 subbab)</li>
+  <li>Bab 14: Keselamatan Debu Mudah Meledak dan Penanganan Serbuk Halus (5 subbab)</li>
+  <li>Bab 15: Bank Soal Terhitung: Feedstock, Penyusutan, Debinding, dan Break-Even (5 subbab)</li>
+  <li>Bab 16: Troubleshooting Cacat MIM dan Serbuk Polimer di Lapangan (5 subbab)</li>
+  <li>Bab 17: Navigasi Cakupan dan Pemisahan dengan Buku Tetangga (5 subbab)</li>
+  <li>Bab 18: Sintesis Metal Injection Molding, Serbuk Polimer, dan Estafet ke Buku 40 (5 subbab)</li>
+</ol>
+
 <details>
-<summary><h2>Bab 1: Mengapa Metal Injection Molding (MIM) Lahir</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Mengapa Metal Injection Molding (MIM) Lahir: Menjelaskan konsep inti MIM yang menggabungkan kebebasan bentuk geometris cetak injeksi plastik dengan kekuatan serta ketahanan logam padat hingga Memetakan struktur pembelajaran lengkap dari pemilihan serbuk logam, <em>binder</em>, <em>feedstock</em>, cetak injeksi, <em>debinding</em>, <em>sintering</em>, hingga standar MPIF 35 dan aplikasi nyata.</p>
-<details>
-<summary><h3>A. Penggabungan Cetak Injeksi Plastik dan Metalurgi Serbuk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.A: Menjelaskan konsep inti MIM yang menggabungkan kebebasan bentuk geometris cetak injeksi plastik dengan kekuatan serta ketahanan logam padat. Batas: Tidak membahas <em>ceramic injection molding</em> (CIM) secara mendalam.</p>
+<summary><h2>Bab 1: Pengantar Metal Injection Molding (MIM) dan Peta Alur Proses</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka memposisikan MIM sebagai perpaduan unik fleksibilitas bentuk cetak injeksi plastik dengan sifat mekanis logam sinter padat, sekaligus menegaskan batas cakupannya.</p>
+  <details>
+  <summary><h3>A. Empat tahap inti alur produksi MIM</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan rangkaian proses mulai dari pencampuran feedstock hingga sintering menjadi komponen logam padat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan konsep inti MIM yang menggabungkan kebebasan bentuk geometris cetak injeksi plastik dengan kekuatan serta ketahanan logam padat.</p>
+  <p>Menjelaskan fungsi tiap tahap (feedstock, injection molding, debinding, sintering) dan wujud fisik komponen di antara tahap tersebut. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Empat tahap utama MIM: <em>mixing</em> (pencampuran), <em>injection molding</em>, <em>debinding</em>, dan <em>sintering</em>.</li>
-    <li>Mengapa serbuk logam dicampur <em>binder</em> polimer agar bisa mengalir ke rongga cetakan rumit.</li>
-    <li>Target akhir komponen MIM: densitas relatif 96-99% dari logam pejal.</li>
-    <li>Posisi unik MIM untuk komponen logam kecil, rumit, dan bervolume produksi tinggi.</li>
+    <li>Tahap 1 (feedstock): pencampuran serbuk logam halus dengan binder polimer/lilin membentuk pelet.</li>
+    <li>Tahap 2 (injection molding): pencetakan pelet menjadi green part bergeometri kompleks 3D.</li>
+    <li>Tahap 3 (debinding): pengeluaran binder secara kimia, pelarut, katalitik, atau termal menjadi brown part rapuh.</li>
+    <li>Tahap 4 (sintering): pemanasan mendekati titik lebur sehingga menyusut 15-20% linier menjadi komponen padat.</li>
+    <li>Hasil akhir mencapai kerapatan 95 sampai 98% teoritis tanpa jalur pemesinan masif.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Metal Injection Molding</em> (MIM) adalah proses manufaktur <em>near-net-shape</em> yang mencetak campuran serbuk logam sangat halus dan pengikat polimer melalui mesin injeksi plastik, lalu membuang pengikat dan menyinter serbuk hingga padat.</p>
+  <p>Green part (mengandung binder), brown part (berpori bebas binder), sintered part (padat akhir), solids loading (phi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan alur 4 langkah: <code>Serbuk + Binder</code> -> <code>Feedstock</code> -> <code>Green Part (cetak)</code> -> <code>Brown Part (debinding)</code> -> <code>Sintered Part (padat)</code>.</p>
+  <p>Urutan alur verifikasi: periksa homogenitas feedstock, pastikan green part bebas rongga/retak, pantau kehilangan massa binder lebih dari 95% pada debinding, dan verifikasi kerapatan akhir dengan metode Archimedes (ISO 3369).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Braket ortodontik gigi dan engsel ponsel lipat berbahan baja tahan karat 316L/17-4PH berukuran beberapa milimeter dengan lekukan rumit diproduksi jutaan unit per tahun melalui MIM. Latihan: sebutkan empat tahapan utama proses MIM secara berurutan. Jawaban: pencampuran (<em>compounding/mixing</em>), pencetakan injeksi, penghilangan pengikat (<em>debinding</em>), dan <em>sintering</em>.</p>
+  <p>Contoh: braket ortodonti baja tahan karat 17-4 PH seberat 0,3 gram dengan alur melengkung rumit dicetak sebagai green part lebih besar ~20%, didebind, lalu disinter hingga mencapai densitas 7,6 g/cm^3 (di atas 97% teoritis). Latihan: sebutkan perbedaan kondisi mekanis antara green part, brown part, dan sintered part.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>ceramic injection molding</em> (CIM) secara mendalam.</p>
+  <p>Tidak mengulang dasar press-and-sinter konvensional (milik Buku 38) maupun cetak injeksi plastik murni (milik Buku 81).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar utama seluruh isi Buku 39. [Rujukan: German & Bose (1997), Bab 1; Heaney (2012), Bab 1]</p>
+  <p>Peta jalan bagi rincian feedstock (Bab 2-3), molding (Bab 4), debinding (Bab 5), dan sintering (Bab 6).</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira komponen MIM langsung siap dipakai begitu keluar dari mesin cetak injeksi tanpa <em>debinding</em> dan <em>sintering</em>.</p>
-</details>
-<details>
-<summary><h3>B. Perbandingan MIM vs Press-and-Sinter PM vs Investment Casting</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Membandingkan ketiga jalur manufaktur logam kompleks menurut massa komponen, densitas, kekasaran permukaan, dan biaya cetakan. Batas: Angka massa dan volume bersifat panduan industri umum.</p>
+  <p>Mengira komponen keluar dari mesin cetak injeksi MIM sudah siap dipakai sebagai logam keras; kekuatan akhir baru hadir setelah sintering.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbedaan MIM dibanding press-and-sinter PM tradisional</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan ukuran serbuk, tekanan cetak, kerapatan akhir, dan kebebasan geometri antara MIM dan PM biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan ketiga jalur manufaktur logam kompleks menurut massa komponen, densitas, kekasaran permukaan, dan biaya cetakan.</p>
+  <p>Memilih di antara rute PM konvensional (Buku 38) dan rute MIM berdasarkan bentuk serta target densitas. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Press-and-sinter</em> PM: cepat dan murah untuk bentuk 2D ekstrusi, namun densitas terbatas (85-92%) dan sulit membuat <em>undercut</em>.</li>
-    <li><em>Investment casting</em>: baik untuk ukuran sedang-besar, permukaan lebih kasar dan butuh permesinan lanjut.</li>
-    <li>MIM: juara untuk komponen kecil (&lt;50-100 g), geometri 3D rumit, densitas tinggi (96-99%), dan permukaan halus (~Ra 0,8-1,6 mikrometer).</li>
-    <li>Kompromi ekonomi: biaya cetakan awal tinggi sehingga ideal untuk volume &gt;10.000 unit/tahun.</li>
+    <li>Ukuran serbuk MIM jauh lebih halus (umumnya kurang dari 20 mikrometer) vs PM biasa (45-150 mikrometer).</li>
+    <li>Densitas akhir MIM mencapai 95-98% teoritis vs PM biasa sekitar 82-93% teoritis.</li>
+    <li>MIM bebas dari keterbatasan tekan uniaksial sehingga mampu mencetak ulir, undercut, dan dinding tipis.</li>
+    <li>Keuntungan porositas tertutup MIM: tahan korosi, dapat dipasivasi, dan dapat dilapisi elektroplating.</li>
+    <li>Kelemahan: biaya feedstock dan debinding lebih tinggi dibanding serbuk tekan sederhana.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>MIM tidak menggantikan semua metode cor atau bubut; keunggulan ekonomisnya paling tajam saat komponen terlalu rumit untuk <em>die pressing</em> PM namun terlalu kecil dan banyak untuk <em>CNC machining</em>.</p>
+  <p>Press-and-sinter PM, porositas tertutup vs terbuka, undercut, pasivasi permukaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan memilih cepat: <code>bentuk 2D sederhana</code> -> PM konvensional; <code>kompleks &amp; berat (&gt;200 g)</code> -> <em>investment casting</em>; <code>kompleks, kecil (&lt;100 g), massal</code> -> MIM.</p>
+  <p>Uji pemilah cepat: jika bagian berbentuk silinder/bushing sederhana berpori yang ekonomis, pilih PM biasa (Buku 38); jika bagian kecil kompleks menuntut kerapatan di atas 95% dan tahan korosi, pilih MIM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah komponen pelatuk senjata kecil dengan 6 permukaan miring dan lubang menyilang memerlukan 8 operasi CNC terpisah; melalui MIM, komponen tersebut selesai dalam satu tembakan cetak dan <em>sintering</em>. Latihan: kapan proses <em>press-and-sinter</em> PM lebih dipilih daripada MIM? Jawaban: saat bentuk komponen relatif sederhana (2D) tanpa <em>undercut</em> dan biaya bahan harus ditekan serendah mungkin.</p>
+  <p>Contoh: baja tahan karat MIM 316L berdensitas 97% memiliki ketahanan korosi semprot garam jauh lebih unggul daripada 316L press-and-sinter berdensitas 88% karena tidak memiliki pori tembus tempat klorida terjebak. Latihan: sebutkan dua alasan mengapa komponen PM berdensitas 85% sulit dilapisi elektroplating tanpa penyegelan pori.</p>
   <h4>Batas Cakupan</h4>
-  <p>Angka massa dan volume bersifat panduan industri umum.</p>
+  <p>Detail mekanisme pemadatan CIP/HIP konvensional tetap berada di Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan MIM dengan konteks metalurgi serbuk umum. [Rujukan: Heaney (2012), Bab 1; German & Bose (1997), Bab 1]</p>
+  <p>Memperjelas batas cakupan terhadap buku tetangga sebelumnya (Buku 38).</p>
   <h4>Kesalahan umum</h4>
-  <p>Memaksa komponen baja besar berbobot 2 kg diproduksi memakai MIM sehingga siklus <em>debinding</em> memakan waktu berhari-hari.</p>
-</details>
-<details>
-<summary><h3>C. Mengenal Istilah Green Part, Brown Part, dan Sintered Part</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Membiasakan pembaca dengan tiga wujud fisik komponen di sepanjang lini produksi MIM. Batas: Tidak membahas desain robot pemindah otomatis.</p>
+  <p>Menyamakan batas ketahanan korosi komponen press-and-sinter berpori dengan komponen MIM padat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Karakteristik ukuran dan massa ideal komponen MIM</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rentang geometris dan batas ekonomi di mana proses MIM bekerja paling optimum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membiasakan pembaca dengan tiga wujud fisik komponen di sepanjang lini produksi MIM.</p>
+  <p>Mengevaluasi apakah suatu komponen cocok secara fisik untuk diproduksi lewat MIM berdasarkan massa dan tebal dinding. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Green part</em>: hasil langsung cetak injeksi; masih mengandung 100% <em>binder</em> polimer, rapuh seperti kapur.</li>
-    <li><em>Brown part</em>: setelah <em>debinding</em> tahap utama; pengikat sudah hilang sebagian/seluruhnya, sangat rapuh dan berpori.</li>
-    <li><em>Sintered part</em>: pasca-<em>sintering</em> suhu tinggi; padat, kuat, dan menyusut ~15-20% secara linier.</li>
-    <li>Risiko penanganan dan <em>tray support</em> di antara setiap stasiun.</li>
+    <li>Massa komponen MIM ideal umumnya berada di kisaran 0,1 gram hingga sekitar 100 gram.</li>
+    <li>Tebal dinding seragam tipikal berada di rentang 0,5 sampai 6 mm (paling ekonomis di bawah 3-4 mm).</li>
+    <li>Batas ketebalan ditentukan oleh lamanya waktu difusi pengeluaran binder saat debinding.</li>
+    <li>Dinding terlalu tebal (di atas 10-12 mm) memperlambat debinding drastis dan rawan retak internal.</li>
+    <li>Volume produksi tinggi (puluhan ribu hingga jutaan unit per tahun) menyerap biaya cetakan awal.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap perubahan wujud dari <em>green</em> ke <em>brown</em> lalu <em>sintered</em> menuntut cara penanganan, rak penahan (<em>setter</em>), dan kendali atmosfer yang berbeda.</p>
+  <p>Tebal dinding kritis (h_max, mm), ambang volume produksi, rasio luas permukaan terhadap volume.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perubahan dimensi tipikal: ukuran cetak (<code>green</code>) sekitar <code>1,18-1,25</code> kali ukuran akhir (<code>sintered</code>).</p>
+  <p>Langkah saringan awal: cek apakah massa di bawah 100 gram, tebal dinding kurang dari 6 mm, fitur kompleks 3D sulit dimesin, dan kebutuhan volume tahunan cukup besar untuk amortisasi cetakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ukuran akhir komponen <code>sintered</code> adalah $20{,}0\text{ mm}$ dengan penyusutan linier $16\%$, maka rongga cetakan harus dibuat sebesar $20{,}0 / (1 - 0{,}16) \approx 23{,}8\text{ mm}$. Latihan: wujud mana yang paling rapuh dan paling mudah patah saat tersenggol sebelum <em>sintering</em>? Jawaban: <em>brown part</em> setelah <em>debinding</em>.</p>
+  <p>Contoh: rumah sensor otomotif berbobot 15 gram dengan ketebalan dinding 2 mm dan kebutuhan 500.000 unit/tahun adalah kandidat sempurna MIM; sebaliknya poros mesin 5 kg berdiameter 50 mm sama sekali tidak cocok. Latihan: jelaskan hambatan fisik utama yang membatasi tebal dinding maksimum komponen MIM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain robot pemindah otomatis.</p>
+  <p>Analisis ekonomi rinci dibandingkan pemesinan CNC disajikan khusus di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kosakata dasar untuk seluruh bab proses (Bab 4-9). [Rujukan: German & Bose (1997), Bab 1; Heaney (2012), Bab 2]</p>
+  <p>Dasar desain geometri komponen sebelum masuk spesifikasi bahan Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan ukuran gambar akhir komponen langsung untuk memotong rongga cetakan (<em>mold cavity</em>) tanpa faktor <em>shrinkage</em>.</p>
-</details>
-<details>
-<summary><h3>D. Batas Geometri dan Ukuran Ideal Komponen MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Memahami aturan praktis ketebalan dinding, bobot maksimum, dan kerumitan bentuk agar proses <em>debinding</em> tetap ekonomis. Batas: Aturan desain rinci dibahas pada Bab 14.</p>
+  <p>Memaksakan desain blok pejal tebal 25 mm ke proses MIM tanpa melubangi inti (coring) untuk meringankan dinding.</p>
+  </details>
+  <details>
+  <summary><h3>D. Standar spesifikasi material MIM: ISO 22068 dan MPIF 35</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan dua acuan utama kontrak pengadaan sifat mekanis dan kimiawi komponen MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami aturan praktis ketebalan dinding, bobot maksimum, dan kerumitan bentuk agar proses <em>debinding</em> tetap ekonomis.</p>
+  <p>Menentukan parameter wajib yang harus diperiksa pada kontrak pembeli menurut ISO 22068 dan MPIF Standard 35. (ISO, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketebalan dinding ideal: 1-6 mm (dinding &gt;10 mm memperlama <em>debinding</em> secara kuadratik).</li>
-    <li>Rentang berat paling ekonomis: 0,1 g hingga sekitar 100 g (maksimum praktis ~250 g untuk kasus khusus).</li>
-    <li>Keuntungan <em>coring out</em> (mengosongkan bagian tebal) demi ketebalan dinding seragam.</li>
-    <li>Kebebasan fitur 3D: ulir luar, logo timbul, saluran dalam, <em>knurling</em>.</li>
+    <li>ISO 22068 (2012) menetapkan komposisi kimia, densitas minimum, dan sifat mekanis minimum komponen MIM.</li>
+    <li>MPIF Standard 35 (edisi 2025) menyediakan basis data sifat tipikal dan minimum baja MIM di Amerika Utara.</li>
+    <li>Mencakup baja karbon/paduan rendah (4140, 4605), baja tahan karat (316L, 17-4 PH), baja perkakas, serta paduan Ti dan CoCr.</li>
+    <li>Menetapkan metode uji baku: densitas (ISO 3369 / piknometer gas), tarik (ISO 2740 / ISO 6892-1), dan kekerasan.</li>
+    <li>Pembeda penting: nilai sifat MIM tercapai pada densitas sinter 95-98%, bukan standar baja tempa 100%.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu penghilangan <em>binder</em> bertambah cepat seiring kuadrat ketebalan dinding; menjaga dinding tipis dan seragam langsung memangkas biaya produksi.</p>
+  <p>ISO 22068:2012, MPIF Standard 35, piknometer gas (ASTM D2638/D4892), nilai minimum vs tipikal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan difusi <em>debinding</em>: waktu keluar gas polimer berbanding lurus dengan kuadrat ketebalan ($t \propto h^2$).</p>
+  <p>Aturan pengadaan: selalu cantumkan nilai *minimum* guaranteed dari standar pada gambar teknik, bukan nilai *tipikal* brosur pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menggandakan ketebalan dinding dari $3\text{ mm}$ ke $6\text{ mm}$ dapat memperpanjang waktu <em>debinding</em> termal hingga sekitar $4\times$ lipat. Latihan: mengapa desainer MIM gemar menambahkan kantong kosong (<em>coring</em>) pada bagian komponen yang gemuk? Jawaban: untuk menjaga ketebalan dinding seragam sehingga waktu <em>debinding</em> singkat dan distorsi minimal.</p>
+  <p>Contoh: pada spesifikasi 316L MIM menurut ISO 22068, densitas minimum umumnya di sekitar 7,6 g/cm^3 (95% dari 8,0 g/cm^3) dengan verifikasi uji tarik spesimen standar ISO 2740. Latihan: sebutkan perbedaan makna antara angka minimum dan tipikal saat mengaudit sampel produksi MIM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Aturan desain rinci dibahas pada Bab 14.</p>
+  <p>Tidak menyalin tabel lengkap angka semua grade MPIF 35 edisi 2025.</p>
   <h4>Keterkaitan</h4>
-  <p>Membantu insinyur menilai kelayakan komponen sebelum memilih MIM. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 2]</p>
+  <p>Menjadi rujukan kualitas sepanjang Bab 6, 7, 8, dan 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengirim gambar komponen balok pejal tebal 25 mm ke pabrik MIM tanpa melubanginya.</p>
-</details>
-<details>
-<summary><h3>E. Mengenal Peran Serbuk Polimer dalam Teknologi MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Menjelaskan dua wajah serbuk polimer: sebagai bahan pengikat sementara (<em>binder</em>) dalam <em>feedstock</em> MIM dan sebagai material fungsional pada manufaktur serbuk polimer. Batas: Detail formulasi <em>binder</em> diperluas pada Bab 3.</p>
+  <p>Menggunakan lembar data baja batangan tempa (wrought) tanpa koreksi densitas 95-98% untuk memprediksi sifat komponen MIM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Posisi serbuk polimer mikro di dalam buku ini</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas keterkaitan dan pemisahan topik bagian kedua buku (Bab 13-17) mengenai produksi serta sifat serbuk polimer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan dua wajah serbuk polimer: sebagai bahan pengikat sementara (<em>binder</em>) dalam <em>feedstock</em> MIM dan sebagai material fungsional pada manufaktur serbuk polimer.</p>
+  <p>Membedakan antara binder polimer di dalam MIM terhadap serbuk polimer mikro fungsional untuk pelapisan (coating) dan AM. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Polimer termoplastik (PP, PE, POM, PA) sebagai tulang punggung (<em>backbone</em>) pengikat MIM.</li>
-    <li>Lilin parafin/karnauba sebagai pengikat primer yang cepat lumer atau larut.</li>
-    <li>Peran serbuk polimer terpisah (<em>polymer powders</em>) pada pelapisan dan cetak <em>selective laser sintering</em> (SLS).</li>
-    <li>Syarat utama polimer pengikat MIM: residu abu sangat rendah (<em>clean burnout</em>).</li>
+    <li>Bagian 1 buku (Bab 1-12) membahas penuh alur MIM, toleransi, aplikasi, dan ekonomi vs pemesinan.</li>
+    <li>Bagian 2 buku (Bab 13-17) membahas produksi dan sifat serbuk polimer mikro (PA12, PEEK, PE, PP).</li>
+    <li>Fokus utama: teknik produksi (penggilingan kriogenik, TIPS/presipitasi, spray drying, emulsifikasi), morfologi, dan alir serbuk.</li>
+    <li>Penggunaan serbuk polimer dalam proses manufaktur aditif (SLS/PBF) dibahas di Buku 14 (Teknik Produksi dan Manufaktur).</li>
+    <li>Persamaan lintas bagian: sama-sama menuntut pemahaman distribusi ukuran, kebulatan partikel, dan sifat alir.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam MIM, polimer hanya bertindak sebagai kendaraan sementara untuk membawa partikel logam memenuhi cetakan lalu wajib keluar tanpa meninggalkan sisa abu atau kontaminasi karbon berlebih.</p>
+  <p>Serbuk polimer mikro, MIM binder vs serbuk fungsional, pemisahan cakupan buku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dua komponen utama <em>binder</em> modern: pengikat primer (lilin/PEG ~50-70% volume <em>binder</em>) dan <em>backbone</em> (PP/POM ~30-50%).</p>
+  <p>Navigasi belajar: gunakan konsep karakterisasi ukuran/alir partikel di Bab 2 untuk membaca kembali karakteristik serbuk polimer mikro di Bab 14-15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengikat POM (<em>polyoxymethylene</em>) pada sistem katalitik mampu diurai menjadi gas formaldehida hanya dalam hitungan jam memakai uap asam nitrat pada suhu ~110 °C. Latihan: syarat kimia paling penting bagi polimer <em>binder</em> MIM saat tahap <em>burnout</em>? Jawaban: terurai bersih menjadi gas tanpa meninggalkan residu abu berlebih.</p>
+  <p>Contoh: partikel PA12 berbentuk sferis dengan diameter rata-rata sekitar 55 mikrometer untuk coating atau PBF memiliki tuntutan kebulatan tinggi mirip serbuk gas-atomized pada MIM. Latihan: sebutkan satu perbedaan fungsi utama polimer pada binder MIM dibandingkan serbuk PA12 untuk pelapisan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail formulasi <em>binder</em> diperluas pada Bab 3.</p>
+  <p>Tidak membahas mekanisme pemindaian laser SLS/PBF (milik Buku 14 Teknik Produksi dan Manufaktur).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan jembatan judul buku antara MIM dan serbuk polimer. [Rujukan: Heaney (2012), Bab 4; German & Bose (1997), Bab 4]</p>
+  <p>Penegasan eksplisit batas cakupan awal dokumen.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai sembarang limbah plastik daur ulang sebagai pengikat MIM tanpa menguji residu abu dan kestabilan reologinya.</p>
-</details>
-<details>
-<summary><h3>F. Peta Jalan Buku 39: Dari Serbuk ke Komponen Padat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Memetakan struktur pembelajaran lengkap dari pemilihan serbuk logam, <em>binder</em>, <em>feedstock</em>, cetak injeksi, <em>debinding</em>, <em>sintering</em>, hingga standar MPIF 35 dan aplikasi nyata. Batas: Pengantar struktur buku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan struktur pembelajaran lengkap dari pemilihan serbuk logam, <em>binder</em>, <em>feedstock</em>, cetak injeksi, <em>debinding</em>, <em>sintering</em>, hingga standar MPIF 35 dan aplikasi nyata.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bab 1-4: pengantar MIM, karakteristik serbuk logam, <em>binder</em> polimer, dan pencampuran <em>feedstock</em>.</li>
-    <li>Bab 5-8: cetak injeksi, <em>debinding</em>, <em>sintering</em> vakum/gas, serta penyusutan dan toleransi.</li>
-    <li>Bab 9-12: sifat mekanis MPIF 35, kelas material MIM populer, cacat khas, dan pasca-proses.</li>
-    <li>Bab 13-18: serbuk polimer fungsional, aturan desain MIM, aplikasi industri, studi kasus, latihan hitung, dan glosarium.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Buku ini disusun mengikuti urutan fisik pembuatan satu komponen MIM nyata di lantai pabrik dari serbuk mentah sampai lolos inspeksi akhir.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rute belajar: <code>Serbuk (2)</code> -> <code>Binder (3)</code> -> <code>Feedstock (4)</code> -> <code>Molding (5)</code> -> <code>Debinding (6)</code> -> <code>Sintering (7)</code> -> <code>Aplikasi &amp; Mutu (8-16)</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan menguasai peta jalan ini, pembaca dapat melacak setiap cacat akhir komponen kembali ke tahap proses asalnya secara sistematis. Latihan: pada bab mana pembaca dapat mempelajari perhitungan faktor pembesaran cetakan (<em>mold scaling factor</em>)? Jawaban: Bab 8 (Penyusutan dan Kendali Toleransi).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengantar struktur buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh bab Buku 39 menuju Buku 40 (Paduan Keras & Tool Steel PM). [Rujukan: German & Bose (1997), Bab 1; Heaney (2012), Bab 1]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mempelajari parameter mesin injeksi sebelum memahami syarat ukuran serbuk dan <em>binder</em>.</p>
-</details>
+  <p>Mengira seluruh isi buku hanya membahas plastik cair cetak injeksi konvensional (milik Buku 81).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Karakteristik Serbuk Logam Halus untuk MIM</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 mencakup 5 subbab (A s.d. E) dengan fokus pada Karakteristik Serbuk Logam Halus untuk MIM: Menjelaskan mengapa MIM membutuhkan serbuk jauh lebih halus daripada metalurgi serbuk <em>press-and-sinter</em> konvensional hingga Mengenal tiga uji laboratorium sederhana untuk menilai apakah sebuah <em>batch</em> serbuk siap masuk ke lini pencampuran MIM.</p>
-<details>
-<summary><h3>A. Ukuran Partikel Halus (&lt;20 Mikrometer) dan Gaya Permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.A: Menjelaskan mengapa MIM membutuhkan serbuk jauh lebih halus daripada metalurgi serbuk <em>press-and-sinter</em> konvensional. Batas: Teknik atomisasi rinci tidak diulang secara panjang.</p>
+<summary><h2>Bab 2: Serbuk Logam Halus untuk MIM: Produksi dan Karakteristik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas syarat ukuran, bentuk, kimiawi permukaan, dan kepadatan tap serbuk logam agar mampu dicetak injeksi dan disinter rapat.</p>
+  <details>
+  <summary><h3>A. Syarat ukuran partikel kecil (sub-20 mikrometer) dan luas permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa MIM membutuhkan serbuk jauh lebih halus dibanding metalurgi serbuk biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa MIM membutuhkan serbuk jauh lebih halus daripada metalurgi serbuk <em>press-and-sinter</em> konvensional.</p>
+  <p>Menghubungkan diameter partikel kecil dengan gaya dorong sintering tinggi dan reproduksi detail mikro. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rentang ukuran tipikal MIM: $D_{50} \approx 5\text{--}15\,\mu\text{m}$ (PM biasa ~50-150 $\mu$m).</li>
-    <li>Rasio luas permukaan terhadap volume sangat besar mempercepat difusi saat <em>sintering</em>.</li>
-    <li>Kemampuan mengisi sudut cetakan tajam dan celah tipis.</li>
-    <li>Harga serbuk halus lebih tinggi daripada serbuk PM kasar.</li>
+    <li>Ukuran serbuk MIM tipikal memiliki D_50 sekitar 5 sampai 15 mikrometer (D_90 kurang dari 22-30 mikrometer).</li>
+    <li>Luas permukaan spesifik tinggi memperbesar gaya dorong energi permukaan saat sintering.</li>
+    <li>Memungkinkan pencetakan tepi tajam, dinding tipis 0,5 mm, dan kekasaran permukaan akhir halus.</li>
+    <li>Kompromi: serbuk terlalu halus (di bawah 2 mikrometer) rawan teroksidasi, menggumpal, dan menaikkan viskositas feedstock.</li>
+    <li>Pengaruh lebar distribusi ukuran terhadap efisiensi penumpukan (packing density).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Energi pendorong <em>sintering</em> berasal dari pengurangan luas permukaan bebas; makin kecil diameter serbuk, makin cepat dan tuntas pemadatan hingga 98% densitas.</p>
+  <p>Diameter median (D_50), D_90, luas permukaan spesifik (m^2/g), energi permukaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan luas permukaan spesifik serbuk bulat: $S_w = 6 / (\rho \cdot d)$ (memperkecil diameter $d$ sepuluh kali menaikkan luas permukaan sepuluh kali).</p>
+  <p>Aturan rasio: untuk mencetak fitur mikro atau ketebalan dinding h, pastikan ukuran partikel maksimum D_90 setidaknya 10 sampai 20 kali lebih kecil dari h.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Serbuk baja tahan karat $d = 10\,\mu\text{m}$ memiliki luas permukaan spesifik sekitar $10\times$ lebih besar daripada serbuk $d = 100\,\mu\text{m}$, sehingga cepat memadat saat disinter. Latihan: kira-kira berapa kisaran ukuran partikel median ($D_{50}$) serbuk logam untuk proses MIM? Jawaban: sekitar 5 hingga 15 mikrometer ($\mu$m).</p>
+  <p>Contoh: untuk dinding komponen medis setebal 0,4 mm (400 mikrometer), penggunaan serbuk 316L dengan D_90 = 20 mikrometer memberikan rasio ketebalan terhadap partikel sebesar 20 kali sehingga aliran cetakan mulus. Latihan: sebutkan dua risiko teknis jika memakai serbuk dengan D_50 terlalu kecil (1 mikrometer).</p>
   <h4>Batas Cakupan</h4>
-  <p>Teknik atomisasi rinci tidak diulang secara panjang.</p>
+  <p>Tidak mengulas detail desain nosel atomisasi baja cair.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar pemilihan serbuk sebelum pencampuran <em>binder</em> di Bab 3. [Rujukan: German & Bose (1997), Bab 2; Heaney (2012), Bab 2]</p>
+  <p>Prasyarat bagi perumusan solids loading feedstock di Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba memakai serbuk PM konvensional berukuran 100 $\mu$m pada <em>feedstock</em> MIM sehingga macet di nosel dan gagal padat.</p>
-</details>
-<details>
-<summary><h3>B. Morfologi Bulat vs Tidak Beraturan (Gas vs Water Atomization)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.B: Membandingkan serbuk atomisasi gas (bulat) dan atomisasi air (agak tak beraturan) dalam hal kepadatan <em>loading</em>, biaya, dan kekuatan <em>brown part</em>. Batas: Hanya perbandingan karakteristik utama untuk MIM.</p>
+  <p>Memakai serbuk press-and-sinter murah berukuran 100 mikrometer di dalam feedstock MIM; partikel gagal tersinter rapat.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbandingan serbuk gas-atomized vs water-atomized</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan morfologi, biaya, kerapatan tap, dan kadar oksigen kedua metode utama produksi serbuk MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan serbuk atomisasi gas (bulat) dan atomisasi air (agak tak beraturan) dalam hal kepadatan <em>loading</em>, biaya, dan kekuatan <em>brown part</em>.</p>
+  <p>Memilih jenis serbuk terbaik untuk mengejar densitas maksimum, retensi bentuk, atau efisiensi biaya. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Gas-atomized</em> (bulat/sferis): <em>packing density</em> tinggi, viskositas <em>feedstock</em> rendah, kadar oksigen rendah, harga lebih mahal.</li>
-    <li><em>Water-atomized</em> (tidak beraturan): biaya lebih murah, <em>interlocking</em> partikel bagus menjaga bentuk <em>brown part</em>.</li>
-    <li>Strategi pabrik: mencampur serbuk gas dan air (<em>blending</em>) untuk menyeimbangkan biaya dan aliran.</li>
-    <li>Pengaruh bentuk terhadap risiko kemerosotan (<em>slumping</em>) saat <em>debinding</em>.</li>
+    <li>Serbuk gas-atomized (GA): berbentuk bulat (sferis), oksigen rendah, solids loading tinggi, biaya lebih mahal.</li>
+    <li>Serbuk water-atomized (WA): berbentuk tidak teratur (irregular), oksigen lebih tinggi, saling mengunci baik saat debinding, biaya lebih murah.</li>
+    <li>Campuran hibrida GA + WA sering dipakai untuk menyeimbangkan harga, kemudahan cetak, dan kekuatan brown part.</li>
+    <li>Serbuk karbonil (besi karbonil) berukuran 2-8 mikrometer sangat populer untuk baja paduan rendah MIM.</li>
+    <li>Sifat alir rendah serbuk GA dapat mempermudah peluncuran saat pencetakan namun rawan merosot (slumping) saat debinding.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk bulat sempurna mudah mengalir seperti kelereng di dalam cetakan, sedangkan bentuk sedikit bersudut membantu partikel saling mengunci saat <em>binder</em> hilang.</p>
+  <p>Gas-atomized (GA), water-atomized (WA), besi karbonil, tap density, slumping.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nilai <em>tap density</em> tipikal: serbuk bulat atomisasi gas dapat melampaui 60% densitas teoretis logam.</p>
+  <p>Panduan pemilihan: gunakan GA atau karbonil untuk komponen presisi padat tinggi (seperti paduan Ti dan superalloy); pertimbangkan WA atau campuran GA/WA untuk baja tahan karat struktural ekonomis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen medis 316L sangat sering memilih serbuk atomisasi gas ultra-bulat agar permukaan akhir super-halus dan oksigen minimal. Latihan: metode atomisasi mana yang menghasilkan serbuk logam lebih bulat dan rendah oksigen? Jawaban: atomisasi gas (<em>gas atomization</em>).</p>
+  <p>Contoh: serbuk baja tahan karat 316L gas-atomized dapat mencapai solids loading hingga 65% volume, sedangkan water-atomized murni umumnya terbatas sekitar 58-60% volume. Latihan: jelaskan mengapa sedikit fraksi partikel tak teratur membantu menjaga bentuk brown part agar tidak melengkung selama debinding.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya perbandingan karakteristik utama untuk MIM.</p>
+  <p>Tidak mengulas teknik plasma atomization untuk kawat titanium.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman sifat alir <em>feedstock</em> pada Bab 4. [Rujukan: Heaney (2012), Bab 2; German & Bose (1997), Bab 2]</p>
+  <p>Menjadi dasar evaluasi kerapatan tap dan viskositas feedstock di Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira serbuk bulat mahal selalu lebih baik tanpa memperhitungkan sifat penahan bentuk saat <em>debinding</em>.</p>
-</details>
-<details>
-<summary><h3>C. Distribusi Ukuran Partikel dan Rasio D10, D50, D90</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.C: Memahami cara membaca kurva distribusi ukuran serbuk (PSD) dan mengapa campuran ukuran yang pas meningkatkan kepadatan pengemasan. Batas: Tidak membahas statistik distribusi Rosin-Rammler secara rinci.</p>
+  <p>Mengira serbuk bulat selalu lebih unggul di semua aspek tanpa mempertimbangkan hilangnya saling-kunci mekanis brown part.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kerapatan curah, tap density, dan rasio Hausner</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi kemampuan penumpukan alami serbuk sebelum dicampur dengan binder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami cara membaca kurva distribusi ukuran serbuk (PSD) dan mengapa campuran ukuran yang pas meningkatkan kepadatan pengemasan.</p>
+  <p>Menghitung kerapatan tap relatif dan rasio Hausner untuk memperkirakan batas maksimum solids loading. (ASM International, 2015).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi $D_{10}$, $D_{50}$ (median), dan $D_{90}$ dari uji <em>laser diffraction</em>.</li>
-    <li>Distribusi sedang-lebar memungkinkan partikel kecil mengisi rongga antar-partikel besar (<em>bimodal packing</em>).</li>
-    <li>Parameter kemiringan distribusi $S_w = 2,56 / \log_{10}(D_{90}/D_{10})$.</li>
-    <li>Bahaya ekor ukuran terlalu besar (<em>oversize</em>) yang menyumbat <em>gate</em> tipis.</li>
+    <li>Kerapatan curah (apparent density): massa per volume serbuk saat dituang longgar.</li>
+    <li>Kerapatan tap (tap density): massa per volume setelah digetarkan standar hingga maksimum.</li>
+    <li>Rasio Hausner H = tap density / apparent density mengukur tingkat friksi dan kohesi antarpartikel.</li>
+    <li>Tap density relatif yang tinggi langsung berkorelasi dengan batas kritis solids loading yang lebih tinggi.</li>
+    <li>Rasio Hausner di atas ~1,4 menandakan serbuk kohesif yang buruk alirannya.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak hanya ukuran rata-rata yang penting; sebaran partikel kecil dan besar menentukan seberapa banyak serbuk logam yang bisa dimuat ke dalam <em>binder</em> tanpa macet.</p>
+  <p>Apparent density (rho_a), tap density (rho_t), rasio Hausner (H = rho_t / rho_a), densitas teoritis (rho_th).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh pembacaan: <code>D10=4 um, D50=10 um, D90=22 um</code> berarti 90% volume serbuk berukuran di bawah 22 $\mu$m.</p>
+  <p>Aturan praktis: hitung H = rho_t / rho_a. Semakin mendekati 1,0 nilai H, semakin mudah serbuk mengalir dan menyusun rapat di dalam cetakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Partikel sangat halus yang mengisi celah antar-partikel sedang meningkatkan <em>solids loading</em> dari ~58% menjadi ~64% volume sehingga penyusutan <em>sintering</em> berkurang. Latihan: apa makna nilai <code>D90 = 20 um</code> pada laporan analisis serbuk? Jawaban: 90% dari total volume (atau massa) partikel memiliki ukuran diameter di bawah 20 $\mu$m.</p>
+  <p>Contoh: serbuk 316L gas-atomized (rho_th = 8,0 g/cm^3) memiliki rho_a = 4,4 g/cm^3 dan rho_t = 5,1 g/cm^3, maka rasio Hausner = 5,1 / 4,4 = 1,16 (sangat baik) dan tap density relatif = 5,1 / 8,0 = 63,8%. Latihan: hitung ulang rasio Hausner bila rho_a turun menjadi 3,4 g/cm^3 pada rho_t = 4,8 g/cm^3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas statistik distribusi Rosin-Rammler secara rinci.</p>
+  <p>Tidak mencakup rincian uji sel geser Jenike.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi parameter mutu masuk (<em>incoming QC</em>) sebelum pencampuran. [Rujukan: German & Bose (1997), Bab 2; Heaney (2012), Bab 2]</p>
+  <p>Input langsung untuk perhitungan phi_c kritis Bab 3A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek angka $D_{50}$ pada sertifikat serbuk tanpa memperhatikan lonjakan ekor $D_{90}$.</p>
-</details>
-<details>
-<summary><h3>D. Kadar Oksigen, Karbon, dan Kebersihan Kimia Serbuk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menjelaskan mengapa pengendalian oksigen dan karbon pada serbuk halus jauh lebih kritis daripada pada baja tuang biasa. Batas: Tidak membahas piroforisitas ekstrem serbuk titanium secara rinci.</p>
+  <p>Mencampur serbuk baru dan lama tanpa mengukur perubahan tap density serta kelembapan permukaannya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengotor oksigen dan karbon permukaan serbuk</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dampak buruk lapisan oksida tipis pada permukaan serbuk logam halus terhadap kemampuan sintering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa pengendalian oksigen dan karbon pada serbuk halus jauh lebih kritis daripada pada baja tuang biasa.</p>
+  <p>Mengontrol kadar oksigen dan penyesuaian karbon agar reaksi reduksi selama sintering menghasilkan komposisi tepat. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Luas permukaan besar membuat serbuk halus cepat menyerap oksigen membentuk lapisan oksida tipis.</li>
-    <li>Kadar oksigen berlebih menghambat <em>sintering</em> dan membentuk inklusi rapuh di batas butir.</li>
-    <li>Reaksi reduksi oksida oleh karbon selama <em>sintering</em> mengubah kadar karbon akhir komponen.</li>
-    <li>Kewajiban penyimpanan dalam wadah kedap udara kering.</li>
+    <li>Luas permukaan spesifik besar membuat fraksi oksida permukaan menyumbang kadar O curah signifikan.</li>
+    <li>Pada baja tahan karat dan titanium, oksida menghalangi difusi atom dan melemahkan sambungan antarpartikel.</li>
+    <li>Selama sintering, karbon bebas bereaksi mereduksi oksida membentuk gas CO (menguras karbon baja).</li>
+    <li>Untuk titanium MIM, batas oksigen sangat ketat (biasanya di bawah 0,2-0,3% berat) karena oksigen langsung menggetaskan kisi HCP.</li>
+    <li>Penyimpanan wajib kedap udara/kering untuk mencegah oksidasi lanjut selama masa simpan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada baja tahan karat dan titanium MIM, kelebihan sepersepuluh persen oksigen atau karbon saja dapat merusak ketahanan korosi maupun sifat ulet produk akhir.</p>
+  <p>Kadar oksigen permukaan (wt%), reduksi karbotermal (MO + C menjadi M + CO), penggetasan interstisial Ti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Batas tipikal baja karbon/tahan karat MIM: oksigen dijaga rendah (sering &lt;0,2-0,5% tergantung metode atomisasi).</p>
+  <p>Koreksi stoikiometri karbon sederhana: tiap 0,10% berat oksigen yang direduksi menjadi CO menghabiskan sekitar 0,075% berat karbon (rasio massa atom 12/16).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika serbuk 316L menyerap kelembapan dan teroksidasi selama penyimpanan terbuka, komponen hasil <em>sintering</em> dapat mengalami perubahan warna permukaan dan penurunan elongasi. Latihan: mengapa serbuk logam halus jauh lebih peka terhadap oksidasi daripada batang baja pejal? Jawaban: karena rasio luas permukaan terhadap massanya sangat tinggi.</p>
+  <p>Contoh: jika serbuk baja paduan mengandung 0,40% berat oksigen dan seluruhnya direduksi oleh karbon selama sintering vakum, dibutuhkan sekitar 0,30% berat karbon tambahan di dalam feedstock agar kadar karbon akhir tetap sesuai spesifikasi. Latihan: hitung massa karbon teoritis yang terkonsumsi untuk mereduksi 0,20% berat oksigen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas piroforisitas ekstrem serbuk titanium secara rinci.</p>
+  <p>Tidak membahas teknik reduksi hidrogen tungku kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kualitas serbuk dengan hasil kimia <em>sintered</em> di Bab 7. [Rujukan: Heaney (2012), Bab 2; German (2016), Bab 3]</p>
+  <p>Prasyarat bagi pengendalian atmosfer sintering pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan drum serbuk logam terbuka berhari-hari di ruang pabrik tropis yang lembap.</p>
-</details>
-<details>
-<summary><h3>E. Tap Density, Apparent Density, dan Flowability Serbuk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.E: Mengenal tiga uji laboratorium sederhana untuk menilai apakah sebuah <em>batch</em> serbuk siap masuk ke lini pencampuran MIM. Batas: Tidak membahas rincian standar ASTM B527 secara baris per baris.</p>
+  <p>Mengabaikan kadar oksigen awal serbuk saat menimbang karbon grafit untuk baja perkakas atau baja karbon MIM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pencampuran serbuk elemen (elemental) vs pra-paduan (prealloyed)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan strategi pengadaan komposisi paduan kompleks untuk MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal tiga uji laboratorium sederhana untuk menilai apakah sebuah <em>batch</em> serbuk siap masuk ke lini pencampuran MIM.</p>
+  <p>Memilih antara serbuk elemen terpisah yang berdifusi saat sintering melawan serbuk pra-paduan seragam. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Apparent density</em>: massa jenis serbuk saat dituang longgar tanpa getaran.</li>
-    <li><em>Tap density</em>: massa jenis maksimum setelah diketuk/digetar standar.</li>
-    <li>Rasio Hausner ($HR = \rho_{\text{tap}} / \rho_{\text{app}}$) sebagai indikator gesekan antar-partikel.</li>
-    <li>Indeks Carr untuk menilai kecenderungan serbuk menggumpal.</li>
+    <li>Serbuk prealloyed: setiap butir sudah berstatus komposisi akhir, hasil akhir sangat homogen, biaya lebih tinggi.</li>
+    <li>Serbuk elemental/master alloy: mencampur Fe murni dengan serbuk Ni/Cr/Mo halus, harga lebih rendah dan lebih mudah disesuaikan.</li>
+    <li>Risiko elemental: homogenisasi difusi mungkin tidak tuntas bila suhu/waktu sintering kurang.</li>
+    <li>Sistem populer industri: baja 4605 atau 4140 sering dibuat dari campuran besi karbonil + elemen/master alloy.</li>
+    <li>Baja tahan karat (316L, 17-4 PH) paling umum memakai serbuk prealloyed atau master alloy.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Serbuk MIM yang sangat halus biasanya bersifat kohesif (tidak mudah mengalir sendiri di corong Hall), sehingga penilaian <em>tap density</em> menjadi tolok ukur paling andal.</p>
+  <p>Prealloyed powder, elemental blend, master alloy, homogenisasi difusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus rasio Hausner: $HR = \rho_{\text{tap}} / \rho_{\text{app}}$; makin dekat ke $1{,}0$ makin baik pengemasan dan makin rendah gesekannya.</p>
+  <p>Evaluasi pilihan: untuk paduan mengandung unsur beroksida sangat stabil (Cr, Al, Ti), utamakan prealloyed atau vakum tinggi; untuk baja Ni-Mo-C sederhana, elemental blend dengan besi karbonil sering sangat ekonomis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah serbuk memiliki $\rho_{\text{app}} = 4{,}0\text{ g/cm}^3$ dan $\rho_{\text{tap}} = 4{,}8\text{ g/cm}^3$, sehingga $HR = 4{,}8 / 4{,}0 = 1{,}20$ (cukup baik). Latihan: jika suatu serbuk memiliki <em>tap density</em> tinggi, apakah <em>solids loading</em> maksimal dalam <em>feedstock</em> umumnya lebih tinggi atau lebih rendah? Jawaban: lebih tinggi.</p>
+  <p>Contoh: pembuatan MIM baja 17-4 PH hampir selalu memakai serbuk prealloyed agar distribusi Cr, Ni, dan Cu merata untuk merespons perlakuan panas penuaan H900 secara seragam. Latihan: sebutkan satu risiko kualitas apabila serbuk kromium elemental digunakan tanpa atmosfer hidrogen sangat murni.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rincian standar ASTM B527 secara baris per baris.</p>
+  <p>Tidak membahas sintesis mekanis (mechanical alloying) energi tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dengan parameter QC sebelum masuk ke sistem pengikat di Bab 3. [Rujukan: German & Bose (1997), Bab 2; Heaney (2012), Bab 2]</p>
+  <p>Menutup kajian bahan baku serbuk logam sebelum masuk perancangan binder Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menilai mutu serbuk halus MIM menggunakan syarat aliran corong Hall yang dibuat untuk serbuk PM kasar.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Sistem Pengikat (Binder) Polimer dan Lilin</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Sistem Pengikat (Binder) Polimer dan Lilin: Memahami peran fisik dua komponen utama pengikat agar <em>feedstock</em> mudah dicetak namun <em>brown part</em> tetap kokoh berdiri di tungku hingga Merangkum daftar periksa cepat dalam memilih <em>feedstock</em> siap pakai (<em>commercial</em>) vs meracik <em>binder</em> sendiri (<em>in-house</em>).</p>
-<details>
-<summary><h3>A. Fungsi Ganda Binder: Pembawa Aliran dan Penahan Bentuk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Memahami peran fisik dua komponen utama pengikat agar <em>feedstock</em> mudah dicetak namun <em>brown part</em> tetap kokoh berdiri di tungku. Batas: Tidak membahas resep rahasia komersial pabrikan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami peran fisik dua komponen utama pengikat agar <em>feedstock</em> mudah dicetak namun <em>brown part</em> tetap kokoh berdiri di tungku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengikat primer (lilin parafin, <em>carnauba</em>, PEG): mencair rendah, melumasi aliran, dan dibuang pertama kali.</li>
-    <li>Pengikat sekunder/<em>backbone</em> (PP, PE, POM): menjaga kekuatan <em>green part</em> dan mempertahankan bentuk saat primer dibuang.</li>
-    <li>Aditif surfaktan (<em>stearic acid</em>): melapisi permukaan serbuk agar terbasahi sempurna dan menurunkan viskositas.</li>
-    <li>Konsep pelepasan bertahap (<em>progressive debinding</em>).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rahasia keberhasilan <em>binder</em> MIM terletak pada kerja sama bertahap: pengikat primer keluar lebih dulu membuka jaringan pori mikro agar gas pengikat <em>backbone</em> dapat keluar tanpa membuat komponen meledak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Komposisi <em>binder</em> klasik (persen volume dalam <em>binder</em>): ~55-70% primer (lilin/PEG), ~25-40% <em>backbone</em> (PP/PE/POM), ~2-5% surfaktan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bila seluruh pengikat hanya terdiri dari satu jenis plastik yang menguap pada satu suhu yang sama, tekanan gas dalam akan meretakkan dan menggelembungkan komponen (<em>blistering</em>). Latihan: mengapa sistem <em>binder</em> MIM selalu memakai minimal dua komponen polimer/lilin berbeda? Jawaban: agar penghilangan pengikat berlangsung bertahap sehingga pori terbuka dulu sebelum <em>backbone</em> terurai.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas resep rahasia komersial pabrikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari pilihan metode <em>debinding</em> pada Bab 6. [Rujukan: German & Bose (1997), Bab 4; Heaney (2012), Bab 4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyederhanakan <em>binder</em> menjadi satu polimer tunggal tanpa membuka jalur pori bertahap.</p>
-</details>
-<details>
-<summary><h3>B. Tiga Keluarga Sistem Binder Utama: Wax-Polymer, PEG, dan POM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Membandingkan ketiga sistem pengikat paling dominan di industri MIM modern menurut pelarut, kecepatan <em>debinding</em>, dan risiko keselamatan. Batas: Hanya perbandingan prinsip tanpa prosedur penanganan bahan kimia asam berbahaya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan ketiga sistem pengikat paling dominan di industri MIM modern menurut pelarut, kecepatan <em>debinding</em>, dan risiko keselamatan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Wax-polymer</em>: diekstrak dengan pelarut organik (misal heksana/heptana); paling matang dan serbaguna.</li>
-    <li><em>Water-soluble</em> (PEG/PMMA): diekstrak memakai air hangat; ramah lingkungan dan bebas pelarut mudah terbakar.</li>
-    <li><em>Catalytic</em> (POM/asetal): diurai cepat oleh uap asam nitrat (~110 °C); waktu <em>debinding</em> tercepat untuk produksi massal.</li>
-    <li>Perbandingan investasi peralatan tungku khusus.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan sistem <em>binder</em> tidak hanya soal kimia, melainkan juga menentukan jenis tungku <em>debinding</em>, keselamatan lingkungan kerja, dan waktu siklus pabrik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan kecepatan <em>debinding</em> tipikal: <code>Katalitik POM (paling cepat) &gt; Air/PEG ≈ Pelarut Wax</code> (tergantung ketebalan dinding).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik otomotif raksasa menyukai sistem katalitik POM karena kecepatannya dan kekuatan <em>green part</em> tinggi, sedangkan pabrik menengah sering memilih sistem PEG berbasis air demi keselamatan tanpa asam. Latihan: sistem <em>binder</em> mana yang memungkinkan <em>debinding</em> tahap pertama dilakukan cukup dengan perendaman air hangat? Jawaban: sistem berbasis PEG (<em>water-soluble binder</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya perbandingan prinsip tanpa prosedur penanganan bahan kimia asam berbahaya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemilihan lini produksi di Bab 6. [Rujukan: Heaney (2012), Bab 4; German & Bose (1997), Bab 4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membeli <em>feedstock</em> POM tanpa memiliki tungku katalitik berbahan tahan asam dan pembakar gas buang (<em>afterburner</em>).</p>
-</details>
-<details>
-<summary><h3>C. Peran Asam Stearat dan Agen Kopling pada Antarmuka Logam-Polimer</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menjelaskan bagaimana molekul surfaktan rantai pendek menjembatani serbuk logam hidrofilik dan polimer hidrofobik. Batas: Tidak membahas kimia <em>silane/titanate coupling agent</em> lanjut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana molekul surfaktan rantai pendek menjembatani serbuk logam hidrofilik dan polimer hidrofobik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kepala polar menempel pada permukaan oksida logam; ekor non-polar larut dalam lilin/polimer.</li>
-    <li>Mencegah penggumpalan partikel (<em>agglomeration</em>) saat pencampuran.</li>
-    <li>Menurunkan viskositas lelehan <em>feedstock</em> secara tajam pada kecepatan geser tinggi.</li>
-    <li>Dosis kecil tipikal ~1-3% dari massa <em>binder</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tanpa surfaktan pembasah, partikel logam halus akan saling menempel membentuk bola gumpalan yang menimbulkan garis retak dan kepadatan tidak merata pada cetakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mekanisme kerja: <code>Logam &lt;-&gt; [Kepala polar | Ekor non-polar] &lt;-&gt; Polimer/Lilin</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menambahkan sekitar 2% asam stearat sering langsung memungkinkan <em>solids loading</em> dinaikkan beberapa persen tanpa membuat mesin cetak kelebihan beban tekanan. Latihan: apa peran utama asam stearat di dalam campuran <em>feedstock</em> MIM? Jawaban: bertindak sebagai surfaktan pembasah yang melapisi serbuk logam dan menurunkan viskositas campuran.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kimia <em>silane/titanate coupling agent</em> lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi bahasan pencampuran <em>feedstock</em> pada Bab 4. [Rujukan: German & Bose (1997), Bab 4; Heaney (2012), Bab 4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menambahkan surfaktan secara berlebihan sehingga menurunkan kekuatan ikat <em>green part</em>.</p>
-</details>
-<details>
-<summary><h3>D. Kurva TGA dan DSC untuk Memetakan Jendela Suhu Binder</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.D: Mempelajari penggunaan uji termal TGA (<em>Thermogravimetric Analysis</em>) dan DSC guna memastikan jendela suhu leleh dan penguraian <em>binder</em>. Batas: Tidak membahas teknik kalibrasi alat DSC/TGA laboratorium.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mempelajari penggunaan uji termal TGA (<em>Thermogravimetric Analysis</em>) dan DSC guna memastikan jendela suhu leleh dan penguraian <em>binder</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>DSC: menunjukkan titik leleh lilin dan <em>backbone</em> (menetapkan suhu pencampuran dan injeksi).</li>
-    <li>TGA: memetakan laju kehilangan massa terhadap suhu (menetapkan profil kenaikan suhu <em>debinding</em>).</li>
-    <li>Menemukan celah suhu pemisahan antara hilangnya primer dan terurainya <em>backbone</em>.</li>
-    <li>Memverifikasi sisa residu abu di akhir uji TGA.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Grafik TGA dan DSC adalah peta navigasi termal bagi operator tungku; menaikkan suhu cepat di zona penguapan tajam langsung memicu retak dan gelembung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target bacaan TGA ideal: dua undakan terpisah rapi dengan residu akhir mendekati <code>0%</code> massa (untuk polimer murni).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika TGA menunjukkan lilin habis terurai pada 220-280 °C sementara PP terurai pada 380-460 °C, maka jadwal <em>debinding</em> harus menahan lambat di kedua rentang tersebut dan boleh melaju cepat di antaranya. Latihan: alat analisis termal mana yang digunakan untuk melihat pada suhu berapa <em>binder</em> kehilangan massa akibat terurai menjadi gas? Jawaban: TGA (<em>Thermogravimetric Analysis</em>).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik kalibrasi alat DSC/TGA laboratorium.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi input langsung saat menyusun kurva <em>debinding</em> termal di Bab 6. [Rujukan: German & Bose (1997), Bab 4; Heaney (2012), Bab 5]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menetapkan suhu injeksi atau kenaikan suhu tungku secara menebak-nebak tanpa membaca data DSC/TGA.</p>
-</details>
-<details>
-<summary><h3>E. Kriteria Memilih Sistem Binder yang Tepat untuk Produk</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Merangkum daftar periksa cepat dalam memilih <em>feedstock</em> siap pakai (<em>commercial</em>) vs meracik <em>binder</em> sendiri (<em>in-house</em>). Batas: Penutup Bab 3.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum daftar periksa cepat dalam memilih <em>feedstock</em> siap pakai (<em>commercial</em>) vs meracik <em>binder</em> sendiri (<em>in-house</em>).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Produk awal/skala kecil: gunakan <em>feedstock</em> komersial siap cetak (risiko teknis jauh lebih rendah).</li>
-    <li>Dinding tipis & presisi medis: utamakan <em>binder</em> stabil dengan residu karbon terkontrol ketat.</li>
-    <li>Pertimbangan lingkungan: pilih <em>water-soluble</em> (PEG) bila izin pelarut organik ketat.</li>
-    <li>Keselarasan dengan ketersediaan tungku <em>debinding</em> di pabrik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian besar pabrik MIM pemula jauh lebih berhasil memakai <em>feedstock</em> siap pakai yang sudah dikalibrasi oleh pemasok dibandingkan meracik <em>binder</em> dari nol.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan cek: pastikan kompatibilitas antara <code>material serbuk</code>, <code>jenis binder</code>, <code>peralatan debinding</code>, dan <code>atmosfer sintering</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Meracik <em>binder</em> sendiri baru ekonomis apabila perusahaan sudah berproduksi sangat besar atau mengembangkan paduan eksotis yang belum tersedia di pasar. Latihan: sebutkan satu keunggulan utama membeli <em>feedstock</em> komersial siap pakai dibanding mencampur sendiri. Jawaban: konsistensi reologi dan penyusutan (<em>shrinkage</em>) antar-<em>batch</em> sudah diuji dan dijamin pemasok.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 3.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan sistem pengikat ke proses pencampuran <em>feedstock</em> di Bab 4. [Rujukan: Heaney (2012), Bab 4; German & Bose (1997), Bab 4]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah merek <em>feedstock</em> di tengah produksi massal tanpa menyesuaikan ulang faktor penyusutan cetakan.</p>
-</details>
+  <p>Mengasumsikan pencampuran kering serbuk elemen otomatis menghasilkan paduan homogen tepat sebelum disinter.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Feedstock: Solids Loading, Pencampuran, dan Reologi</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 mencakup 5 subbab (A s.d. E) dengan fokus pada Feedstock: Solids Loading, Pencampuran, dan Reologi: Memahami keseimbangan antara jumlah maksimum serbuk logam dalam <em>feedstock</em> dan kemudahan mengalir ke dalam cetakan hingga Memahami cara pabrik MIM mendaur ulang <em>runner</em> dan komponen <em>green</em> cacat tanpa merusak stabilitas penyusutan.</p>
-<details>
-<summary><h3>A. Konsep Solids Loading Optimal dan Kritis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.A: Memahami keseimbangan antara jumlah maksimum serbuk logam dalam <em>feedstock</em> dan kemudahan mengalir ke dalam cetakan. Batas: Tidak membahas model Krieger-Dougherty secara penuh.</p>
+<summary><h2>Bab 3: Sistem Binder dan Reologi Feedstock MIM</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengupas jantung teknologi MIM: memilih kombinasi binder multi-komponen, menentukan solids loading optimum, dan menjaga viskositas cetak stabil.</p>
+  <details>
+  <summary><h3>A. Pemuatan padat (solids loading) kritis dan optimum</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keseimbangan krusial antara fraksi volume serbuk logam dan volume binder pengisi rongga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami keseimbangan antara jumlah maksimum serbuk logam dalam <em>feedstock</em> dan kemudahan mengalir ke dalam cetakan.</p>
+  <p>Menentukan solids loading optimum (phi_opt) sekitar 2 sampai 5% di bawah batas kritis (phi_c). (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Solids loading</em> ($\phi$): fraksi volume serbuk logam di dalam campuran <em>feedstock</em>.</li>
-    <li>Rentang praktis MIM: $\phi \approx 58\text{--}65\%$ volume (sekitar 90-95% massa untuk baja).</li>
-    <li>Di atas <em>critical solids loading</em>: tidak ada cukup <em>binder</em> untuk mengisi celah antar-partikel, viskositas melonjak tak terhingga.</li>
-    <li>Terlalu rendah (&lt;55% vol): penyusutan terlalu besar, risiko <em>slumping</em> dan distorsi tinggi.</li>
+    <li>Solids loading kritis (phi_c): titik di mana seluruh ruang antarpartikel tepat terisi binder tanpa sisa.</li>
+    <li>Di atas phi_c, udara terjebak, viskositas melonjak tajam ke tak hingga, dan feedstock gagal dicetak.</li>
+    <li>Terlalu jauh di bawah phi_c, binder berlebih memicu pemisahan fasa, penyusutan terlalu besar, dan distorsi.</li>
+    <li>Solids loading optimum tipikal MIM berada pada 60 sampai 65% volume (untuk baja, setara ~92-94% berat).</li>
+    <li>Pencampuran serbuk bimodal (kasar + halus) dapat menaikkan phi_c.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengejar <em>solids loading</em> sedikit di bawah nilai kritis (sekitar 2-5% di bawah batas macet) memberikan aliran cetak mulus sekaligus penyusutan <em>sintering</em> kecil dan terkendali.</p>
+  <p>Solids loading (phi, % volume), solids loading kritis (phi_c), densitas feedstock (rho_f).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan emas: $\phi_{\text{optimal}} \approx \phi_{\text{kritis}} - (0{,}02\text{ s.d. }0{,}05)$.</p>
+  <p>Konversi volume ke berat: fraksi berat logam w_m = (phi rho_m) / (phi rho_m + (1 - phi) rho_b), dengan rho_m densitas logam dan rho_b densitas binder (~0,95-1,0 g/cm^3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena massa jenis baja (~7,9 g/cm³) jauh lebih besar dari polimer (~0,95 g/cm³), 60% volume serbuk baja setara dengan sekitar $92{,}6\%$ massa campuran. Latihan: hitung fraksi massa baja pada <em>solids loading</em> 60% volume ($\rho_m=7{,}9$, $\rho_b=0{,}95$). Jawaban: $(0{,}60\times 7{,}9)/(0{,}60\times 7{,}9 + 0{,}40\times 0{,}95) = 4{,}74/5{,}12 \approx 92{,}6\%$.</p>
+  <p>Contoh: untuk baja 316L (rho_m = 8,0 g/cm^3) dan binder (rho_b = 1,0 g/cm^3) pada phi = 0,62 (62% vol), diperoleh w_m = (0,62 x 8,0) / (4,96 + 0,38) = 0,929 atau 92,9% berat logam. Latihan: hitung fraksi berat logam pada titanium (rho_m = 4,5 g/cm^3) untuk phi = 0,65.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas model Krieger-Dougherty secara penuh.</p>
+  <p>Tidak mengulas metode perhitungan rheometer torsi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan ukuran/bentuk serbuk (Bab 2) ke tahap cetak injeksi (Bab 5). [Rujukan: German & Bose (1997), Bab 3; Heaney (2012), Bab 5]</p>
+  <p>Variabel utama yang langsung menentukan angka penyusutan linier pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan angka persen volume (60%) dengan persen massa (>90%) saat menghitung resep <em>feedstock</em>.</p>
-</details>
-<details>
-<summary><h3>B. Uji Torsi Rheometer untuk Menentukan Batas Kritis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.B: Mengenal cara laboratorium menentukan <em>critical solids loading</em> secara akurat memakai <em>torque rheometer</em> (misal Brabender). Batas: Tidak mencakup spesifikasi pisau pengaduk internal rheometer.</p>
+  <p>Menggunakan persen berat sebagai acuan desain alih-alih persen volume; karena densitas logam jauh lebih tinggi dari binder, 60% vol selalu di atas 90% berat.</p>
+  </details>
+  <details>
+  <summary><h3>B. Arsitektur binder multi-komponen (backbone, pengisi, surfaktan)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mengapa binder MIM tidak pernah hanya terdiri atas satu jenis plastik tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal cara laboratorium menentukan <em>critical solids loading</em> secara akurat memakai <em>torque rheometer</em> (misal Brabender).</p>
+  <p>Menjelaskan peran sinergis tiga komponen binder: polimer tulang punggung, pengisi viskositas rendah, dan surfaktan pembasah. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menambahkan serbuk sedikit demi sedikit ke dalam <em>binder</em> cair sambil memantau grafik torsi pengaduk.</li>
-    <li>Ketika torsi stabil dan rendah, semua celah terisi <em>binder</em> dengan baik.</li>
-    <li>Lonjakan torsi tajam dan tidak stabil menandakan titik <em>critical solids loading</em> telah tercapai.</li>
-    <li>Pengulangan pencampuran menjamin homogenitas sempurna.</li>
+    <li>Komponen 1 (pengisi / primary binder, ~50-65%): lilin parafin, PEG larut air, atau POM; mudah dikeluarkan di tahap awal debinding.</li>
+    <li>Komponen 2 (backbone / secondary binder, ~30-45%): PP, PE, atau EVA; menahan bentuk brown part agar tidak runtuh saat pengisi keluar.</li>
+    <li>Komponen 3 (surfaktan / aditif, ~1-5%): asam stearat; melapisi permukaan serbuk logam dan menurunkan viskositas.</li>
+    <li>Pengeluaran bertahap membuka jaringan pori mikro sebelum backbone dibakar habis saat pemanasan awal sintering.</li>
+    <li>Sistem populer industri: lilin-polimer (solvent debind), PEG-polimer (water debind), dan POM (catalytic debind).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Grafik torsi berubah dari garis halus rendah menjadi lonjakan bergerigi tinggi tepat ketika serbuk mulai saling menggesek kering tanpa pelumasan <em>binder</em> cukup.</p>
+  <p>Primary binder, backbone polymer, surfaktan (asam stearat), sistem POM/katalitik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penentuan: uji torsi bertahap $\rightarrow$ catat $\phi_{\text{kritis}}$ $\rightarrow$ kurangi 2-4% volume untuk produksi stabil.</p>
+  <p>Langkah perancangan binder: pastikan temperatur penguapan/pelarutan komponen pertama jauh di bawah titik lebur tulang punggung sehingga struktur komponen tetap kokoh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika grafik torsi mendadak naik dari 5 Nm menjadi 35 Nm saat fraksi serbuk ditambah dari 64% ke 66% volume, maka <em>solids loading</em> produksi aman berada di sekitar 61-62% volume. Latihan: tanda visual apa pada kurva torsi yang menandakan <em>binder</em> tidak lagi cukup mengisi ruang antar-partikel? Jawaban: lonjakan torsi yang tajam disertai fluktuasi tidak stabil.</p>
+  <p>Contoh: pada sistem binder lilin-polipropilena, parafin (titik lebur ~60 derajat C) dilarutkan atau diekstrak lebih dahulu dalam heksana/aseton sementara rangka PP (titik lebur ~160 derajat C) mengunci partikel logam di posisinya. Latihan: jelaskan kegagalan apa yang muncul apabila 100% binder dikeluarkan sekaligus dalam satu suhu tunggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup spesifikasi pisau pengaduk internal rheometer.</p>
+  <p>Tidak mencakup resep kimia paten komersial pabrik feedstock.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan metode QC praktis untuk pengembangan <em>feedstock</em> baru. [Rujukan: German & Bose (1997), Bab 3; Heaney (2012), Bab 5]</p>
+  <p>Dasar pemilihan jalur debinding yang diuraikan pada Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih <em>solids loading</em> produksi tepat di titik puncak torsi kritis sehingga setiap variasi kecil <em>batch</em> memacetkan mesin injeksi.</p>
-</details>
-<details>
-<summary><h3>C. Peralatan Pencampuran: Sigma Blade vs Twin-Screw Extruder</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Membandingkan dua mesin pencampur utama (<em>compounding</em>) dalam memecah gumpalan serbuk dan menyebarkan <em>binder</em> merata. Batas: Tidak membahas geometri ulir ekstruder secara rinci.</p>
+  <p>Mengira binder hanya berupa satu jenis plastik biasa (seperti HDPE murni) yang langsung dibakar begitu saja.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perilaku reologi pseudoplastik (shear thinning) feedstock</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur bagaimana viskositas feedstock berubah terhadap laju geser dan temperatur saat mengalir ke rongga cetakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan dua mesin pencampur utama (<em>compounding</em>) dalam memecah gumpalan serbuk dan menyebarkan <em>binder</em> merata.</p>
+  <p>Memastikan feedstock memenuhi sifat shear thinning agar mudah mengisi dinding tipis tanpa merusak cetakan. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Sigma/Z-blade mixer</em>: sistem <em>batch</em>, gaya geser baik untuk skala laboratorium dan produksi kecil.</li>
-    <li><em>Twin-screw extruder</em>: sistem kontinu, gaya geser sangat tinggi dan homogenitas unggul untuk skala pabrik besar.</li>
-    <li>Pentingnya suhu pencampuran di atas titik leleh <em>backbone</em> tetapi di bawah titik degradasi polimer.</li>
-    <li>Granulasi akhir menjadi pelet <em>feedstock</em> seragam siap masuk corong injeksi.</li>
+    <li>Feedstock ideal bersifat pseudoplastik (shear thinning): viskositas turun tajam saat laju geser naik.</li>
+    <li>Saat diam di nosel atau di cetakan, viskositas cukup tinggi untuk mencegah pengendapan partikel.</li>
+    <li>Jendela laju geser injeksi tipikal: sekitar 100 sampai 10.000 s^-1.</li>
+    <li>Batas viskositas praktis pada laju geser cetak: di bawah sekitar 1.000 Pa s.</li>
+    <li>Kepekaan viskositas terhadap temperatur harus moderat agar tidak cepat membeku di cetakan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tujuan utama pencampuran adalah melapisi setiap satu partikel logam mikro secara merata tanpa meninggalkan kantong udara atau gumpalan kering.</p>
+  <p>Viskositas tampak (eta, Pa s), laju geser (gamma_dot, s^-1), indeks hukum pangkat (n kurang dari 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemeriksaan mutu pencampuran: uji densitas piknometer pada beberapa sampel pelet acak harus memberi hasil seragam.</p>
+  <p>Model hukum pangkat (power law): eta = K gamma_dot^(n - 1). Nilai n di bawah 1 menegaskan perilaku shear thinning yang diinginkan untuk pengisian rongga cetakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik MIM berskala besar hampir seluruhnya memakai <em>co-rotating twin-screw extruder</em> karena pelet keluarannya jauh lebih seragam dibanding pengaduk <em>batch</em>. Latihan: mesin pencampur mana yang lebih cocok untuk produksi kontinu volume tinggi? Jawaban: <em>twin-screw extruder</em>.</p>
+  <p>Contoh: bila viskositas feedstock diukur 600 Pa s pada 100 s^-1 dan turun menjadi 120 Pa s pada 1.000 s^-1, bahan menunjukkan sifat shear thinning ideal dan aman dicetak untuk fitur tipis. Latihan: tafsirkan bahaya apabila feedstock justru menunjukkan sifat dilatant (n lebih dari 1) saat melewati gerbang cetakan sempit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas geometri ulir ekstruder secara rinci.</p>
+  <p>Tidak menguraikan koreksi Bagley pada rheometer kapiler.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan bahan mentah Bab 2-3 ke pelet injeksi di Bab 5. [Rujukan: Heaney (2012), Bab 5; German & Bose (1997), Bab 5]</p>
+  <p>Parameter input bagi simulasi dan pengaturan mesin cetak injeksi di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur serbuk logam dan pelet plastik langsung di corong mesin injeksi tanpa tahap <em>compounding</em> sebelumnya.</p>
-</details>
-<details>
-<summary><h3>D. Perilaku Aliran Pseudoplastik (Shear Thinning) Feedstock</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.D: Menjelaskan sifat aliran non-Newtonian <em>feedstock</em> MIM dan alasan mengapa viskositas harus turun saat ditekan cepat di nosel. Batas: Tidak membahas simulasi aliran reologi Moldflow lengkap.</p>
+  <p>Mengukur hanya indeks alir leleh (MFI) tunggal plastik tanpa memantau kurva viskositas terhadap laju geser.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pencampuran (compounding), peletisasi, dan uji homogenitas</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan proses menggabungkan serbuk kering dan binder menjadi pelet seragam siap cetak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan sifat aliran non-Newtonian <em>feedstock</em> MIM dan alasan mengapa viskositas harus turun saat ditekan cepat di nosel.</p>
+  <p>Menjelaskan metode pengecekan homogenitas feedstock untuk mencegah variasi penyusutan antar-batch. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi <em>shear thinning</em>: viskositas menurun saat laju geser (<em>shear rate</em>) meningkat.</li>
-    <li>Hukum pangkat (<em>power law</em>): $\eta = K \dot{\gamma}^{n-1}$ dengan indeks $n &lt; 1$.</li>
-    <li>Mengapa $n &lt; 1$ mempermudah pengisian rongga tipis namun tetap tahan bentuk saat diam.</li>
-    <li>Jendela laju geser cetak injeksi tipikal: $10^2\text{--}10^5\text{ s}^{-1}$.</li>
+    <li>Alat pencampur geser tinggi: kneader sigma, twin-screw extruder, atau shear roll extruder.</li>
+    <li>Pentingnya pemanasan di atas titik lebur backbone sambil mencegah degradasi termal binder.</li>
+    <li>Pendinginan dan pemotongan pelet seragam (~3-5 mm) guna menjamin pengumpanan stabil di hopper mesin injeksi.</li>
+    <li>Uji homogenitas cepat: pengukuran densitas piknometer gas dan uji TGA (kehilangan massa binder) dari beberapa sampel acak.</li>
+    <li>Batas toleransi variasi densitas feedstock ideal umumnya di bawah plus minus 0,02 g/cm^3.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada saat diam di cetakan, <em>feedstock</em> kental agar serbuk tidak mengendap; saat ditembakkan cepat melalui <em>gate</em> sempit, viskositasnya meluncur turun sehingga mengisi detail mikro.</p>
+  <p>Twin-screw extruder, sigma kneader, Thermogravimetric Analysis (TGA), homogenitas batch.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan daya sederhana: makin kecil nilai indeks $n$ di bawah $1{,}0$, makin kuat sifat <em>shear thinning</em> lelehan.</p>
+  <p>Prosedur verifikasi lot: ambil minimal 3 sampel pelet acak dari awal, tengah, dan akhir batch; bila simpangan densitas feedstock melampaui batas spesifikasi, ulangi pencampuran (re-compounding).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah <em>feedstock</em> justru bersifat <em>shear thickening</em> ($n &gt; 1$), tekanan injeksi akan melonjak dan cetakan gagal terisi penuh (<em>short shot</em>). Latihan: berapakah rentang nilai eksponen $n$ bagi cairan <em>pseudoplastic/shear thinning</em>? Jawaban: $0 &lt; n &lt; 1$.</p>
+  <p>Contoh: selisih solids loading hanya 0,5% volume akibat pencampuran tidak merata sudah cukup menggeser dimensi akhir sintering sebesar beberapa per sepuluh persen pada komponen presisi. Latihan: sebutkan dua gejala cacat cetak akibat feedstock yang tidak homogen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas simulasi aliran reologi Moldflow lengkap.</p>
+  <p>Tidak membahas rancangan ulir screw ekstruder secara mekanis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan fisika di balik parameter kecepatan injeksi pada Bab 5. [Rujukan: German & Bose (1997), Bab 3; Heaney (2012), Bab 5]</p>
+  <p>Pengendali mutu hulu sebelum masuk mesin cetak injeksi Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan <em>feedstock</em> MIM mengalir seperti cairan Newtonian sederhana (viskositas tetap).</p>
-</details>
-<details>
-<summary><h3>E. Daur Ulang Runner/Sprue dan Kendali Konsistensi Batch</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Memahami cara pabrik MIM mendaur ulang <em>runner</em> dan komponen <em>green</em> cacat tanpa merusak stabilitas penyusutan. Batas: Penutup Bab 4.</p>
+  <p>Menganggap variasi kecil kadar binder dalam satu karung feedstock akan merata dengan sendirinya di dalam silinder mesin injeksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daur ulang runner dan sprue (regrind) dalam produksi MIM</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi berapa persen sisa saluran cetak (runner/sprue) yang boleh dicampur ulang ke feedstock segar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami cara pabrik MIM mendaur ulang <em>runner</em> dan komponen <em>green</em> cacat tanpa merusak stabilitas penyusutan.</p>
+  <p>Menentukan batas aman rasio regrind agar viskositas dan komposisi akhir tidak bergeser. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggilingan ulang (<em>regrinding</em>) <em>runner/sprue</em> menjadi <em>regrind</em>.</li>
-    <li>Batas aman pencampuran <em>regrind</em> (misal maks 20-30% bersama <em>virgin feedstock</em>).</li>
-    <li>Risiko degradasi termal polimer dan kehilangan fraksi lilin ringan setelah berulang kali dipanaskan.</li>
-    <li>Uji <em>Melt Flow Index</em> (MFI) dan densitas tiap <em>batch</em> sebelum cetak.</li>
+    <li>Runner dan sprue menyumbang porsi cukup besar dari total berat shot pada komponen mikro.</li>
+    <li>Pemanasan ulang berulang menyebabkan degradasi rantai polimer binder dan sedikit penguapan lilin.</li>
+    <li>Penguapan komponen ringan menaikkan sedikit solids loading dan viskositas efektif.</li>
+    <li>Praktik standar: campur regrind maksimal sekitar 20 sampai 50% dengan feedstock segar (virgin).</li>
+    <li>Larangan keras: membuang atau menggiling bagian yang tercemar oksida/oli atau sudah mulai didebind.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengelolaan <em>regrind</em> yang disiplin menekan biaya bahan baku secara nyata, asalkan jumlah siklus pemanasan ulang dan rasio campurnya dibatasi.</p>
+  <p>Regrind (material daur ulang), feedstock virgin, degradasi termal binder.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji QC rutin <em>feedstock</em>: uji <code>MFI</code> (kemudahan alir) + <code>densitas</code> (konsistensi <em>solids loading</em>).</p>
+  <p>Prosedur kontrol: ukur ulang densitas/torsi atau nilai MFI tiap kali menambah rasio regrind, lalu catat nomor generasi daur ulang agar tidak terus diputar tanpa batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika 100% <em>regrind</em> terus-menerus dilebur ulang lima kali, lilin ringan menguap sehingga <em>solids loading</em> naik diam-diam dan mengubah ukuran akhir komponen pasca-<em>sintering</em>. Latihan: apa risiko utama jika <em>feedstock</em> terlalu sering didaur ulang tanpa dicampur <em>virgin feedstock</em>? Jawaban: degradasi polimer dan penguapan lilin yang mengubah viskositas serta penyusutan <em>sintering</em>.</p>
+  <p>Contoh: komponen otomotif kecil dengan berat total 2 gram dan sistem runner 6 gram (75% sisa) wajib memanfaatkan daur ulang terkendali (misalnya rasio 30% regrind : 70% virgin) agar biaya bahan baku tetap kompetitif. Latihan: jelaskan mengapa peningkatan kadar regrind tak terkontrol dapat menyebabkan cacat short shot dan retak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 4.</p>
+  <p>Tidak membahas regulasi limbah plastik umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kualitas pelet ke stabilitas produksi cetak injeksi di Bab 5. [Rujukan: Heaney (2012), Bab 5; German & Bose (1997), Bab 5]</p>
+  <p>Menutup pembahasan feedstock Bab 3 sebelum memasuki pencetakan injeksi di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur <em>regrind</em> dari dua <em>batch</em> berbeda yang memiliki faktor penyusutan tidak sama.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Proses Cetak Injeksi MIM (Injection Molding)</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 mencakup 5 subbab (A s.d. E) dengan fokus pada Proses Cetak Injeksi MIM (Injection Molding): Menjelaskan modifikasi wajib pada mesin injeksi plastik standar agar awet dan presisi saat memproses serbuk logam abrasif hingga Menyusun langkah QC di akhir mesin injeksi sebelum komponen dikirim ke tungku <em>debinding</em>.</p>
-<details>
-<summary><h3>A. Perbedaan Mesin Cetak Injeksi MIM vs Plastik Biasa</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.A: Menjelaskan modifikasi wajib pada mesin injeksi plastik standar agar awet dan presisi saat memproses serbuk logam abrasif. Batas: Tidak membahas perbandingan mesin hidrolik vs elektrik secara rinci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan modifikasi wajib pada mesin injeksi plastik standar agar awet dan presisi saat memproses serbuk logam abrasif.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konduktivitas termal <em>feedstock</em> logam jauh lebih tinggi sehingga membeku lebih cepat di cetakan.</li>
-    <li>Lapisan tahan aus (<em>wear-resistant</em>) pada <em>barrel</em>, <em>screw</em>, dan <em>check ring</em> karena serbuk logam abrasif.</li>
-    <li>Kendali tekanan tahan (<em>packing/holding pressure</em>) sangat presisi untuk mencegah rongga dalam.</li>
-    <li>Ukuran <em>barrel</em> dan kapasitas <em>shot</em> yang lebih kecil dengan kontrol suhu rapat.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mesin injeksi MIM adalah mesin cetak plastik berpresisi tinggi yang diperkuat komponen tahan aus agar tidak cepat terkikis oleh serbuk baja atau karbida.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Perbandingan cepat: massa jenis <em>feedstock</em> baja ~5 g/cm³ (sekitar 5× lebih berat dari plastik), menuntut perhatian khusus pada gaya dorong injeksi dan sistem <em>ejection</em>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah bengkel plastik yang mencoba mencetak <em>feedstock</em> baja pada <em>screw</em> baja standar tanpa pengerasan akan mengalami keausan tajam dalam beberapa minggu produksi. Latihan: mengapa <em>feedstock</em> MIM membeku jauh lebih cepat di dinding cetakan dibanding plastik murni? Jawaban: karena serbuk logam memiliki konduktivitas termal jauh lebih tinggi daripada polimer.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perbandingan mesin hidrolik vs elektrik secara rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat <em>feedstock</em> Bab 4 ke perangkat produksi nyata. [Rujukan: Heaney (2012), Bab 6; German & Bose (1997), Bab 6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai <em>gate</em> terlalu kecil seperti cetakan plastik tipis yang langsung menyebabkan pembekuan dini (<em>freeze-off</em>).</p>
-</details>
-<details>
-<summary><h3>B. Siklus Injeksi: Pengisian, Packing, Pendinginan, dan Ejection</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.B: Menguraikan empat tahap berurutan dalam satu tembakan cetak injeksi serta parameter utama yang harus dijaga. Batas: Hanya mencakup siklus cetak standar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguraikan empat tahap berurutan dalam satu tembakan cetak injeksi serta parameter utama yang harus dijaga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Filling</em>: tembakan cepat untuk mengisi seluruh rongga sebelum <em>feedstock</em> membeku.</li>
-    <li><em>Packing/Holding</em>: menahan tekanan agar material tambahan mengisi susut pendinginan dan mencegah <em>void</em>.</li>
-    <li><em>Cooling</em>: pendinginan singkat hingga <em>green part</em> cukup kaku untuk dikeluarkan.</li>
-    <li><em>Ejection</em>: dorongan merata memakai pin ejektor lebar agar <em>green part</em> rapuh tidak retak.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan di tahap <em>packing</em> menciptakan rongga kosong (<em>internal void</em>) yang tidak pernah terlihat di luar namun meledak atau melesak saat <em>sintering</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan emas <em>packing</em>: jaga berat <em>green part</em> stabil dalam toleransi sangat sempit (misal ±0,1-0,3% massa) untuk menjamin konsistensi ukuran akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Memantau massa <em>green part</em> dengan timbangan presisi tiap jam adalah cara paling cepat mendeteksi ketidakstabilan <em>packing</em> sebelum ribuan komponen masuk tungku. Latihan: mengapa pin ejektor pada cetakan MIM dibuat lebih besar dan lebih banyak daripada plastik biasa? Jawaban: karena <em>green part</em> lebih berat dan jauh lebih rapuh sehingga mudah retak atau membekas bila didorong pin kecil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup siklus cetak standar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi acuan pemecahan masalah cacat <em>molding</em> di Bab 11. [Rujukan: Heaney (2012), Bab 6; German & Bose (1997), Bab 6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengejar waktu siklus terlalu singkat dengan melepas <em>green part</em> saat bagian dalamnya masih lunak.</p>
-</details>
-<details>
-<summary><h3>C. Pemisahan Serbuk-Binder (Powder-Binder Separation / Jetting)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.C: Memahami fenomena cacat tersembunyi ketika laju geser berlebih memisahkan cairan <em>binder</em> dari serbuk logam padat. Batas: Tidak membahas pemodelan numerik dua fasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami fenomena cacat tersembunyi ketika laju geser berlebih memisahkan cairan <em>binder</em> dari serbuk logam padat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Jetting</em>: semburan lurus tipis ke rongga cetakan saat kecepatan masuk terlalu tinggi pada <em>gate</em> terbuka.</li>
-    <li><em>Powder-binder separation</em>: <em>binder</em> terdorong lebih cepat di tikungan tajam atau celah sempit.</li>
-    <li>Akibat pasca-<em>sintering</em>: daerah kaya <em>binder</em> menyusut lebih besar, memicu lengkungan dan retak.</li>
-    <li>Solusi: desain <em>gate</em> lebih besar, arahkan ke dinding (<em>impingement</em>), dan turunkan kecepatan awal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cacat cetak pada MIM bersifat menipu: komponen <em>green</em> mungkin tampak cantik, tetapi ketidakhomogenan rasio serbuk–<em>binder</em> baru muncul sebagai distorsi parah setelah keluar dari tungku <em>sintering</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip mitigasi: isi rongga secara laminar (<em>progressing flow front</em>), bukan disemprot seperti selang air.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada komponen panjang ramping dengan <em>gate</em> pin kecil, garis cacing <em>jetting</em> memicu perbedaan densitas sepanjang sumbu yang melengkungkan komponen saat disinter. Latihan: apa yang terjadi setelah <em>sintering</em> pada area <em>green part</em> yang kelebihan <em>binder</em> akibat pemisahan fasa? Jawaban: area tersebut menyusut lebih banyak sehingga menyebabkan distorsi atau retak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan numerik dua fasa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan akar penyebab banyak cacat tersembunyi di Bab 11. [Rujukan: German & Bose (1997), Bab 6; Heaney (2012), Bab 6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menginspeksi <em>green part</em> secara visual luar tanpa mengecek gejala <em>jetting</em> dan bobot komponen.</p>
-</details>
-<details>
-<summary><h3>D. Garis Sambung (Weld Line) dan Jebakan Udara (Air Trap)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.D: Mengidentifikasi lokasi bertemunya dua aliran <em>feedstock</em> serta pentingnya ventilasi udara (<em>venting</em>) di cetakan. Batas: Tidak membahas ukuran mikrometer toleransi <em>vent</em> khusus tiap serbuk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi lokasi bertemunya dua aliran <em>feedstock</em> serta pentingnya ventilasi udara (<em>venting</em>) di cetakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Weld line</em>: terbentuk di belakang pin inti atau lubang; merupakan bidang lemah bila suhu lelehan kurang.</li>
-    <li><em>Air trap</em>: udara terjebak di ujung rongga karena gas tidak sempat keluar.</li>
-    <li>Ventilasi tipis (<em>vents</em>) dangkal agar udara keluar tetapi serbuk logam tidak menyusup (<em>flashing</em>).</li>
-    <li>Pengaturan profil kecepatan dan posisi <em>gate</em>.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada MIM, <em>weld line</em> bukan hanya masalah tampilan; garis sambung yang dingin membuat komponen mudah terbelah dua saat <em>debinding</em> atau <em>sintering</em>.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tindakan utama: letakkan <em>gate</em> agar aliran bertemu di area non-kritis dan naikkan suhu cetakan/lelehan sedikit agar <em>weld line</em> menyatu rapat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Cincin MIM dengan dua <em>gate</em> berhadapan pasti membentuk dua <em>weld line</em>; memindahkannya ke satu <em>gate</em> samping menghilangkan satu garis sambung lemah sekaligus memperbaiki kebulatan. Latihan: mengapa lubang ventilasi (<em>venting</em>) cetakan MIM harus dibuat sangat dangkal? Jawaban: agar udara bisa lolos tetapi <em>feedstock</em> logam tidak merembes membentuk <em>flash</em>.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas ukuran mikrometer toleransi <em>vent</em> khusus tiap serbuk.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman desain cetakan menuju Bab 8 dan Bab 14. [Rujukan: Heaney (2012), Bab 6; German & Bose (1997), Bab 6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan <em>weld line</em> tepat di bagian lengan komponen yang menahan beban tarik atau lentur tertinggi.</p>
-</details>
-<details>
-<summary><h3>E. Penghilangan Runner dan Pemeriksaan Mutu Green Part</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 5.E: Menyusun langkah QC di akhir mesin injeksi sebelum komponen dikirim ke tungku <em>debinding</em>. Batas: Penutup Bab 5.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun langkah QC di akhir mesin injeksi sebelum komponen dikirim ke tungku <em>debinding</em>.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan berat (akurasi timbangan 0,01 g atau lebih baik) sebagai penanda konsistensi <em>solids loading</em>.</li>
-    <li>Inspeksi visual cacat retak tepi, <em>short shot</em>, <em>sink mark</em>, dan <em>flash</em>.</li>
-    <li>Pemisahan dan pembersihan <em>gate</em> hati-hati sebelum komponen rapuh di-<em>debinding</em>.</li>
-    <li>Uji pemindaian sinar-X (bila kritis) untuk mendeteksi rongga dalam.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyaring satu <em>green part</em> cacat di depan mesin injeksi jauh lebih murah daripada membiarkannya memakan tempat berjam-jam di dalam tungku <em>sintering</em> vakum yang mahal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan kendali berat: fluktuasi massa <em>green part</em> yang diizinkan umumnya <code>±0,2%</code> hingga <code>±0,5%</code>.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk komponen MIM berbobot $10{,}00\text{ g}$, kontrol berat ketat menjaga variasi hanya di kisaran $9{,}98\text{--}10{,}02\text{ g}$. Latihan: mengapa pemeriksaan berat <em>green part</em> sangat diandalkan di lini produksi MIM? Jawaban: karena langsung mencerminkan kepadatan pengisian rongga (<em>packing</em>) dan ketiadaan rongga internal besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 5.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan komponen <em>green part</em> menuju tahap <em>debinding</em> di Bab 6. [Rujukan: Heaney (2012), Bab 6; German & Bose (1997), Bab 6]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengirim komponen dengan <em>void</em> internal ke dalam tungku <em>sintering</em> dan berharap rongganya akan tertutup sendiri.</p>
-</details>
+  <p>Menggunakan 100% regrind berulang-ulang tanpa memantau kenaikan viskositas dan kehilangan komponen ringan binder.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Penghilangan Pengikat (Debinding)</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 mencakup 5 subbab (A s.d. E) dengan fokus pada Penghilangan Pengikat (Debinding): Menjelaskan mengapa pengikat tidak boleh dibakar sekaligus, melainkan dikeluarkan bertahap agar struktur logam tetap berdiri utuh hingga Mempelajari praktik terbaik menata <em>brown part</em> rapuh di atas rak keramik agar tidak retak atau melorot.</p>
-<details>
-<summary><h3>A. Prinsip Debinding Dua Tahap: Membuka Pori Tanpa Retak</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.A: Menjelaskan mengapa pengikat tidak boleh dibakar sekaligus, melainkan dikeluarkan bertahap agar struktur logam tetap berdiri utuh. Batas: Tidak mencakup pemodelan numerik tekanan gas dalam pori.</p>
+<summary><h2>Bab 4: Pencetakan Injeksi Green Part dan Desain Cetakan MIM</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan penyesuaian parameter mesin cetak injeksi, faktor pembesaran cetakan (oversize), dan pencegahan cacat pemisahan serbuk-binder.</p>
+  <details>
+  <summary><h3>A. Prinsip penyesuaian mesin cetak injeksi untuk feedstock logam</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kebutuhan mesin cetak MIM terhadap mesin plastik biasa (tanpa mengulang teori polimer Buku 81).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa pengikat tidak boleh dibakar sekaligus, melainkan dikeluarkan bertahap agar struktur logam tetap berdiri utuh.</p>
+  <p>Menjelaskan modifikasi ketahanan aus, kontrol tekanan presisi, dan manajemen suhu tinggi. (Osswald dkk., 2008).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tahap 1 (<em>primary debinding</em>): membuang pengikat primer (lilin/PEG/POM) pada suhu rendah membuka jaringan pori mikro.</li>
-    <li>Tahap 2 (<em>secondary/thermal debinding</em>): membuang <em>backbone</em> polimer (PP/PE) melalui jalur pori yang sudah terbuka.</li>
-    <li>Peran kekuatan gesek antar-partikel selama perpindahan menuju tungku <em>sintering</em>.</li>
-    <li>Waktu siklus total sangat bergantung pada ketebalan dinding maksimum.</li>
+    <li>Feedstock logam sangat abrasif sehingga barrel, screw, dan cetakan wajib berbahan baja tahan aus atau terlapisi keras.</li>
+    <li>Konduktivitas termal feedstock logam jauh lebih tinggi dari plastik murni sehingga membeku lebih cepat di cetakan.</li>
+    <li>Diperlukan kecepatan injeksi cukup tinggi namun terkendali agar tidak memicu jetting atau jebakan udara.</li>
+    <li>Tekanan pemadatan (packing/holding pressure) wajib akurat untuk menghindari rongga susut (voids).</li>
+    <li>Pengendalian loop tertutup (closed-loop) posisi screw menjaga berat green part seragam.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tahap <em>debinding</em> adalah titik paling rawan retak pada seluruh proses MIM; jika gas pengikat keluar lebih cepat daripada kapasitas pori, tekanan internal memecahkan komponen.</p>
+  <p>Barrel tahan aus, konduktivitas termal tinggi, packing pressure, closed-loop control.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat aman tahap 1: pastikan sekitar <code>60–90%</code> komponen primer telah terbuang sehingga seluruh dinding memiliki jaringan pori terbuka (<em>open porosity</em>).</p>
+  <p>Langkah penyetelan utama: jaga deviasi berat green part antar-shot di bawah plus minus 0,1 sampai 0,2% sebagai indikator paling peka terhadap kestabilan pengisian cetakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelat tipis 2 mm dapat selesai <em>debinding</em> primer dalam beberapa jam, sementara blok tebal 12 mm bisa memerlukan waktu lebih dari satu hari penuh. Latihan: apa tujuan utama dibentuknya jaringan pori terbuka pada tahap <em>debinding</em> pertama? Jawaban: menyediakan jalur keluar yang aman bagi uap <em>backbone</em> polimer pada tahap pemanasan berikutnya.</p>
+  <p>Contoh: jika berat green part suatu katup medis melonjak atau turun 0,5% antar-siklus, perubahan massa tersebut menandakan fluktuasi rongga internal atau rasio serbuk yang langsung mengganggu dimensi akhir sinter. Latihan: sebutkan dua alasan mengapa komponen MIM membutuhkan cetakan lebih tahan aus daripada plastik biasa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemodelan numerik tekanan gas dalam pori.</p>
+  <p>Teori dasar siklus mesin cetak injeksi plastik murni disimpan di Buku 81.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan desain <em>binder</em> bertahap dari Bab 3. [Rujukan: German & Bose (1997), Bab 7; Heaney (2012), Bab 7]</p>
+  <p>Mengaplikasikan sifat reologi Bab 3C pada peralatan cetak.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memanggang <em>green part</em> langsung ke suhu 600 °C tanpa tahap ekstraksi primer atau penahanan lambat.</p>
-</details>
-<details>
-<summary><h3>B. Solvent Debinding dan Water Debinding</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.B: Mempelajari proses perendaman cairan untuk melarutkan pengikat primer pada suhu moderat. Batas: Hanya prinsip dasar tanpa rincian sistem distilasi pelarut.</p>
+  <p>Menyetel parameter tekanan dan suhu mesin MIM menggunakan intuisi cetak plastik ABS biasa.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perhitungan faktor pembesaran cetakan (oversize factor)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan cara memperbesar rongga cetakan agar komponen akhir setelah menyusut tepat mengenai ukuran target.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari proses perendaman cairan untuk melarutkan pengikat primer pada suhu moderat.</p>
+  <p>Menghitung dimensi rongga cetakan dari dimensi akhir gambar dan fraksi solids loading. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Solvent debinding</em>: memakai heksana/heptana/aseton pada ~40-60 °C untuk melarutkan lilin.</li>
-    <li><em>Water debinding</em>: memakai air hangat (~40-60 °C) untuk melarutkan PEG (<em>polyethylene glycol</em>).</li>
-    <li>Kebutuhan pengeringan tuntas setelah perendaman sebelum masuk tungku termal.</li>
-    <li>Aspek keselamatan: pemulihan pelarut tertutup (<em>closed-loop</em>) untuk mencegah kebakaran.</li>
+    <li>Karena binder (~35-40% vol) dikeluarkan dan pori ditutup saat sintering, komponen menyusut 15-20% linier.</li>
+    <li>Faktor pembesaran (oversize factor, OF) menghubungkan ukuran cetakan terhadap ukuran sinter akhir.</li>
+    <li>Rumus teoretis penyusutan isotropik: OF = (rho_sinter / (phi kali rho_th))^(1/3).</li>
+    <li>Atau dalam bentuk persen susut linier S = (L_mold - L_sinter) / L_mold, sehingga L_mold = L_sinter / (1 - S).</li>
+    <li>Kompensasi gravitasi/gesekan kadang memerlukan koreksi sedikit berbeda antara sumbu horizontal dan vertikal.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ekstraksi cairan melarutkan pengikat primer tanpa mendorong perubahan suhu tinggi, sehingga risiko retak termal dan distorsi sangat rendah.</p>
+  <p>Oversize factor (OF), susut linier (S, %), solids loading (phi), densitas sinter relatif (rho_rel = rho_sinter / rho_th).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Monitoring proses: timbang kehilangan massa secara berkala untuk menghitung persen <em>binder</em> primer yang sudah terekstrak.</p>
+  <p>Rumus desain rongga cetakan: bila rho_rel = 0,97 dan phi = 0,62, maka rasio volume akhir/awal = 0,62/0,97 = 0,639, sehingga faktor penyusutan linier (1 - S) = 0,639^(1/3) = 0,861 (susut S = 13,9%) dan OF = 1/0,861 = 1,161. (Dengan susut termal cetakan dan faktor koreksi praktis, OF sering berada di kisaran 1,16 sampai 1,25).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah komponen 10 g mengandung 0,8 g total <em>binder</em> dengan 0,5 g lilin primer, maka ekstraksi pelarut dinyatakan tuntas saat massa keringnya turun mendekati 9,5 g. Latihan: mengapa komponen hasil <em>water debinding</em> wajib dikeringkan tuntas sebelum masuk tungku <em>sintering</em>? Jawaban: agar uap air yang tersisa tidak meledakkan komponen atau mengoksidasi serbuk logam saat dipanaskan.</p>
+  <p>Contoh: sebuah lubang presisi diinginkan berdiameter akhir 10,00 mm dengan faktor pembesaran OF = 1,18; maka pin inti cetakan harus dimesin sebesar 10,00 x 1,18 = 11,80 mm. Latihan: hitung nilai susut linier S dan oversize factor OF apabila phi = 0,60 dan target densitas sinter 98% teoritis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya prinsip dasar tanpa rincian sistem distilasi pelarut.</p>
+  <p>Tidak mencakup simulasi penyusutan anisotropik elemen hingga 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pilihan <em>binder</em> Bab 3 ke operasi tungku nyata. [Rujukan: Heaney (2012), Bab 7; German & Bose (1997), Bab 7]</p>
+  <p>Jembatan matematis paling penting antara Bab 3, Bab 4, dan toleransi Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghentikan perendaman terlalu dini ketika bagian tengah dinding tebal masih mengandung lilin terperangkap.</p>
-</details>
-<details>
-<summary><h3>C. Catalytic Debinding pada Sistem POM (Asetal)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.C: Mengenal proses industri tercepat yang menguraikan polimer POM langsung dari fase padat menjadi gas pada suhu di bawah titik lelehnya. Batas: Tidak membahas prosedur keselamatan kerja asam nitrat industri secara rinci.</p>
+  <p>Mengalikan ukuran target dengan (1 + S) alih-alih membaginya dengan (1 - S); untuk S = 20%, (1 + 0,20) = 1,20 memberi galat dibanding 1/(1 - 0,20) = 1,25.</p>
+  </details>
+  <details>
+  <summary><h3>C. Fenomena pemisahan serbuk-binder (powder-binder separation)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan cacat khas MIM ketika laju geser ekstrem memaksa binder cair lari lebih cepat dari partikel logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal proses industri tercepat yang menguraikan polimer POM langsung dari fase padat menjadi gas pada suhu di bawah titik lelehnya.</p>
+  <p>Mengidentifikasi gejala separation di sekitar gerbang sempit dan sudut tajam serta cara mencegahnya. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Reaksi depolimerisasi menggunakan uap asam nitrat ($\text{HNO}_3$) atau asam oksalat sebagai katalis.</li>
-    <li>Berlangsung sekitar 110-120 °C (di bawah titik leleh POM ~165 °C) sehingga komponen nyaris bebas <em>slumping</em>.</li>
-    <li>Laju pengikisan permukaan cepat (~1-2 mm per jam per sisi).</li>
-    <li>Wajib sistem pembakar gas buang (<em>afterburner</em>) untuk mengurai gas formaldehida.</li>
+    <li>Pada perubahan penampang mendadak atau gerbang (gate) terlalu sempit, binder terdorong ke depan meninggalkan serbuk.</li>
+    <li>Akibatnya, ujung jauh komponen kelebihan binder (menyusut lebih besar) sedangkan sekitar gate kelebihan serbuk (rawan retak).</li>
+    <li>Sering memicu distorsi bengkok atau garis kilap abu-abu/hitam setelah sintering.</li>
+    <li>Pencegahan: perbesar diameter gate, gunakan sudut transisi landai, dan turunkan kecepatan injeksi puncak.</li>
+    <li>Pemanfaatan simulasi aliran cetakan (mold flow) untuk mendeteksi zona geser tinggi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena polimer langsung menyublim terurai menjadi gas di antarmuka padat-uap tanpa pernah meleleh cair, <em>catalytic debinding</em> menjaga bentuk sudut tajam secara luar biasa.</p>
+  <p>Powder-binder separation, kecepatan geser berlebih, distorsi diferensial sintering.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi cepat waktu <em>debinding</em> dinding tebal $h$: $t \approx (h / 2) / v_{\text{ikis}}$ (karena reaksi menyerang dari dua sisi permukaan luar).</p>
+  <p>Aturan pencegahan gate: hindari gate berdiameter sangat kecil (pin-point mikro) untuk feedstock kental; rancang gate yang cukup lebar dan arahkan agar aliran menabrak dinding inti guna menghindari jetting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah dinding komponen setebal $4\text{ mm}$ dengan laju katalitik $1\text{ mm/jam}$ per sisi selesai dalam sekitar $2\text{ jam}$ saja. Latihan: mengapa risiko distorsi/melorot (<em>slumping</em>) sangat rendah pada <em>catalytic debinding</em> POM? Jawaban: karena proses berlangsung di bawah titik leleh polimer pengikat sehingga tidak ada fase cair pelumas yang melemahkan bentuk.</p>
+  <p>Contoh: komponen gunting bedah MIM yang memperlihatkan lengkungan ujung setelah sintering ternyata mengalami pemisahan serbuk di sekitar gate sempit yang menyisakan ujung kaya binder. Latihan: sebutkan dua gejala visual yang menandakan terjadinya powder-binder separation.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur keselamatan kerja asam nitrat industri secara rinci.</p>
+  <p>Tidak membahas pengoperasian perangkat lunak simulasi Moldflow.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan keunggulan industri lini otomotif modern. [Rujukan: Heaney (2012), Bab 7; German & Bose (1997), Bab 7]</p>
+  <p>Melengkapi sifat reologi Bab 3C dengan diagnosis cacat cetak.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap <em>catalytic debinding</em> bisa dipakai pada <em>feedstock</em> berbasis lilin-PP biasa.</p>
-</details>
-<details>
-<summary><h3>D. Thermal Debinding dan Kontrol Residu Karbon</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.D: Memahami tahap akhir pembersihan <em>backbone</em> polimer di dalam tungku suhu 300-600 °C sekaligus menjaga keseimbangan karbon logam. Batas: Tidak membahas perancangan <em>cold trap</em> atau kondensor lilin tungku.</p>
+  <p>Menganggap lengkungan komponen sinter selalu disebabkan rak tungku miring tanpa memeriksa pemisahan serbuk-binder.</p>
+  </details>
+  <details>
+  <summary><h3>D. Cacat green part: rongga internal, weld line, dan retak ejeksi</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi cacat tersembunyi yang baru meledak atau terbuka lebar saat tahap debinding dan sintering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami tahap akhir pembersihan <em>backbone</em> polimer di dalam tungku suhu 300-600 °C sekaligus menjaga keseimbangan karbon logam.</p>
+  <p>Menjelaskan penyebab utama masing-masing cacat serta metode skrining awal green part. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kenaikan suhu sangat lambat (<em>ramp rate</em> ~1-3 °C/menit) di zona penguraian utama <em>backbone</em>.</li>
-    <li>Aliran gas pembawa (nitrogen, argon, atau hidrogen) menyapu uap polimer keluar dari tungku.</li>
-    <li>Pembersihan tidak tuntas meninggalkan jelaga karbon bebas yang mengubah sifat baja.</li>
-    <li>Peran tahap <em>pre-sintering</em> (~800-900 °C) memberi kekuatan pegangan ringan.</li>
+    <li>Rongga/void internal: timbul di bagian paling tebal akibat tekanan packing kurang atau pembekuan gate terlalu dini.</li>
+    <li>Weld line (garis sambung): dua aliran bertemu terlalu dingin; berubah menjadi celah retak saat sintering.</li>
+    <li>Retak ejeksi: pin ejector terlalu kecil atau draft angle kurang sehingga green part rapuh patah saat dikeluarkan.</li>
+    <li>Flash/sirip tipis: tekanan injeksi berlebih membuka sedikit belahan cetakan.</li>
+    <li>Skrining awal: uji bobot massal dan pemeriksaan sinar-X (X-ray) pada sampel tebal berisiko void.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisa karbon sebesar 0,1-0,2% dari pembakaran polimer yang kotor dapat mengubah baja tahan karat 316L menjadi rentan korosi antarbutir atau mengubah baja lunak menjadi getas.</p>
+  <p>Weld line, jetting, draft angle, skrining X-ray green part.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip atmosfer: baja tahan karat dan titanium sangat peka residu karbon dan oksigen sehingga menuntut <em>clean burnout</em> diikuti vakum atau hidrogen murni.</p>
+  <p>Aturan kendali cetakan: pastikan draft angle memadai (minimal sekitar 0,5 sampai 1,5 derajat pada dinding dalam), tempatkan pin ejector merata, dan jaga agar weld line tidak jatuh di daerah beban tarik utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada produksi 17-4PH MIM, kontrol karbon ketat memastikan tidak ada pengendapan karbida kromium berlebih yang merusak kekuatan <em>aging</em> dan ketahanan karat. Latihan: mengapa aliran gas pembawa (seperti $\text{N}_2$/$\text{Ar}$/$\text{H}_2$) penting selama <em>thermal debinding</em>? Jawaban: untuk menyapu uap polimer hasil penguraian keluar tungku sehingga tidak mengendap kembali sebagai jelaga karbon.</p>
+  <p>Contoh: pemeriksaan radiografi X-ray cepat pada batch perdana roda gigi MIM tebal mampu mendeteksi rongga udara kecil di pusat sebelum menghabiskan energi tungku debinding dan sintering. Latihan: jelaskan mengapa weld line tipis yang hampir tak terlihat di green part bisa membuka menjadi retak besar pasca-sintering.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan <em>cold trap</em> atau kondensor lilin tungku.</p>
+  <p>Tidak membahas rancangan sistem pendingin air mold base.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke proses <em>sintering</em> di Bab 7. [Rujukan: German (2016), Bab 4; Heaney (2012), Bab 7]</p>
+  <p>Menutup kualitas green part sebelum memasuki proses kritis debinding di Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mempercepat laju pemanasan di zona 400 °C demi mengejar target waktu hingga memicu retak dan <em>blistering</em>.</p>
-</details>
-<details>
-<summary><h3>E. Penanganan Aman Brown Part Menuju Tungku Sintering</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 6.E: Mempelajari praktik terbaik menata <em>brown part</em> rapuh di atas rak keramik agar tidak retak atau melorot. Batas: Penutup Bab 6.</p>
+  <p>Melanjutkan sintering komponen dengan cacat retak rambut green part dengan harapan sintering akan menutup retakan tersebut.</p>
+  </details>
+  <details>
+  <summary><h3>E. Panduan desain komponen untuk kemudahan cetak (DFM MIM)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun prinsip desain khusus agar cetakan awet, debinding cepat, dan distorsi sintering minimal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari praktik terbaik menata <em>brown part</em> rapuh di atas rak keramik agar tidak retak atau melorot.</p>
+  <p>Menerapkan aturan ketebalan dinding seragam, radius sudut, dan bidang tumpu sintering pada gambar komponen. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggunaan pelat alas (<em>setter tray</em>) keramik alumina atau zirkonia yang datar dan tidak bereaksi.</li>
-    <li>Pemasangan penopang khusus (<em>custom ceramic support</em>) untuk bagian menjorok (<em>overhang</em>).</li>
-    <li>Meminimalkan getaran dan pemindahan manual (banyak pabrik memakai tungku <em>debind-and-sinter</em> terpadu).</li>
-    <li>Pencegahan gesekan tinggi yang menahan penyusutan bebas komponen.</li>
+    <li>Usahakan ketebalan dinding seragam; lakukan coring atau penipisan di zona tebal.</li>
+    <li>Tambahkan radius fillet yang cukup di setiap sudut dalam guna mengurangi konsentrasi tegangan dan memperlancar aliran.</li>
+    <li>Sediakan minimal satu permukaan datar sebagai bidang duduk (settling surface) di atas pelat sinter.</li>
+    <li>Manfaatkan fitur gratis MIM: logo timbul, ulir luar, lubang silang, dan knurling.</li>
+    <li>Hindari kantong udara terperangkap dengan menempatkan lubang ventilasi mikro di cetakan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen <em>brown part</em> hanya terikat oleh gaya van der Waals dan sedikit <em>backbone</em> sisa; sekali retak saat diletakkan di rak, retak tersebut tidak akan menyambung kembali saat <em>sintering</em>.</p>
+  <p>DFM (Design for Manufacturing) MIM, coring, settling surface, radius fillet.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan tata letak: beri ruang bebas di sekeliling komponen agar uap keluar merata dan komponen tidak saling menempel saat menyusut.</p>
+  <p>Checklist tinjauan desain: (1) apakah dinding di bawah 6 mm dan seragam? (2) adakah bidang duduk datar yang stabil saat suhu 1300 derajat C? (3) apakah fitur ulir/logo sudah masuk ke dalam cetakan agar hemat pemesinan?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lengan komponen tipis panjang yang tidak ditopang keramik alumina datar akan melengkung mengikuti gravitasi saat mulai melunak di suhu awal <em>sintering</em>. Latihan: mengapa permukaan pelat alas (<em>setter</em>) harus halus dan datar? Jawaban: agar komponen bisa menyusut bebas secara seragam tanpa tersangkut yang memicu retak atau lengkungan.</p>
+  <p>Contoh: memodifikasi tuas pengait pejal tebal 8 mm menjadi berpenampang huruf U atau I setebal 2,5 mm memangkas waktu debinding lebih dari separuhnya sekaligus menghemat massa serbuk mahal. Latihan: sebutkan alasan mengapa permukaan datar untuk dudukan pelat sinter sangat penting pada komponen bersuhu tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 6.</p>
+  <p>Tidak menguraikan kalkulasi kekuatan mekanis rangka tuas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan komponen menuju tahap pemadatan akhir (<em>sintering</em>) di Bab 7. [Rujukan: Heaney (2012), Bab 7; German & Bose (1997), Bab 7]</p>
+  <p>Menjadi pedoman desain yang terhubung dengan toleransi (Bab 7) dan ekonomi (Bab 12).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menumpuk komponen <em>brown part</em> saling bersentuhan di atas nampan hingga menyatu (<em>welded together</em>) saat <em>sintering</em>.</p>
-</details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Sintering: Pemadatan Menuju 96-99% Densitas</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 mencakup 5 subbab (A s.d. E) dengan fokus pada Sintering: Pemadatan Menuju 96-99% Densitas: Menjelaskan bagaimana partikel logam padat menyatu tanpa pernah mencair penuh ketika dipanaskan mendekati 80-90% suhu leleh absolutnya hingga Mengenal proses pasca-<em>sintering</em> bertekanan gas tinggi untuk aplikasi ekstrem seperti implan bedah dan komponen turbin pesawat.</p>
-<details>
-<summary><h3>A. Mekanisme Difusi Atomik dan Pertumbuhan Leher (Neck Growth)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.A: Menjelaskan bagaimana partikel logam padat menyatu tanpa pernah mencair penuh ketika dipanaskan mendekati 80-90% suhu leleh absolutnya. Batas: Tidak membahas persamaan diferensial laju pertumbuhan leher secara rinci.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana partikel logam padat menyatu tanpa pernah mencair penuh ketika dipanaskan mendekati 80-90% suhu leleh absolutnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gaya pendorong: penurunan energi permukaan bebas total serbuk halus.</li>
-    <li>Tahap awal: pembentukan leher (<em>neck</em>) di titik kontak antar-partikel.</li>
-    <li>Tahap menengah: jaringan pori saluran menyempit dan densifikasi berjalan cepat.</li>
-    <li>Tahap akhir: pori terisolasi mengecil menjadi bulat kecil (~1-4% sisa porositas tertutup).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Sintering</em> mengubah tumpukan pasir logam rapuh menjadi baja padat berkekuatan tinggi melalui perpindahan atom (<em>difusi batas butir dan volume</em>) pada suhu tinggi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Suhu <em>sintering</em> tipikal dalam skala Kelvin absolut: $T_s \approx 0{,}80\text{--}0{,}90\,T_m$ (contoh baja tahan karat 316L pada ~$1.350\,^\circ\text{C}$).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika baja tahan karat 316L meleleh sekitar $1.400\,^\circ\text{C}$ ($1.673\text{ K}$), maka <em>sintering</em> berlangsung di kisaran $1.340\text{--}1.380\,^\circ\text{C}$ selama sekitar 1-2 jam. Latihan: apa gaya pendorong utama terjadinya <em>sintering</em> pada serbuk logam halus? Jawaban: penurunan energi permukaan bebas total (luas permukaan berkurang).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas persamaan diferensial laju pertumbuhan leher secara rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar fisika bagi seluruh parameter tungku di Bab 7. [Rujukan: German (2016), Bab 1 & 2; Callister & Rethwisch (2018), Bab 11]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira komponen MIM harus meleleh menjadi cairan penuh agar bisa mencapai densitas 98%.</p>
-</details>
-<details>
-<summary><h3>B. Atmosfer Sintering: Vakum, Hidrogen, Nitrogen, dan Argon</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.B: Memilih atmosfer pelindung yang tepat agar oksida permukaan tereduksi tanpa merusak sifat kimia paduan. Batas: Tidak membahas sistem pompa vakum difusi/rotari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memilih atmosfer pelindung yang tepat agar oksida permukaan tereduksi tanpa merusak sifat kimia paduan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hidrogen ($\text{H}_2$): sangat reduktif, mampu membersihkan oksida permukaan baja dan besi secara agresif.</li>
-    <li>Vakum parsial (misal dengan gas pengalir argon): standar emas bagi baja tahan karat, titanium, dan baja paduan peka nitrogen.</li>
-    <li>Nitrogen ($\text{N}_2$): ekonomis, namun dapat diserap baja tahan karat membentuk nitrida kromium.</li>
-    <li>Argon ($\text{Ar}$): gas mulia inert penuh untuk paduan sangat reaktif seperti titanium.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Atmosfer <em>sintering</em> bukan sekadar pelindung agar baja tidak berkarat, melainkan reaktor kimia aktif yang membersihkan selaput oksida tipis di permukaan serbuk.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan cepat: <code>316L / 17-4PH</code> -> Vakum parsial Ar atau $\text{H}_2$; <code>Ti-6Al-4V</code> -> Vakum tinggi; <code>Fe-Ni / baja karbon</code> -> $\text{H}_2 / \text{N}_2$ terkontrol.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menyinter baja tahan karat <code>316L</code> dalam nitrogen murni dan mendinginkannya lambat dapat membentuk $\text{Cr}_2\text{N}$ yang merusak ketahanan korosi serta menurunkan keuletan. Latihan: mengapa titanium MIM tidak boleh disinter dalam atmosfer nitrogen? Jawaban: karena titanium sangat reaktif terhadap nitrogen dan membentuk TiN rapuh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem pompa vakum difusi/rotari.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan kebersihan kimia serbuk (Bab 2) ke hasil sifat akhir (Bab 9). [Rujukan: German (2016), Bab 4; Heaney (2012), Bab 8]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan udara terbuka atau gas nitrogen tidak murni untuk menyinter baja tahan karat presisi.</p>
-</details>
-<details>
-<summary><h3>C. Supersolidus dan Liquid-Phase Sintering untuk Densitas Maksimal</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Mengenal teknik <em>sintering</em> berbantuan sedikit fasa cair agar pemadatan berjalan jauh lebih cepat hingga mendekati 99-100% densitas. Batas: Pendalaman paduan keras tungsten karbida dirujuk ke Buku 40.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenal teknik <em>sintering</em> berbantuan sedikit fasa cair agar pemadatan berjalan jauh lebih cepat hingga mendekati 99-100% densitas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Liquid-phase sintering</em> (LPS): salah satu aditif meleleh lebih dulu membasahi partikel padat dan menariknya rapat.</li>
-    <li><em>Supersolidus liquid-phase sintering</em> (SLPS): baja paduan/perkakas dipanaskan sedikit di antara suhu <em>solidus</em> dan <em>liquidus</em>.</li>
-    <li>Manfaat: mempercepat densifikasi dan mengisi pori akhir.</li>
-    <li>Risiko: terlalu banyak fasa cair memicu melorot (<em>slumping</em>) dan hilangnya sudut tajam.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan mengizinkan sedikit fasa cair (biasanya beberapa persen volume saja), gaya kapiler menarik partikel padat saling merapat jauh lebih cepat dibanding difusi padat murni.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jendela suhu SLPS sangat sempit (sering ±3-5 °C), sehingga menuntut keseragaman suhu tungku sangat tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Baja kecepatan tinggi (<em>HSS</em>) dan tungsten karbida (yang didalami pada Buku 40) sangat mengandalkan <em>liquid-phase sintering</em> untuk menutup porositas hingga tuntas. Latihan: risiko dimensi apa yang muncul apabila fraksi fasa cair selama <em>sintering</em> terlalu besar? Jawaban: distorsi bentuk atau komponen melorot (<em>slumping</em>) akibat gaya gravitasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pendalaman paduan keras tungsten karbida dirujuk ke Buku 40.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi penghubung konseptual menuju Buku 40. [Rujukan: German (2016), Bab 7; Heaney (2012), Bab 8]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menetapkan suhu SLPS tanpa termokopel beban terkalibrasi sehingga satu <em>batch</em> meleleh rata di rak.</p>
-</details>
-<details>
-<summary><h3>D. Mengendalikan Pertumbuhan Butir dan Porositas Sisa</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.D: Memahami trade-off antara menahan suhu lama untuk mengejar densitas 99% dan menjaga ukuran butir tidak tumbuh terlalu kasar. Batas: Tidak membahas perhitungan kinetika Ostwald ripening.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami trade-off antara menahan suhu lama untuk mengejar densitas 99% dan menjaga ukuran butir tidak tumbuh terlalu kasar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada densitas di atas ~95%, pori yang tersisa mengecil dan berhenti menahan gerak batas butir.</li>
-    <li>Suhu terlalu tinggi atau waktu tahan terlalu lama memperbesar butir secara cepat dan menurunkan kekuatan.</li>
-    <li>Batas praktis MIM: densitas 96-99% sudah memberikan sifat mekanis mendekati baja tempa.</li>
-    <li>Pengaruh laju pendinginan dari suhu <em>sintering</em> terhadap fasa akhir baja.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengejar 0,5% densitas tambahan dengan menaikkan suhu <em>sintering</em> berlebihan sering justru merugikan sifat mekanis karena ukuran butir telanjur kasar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target optimal umum: densitas relatif <code>96–98,5%</code> (di atas 95%, pori bersifat tertutup sehingga komponen kedap cairan/gas).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Komponen baja tahan karat <code>316L</code> MIM dengan densitas 97% sudah memiliki pori terisolasi bulat kecil yang aman untuk aplikasi katup dan medis tanpa perlu ditekan sampai 100%. Latihan: pada kisaran densitas relatif berapa pori biasanya sudah berubah menjadi tertutup (<em>closed porosity</em>)? Jawaban: sekitar 92-95% ke atas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan kinetika Ostwald ripening.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan batas kualitas standar MPIF 35 di Bab 9. [Rujukan: German (2016), Bab 5; MPIF Standard 35 (2018)]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memperpanjang waktu tahan <em>sintering</em> berjam-jam dengan asumsi sifat mekanis akan selalu terus naik.</p>
-</details>
-<details>
-<summary><h3>E. Hot Isostatic Pressing (HIP) sebagai Penutup Pori Opsional</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Mengenal proses pasca-<em>sintering</em> bertekanan gas tinggi untuk aplikasi ekstrem seperti implan bedah dan komponen turbin pesawat. Batas: Tidak membahas perancangan bejana tekan tungku HIP.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenal proses pasca-<em>sintering</em> bertekanan gas tinggi untuk aplikasi ekstrem seperti implan bedah dan komponen turbin pesawat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat mutlak HIP tanpa selubung (<em>containerless</em>): komponen sudah memiliki pori tertutup (densitas ≥92-95%).</li>
-    <li>Tekanan gas argon sangat tinggi (100-200 MPa) pada suhu tinggi menutup pori dalam hingga mendekati 100%.</li>
-    <li>Peningkatan tajam umur lelah (<em>fatigue life</em>) dan keuletan komponen.</li>
-    <li>Pertimbangan biaya: hanya dipakai pada komponen kritis bernilai tinggi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>HIP menghilangkan cacat pori sisa kecil di bagian dalam komponen sehingga performa kelelahan komponen MIM dapat menyamai atau melampaui baja tempa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan singkat: <em>sinter</em> hingga &gt;95% densitas (pori tertutup) $\rightarrow$ HIP menutup 2-4% pori sisa menuju ~99,9%.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Implan tulang pinggul dan komponen kritis ruang angkasa dari Ti-6Al-4V MIM kerap melalui siklus HIP setelah <em>sintering</em> demi menjamin ketahanan lelah maksimum. Latihan: mengapa komponen dengan porositas terbuka (&lt;90% densitas) tidak bisa langsung di-HIP tanpa dibungkus kapsul? Jawaban: karena gas bertekanan tinggi akan masuk ke dalam pori terbuka sehingga tidak mampu menekan komponen dari luar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan bejana tekan tungku HIP.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi opsi peningkatan densitas untuk aplikasi medis/dirgantara di Bab 15. [Rujukan: Heaney (2012), Bab 8; German (2016), Bab 10]</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan komponen <em>low-density</em> berpori terbuka ke proses HIP tanpa <em>canning/encapsulation</em>.</p>
-</details>
+  <p>Menyalin mentah gambar desain komponen CNC ke proses MIM tanpa menyesuaikan ketebalan dinding dan bidang tumpu sintering.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Penyusutan Sintering, Faktor Cetakan, dan Toleransi</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 mencakup 5 subbab (A s.d. E) dengan fokus pada Penyusutan Sintering, Faktor Cetakan, dan Toleransi: Menguasai rumus eksak yang menghubungkan <em>solids loading</em> <em>feedstock</em>, densitas akhir, penyusutan linier ($Y$), dan pembesaran ukuran cetakan hingga Menguraikan langkah standar industri dari <em>prototype mold</em> hingga persetujuan <em>first article inspection</em> (FAI).</p>
-<details>
-<summary><h3>A. Menghitung Penyusutan Linier dan Faktor Skala Cetakan (OSF)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.A: Menguasai rumus eksak yang menghubungkan <em>solids loading</em> <em>feedstock</em>, densitas akhir, penyusutan linier ($Y$), dan pembesaran ukuran cetakan. Batas: Mengasumsikan penyusutan isotropik ideal.</p>
+<summary><h2>Bab 5: Debinding: Mengeluarkan Binder Tanpa Merusak Struktur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengupas tahap paling memakan waktu dan paling rawan cacat dalam MIM: mengeluarkan binder secara bertahap menjadi brown part berpori utuh.</p>
+  <details>
+  <summary><h3>A. Empat metode utama debinding (termal, pelarut, air, katalitik)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kecepatan, keamanan lingkungan, biaya peralatan, dan jenis binder masing-masing metode.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguasai rumus eksak yang menghubungkan <em>solids loading</em> <em>feedstock</em>, densitas akhir, penyusutan linier ($Y$), dan pembesaran ukuran cetakan.</p>
+  <p>Memilih jalur debinding terbaik sesuai ketebalan komponen dan volume produksi. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konservasi massa logam dari kondisi <em>green</em> ke kondisi <em>sintered</em>.</li>
-    <li>Rumus penyusutan linier isotropik: $Y = 1 - (\phi / \rho_s)^{1/3}$, dengan $\rho_s$ adalah densitas relatif akhir.</li>
-    <li>Rumus ukuran rongga cetakan (<em>oversize factor</em>): $L_{\text{mold}} = L_{\text{akhir}} / (1 - Y)$.</li>
-    <li>Perbedaan antara <em>shrinkage</em> (~15-20%) dan <em>oversize factor</em> (~1,18-1,25).</li>
+    <li>Debinding termal murni: pemanasan sangat lambat menguapkan binder; murah tapi lambat dan rawan melepuh.</li>
+    <li>Debinding pelarut (solvent): merendam di heksana/aseton/heptana melarutkan lilin; waktu sedang (beberapa jam).</li>
+    <li>Debinding air (water leaching): memakai binder PEG larut air hangat; ramah lingkungan dan ekonomis.</li>
+    <li>Debinding katalitik (asam nitrat pada POM): sangat cepat (di bawah 1-2 mm/jam), cocok produksi massal presisi.</li>
+    <li>Hampir semua metode non-termal tetap diikuti tahap pembuangan backbone termal awal sebelum sintering.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap komponen MIM menyusut secara volume hampir 40% saat keluar dari tungku, namun karena menyusut seragam di tiga arah, dimensi liniernya menyusut sekitar 15-20% yang dapat dihitung tepat.</p>
+  <p>Solvent debinding, water debinding, catalytic debinding (uap HNO3), backbone burnout.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan inti: $Y = 1 - (\phi / \rho_s)^{1/3}$ dan $OSF = 1 / (1 - Y) = (\rho_s / \phi)^{1/3}$.</p>
+  <p>Panduan pemilihan: untuk komponen tebal di atas 4 mm dengan produksi besar, catalytic atau solvent + thermal dua tahap sangat unggul; hindari thermal murni satu tahap untuk dinding tebal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $\phi = 0{,}60$ dan densitas akhir $\rho_s = 0{,}98$: $Y = 1 - (0{,}60/0{,}98)^{1/3} = 1 - 0{,}849 = 0{,}151$ ($15{,}1\%$), dan $OSF = 1/0{,}849 = 1{,}178$. Jika dimensi akhir $25{,}0\text{ mm}$, ukuran cetakan adalah $25{,}0 \times 1{,}178 = 29{,}45\text{ mm}$. Latihan: hitung $OSF$ jika $\phi = 0{,}58$ dan $\rho_s = 0{,}98$. Jawaban: $(0{,}98/0{,}58)^{1/3} \approx 1{,}191$.</p>
+  <p>Contoh: sistem binder polyoxymethylene (POM) yang didebind dengan uap asam nitrat pada ~110 derajat C mengurai langsung polimer padat menjadi gas formaldehida dari luar ke dalam secara tajam tanpa mencairkan bagian dalam. Latihan: sebutkan satu keunggulan lingkungan utama dari debinding air dibanding pelarut heksana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan penyusutan isotropik ideal.</p>
+  <p>Tidak mencakup rincian sistem pengolahan limbah gas scrubber pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan <em>solids loading</em> Bab 4 langsung ke desain cetakan injeksi. [Rujukan: German & Bose (1997), Bab 10; Heaney (2012), Bab 3]</p>
+  <p>Lanjutan langsung dari sistem binder multi-komponen Bab 3B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan ukuran akhir dengan $1 + Y$ (misal $1{,}151$) alih-alih membaginya dengan $1 - Y$ ($1{,}178$).</p>
-</details>
-<details>
-<summary><h3>B. Anisotropi Penyusutan akibat Gesekan Rak dan Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.B: Menjelaskan mengapa penyusutan vertikal ($Z$) dan horizontal ($X/Y$) bisa sedikit berbeda saat komponen <em>sintering</em> di atas pelat keramik. Batas: Tidak membahas simulasi <em>warpage</em> elemen hingga.</p>
+  <p>Mengira seluruh binder (termasuk backbone) sudah hilang 100% hanya setelah perendaman pelarut atau air.</p>
+  </details>
+  <details>
+  <summary><h3>B. Fisika difusi, aliran kapiler, dan batas laju pemanasan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana uap dan cairan binder bermigrasi keluar melalui jaringan pori berdiameter mikrometer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa penyusutan vertikal ($Z$) dan horizontal ($X/Y$) bisa sedikit berbeda saat komponen <em>sintering</em> di atas pelat keramik.</p>
+  <p>Mengkuantifikasi hubungan waktu debinding yang meningkat kuadratik terhadap ketebalan dinding (t sebanding h^2). (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gaya gesek antara alas komponen dan pelat <em>setter</em> menahan penyusutan horizontal.</li>
-    <li>Gaya gravitasi sedikit mempercepat pemendekan tinggi vertikal.</li>
-    <li>Perbedaan distribusi kepadatan <em>green</em> di dekat <em>gate</em> vs ujung rongga.</li>
-    <li>Kompensasi ukuran berbeda di arah $X, Y, Z$ pada cetakan presisi.</li>
+    <li>Selama pelarutan/penguapan, binder meninggalkan saluran pori terbuka dari permukaan menuju inti.</li>
+    <li>Laju pengeluaran dikendalikan oleh difusi dan permeabilitas pori (hukum Darcy/Fick).</li>
+    <li>Waktu debinding meningkat proporsional dengan kuadrat setengah ketebalan dinding (t sebanding h^2).</li>
+    <li>Menggandakan ketebalan dinding dari 3 mm menjadi 6 mm melipatgandakan waktu debinding sekitar empat kali lipat.</li>
+    <li>Jika laju penguapan melampaui laju keluar gas, tekanan internal naik tajam melebihi kekuatan brown part.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Meski teori memprediksi penyusutan isotropik sempurna, kondisi nyata tungku sering menimbulkan selisih 0,3-1,0% antara dimensi sejajar rak dan tegak lurus rak.</p>
+  <p>Hukum difusi kuadratik (t sebanding h^2), permeabilitas pori, tekanan gas internal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah koreksi: cetak <em>trial batch</em> -> ukur dimensi aktual $X, Y, Z$ -> lakukan <em>steel-safe mold tuning</em> bila diperlukan.</p>
+  <p>Aturan skala ketebalan: bila komponen setebal 2 mm membutuhkan 2 jam debinding, perkirakan komponen serupa setebal 4 mm memerlukan sekitar 8 jam (2 x 2^2) agar inti bersih tanpa retak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cincin MIM datar berdiameter 40 mm dapat keluar sedikit oval jika bagian bawahnya tersangkut debu keramik pada pelat <em>setter</em>; melapisi pelat dengan bubuk alumina halus mengurangi gesekan tersebut. Latihan: mengapa dimensi tinggi vertikal ($Z$) kadang menyusut sedikit lebih besar daripada arah horizontal ($X/Y$)? Jawaban: karena arah vertikal dibantu gravitasi dan tidak ditahan oleh gesekan pelat alas.</p>
+  <p>Contoh: komponen gunting tebal 6 mm memerlukan waktu perendaman pelarut jauh lebih panjang dibanding komponen 1,5 mm pada suhu dan pelarut yang sama; karena itulah coring/penipisan dinding sangat menghemat biaya. Latihan: hitung rasio perubahan waktu debinding jika dinding diperkecil dari 6 mm menjadi 3 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas simulasi <em>warpage</em> elemen hingga.</p>
+  <p>Tidak menurunkan solusi numerik persamaan diferensial Darcy transien.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan batas akurasi praktis perhitungan Subbab 8.A. [Rujukan: German (2016), Bab 9; Heaney (2012), Bab 9]</p>
+  <p>Dasar fisika batas ketebalan dinding Bab 1C dan DFM Bab 4E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengeraskan seluruh rongga cetakan baja sebelum melakukan <em>sintering trial</em> dan koreksi penyusutan aktual.</p>
-</details>
-<details>
-<summary><h3>C. Toleransi Dimensi Standar MIM (±0,3% hingga ±0,5%)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.C: Memahami kemampuan akurasi realistis MIM dibanding permesinan CNC agar desainer tidak menetapkan toleransi berlebihan yang memicu biaya tinggi. Batas: Angka toleransi mengacu pada praktik industri umum tanpa jaminan tiap pemasok.</p>
+  <p>Memakai jadwal debinding komponen dinding 2 mm langsung untuk komponen dinding 6 mm.</p>
+  </details>
+  <details>
+  <summary><h3>C. Cacat debinding: blister, retak, slumping, dan residu karbon</h3></summary>
+  <p><strong>Catatan:</strong> Mendiagnosis akar masalah cacat paling umum yang muncul setelah komponen keluar dari oven debinding.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami kemampuan akurasi realistis MIM dibanding permesinan CNC agar desainer tidak menetapkan toleransi berlebihan yang memicu biaya tinggi.</p>
+  <p>Menghubungkan setiap jenis cacat dengan penyimpangan temperatur, waktu, atau atmosfer. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Toleransi linier tipikal MIM <em>as-sintered</em>: <code>±0,3%</code> sampai <code>±0,5%</code> dari dimensi nominal.</li>
-    <li>Toleransi minimum praktis untuk fitur kecil (&lt;3 mm): sekitar <code>±0,03-0,05 mm</code>.</li>
-    <li>Toleransi sudut tipikal: sekitar <code>±1°</code> (bisa diperketat dengan <em>sizing/coining</em>).</li>
-    <li>Kapan harus menambah proses CNC/gerinda akhir pada fitur super-kritis.</li>
+    <li>Blister/gelembung: laju pemanasan awal terlalu cepat sehingga tekanan uap menjebak kantong gas.</li>
+    <li>Retak delaminasi: gradien penyusutan atau pelepasan gas asimetris antara kulit luar dan inti.</li>
+    <li>Slumping/melorot: suhu terlalu tinggi melunakkan backbone sebelum kontak partikel logam terbentuk.</li>
+    <li>Residu karbon berlebih: pembuangan backbone dalam atmosfer kurang oksidatif atau terlalu cepat.</li>
+    <li>Kekuatan brown part sangat rapuh sehingga wajib ditangani dengan baki keramik khusus.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Semakin ketat toleransi diminta pada dimensi <em>as-sintered</em>, semakin ketat pula syarat kendali variasi <em>feedstock</em>, berat <em>green part</em>, dan keseragaman suhu tungku.</p>
+  <p>Blister (lepuhan), slumping (melorot), residu karbon, baki setter keramik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh cepat pada dimensi $50\text{ mm}$: toleransi <code>±0,3%</code> berarti <code>±0,15 mm</code> (total rentang $0{,}30\text{ mm}$).</p>
+  <p>Langkah koreksi cepat: bila ditemukan blister atau retak, perpanjang tahap debinding pertama (lebih dari 95% pengisi keluar) dan turunkan laju kenaikan suhu pada zona dekomposisi backbone.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah lubang bantalan $10\text{ mm}$ mensyaratkan toleransi <code>±0,01 mm</code>, cara paling ekonomis adalah mencetaknya sedikit lebih kecil lewat MIM lalu menyelesaikannya dengan <em>reaming</em> atau gerinda akhir. Latihan: berapa kisaran toleransi <code>±0,5%</code> pada sebuah fitur MIM sepanjang $40\text{ mm}$? Jawaban: <code>±0,20 mm</code> ($39{,}80\text{--}40{,}20\text{ mm}$).</p>
+  <p>Contoh: komponen 316L yang menampilkan noda hitam dan pengerasan rapuh tak wajar setelah sintering dapat dilacak ke residu karbon binder yang tidak terbuang bersih sebelum suhu sintering tinggi tercapai. Latihan: sebutkan perbedaan penyebab antara cacat slumping dan cacat blister saat debinding.</p>
   <h4>Batas Cakupan</h4>
-  <p>Angka toleransi mengacu pada praktik industri umum tanpa jaminan tiap pemasok.</p>
+  <p>Tidak membahas pemodelan mekanika kerapuhan brown part 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan utama gambar teknik MIM pada Bab 14. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 10]</p>
+  <p>Diagnosis cacat antara Bab 5A dan persiapan sintering Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis toleransi <code>±0,01 mm</code> pada seluruh fitur komponen MIM <em>as-sintered</em> tanpa merencanakan permesinan sekunder.</p>
-</details>
-<details>
-<summary><h3>D. Peran Penopang Keramik (Setters) dan Kontrol Gravitasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Mempelajari strategi menopang fitur menggantung (<em>cantilever</em>), dinding tipis panjang, dan lengkungan agar komponen tidak melorot saat <em>sintering</em>. Batas: Hanya panduan dasar tata letak tungku.</p>
+  <p>Memindahkan brown part secara kasar dengan tangan atau menjatuhkannya dari rak; partikel logam hanya terikat sangat lemah.</p>
+  </details>
+  <details>
+  <summary><h3>D. Verifikasi kehilangan massa dan sisa pengisi (solvent loss check)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan kontrol kualitas praktis paling andal sebelum komponen diizinkan masuk tungku sintering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari strategi menopang fitur menggantung (<em>cantilever</em>), dinding tipis panjang, dan lengkungan agar komponen tidak melorot saat <em>sintering</em>.</p>
+  <p>Menghitung persentase kehilangan massa binder dari penimbangan awal dan akhir perendaman. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Flat setter</em>: pelat alumina datar untuk komponen dengan satu bidang alas rata.</li>
-    <li><em>Custom contour setter</em>: blok keramik berprofil khusus yang menyangga bagian menjorok.</li>
-    <li>Syarat bahan <em>setter</em>: titik leleh jauh lebih tinggi, tidak bereaksi dengan logam, rata.</li>
-    <li>Dampak biaya: <em>custom setter</em> menaikkan biaya investasi per <em>batch</em>.</li>
+    <li>Timbang berat green part (m_green) dan berat kering setelah perendaman (m_debound).</li>
+    <li>Bandingkan kehilangan massa aktual terhadap massa teoritis komponen pengisi (primary binder).</li>
+    <li>Target aman industri: minimal sekitar 95% (ideal di atas 98%) pengisi telah keluar sebelum tahap termal.</li>
+    <li>Pengecekan visual permukaan: pastikan bebas kerak, retak sudut, atau warna basah pelarut.</li>
+    <li>Pengeringan tuntas diperlukan agar sisa pelarut mudah terbakar tidak masuk ke tungku panas.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada suhu <em>sintering</em> ~1.350 °C, baja menjadi lunak seperti mentega hangat; bagian yang tidak ditopang dengan baik akan langsung melengkung mengikuti arah gravitasi.</p>
+  <p>Persen kehilangan massa (%ML = (m_green - m_debound) / m_primary x 100%), kupon penimbang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan desain utama: sediakan minimal satu permukaan datar lebar sebagai dudukan stabil di atas pelat <em>setter</em>.</p>
+  <p>Rumus pemeriksaan: hitung %ML menggunakan massa nominal binder primer yang tercantum pada spesifikasi feedstock. Jangan lanjutkan ke sintering bila %ML masih di bawah ambang aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuas engsel MIM yang dirancang dengan rusuk datar di salah satu sisinya dapat diletakkan langsung di atas pelat alumina murah tanpa memerlukan <em>setter</em> khusus berbiaya tinggi. Latihan: mengapa komponen MIM yang memiliki satu sisi datar jauh lebih murah disinter daripada komponen bulat melayang? Jawaban: karena dapat langsung diletakkan di atas pelat datar standar tanpa cetakan penopang keramik khusus.</p>
+  <p>Contoh: jika green part seberat 10,00 g mengandung 0,42 g lilin primer (4,2% berat), maka kehilangan massa sebesar 0,40 g berarti %ML = 0,40 / 0,42 = 95,2% (siap masuk tahap pemanasan backbone). Latihan: hitung ulang %ML apabila berat kering setelah perendaman masih 9,70 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya panduan dasar tata letak tungku.</p>
+  <p>Tidak menggantikan analisis TGA laboratorium lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi aturan DFM (<em>Design for Manufacturing</em>) Bab 14. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Gerbang inspeksi mutu wajib antara debinding dan sintering.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang komponen tanpa bidang dudukan rata sehingga semua unit harus disangga <em>fixture</em> mahal.</p>
-</details>
-<details>
-<summary><h3>E. Strategi Kalibrasi Dimensi Saat Pengembangan Cetakan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 8.E: Menguraikan langkah standar industri dari <em>prototype mold</em> hingga persetujuan <em>first article inspection</em> (FAI). Batas: Tidak membahas statistik SPC secara mendetail.</p>
+  <p>Hanya mengandalkan timer perendaman tanpa pernah menimbang ulang sampel perwakilan untuk memverifikasi kelarutan aktual.</p>
+  </details>
+  <details>
+  <summary><h3>E. Transisi mulus dari pembuangan backbone menuju pre-sintering</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan peran tahap pemanasan awal (300-600 derajat C) di dalam tungku sintering yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguraikan langkah standar industri dari <em>prototype mold</em> hingga persetujuan <em>first article inspection</em> (FAI).</p>
+  <p>Menjelaskan bagaimana pembentukan leher (neck) awal menggantikan peran tulang punggung polimer. (German, 2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Langkah 1: rancang cetakan menggunakan estimasi awal $OSF$ dari pemasok <em>feedstock</em>.</li>
-    <li>Langkah 2: cetak dan sinter 30-50 unit <em>trial</em> untuk mengukur dimensi rata-rata dan sebarannya.</li>
-    <li>Langkah 3: koreksi bagian <em>steel-safe</em> cetakan agar rata-rata pas di tengah toleransi.</li>
-    <li>Langkah 4: kunci parameter proses dan lakukan validasi Cp/Cpk.</li>
+    <li>Setelah pengisi keluar, brown part masih ditopang oleh polimer backbone.</li>
+    <li>Pemanasan lambat ke 350-550 derajat C mengurai habis backbone menjadi gas bersih.</li>
+    <li>Terlalu lambat membuang waktu; terlalu cepat memicu blister atau pencemaran karbon.</li>
+    <li>Pemanasan lanjut ke 700-900 derajat C membentuk ikatan awal (pre-sintering) antarpartikel logam.</li>
+    <li>Dengan ikatan logam awal ini, komponen cukup kuat menahan berat sendiri menuju suhu sintering puncak.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsep <em>steel-safe</em> berarti memotong baja cetakan sedikit lebih kecil dulu agar mudah digerinda membesar pasca-<em>trial</em>, bukan dilas ulang.</p>
+  <p>Thermal burnout, pre-sintering, atmosfer sapuan (sweep gas), necking awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Indikator kestabilan produksi: nilai $C_{pk} \ge 1{,}33$ untuk fitur kritis komponen otomotif/medis.</p>
+  <p>Prosedur kontrol tungku: gunakan aliran gas sapuan (argon/hidrogen/nitrogen) cukup kuat selama rentang 200-600 derajat C agar uap polimer tidak mengembun kembali pada komponen atau elemen pemanas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Banyak pabrik menguji faktor penyusutan pada 1 <em>cavity</em> utama dulu sebelum menggandakan menjadi cetakan 8 atau 16 <em>cavity</em> untuk produksi massal. Latihan: apa tujuan membuat rongga cetakan <em>steel-safe</em> sebelum <em>trial</em> penyusutan? Jawaban: agar dimensi bisa disesuaikan dengan membuang sedikit baja (lebih presisi dan murah) dibanding menambah las pada cetakan.</p>
+  <p>Contoh: tungku terintegrasi debind-sinter modern langsung menyapu uap backbone dengan aliran gas menuju unit pembakar buang sebelum beralih ke mode vakum atau hidrogen penuh di atas 900 derajat C. Latihan: sebutkan mengapa menjaga kontaminasi karbon rendah sangat krusial khusus pada baja tahan karat 316L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas statistik SPC secara mendetail.</p>
+  <p>Tidak mengulas desain mekanis ruang bakar tungku vakum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 menuju standar sifat mekanis MPIF 35 di Bab 9. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 10]</p>
+  <p>Menutup tahap debinding Bab 5 dan mengantar langsung ke sintering padat Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung membuat cetakan 16 <em>cavity</em> keras penuh tanpa uji coba penyusutan <em>single-cavity</em> terlebih dahulu.</p>
-</details>
+  <p>Langsung menyedot vakum dalam sejak suhu ruang saat polimer masih menguap; uap lilin akan merusak pompa vakum.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Sifat Mekanis dan Standar MPIF Standard 35</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 mencakup 5 subbab (A s.d. E) dengan fokus pada Sifat Mekanis dan Standar MPIF Standard 35: Memahami peran standar MPIF 35 sebagai acuan resmi nilai kekuatan tarik, luluh, elongasi, densitas, dan kekerasan komponen MIM hingga Memberi panduan praktis mencocokkan kebutuhan beban proyek dengan angka sifat standar MPIF 35.</p>
-<details>
-<summary><h3>A. Mengenal MPIF Standard 35 untuk Komponen MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.A: Memahami peran standar MPIF 35 sebagai acuan resmi nilai kekuatan tarik, luluh, elongasi, densitas, dan kekerasan komponen MIM. Batas: Angka tepat mengacu pada edisi terbaru standar MPIF 35.</p>
+<summary><h2>Bab 6: Sintering MIM: Densifikasi Tinggi dan Atmosfer Kontrol</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme sintering hingga 95-98% densitas teoritis, pemilihan atmosfer, penyusutan linier, dan kontrol distorsi.</p>
+  <details>
+  <summary><h3>A. Mekanisme densifikasi MIM hingga 95-98% teoritis</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa serbuk halus MIM sanggup menutup hampir seluruh pori menjadi komponen padat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami peran standar MPIF 35 sebagai acuan resmi nilai kekuatan tarik, luluh, elongasi, densitas, dan kekerasan komponen MIM.</p>
+  <p>Membedakan mekanisme aliran permukaan (tanpa susut) dari difusi batas butir dan difusi volume (memicu densifikasi). (German, 2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan nilai <em>minimum</em> (untuk desain) dan nilai <em>typical</em> (referensi rata-rata).</li>
-    <li>Sistem penamaan standar seperti <code>MIM-316L</code>, <code>MIM-17-4PH</code>, <code>MIM-4605</code>, dan <code>MIM-4140</code>.</li>
-    <li>Kondisi pengiriman: <em>as-sintered</em> vs <em>heat-treated</em> (Q&amp;T atau <em>aged</em>).</li>
-    <li>Persyaratan uji pada batang tarik uji MIM standar.</li>
+    <li>Gaya dorong utama adalah pengurangan luas permukaan bebas serbuk sub-20 mikrometer yang sangat besar.</li>
+    <li>Difusi permukaan hanya membulatkan pori dan menumbuhkan leher tanpa menarik pusat partikel mendekat.</li>
+    <li>Densifikasi sesungguhnya (penyusutan) digerakkan oleh difusi batas butir dan difusi volume (mengangkut atom dari dalam ke pori).</li>
+    <li>Tahap sintering: awal (tumbuh leher), menengah (saluran pori terhubung menyempit), akhir (pori bulat terisolasi tertutup).</li>
+    <li>Pada 95-98% teoritis, sisa porositas 2-5% berada dalam bentuk pori bulat tertutup yang tidak tembus fluida.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>MPIF Standard 35 memberi kepastian hukum dan teknis bagi desainer agar tidak mengira-ngira berapa penurunan kekuatan akibat sisa porositas 2-3% pada komponen MIM.</p>
+  <p>Difusi batas butir, difusi volume, pori tertutup terisolasi, densitas relatif (95-98%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan desain aman: selalu gunakan kolom nilai <strong>minimum</strong> standar MPIF 35 untuk perhitungan tegangan izin.</p>
+  <p>Verifikasi densitas akhir: gunakan metode Archimedes (ISO 3369) atau piknometer gas; komponen dikatakan sukses tersinter padat bila mencapai minimal 95% densitas teoritis tanpa jaringan pori terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <code>MIM-316L</code> kondisi <em>as-sintered</em>, standar tipikal menunjukkan kekuatan tarik ~510-520 MPa dan elongasi sangat tinggi (~40-50%) mendekati baja tempa <em>annealed</em>. Latihan: nilai kolom mana pada standar MPIF 35 yang wajib dipakai insinyur untuk menghitung batas beban aman? Jawaban: nilai <em>minimum</em>.</p>
+  <p>Contoh: baja tahan karat 316L disinter pada kisaran 1340 sampai 1380 derajat C selama 1 sampai 3 jam untuk menutup porositas brown part (~38% pori) hingga tersisa hanya 2-3% pori bulat tertutup. Latihan: jelaskan perbedaan efek terhadap ukuran komponen antara difusi permukaan dan difusi batas butir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Angka tepat mengacu pada edisi terbaru standar MPIF 35.</p>
+  <p>Derivasi kinetika model dua bola klasik tetap menjadi ranah Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rujukan angka pada pemilihan material Bab 10. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 10]</p>
+  <p>Penerapan khusus sintering untuk serbuk halus MIM.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai nilai kekuatan <em>typical</em> brosur sebagai batas minimum jaminan desain.</p>
-</details>
-<details>
-<summary><h3>B. Perbandingan Sifat Mekanis MIM vs Wrought vs PM Konvensional</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.B: Menunjukkan mengapa komponen MIM jauh mengungguli <em>press-and-sinter</em> PM biasa dan hampir menyaingi baja tempa padat. Batas: Perbandingan ilustratif antar-proses.</p>
+  <p>Mengira memperpanjang waktu sintering pada suhu terlalu rendah dapat menggantikan pencapaian temperatur sintering puncak.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemilihan atmosfer sintering: vakum, hidrogen, nitrogen, dan argon</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan lingkungan gas tungku agar mencegah oksidasi, mereduksi oksida awal, dan mengendalikan karbon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menunjukkan mengapa komponen MIM jauh mengungguli <em>press-and-sinter</em> PM biasa dan hampir menyaingi baja tempa padat.</p>
+  <p>Memilih atmosfer optimum untuk baja tahan karat, baja karbon rendah, titanium, dan superalloy. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>PM konvensional (85-92% densitas): porositas tinggi menurunkan keuletan dan kekuatan lelah drastis.</li>
-    <li>MIM (96-99% densitas): pori kecil bulat terisolasi; elongasi dan ketangguhan tinggi.</li>
-    <li>Baja tempa (<em>wrought</em>, 100% densitas): masih unggul sedikit di umur lelah tanpa HIP.</li>
-    <li>Pengaruh tambahan HIP untuk menyamakan batas lelah MIM dan <em>wrought</em>.</li>
+    <li>Hidrogen (H2): pereduksi kuat oksida, ideal untuk baja tahan karat (316L, 17-4 PH) dan baja karbon rendah.</li>
+    <li>Vakum parsial (dengan sapuan Ar/N2): mencegah oksidasi ekstrem, wajib untuk titanium, superalloy Ni, dan paduan reaktif.</li>
+    <li>Nitrogen (N2): ekonomis dan membantu stabilisasi austenit, namun dapat membentuk nitrida Cr atau menurunkan sifat pada baja tertentu.</li>
+    <li>Argon (Ar): gas mulia inert murni untuk melindungi logam reaktif dari penyerapan gas.</li>
+    <li>Peringatan: tekanan parsial terlalu rendah (vakum tinggi) pada suhu tinggi dapat menguapkan kromium (Cr depletion) dari permukaan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk pori yang bulat dan terisolasi pada densitas 97% jauh lebih ramah terhadap tegangan daripada pori bersudut tajam pada PM konvensional 88%.</p>
+  <p>Atmosfer hidrogen, vakum parsial, penguapan kromium (Cr vaporization), dew point.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan performa keuletan/impak: <code>PM Press-and-Sinter &lt; MIM As-Sintered &lt; MIM + HIP ≈ Wrought</code>.</p>
+  <p>Aturan pencegahan kehilangan Cr: saat menyinter baja tahan karat dalam tungku vakum di atas ~1250 derajat C, masukkan tekanan parsial argon/nitrogen rendah guna menekan penguapan kromium permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen MIM <code>17-4PH</code> kondisi H900 mampu menembus kekuatan tarik di atas 1.000-1.150 MPa dengan densitas ~97-98%, jauh melampaui batas baja PM konvensional. Latihan: mengapa komponen MIM memiliki elongasi jauh lebih tinggi daripada komponen PM konvensional? Jawaban: karena densitasnya lebih tinggi (96-99% vs 85-92%) dan pori sisanya berbentuk bulat terisolasi.</p>
+  <p>Contoh: komponen medis Ti-6Al-4V MIM wajib disinter dalam tungku vakum tinggi bebas nitrogen/oksigen guna mencegah kerapuhan akibat penyerapan gas interstisial. Latihan: sebutkan satu risiko utama jika baja tahan karat 316L disinter dalam vakum sangat tinggi tanpa tekanan parsial gas inert.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan ilustratif antar-proses.</p>
+  <p>Tidak mencakup protokol keselamatan penanganan ledakan gas hidrogen pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menegaskan kembali nilai jual MIM dibanding proses lain di Bab 1. [Rujukan: German & Bose (1997), Bab 11; MPIF Standard 35 (2018)]</p>
+  <p>Melengkapi kontrol kimiawi oksigen/karbon dari Bab 2D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menolak memakai MIM karena mengira sifat mekanisnya rapuh seperti baja PM berdensitas rendah.</p>
-</details>
-<details>
-<summary><h3>C. Dampak Porositas Sisa terhadap Kelelahan (Fatigue) dan Impak</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.C: Menjelaskan mengapa kekuatan tarik statis tidak terlalu terpengaruh 2% porositas tetapi batas lelah dan impak lebih peka. Batas: Tidak membahas kurva S-N spesifik tiap paduan.</p>
+  <p>Menyinter baja tahan karat dalam nitrogen murni dengan asumsi nitrogen selalu bersifat inert pada suhu 1360 derajat C.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kontrol penyusutan linier (15-20%) dan distorsi gravitasi</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan faktor utama yang menjaga agar penyusutan besar tetap seragam dan presisi di seluruh batch.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa kekuatan tarik statis tidak terlalu terpengaruh 2% porositas tetapi batas lelah dan impak lebih peka.</p>
+  <p>Mengidentifikasi penyebab distorsi selama sintering (gravitasi, gesekan pelat setter, gradien suhu) dan solusinya. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pori bulat mikro menurunkan luas penampang efektif sekitar 2-4%.</li>
-    <li>Di bawah beban dinamis berulang, pori di dekat permukaan bertindak sebagai pemusat tegangan.</li>
-    <li>Peran <em>shot peening</em> atau HIP untuk menutup/menekan pori permukaan.</li>
-    <li>Korelasi kasar: kekuatan turun kira-kira eksponensial terhadap fraksi porositas.</li>
+    <li>Selama penyusutan besar (~15-20% linier), komponen melunak dan mudah melengkung oleh berat sendiri.</li>
+    <li>Gesekan antara dasar komponen dan pelat setter keramik (Al2O3/ZrO2) menahan penyusutan bawah sehingga melengkungkan dinding.</li>
+    <li>Gradien temperatur di dalam tungku membuat satu sisi menyusut lebih cepat.</li>
+    <li>Solusi: gunakan penyangga setter berkontur khusus (customized setter), permukaan sangat halus, dan serbuk tabur pemisah.</li>
+    <li>Desain komponen dengan bidang duduk stabil dan dukungan sementara (support rib) yang dipatahkan kemudian.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada komponen beban dinamis (seperti engsel bergerak atau komponen mesin), bukan hanya rata-rata porositas yang penting, melainkan ukuran maksimum pori terbesar di dekat kulit luar.</p>
+  <p>Pelat setter keramik (Al2O3/ZrO2), gesekan penyangga, customized setter, distorsi gravitasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan kehati-hatian: untuk beban lelah siklus tinggi, periksa apakah diperlukan <em>shot peening</em>, <em>surface rolling</em>, atau HIP.</p>
+  <p>Langkah minimasi distorsi: periksa keseragaman temperatur zona panas tungku (minimal plus minus 5 derajat C) dan kurangi area kontak kasar antara brown part dan setter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua komponen MIM sama-sama berdensitas 97%, namun komponen dengan pori tersebar halus 3 $\mu$m memiliki umur lelah jauh lebih panjang daripada komponen dengan satu pori raksasa 100 $\mu$m. Latihan: sifat mekanis mana yang paling sensitif terhadap keberadaan pori sisa dekat permukaan? Jawaban: ketahanan lelah (<em>fatigue</em>) dan ketangguhan impak.</p>
+  <p>Contoh: bilah tipis melengkung atau garpu pengait MIM sering disinter di atas cetakan penyangga keramik Al2O3 yang bentuknya mengikuti kontur negatif komponen guna menopangnya selama suhu puncak. Latihan: sebutkan dua penyebab utama terjadinya distorsi lengkung (warpage) saat sintering MIM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kurva S-N spesifik tiap paduan.</p>
+  <p>Tidak membahas pemodelan simulasi creep sintering 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan pentingnya pengujian NDT pada Bab 11. [Rujukan: German (2016), Bab 10; Heaney (2012), Bab 10]</p>
+  <p>Terhubung langsung dengan desain DFM Bab 4E dan toleransi Bab 7A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengevaluasi kelayakan komponen kelelahan tinggi hanya dari uji tarik statis.</p>
-</details>
-<details>
-<summary><h3>D. Kekerasan dan Respons Perlakuan Panas Baja MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.D: Memahami bahwa komponen MIM berdensitas tinggi (>96%) dapat melalui <em>quenching</em>, <em>tempering</em>, <em>aging</em>, maupun karburisasi seperti baja biasa. Batas: Tidak membahas siklus lengkap tiap standar AMS.</p>
+  <p>Meletakkan komponen ramping menggantung tanpa penyangga pada suhu mendekati 0,9 T_m dengan harapan kekakuan logam tetap menahannya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Sintering fasa cair (supersolidus liquid phase sintering)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan varian sintering cepat di mana sebagian kecil logam mencair untuk mempercepat densifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami bahwa komponen MIM berdensitas tinggi (>96%) dapat melalui <em>quenching</em>, <em>tempering</em>, <em>aging</em>, maupun karburisasi seperti baja biasa.</p>
+  <p>Menjelaskan keuntungan kecepatan penutupan pori dan risiko distorsi berlebih bila fraksi cairan terlalu tinggi. (German, 2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Precipitation hardening</em> (<code>MIM-17-4PH</code>) sangat populer karena distorsi amat rendah.</li>
-    <li><em>Quench & temper</em> (<code>MIM-4605</code>, <code>MIM-4140</code>) membutuhkan kontrol atmosfer agar tidak dekarburisasi.</li>
-    <li><em>Case hardening</em> (karburisasi/nitridasi): pastikan densitas ≥95% (pori tertutup) agar gas karbon tidak masuk menembus seluruh inti.</li>
-    <li>Pengukuran kekerasan: hati-hati terhadap pengaruh pori mikro pada skala HRC (pakai HRB/HV bila perlu).</li>
+    <li>Pada beberapa baja perkakas atau paduan khusus, pemanasan dilakukan tepat sedikit di atas garis solidus.</li>
+    <li>Muncul fraksi fasa cair tipis (~5-15% vol) yang melumasi partikel dan mempercepat penutupan pori.</li>
+    <li>Densitas mendekati 99-100% teoritis lebih mudah diraih.</li>
+    <li>Risiko besar: bila suhu melampaui batas tipis, fraksi cair melonjak dan komponen langsung runtuh/meleleh.</li>
+    <li>Menuntut kendali keseragaman temperatur tungku sangat ketat (sering plus minus 2 sampai 3 derajat C).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Densitas pori tertutup (>95%) menjadi syarat mutlak sebelum komponen MIM dikarburisasi; jika pori masih terbuka, gas karbon masuk ke tengah komponen dan merusak keuletan inti.</p>
+  <p>Supersolidus Liquid Phase Sintering (SLPS), garis solidus, jendela temperatur sempit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat minimum karburisasi terkontrol pada MIM: densitas relatif $\ge 95\%$.</p>
+  <p>Aturan kendali ketat: gunakan SLPS hanya pada paduan pra-paduan yang sudah terverifikasi lebar jendela padat-cairnya dan pada tungku terkalibrasi presisi tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Braket senjata dan engsel jam tangan dari <code>MIM-17-4PH</code> cukup dipanaskan <em>aging</em> ~480 °C (H900) tanpa <em>quenching</em> keras sehingga langsung mencapai kekerasan ~40 HRC bebas distorsi. Latihan: mengapa komponen MIM dengan densitas &lt;92% sulit dikarburisasi secara dangkal saja? Jawaban: karena pori masih saling terhubung (<em>open porosity</em>) sehingga gas karbon merembes terlalu dalam ke inti.</p>
+  <p>Contoh: baja perkakas M2 atau baja tahan karat martensitik tertentu kerap memanfaatkan SLPS terkendali guna mencapai densitas penuh tanpa membutuhkan biaya tambahan HIP. Latihan: sebutkan kompromi terbesar antara kecepatan densifikasi dan kestabilan bentuk pada SLPS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas siklus lengkap tiap standar AMS.</p>
+  <p>Detail metalografi fasa cair karbida tungsten (WC-Co) dibahas khusus pada Buku 40.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat MIM dengan pasca-proses di Bab 12. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 10]</p>
+  <p>Jembatan wawasan menuju material keras Buku 40.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengukur kekerasan komponen MIM tipis berpori memakai beban berat tanpa memverifikasi kedalaman indentasi.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Cara Membaca Lembar Data Material MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 9.E: Memberi panduan praktis mencocokkan kebutuhan beban proyek dengan angka sifat standar MPIF 35. Batas: Penutup Bab 9.</p>
+  <p>Menaikkan suhu sintering terus-menerus tanpa batas untuk mengejar 100% densitas tanpa memeriksa posisi solidus.</p>
+  </details>
+  <details>
+  <summary><h3>E. Densifikasi lanjutan dengan HIP (Hot Isostatic Pressing) bila diperlukan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan komponen MIM kritis (misalnya implan medis dan turbin) memerlukan langkah pemadatan akhir HIP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memberi panduan praktis mencocokkan kebutuhan beban proyek dengan angka sifat standar MPIF 35.</p>
+  <p>Menentukan syarat porositas tertutup sebelum komponen boleh diproses HIP tanpa kapsul (containerless HIP). (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Cek 1: densitas minimum (biasanya 7,5-7,7 g/cm³ untuk baja tahan karat).</li>
-    <li>Cek 2: kekuatan luluh (<em>yield</em>) dan elongasi minimum.</li>
-    <li>Cek 3: kondisi panas (<em>as-sintered</em> vs H900/Q&amp;T).</li>
-    <li>Cek 4: batas kadar karbon/oksigen/nitrogen.</li>
+    <li>Komponen MIM berdensitas awal di atas 92-95% sudah memiliki porositas tertutup seluruhnya.</li>
+    <li>Karena pori tertutup, gas argon bertekanan tinggi (~100-150 MPa) pada HIP langsung menutup sisa 2-4% pori menuju 100%.</li>
+    <li>Manfaat utama: lonjakan besar ketahanan lelah (fatigue life) dan keandalan permukaan poles cermin.</li>
+    <li>Penerapan terbatas pada komponen bernilai sangat tinggi akibat tambahan biaya siklus HIP.</li>
+    <li>Setelah HIP, komponen mencapai sifat mekanis hampir identik dengan baja atau titanium tempa.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu lembar data material yang dibaca teliti menghindarkan salah paham antara desainer, pemasok <em>feedstock</em>, dan bengkel perlakuan panas.</p>
+  <p>Containerless HIP, porositas tertutup, tekanan argon tinggi (100-150 MPa), ketahanan lelah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus densitas relatif cepat: $\rho_{\text{rel}} = (\rho_{\text{ukur}} / \rho_{\text{teoretis}}) \times 100\%$.</p>
+  <p>Syarat gerbang: pastikan hasil uji Archimedes menunjukkan porositas terbuka nol (densitas minimal ~93-95% teoritis) sebelum memasukkan komponen ke HIP tanpa selubung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika komponen baja tahan karat 316L terukur $\rho_{\text{ukur}} = 7{,}70\text{ g/cm}^3$ dan densitas teoretis 316L adalah $7{,}95\text{ g/cm}^3$, maka densitas relatifnya adalah $7{,}70/7{,}95 = 96{,}9\%$. Latihan: hitung densitas relatif jika $\rho_{\text{ukur}} = 7{,}60\text{ g/cm}^3$ dan $\rho_{\text{teoretis}} = 7{,}85\text{ g/cm}^3$. Jawaban: $7{,}60/7{,}85 \approx 96{,}8\%$.</p>
+  <p>Contoh: kepala sendi atau implan tulang belakang titanium MIM kadang di-HIP untuk menghapus sisa pori mikro 2% sehingga umur lelahnya memenuhi syarat ketat regulasi kesehatan. Latihan: jelaskan mengapa komponen PM biasa berdensitas 85% tidak dapat dipadatkan dengan containerless HIP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 9.</p>
+  <p>Rincian desain bejana tekan mesin HIP berada di Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju daftar kelas material MIM populer pada Bab 10. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 10]</p>
+  <p>Menutup tahap sintering Bab 6 sebelum masuk toleransi dan finishing Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan densitas teoretis baja tahan karat (<code>7,95 g/cm³</code>) dengan baja karbon biasa (<code>7,85 g/cm³</code>).</p>
-</details>
+  <p>Memproses HIP untuk semua komponen MIM konsumen murah yang tidak menuntut umur lelah ekstrem.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Material MIM Populer: Stainless, Baja Paduan, Titanium, dan Paduan Khusus</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 mencakup 5 subbab (A s.d. E) dengan fokus pada Material MIM Populer: Stainless, Baja Paduan, Titanium, dan Paduan Khusus: Membandingkan tiga primadona material MIM yang menyumbang lebih dari setengah volume produksi industri global hingga Merangkum perbandingan tingkat kesulitan pemrosesan, biaya, dan ketersediaan pasar antar-material MIM.</p>
-<details>
-<summary><h3>A. Baja Tahan Karat MIM: 316L, 17-4PH, dan 420</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.A: Membandingkan tiga primadona material MIM yang menyumbang lebih dari setengah volume produksi industri global. Batas: Tidak membahas varian duplex 2205 secara rinci.</p>
+<summary><h2>Bab 7: Toleransi Dimensi, Kekasaran Permukaan, dan Finishing MIM</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi kemampuan presisi realistis proses MIM as-sintered serta operasi pasca-proses untuk fitur super-ketat.</p>
+  <details>
+  <summary><h3>A. Rentang toleransi realistis as-sintered (plus minus 0,3% sampai 0,5%)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan ekspektasi ukuran yang jujur dan dapat dicapai massal tanpa pemesinan tambahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan tiga primadona material MIM yang menyumbang lebih dari setengah volume produksi industri global.</p>
+  <p>Menghitung pita toleransi dimensi linier komponen MIM untuk berbagai ukuran fitur. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><code>MIM-316L</code>: sangat ulet, non-magnetik, tahan korosi; ideal untuk medis, jam tangan, dan elektronik.</li>
-    <li><code>MIM-17-4PH</code>: kuat tinggi setelah <em>aging</em> (>1.000 MPa), tahan karat baik; sangat populer untuk engsel, katup, dan alat bedah.</li>
-    <li><code>MIM-420</code>: martensitik tahan aus (~50 HRC) untuk gunting bedah dan pisau khusus.</li>
-    <li>Kendali kadar karbon/nitrogen wajib ketat agar tahan karat optimal.</li>
+    <li>Toleransi tipikal as-sintered industri berada di sekitar plus minus 0,3% sampai 0,5% dari dimensi nominal.</li>
+    <li>Untuk fitur kecil (di bawah ~5 mm), toleransi praktis minimal sering dibatasi di sekitar plus minus 0,03 sampai 0,05 mm.</li>
+    <li>Sumber variasi: fluktuasi solids loading feedstock, kestabilan injeksi, gesekan setter, dan gradien suhu tungku.</li>
+    <li>Pengendalian toleransi jauh lebih ketat (misalnya plus minus 0,01 mm) mewajibkan operasi finishing sekunder.</li>
+    <li>Kerataan dan konsentrisitas dipengaruhi kuat oleh arah letak komponen di atas pelat sinter.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p><code>316L</code> dan <code>17-4PH</code> adalah kombinasi paling aman dan matang di pasar MIM karena pasokan <em>feedstock</em> melimpah dan sifat mekanisnya sangat konsisten.</p>
+  <p>Toleransi linier as-sintered (plus minus 0,3-0,5%), variasi dimensional, kerataan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan memilih: butuh sangat ulet & non-magnetik -> <code>316L</code>; butuh kuat tinggi bebas distorsi -> <code>17-4PH</code>; butuh mata potong keras -> <code>420</code>.</p>
+  <p>Rumus cepat toleransi: hitung delta_L = plus minus (0,003 sampai 0,005) dikali L nominal; bandingkan hasilnya terhadap syarat fungsi rakitan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hampir seluruh braket ortodontik dan rangka jam tangan mewah MIM dibuat dari <code>316L</code> atau <code>17-4PH</code> karena mampu dipoles cermin halus. Latihan: mengapa <code>17-4PH</code> sangat digemari dibanding <code>420</code> pada komponen MIM presisi berkekuatan tinggi? Jawaban: karena dikeraskan lewat <em>aging</em> suhu rendah yang menimbulkan distorsi amat kecil.</p>
+  <p>Contoh: dimensi nominal 20,0 mm pada komponen MIM as-sintered memiliki toleransi realistis sekitar plus minus 0,06 sampai 0,10 mm (rentang 19,90 hingga 20,10 mm). Latihan: tentukan apakah lubang bantalan berdiameter 10,00 mm dengan syarat H7 (toleransi +0,015/-0,000 mm) dapat dicapai as-sintered atau butuh reaming.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas varian duplex 2205 secara rinci.</p>
+  <p>Tidak mencakup metode kontrol statistik SPC lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung sifat tahan karat dasar dengan proses MIM. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 11]</p>
+  <p>Aplikasi langsung pengendalian penyusutan Bab 4B dan Bab 6C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyinter <code>316L</code> pada tungku yang terkontaminasi jelaga karbon sehingga ketahanan korosinya rusak.</p>
-</details>
-<details>
-<summary><h3>B. Baja Paduan Rendah MIM: Fe-2Ni, Fe-8Ni, 4140, dan 4605</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.B: Mengenal keluarga baja paduan MIM yang menawarkan kekuatan tinggi dengan harga serbuk lebih murah daripada baja tahan karat. Batas: Tidak membahas detail baja <em>soft magnetic</em> Fe-Si atau Fe-Co secara mendalam.</p>
+  <p>Menuliskan toleransi gambar mesin CNC ultra-ketat (plus minus 0,01 mm) pada semua dimensi komponen MIM tanpa memahami batas penyusutan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kekasaran permukaan as-sintered (Ra 0,8-1,2 mikrometer) dan faktor penentu</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mengapa MIM menghasilkan permukaan jauh lebih halus dibanding pengecoran pasir atau PM kasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal keluarga baja paduan MIM yang menawarkan kekuatan tinggi dengan harga serbuk lebih murah daripada baja tahan karat.</p>
+  <p>Menghubungkan ukuran serbuk halus, kehalusan dinding cetakan, dan kondisi sintering dengan nilai Ra akhir. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><code>MIM-2200</code> (Fe-2Ni) dan <code>MIM-2700</code> (Fe-7Ni): kuat sedang dan ulet, murah untuk otomotif/kunci.</li>
-    <li><code>MIM-4605</code> (baja Ni-Mo): setara baja Q&amp;T klasik, sangat mudah dikeraskan dan responsif karburisasi.</li>
-    <li><code>MIM-4140</code>: Cr-Mo serbaguna untuk kekuatan tinggi non-korosif.</li>
-    <li>Kebutuhan pelapisan anti-karat (<em>zinc/nickel/black oxide</em>) bila dipakai di udara terbuka.</li>
+    <li>Nilai kekasaran as-sintered tipikal berada di kisaran Ra 0,8 sampai 1,2 mikrometer (32 sampai 48 mikroinci).</li>
+    <li>Jauh lebih halus dibanding investment casting (~3,2 mikrometer) maupun PM tradisional.</li>
+    <li>Ditentukan oleh ukuran partikel serbuk (D_50 kecil menghasilkan permukaan lebih halus) dan polesan rongga cetakan.</li>
+    <li>Partikel oksida atau residu karbon berlebih dapat memperkasar permukaan.</li>
+    <li>Bila diperlukan permukaan cermin (implan medis/komponen jam tangan), lakukan tumbling atau pemolesan elektro.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Baja paduan Fe-Ni dan 4605 menjadi tulang punggung komponen kunci pintu, mekanisme senjata, dan suku cadang mesin kecil yang membutuhkan biaya material rendah.</p>
+  <p>Kekasaran permukaan rata-rata (Ra, mikrometer), perbandingan dengan pengecoran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kadar karbon akhir baja paduan MIM harus dikontrol melalui <em>burnout</em> dan atmosfer <em>sintering</em> agar tepat mencapai target (misal 0,4-0,6% C).</p>
+  <p>Langkah seleksi: bandingkan syarat Ra gambar teknik terhadap rentang 0,8-1,2 mikrometer; tambahkan operasi finishing mekanis atau elektrokimia hanya untuk permukaan yang butuh Ra di bawah ~0,8 mikrometer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Banyak mekanisme kunci elektronik dan roda gigi mikro menggunakan <code>Fe-2Ni</code> atau <code>4605</code> karena jauh lebih ekonomis dibanding <code>17-4PH</code> bila tidak terkena air. Latihan: kelas baja paduan MIM mana yang sangat cocok untuk komponen yang akan di-<em>quench & temper</em> atau dikarburisasi? Jawaban: <code>MIM-4605</code> (atau <code>MIM-4140</code>).</p>
+  <p>Contoh: rangka pengait sabuk atau komponen kunci senjata api MIM umumnya langsung memadai pada kondisi Ra ~1,0 mikrometer as-sintered tanpa pengamplasan tambahan. Latihan: sebutkan dua faktor hulu yang memperburuk nilai Ra akhir komponen MIM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail baja <em>soft magnetic</em> Fe-Si atau Fe-Co secara mendalam.</p>
+  <p>Tidak mengulas standar pengujian profilometer jarum ISO 4287.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pilihan ekonomis dibanding baja tahan karat. [Rujukan: MPIF Standard 35 (2018); German & Bose (1997), Bab 11]</p>
+  <p>Melengkapi spesifikasi geometris Subbab 7A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan komponen <code>Fe-2Ni</code> tanpa pelapisan permukaan di lingkungan lembap.</p>
-</details>
-<details>
-<summary><h3>C. Titanium MIM (CP-Ti dan Ti-6Al-4V) untuk Medis dan Dirgantara</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.C: Memahami mengapa pemrosesan titanium via MIM sangat menantang namun menghasilkan penghematan bahan luar biasa. Batas: Tidak membahas keselamatan ledakan debu titanium secara rinci.</p>
+  <p>Meminta kekasaran Ra 0,1 mikrometer murni as-sintered tanpa mengalokasikan proses pemolesan pasca-sinter.</p>
+  </details>
+  <details>
+  <summary><h3>C. Operasi sekunder: coining, sizing, dan pemesinan lokal</h3></summary>
+  <p><strong>Catatan:</strong> Memaparkan cara ekonomis menaikkan ketelitian hanya pada fitur-fitur kritis tanpa kehilangan keuntungan MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami mengapa pemrosesan titanium via MIM sangat menantang namun menghasilkan penghematan bahan luar biasa.</p>
+  <p>Memilih antara penekanan dingin (coining/sizing), reaming, atau penggerindaan sesuai bentuk dan kekerasan paduan. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Titanium sangat reaktif terhadap oksigen, karbon, dan nitrogen (<em>interstitial embrittlement</em>).</li>
-    <li>Wajib menggunakan <em>binder</em> khusus ultra-bersih, atmosfer vakum tinggi, dan <em>setter</em> inert (misal yttria/zirconia khusus).</li>
-    <li>Keuntungan besar: menghilangkan limbah serutan <em>machining</em> mahal dari bongkahan titanium.</li>
-    <li>Aplikasi: implan bedah, instrumen medis ringan, dan komponen pesawat.</li>
+    <li>Coining/sizing: menekan ulang komponen ulet di dalam cetakan baja keras untuk meratakan dan memperketat toleransi.</li>
+    <li>Pemesinan lokal (CNC finish/reaming/tapping): hanya pada lubang bantalan atau bidang kontak kritis.</li>
+    <li>Penggerindaan (grinding): dipakai untuk baja keras/tahan aus pasca-perlakuan panas.</li>
+    <li>Beri tambahan stok pemesinan (machining allowance ~0,15-0,25 mm) di area yang akan dimesin.</li>
+    <li>Strategi cerdas: biarkan 95% geometri kompleks tetap as-sintered dan kerjakan akhir hanya 5% fitur kritis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada titanium MIM, pencemaran oksigen di atas sekitar 0,2-0,3% langsung membuat komponen rapuh; namun jika dikendalikan bersih, penghematan biayanya dibanding CNC sangat besar.</p>
+  <p>Coining, sizing, machining allowance, reaming.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Batas mutu standar implan: ikuti persyaratan kadar O, N, C ketat (seperti ASTM F2885 untuk Ti-6Al-4V MIM).</p>
+  <p>Aturan kompromi biaya: setiap tambahan langkah pemesinan membutuhkan jig/fixture khusus; desain gambar dengan menandai secara jelas mana dimensi fungsional kritis (CTQ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah komponen braket titanium rumit yang membuang 85% bahan baku bila dikerjakan dari balok CNC hanya memakai ~100% bahan bersih lewat MIM. Latihan: tiga unsur interstisial apa yang paling ditakuti mengontaminasi titanium selama <em>debinding</em> dan <em>sintering</em>? Jawaban: oksigen (O), karbon (C), dan nitrogen (N).</p>
+  <p>Contoh: rumah engsel baja tahan karat MIM dicetak mendekati bentuk akhir, lalu hanya satu lubang poros utama 6,000 mm (+0,012/-0 mm) yang diselesaikan dengan reaming presisi. Latihan: jelaskan mengapa komponen baja perkakas keras tidak dapat diperbaiki dimensinya dengan proses coining dingin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas keselamatan ledakan debu titanium secara rinci.</p>
+  <p>Tidak membahas pemrograman jalur pahat CNC.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan batas atas teknologi MIM modern. [Rujukan: Heaney (2012), Bab 12; German & Bose (1997), Bab 11]</p>
+  <p>Solusi praktis atas batas toleransi Subbab 7A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyinter titanium MIM di atas rak alumina standar yang bereaksi dan mencemari permukaan logam.</p>
-</details>
-<details>
-<summary><h3>D. Paduan Tembaga, Magnet Lunak (Fe-50Ni), dan Tungsten Berat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.D: Mengenal aplikasi khusus MIM di luar baja struktural: pendingin elektronik, sensor magnet, dan pemberat padat. Batas: Paduan keras WC-Co dibahas lengkap pada Buku 40.</p>
+  <p>Lupa menambahkan stok material (allowance) pada area cetakan yang direncanakan akan digerinda akhir.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perlakuan panas, pasivasi, dan pelapisan permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana komponen MIM merespons perlakuan panas dan pelapisan pelindung hampir sama seperti baja tempa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal aplikasi khusus MIM di luar baja struktural: pendingin elektronik, sensor magnet, dan pemberat padat.</p>
+  <p>Menjelaskan keuntungan porositas tertutup MIM terhadap keberhasilan pasivasi, elektroplating, dan PVD. (ISO, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tembaga murni (Cu): sirip pendingin mikro (<em>heat sink</em>) dan kontak listrik.</li>
-    <li>Paduan magnet lunak (<code>Fe-Si</code>, <code>Fe-50Ni</code>, <code>Fe-50Co</code>): inti relay, aktuator, dan sensor otomotif.</li>
-    <li>Paduan berat tungsten (<code>W-Ni-Fe</code>, <code>W-Ni-Cu</code>): pemberat getar ponsel dan perisai radiasi.</li>
-    <li>Superalloy berbasis nikel/kobalt (dirujuk lebih rinci ke Buku 41).</li>
+    <li>Baja martensitik MIM (17-4 PH, 420, 440C) dapat dikeraskan melalui penuaan atau quench-temper.</li>
+    <li>Porositas tertutup (di atas 95% teoritis) memungkinkan pasivasi asam nitrat/sitrat pada baja 316L tanpa jebakan asam.</li>
+    <li>Dapat menerima pelapisan elektroplating (Ni, Cr, Au), anodisasi khusus, dan pelapisan keras PVD.</li>
+    <li>Pembersihan akhir dan tumbling sering dipakai untuk menghaluskan tepi tajam sebelum pelapisan.</li>
+    <li>Catatan: baja sinter berpori terbuka (PM konvensional) harus dihindari dari rendaman asam pelapisan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kemampuan MIM mencetak tembaga dan paduan tungsten yang sulit dibubut membuka peluang desain komponen mikro yang mustahil dibuat dengan cor atau CNC biasa.</p>
+  <p>Pasivasi baja tahan karat, perlakuan panas H900 (17-4 PH), pelapisan PVD.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sifat khas paduan tungsten berat: massa jenis amat tinggi (~17-18,5 g/cm³), sekitar 2,3× lebih berat daripada baja.</p>
+  <p>Verifikasi pasca-perlakuan: lakukan uji semprot garam (ISO 9227) untuk komponen tahan korosi dan ukur kekerasan mikro/makro sesuai standar ISO 22068.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Motor getar mini di dalam ponsel pintar dan jam tangan menggunakan beban eksentrik berbahan paduan tungsten berat hasil MIM karena ukurannya mungil namun massanya besar. Latihan: mengapa tembaga murni sulit diproduksi lewat <em>machining</em> biasa dibanding MIM untuk bentuk <em>heat sink</em> berpin rapat? Jawaban: karena tembaga sangat ulet/lengket saat dibubut dan banyak membuang material mahal.</p>
+  <p>Contoh: bracket ortodonti dan komponen jam tangan mewah dari MIM 316L dipasivasi dan dipoles cermin hingga menyerupai produk tempa padat tanpa cacat bintik pori. Latihan: sebutkan perbedaan hasil perendaman pasivasi asam pada baja 316L MIM (densitas 97%) dibandingkan PM biasa (densitas 85%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Paduan keras WC-Co dibahas lengkap pada Buku 40.</p>
+  <p>Detail diagram fasa pengerasan baja tidak diulang (ranah Buku 29/31).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas wawasan aplikasi fungsional MIM. [Rujukan: Heaney (2012), Bab 13; German & Bose (1997), Bab 11]</p>
+  <p>Keunggulan kompetitif langsung dari densitas tinggi Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira MIM hanya bisa memproses serbuk baja dan <em>stainless steel</em>.</p>
-</details>
-<details>
-<summary><h3>E. Kriteria Memilih Material MIM vs Risiko Pemrosesan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 10.E: Merangkum perbandingan tingkat kesulitan pemrosesan, biaya, dan ketersediaan pasar antar-material MIM. Batas: Penutup Bab 10.</p>
+  <p>Menganggap komponen MIM tidak bisa dikeraskan atau dilapis secara kimiawi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Inspeksi kualitas dan pengujian tak merusak (NDT)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan protokol penerimaan komponen MIM dari pengecekan dimensi hingga deteksi rongga internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum perbandingan tingkat kesulitan pemrosesan, biaya, dan ketersediaan pasar antar-material MIM.</p>
+  <p>Memilih kombinasi CMM, sinar-X, uji densitas Archimedes, dan uji kekuatan untuk lot produksi. (ISO, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Termudah & paling matang: <code>316L</code>, <code>17-4PH</code>, <code>Fe-2Ni</code>.</li>
-    <li>Menengah (butuh kontrol karbon ketat): <code>4605</code>, <code>4140</code>, <code>420</code>.</li>
-    <li>Paling menantang (butuh vakum tinggi & kendali ketat): <code>Ti-6Al-4V</code>, <em>superalloy</em>, <code>WC-Co</code>.</li>
-    <li>Selalu konfirmasi pengalaman pabrik MIM terhadap material spesifik tersebut.</li>
+    <li>Inspeksi dimensi otomatis: CMM (Coordinate Measuring Machine) dan pemindai optik/profilometer.</li>
+    <li>Uji densitas rutin (ISO 3369 / Archimedes) pada sampel perwakilan setiap batch sintering.</li>
+    <li>Uji mikroskop dan metalografi untuk memverifikasi keseragaman pori bulat kecil dan bebas kerak oksida.</li>
+    <li>Radiografi X-ray atau CT-scan pada komponen medis/dirgantara untuk mendeteksi rongga tersembunyi.</li>
+    <li>Pengujian mekanis tarik pada batang uji standar ISO 2740 yang disinter bersama komponen.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkat kesulitan produksi <em>feedstock</em> dan <em>sintering</em> melompat tajam dari baja tahan karat menuju titanium; memilih pemasok berpengalaman sangat menentukan keberhasilan proyek.</p>
+  <p>CMM, uji densitas Archimedes (ISO 3369), CT-scan, batang uji ISO 2740.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan risiko teknis: <code>Fe-Ni / 316L / 17-4PH &lt; 4605 / 420 &lt; Ti-6Al-4V / Superalloy</code>.</p>
+  <p>Gerbang pelepasan lot: pastikan densitas, dimensi CTQ, dan hasil uji kekerasan/tarik kupon saksi lulus sebelum batch dikirim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum memesan komponen titanium MIM untuk proyek baru, audit riwayat pabrik apakah mereka memiliki tungku vakum dedikasi bebas kontaminasi karbon dari produksi baja. Latihan: tiga material MIM apa yang memiliki rantai pasok paling matang dan risiko teknis paling rendah? Jawaban: <code>316L</code>, <code>17-4PH</code>, dan <code>Fe-2Ni</code>.</p>
+  <p>Contoh: komponen pemicu keselamatan senjata api MIM wajib melewati uji X-ray sampling ketat demi memastikan bebas void di daerah penampang leher kritis. Latihan: sebutkan satu keunggulan dan satu kelemahan uji CT-scan dibanding metalografi potong rusak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 10.</p>
+  <p>Tidak menguraikan prosedur standar penuh pengoperasian CMM.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju analisis cacat khas dan pasca-proses di Bab 11-12. [Rujukan: Heaney (2012), Bab 11; MPIF Standard 35 (2018)]</p>
+  <p>Menutup rangkaian proses MIM inti sebelum masuk studi kasus aplikasi Bab 8-11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap pabrik MIM yang ahli di <code>316L</code> otomatis siap memproduksi <code>Ti-6Al-4V</code> di tungku yang sama.</p>
-</details>
+  <p>Menguji densitas hanya dari dimensi luar kali massa tanpa menggunakan metode celup Archimedes.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Cacat Khas MIM dan Diagnosis Akar Masalah</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 mencakup 5 subbab (A s.d. E) dengan fokus pada Cacat Khas MIM dan Diagnosis Akar Masalah: Mengenali empat cacat paling sering muncul di mesin cetak injeksi beserta langkah perbaikan cepat hingga Menyusun tabel penelusuran cepat agar teknisi bisa menentukan di tahap mana (1-4) akar sebuah cacat berada.</p>
-<details>
-<summary><h3>A. Cacat Cetak: Short Shot, Flash, Sink Mark, dan Void Internal</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.A: Mengenali empat cacat paling sering muncul di mesin cetak injeksi beserta langkah perbaikan cepat. Batas: Tidak membahas <em>troubleshooting</em> PLC mesin injeksi.</p>
+<summary><h2>Bab 8: Aplikasi MIM di Industri Medis dan Kedokteran Gigi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas mengapa sektor kesehatan menjadi salah satu pengguna terbesar MIM karena menuntut geometri mikro rumit, biokompatibilitas, dan densitas tinggi.</p>
+  <details>
+  <summary><h3>A. Braket ortodonti dan instrumen kedokteran gigi presisi</h3></summary>
+  <p><strong>Catatan:</strong> Membedah alasan MIM menguasai hampir seluruh produksi braket behel logam modern.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenali empat cacat paling sering muncul di mesin cetak injeksi beserta langkah perbaikan cepat.</p>
+  <p>Menjelaskan keuntungan fitur kait mikro, celah presisi, dan permukaan halus pada braket 17-4 PH dan 316L. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Short shot</em> (tidak terisi penuh): naikkan suhu lelehan, tekanan injeksi, atau perbaiki <em>venting</em>.</li>
-    <li><em>Flash</em> (sirip tipis di garis belah): turunkan tekanan/suhu atau rapatkan <em>clamping force</em>.</li>
-    <li><em>Sink mark</em> & <em>void</em> internal: naikkan tekanan/waktu <em>packing</em> dan seragamkan ketebalan dinding.</li>
-    <li>Peran pengecekan berat <em>green part</em> sebagai alarm dini.</li>
+    <li>Braket ortodonti memiliki bobot sangat ringan (~0,1-0,3 gram), penuh undercut, alur kawat, dan basis jaring.</li>
+    <li>Mencetak braket lewat pemesinan CNC membutuhkan belasan langkah mahal dan buangan skrap besar.</li>
+    <li>Dengan MIM, satu cetakan multi-rongga mampu mencetak puluhan braket presisi sekaligus.</li>
+    <li>Material utama: baja tahan karat 17-4 PH (kuat dan kaku) dan 316L (bebas reaksi korosi mulut).</li>
+    <li>Kebutuhan akhir: pasivasi dan pemolesan ringan untuk kenyamanan jaringan gusi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cacat cetak harus dituntaskan di depan mesin injeksi; tidak ada profil suhu <em>sintering</em> yang mampu menambal <em>short shot</em> atau <em>void</em> besar.</p>
+  <p>Braket ortodonti, 17-4 PH, 316L, cetakan multi-rongga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan diagnostik cepat: <code>kurang isi -&gt; tambah tekanan/suhu/vent</code>; <code>kelebihan sirip -&gt; kurangi tekanan/tambah clamp</code>.</p>
+  <p>Evaluasi kelayakan: hitung penghematan biaya per unit bila 100% geometri alur kawat mikro dan basis kait langsung keluar dari cetakan tanpa proses milling.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>void</em> tersembunyi di tengah boss tebal <em>green part</em> kerap muncul sebagai cekungan permukaan (<em>sink</em>) atau pecah menjadi rongga besar setelah disinter. Latihan: parameter cetak apa yang pertama kali dinaikkan untuk menghilangkan <em>internal void</em> pada dinding agak tebal? Jawaban: tekanan dan waktu tahan (<em>packing/holding pressure & time</em>).</p>
+  <p>Contoh: produksi massal braket gigi secara global menuntut jutaan keping per bulan dengan dimensi alur kawat presisi tinggi; MIM menurunkan biaya produksi jauh di bawah pengecoran presisi dan pemesinan. Latihan: sebutkan dua alasan mengapa porositas tertutup wajib ada pada braket gigi logam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>troubleshooting</em> PLC mesin injeksi.</p>
+  <p>Tidak membahas mekanika biomekanik pergerakan gigi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori siklus Bab 5 ke pemecahan masalah lapangan. [Rujukan: Heaney (2012), Bab 6; German & Bose (1997), Bab 6]</p>
+  <p>Studi kasus nyata keunggulan ukuran mikro Bab 1C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengobati <em>sink mark</em> dengan cara memanjangkan waktu pendinginan saja tanpa menambah <em>packing pressure</em>.</p>
-</details>
-<details>
-<summary><h3>B. Cacat Debinding: Blistering, Retak, dan Slumping</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Memahami penyebab visual cacat yang lahir selama ekstraksi pelarut maupun pemanasan termal awal. Batas: Hanya mencakup diagnosis visual dasar.</p>
+  <p>Mengabaikan persyaratan pelepasan ion nikel pada pemilihan paduan oral.</p>
+  </details>
+  <details>
+  <summary><h3>B. Instrumen bedah invasif minimal dan penjepit laparoskopi</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pembuatan rahang gunting mikro, engsel artikulasi, dan pengait bedah berkinerja tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami penyebab visual cacat yang lahir selama ekstraksi pelarut maupun pemanasan termal awal.</p>
+  <p>Menjelaskan peran baja 17-4 PH dan 420/440C MIM dalam menghasilkan ujung tajam tahan sterilisasi uap. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Blistering</em> (gelembung di permukaan): laju kenaikan suhu terlalu cepat sehingga uap <em>binder</em> terperangkap.</li>
-    <li>Retak tajam: ekstraksi pelarut belum tuntas atau guncangan mekanis pada <em>brown part</em>.</li>
-    <li><em>Slumping</em> (melorot): terlalu banyak cairan <em>binder</em> melunakkan kerangka sebelum <em>pre-sintering</em>.</li>
-    <li>Solusi: perlambat <em>ramp rate</em>, pastikan waktu rendam cukup, dan gunakan <em>setter</em> penyangga.</li>
+    <li>Instrumen laparoskopi memiliki rahang berdiameter hanya 3 sampai 5 mm dengan gigi mikro tajam.</li>
+    <li>MIM mencetak gigi cengkeram, lubang engsel, dan alur pegas dalam satu unit tunggal.</li>
+    <li>Material 17-4 PH dan 420 tahan terhadap siklus sterilisasi autoklaf berulang tanpa berkarat.</li>
+    <li>Memungkinkan pembuatan instrumen sekali pakai maupun guna ulang berbiaya lebih terjangkau.</li>
+    <li>Kontrol permukaan dan ketiadaan pori terbuka krusial untuk mencegah residu bakteri.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ciri khas cacat <em>debinding</em> adalah munculnya gelembung atau retak rambut menyebar di permukaan dinding paling tebal komponen.</p>
+  <p>Instrumen laparoskopi, baja 17-4 PH/420, sterilisasi autoklaf.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah cepat: periksa ulang kurva TGA <em>binder</em> dan turunkan laju pemanasan (<em>ramp rate</em>) di rentang penguraian utama.</p>
+  <p>Langkah verifikasi: pastikan seluruh celah engsel dan permukaan gigi rahang lulus uji pasivasi serta bebas burr tajam sisa ejeksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika operator pabrik menaikkan laju pemanasan dari 1 °C/menit ke 5 °C/menit untuk mengejar jadwal, seluruh <em>batch</em> komponen dinding 6 mm keluar penuh gelembung <em>blistering</em>. Latihan: bagian dinding mana yang paling dulu menunjukkan retak atau <em>blistering</em> saat <em>debinding</em> terlalu cepat? Jawaban: bagian dinding yang paling tebal.</p>
+  <p>Contoh: kepala penjepit bedah robotik yang penuh tuas kecil saling mengait dapat diproduksi sebagai komponen MIM padat berketelitian tinggi dengan biaya jauh lebih rendah dibanding EDM atau 5-axis CNC. Latihan: sebutkan alasan mengapa baja 420 sering dipilih dibanding 316L untuk rahang pemotong tajam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup diagnosis visual dasar.</p>
+  <p>Tidak mengulas prosedur regulasi sertifikasi FDA/ISO 13485 secara administratif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip Bab 6 pada kasus kegagalan nyata. [Rujukan: German & Bose (1997), Bab 7; Heaney (2012), Bab 7]</p>
+  <p>Melengkapi aplikasi medis bersama implan Bab 8C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menaikkan suhu <em>pre-sintering</em> untuk memperbaiki komponen yang sudah terlanjur melepuh saat <em>debinding</em>.</p>
-</details>
-<details>
-<summary><h3>C. Cacat Sintering: Distorsi, Warpage, dan Soot/Discoloration</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.C: Mengidentifikasi cacat bentuk dan warna pasca-<em>sintering</em> serta memisahkan penyebabnya antara gravitasi, gesekan, atau atmosfer kotor. Batas: Tidak membahas prosedur <em>helium leak test</em> tungku vakum.</p>
+  <p>Memakai baja 316L lunak untuk ujung pisau bedah yang menuntut kekerasan tajam.</p>
+  </details>
+  <details>
+  <summary><h3>C. Implan titanium (Ti dan Ti-6Al-4V) serta tantangan interstisial</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peluang besar dan hambatan metalurgi berat dalam mencetak implan tulang belakang atau gigi dari titanium MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi cacat bentuk dan warna pasca-<em>sintering</em> serta memisahkan penyebabnya antara gravitasi, gesekan, atau atmosfer kotor.</p>
+  <p>Menguraikan kontrol ketat kadar oksigen, karbon, dan nitrogen untuk menjaga biokompatibilitas dan keuletan titanium. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Warpage</em> (melengkung): distribusi suhu tungku tidak merata atau <em>powder-binder separation</em> saat cetak.</li>
-    <li><em>Soot/jelaga hitam</em>: <em>thermal debinding</em> belum tuntas atau aliran gas pembawa kurang.</li>
-    <li>Perubahan warna hijau/biru pada baja tahan karat: kebocoran oksigen atau embun air (<em>dew point</em> tinggi).</li>
-    <li><em>Over-sintering</em>: sudut tajam membulat dan komponen tampak meleleh kusam.</li>
+    <li>Titanium sangat ringan, biokompatibel, dan ber-modulus lebih dekat ke tulang dibanding baja.</li>
+    <li>Tantangan utama MIM Ti: afinitas sangat kuat terhadap O, C, dan N dari binder maupun atmosfer.</li>
+    <li>Solusi: gunakan binder khusus rendah residu, serbuk gas-atomized bersih, dan tungku vakum tinggi.</li>
+    <li>Tersedia pula varian berpori terkendali (porous Ti) untuk mempercepat pertumbuhan tulang (osseointegration).</li>
+    <li>Untuk implan penahan beban utama, HIP lanjutan sering dipakai untuk meningkatkan ketahanan lelah.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Warna permukaan komponen pasca-<em>sintering</em> langsung bercerita mengenai kemurnian atmosfer tungku: baja tahan karat bersih harus keluar cerah mengkilap perak.</p>
+  <p>Ti-6Al-4V MIM, batas interstisial (O, C, N), osseointegration, vakum tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Petunjuk warna cepat pada <code>316L</code>: perak mengkilap = baik; kusam kehijauan = oksidasi $\text{Cr}_2\text{O}_3$; hitam jelaga = kontaminasi karbon.</p>
+  <p>Pemeriksaan kualitas Ti: ukur kadar oksigen akhir dengan analisis fusi gas inert; untuk standar implan kritis, kadar O umumnya wajib ditekan ketat di bawah 0,20-0,30% berat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kebocoran kecil pada segel pintu tungku vakum langsung mengubah warna satu <em>batch</em> komponen <code>316L</code> dari perak cerah menjadi biru kehijauan kusam. Latihan: warna permukaan seperti apa yang menandakan kebocoran oksigen pada <em>sintering</em> baja tahan karat? Jawaban: kusam kebiruan atau kehijauan (terbentuk oksida kromium).</p>
+  <p>Contoh: sangkar tulang belakang (spinal cage) titanium MIM dapat dibuat sekaligus memiliki jaringan rongga penempelan tulang dan rangka padat penguat dalam satu proses. Latihan: jelaskan mengapa binder berbasis oksigen tinggi dan atmosfer nitrogen dilarang pada sintering titanium.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas prosedur <em>helium leak test</em> tungku vakum.</p>
+  <p>Detail biologi penyembuhan jaringan tulang berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kualitas atmosfer Bab 7 dengan inspeksi akhir. [Rujukan: German (2016), Bab 4; Heaney (2012), Bab 8]</p>
+  <p>Penerapan langsung kontrol atmosfer Bab 6B dan HIP Bab 6E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengirim komponen <code>316L</code> berwarna kehijauan dengan alasan 'bisa dipoles nanti', padahal oksidasi bisa menembus batas butir.</p>
-</details>
-<details>
-<summary><h3>D. Inspeksi Non-Destruktif (NDT) untuk Komponen MIM Kritis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.D: Mengenal metode pemeriksaan mutu tanpa merusak komponen untuk menangkap cacat internal tersembunyi. Batas: Tidak membahas protokol validasi medis IQ/OQ/PQ lengkap.</p>
+  <p>Menyinter komponen titanium menggunakan jadwal dan tungku baja tahan karat biasa.</p>
+  </details>
+  <details>
+  <summary><h3>D. Komponen paduan kobalt-kromium (CoCr) tahan aus</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas pemakaian CoCrMo MIM pada perangkat medis dan gigi yang menuntut ketahanan aus gesek tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal metode pemeriksaan mutu tanpa merusak komponen untuk menangkap cacat internal tersembunyi.</p>
+  <p>Menjelaskan sifat densitas tinggi dan ketahanan korosi cairan tubuh dari paduan CoCr MIM. (MPIF, 2025).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inspeksi visual dan pembesaran mikroskop untuk retak permukaan.</li>
-    <li>Uji radiografi sinar-X / CT-scan mikro untuk memetakan <em>void</em> internal dan <em>weld line</em>.</li>
-    <li>Uji <em>dye penetrant</em> (PT) untuk retak rambut tipis pada permukaan komponen padat.</li>
-    <li>Uji densitas Archimedes (standar ASTM B962) untuk verifikasi pemadatan.</li>
+    <li>Paduan Co-Cr-Mo menawarkan ketahanan aus dan korosi luar biasa di dalam lingkungan cairan tubuh.</li>
+    <li>Karena sangat keras dan sulit dimesin (work hardening cepat), pembuatan lewat pemesinan konvensional sangat mahal.</li>
+    <li>MIM mencetak bentuk mendekati akhir (near-net-shape) sehingga memangkas drastis jam pemotongan.</li>
+    <li>Digunakan pada instrumen ortopedi, kerangka gigi tiruan, dan bagian sendi tertentu.</li>
+    <li>Pengendalian kadar karbon menentukan keseimbangan antara kekerasan karbida dan keuletan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada komponen medis dan dirgantara, pemindaian <em>micro-CT</em> atau sinar-X pada sampel <em>pilot batch</em> menjadi jaminan mutlak bahwa tidak ada rongga tersembunyi di area tegangan tinggi.</p>
+  <p>Paduan Co-Cr-Mo, near-net-shape, ketahanan aus tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Metode Archimedes cepat: $\rho = m_{\text{udara}} / (m_{\text{udara}} - m_{\text{air}}) \times \rho_{\text{air}}$.</p>
+  <p>Evaluasi ekonomis: makin sulit suatu paduan dimesin (seperti CoCr atau superalloy), makin cepat titik impas (breakeven) MIM mengalahkan CNC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Seorang produsen memverifikasi setiap <em>batch</em> <code>17-4PH</code> memakai uji Archimedes pada 3 sampel acak; bila densitas turun dari 7,60 ke 7,35 g/cm³, <em>batch</em> ditahan untuk investigasi suhu tungku. Latihan: metode NDT mana yang paling tepat untuk mendeteksi rongga kosong (<em>void</em>) di bagian tengah komponen MIM tanpa memotongnya? Jawaban: radiografi sinar-X (atau <em>micro-CT scan</em>).</p>
+  <p>Contoh: komponen engsel protesa berbahan CoCrMo MIM hanya membutuhkan pemolesan akhir karena bentuk kompleksnya sudah tercapai dalam cetakan injeksi. Latihan: sebutkan alasan utama mengapa CoCrMo lebih menguntungkan diproses MIM dibanding baja lunak biasa dari sisi ekonomi pemesinan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas protokol validasi medis IQ/OQ/PQ lengkap.</p>
+  <p>Tidak membahas uji tribologi simulator sendi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi sistem QC terpadu dari mesin injeksi sampai pengiriman. [Rujukan: Heaney (2012), Bab 10; German & Bose (1997), Bab 10]</p>
+  <p>Melengkapi portofolio material medis Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menguji komponen dengan <em>dye penetrant</em> pada <em>as-sintered part</em> berpori terbuka sehingga cairan meresap ke seluruh permukaan.</p>
-</details>
-<details>
-<summary><h3>E. Matriks Troubleshooting Cepat: Dari Gejala ke Solusi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 11.E: Menyusun tabel penelusuran cepat agar teknisi bisa menentukan di tahap mana (1-4) akar sebuah cacat berada. Batas: Penutup Bab 11.</p>
+  <p>Menganggap seluruh material keras sulit dimesin otomatis mudah disinter; CoCr tetap menuntut kontrol suhu ketat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan kepatuhan biokompatibilitas dan ketiadaan pori tembus</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan syarat mutu dasar bagi setiap komponen MIM yang bersentuhan dengan tubuh manusia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyusun tabel penelusuran cepat agar teknisi bisa menentukan di tahap mana (1-4) akar sebuah cacat berada.</p>
+  <p>Menyusun checklist teknis penerimaan batch komponen medis MIM. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Retak searah aliran / oval besar -> cek Bab 5 (<em>molding</em> / <em>powder-binder separation</em>).</li>
-    <li>Gelembung / retak tebal -> cek Bab 6 (<em>debinding</em> terlalu cepat).</li>
-    <li>Lengkung / warna kusam / ukuran menyusut salah -> cek Bab 7-8 (<em>sintering</em> / <em>setter</em> / $\phi$).</li>
-    <li>Catat selalu nomor <em>batch feedstock</em>, posisi rak tungku, dan berat <em>green part</em>.</li>
+    <li>Verifikasi densitas minimum (biasanya di atas 96% teoritis, atau terkontrol penuh bila memang implan berpori).</li>
+    <li>Pastikan permukaan bebas residu binder beracun dan lulus uji pembersihan/pasivasi.</li>
+    <li>Lampirkan sertifikat kimiawi aktual dan keterlacakan batch serbuk asal (lot traceability).</li>
+    <li>Periksa tidak ada retak mikro atau void kritis dengan inspeksi optik/X-ray.</li>
+    <li>Lakukan validasi ketat setiap perubahan rasio regrind feedstock.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penelusuran sistematis mencegah kesalahan klasik mengutak-atik suhu tungku <em>sintering</em> padahal masalahnya sudah terjadi di <em>gate</em> cetakan injeksi.</p>
+  <p>Keterlacakan lot (lot traceability), porositas tertutup, uji residu binder.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip audit: catat <strong>posisi rak tungku</strong>; jika cacat hanya muncul di pojok kiri belakang, penyebabnya adalah suhu tungku atau aliran gas tidak merata.</p>
+  <p>Aturan industri medis: perubahan sekecil apa pun pada pemasok serbuk atau sistem binder wajib melewati kualifikasi ulang penuh sebelum produk kembali dipasarkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila komponen yang melengkung selalu muncul di rak bagian atas sementara rak bawah lurus sempurna, segera periksa keseragaman pemanas dan sirkulasi gas tungku. Latihan: apa petunjuk paling kuat bahwa masalah <em>warpage</em> berasal dari tungku <em>sintering</em> dan bukan dari cetakan injeksi? Jawaban: cacat hanya muncul pada lokasi/rak tertentu di dalam tungku secara konsisten.</p>
+  <p>Contoh: produsen alat medis sering membatasi pemakaian regrind feedstock jauh lebih ketat atau bahkan menggunakan 100% feedstock virgin demi keterlacakan bersih. Latihan: sebutkan dua kerugian apabila residu asam katalitik atau binder tertinggal di dalam pori instrumen bedah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 11.</p>
+  <p>Ringkasan kualitas teknis; bukan dokumen legal audit ISO 13485.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh diagnosis ke operasi pasca-proses di Bab 12. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Menutup studi kasus medis dan membuka aplikasi otomotif di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengubah tiga parameter sekaligus (cetak, <em>debinding</em>, dan <em>sintering</em>) tanpa isolasi penyebab.</p>
-</details>
+  <p>Menerapkan toleransi regrind komponen konsumen non-kritis ke implan bedah.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Operasi Sekunder dan Finishing Permukaan MIM</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 mencakup 5 subbab (A s.d. E) dengan fokus pada Operasi Sekunder dan Finishing Permukaan MIM: Menjelaskan cara meluruskan sedikit lengkungan atau memperketat toleransi komponen <em>as-sintered</em> melalui penekanan dingin mekanis hingga Mempelajari cara menggabungkan dua bagian MIM menjadi satu perakitan rumit (<em>two-piece assembly</em>).</p>
-<details>
-<summary><h3>A. Coining, Sizing, dan Straightening untuk Akurasi Ketat</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.A: Menjelaskan cara meluruskan sedikit lengkungan atau memperketat toleransi komponen <em>as-sintered</em> melalui penekanan dingin mekanis. Batas: Hanya pengenalan prinsip sekunder.</p>
+<summary><h2>Bab 9: Aplikasi MIM di Otomotif, Senjata Api, dan Konsumen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meninjau sektor bervolume sangat tinggi yang memanfaatkan MIM untuk menggantikan pengecoran presisi dan pemesinan multi-sumbu.</p>
+  <details>
+  <summary><h3>A. Komponen mesin dan turbocharger otomotif suhu tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan penggunaan MIM pada baling-baling turbocharger (VNT vanes), rumah sensor, dan tuas injeksi bahan bakar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan cara meluruskan sedikit lengkungan atau memperketat toleransi komponen <em>as-sintered</em> melalui penekanan dingin mekanis.</p>
+  <p>Menjelaskan tuntutan ketahanan panas, aus, dan volume produksi jutaan unit pada otomotif. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Coining/Sizing</em>: menekan ringan di dalam cetakan baja agar dimensi kritis masuk toleransi ketat.</li>
-    <li><em>Straightening</em>: meluruskan bagian tipis/panjang memakai alat tekan presisi.</li>
-    <li>Syarat: material harus cukup ulet (misal <code>316L</code> atau baja lunak <em>annealed</em>).</li>
-    <li>Efek samping: pengerjaan dingin permukaan sedikit menaikkan kekuatan luluh.</li>
+    <li>Baling-baling variabel turbocharger (VNT/VGT vanes) beroperasi di gas buang panas di atas 700-900 derajat C.</li>
+    <li>Dibuat dari baja tahan panas austenitik (seperti HK-30 atau 310S) atau paduan berbasis nikel.</li>
+    <li>Volume produksi tinggi jutaan keping per tahun sangat cocok untuk amortisasi cetakan MIM.</li>
+    <li>Toleransi profil aerodinamis dan sumbu poros sangat ketat untuk efisiensi respon turbo.</li>
+    <li>Juga dipakai pada penguncian sabuk pengaman, tuas transmisi, dan komponen sensor oksigen.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proses penekanan dingin sederhana sering jauh lebih cepat dan murah dibanding melakukan permesinan CNC pada seluruh permukaan komponen.</p>
+  <p>VNT turbocharger vanes, gas buang suhu tinggi, amortisasi cetakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kegunaan utama: memperbaiki kebulatan lubang, kerataan bidang, atau toleransi jarak antar-pin.</p>
+  <p>Uji kelayakan volume: kalikan penghematan biaya per unit terhadap proyeksi volume tahunan; pada jutaan unit, MIM mengalahkan pemesinan dan investment casting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen pengait pintu berbahan <code>Fe-2Ni</code> yang sedikit melengkung setelah <em>sintering</em> ditekan cepat selama satu detik dalam <em>sizing die</em> hingga kembali rata sempurna. Latihan: mengapa proses <em>straightening</em> lebih mudah dilakukan pada <code>MIM-316L</code> daripada baja karbon tinggi yang sudah di-<em>quench</em>? Jawaban: karena <code>316L</code> jauh lebih ulet sehingga tidak patah getas saat ditekan lurus.</p>
+  <p>Contoh: komponen rocker arm dan baling-baling turbocharger otomotif modern dapat diproduksi massal dengan ketahanan aus tinggi dan profil konsisten tanpa pemesinan profil sayap yang mahal. Latihan: sebutkan dua keunggulan MIM dibandingkan investment casting untuk baling-baling turbo kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya pengenalan prinsip sekunder.</p>
+  <p>Tidak mengulas aerodinamika kompresor turbocharger.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas toleransi Bab 8 ke solusi praktis pabrik. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Melanjutkan studi kasus aplikasi dari Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melakukan <em>straightening</em> dingin secara kasar pada komponen <em>17-4PH</em> yang sudah di-<em>aging</em> keras.</p>
-</details>
-<details>
-<summary><h3>B. Permesinan Sekunder (CNC, Reaming, Grinding, Tapping)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.B: Memahami fitur apa yang sebaiknya diselesaikan melalui permesinan pasca-<em>sintering</em> daripada dipaksa selesai murni dari cetakan. Batas: Tidak membahas parameter kecepatan potong CNC.</p>
+  <p>Memilih baja karbon biasa tanpa ketahanan panas/oksidasi untuk komponen katup gas buang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Komponen senjata api dan mekanisme penguncian presisi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan alasan pabrikan senjata api dan perangkat keamanan menjadi pelopor adopsi awal MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami fitur apa yang sebaiknya diselesaikan melalui permesinan pasca-<em>sintering</em> daripada dipaksa selesai murni dari cetakan.</p>
+  <p>Menilai kelebihan ketangguhan impak dan geometri rumit pada picu, palu, dan kait pengaman. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lubang bantalan super-presisi (<code>±0,01 mm</code>), ulir halus presisi tinggi, dan bidang penyegel (<em>sealing face</em>).</li>
-    <li>Pertimbangan <em>allowance</em> (kelebihan daging tipis ~0,2-0,5 mm) di area yang akan dimesin.</li>
-    <li>Penggunaan pendingin dan pahat tajam pada <em>stainless</em> MIM agar bebas <em>work hardening</em>.</li>
-    <li>Kombinasi cerdas: MIM membentuk 95% geometri rumit, CNC merapikan 5% fitur kritis.</li>
+    <li>Komponen kecil rumit seperti hammer, trigger, sear, extractor, dan pengunci magazen.</li>
+    <li>Material utama: baja paduan rendah (4140, 4605, Fe-2Ni) dan baja tahan karat 17-4 PH.</li>
+    <li>Membutuhkan ketahanan aus permukaan tinggi (dikombinasi dengan perlakuan panas/karburisasi) dan bebas retak kejut.</li>
+    <li>MIM menggantikan penempaan kecil + puluhan operasi milling yang mahal.</li>
+    <li>Kritisitas keselamatan: wajib lulus uji impak, kekerasan, dan deteksi rongga internal.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pendekatan hibrida MIM + CNC ringan menghasilkan biaya terendah sekaligus akurasi setara komponen dirgantara penuh.</p>
+  <p>Baja paduan rendah MIM (4140/4605), ketahanan beban kejut, penguncian presisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan: cetak <em>near-net-shape</em> + <em>allowance</em> -> <em>sinter</em> -> <em>finish machining</em> hanya pada fitur kritis.</p>
+  <p>Langkah kendali mutu: kombinasikan uji kekerasan akhir setelah perlakuan panas dengan pengujian impak sampel lot dan inspeksi X-ray bagian leher tipis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rumah katup <code>316L</code> dicetak lengkap seluruh salurannya dengan MIM, lalu dudukan bola katupnya saja yang dirapikan memakai <em>reamer</em> presisi agar kedap air 100%. Latihan: berapa kira-kira <em>machining allowance</em> tipis yang lazim disisakan pada fitur MIM untuk dirapikan CNC? Jawaban: sekitar 0,2 hingga 0,5 mm.</p>
+  <p>Contoh: extractor kecil berbentuk kait pada senjata api modern menuntut kombinasi presisi sudut gigitan dan kekuatan luluh tinggi yang sangat efisien dicetak lewat MIM lalu dikeraskan. Latihan: sebutkan mengapa kepadatan di atas 96% sangat penting untuk komponen penahan beban kejut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas parameter kecepatan potong CNC.</p>
+  <p>Tidak mengulas desain mekanisme atau aspek regulasi senjata api.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup celah toleransi pada Bab 8.C. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Contoh klasik penerapan MIM untuk baja paduan rendah tahan aus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengulir <em>tap</em> kecil langsung pada lubang <em>sintered</em> <code>17-4PH</code> yang terlalu keras tanpa mengatur kondisi <em>annealed</em> dulu.</p>
-</details>
-<details>
-<summary><h3>C. Perlakuan Panas dan Penguatan Permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.C: Merangkum opsi perlakuan panas yang paling cocok untuk meningkatkan kekuatan dan ketahanan aus komponen MIM. Batas: Detail <em>hardening</em> baja dirujuk ke Buku 33.</p>
+  <p>Mengira seluruh komponen baja senjata api MIM lebih lemah dari tempa; sifat mekanisnya mendekati tempa selama densitas tinggi dan bebas void.</p>
+  </details>
+  <details>
+  <summary><h3>C. Elektronik konsumen, jam tangan, dan engsel perangkat lipat</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas booming pemakaian MIM pada engsel ponsel lipat, rumah kamera, dan kasing jam tangan mewah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum opsi perlakuan panas yang paling cocok untuk meningkatkan kekuatan dan ketahanan aus komponen MIM.</p>
+  <p>Menjelaskan tuntutan estetika bebas pori permukaan, dinding tipis, dan ketahanan siklus buka-tutup ratusan ribu kali. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Solution annealing & aging</em> (<code>17-4PH</code>: kondisi H900, H1025, H1150).</li>
-    <li><em>Quench & temper</em> (<code>4605</code>, <code>4140</code>) untuk poros dan mekanisme mekanis.</li>
-    <li>Karburisasi / nitridasi / <em>carbonitriding</em> (wajib densitas ≥95%).</li>
-    <li>Pelapisan keras tipis PVD/DLC pada komponen tahan aus dan dekoratif.</li>
+    <li>Engsel ponsel lipat (foldable hinges) terdiri atas puluhan komponen mikro kompleks yang saling mengunci.</li>
+    <li>Tuntutan ketat: ukuran milimeter, ketebalan kurang dari 1 mm, toleransi rapat, dan tahan lelah ratusan ribu siklus.</li>
+    <li>Kasing jam tangan dan kacamata mewah memakai MIM 316L atau titanium yang dipoles cermin sempurna.</li>
+    <li>Konektor serat optik dan casing sensor industri memanfaatkan presisi lubang mikro MIM.</li>
+    <li>Kecepatan skala produksi tinggi memungkinkan peluncuran produk jutaan unit dalam hitungan bulan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan mengombinasikan <em>sintering</em> berdensitas tinggi dan perlakuan panas tepat, komponen MIM mencapai rentang kekuatan yang sama dengan suku cadang tempa.</p>
+  <p>Engsel perangkat lipat, kasing 316L poles cermin, toleransi mikro.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Keunggulan <em>aging</em> <code>17-4PH</code> (H900): dipanaskan hanya ~480 °C selama 1-4 jam tanpa celup air/minyak sehingga distorsi hampir nol.</p>
+  <p>Evaluasi estetika: pastikan tidak ada cacat permukaan weld line atau porositas terpapar setelah pemolesan kilap; gunakan serbuk sangat halus (D_50 ~5-8 mikrometer).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen engsel jam tangan pintar diberi pelapisan PVD hitam di atas substrat <code>316L</code> MIM yang sudah dipoles cermin agar tahan goresan harian sekaligus tampil mewah. Latihan: kondisi perlakuan panas apa pada <code>17-4PH</code> yang menghasilkan kekuatan tarik tertinggi? Jawaban: kondisi H900 (<em>aging</em> sekitar 480 °C / 900 °F).</p>
+  <p>Contoh: industri ponsel modern menjadi salah satu pendorong terbesar inovasi cetakan multi-rongga dan serbuk baja ultra-halus MIM di seluruh dunia. Latihan: sebutkan alasan mengapa ukuran serbuk D_50 lebih kecil dipilih untuk kasing jam tangan poles cermin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail <em>hardening</em> baja dirujuk ke Buku 33.</p>
+  <p>Tidak membahas mekanisme perangkat lunak kontrol layar lipat.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi bahasan sifat mekanis Bab 9.D. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 10]</p>
+  <p>Melengkapi peta aplikasi komersial Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melakukan karburisasi gas pada komponen MIM yang masih memiliki porositas terbuka.</p>
-</details>
-<details>
-<summary><h3>D. Finishing Kosmetik: Polishing, Tumbling, Bead Blasting, dan Plating</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.D: Mengenal cara meningkatkan kehalusan dan tampilan permukaan komponen MIM sesuai tuntutan medis maupun produk konsumen. Batas: Hanya pengenalan metode <em>finishing</em> umum.</p>
+  <p>Memakai serbuk kasar murah untuk komponen konsumen yang memerlukan finishing kilap cermin.</p>
+  </details>
+  <details>
+  <summary><h3>D. Komponen magnet lunak MIM (Fe-Si dan Fe-Ni) untuk aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aplikasi MIM pada motor mikro, katup solenoida, dan inti magnetik kompleks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal cara meningkatkan kehalusan dan tampilan permukaan komponen MIM sesuai tuntutan medis maupun produk konsumen.</p>
+  <p>Menjelaskan keuntungan densitas tinggi dan kemurnian kimiawi terhadap permeabilitas magnetik. (ISO, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Mass finishing / tumbling</em> (getar keramik): menghilangkan bekas <em>gate</em> dan menghaluskan tepi tajam.</li>
-    <li><em>Bead blasting</em>: memberi tekstur <em>matte</em> seragam yang elegan.</li>
-    <li><em>Electropolishing</em>: melarutkan puncak mikroskopis dan meningkatkan lapisan pasif <code>316L</code> medis.</li>
-    <li><em>Plating</em> (Ni, Cr, Au) dan <em>passivation</em> asam nitrat/sitrat.</li>
+    <li>Material populer: Fe murni, Fe-3%Si, dan paduan Fe-50%Ni (permalloy).</li>
+    <li>Densitas tinggi (~95-98%) menghasilkan induksi magnetik jenuh jauh lebih baik dibanding PM biasa berpori.</li>
+    <li>Bentuk inti magnetik 3D rumit memangkas perakitan laminasi terpisah.</li>
+    <li>Sintering hidrogen murni membersihkan pengotor C, O, dan N yang mengganggu gerak dinding domain magnetik.</li>
+    <li>Memenuhi standar pengujian sifat magnetik rujukan IEC 60404-4 yang tertera pada ISO 22068.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen konsumen seperti rangka ponsel dan jam tangan menilai mutu permukaan sama ketatnya dengan kekuatan mekanis; <em>electropolishing</em> dan <em>tumbling</em> menjadi tahap penentu.</p>
+  <p>Magnet lunak MIM, induksi jenuh, permeabilitas maksimum, IEC 60404-4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perhatian khusus <em>plating</em>: komponen dengan sisa pori terbuka dapat menjebak cairan kimia <em>plating</em> yang kemudian merembes keluar merusak lapisan (<em>bleed-out</em>).</p>
+  <p>Prinsip optimasi: jaga ukuran butir hasil sintering cukup besar dan pengotor interstisial serendah mungkin agar koersivitas rendah dan permeabilitas maksimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Instrumen bedah <code>316L</code> MIM selalu melalui <em>passivation</em> dan <em>electropolishing</em> untuk mengangkat kontaminan besi permukaan dan memaksimalkan ketahanan korosi di dalam tubuh. Latihan: bahaya apa yang muncul jika komponen berpori terbuka (&lt;92% densitas) langsung masuk ke bak <em>electroplating</em>? Jawaban: cairan asam <em>plating</em> terperangkap di pori lalu merusak lapisan dari dalam (<em>bleed-out</em>).</p>
+  <p>Contoh: katup injektor bahan bakar presisi menggunakan inti solenoida Fe-Si atau Fe-Ni MIM yang mampu merespons pulsa listrik cepat dengan rugi histeresis rendah. Latihan: jelaskan mengapa porositas tinggi merusak kinerja inti magnet lunak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya pengenalan metode <em>finishing</em> umum.</p>
+  <p>Tidak menguraikan fisika kurva histeresis domain magnetik penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung aplikasi produk konsumen dan medis di Bab 15. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Menunjukkan keragaman fungsi non-struktural produk MIM.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewatkan tahap <em>passivation</em> setelah pemesinan/gerinda akhir pada komponen <code>316L</code> medis.</p>
-</details>
-<details>
-<summary><h3>E. Penyambungan Komponen MIM: Welding, Brazing, dan Laser</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 12.E: Mempelajari cara menggabungkan dua bagian MIM menjadi satu perakitan rumit (<em>two-piece assembly</em>). Batas: Penutup Bab 12.</p>
+  <p>Membiarkan residu karbon binder tinggi di dalam komponen magnet lunak MIM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan kesesuaian material terhadap sektor aplikasi MIM</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh pilihan paduan populer Bab 8-9 dalam satu tabel panduan cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari cara menggabungkan dua bagian MIM menjadi satu perakitan rumit (<em>two-piece assembly</em>).</p>
+  <p>Memetakan sektor aplikasi terhadap paduan utama, proses pasca-sinter, dan kriteria lulus kunci. (MPIF, 2025).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Laser welding</em>: paling populer untuk menyambung dua bagian kecil <code>316L</code>/<code>17-4PH</code> presisi.</li>
-    <li><em>Brazing</em>: menyambung komponen di dalam tungku vakum tanpa melelehkan logam induk.</li>
-    <li>Keuntungan <em>co-sintering</em>: menyatukan dua <em>green part</em> berbeda (misal baja tahan karat + baja magnetik) dalam satu siklus tungku.</li>
-    <li>Batas: pastikan densitas tinggi agar sambungan kedap bocor.</li>
+    <li>Medis/gigi: 316L, 17-4 PH, Ti-6Al-4V, CoCrMo; fokus biokompatibilitas dan pasivasi.</li>
+    <li>Otomotif: baja tahan panas (310S/HK-30), 4140/4605; fokus ketahanan panas dan volume masif.</li>
+    <li>Senjata api/keamanan: 4140, 4605, 17-4 PH; fokus ketahanan kejut dan aus.</li>
+    <li>Elektronik/jam tangan: 316L halus, Ti, Fe-Ni; fokus estetika cermin dan geometri mikro.</li>
+    <li>Aktuator magnetik: Fe, Fe-3Si, Fe-50Ni; fokus densitas dan kemurnian rendah karbon.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika sebuah geometri terlalu rumit atau memiliki rongga tertutup total yang tidak bisa dicetak satu kali, mencetaknya sebagai dua belah MIM lalu dilas laser adalah solusi paling cerdas.</p>
+  <p>Pemetaan paduan-aplikasi, syarat kritis sektor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilihan unik MIM: <strong>2-material MIM</strong> (<em>overmolding</em>) memungkinkan satu komponen memiliki bagian non-magnetik dan bagian magnetik yang menyatu sempurna.</p>
+  <p>Gunakan matriks ini sebagai langkah penyaringan awal saat menyusun proposal material untuk proyek komponen baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kepala semprot injektor bahan bakar dan sensor medis kerap dicetak dalam dua bagian tipis lalu disatukan rapat menggunakan las laser otomatis. Latihan: metode penyambungan apa yang paling cocok untuk menggabungkan dua komponen MIM kecil berdinding tipis dengan panas sangat lokal dan distorsi minim? Jawaban: <em>laser welding</em>.</p>
+  <p>Contoh: bila proyek meminta engsel mikro 1 gram tahan korosi dengan tampilan kilap cermin, langsung arahkan kandidat ke 316L serbuk halus; bila meminta penahan kejut murah, arahkan ke 4140/4605. Latihan: pilih dua kandidat material MIM untuk katup solenoida otomotif tahan korosi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 12.</p>
+  <p>Ringkasan terpadu lintas Bab 8-9.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju pembahasan khusus serbuk polimer fungsional di Bab 13. [Rujukan: Heaney (2012), Bab 9; German & Bose (1997), Bab 10]</p>
+  <p>Menutup pembahasan aplikasi dan membuka perbandingan teknis/ekonomi di Bab 10-12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengelas busur manual arus tinggi pada komponen MIM tipis berpori sehingga langsung bolong atau retak.</p>
-</details>
+  <p>Mengira satu jenis paduan baja (misalnya 316L) optimal untuk seluruh aplikasi medis, magnetik, dan tahan aus sekaligus.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Serbuk Polimer Fungsional dan Manufaktur Serbuk</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 mencakup 5 subbab (A s.d. E) dengan fokus pada Serbuk Polimer Fungsional dan Manufaktur Serbuk: Memperluas wawasan dari polimer pengikat sementara menuju serbuk polimer murni yang menjadi produk akhir fungsional hingga Merangkum perbedaan utama sifat fisik, tujuan pemrosesan, dan suhu kerja antara kedua jenis serbuk dalam buku ini.</p>
-<details>
-<summary><h3>A. Mengenal Serbuk Polimer di Luar Binder MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.A: Memperluas wawasan dari polimer pengikat sementara menuju serbuk polimer murni yang menjadi produk akhir fungsional. Batas: Hanya pengantar konseptual; tidak membahas mesin ekstrusi plastik umum.</p>
+<summary><h2>Bab 10: Kapan MIM Lebih Unggul dari Pemesinan CNC dan Investment Casting</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas analisis kelayakan teknis serta ekonomi titik impas (break-even) guna menentukan kapan MIM mengalahkan proses kompetitor.</p>
+  <details>
+  <summary><h3>A. Matriks kompleksitas geometri dan biaya pembuangan skrap</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan pemborosan bahan pemesinan CNC (subtraktif) terhadap efisiensi near-net-shape MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memperluas wawasan dari polimer pengikat sementara menuju serbuk polimer murni yang menjadi produk akhir fungsional.</p>
+  <p>Menilai keuntungan pemanfaatan material di atas 95% pada paduan mahal seperti titanium atau CoCr. (Groover, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga jalur utama pemrosesan serbuk polimer: <em>rotational molding</em>, <em>powder coating</em>, dan cetak 3D SLS (<em>Selective Laser Sintering</em>).</li>
-    <li>Material populer: polietilena (PE), poliamida (PA12/PA11), epoksi, dan PTFE.</li>
-    <li>Rentang ukuran partikel berbeda: SLS (~30-80 mikrometer), <em>powder coating</em> (~20-100 mikrometer), <em>rotomolding</em> (~200-500 mikrometer).</li>
-    <li>Perbedaan tujuan: pada polimer fungsional, serbuk dilelehkan menyatu (bukan dibakar keluar seperti <em>binder</em> MIM).</li>
+    <li>Pemesinan CNC memotong balok pejal sehingga sering membuang 60 sampai 90% massa bahan sebagai geram/skrap.</li>
+    <li>MIM mencetak mendekati bentuk akhir dengan efisiensi pemanfaatan bahan sangat tinggi (berkat daur ulang runner).</li>
+    <li>Keunggulan MIM melonjak tajam saat geometri memiliki banyak undercut, alur melengkung, atau rongga dalam.</li>
+    <li>Pemesinan tetap tak terkalahkan untuk komponen berbentuk silinder putar sederhana (bubut).</li>
+    <li>Semakin mahal dan sulit dimesin logamnya, semakin kuat posisi kompetitif MIM.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teknologi serbuk bukan monopoli logam; metode karakterisasi aliran, kepadatan <em>tap</em>, dan distribusi ukuran serbuk pada Bab 2 berlaku sama persis bagi serbuk polimer industri.</p>
+  <p>Buy-to-fly ratio, efisiensi material near-net-shape, kompleksitas 3D.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perbandingan cepat: <code>Binder MIM</code> = keluar menjadi gas; <code>Serbuk polimer fungsional</code> = dilelehkan membentuk lapisan atau komponen utuh.</p>
+  <p>Rumus rasio pemanfaatan: Buy-to-Fly = massa bahan baku awal / massa komponen jadi. Bila rasio CNC melampaui 4:1 pada logam mahal, evaluasi MIM segera.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tangki air polietilena besar dibuat memakai <em>rotational molding</em> dari serbuk PE halus, sementara <em>bracket</em> prototipe ringan dibuat lewat SLS dari serbuk PA12. Latihan: sebutkan dua aplikasi industri utama serbuk polimer di luar fungsinya sebagai <em>binder</em> MIM. Jawaban: pelapisan serbuk (<em>powder coating</em>), <em>rotational molding</em>, dan cetak 3D SLS.</p>
+  <p>Contoh: blok titanium 100 gram yang dimesin menjadi bracket kompleks 18 gram memiliki rasio Buy-to-Fly 5,6:1 (82% terbuang); rute MIM hanya memakai sekitar 20 gram serbuk efektif. Latihan: sebutkan satu bentuk geometri di mana mesin bubut CNC selalu lebih murah dari MIM meski pada volume satu juta unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya pengantar konseptual; tidak membahas mesin ekstrusi plastik umum.</p>
+  <p>Tidak membahas biaya pemrograman CAM mesin CNC.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi judul Buku 39 mengenai serbuk polimer. [Rujukan: Callister & Rethwisch (2018), Bab 15; German & Bose (1997), Bab 4]</p>
+  <p>Menjadi tolok ukur fisik sebelum menghitung titik impas biaya Subbab 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira serbuk polimer untuk <em>powder coating</em> dan <em>binder</em> MIM memakai ukuran dan sifat alir yang sama persis.</p>
-</details>
-<details>
-<summary><h3>B. Produksi Serbuk Polimer: Cryogenic Grinding dan Presipitasi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.B: Memahami mengapa polimer ulet sulit ditumbuk halus di suhu ruang sehingga membutuhkan pendinginan nitrogen cair atau rute kimia. Batas: Tidak membahas perhitungan konsumsi nitrogen cair pabrik.</p>
+  <p>Memilih MIM untuk membuat pin silinder lurus sederhana hanya karena volumenya besar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Analisis titik impas (break-even volume) MIM vs pemesinan CNC</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan model biaya tetap (cetakan) dan biaya variabel (per unit) untuk menemukan volume impas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami mengapa polimer ulet sulit ditumbuk halus di suhu ruang sehingga membutuhkan pendinginan nitrogen cair atau rute kimia.</p>
+  <p>Menghitung jumlah unit produksi minimum agar MIM menjadi lebih ekonomis dibanding pemesinan CNC. (Groover, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Ambient grinding</em>: hanya cocok untuk polimer getas (seperti epoksi termoset).</li>
-    <li><em>Cryogenic grinding</em> (<em>cryomilling</em>): mendinginkan polimer di bawah suhu transisi gelas ($T_g$) memakai $\text{N}_2$ cair agar rapuh dan mudah pecah.</li>
-    <li><em>Spray drying</em> dan <em>emulsion polymerization</em>: menghasilkan serbuk bulat seragam untuk aliran unggulan.</li>
-    <li>Pengayakan dan kontrol kadar air pasca-penggilingan.</li>
+    <li>MIM memiliki biaya investasi cetakan awal tinggi (fixed cost, F_MIM) namun biaya per unit rendah (V_MIM).</li>
+    <li>CNC memiliki biaya penyiapan/fixture rendah (F_CNC) namun biaya per unit tinggi (V_CNC) akibat waktu mesin.</li>
+    <li>Titik impas (break-even): Q* = (F_MIM - F_CNC) / (V_CNC - V_MIM).</li>
+    <li>Umumnya Q* berada di kisaran 5.000 sampai 50.000 unit tergantung kompleksitas komponen.</li>
+    <li>Di bawah volume Q*, CNC menang ekonomis; jauh di atas Q*, MIM memberi penghematan besar.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Polimer termoplastik di suhu ruang cenderung melar dan menempel akibat panas gesekan penggilingan; mendinginkannya di bawah $T_g$ mengubahnya rapuh seperti kaca sehingga mudah dijadikan serbuk halus.</p>
+  <p>Biaya tetap cetakan (F), biaya variabel per unit (V), titik impas (Q*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan fisik: kondisi penggilingan harus memenuhi $T_{\text{giling}} &lt; T_g$ (suhu transisi gelas polimer).</p>
+  <p>Rumus break-even: Q* = (F_MIM - F_CNC) / (V_CNC - V_MIM). Pastikan seluruh satuan mata uang konsisten (misalnya USD atau rupiah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menghaluskan nilon (PA12) atau karet daur ulang menjadi serbuk halus, pabrik mengalirkan nitrogen cair ke dalam <em>hammer mill</em> guna mencegah pelelehan dan gumpalan. Latihan: mengapa nitrogen cair dipakai pada proses <em>cryogenic grinding</em> polimer termoplastik? Jawaban: untuk menurunkan suhu polimer di bawah $T_g$ sehingga bersifat getas dan mudah dihaluskan tanpa meleleh.</p>
+  <p>Contoh: bila cetakan MIM berbiaya USD 30.000 (F_CNC = USD 2.000), biaya unit CNC USD 8,00 dan biaya unit MIM USD 2,40, maka Q* = (30.000 - 2.000) / (8,00 - 2,40) = 28.000 / 5,60 = 5.000 unit. Latihan: hitung ulang titik impas Q* apabila harga per unit MIM turun menjadi USD 1,00 akibat penggunaan cetakan 4-rongga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan konsumsi nitrogen cair pabrik.</p>
+  <p>Asumsi tanpa menghitung biaya bunga modal dan logistik penyimpanan.</p>
   <h4>Keterkaitan</h4>
-  <p>Membandingkan cara pembuatan serbuk polimer dengan atomisasi serbuk logam. [Rujukan: Callister & Rethwisch (2018), Bab 15; German & Bose (1997), Bab 2]</p>
+  <p>Keputusan bisnis utama bagi proyek manufaktur komponen baru.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba menggiling plastik PE lunak pada suhu ruang memakai mesin gerinda cepat hingga seluruh isinya meleleh menyumbat mesin.</p>
-</details>
-<details>
-<summary><h3>C. Pelapisan Serbuk Elektrostatik (Powder Coating)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.C: Menjelaskan bagaimana partikel polimer bermuatan listrik menempel merata pada logam lalu dilebur dalam oven menjadi lapisan pelindung tahan gores. Batas: Tidak membahas instalasi listrik tegangan tinggi senapan semprot.</p>
+  <p>Memutuskan memilih MIM untuk batch prototipe 200 unit semata karena harga satuan terlihat murah tanpa menghitung amortisasi cetakan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perbandingan langsung MIM vs Investment Casting (lost-wax)</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan wilayah keunggulan MIM dari pengecoran presisi berdasarkan bobot, kehalusan, dan detail mikro.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan bagaimana partikel polimer bermuatan listrik menempel merata pada logam lalu dilebur dalam oven menjadi lapisan pelindung tahan gores.</p>
+  <p>Memilih proses terbaik antara MIM dan investment casting untuk komponen berongga maupun padat. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyemprotan serbuk polimer bermuatan elektrostatik (epoksi, poliester, atau hibrida) ke komponen logam yang ditanahkan (<em>grounded</em>).</li>
-    <li>Pemanasan (<em>curing</em>) dalam oven sekitar 160-200 °C agar serbuk meleleh rata dan berikatan silang (<em>cross-linking</em>).</li>
-    <li>Keunggulan: bebas pelarut organik berbahaya (VOC rendah), lapisan tebal seragam, dan <em>overspray</em> dapat didaur ulang.</li>
-    <li>Aplikasi: rangka sepeda, lemari listrik, bodi alat rumah tangga, dan pelek mobil.</li>
+    <li>Investment casting unggul untuk komponen sedang-besar (100 gram sampai beberapa kilogram).</li>
+    <li>MIM unggul untuk komponen kecil (0,1 sampai ~100 gram) dengan dinding tipis di bawah 1 mm.</li>
+    <li>Kekasaran permukaan MIM (Ra 0,8-1,2 mikrometer) jauh lebih halus dibanding investment casting (~3,2 mikrometer).</li>
+    <li>Toleransi MIM as-sintered (plus minus 0,3-0,5%) lebih rapat dibanding investment casting umum.</li>
+    <li>Biaya siklus investment casting naik lebih lambat seiring pembesaran ukuran komponen.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Powder coating</em> menghasilkan pelapisan yang jauh lebih tebal, tahan benturan, dan ramah lingkungan daripada cat cair konvensional berbasis pelarut.</p>
+  <p>Investment casting (lost-wax), ambang bobot (~100 gram), toleransi relatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan 3 tahap: <code>Pembersihan/fosfatasi logam</code> -> <code>Semprot elektrostatik</code> -> <code>Panggang/curing 160-200 °C</code>.</p>
+  <p>Uji pemilah cepat: jika berat komponen kurang dari 50 gram dan menuntut fitur mikro tajam, pilih MIM; jika berat melebihi 200-300 gram, investment casting hampir selalu lebih ekonomis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik rangka furnitur baja dan pelek mobil memilih <em>powder coating</em> karena serbuk yang tidak menempel dapat disedot kembali lalu dipakai ulang sehingga efisiensi pemakaian mencapai &gt;95%. Latihan: mengapa komponen logam yang akan di-<em>powder coating</em> wajib terhubung ke tanah (<em>grounded</em>)? Jawaban: agar partikel serbuk polimer bermuatan listrik tertarik dan menempel merata ke seluruh permukaan logam.</p>
+  <p>Contoh: bilah turbin pesawat berukuran 300 gram wajib dicor presisi (investment casting), sedangkan baling-baling mini turbocharger mobil seberat 12 gram jauh lebih ekonomis dicetak MIM. Latihan: bandingkan kedua proses dari segi kemampuan mencetak lubang berdiameter 0,8 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas instalasi listrik tegangan tinggi senapan semprot.</p>
+  <p>Tidak mengulas detail pembuatan cetakan keramik investment casting.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teknologi serbuk polimer ke pelapisan permukaan komponen teknik. [Rujukan: Callister & Rethwisch (2018), Bab 15; German & Bose (1997), Bab 4]</p>
+  <p>Melengkapi peta persaingan manufaktur bersama Bab 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melakukan <em>powder coating</em> pada logam berminyak tanpa pembersihan awal sehingga lapisan cepat mengelupas.</p>
-</details>
-<details>
-<summary><h3>D. Cetak 3D Serbuk Polimer: Selective Laser Sintering (SLS)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.D: Mengenal prinsip penyatuan selektif serbuk PA12 lapis demi lapis menggunakan sinar laser tanpa memerlukan struktur penopang (<em>support</em>). Batas: Gambaran umum; perbandingan dengan <em>Binder Jetting</em> logam dibahas singkat di Bab 15.</p>
+  <p>Memaksakan pengecoran lilin hilang untuk komponen mikro 0,5 gram yang menuntut ketajaman tepi tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan MIM vs penempaan mikro dan stamping/fine blanking</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan batas persaingan dengan proses deformasi pelat tipis dan tempa dingin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal prinsip penyatuan selektif serbuk PA12 lapis demi lapis menggunakan sinar laser tanpa memerlukan struktur penopang (<em>support</em>).</p>
+  <p>Menentukan kapan komponen datar cukup dicetak stamping vs kapan komponen 3D membutuhkan MIM. (Groover, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hamparan serbuk dipanaskan merata sedikit di bawah titik leleh ($T_m$).</li>
-    <li>Laser $\text{CO}_2$ memindai penampang 2D sehingga partikel serbuk menyatu (<em>coalescence</em>).</li>
-    <li>Serbuk di sekitar komponen otomatis bertindak sebagai penopang bebas bagi bentuk menggantung.</li>
-    <li>Pentingnya jendela proses termal lebar antara suhu kristalisasi ($T_c$) dan titik leleh ($T_m$).</li>
+    <li>Komponen datar 2D tipis (cincin, pengait pipih) hampir selalu termurah dengan stamping atau fine blanking.</li>
+    <li>Begitu muncul fitur 3D bervariasi ketebalan di luar bidang datar, biaya perakitan/pengelasan bagian stamping melonjak.</li>
+    <li>MIM menggabungkan 3 sampai 5 bagian stamping + sekrup rakitan menjadi satu komponen tunggal kokoh (part consolidation).</li>
+    <li>Penempaan dingin (cold heading) sangat unggul untuk baut dan pin simetris berkecepatan ratusan per menit.</li>
+    <li>Kelebihan kekuatan tempa tetap sedikit lebih tinggi pada beban lelah ekstrem tanpa HIP.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kemampuan serbuk di sekitarnya menopang fitur rumit membuat SLS sangat digemari untuk membuat <em>casing</em> fungsional, saluran udara kompleks, dan prototipe akhir teknik.</p>
+  <p>Fine blanking, part consolidation, cold heading.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat utama serbuk SLS termoplastik: celah suhu $T_m - T_c$ harus cukup lebar agar lapisan tidak cepat melengkung (<em>curl/warpage</em>) selama proses cetak.</p>
+  <p>Prinsip evaluasi rakitan: bandingkan biaya total terpasang (total landed cost) satu komponen MIM terhadap gabungan biaya 4 komponen stamping + jig pengelasan + tenaga perakitan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Poliamida 12 (PA12) mendominasi lebih dari 80% pasar cetak 3D SLS karena bentuk serbuknya bulat dan jendela $T_m - T_c$-nya lebar serta stabil. Latihan: mengapa cetak 3D SLS tidak memerlukan penambahan tiang penopang (<em>support</em>) terpisah seperti cetak FDM? Jawaban: karena tumpukan serbuk yang tidak terkena laser otomatis menyangga fitur yang menggantung.</p>
+  <p>Contoh: mekanisme pengunci pintu yang sebelumnya terdiri dari 3 keping pelat stamping yang dikeling menjadi satu engsel terpadu berhasil dipangkas menjadi 1 keping MIM tunggal dengan ketelitian rakitan lebih baik. Latihan: sebutkan dua keuntungan kualitas akibat penggabungan komponen (part consolidation).</p>
   <h4>Batas Cakupan</h4>
-  <p>Gambaran umum; perbandingan dengan <em>Binder Jetting</em> logam dibahas singkat di Bab 15.</p>
+  <p>Tidak membahas mekanisme pelumasan die stamping.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan evolusi modern teknologi serbuk polimer. [Rujukan: German (2016), Bab 11; Callister & Rethwisch (2018), Bab 15]</p>
+  <p>Menutup peta perbandingan proses konvensional.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai kembali 100% serbuk PA12 bekas dari banyak kali cetak tanpa dicampur serbuk baru sehingga permukaan menjadi kulit jeruk (<em>orange peel</em>).</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Perbandingan Serbuk Logam MIM vs Serbuk Polimer</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 13.E: Merangkum perbedaan utama sifat fisik, tujuan pemrosesan, dan suhu kerja antara kedua jenis serbuk dalam buku ini. Batas: Penutup Bab 13.</p>
+  <p>Hanya membandingkan harga satuan 1 keping MIM terhadap 1 keping stamping tanpa menghitung penghematan penghapusan perakitan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Strategi cetakan multi-rongga dan lead time proyek MIM</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perencanaan waktu pengembangan cetakan, sampel perdana (FAI), dan peningkatan kapasitas massal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum perbedaan utama sifat fisik, tujuan pemrosesan, dan suhu kerja antara kedua jenis serbuk dalam buku ini.</p>
+  <p>Memperkirakan jadwal proyek dari desain hingga produksi stabil menggunakan cetakan 1 hingga 16 rongga. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ukuran partikel: MIM sangat halus (~5-15 $\mu$m); polimer fungsional lebih besar (~30-500 $\mu$m).</li>
-    <li>Suhu pemrosesan: logam disinter ~1.100-1.400 °C; polimer dilebur ~160-220 °C.</li>
-    <li>Penyusutan: MIM menyusut 15-20% linier; <em>powder coating</em> tidak mengalami penyusutan cetakan 3D.</li>
-    <li>Kesamaan ilmu: aliran serbuk, pembasahan permukaan, dan kontrol kelembapan.</li>
+    <li>Lead time pembuatan cetakan presisi MIM umumnya berkisar 6 sampai 12 minggu.</li>
+    <li>Diikuti uji sampel awal (First Article Inspection / FAI) termasuk penyesuaian ulang faktor penyusutan.</li>
+    <li>Untuk volume rendah-menengah: gunakan cetakan 1-2 rongga.</li>
+    <li>Untuk volume jutaan unit (ortodonti, otomotif, ponsel): gunakan cetakan 8-32 rongga.</li>
+    <li>Manajemen risiko: selalu sediakan waktu cadangan 2-4 minggu untuk iterasi koreksi dimensi cetakan (mold tuning).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Melihat kedua jenis serbuk berdampingan menegaskan bahwa ilmu metalurgi serbuk sebenarnya merupakan satu rumpun sains partikel yang luas.</p>
+  <p>First Article Inspection (FAI), cetakan multi-rongga, mold tuning.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci pembeda: <code>MIM</code> memadatkan partikel logam padat lewat difusi; <code>Serbuk polimer</code> meleburkan rantai molekul secara viskos.</p>
+  <p>Langkah proyek: (1) tinjau DFM bersama pemasok MIM; (2) pesan cetakan dengan fitur steel-safe (mudah digerinda membesar bila kurang); (3) validasi dimensi penuh T1 sebelum produksi massal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Meski suhu kerjanya berbeda lebih dari 1.000 °C, baik operator SLS polimer maupun operator MIM baja sama-sama mengandalkan kontrol kadar air dan distribusi ukuran partikel yang ketat. Latihan: kira-kira berapa perbandingan suhu pemrosesan <em>sintering</em> baja tahan karat MIM dibanding <em>curing powder coating</em>? Jawaban: sekitar 1.350 °C (MIM) dibanding 160-200 °C (<em>powder coating</em>).</p>
+  <p>Contoh: desain rongga cetakan 'steel-safe' menyisakan sedikit logam baja pada pin inti sehingga bila lubang sinter sedikit kebesaran, koreksi cukup menggerinda atau EDM ringan tanpa mengelas ulang cetakan. Latihan: jelaskan mengapa komponen dengan volume 2 juta unit/tahun layak berinvestasi pada cetakan 8-rongga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 13.</p>
+  <p>Tidak membahas manajemen rantai pasok global cetakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju aturan desain praktis komponen MIM (DFM) di Bab 14. [Rujukan: German & Bose (1997), Bab 4; Callister & Rethwisch (2018), Bab 15]</p>
+  <p>Menutup studi bisnis MIM sebelum beralih ke ekonomi/sifat dan serbuk polimer.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan perilaku pelelehan polimer amorf dengan mekanisme <em>sintering</em> difusi padat logam.</p>
-</details>
+  <p>Mengasumsikan cetakan MIM pertama kali uji (T0/T1) pasti langsung tepat 100% tanpa perlu alokasi waktu mold tuning.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan pohon keputusan cepat: MIM vs alternatif</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan alur keputusan satu halaman untuk insinyur produk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengambil keputusan pemilihan rute manufaktur secara logis dalam kurang dari 2 menit berdasarkan 5 pertanyaan kunci. (Groover, 2020).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pertanyaan 1: apakah material berupa logam padat? (Jika polimer, rujuk Buku 81).</li>
+    <li>Pertanyaan 2: apakah bentuk 2D datar atau silinder putar? (Jika ya, stamping/bubut CNC).</li>
+    <li>Pertanyaan 3: apakah massa di bawah ~100 gram dan dinding di bawah 6 mm? (Jika tidak, investment casting/forging).</li>
+    <li>Pertanyaan 4: apakah volume tahunan melampaui titik impas Q*? (Jika tidak, CNC/AM).</li>
+    <li>Pertanyaan 5: apakah toleransi kritis plus minus 0,3-0,5% memadai (atau cukup finishing lokal)?</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon keputusan manufaktur, lima pertanyaan saringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan kelima pertanyaan secara berurutan; bila seluruh syarat terpenuhi, MIM adalah kandidat utama yang layak dimintai penawaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kait pengunci sabuk pengaman 3D baja 4605 berbobot 22 gram, tebal 3 mm, dan volume 1,2 juta unit/tahun lolos kelima saringan sebagai kandidat MIM unggul. Latihan: uji komponen blok katup aluminium 1,5 kg dengan volume 500 unit/tahun memakai pohon keputusan ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan analisis kutipan resmi pemasok.</p>
+  <h4>Keterkaitan</h4>
+  <p>Rangkuman praktis penutup analisis proses MIM (Bab 1-10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memilih teknologi baru tanpa melewati penyaringan objektif volume dan geometri.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Aturan Desain untuk Manufaktur MIM (DFM)</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Aturan Desain untuk Manufaktur MIM (DFM): Menerapkan aturan desain paling penting agar komponen MIM cepat di-<em>debinding</em>, bebas <em>sink mark</em>, dan minim distorsi hingga Merangkum 5 titik pengecekan cepat sebelum berkas 3D (<code>STEP</code>) dikirim untuk penawaran harga (<em>RFQ</em>).</p>
-<details>
-<summary><h3>A. Menjaga Ketebalan Dinding Seragam dan Batas Dinding Tipis</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.A: Menerapkan aturan desain paling penting agar komponen MIM cepat di-<em>debinding</em>, bebas <em>sink mark</em>, dan minim distorsi. Batas: Aturan praktis desain umum.</p>
+<summary><h2>Bab 11: Pengenalan Bagian Kedua: Serbuk Polimer Mikro dan Aplikasinya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membuka transisi menuju serbuk polimer mikro (PA12, PEEK, PE, PP), menjelaskan perannya pada pelapisan permukaan (coating) dan bahan baku AM tanpa membahas proses AM itu sendiri.</p>
+  <details>
+  <summary><h3>A. Karakteristik unik serbuk polimer dibanding serbuk logam</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan densitas rendah, titik lebur rendah, sifat viskoelastik, dan muatan elektrostatis serbuk polimer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menerapkan aturan desain paling penting agar komponen MIM cepat di-<em>debinding</em>, bebas <em>sink mark</em>, dan minim distorsi.</p>
+  <p>Menjelaskan tantangan khusus penanganan, penggilingan, dan pengaliran serbuk polimer mikro. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketebalan dinding optimal: 1,5-6 mm.</li>
-    <li>Hindari perubahan ketebalan mendadak (gunakan transisi landai atau <em>coring</em>).</li>
-    <li>Batas dinding tertipis praktis: ~0,4-0,8 mm (tergantung panjang aliran).</li>
-    <li>Gunakan rusuk (<em>ribs</em>) penguat sebagai pengganti pelat tebal masif.</li>
+    <li>Densitas polimer jauh lebih rendah (~0,9 sampai 1,4 g/cm^3 vs ~8,0 g/cm^3 untuk baja).</li>
+    <li>Massa partikel sangat ringan sehingga mudah mengapung, berdebu, dan terganggu muatan elektrostatis.</li>
+    <li>Polimer bersifat ulet dan viskoelastik di suhu ruang sehingga sulit dihancurkan dengan gilingan mekanis biasa.</li>
+    <li>Konduktivitas termal rendah dan sensitivitas tinggi terhadap oksidasi termal serta penyerapan air.</li>
+    <li>Keuntungan: temperatur pemrosesan jauh lebih rendah (~100-400 derajat C).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyeragamkan ketebalan dinding sekaligus mengurangi massa adalah langkah paling cepat untuk memangkas harga bahan <em>feedstock</em> dan memperpendek waktu tunggu di tungku.</p>
+  <p>Viskoelastisitas, elektrostatis, higroskopisitas (penyerapan air), massa jenis rendah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan rusuk: tebal rusuk sebaiknya sekitar <code>50-75%</code> dari ketebalan dinding utama agar tidak memicu <em>sink mark</em> di sisi sebaliknya.</p>
+  <p>Langkah pencegahan penyimpanan: simpan serbuk higroskopis (seperti PA12/PA6) dalam wadah kedap udara berpengering dan kendalikan kelembapan relatif ruangan untuk menghindari gumpalan elektrostatis dan degradasi hidrolisis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengubah blok dudukan pejal tebal 12 mm menjadi rangka berdinding 3 mm dengan rusuk penguat menghemat hingga 50% massa baja sekaligus memangkas waktu <em>debinding</em> hingga seperempatnya. Latihan: berapa kisaran ketebalan dinding paling ideal untuk desain komponen MIM? Jawaban: sekitar 1,5 hingga 6 mm.</p>
+  <p>Contoh: serbuk poliamida 12 (PA12) memiliki densitas curah sangat ringan sekitar 0,40 sampai 0,50 g/cm^3, membuat partikel di bawah 20 mikrometer sangat mudah lengket pada dinding corong akibat gaya elektrostatis. Latihan: sebutkan dua alasan mengapa ball milling suhu ruang yang berhasil pada logam sering gagal pada termoplastik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Aturan praktis desain umum.</p>
+  <p>Tidak membahas mekanisme pemrosesan pencetakan 3D/AM (milik Buku 14 Teknik Produksi dan Manufaktur).</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan fisika difusi <em>debinding</em> Bab 6 ke dalam gambar CAD. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 10]</p>
+  <p>Pembuka Bagian 2 buku (Bab 11-16) setelah Bagian 1 MIM tuntas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang blok logam pejal tebal untuk MIM tanpa mempertimbangkan fitur pengosongan (<em>coring out</em>).</p>
-</details>
-<details>
-<summary><h3>B. Menempatkan Garis Belah (Parting Line), Gate, dan Ejector</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.B: Memahami dampak posisi garis cetakan dan titik masuk <em>feedstock</em> terhadap tampilan akhir dan kekuatan mekanis. Batas: Hanya aturan DFM dasar.</p>
+  <p>Menggunakan metode penanganan dan pengayakan serbuk logam berat secara langsung tanpa mitigasi elektrostatis pada polimer.</p>
+  </details>
+  <details>
+  <summary><h3>B. Keluarga polimer mikro utama: PA12, PA11, PEEK, PE, dan PP</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan sifat dasar termal dan mekanis kandidat utama serbuk polimer fungsional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami dampak posisi garis cetakan dan titik masuk <em>feedstock</em> terhadap tampilan akhir dan kekuatan mekanis.</p>
+  <p>Membedakan polimer semikristalin dari amorf serta jendela pemrosesan khas tiap jenis. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letakkan <em>parting line</em> di tepi tersembunyi atau bidang lurus sederhana agar cetakan murah.</li>
-    <li>Posisikan <em>gate</em> pada dinding paling tebal agar <em>packing pressure</em> efektif.</li>
-    <li>Hindari bekas <em>gate</em> dan <em>ejector pin</em> di permukaan penyegel atau estetika utama.</li>
-    <li>Beri sudut kemiringan (<em>draft angle</em>) 0,5°-2° agar mudah keluar dari cetakan.</li>
+    <li>PA12 (Nylon 12): paling populer untuk pelapisan fungsional dan bahan baku PBF berkat jendela sinter lebar dan daya alir baik.</li>
+    <li>PA11: berbasis hayati (minyak jarak), ketangguhan impak tinggi dan tahan gesekan.</li>
+    <li>PEEK: polimer kinerja ultra-tinggi (titik lebur ~343 derajat C) tahan bahan kimia dan panas ekstrem.</li>
+    <li>PE (LDPE/HDPE) dan PP: serbuk ekonomis untuk pelapisan anti-korosi pipa dan tangki (powder coating/rotomolding).</li>
+    <li>Serbuk termoset (epoksi, poliester): dipakai khusus pada pelapisan cat bubuk elektrostatis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Posisi <em>gate</em> yang tepat mengalirkan tekanan tahan hingga ke inti dinding paling tebal dan menghindarkan <em>void</em> tersembunyi.</p>
+  <p>Polimer semikristalin vs amorf, PA12, PEEK, titik lebur (T_m), titik kristalisasi (T_c).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan <em>draft angle</em>: permukaan luar/dalam vertikal diberi kemiringan tipis (~0,5°-1°) kecuali di fitur pendek yang memakai mekanisme <em>slider</em>.</p>
+  <p>Kriteria evaluasi termal: ukur T_m (puncak leleh) dan T_c (puncak kristalisasi) dengan DSC; semakin lebar jarak (T_m - T_c) disebut jendela sintering (sintering window), semakin mudah polimer diproses serbuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>bracket</em> MIM yang memiliki bekas <em>gate</em> di permukaan bantalan akan membutuhkan biaya gerinda tambahan; memindahkannya ke sisi belakang yang bebas menghilangkan operasi ekstra tersebut. Latihan: di bagian ketebalan mana sebaiknya <em>gate</em> cetakan MIM ditempatkan? Jawaban: di bagian penampang yang paling tebal agar aliran <em>packing</em> efektif mencegah <em>void</em>.</p>
+  <p>Contoh: PA12 berkualitas tinggi memiliki selisih antara awal pelelehan dan kristalisasi (sintering window) sekitar 25 sampai 30 derajat C (terukur ~29 derajat C pada studi TIPS modern), jauh lebih mudah dikendalikan dibanding PP yang sempit. Latihan: sebutkan perbedaan sifat ketahanan panas antara PP dan PEEK.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya aturan DFM dasar.</p>
+  <p>Tidak mengulas kimia reaksi polimerisasi monomer awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan prinsip cetak injeksi Bab 5 ke tahap perancangan cetakan. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 6]</p>
+  <p>Prasyarat pemilihan metode produksi serbuk di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Meminta seluruh permukaan luar sebuah komponen memiliki sudut tegak lurus 0° tanpa <em>draft angle</em>.</p>
-</details>
-<details>
-<summary><h3>C. Radius Fillet, Penghapusan Sudut Tajam, dan Bidang Dudukan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.C: Menggunakan radius <em>fillet</em> dan satu bidang rata untuk menekan risiko retak, keausan cetakan, dan biaya <em>setter</em> khusus. Batas: Hanya panduan DFM umum.</p>
+  <p>Menganggap semua polimer termoplastik memiliki jendela pelelehan-kristalisasi yang sama lebarnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Aplikasi 1: Serbuk polimer untuk pelapisan permukaan (powder coating)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan syarat ukuran, daya lekat elektrostatis, dan perataan leleh serbuk polimer pelapis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menggunakan radius <em>fillet</em> dan satu bidang rata untuk menekan risiko retak, keausan cetakan, dan biaya <em>setter</em> khusus.</p>
+  <p>Membedakan kebutuhan serbuk untuk cat bubuk elektrostatis tipis vs pelapisan celup fluidized bed tebal. (Groover, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Berikan radius <em>fillet</em> minimal <code>0,25-0,5 mm</code> di setiap sudut dalam agar aliran mulus.</li>
-    <li>Hindari tepi pisau tipis (<em>feather edge</em>) yang mudah patah saat <em>brown part</em>.</li>
-    <li>Sediakan satu bidang alas datar stabil untuk diletakkan langsung di atas pelat <em>setter</em>.</li>
-    <li>Periksa agar pusat massa komponen tidak miring saat menyusut.</li>
+    <li>Pelapisan elektrostatis tipis (~50-100 mikrometer): memakai partikel halus ~20-60 mikrometer (epoksi, poliester, akrilik).</li>
+    <li>Pelapisan fluidized bed tebal (~250-1000 mikrometer): memakai partikel lebih kasar ~100-300 mikrometer (PA12, PE, PVC).</li>
+    <li>Tuntutan utama: distribusi ukuran sempit agar ketebalan film merata dan bebas efek kulit jeruk.</li>
+    <li>Partikel terlalu halus (debu di bawah 10 mikrometer) menurunkan efisiensi penyemprotan dan mengganggu kesehatan.</li>
+    <li>Aplikasi nyata: pipa air tahan korosi, rangka sepeda, keranjang baja, dan peralatan listrik.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sudut dalam yang tajam menahan aliran <em>feedstock</em>, memicu <em>powder-binder separation</em>, dan menciptakan titik awal retak pada <em>green part</em> maupun produk jadi.</p>
+  <p>Powder coating elektrostatis, fluidized bed coating, ketebalan film kering (DFT).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip ekonomis: komponen dengan 1 sisi datar = biaya <em>setter</em> minimum; komponen tanpa sisi datar = wajib <em>custom ceramic setter</em>.</p>
+  <p>Evaluasi ukuran: pilih rentang 20-60 mikrometer bila menargetkan lapisan estetis tipis halus; pilih rentang 100-300 mikrometer untuk pelapisan mekanis tebal pelindung korosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menambahkan radius <code>0,5 mm</code> pada akar pasak MIM langsung menggandakan kekuatan patahnya dan mencegah retak rambut saat <em>ejection</em>. Latihan: sebutkan dua keuntungan teknis memberi satu sisi bidang datar pada komponen MIM. Jawaban: stabil di atas pelat tungku datar standar dan tidak memerlukan <em>custom ceramic setter</em> yang mahal.</p>
+  <p>Contoh: pelapisan serbuk PA12 pada gagang perkakas dan pipa baja kelautan menciptakan selubung kedap air tahan abrasi tanpa memerlukan pelarut cat VOC berbahaya. Latihan: sebutkan satu kerugian teknis apabila serbuk pelapis mengandung terlalu banyak fraksi debu di bawah 10 mikrometer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya panduan DFM umum.</p>
+  <p>Tidak membahas desain bilik semprot dan oven curing pabrik cat.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman <em>setter</em> dari Bab 8.D. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 10]</p>
+  <p>Aplikasi langsung serbuk polimer sesuai Batas Cakupan buku.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merancang sudut siku dalam 0 mm tajam di gambar CAD.</p>
-</details>
-<details>
-<summary><h3>D. Merancang Ulir, Lubang, Knurling, dan Logo Timbul</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.D: Mengetahui fitur detail 3D apa yang bisa langsung dicetak gratis oleh MIM dan mana yang lebih aman diselesaikan belakangan. Batas: Hanya panduan fitur umum.</p>
+  <p>Mengira ukuran partikel untuk pelapisan cat bubuk tipis identik dengan ukuran bahan baku rotomolding kasar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Aplikasi 2: Syarat serbuk polimer sebagai bahan baku AM (tanpa proses AM)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum daftar properti bahan baku yang harus dimiliki serbuk agar siap digunakan pada mesin pencetakan berbasis serbuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengetahui fitur detail 3D apa yang bisa langsung dicetak gratis oleh MIM dan mana yang lebih aman diselesaikan belakangan.</p>
+  <p>Menjelaskan hubungan antara bentuk sferis, distribusi 40-80 mikrometer, dan lebar jendela termal terhadap kesiapan bahan. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ulir luar: mudah dicetak langsung (umumnya <em>thread</em> dibelah sedikit rata di garis belah agar tak macet).</li>
-    <li>Ulir dalam: butuh mekanisme <em>unscrewing core</em> mahal; pertimbangkan <em>tapping</em> sekunder bila kecil.</li>
-    <li>Lubang silang/slot: hindari sudut terlalu dekat tepi luar (&lt;1,5 mm dinding tipis).</li>
-    <li>Logo, nomor seri, dan <em>knurling</em> timbul: sangat murah ditambahkan di rongga cetakan.</li>
+    <li>Ukuran partikel ideal umumnya di kisaran 40 sampai 80 mikrometer (D_50 ~50-60 mikrometer).</li>
+    <li>Bentuk mendekati sferis (roundness mendekati 1) agar serbuk mudah menyebar rata membentuk lapisan tipis.</li>
+    <li>Jendela sintering DSC lebar guna mencegah pelengkungan dini (warpage) dan memudahkan peleburan merata.</li>
+    <li>Stabilitas termal baik sehingga serbuk sisa yang dipanaskan lama dapat didaur ulang (refresh rate).</li>
+    <li>Catatan batas: tata cara pencetakan laser dan parameter mesin AM dibahas penuh di Buku 14 Teknik Produksi dan Manufaktur.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keajaiban terbesar MIM adalah kemampuan menambahkan fitur rumit seperti <em>knurling</em>, logo timbul, atau chamfer tanpa menambah biaya per unit komponen sesudah cetakan dibuat.</p>
+  <p>Sintering window DSC, kerapatan lapisan sebar (spread density), kebulatan (sphericity).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan lubang <em>as-sintered</em>: toleransi <code>±0,3-0,5%</code>; untuk pasak presisi <em>press-fit</em>, sisakan daging untuk <em>reaming</em>.</p>
+  <p>Daftar syarat bahan: cek D_50 (~50-60 mikrometer), kurva DSC bebas tumpang tindih T_m-T_c, rasio Hausner rendah (kurang dari 1,25), dan kadar air rendah sebelum pengemasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menambahkan teks nomor seri timbul setinggi <code>0,15 mm</code> di permukaan samping tuas MIM sepenuhnya gratis selama operasi produksi, berbeda jauh dengan biaya <em>laser marking</em> satu per satu. Latihan: mengapa ulir dalam kecil sering lebih ekonomis dibuat lewat <em>tapping</em> sekunder daripada dicetak langsung MIM? Jawaban: karena mencetak ulir dalam memerlukan mekanisme <em>unscrewing core</em> yang membuat cetakan jauh lebih mahal dan lambat.</p>
+  <p>Contoh: serbuk PA12 hasil presipitasi TIPS memiliki diameter rata-rata sekitar 55 mikrometer dan jendela sintering ~29 derajat C sehingga memenuhi syarat bahan baku standar industri. Latihan: jelaskan mengapa bentuk partikel bersudut tajam (angular) dari penggilingan biasa sering gagal disebar rata menjadi lapisan 100 mikrometer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya panduan fitur umum.</p>
+  <p>Tidak mengulas parameter daya laser, kecepatan scan, maupun desain printer 3D (Buku 14 Teknik Produksi dan Manufaktur).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aturan fitur praktis sebelum studi kasus aplikasi di Bab 15. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 10]</p>
+  <p>Penjelasan sifat bahan yang diminta eksplisit pada Batas Cakupan awal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencantumkan ulir dalam M2 berpresisi kelas tinggi untuk dicetak langsung <em>as-sintered</em> tanpa evaluasi biaya cetakan.</p>
-</details>
-<details>
-<summary><h3>E. Daftar Periksa DFM Sebelum Mengirim File CAD ke Pemasok</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Merangkum 5 titik pengecekan cepat sebelum berkas 3D (<code>STEP</code>) dikirim untuk penawaran harga (<em>RFQ</em>). Batas: Penutup Bab 14.</p>
+  <p>Mengira sembarang serbuk plastik hasil gilingan kasar langsung dapat dipakai sebagai bahan baku AM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan perbandingan spesifikasi serbuk MIM vs serbuk polimer</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan perbedaan angka kunci antara kedua jenis serbuk yang dibahas dalam buku ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum 5 titik pengecekan cepat sebelum berkas 3D (<code>STEP</code>) dikirim untuk penawaran harga (<em>RFQ</em>).</p>
+  <p>Membandingkan diameter D_50, densitas, bentuk ideal, dan metode uji alir kedua serbuk. (Callister dan Rethwisch, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1. Berat total komponen (&lt;100 g ideal) dan dinding seragam (1,5-6 mm).</li>
-    <li>2. Radius <em>fillet</em> sudah dipasang di sudut dalam dan bebas dinding super tipis.</li>
-    <li>3. Toleransi kritis dipisahkan dari toleransi umum (<code>±0,3-0,5%</code>).</li>
-    <li>4. Volume tahunan memadai (>10.000 unit/tahun) dan kelas material jelas (<code>MPIF 35</code>).</li>
+    <li>Serbuk MIM: D_50 ~5-15 mikrometer, densitas 4,5-8,0 g/cm^3 (atau lebih), bentuk bulat/campuran.</li>
+    <li>Serbuk polimer coating/AM: D_50 ~20-80 mikrometer (coating tebal 100-300), densitas 0,9-1,4 g/cm^3.</li>
+    <li>Kedua keluarga sama-sama peka terhadap kelembapan, distribusi ukuran, dan kontaminasi permukaan.</li>
+    <li>Metode uji serupa: difraksi laser PSD, SEM morfologi, rasio Hausner, dan analisis termal (TGA/DSC).</li>
+    <li>Kesamaan konsep: 'bentuk dan ukuran partikel menentukan keberhasilan seluruh proses hilir'.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Berkas gambar yang sudah mengikuti daftar periksa DFM selalu menerima penawaran harga lebih cepat, lebih murah, dan bebas revisi berulang.</p>
+  <p>Perbandingan PSD, morfologi, densitas, dan sifat alir lintas disiplin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahan wajib di RFQ: cantumkan <strong>estimasi volume per tahun</strong>, <strong>lingkungan korosi</strong>, dan <strong>fitur wajib <em>flat/datum</strong></em>.</p>
+  <p>Gunakan perbandingan ini sebagai acuan cepat saat berpindah dari laboratorium metalurgi serbuk menuju laboratorium serbuk polimer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menandai tiga dimensi kritis saja dari total 25 dimensi pada gambar teknik membantu pabrik MIM mengoptimalkan cetakan tanpa menaikkan biaya inspeksi secara berlebihan. Latihan: informasi non-geometris apa yang paling penting disertakan saat meminta penawaran harga MIM? Jawaban: estimasi volume produksi tahunan, standar material, dan batas toleransi fitur kritis.</p>
+  <p>Contoh: meskipun ukuran partikel serbuk PA12 (55 mikrometer) sekitar 5 kali lebih besar dari serbuk MIM 316L (10 mikrometer), keduanya sama-sama mengutamakan kebulatan tinggi agar dapat mengalir dan menumpuk rapat. Latihan: sebutkan dua instrumen laboratorium yang dapat dipakai menguji kedua jenis serbuk tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 14.</p>
+  <p>Menutup pengantar Bagian 2 sebelum masuk rincian teknik produksi serbuk polimer di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menuju aplikasi nyata lintas industri pada Bab 15. [Rujukan: Heaney (2012), Bab 3; German & Bose (1997), Bab 1]</p>
+  <p>Menjaga keterkaitan konseptual utuh antara Bagian 1 (MIM) dan Bagian 2 (Serbuk Polimer).</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengirim model 3D tanpa informasi volume produksi dan hanya menulis 'baja tahan karat'.</p>
-</details>
+  <p>Mencampuradukkan batas ukuran ideal partikel MIM (sub-20 mikrometer) dengan batas ideal serbuk PA12 AM (40-80 mikrometer).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Aplikasi Industri MIM dan Posisi terhadap Cetak 3D Logam</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 mencakup 5 subbab (A s.d. E) dengan fokus pada Aplikasi Industri MIM dan Posisi terhadap Cetak 3D Logam: Mempelajari mengapa sektor medis menjadi salah satu pengguna terbesar MIM berkat presisi mikro dan kehalusan permukaan <code>316L</code>/<code>17-4PH</code> hingga Melatih perhitungan sederhana <em>break-even point</em> antara biaya cetakan awal MIM dan biaya per unit yang jauh lebih rendah dibanding CNC.</p>
-<details>
-<summary><h3>A. Medis dan Kedokteran Gigi: Braket Ortodontik dan Alat Bedah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.A: Mempelajari mengapa sektor medis menjadi salah satu pengguna terbesar MIM berkat presisi mikro dan kehalusan permukaan <code>316L</code>/<code>17-4PH</code>. Batas: Tidak membahas regulasi sertifikasi FDA/CE secara rinci.</p>
+<summary><h2>Bab 12: Metode Produksi Serbuk Polimer Mikro</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas empat metode utama memproduksi serbuk polimer halus: penggilingan kriogenik, presipitasi termal (TIPS), pengeringan semprot, dan emulsifikasi sferoidisasi.</p>
+  <details>
+  <summary><h3>A. Penggilingan kriogenik (cryogenic grinding) dengan nitrogen cair</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana pendinginan di bawah suhu transisi gelas (T_g) mengubah polimer ulet menjadi getas agar mudah dihancurkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari mengapa sektor medis menjadi salah satu pengguna terbesar MIM berkat presisi mikro dan kehalusan permukaan <code>316L</code>/<code>17-4PH</code>.</p>
+  <p>Menjelaskan keuntungan universalitas bahan dan kelemahan bentuk partikel bersudut tajam (angular) hasil gilingan. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Braket ortodontik (<em>orthodontic brackets</em>): sangat kecil (&lt;0,5 g), sudut rumit, jutaan unit/tahun.</li>
-    <li>Instrumen bedah laparoskopi dan penjepit mikro berbahan <code>17-4PH</code> atau <code>420</code>.</li>
-    <li>Implan kecil <code>Ti-6Al-4V</code> (dilengkapi HIP untuk kelelahan maksimum).</li>
-    <li>Kewajiban biokompatibilitas dan <em>passivation/electropolishing</em> ketat.</li>
+    <li>Pada suhu ruang, polimer termoplastik melunak/meleleh akibat panas gesekan penggilingan.</li>
+    <li>Dengan menyuntikkan nitrogen cair (-196 derajat C), suhu turun di bawah T_g sehingga rantai polimer membeku rapuh.</li>
+    <li>Mesin pin mill atau impact mill menghancurkan pelet getas menjadi serbuk halus.</li>
+    <li>Kelebihan: cocok untuk hampir semua polimer (PE, PP, PA, PEEK, karet) dan bebas pelarut kimia.</li>
+    <li>Kelemahan: bentuk partikel bersudut tajam/tidak teratur sehingga alir serbuk lebih buruk dari bentuk sferis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Industri medis memilih MIM karena hampir tidak mungkin mengerjakan jutaan braket gigi mungil dengan CNC secara ekonomis tanpa mengorbankan kehalusan sudut.</p>
+  <p>Penggilingan kriogenik, suhu transisi gelas (T_g), nitrogen cair (-196 derajat C), partikel angular.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Material utama medis: <code>MIM-316L</code>, <code>MIM-17-4PH</code>, <code>MIM-420</code>, dan <code>Ti-6Al-4V</code> (ASTM F2885).</p>
+  <p>Langkah kontrol proses: pastikan suhu di zona giling selalu terjaga minimal 20-30 derajat C di bawah T_g polimer target dan lakukan pengayakan lanjutan untuk membuang partikel terlalu kasar maupun debu halus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu set braket gigi modern berisi 20 keping kecil berlekuk ultra-presisi yang hampir seluruhnya lahir dari teknologi MIM dengan toleransi puluhan mikrometer. Latihan: mengapa <em>electropolishing</em> sering dilakukan pada komponen medis <code>316L</code> hasil MIM? Jawaban: untuk menghaluskan permukaan mikroskopis sekaligus menguatkan lapisan pasif tahan korosi di dalam tubuh.</p>
+  <p>Contoh: polietilena (T_g sangat rendah di bawah -100 derajat C) hanya dapat digiling ekonomis menjadi serbuk halus untuk rotomolding atau pelapisan melalui bantuan pendinginan nitrogen cair. Latihan: sebutkan alasan utama mengapa ball milling suhu ruang merusak struktur kimia polimer seperti PEEK.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas regulasi sertifikasi FDA/CE secara rinci.</p>
+  <p>Tidak membahas rancangan mekanis mesin penukar kalor kriogenik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan penerapan nyata material Bab 10. [Rujukan: Heaney (2012), Bab 14; German & Bose (1997), Bab 1]</p>
+  <p>Metode mekanis paling umum dibandingkan metode kimiawi Subbab 12B-12D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan <code>316L</code> MIM tanpa kontrol residu karbon dan tanpa uji <em>passivation</em> untuk peralatan medis.</p>
-</details>
-<details>
-<summary><h3>B. Elektronik Konsumen: Engsel Ponsel, Jam Tangan, dan Konektor</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.B: Mengenal ledakan pasar MIM di sektor <em>consumer electronics</em> yang menuntut ratusan juta komponen mungil dengan tampilan mewah. Batas: Tinjauan aplikasi industri.</p>
+  <p>Mengira semua serbuk hasil penggilingan kriogenik otomatis berbentuk bulat dan memiliki daya alir maksimum.</p>
+  </details>
+  <details>
+  <summary><h3>B. Presipitasi dan pemisahan fasa terinduksi termal (TIPS)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rute industri terpopuler penghasil serbuk PA12 berdistribusi sempit dan berbentuk hampir bulat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal ledakan pasar MIM di sektor <em>consumer electronics</em> yang menuntut ratusan juta komponen mungil dengan tampilan mewah.</p>
+  <p>Menguraikan tahap pelarutan suhu-tekanan tinggi diikuti pendinginan terkendali untuk nukleasi mikrosfer. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Engsel ponsel lipat (<em>foldable phone hinge</em>) dari <code>17-4PH</code> berkekuatan sangat tinggi.</li>
-    <li>Bingkai kamera, rangka jam tangan pintar, dan konektor presisi serat optik.</li>
-    <li>Pemberat getar paduan tungsten berat (<code>W-Ni-Fe</code>).</li>
-    <li>Tuntutan kosmetik tinggi (<em>mirror polish</em>, PVD hitam/emas).</li>
+    <li>Polimer (terutama PA12) dilarutkan dalam pelarut organik (misalnya etanol) pada suhu dan tekanan tinggi.</li>
+    <li>Saat temperatur diturunkan perlahan, kelarutan turun sehingga terjadi pemisahan fasa (nukleasi mikrosfer padat).</li>
+    <li>Kecepatan pendinginan dan pengadukan mengatur tepat diameter rata-rata (misalnya ~55 mikrometer) dan lebar distribusi.</li>
+    <li>Partikel disaring, dicuci, dan dikeringkan menjadi serbuk bulat-kentang (potato-shaped) berdaya alir unggul.</li>
+    <li>Kelemahan: biaya peralatan autoklaf mahal dan terbatas pada polimer yang larut dalam pelarut aman.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kemampuan MIM mencetak bentuk ultra-kompleks dalam skala jutaan unit per bulan dengan <em>surface finish</em> mulus menjadikannya tulang punggung perangkat elektronik tipis masa kini.</p>
+  <p>TIPS (Thermally Induced Phase Separation), nukleasi presipitasi, autoklaf pelarut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus pabrik elektronik sangat cepat: pengembangan cetakan dalam hitungan minggu dengan kontrol <em>batch</em> ultra-ketat.</p>
+  <p>Aturan kontrol ukuran: pengadukan dan laju pendinginan lebih cepat cenderung memperbanyak inti sehingga mengecilkan diameter rata-rata serbuk; pendinginan lebih lambat menumbuhkan partikel lebih besar dan kristalinitas tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah engsel ponsel lipat modern mengandung puluhan komponen logam mini MIM yang harus tahan lebih dari 200.000 kali buka-tutup tanpa longgar. Latihan: mengapa paduan tungsten berat dipilih untuk beban motor getar mini? Jawaban: karena massa jenisnya sangat tinggi (~18 g/cm³) sehingga muat dalam ruang ponsel yang sangat sempit.</p>
+  <p>Contoh: metode presipitasi TIPS merupakan tulang punggung pembuatan serbuk PA12 komersial yang mencapai ukuran rata-rata ~55 mikrometer dengan jendela sintering lebar (~29 derajat C). Latihan: sebutkan satu keunggulan morfologi dan satu tantangan biaya dari metode TIPS dibanding gilingan kriogenik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tinjauan aplikasi industri.</p>
+  <p>Tidak merinci formulasi paten pelarut bertekanan tinggi pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan opsi <em>finishing</em> Bab 12.D dengan produk konsumen nyata. [Rujukan: Heaney (2012), Bab 14; German & Bose (1997), Bab 1]</p>
+  <p>Pembanding kimiawi utama terhadap penggilingan Subbab 12A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan kerentanan bekas <em>gate</em> pada komponen kosmetik elektronik yang akan dipoles cermin.</p>
-</details>
-<details>
-<summary><h3>C. Otomotif, Senjata Ringan, dan Mekanisme Kunci Presisi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.C: Mempelajari aplikasi mekanis berbeban dinamis yang memanfaatkan penghematan biaya perakitan melalui penyatuan komponen (<em>part consolidation</em>). Batas: Tinjauan aplikasi industri.</p>
+  <p>Menganggap metode TIPS dapat langsung diterapkan dengan mudah pada semua polimer tahan pelarut ekstrem.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengeringan semprot (spray drying) dari larutan polimer</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pembentukan tetesan mikro oleh atomizer yang mengering cepat menjadi partikel bulat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mempelajari aplikasi mekanis berbeban dinamis yang memanfaatkan penghematan biaya perakitan melalui penyatuan komponen (<em>part consolidation</em>).</p>
+  <p>Menilai kelebihan kebulatan tinggi terhadap risiko terbentuknya partikel berongga (hollow) atau terlalu halus. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Otomotif: komponen <em>turbocharger</em> (<em>vanes/nozzle</em>), injektor bahan bakar, sensor ABS, <em>lock mechanism</em>.</li>
-    <li>Senjata ringan (<em>firearms</em>): pelatuk (<em>trigger</em>), <em>hammer</em>, <em>safety latch</em>, <em>sight</em> dari <code>4605</code>/<code>17-4PH</code>.</li>
-    <li>Kunci pintu cerdas (<em>smart lock</em>): cam dan tuas <code>Fe-2Ni</code>.</li>
-    <li>Konsep <em>part consolidation</em>: menggabungkan 3-5 bagian kecil menjadi 1 tembakan MIM.</li>
+    <li>Larutan polimer encer disemprotkan menjadi kabut tetesan halus ke dalam ruang udara/gas panas.</li>
+    <li>Pelarut menguap cepat dalam hitungan detik meninggalkan partikel polimer berbentuk mendekati sferis.</li>
+    <li>Sangat baik menjaga struktur kimia polimer sensitif panas tanpa kerusakan geser mekanis.</li>
+    <li>Kelemahan: sering menghasilkan partikel sangat halus (di bawah 20 mikrometer) atau berongga/cangkang tipis.</li>
+    <li>Cocok untuk mikrokapsul, pelapisan khusus, atau komposit polimer-nanopartikel.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen <em>variable geometry turbocharger</em> (VGT) berbahan baja tahan panas adalah bukti kemampuan MIM bertahan di suhu gas buang ekstrem sekaligus diproduksi massal.</p>
+  <p>Spray drying, atomizer, partikel berongga (hollow spheres), konsentrasi larutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Penghematan biaya terbesar sering bukan dari bahan mentah, melainkan dari penghapusan baut, pengelasan, dan jam kerja perakitan manual.</p>
+  <p>Optimasi sederhana: naikkan konsentrasi padatan larutan bila aman secara viskositas untuk mengurangi rongga dalam partikel dan memperbesar ukuran kering akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengganti perakitan 3 keping pelat yang dilas menjadi 1 komponen tunggal MIM menghilangkan risiko retak las sekaligus mempercepat jalur perakitan. Latihan: apa makna konsep <em>part consolidation</em> dalam desain MIM? Jawaban: menggabungkan beberapa komponen terpisah menjadi satu bentuk terpadu yang langsung dicetak sekali tembak.</p>
+  <p>Contoh: pada uji coba polimer kinerja tinggi seperti polysulfone (PSU), spray drying berhasil mempertahankan kestabilan termal namun menghasilkan partikel yang cenderung terlalu kecil dibanding target PBF sehingga butuh pengelompokan ulang. Latihan: sebutkan dua cacat morfologi khas yang perlu dikendalikan pada spray drying.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tinjauan aplikasi industri.</p>
+  <p>Tidak membahas pemodelan penguapan tetesan fluida CFD.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep baja paduan Bab 10.B. [Rujukan: Heaney (2012), Bab 14; German & Bose (1997), Bab 1]</p>
+  <p>Melengkapi rute produksi kimiawi Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya membandingkan harga 1 keping MIM terhadap 1 keping bahan mentah lama tanpa menghitung biaya perakitan yang hilang.</p>
-</details>
-<details>
-<summary><h3>D. Perbandingan MIM vs Metal Binder Jetting (3D Printing)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.D: Menjelaskan hubungan erat dan perbedaan ekonomi antara MIM (cetakan injeksi) dan <em>Metal Binder Jetting</em> (cetak 3D yang sama-sama di-<em>debind</em> dan di-<em>sinter</em>). Batas: Tidak membahas <em>laser powder bed fusion</em> (LPBF) secara rinci.</p>
+  <p>Mengira seluruh partikel bulat hasil spray drying pasti padat penuh di bagian dalamnya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Emulsifikasi leleh dan sferoidisasi termal pasca-giling</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara mengubah serbuk kasar bersudut tajam hasil gilingan menjadi bola-bola mulus melalui tegangan permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan hubungan erat dan perbedaan ekonomi antara MIM (cetakan injeksi) dan <em>Metal Binder Jetting</em> (cetak 3D yang sama-sama di-<em>debind</em> dan di-<em>sinter</em>).</p>
+  <p>Menguraikan proses pemanasan singkat serbuk di dalam cairan pembawa tak bercampur atau aliran gas panas. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesamaan: keduanya memakai serbuk logam halus (&lt;20-30 $\mu$m), membentuk <em>green part</em>, lalu melalui <em>debinding</em> & <em>sintering</em>.</li>
-    <li>Perbedaan utama: MIM memakai cetakan baja (biaya awal tinggi, biaya/unit sangat murah); <em>Binder Jetting</em> tanpa cetakan (fleksibel untuk prototipe dan volume kecil-menengah).</li>
-    <li>Keunggulan <em>Binder Jetting</em>: bentuk dalam rongga bebas total tanpa garis belah atau <em>draft angle</em>.</li>
-    <li>Keunggulan MIM: kepadatan awal <em>green</em> lebih merata, permukaan lebih halus, dan biaya per unit jauh lebih rendah di atas ~10.000 unit/tahun.</li>
+    <li>Serbuk angular hasil gilingan didispersikan dalam media pembawa (seperti minyak panas atau gas panas) di atas titik lebur polimer.</li>
+    <li>Tegangan antarmuka secara alami menarik sudut-sudut tajam membentuk bola setimbang (spheroidization).</li>
+    <li>Pendinginan cepat membekukan kembali bola mulus dengan rasio kebulatan mendekati 1.</li>
+    <li>Cocok diterapkan ulang pada berbagai termoplastik (PA12, PP, LDPE, PS) maupun bahan daur ulang.</li>
+    <li>Keterbatasan: perlu tahap pencucian media pembawa dan pencegahan penggumpalan antar-tetesan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teknologi <em>Metal Binder Jetting</em> lahir sebagai sepupu digital dari MIM: meminjam seluruh ilmu tungku <em>sintering</em> MIM namun mengganti cetakan baja dengan kepala cetak <em>inkjet</em>.</p>
+  <p>Sferoidisasi termal, tegangan antarmuka, pembulatan partikel (roundness), emulsifikasi leleh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Titik impas ekonomi kasar: <code>prototipe / 100-5.000 unit</code> -> <em>Binder Jetting</em> / SLS; <code>&gt;10.000-100.000+ unit</code> -> MIM.</p>
+  <p>Syarat sukses: pastikan fraksi volume serbuk di dalam cairan cukup encer dan diaduk terukur agar partikel leleh tidak menyatu menjadi gumpalan besar (coalescence).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah perusahaan sering membuat 50 prototipe fungsional memakai <em>Metal Binder Jetting</em> untuk diuji lapangan dulu, lalu begitu desain terkunci untuk produksi 200.000 unit/tahun langsung berpindah ke cetakan MIM. Latihan: apa kesamaan tahap akhir antara MIM dan <em>Metal Binder Jetting</em>? Jawaban: keduanya sama-sama membutuhkan tahap <em>debinding</em> dan <em>sintering</em> suhu tinggi untuk memadatkan komponen.</p>
+  <p>Contoh: teknik pembulatan partikel di dalam minyak panas terbukti mampu menyulap serbuk angular limbah PA12 menjadi mikrosfer bulat bersih berdaya alir tinggi untuk digunakan kembali. Latihan: jelaskan gaya fisik utama yang mendorong perubahan bentuk bersudut tajam menjadi bola saat partikel dilelehkan singkat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas <em>laser powder bed fusion</em> (LPBF) secara rinci.</p>
+  <p>Tidak mencakup desain reaktor penyemprotan termal plasma industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teknologi klasik MIM ke tren manufaktur aditif modern. [Rujukan: German (2016), Bab 11; Heaney (2012), Bab 14]</p>
+  <p>Solusi pelengkap bagi kelemahan morfologi penggilingan kriogenik Subbab 12A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira <em>Metal Binder Jetting</em> tidak mengalami penyusutan <em>sintering</em> seperti MIM.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan Kelayakan Ekonomi: Menghitung Titik Impas MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 15.E: Melatih perhitungan sederhana <em>break-even point</em> antara biaya cetakan awal MIM dan biaya per unit yang jauh lebih rendah dibanding CNC. Batas: Angka mata uang bersifat contoh ilustratif perhitungan.</p>
+  <p>Membiarkan partikel leleh berdekatan tanpa pengadukan atau jarak aman sehingga menggumpal menjadi balok padat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Matriks perbandingan keempat metode produksi serbuk polimer</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan keunggulan, keterbatasan, ukuran tipikal, dan bentuk partikel dari semua metode di Bab 12.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih perhitungan sederhana <em>break-even point</em> antara biaya cetakan awal MIM dan biaya per unit yang jauh lebih rendah dibanding CNC.</p>
+  <p>Memilih jalur produksi paling ekonomis dan tepat guna sesuai jenis polimer dan aplikasi target. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Biaya total CNC: $C_{\text{CNC}}(N) = c_{\text{CNC}} \cdot N$ (biaya awal kecil, biaya per unit tinggi).</li>
-    <li>Biaya total MIM: $C_{\text{MIM}}(N) = C_{\text{mold}} + c_{\text{MIM}} \cdot N$.</li>
-    <li>Titik impas: $N_{\text{BEP}} = C_{\text{mold}} / (c_{\text{CNC}} - c_{\text{MIM}})$.</li>
-    <li>Faktor pengungkit: kerumitan bentuk memperbesar selisih $(c_{\text{CNC}} - c_{\text{MIM}})$.</li>
+    <li>Kriogenik: hampir semua polimer, ukuran lebar, bentuk angular, biaya menengah-rendah.</li>
+    <li>TIPS/presipitasi: terbatas polimer larut (seperti PA12), ukuran sempit ~55 mikrometer, bentuk bulat-kentang, biaya tinggi.</li>
+    <li>Spray drying: polimer larut encer, ukuran sangat halus, bentuk bulat (risiko berongga), cocok aplikasi khusus.</li>
+    <li>Sferoidisasi/emulsifikasi: pasca-proses serbuk giling, kebulatan mendekati 1, butuh pencucian/pemisahan.</li>
+    <li>Setiap metode umumnya diakhiri tahap pengayakan/klasifikasi udara (air classification).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu rumus titik impas lima detik langsung menjawab apakah proyek sebuah komponen layak ditanamkan modal cetakan MIM atau cukup dikerjakan mesin CNC.</p>
+  <p>Air classification, matriks seleksi metode, trade-off bentuk vs biaya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh: bila cetakan MIM seharga <code>USD 20.000</code>, biaya per unit MIM <code>USD 2</code>, dan biaya CNC <code>USD 7</code>, maka $N_{\text{BEP}} = 20.000 / (7 - 2) = 4.000$ unit.</p>
+  <p>Panduan pilihan cepat: untuk pelapisan murah PP/PE, pilih gilingan kriogenik; untuk PA12 presisi tinggi berdaya alir terbaik, pilih TIPS; untuk memperbaiki alir serbuk daur ulang, tambahkan sferoidisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di bawah 4.000 unit, CNC lebih murah; di atas 4.000 unit (misal 50.000 unit/tahun), MIM menghemat $(50.000 \times 5) - 20.000 = 230.000$ dolar! Latihan: hitung $N_{\text{BEP}}$ jika cetakan MIM <code>USD 30.000</code>, CNC <code>USD 10/unit</code>, dan MIM <code>USD 4/unit</code>. Jawaban: $30.000 / (10 - 4) = 5.000$ unit.</p>
+  <p>Contoh: memadukan penggilingan kriogenik + sferoidisasi termal merupakan strategi hibrida cerdas untuk menghasilkan serbuk polimer kinerja tinggi yang sulit dilarutkan dengan pelarut organik. Latihan: pilih satu metode produksi paling tepat bila Anda harus membuat serbuk pelapisan PE ekonomis berdiameter 150 mikrometer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Angka mata uang bersifat contoh ilustratif perhitungan.</p>
+  <p>Menutup bab produksi serbuk sebelum masuk karakterisasi dan sifat alir di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dengan kemampuan pengambilan keputusan bisnis-teknik. [Rujukan: Heaney (2012), Bab 1; German & Bose (1997), Bab 1]</p>
+  <p>Peta jalan utuh metode pembuatan Bagian 2 buku.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih MIM hanya untuk pesanan 200 unit tanpa menghitung pengembalian modal cetakan (<em>amortization</em>).</p>
-</details>
+  <p>Menggunakan satu metode tunggal untuk seluruh keluarga polimer dan seluruh target ukuran partikel.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Latihan Hitung Terpadu Proses MIM</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 mencakup 5 subbab (A s.d. E) dengan fokus pada Latihan Hitung Terpadu Proses MIM: Melatih konversi dua arah antara persen volume ($\phi$) dan persen massa serbuk logam di dalam <em>feedstock</em> hingga Menganalisis laporan singkat satu <em>batch</em> <code>MIM-17-4PH</code> yang keluar bengkok, kusam kehijauan, dan menyusut 18% padahal target 15%.</p>
-<details>
-<summary><h3>A. Latihan 1: Menghitung Fraksi Massa dan Solids Loading</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.A: Melatih konversi dua arah antara persen volume ($\phi$) dan persen massa serbuk logam di dalam <em>feedstock</em>. Batas: Asumsi bebas rongga udara dalam <em>green part</em>.</p>
+<summary><h2>Bab 13: Karakterisasi Morfologi, Termal, dan Sifat Alir Serbuk Polimer</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan alat ukur dan metrik kritis untuk memvalidasi mutu serbuk polimer mikro sebelum dikirim ke pengguna akhir.</p>
+  <details>
+  <summary><h3>A. Distribusi ukuran partikel (PSD): D10, D50, D90, dan Span</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi lebar sebaran ukuran serbuk menggunakan difraksi laser untuk mengendalikan konsistensi proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih konversi dua arah antara persen volume ($\phi$) dan persen massa serbuk logam di dalam <em>feedstock</em>.</p>
+  <p>Menghitung parameter Span dan menafsirkan dampak ekor partikel halus maupun kasar terhadap sifat alir. (ASM International, 2015).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Diketahui serbuk baja tahan karat $\rho_m = 7{,}95\text{ g/cm}^3$ dan <em>binder</em> $\rho_b = 0{,}95\text{ g/cm}^3$.</li>
-    <li>Hitung persen massa serbuk logam pada $\phi = 0{,}62$ (62% vol).</li>
-    <li>Hitung densitas <em>green part</em> teoretis ($\rho_{\text{green}}$).</li>
-    <li>Jelaskan dampak bila nilai $\phi$ turun ke 0,55.</li>
+    <li>D_10, D_50 (median), dan D_90 menyatakan persentil volume kumulatif diameter partikel.</li>
+    <li>Parameter Span = (D_90 - D_10) / D_50 mengukur seberapa lebar distribusi ukuran.</li>
+    <li>Span kecil (mendekati 0,5-0,8) menandakan distribusi sempit yang sangat stabil alirannya.</li>
+    <li>Terlalu banyak partikel halus (ekor D_10 kecil di bawah 15 mikrometer) memicu kohesi dan gumpalan elektrostatis.</li>
+    <li>Partikel terlalu besar (ekor D_90 tinggi) merusak kehalusan lapisan coating tipis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan konversi volume ke massa saat menimbang resep di lantai pencampuran akan langsung merusak viskositas dan ukuran akhir produk.</p>
+  <p>PSD (Particle Size Distribution), D_10/D_50/D_90, Span = (D_90 - D_10) / D_50.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus: $\rho_{\text{green}} = \phi \rho_m + (1 - \phi) \rho_b$; $w_m = (\phi \rho_m) / \rho_{\text{green}}$.</p>
+  <p>Rumus cepat lebar distribusi: hitung Span = (D_90 - D_10) / D_50. Pastikan kedua jenis sampel (kering maupun suspensi) diuji tanpa gumpalan aglomerat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $\phi = 0{,}62$: $\rho_{\text{green}} = 0{,}62(7{,}95) + 0{,}38(0{,}95) = 4{,}929 + 0{,}361 = 5{,}29\text{ g/cm}^3$, dan $w_m = 4{,}929/5{,}29 = 93{,}2\%$ massa. Latihan: hitung massa <em>binder</em> dalam 100 kg <em>feedstock</em> tersebut. Jawaban: sekitar 6,8 kg <em>binder</em>.</p>
+  <p>Contoh: serbuk PA12 dengan D_10 = 38 mikrometer, D_50 = 55 mikrometer, dan D_90 = 72 mikrometer memiliki Span = (72 - 38) / 55 = 0,62 (sangat sempit dan seragam). Latihan: hitung nilai Span bila D_10 = 20 mikrometer, D_50 = 55 mikrometer, dan D_90 = 100 mikrometer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi bebas rongga udara dalam <em>green part</em>.</p>
+  <p>Tidak menguraikan teori hamburan cahaya Mie difraksi laser penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji kembali penguasaan Bab 4. [Rujukan: German & Bose (1997), Bab 3; Heaney (2012), Bab 5]</p>
+  <p>Alat ukur standar lintas serbuk MIM dan polimer.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menimbang 62 kg serbuk dan 38 kg <em>binder</em> karena menyamakan persen volume dengan persen massa.</p>
-</details>
-<details>
-<summary><h3>B. Latihan 2: Menghitung Shrinkage dan Ukuran Rongga Cetakan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Melatih penggunaan rumus <em>oversize factor</em> ($OSF$) dari $\phi$ dan target densitas <em>sintered</em>. Batas: Asumsi penyusutan seragam isotropik.</p>
+  <p>Hanya mencantumkan nilai rata-rata D_50 di lembar spesifikasi tanpa melaporkan D_10, D_90, atau Span.</p>
+  </details>
+  <details>
+  <summary><h3>B. Morfologi: kebulatan (circularity), rasio aspek, dan citra SEM</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur secara kuantitatif seberapa dekat bentuk partikel dengan bola sempurna.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih penggunaan rumus <em>oversize factor</em> ($OSF$) dari $\phi$ dan target densitas <em>sintered</em>.</p>
+  <p>Menghubungkan nilai circularity dan aspect ratio dengan kemampuan serbuk mengalir mulus di corong atau bilah penyebar. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Diketahui $\phi = 0{,}62$ dan target densitas relatif <em>sintered</em> $\rho_s = 0{,}97$.</li>
-    <li>Hitung penyusutan linier $Y = 1 - (\phi / \rho_s)^{1/3}$.</li>
-    <li>Hitung faktor pembesaran cetakan $OSF = 1 / (1 - Y)$.</li>
-    <li>Tentukan ukuran rongga cetakan untuk lubang akhir $15{,}00\text{ mm}$ dan panjang akhir $40{,}00\text{ mm}$.</li>
+    <li>Circularity (C) mengukur kesesuaian keliling partikel terhadap luasnya (C = 1 untuk lingkaran sempurna).</li>
+    <li>Aspect ratio membandingkan diameter terpendek terhadap terpanjang.</li>
+    <li>Partikel angular/serat memanjang memiliki circularity rendah dan mudah saling mengunci (interlocking).</li>
+    <li>Analisis citra dinamis (DIA) sanggup mengukur puluhan ribu partikel secara statistik otomatis.</li>
+    <li>Citra SEM dipakai untuk memeriksa tekstur permukaan halus vs retak mikro atau pori internal.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Latihan ini memastikan pembaca mampu memverifikasi angka desain rongga cetakan sebelum baja dipotong di mesin CNC.</p>
+  <p>Circularity (C = 4 pi A / P^2), aspect ratio, Dynamic Image Analysis (DIA).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hasil hitung: $\phi/\rho_s = 0{,}62/0{,}97 = 0{,}639$; $(0{,}639)^{1/3} = 0{,}861$; $Y = 13{,}9\%$; $OSF = 1{,}161$.</p>
+  <p>Aturan saringan visual: periksa minimal 2-3 perbesaran SEM (rendah untuk homogenitas sebaran, tinggi untuk melihat satelit dan kekasaran permukaan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk panjang $40{,}00\text{ mm}$, ukuran rongga cetakan $= 40{,}00 \times 1{,}161 = 46{,}44\text{ mm}$. Latihan: berapa ukuran inti cetakan (<em>core pin</em>) untuk menghasilkan lubang akhir berdiameter $15{,}00\text{ mm}$? Jawaban: $15{,}00 \times 1{,}161 = 17{,}42\text{ mm}$.</p>
+  <p>Contoh: partikel bola sempurna memiliki C = 1,0, serbuk PA12 TIPS umumnya berada di kisaran 0,85-0,95, sedangkan serbuk gilingan kriogenik kasar bisa turun ke kisaran 0,55-0,70. Latihan: sebutkan dua keuntungan bentuk partikel mendekati bulat bagi aplikasi penyebaran serbuk tipis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi penyusutan seragam isotropik.</p>
+  <p>Tidak membahas algoritma visi komputer segmentasi batas partikel.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 8.A. [Rujukan: German & Bose (1997), Bab 10; Heaney (2012), Bab 3]</p>
+  <p>Menvalidasi kualitas hasil metode produksi Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi ukuran rongga dengan $OSF$ atau mengurangi ukuran inti lubang bukannya memperbesarnya.</p>
-</details>
-<details>
-<summary><h3>C. Latihan 3: Menghitung Waktu Debinding Relatif Berdasarkan Tebal Dinding</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.C: Melatih intuisi efek kuadratik ketebalan dinding terhadap waktu <em>debinding</em> termal. Batas: Model difusi ideal 1D.</p>
+  <p>Menilai morfologi hanya dari satu foto SEM kecil yang berisi lima partikel saja.</p>
+  </details>
+  <details>
+  <summary><h3>C. Uji alir dinamis, sudut istirahat, dan rasio Hausner polimer</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi apakah serbuk mengalir bebas (free-flowing) atau lengket/kohesif dalam kondisi kerja nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih intuisi efek kuadratik ketebalan dinding terhadap waktu <em>debinding</em> termal.</p>
+  <p>Membedakan keterbatasan uji statis (angle of repose) terhadap uji reometer dinamis (avalanche angle). (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sebuah desain awal memiliki dinding tebal $6\text{ mm}$ dengan waktu <em>debinding</em> 24 jam.</li>
-    <li>Bila bagian tebal dilubangi (<em>coring</em>) sehingga dinding turun menjadi $3\text{ mm}$, hitung perkiraan waktu baru memakai hukum $t \propto h^2$.</li>
-    <li>Bandingkan efisiensi penghematan energi dan kapasitas tungku.</li>
-    <li>Hubungkan hasil ini dengan aturan DFM Bab 14.A.</li>
+    <li>Sudut istirahat (angle of repose): makin landai (di bawah ~30-35 derajat), makin baik daya alirnya.</li>
+    <li>Rasio Hausner di bawah ~1,25 menandakan alir baik; di atas 1,40 menandakan kohesif.</li>
+    <li>Pada kondisi nyata (penebaran bilah tipis atau fluidized bed), serbuk mengalami geser dinamis.</li>
+    <li>Reometer serbuk dinamis dan uji avalanche angle menangkap perilaku kohesi saat bergerak.</li>
+    <li>Aditif anti-gumpal sangat kecil (fumed silica nano 0,1-0,5%) sering ditambahkan untuk melancarkan alir.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung efek kuadratik membuktikan secara kuantitatif betapa besarnya penghematan biaya dari satu perubahan gambar sederhana di CAD.</p>
+  <p>Angle of repose, avalanche angle, flow aid (fumed silica), rasio Hausner.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio waktu: $t_2 / t_1 = (h_2 / h_1)^2 = (3/6)^2 = 0{,}25$.</p>
+  <p>Prosedur praktis: kombinasikan uji statis (rasio Hausner/Carr) dengan pengamatan aliran nyata melalui corong bergetar atau uji sel geser pada suhu mendekati kondisi aplikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memangkas ketebalan dari $6\text{ mm}$ menjadi $3\text{ mm}$ menurunkan waktu <em>debinding</em> termal dari 24 jam menjadi sekitar $6\text{ jam}$ saja (hemat 75% waktu!). Latihan: jika dinding dipertebal menjadi $9\text{ mm}$, kira-kira berapa jam waktu <em>debinding</em> dibandingkan dinding $6\text{ mm}$ (24 jam)? Jawaban: $(9/6)^2 \times 24 = 2{,}25 \times 24 = 54\text{ jam}$.</p>
+  <p>Contoh: penambahan hanya 0,2% berat silika nano hidrofobik pada serbuk pelapis polimer halus langsung menurunkan sudut longsoran dan mencegah penumpukan elektrostatis pada dinding nosel. Latihan: jelaskan mengapa kelembapan udara ruang penyimpanan dapat menaikkan rasio Hausner serbuk poliamida.</p>
   <h4>Batas Cakupan</h4>
-  <p>Model difusi ideal 1D.</p>
+  <p>Tidak mengulas rancangan mekanis sel geser anular suhu tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 1.D dan Bab 6. [Rujukan: German & Bose (1997), Bab 7; Heaney (2012), Bab 7]</p>
+  <p>Penerapan langsung konsep alir Bab 2C ke dunia serbuk polimer.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira menggandakan tebal dinding hanya menggandakan waktu <em>debinding</em> secara linear.</p>
-</details>
-<details>
-<summary><h3>D. Latihan 4: Menghitung Densitas Relatif Uji Archimedes</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.D: Melatih verifikasi kepadatan akhir komponen MIM pasca-<em>sintering</em> memakai data timbangan basah-kering. Batas: Abaikan koreksi suhu air kecil untuk latihan dasar.</p>
+  <p>Mengandalkan uji corong statis suhu ruang saja untuk memprediksi aliran serbuk panas di dalam mesin.</p>
+  </details>
+  <details>
+  <summary><h3>D. Analisis termal DSC dan TGA pada serbuk polimer</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan titik leleh, titik kristalisasi, jendela termal, serta temperatur awal dekomposisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melatih verifikasi kepadatan akhir komponen MIM pasca-<em>sintering</em> memakai data timbangan basah-kering.</p>
+  <p>Membaca kurva DSC untuk menghitung lebar jendela sintering dan kurva TGA untuk batas suhu aman. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sebuah komponen <code>MIM-316L</code> ($\rho_{\text{teoretis}} = 7{,}95\text{ g/cm}^3$) ditimbang di udara: $m_{\text{udara}} = 15{,}40\text{ g}$.</li>
-    <li>Ditimbang terendam dalam air ($\rho_{\text{air}} = 1{,}00\text{ g/cm}^3$): $m_{\text{air}} = 13{,}40\text{ g}$.</li>
-    <li>Hitung densitas ukur $\rho$ dan densitas relatif (%) komponen.</li>
-    <li>Tentukan apakah komponen lolos syarat pori tertutup ($\ge 95\%$).</li>
+    <li>DSC mengukur endoterm pelelehan (T_m onset/puncak) dan eksoterm kristalisasi (T_c onset/puncak).</li>
+    <li>Jendela sintering didefinisikan sebagai jarak temperatur di antara T_m onset dan T_c onset.</li>
+    <li>TGA melacak kehilangan massa terhadap suhu (mendeteksi kadar air awal dan titik degradasi rantai polimer).</li>
+    <li>Uji berulang memungkinkan pemantauan penuaan termal (thermal aging) pada serbuk daur ulang.</li>
+    <li>Keberadaan pengotor atau residu pelarut langsung terlihat sebagai penurunan massa tak wajar di bawah 200 derajat C.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji Archimedes murah, cepat, dan memberi gambaran menyeluruh seluruh volume komponen (bukan hanya permukaan luar).</p>
+  <p>DSC (T_m, T_c), sintering window, TGA (dekomposisi termal), kadar air.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus: $\rho = m_{\text{udara}} / (m_{\text{udara}} - m_{\text{air}}) = 15{,}40 / (15{,}40 - 13{,}40) = 7{,}70\text{ g/cm}^3$.</p>
+  <p>Langkah pembacaan DSC: jalankan siklus pemanasan-pendinginan pada laju konstan (misalnya 10 derajat C/menit) di bawah aliran nitrogen inert, lalu ukur jarak selisih antara onset leleh dan onset kristalisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Densitas relatif $= 7{,}70 / 7{,}95 = 96{,}9\%$ (lulus syarat pori tertutup dan sangat baik untuk <code>MIM-316L</code>). Latihan: berapa kira-kira persen sisa porositas total di dalam komponen tersebut? Jawaban: $100\% - 96{,}9\% = 3{,}1\%$.</p>
+  <p>Contoh: PA12 segar memiliki puncak leleh tajam sekitar 180-185 derajat C dan onset kristalisasi di sekitar 150 derajat C, menyisakan jendela operasi nyaman bagi peleburan seragam tanpa distorsi. Latihan: tafsirkan apa artinya bila puncak kristalisasi bergeser turun tajam dan massa TGA turun 2% pada suhu 100 derajat C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Abaikan koreksi suhu air kecil untuk latihan dasar.</p>
+  <p>Tidak membahas teknik modulasi MDSC tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 9.E dan Bab 11.D. [Rujukan: MPIF Standard 35 (2018); Heaney (2012), Bab 10]</p>
+  <p>Penghubung utama antara sifat fisik serbuk Bab 11 dan stabilitas kualitas produksi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa melapisi atau memastikan tidak ada gelembung udara menempel pada spesimen saat ditimbang di dalam air.</p>
-</details>
-<details>
-<summary><h3>E. Latihan 5: Diagnosis Kasus Kegagalan Lini Produksi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.E: Menganalisis laporan singkat satu <em>batch</em> <code>MIM-17-4PH</code> yang keluar bengkok, kusam kehijauan, dan menyusut 18% padahal target 15%. Batas: Skenario diagnostik terpadu.</p>
+  <p>Mengabaikan uji kelembapan TGA pada serbuk PA12 baru sebelum memasukkannya ke proses panas.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penuaan serbuk (aging), kelembapan, dan pengendalian daur ulang</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana paparan panas dan udara mengubah berat molekul serta sifat alir serbuk polimer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis laporan singkat satu <em>batch</em> <code>MIM-17-4PH</code> yang keluar bengkok, kusam kehijauan, dan menyusut 18% padahal target 15%.</p>
+  <p>Menyusun prosedur pencampuran serbuk segar dan bekas (refresh rate) agar kualitas lapisan/komponen tetap seragam. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gejala 1: penyusutan naik dari 15% ke 18% -> indikasi <em>solids loading</em> $\phi$ terlalu rendah (kelebihan <em>binder</em> atau <em>regrind</em> rusak).</li>
-    <li>Gejala 2: warna kusam kehijauan -> indikasi kebocoran oksigen/embun pada tungku <em>sintering</em>.</li>
-    <li>Gejala 3: komponen melengkung -> indikasi <em>setter</em> tidak rata atau <em>over-loading</em> gradien suhu.</li>
-    <li>Urutan pemeriksaan QC yang disarankan.</li>
+    <li>Pada poliamida (PA12), panas dan oksigen memicu sambung silang ringan dan kenaikan berat molekul (post-condensation).</li>
+    <li>Viskositas leleh meningkat sehingga permukaan hasil leburan menjadi kasar (efek orange peel).</li>
+    <li>Solusi industri: campur serbuk bekas dengan serbuk segar (refresh ratio tipikal 30-50% segar).</li>
+    <li>Pengendalian kelembapan gudang mutlak guna mencegah hidrolisis rantai polimer saat pemanasan.</li>
+    <li>Pantau indikator penuaan menggunakan uji indeks alir leleh (MVR/MFI) secara berkala.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menerapkan metode diagnosis tiga gejala sekaligus menunjukkan bahwa penguasaan proses MIM memungkinkan isolasi akar masalah secara cepat dan akurat.</p>
+  <p>Post-condensation aging, refresh rate, Melt Volume-Flow Rate (MVR), efek orange peel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rencana cek: (1) uji densitas/MFI pelet <em>feedstock</em>, (2) cek kebocoran & <em>dew point</em> tungku, (3) inspeksi kerataan pelat <em>setter</em>.</p>
+  <p>Aturan kendali rutin: ukur MVR batch campuran sebelum dipakai; bila angka MVR turun melewati batas spesifikasi bawah (viskositas naik tajam), tingkatkan porsi serbuk segar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Setiap satu gejala mengarah ke satu subsistem spesifik sehingga teknisi tidak membuang waktu membongkar cetakan yang sebenarnya masih baik. Latihan: dari ketiga gejala di atas, mana yang paling pasti menunjukkan kebocoran atmosfer tungku? Jawaban: perubahan warna permukaan <code>17-4PH</code> menjadi kusam kehijauan.</p>
+  <p>Contoh: serbuk PA12 yang terlalu banyak didaur ulang tanpa tambahan serbuk segar menunjukkan permukaan akhir kasar seperti kulit jeruk akibat naiknya viskositas leleh. Latihan: sebutkan perbedaan penyebab penuaan daur ulang antara feedstock MIM (penguapan lilin) dan serbuk PA12 (post-condensation).</p>
   <h4>Batas Cakupan</h4>
-  <p>Skenario diagnostik terpadu.</p>
+  <p>Detail manajemen siklus hidup printer 3D dibahas di Buku 14 Teknik Produksi dan Manufaktur.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 11 secara utuh. [Rujukan: Heaney (2012), Bab 9; German (2016), Bab 4]</p>
+  <p>Menutup bab karakterisasi serbuk polimer sebelum masuk keselamatan debu Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengompensasi semua gejala secara asal dengan mengubah suhu <em>sintering</em> saja.</p>
-</details>
+  <p>Menggunakan terus 100% serbuk polimer bekas yang sudah terpapar panas berulang kali tanpa uji MVR.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Kendali Mutu, Keselamatan Kerja, dan Lingkungan Pabrik MIM</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 mencakup 5 subbab (A s.d. E) dengan fokus pada Kendali Mutu, Keselamatan Kerja, dan Lingkungan Pabrik MIM: Menjelaskan risiko kesehatan pernapasan dan ledakan debu dari serbuk logam mikro (&lt;20 mikrometer) serta langkah proteksi wajib di area pencampuran hingga Merangkum daftar verifikasi akhir sebelum sebuah lini MIM beralih dari <em>pilot run</em> ke produksi massal penuh.</p>
-<details>
-<summary><h3>A. Bahaya Debu Logam Halus dan Pencegahan Ledakan Debu</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.A: Menjelaskan risiko kesehatan pernapasan dan ledakan debu dari serbuk logam mikro (&lt;20 mikrometer) serta langkah proteksi wajib di area pencampuran. Batas: Tidak membahas perhitungan standar NFPA 484 lengkap.</p>
+<summary><h2>Bab 14: Keselamatan Debu Mudah Meledak dan Penanganan Serbuk Halus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyoroti risiko keselamatan kritis yang berlaku lintas MIM dan serbuk polimer: ledakan awan debu, keracunan logam berat, dan bahaya uap pelarut.</p>
+  <details>
+  <summary><h3>A. Segi lima ledakan debu (dust explosion pentagon)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan lima syarat simultan agar debu halus polimer maupun logam reaktif dapat meledak hebat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan risiko kesehatan pernapasan dan ledakan debu dari serbuk logam mikro (&lt;20 mikrometer) serta langkah proteksi wajib di area pencampuran.</p>
+  <p>Menjelaskan parameter K_st, P_max, dan MIE untuk merancang sistem penanganan debu aman. (ASM International, 2015).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Serbuk logam sangat halus memiliki luas permukaan besar sehingga mudah tersulut percikan listrik statis.</li>
-    <li>Risiko tertinggi: serbuk reaktif seperti titanium, aluminium, dan magnesium.</li>
-    <li>Wajib pentanahan (<em>grounding</em>), ventilasi penyedot debu (<em>dust collector</em>), dan alat pelindung pernapasan (N95/respirator).</li>
-    <li>Larangan penggunaan penyedot debu rumah tangga biasa untuk membersihkan tumpahan serbuk logam.</li>
+    <li>Lima syarat: bahan bakar debu halus, oksigen, sumber nyala, dispersi awan debu, dan ruang tertutup.</li>
+    <li>Serbuk polimer halus (PA, PE, PP, epoksi) dan logam reaktif (Ti, Al, Mg) sangat rentan ledakan debu.</li>
+    <li>Parameter kunci: K_st (indeks kekerasan ledakan, bar m/s), P_max (tekanan puncak), dan MIE (energi nyala minimum).</li>
+    <li>Makin kecil ukuran partikel (luas permukaan besar), makin rendah MIE dan makin hebat ledakan.</li>
+    <li>Bunga api elektrostatis dari pakaian atau selang plastik sudah cukup memicu penyalaan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Area penimbangan dan pencampuran <em>feedstock</em> adalah zona paling berisiko di pabrik MIM karena serbuk masih kering dan bebas sebelum terkunci di dalam matriks <em>binder</em>.</p>
+  <p>Dust explosion pentagon, indeks K_st, P_max, Minimum Ignition Energy (MIE, mJ).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan keselamatan dasar: <code>grounding semua corong logam</code> + <code>hindari awan debu</code> + <code>ventilasi lokal</code> + <code>APAR Kelas D untuk logam reaktif</code>.</p>
+  <p>Langkah pencegahan utama: hilangkan salah satu sisi segi lima melalui pentanahan (grounding/bonding) anti-statis, pengumpulan debu basah/vakum bersertifikat ATEX, dan atmosfer inert (argon/nitrogen) untuk logam reaktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah pabrik MIM titanium memasang detektor percikan dan sistem pemadam khusus logam (Kelas D) serta membatasi jumlah serbuk kering terbuka di meja kerja. Latihan: jenis alat pemadam api kelas apa yang wajib tersedia untuk kebakaran serbuk logam reaktif seperti titanium? Jawaban: APAR Kelas D (bukan air atau busa biasa).</p>
+  <p>Contoh: debu titanium berukuran di bawah 20 mikrometer memiliki energi nyala minimum sangat rendah sehingga dilarang dihisap dengan penyedot debu rumah tangga biasa. Latihan: sebutkan lima unsur segi lima ledakan debu beserta satu cara memutus masing-masing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan standar NFPA 484 lengkap.</p>
+  <p>Tidak menggantikan pedoman hukum resmi NFPA 652/484 atau ATEX.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman risiko pemrosesan serbuk dari Bab 2 dan Bab 10.C. [Rujukan: Heaney (2012), Bab 2; German & Bose (1997), Bab 2]</p>
+  <p>Kewajiban keselamatan bagi pembaca yang menangani serbuk Bab 2 dan Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyiram tumpahan serbuk titanium terbakar memakai air sehingga justru memicu reaksi hidrogen eksplosif.</p>
-</details>
-<details>
-<summary><h3>B. Penanganan Aman Uap Pelarut dan Asam Katalitik</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.B: Memahami protokol keselamatan pada stasiun <em>solvent debinding</em> (heksana/heptana) dan <em>catalytic debinding</em> (uap asam nitrat). Batas: Hanya pengantar keselamatan proses umum.</p>
+  <p>Menyapukan tumpahan debu halus logam atau polimer dengan sapu kering hingga menerbangkan awan debu di dekat stopkontak.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penanganan serbuk logam beracun dan alat pelindung diri (APD)</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi bahaya kesehatan penghirupan partikel mikro (Ni, Co, Cr, Pb) di area pencampuran MIM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami protokol keselamatan pada stasiun <em>solvent debinding</em> (heksana/heptana) dan <em>catalytic debinding</em> (uap asam nitrat).</p>
+  <p>Menetapkan standar ventilasi lokal, respirator, dan kebersihan tempat kerja. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Solvent debinding</em>: tangki kedap uap, detektor gas mudah terbakar, dan sistem kondensor pemulihan tertutup.</li>
-    <li><em>Catalytic debinding</em>: ruang asam bertekanan sedikit negatif, <em>afterburner</em> pengurai gas formaldehida, dan sensor $\text{NO}_x$.</li>
-    <li>Penyimpanan limbah lilin dan pelarut bekas sesuai regulasi lingkungan.</li>
-    <li>Pemeriksaan segel pintu tungku sebelum setiap siklus dimulai.</li>
+    <li>Serbuk sub-20 mikrometer mudah masuk jauh ke saluran pernapasan bawah (alveoli).</li>
+    <li>Nikel, kobalt, dan kromium heksavalen berisiko alergi kulit maupun karsinogenik jangka panjang.</li>
+    <li>Wajib gunakan lemari asam/ekstraksi debu lokal (LEV) di area penimbangan dan pencampuran.</li>
+    <li>Penggunaan respirator P100/FFP3 sesuai penilaian risiko paparan debu udara.</li>
+    <li>Larangan makan, minum, dan membawa pulang pakaian kerja terkontaminasi debu logam.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian besar insiden pabrik MIM terjadi bukan pada suhu 1.350 °C, melainkan akibat kebocoran pelarut mudah terbakar atau uap asam korosif di area <em>debinding</em>.</p>
+  <p>Local Exhaust Ventilation (LEV), respirator P100/FFP3, paparan inhalasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip kontrol: <em>closed-loop recovery</em> + ventilasi <em>exhaust</em> + pembakar gas buang (<em>afterburner</em>).</p>
+  <p>Prosedur dasar: selalu timbang dan tuang serbuk logam kering di dalam ruang terventilasi negatif dan gunakan sarung tangan nitril untuk mencegah kontak kulit langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik otomotif berskala besar yang menjalankan <em>catalytic debinding</em> POM menghubungkan setiap tungku langsung ke <em>afterburner</em> yang membakar formaldehida menjadi $\text{CO}_2$ dan $\text{H}_2\text{O}$ aman. Latihan: gas berbahaya utama apa yang wajib diurai di <em>afterburner</em> pada proses <em>catalytic debinding</em> polimer POM? Jawaban: formaldehida (dan sisa uap asam nitrat).</p>
+  <p>Contoh: bengkel feedstock paduan CoCrMo memasang sistem filtrasi HEPA dan memantau kualitas udara berkala untuk menjaga kadar debu terhirup jauh di bawah ambang batas keselamatan. Latihan: sebutkan alasan mengapa masker kain biasa gagal melindungi pekerja dari serbuk sub-10 mikrometer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya pengantar keselamatan proses umum.</p>
+  <p>Bukan pengganti aturan keselamatan kerja resmi K3/OSHA.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi aspek operasional Bab 6. [Rujukan: Heaney (2012), Bab 7; German & Bose (1997), Bab 7]</p>
+  <p>Melengkapi aspek fisik keselamatan Subbab 14A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuka pintu tungku <em>catalytic debinding</em> sebelum siklus pembilasan gas inert (<em>purging</em>) selesai tuntas.</p>
-</details>
-<details>
-<summary><h3>C. Ketertelusuran Batch (Lot Traceability) dan Dokumentasi SPC</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.C: Menyusun alur pencatatan mutu dari nomor lot serbuk logam hingga pengiriman komponen jadi. Batas: Tidak membahas audit sistem mutu ISO secara mendalam.</p>
+  <p>Meremehkan debu baja tahan karat halus hanya karena tidak terasa berbau atau tajam.</p>
+  </details>
+  <details>
+  <summary><h3>C. Keselamatan proses debinding (pelarut, asam nitrat, dan gas buang)</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas bahaya kebakaran uap pelarut, korosi uap asam katalitik, dan gas formaldehida.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyusun alur pencatatan mutu dari nomor lot serbuk logam hingga pengiriman komponen jadi.</p>
+  <p>Menjelaskan sistem penangkapan dan pembakaran aman gas buang debinding. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tautkan nomor <em>lot</em> serbuk + <em>lot</em> <em>binder</em> -> <em>batch</em> <em>feedstock</em> -> tanggal cetak -> nomor siklus <em>sintering</em>.</li>
-    <li>Pemantauan grafik kendali (<em>control chart</em>) pada berat <em>green part</em> dan dimensi kritis <em>sintered</em>.</li>
-    <li>Penyimpanan sampel arsip (<em>retain sample</em>) untuk investigasi klaim pelanggan.</li>
-    <li>Sertifikasi mutu industri (ISO 9001, IATF 16949 otomotif, ISO 13485 medis).</li>
+    <li>Debinding pelarut (heksana/aseton): uap sangat mudah terbakar; tangki wajib tahan ledakan dan bersirkulasi tertutup.</li>
+    <li>Debinding katalitik: uap asam nitrat (HNO3) sangat korosif dan menghasilkan gas formaldehida beracun.</li>
+    <li>Wajib memiliki unit pembakar akhir (afterburner) untuk mengurai formaldehida sebelum dibuang ke udara.</li>
+    <li>Pada sintering hidrogen, detektor kebocoran H2 dan pembersihan awal gas inert (nitrogen purging) mutlak.</li>
+    <li>Penerapan prosedur lockout-tagout sebelum membuka pintu oven panas.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam produksi jutaan komponen mikro, ketertelusuran penuh memungkinkan pabrik mengisolasi satu <em>batch</em> bermasalah dalam hitungan menit tanpa menarik seluruh pengiriman bulanan.</p>
+  <p>Afterburner, nitrogen purging, detektor kebocoran H2, ruang tahan ledakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur jejak data: <code>Lot Serbuk</code> -> <code>Lot Feedstock</code> -> <code>ID Cetakan/Cavity</code> -> <code>Posisi Rak Tungku</code> -> <code>Laporan QC Akhir</code>.</p>
+  <p>Prosedur aman pembukaan oven: verifikasi temperatur sudah turun di bawah titik aman, selesaikan siklus bilas gas inert (purge), dan cek kadar oksigen/gas berbahaya sebelum operator membuka pintu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika satu <em>cavity</em> dari cetakan 8 <em>cavity</em> menghasilkan komponen sedikit kecil, penandaan <em>cavity ID</em> kecil di permukaan tersembunyi langsung menunjuk rongga mana yang perlu dikoreksi. Latihan: mengapa setiap rongga pada cetakan multi-<em>cavity</em> MIM sebaiknya diberi kode angka kecil? Jawaban: agar dimensi cacat bisa langsung dilacak ke nomor <em>cavity</em> spesifik.</p>
+  <p>Contoh: oven debinding katalitik modern selalu mengunci pintu secara elektronik selama masih terdeteksi uap asam nitrat atau gas pembakaran belum tuntas dibersihkan. Latihan: jelaskan mengapa tungku hidrogen wajib dibilas gas nitrogen terlebih dahulu sebelum memasukkan gas H2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas audit sistem mutu ISO secara mendalam.</p>
+  <p>Tidak mengulas rancangan kode listrik tahan ledakan Class I Div 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan QC di Bab 5, 8, dan 11 menjadi satu sistem pabrik utuh. [Rujukan: Heaney (2012), Bab 10; German & Bose (1997), Bab 10]</p>
+  <p>Terkait langsung dengan pengoperasian aman Bab 5 dan Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur komponen hasil dua siklus tungku berbeda dalam satu keranjang inspeksi tanpa label nomor <em>lot</em>.</p>
-</details>
-<details>
-<summary><h3>D. Efisiensi Energi Tungku Sintering dan Pengelolaan Limbah</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.D: Mengenal peluang efisiensi energi dan pengurangan limbah pada operasional pabrik MIM. Batas: Tinjauan efisiensi umum.</p>
+  <p>Membuka pintu oven debinding pelarut saat masih panas di dekat percikan listrik terbuka.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pencegahan oksidasi spontan (piroforik) pada serbuk halus reaktif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa serbuk logam tertentu dapat menyala sendiri di udara tanpa api luar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenal peluang efisiensi energi dan pengurangan limbah pada operasional pabrik MIM.</p>
+  <p>Menyusun aturan penyimpanan aman bersegel dan pemilihan pemadam kebakaran kelas D. (ASM International, 2015).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengisian rak tungku optimal (<em>packing efficiency</em>) tanpa menghambat aliran gas.</li>
-    <li>Pemanfaatan <em>regrind</em> <em>runner</em> secara disiplin (batas aman maks ~20-30%).</li>
-    <li>Daur ulang komponen <em>sintered</em> cacat sebagai skrap baja paduan bersih.</li>
-    <li>Pemilihan sistem <em>water-soluble</em> (PEG) untuk mengurangi jejak pelarut organik.</li>
+    <li>Serbuk titanium, zirkonium, dan beberapa paduan halus bersifat piroforik bila sangat kering dan murni.</li>
+    <li>Air biasa DILARANG untuk memadamkan kebakaran serbuk logam (bisa meledak akibat terurai menjadi gas H2).</li>
+    <li>Wajib menyediakan alat pemadam kebakaran Kelas D (serbuk pasir/grafit kering khusus logam).</li>
+    <li>Simpan serbuk reaktif dalam drum logam tertutup rapat di bawah atmosfer argon kering.</li>
+    <li>Pembuangan sisa debu logam harus dipasivasi terlebih dahulu sesuai aturan limbah B3.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tungku <em>sintering</em> vakum adalah konsumen listrik terbesar di pabrik MIM; setiap 10% peningkatan efisiensi muatan rak langsung memangkas biaya energi per unit.</p>
+  <p>Piroforik, pemadam Kelas D, larangan pemadam air.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi biaya energi: <code>kWh per kg komponen</code> = (energi total siklus) / (massa total komponen <em>sintered</em> dalam satu muatan).</p>
+  <p>Checklist tanggap darurat: pastikan seluruh operator area Ti/Al mengetahui lokasi pemadam Kelas D terdekat dan memahami larangan menyiram air pada bara api logam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengoptimalkan tinggi tumpukan rak keramik dari 4 lapis menjadi 6 lapis menurunkan biaya listrik per komponen hampir sepertiga sambil tetap menjaga keseragaman suhu. Latihan: sebutkan satu cara menekan limbah <em>feedstock</em> langsung di depan mesin cetak injeksi. Jawaban: menggiling dan mencampur ulang (<em>regrind</em>) <em>runner/sprue</em> bersih dalam rasio terkontrol (maks ~20-30%) bersama <em>virgin feedstock</em>.</p>
+  <p>Contoh: tumpukan tipis debu titanium di dalam kolektor debu yang teroksidasi lambat dapat memicu nyala spontan; kolektor basah (wet scrubber) atau inertisasi sering diwajibkan untuk serbuk reaktif. Latihan: jelaskan bahaya kimiawi bila seseorang menyiram air ke api serbuk magnesium atau titanium.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tinjauan efisiensi umum.</p>
+  <p>Tidak mencakup rincian peraturan transportasi udara IATA barang berbahaya.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perspektif lingkungan dan biaya manufaktur. [Rujukan: Heaney (2012), Bab 8; German (2016), Bab 4]</p>
+  <p>Menutup aspek keselamatan fisik bahan baku logam reaktif.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjalankan tungku <em>sintering</em> raksasa hanya terisi seperempat muatan secara rutin.</p>
-</details>
-<details>
-<summary><h3>E. Daftar Periksa Kesiapan Produksi Massal MIM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 17.E: Merangkum daftar verifikasi akhir sebelum sebuah lini MIM beralih dari <em>pilot run</em> ke produksi massal penuh. Batas: Penutup Bab 17.</p>
+  <p>Menempatkan tabung pemadam air atau busa biasa di dekat ruang pencampuran serbuk titanium.</p>
+  </details>
+  <details>
+  <summary><h3>E. Checklist audit keselamatan laboratorium dan lantai produksi serbuk</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun lima aturan emas keselamatan terpadu sebelum menjalankan eksperimen atau shift produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum daftar verifikasi akhir sebelum sebuah lini MIM beralih dari <em>pilot run</em> ke produksi massal penuh.</p>
+  <p>Memastikan pencegahan debu, ventilasi, grounding, dan kesiapan darurat terperiksa rutin. (ASM International, 2015).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1. <em>Feedstock</em> stabil (uji MFI, densitas, TGA, residu abu lulus).</li>
-    <li>2. Cetakan terkalibrasi (<em>trial batch</em> lolos $C_{pk} \ge 1{,}33$ pada dimensi kritis).</li>
-    <li>3. Profil <em>debinding</em> dan <em>sintering</em> terkunci dengan uji densitas Archimedes & warna bersih.</li>
-    <li>4. Protokol K3 debu/pelarut/asam dan ketertelusuran <em>lot</em> siap dijalankan.</li>
+    <li>1. Pastikan semua peralatan tuang, corong, dan kolektor terhubung pentanahan (grounding) kontinu.</li>
+    <li>2. Verifikasi fungsi ventilasi lokal (LEV) dan filter HEPA sebelum membuka wadah serbuk.</li>
+    <li>3. Pastikan APD lengkap (respirator, kacamata, sarung tangan, pakaian anti-statis) dipakai.</li>
+    <li>4. Periksa kesiapan sensor gas (O2/H2) dan alat pemadam Kelas D yang sesuai.</li>
+    <li>5. Simpan seluruh wadah serbuk tertutup rapat, kering, berlabel lengkap, dan jauh dari sumber panas.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Empat syarat gerbang ini memastikan transisi dari laboratorium ke pabrik berlangsung mulus tanpa kejutan cacat ribuan unit di minggu pertama.</p>
+  <p>Lima aturan emas, grounding kontinu, audit keselamatan rutin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan persetujuan: <code>FAI (First Article Inspection)</code> -> <code>Pilot Batch (500-2.000 unit)</code> -> <code>Mass Production Sign-Off</code>.</p>
+  <p>Jalankan checklist ini pada awal setiap shift atau saat memulai batch serbuk baru yang belum pernah diproses sebelumnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Melewati tahap <em>pilot batch</em> untuk mengejar jadwal peluncuran hampir selalu berujung pada biaya revisi cetakan berlipat ganda. Latihan: dokumen apa yang menjadi bukti kelulusan sampel pertama produksi sebelum masuk ke produksi massal? Jawaban: laporan <em>First Article Inspection</em> (FAI).</p>
+  <p>Contoh: banyak insiden ledakan kecil dapat dicegah hanya dengan memeriksa kontinuitas kabel grounding selang pengisap serbuk secara mingguan. Latihan: pilih satu risiko paling dominan pada proses penggilingan kriogenik serbuk PP dan tulis tindakan pencegahannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penutup Bab 17.</p>
+  <p>Ringkasan praktik baik umum, bukan manual K3 legal perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca menutup buku dengan glosarium akhir di Bab 18. [Rujukan: Heaney (2012), Bab 10; German & Bose (1997), Bab 10]</p>
+  <p>Menutup pembahasan keselamatan sebelum masuk bank soal terhitung Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung menekan tombol produksi ratusan ribu unit setelah hanya berhasil mencetak 3 sampel awal yang kebetulan baik.</p>
-</details>
+  <p>Menyimpan stok serbuk polimer mudah terbakar di atas rak yang berada tepat di samping tungku sintering.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Glosarium Cepat Istilah MIM dan Serbuk Polimer</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Glosarium Cepat Istilah MIM dan Serbuk Polimer: Merangkum istilah dasar alur fisik transformasi komponen MIM hingga Menutup Blueprint Buku 39 dan membuka pintu ke dunia metalurgi serbuk performa ekstrem pada Buku 40 dan 41.</p>
-<details>
-<summary><h3>A. Glosarium Wujud & Material: Feedstock, Green, Brown, Sintered</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.A: Merangkum istilah dasar alur fisik transformasi komponen MIM. Batas: Glosarium pengingat.</p>
+<summary><h2>Bab 15: Bank Soal Terhitung: Feedstock, Penyusutan, Debinding, dan Break-Even</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan soal hitungan lengkap yang menguji seluruh rumus kunci Bagian 1 (MIM) dan Bagian 2 (Serbuk Polimer).</p>
+  <details>
+  <summary><h3>A. Soal terhitung solids loading, rasio berat, dan tap density</h3></summary>
+  <p><strong>Catatan:</strong> Menguji konversi antara fraksi volume logam dan fraksi berat serta rasio Hausner serbuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum istilah dasar alur fisik transformasi komponen MIM.</p>
+  <p>Menghitung w_m, densitas feedstock teoretis, dan evaluasi daya alir awal. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Feedstock</em>: campuran homogen serbuk logam halus (&lt;20 $\mu$m) dan <em>binder</em> polimer dalam bentuk pelet.</li>
-    <li><em>Green part</em>: komponen langsung keluar cetakan injeksi (mengandung 100% <em>binder</em>).</li>
-    <li><em>Brown part</em>: komponen sesudah <em>debinding</em> primer (sangat rapuh, berpori).</li>
-    <li><em>Sintered part</em>: komponen akhir pasca-<em>sintering</em> (densitas 96-99%).</li>
+    <li>Konversi phi volume menjadi w_m berat logam.</li>
+    <li>Perhitungan densitas feedstock campuran: rho_f = phi rho_m + (1 - phi) rho_b.</li>
+    <li>Perhitungan rasio Hausner H = rho_t / rho_a.</li>
+    <li>Perhitungan persen tap density relatif terhadap densitas teoritis.</li>
+    <li>Konsistensi satuan g/cm^3 dan desimal fraksi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keempat istilah ini adalah bahasa wajib di setiap dokumen spesifikasi dan komunikasi pabrik MIM.</p>
+  <p>Solids loading (phi), densitas feedstock (rho_f), rasio Hausner (H).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur singkat: <code>Feedstock</code> -> <code>Green</code> -> <code>Brown</code> -> <code>Sintered</code>.</p>
+  <p>Rumus: rho_f = phi rho_m + (1 - phi) rho_b; w_m = (phi rho_m) / rho_f; H = rho_t / rho_a.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengetahui bedanya membantu menghindari salah perintah saat meminta sampel uji (<em>green</em> vs <em>sintered</em>). Latihan: wujud mana yang masih mengandung pengikat primer penuh? Jawaban: <em>green part</em>.</p>
+  <p>Soal: feedstock MIM memakai serbuk baja 17-4 PH (rho_m = 7,8 g/cm^3) dengan phi = 0,63 dan binder (rho_b = 0,98 g/cm^3). Hitung densitas feedstock rho_f dan fraksi berat logam w_m. Pembahasan: rho_f = (0,63 x 7,8) + (0,37 x 0,98) = 4,914 + 0,363 = 5,277 g/cm^3. Fraksi berat w_m = 4,914 / 5,277 = 0,931 (93,1% berat logam). Latihan: hitung ulang densitas feedstock bila phi turun menjadi 0,58.</p>
   <h4>Batas Cakupan</h4>
-  <p>Glosarium pengingat.</p>
+  <p>Asumsi tidak ada udara terjebak (porositas green part = 0%).</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 1-4. [Rujukan: German & Bose (1997), Bab 1; Heaney (2012), Bab 1]</p>
+  <p>Menguji penguasaan Bab 2C dan Bab 3A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar antara <em>brown part</em> (rapuh berpori) dan <em>sintered part</em> (padat kuat).</p>
-</details>
-<details>
-<summary><h3>B. Glosarium Proses: Debinding, Sintering, SLPS, dan HIP</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.B: Merangkum istilah proses termal utama yang memadatkan serbuk logam. Batas: Glosarium pengingat.</p>
+  <p>Mengalikan rata-rata sederhana antara 7,8 dan 0,98 tanpa pembobotan fraksi volume.</p>
+  </details>
+  <details>
+  <summary><h3>B. Soal terhitung penyusutan linier, oversize factor, dan toleransi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji perancangan dimensi rongga cetakan agar pasca-sintering tepat masuk ke spesifikasi gambar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum istilah proses termal utama yang memadatkan serbuk logam.</p>
+  <p>Menghitung nilai S, OF, dimensi cetakan L_mold, dan rentang toleransi as-sintered. (German dan Bose, 1997).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Debinding</em>: proses pembuangan pengikat polimer (pelarut, air, katalitik, atau termal).</li>
-    <li><em>Sintering</em>: pemanasan mendekati 80-90% $T_m$ agar serbuk menyatu lewat difusi padat.</li>
-    <li><em>SLPS</em>: <em>sintering</em> di sedikit atas suhu <em>solidus</em> agar fasa cair mikro mempercepat densifikasi.</li>
-    <li><em>HIP</em>: <em>Hot Isostatic Pressing</em>, penekanan gas argon panas untuk menutup pori sisa tertutup.</li>
+    <li>Rumus penyusutan linier teoretis: 1 - S = (phi / rho_rel)^(1/3).</li>
+    <li>Rumus faktor pembesaran: OF = 1 / (1 - S) = (rho_rel / phi)^(1/3).</li>
+    <li>Perhitungan ukuran rongga cetakan L_mold = OF x L_sinter.</li>
+    <li>Estimasi pita toleransi plus minus 0,3% sampai 0,5%.</li>
+    <li>Evaluasi kebutuhan operasi finishing sekunder.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan kombinasi proses termal menentukan densitas akhir, kekuatan lelah, dan biaya tiap komponen.</p>
+  <p>Susut linier (S), oversize factor (OF), toleransi linier (plus minus 0,3-0,5%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat HIP tanpa kapsul: pori sudah tertutup (>92-95% densitas).</p>
+  <p>Langkah kerja: hitung OF terlebih dahulu dengan akurasi minimal 4 desimal agar pembulatan tidak menggeser ukuran lubang kritis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Komponen medis paling kritis sering ditulis <code>MIM + HIP</code> pada catatan gambarnya. Latihan: metode <em>debinding</em> mana yang tercepat untuk sistem pengikat POM? Jawaban: <em>catalytic debinding</em>.</p>
+  <p>Soal: feedstock baja 316L (phi = 0,60) disinter hingga mencapai densitas relatif rho_rel = 0,97 (97% teoritis). Hitung susut linier S, oversize factor OF, dan diameter pin cetakan untuk lubang akhir 12,00 mm. Pembahasan: OF = (0,97 / 0,60)^(1/3) = (1,6167)^(1/3) = 1,1737. Susut linier S = 1 - (1/1,1737) = 0,148 (14,8%). Diameter pin cetakan = 12,00 x 1,1737 = 14,08 mm. Latihan: hitung pita toleransi as-sintered plus minus 0,4% pada dimensi akhir 12,00 mm tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Glosarium pengingat.</p>
+  <p>Asumsi penyusutan isotropik sempurna tanpa susut pendinginan cetakan tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 6-7. [Rujukan: German (2016), Bab 1; Heaney (2012), Bab 7-8]</p>
+  <p>Menguji penguasaan Bab 4B dan Bab 7A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan <em>sintering</em> dengan pengecoran lebur penuh.</p>
-</details>
-<details>
-<summary><h3>C. Glosarium Dimensi: Solids Loading, Shrinkage, OSF, Setter</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.C: Merangkum istilah perhitungan cetakan dan pengendalian ukuran akhir. Batas: Glosarium pengingat.</p>
+  <p>Mengalikan ukuran akhir dengan (1 + S) alih-alih membaginya dengan (1 - S).</p>
+  </details>
+  <details>
+  <summary><h3>C. Soal terhitung waktu debinding kuadratik dan % kehilangan massa</h3></summary>
+  <p><strong>Catatan:</strong> Menguji estimasi perubahan waktu debinding terhadap ketebalan dinding serta gerbang verifikasi massa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum istilah perhitungan cetakan dan pengendalian ukuran akhir.</p>
+  <p>Menghitung rasio waktu t_2/t_1 dan persen kehilangan binder primer %ML. (Heaney, 2012).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Solids loading</em> ($\phi$): fraksi volume serbuk logam di dalam <em>feedstock</em> (~58-65% vol).</li>
-    <li><em>Shrinkage</em> ($Y$): penyusutan linier dari <em>green</em> ke <em>sintered</em> (~15-20%).</li>
-    <li><em>Oversize Factor</em> ($OSF$): pengali pembesaran cetakan $= 1 / (1 - Y)$.</li>
-    <li><em>Setter</em>: pelat atau blok keramik penopang komponen di dalam tungku <em>sintering</em>.</li>
+    <li>Hukum skala ketebalan: t sebanding h^2.</li>
+    <li>Evaluasi dampak memperkecil tebal dinding (coring) terhadap kapasitas produksi.</li>
+    <li>Perhitungan %ML = (m_green - m_debound) / m_primary x 100%.</li>
+    <li>Penilaian kelayakan masuk tahap pemanasan sintering.</li>
+    <li>Koreksi massa total binder primer terhadap massa green part.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keempat istilah ini menghubungkan resep kimia <em>feedstock</em> dengan akurasi dimensi milimeter pada cetakan baja.</p>
+  <p>Skala t sebanding h^2, persen kehilangan massa (%ML).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek rumus: $OSF = (\rho_s / \phi)^{1/3}$.</p>
+  <p>Pastikan satuan massa konsisten (gram) dan bandingkan terhadap batas minimum aman 95% kehilangan pengisi primer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memeriksa angka $OSF$ bersama pemasok memastikan cetakan tidak pernah salah ukuran sejak hari pertama. Latihan: mengapa rongga cetakan selalu dibuat lebih besar daripada ukuran akhir? Jawaban: untuk mengompensasi penyusutan <em>sintering</em> sebesar ~15-20% linier.</p>
+  <p>Soal: komponen dinding tebal 2,5 mm tuntas didebind pelarut dalam 4 jam. Perkirakan waktu yang dibutuhkan jika ketebalan dinding naik menjadi 5,0 mm. Kemudian, jika green part 15,00 g mengandung 4,0% berat pengisi primer dan berat kering setelah perendaman 14,42 g, hitung %ML. Pembahasan: t_2 = 4 x (5,0/2,5)^2 = 16 jam. Massa pengisi primer = 0,04 x 15,00 = 0,60 g; kehilangan massa = 15,00 - 14,42 = 0,58 g; sehingga %ML = (0,58 / 0,60) x 100% = 96,7% (lulus). Latihan: hitung waktu debinding bila dinding berhasil ditipiskan menjadi 1,5 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Glosarium pengingat.</p>
+  <p>Asumsi suhu pelarut dan jenis binder identik.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 4 dan Bab 8. [Rujukan: German & Bose (1997), Bab 10; Heaney (2012), Bab 3]</p>
+  <p>Menguji penguasaan Bab 5B dan Bab 5D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung <em>oversize factor</em> sebagai $1 + Y$ alih-alih $1/(1-Y)$.</p>
-</details>
-<details>
-<summary><h3>D. Glosarium Polimer: Backbone, TGA, Powder Coating, SLS</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Merangkum istilah utama serbuk polimer baik sebagai <em>binder</em> maupun produk akhir. Batas: Glosarium pengingat.</p>
+  <p>Mengira waktu debinding naik linier dua kali lipat ketika ketebalan dinding digandakan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Soal terhitung titik impas ekonomi (break-even) MIM vs CNC</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kemampuan menentukan rute produksi termurah berdasarkan data investasi cetakan dan biaya per unit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum istilah utama serbuk polimer baik sebagai <em>binder</em> maupun produk akhir.</p>
+  <p>Menghitung volume impas Q* dan membandingkan total biaya pada volume tahunan tertentu. (Groover, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Backbone polymer</em>: pengikat sekunder (PP/PE/POM) yang menjaga bentuk selama <em>debinding</em> primer.</li>
-    <li><em>TGA</em>: uji kehilangan massa terhadap suhu untuk merancang jadwal <em>debinding</em>.</li>
-    <li><em>Powder coating</em>: pelapisan elektrostatik serbuk polimer yang dilebur dalam oven.</li>
-    <li><em>SLS</em>: cetak 3D <em>Selective Laser Sintering</em> berbasis serbuk polimer (misal PA12).</li>
+    <li>Rumus Q* = (F_MIM - F_CNC) / (V_CNC - V_MIM).</li>
+    <li>Perhitungan total biaya tahunan TC = F + V x Q.</li>
+    <li>Evaluasi sensitivitas apabila waktu siklus mesin CNC atau biaya cetakan berubah.</li>
+    <li>Keputusan rekomendasi rute manufaktur untuk skenario volume kecil vs besar.</li>
+    <li>Konsistensi satuan mata uang.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah ini menjembatani pemahaman antara polimer pengikat MIM dan teknologi serbuk polimer mandiri.</p>
+  <p>Break-even volume (Q*), total biaya (TC), biaya tetap (F), biaya variabel (V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Suhu kritis polimer: $T_g$ (transisi gelas) untuk penggilingan krio, $T_m$ (leleh) untuk proses cetak.</p>
+  <p>Susun persamaan total biaya kedua opsi terlebih dahulu, samakan TC_MIM = TC_CNC, lalu selesaikan untuk Q*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Membaca kurva TGA wajib dilakukan tiap kali mengganti jenis polimer pengikat baru. Latihan: polimer apa yang paling mendominasi cetak 3D SLS serbuk? Jawaban: poliamida 12 (PA12).</p>
+  <p>Soal: komponen pengait baja tahan karat membutuhkan investasi cetakan MIM sebesar USD 40.000 dengan biaya unit USD 1,80. Opsi pemesinan CNC hanya membutuhkan fixture USD 4.000 namun biaya unit USD 6,30. Hitung titik impas Q* dan total penghematan pada volume 25.000 unit. Pembahasan: Q* = (40.000 - 4.000) / (6,30 - 1,80) = 36.000 / 4,50 = 8.000 unit. Pada 25.000 unit: TC_CNC = 4.000 + 25.000(6,30) = USD 161.500; TC_MIM = 40.000 + 25.000(1,80) = USD 85.000 (hemat USD 76.500). Latihan: tentukan pilihan terbaik bila total kebutuhan sepanjang masa produk hanya 4.500 unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Glosarium pengingat.</p>
+  <p>Model sederhana tanpa menghitung biaya bunga atau suku bunga diskonto.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum Bab 3 dan Bab 13. [Rujukan: Callister & Rethwisch (2018), Bab 15; Heaney (2012), Bab 4]</p>
+  <p>Menguji penguasaan Bab 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira <em>powder coating</em> membutuhkan pelarut cair seperti cat semprot biasa.</p>
-</details>
-<details>
-<summary><h3>E. Jembatan ke Buku 40: Paduan Keras dan Tool Steel PM</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Menutup Blueprint Buku 39 dan membuka pintu ke dunia metalurgi serbuk performa ekstrem pada Buku 40 dan 41. Batas: Menutup keseluruhan Blueprint Buku 39.</p>
+  <p>Membandingkan biaya per unit saja tanpa memasukkan biaya tetap cetakan ke perhitungan volume rendah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Soal terhitung Span serbuk polimer dan studi kasus seleksi terpadu</h3></summary>
+  <p><strong>Catatan:</strong> Menguji perhitungan distribusi ukuran serbuk polimer mikro serta diagnosis sifat alir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menutup Blueprint Buku 39 dan membuka pintu ke dunia metalurgi serbuk performa ekstrem pada Buku 40 dan 41.</p>
+  <p>Menghitung Span dari data D_10/D_50/D_90 dan mendiagnosis penyebab cacat aliran lapisan. (Gibson dkk., 2021).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kaitan seri: MIM & serbuk polimer (Buku 39) -> Paduan keras WC-Co & Tool Steel PM (Buku 40) -> Superalloy nikel turbin (Buku 41).</li>
-    <li>Bagaimana konsep <em>liquid-phase sintering</em> dan HIP dari Buku 39 langsung dipakai pada produksi tungsten karbida dan baja perkakas PM.</li>
-    <li>Pratinjau perbedaan utama: dari geometri mungil kompleks (MIM) ke ketahanan aus ekstrem dan suhu tinggi.</li>
-    <li>Saran bacaan lanjutan MPIF dan ASM.</li>
+    <li>Rumus Span = (D_90 - D_10) / D_50.</li>
+    <li>Interpretasi apakah distribusi tergolong sempit atau lebar.</li>
+    <li>Perhitungan rasio Hausner serbuk polimer.</li>
+    <li>Koreksi komposisi serbuk segar/bekas dari sinyal MVR.</li>
+    <li>Pengambilan keputusan penerimaan lot bahan baku.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan menguasai <em>binder</em>, <em>debinding</em>, dan <em>sintering</em> padat pada Buku 39, pembaca siap memahami material terkeras (WC-Co) dan terkuat di suhu tinggi (superalloy nikel) pada dua buku berikutnya.</p>
+  <p>Span, rasio Hausner, MVR, refresh ratio.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur seri: <code>MIM (39)</code> -> <code>WC-Co &amp; Tool Steel PM (40)</code> -> <code>Superalloy Nikel (41)</code>.</p>
+  <p>Verifikasi seluruh satuan diameter serbuk (mikrometer) sama sebelum menghitung Span.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buku 40 berikutnya membahas bagaimana serbuk tungsten karbida disinter fasa cair bersama kobalt menjadi mata pahat industri yang memotong baja keras. Latihan: teknik <em>sintering</em> dari Buku 39 mana yang sangat dominan pada pembuatan tungsten karbida (WC-Co)? Jawaban: <em>liquid-phase sintering</em> (LPS).</p>
+  <p>Soal: serbuk PA12 untuk coating/AM memiliki D_10 = 32 mikrometer, D_50 = 56 mikrometer, dan D_90 = 80 mikrometer, dengan apparent density 0,43 g/cm^3 dan tap density 0,52 g/cm^3. Hitung Span dan rasio Hausner. Pembahasan: Span = (80 - 32) / 56 = 0,86 (cukup sempit dan baik). Rasio Hausner = 0,52 / 0,43 = 1,21 (alir baik di bawah 1,25). Latihan: tafsirkan pengaruh bila D_10 turun ke 10 mikrometer akibat terlalu banyak debu halus sisa gilingan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Menutup keseluruhan Blueprint Buku 39.</p>
+  <p>Tidak menyertakan korelasi statistik distribusi Weibull.</p>
   <h4>Keterkaitan</h4>
-  <p>Jembatan resmi menuju Blueprint Buku 40 dan Buku 41. [Rujukan: German (2016), Bab 7; Heaney (2012), Bab 1]</p>
+  <p>Menguji penguasaan Bab 13A dan Bab 13C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mempelajari paduan keras WC-Co tanpa memahami mekanisme <em>liquid-phase sintering</em> dan porositas sisa.</p>
-</details>
+  <p>Mengabaikan lonjakan rasio Hausner yang disebabkan kelembapan dan debu halus di bawah 15 mikrometer.</p>
+  </details>
 </details>
 
+<details>
+<summary><h2>Bab 16: Troubleshooting Cacat MIM dan Serbuk Polimer di Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan cepat diagnosis dan tindakan korektif terpadu dari bahan baku hingga komponen akhir.</p>
+  <details>
+  <summary><h3>A. Matriks gejala-penyebab-solusi cacat dimensi dan distorsi MIM</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan penyimpangan ukuran atau lengkungan dengan tahap spesifik penyebabnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menemukan akar masalah perbedaan penyusutan dan warpage secara sistematis. (Heaney, 2012).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dimensi meleset seragam ke semua arah: salah perhitungan OF atau variasi phi feedstock.</li>
+    <li>Lengkungan (warpage) di bagian bawah: gesekan pelat setter atau gradien suhu tungku.</li>
+    <li>Ujung komponen menyusut lebih besar daripada sekitar gate: powder-binder separation.</li>
+    <li>Penyimpangan berat antar-shot di atas 0,2%: kontrol tekanan packing tidak stabil.</li>
+    <li>Tindakan korektif wajib menguji satu variabel per kali (one-factor-at-a-time).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Warpage, gradien penyusutan, powder-binder separation, one-factor-at-a-time.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur diagnosis mundur: ukur berat green part terlebih dahulu; bila berat stabil namun ukuran sinter meleset, fokuskan pemeriksaan ke OF, solids loading, dan profil suhu tungku sintering.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: suatu lot bracket MIM tiba-tiba menyusut 1,2% lebih kecil secara merata di sumbu X, Y, dan Z sementara berat green part turun; akar masalah langsung mengarah pada kenaikan kadar binder feedstock batch baru. Latihan: sebutkan perbedaan tindakan perbaikan bila cacat terjadi hanya di satu sisi komponen (asimetris).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi desain mesin cetak injeksi baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Integrasi praktis Bab 3, Bab 4, dan Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengubah dimensi cetakan baja sebelum memverifikasi stabilitas feedstock dan berat green part.</p>
+  </details>
+  <details>
+  <summary><h3>B. Diagnosis cacat densitas rendah dan porositas berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Mencari penyebab kegagalan komponen mencapai target minimum 95% densitas teoritis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan penyebab porositas udara terjebak dari kegagalan difusi sintering. (German, 2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pori bulat kecil merata (lebih dari 5%): suhu sintering kurang tinggi atau waktu terlalu singkat.</li>
+    <li>Rongga besar tidak teratur di bagian tengah: void penyusutan injeksi akibat packing kurang.</li>
+    <li>Pori gelap berkumpul di batas butir: kadar oksigen permukaan terlalu tinggi atau atmosfer kurang reduktif.</li>
+    <li>Gelembung di dekat permukaan: gas sisa debinding tidak keluar tuntas.</li>
+    <li>Konfirmasi utama memakai metalografi potong melintang di zona tertebal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Void injeksi, under-sintering, oksida batas butir, gas terjebak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pemilahan: periksa X-ray green part sebelum sintering; jika rongga sudah ada di green part, perbaiki proses injeksi (bukan menaikkan suhu tungku).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kegagalan komponen 316L mencapai densitas 95% pada batch musim hujan dapat dilacak ke titik embun (dew point) atmosfer gas hidrogen yang terlalu tinggi sehingga menghambat reduksi oksida. Latihan: sebutkan dua cara membedakan void injeksi dari porositas sisa sintering di mikroskop.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas pemulihan HIP berbiaya tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung dari Bab 4D, Bab 5C, dan Bab 6A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan suhu sintering secara membabi buta untuk menutup void injeksi besar; hal tersebut hanya memicu distorsi atau grain coarsening.</p>
+  </details>
+  <details>
+  <summary><h3>C. Diagnosis anomali kekerasan dan komposisi karbon MIM</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penyebab komponen baja MIM berakhir terlalu lunak atau terlalu rapuh akibat selisih karbon.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyelidiki pengaruh residu binder, reduksi oksigen, dan dekarburisasi atmosfer tungku. (Heaney, 2012).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Terlalu keras/rapuh (baja 316L jadi tidak tahan korosi): residu karbon binder tidak terbuang bersih saat burnout.</li>
+    <li>Terlalu lunak (baja 4140/4605 gagal mengeras): kadar karbon habis bereaksi dengan oksigen serbuk atau uap air tungku.</li>
+    <li>Permukaan lebih lunak dari inti: dekarburisasi akibat atmosfer lembap selama sintering.</li>
+    <li>Verifikasi utama: uji kadar C/O/N akhir dengan analisis pembakaran (LECO).</li>
+    <li>Koreksi: sesuaikan laju sapuan gas pada rentang burnout atau kompensasi karbon grafit feedstock.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Residu karbon, dekarburisasi, analisis pembakaran LECO.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan kendali cepat: pada baja tahan karat 316L, jaga kadar karbon akhir di bawah 0,03% berat agar tahan korosi antarbutir; pantau LECO pada tiap perubahan batch binder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: komponen medis 316L MIM yang tiba-tiba menunjukkan bintik karat setelah uji pasivasi dapat dilacak ke residu karbon 0,08% akibat laju pemanasan burnout terlalu cepat. Latihan: sebutkan penyebab bila baja 4140 MIM memiliki inti keras tetapi kulit luar setebal 0,1 mm lunak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas perlakuan karburisasi ulang komponen jadi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan langsung Bab 2D dan Bab 5E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan pemasok serbuk tanpa memeriksa riwayat atmosfer tungku dan siklus burnout.</p>
+  </details>
+  <details>
+  <summary><h3>D. Troubleshooting alir dan cacat permukaan serbuk polimer</h3></summary>
+  <p><strong>Catatan:</strong> Menangani masalah klasik gumpalan, aliran tersendat, dan permukaan kulit jeruk pada serbuk polimer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih tindakan korektif cepat antara pengeringan, pengayakan, penambahan silika nano, atau refresh rate. (Gibson dkk., 2021).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aliran tersendat / bridging di hopper: kelembapan tinggi, elektrostatis, atau partikel terlalu halus.</li>
+    <li>Lapisan coating tidak rata / bintik: kontaminasi partikel kasar (ekor D_90 tinggi) atau gumpalan.</li>
+    <li>Permukaan kulit jeruk saat meleleh: viskositas terlalu tinggi akibat penuaan termal (MVR turun).</li>
+    <li>Tindakan cepat: keringkan serbuk, ayak ulang untuk membuang gumpalan, tambahkan 0,1-0,3% fumed silica bila perlu.</li>
+    <li>Untuk penuaan termal, tingkatkan rasio campuran serbuk segar (virgin refresh).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bridging hopper, aglomerasi elektrostatis, efek orange peel polimer.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur pemecahan masalah 3 langkah: (1) uji kelembapan dan keringkan serbuk terlebih dahulu; (2) periksa PSD (apakah ada gumpalan kasar atau debu berlebih); (3) periksa MVR terhadap batas bawah spesifikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gangguan macet aliran serbuk PA12 saat musim hujan sering selesai seketika hanya dengan menurunkan kelembapan ruang penyimpanan dan mengeringkan serbuk beberapa jam sebelum dipakai. Latihan: jelaskan mengapa menambah fumed silica tidak akan memperbaiki efek kulit jeruk yang disebabkan penuaan termal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas perbaikan mekanis bilah recoat printer 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan praktis seluruh karakterisasi Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terus menambahkan aditif pelancar alir tanpa pernah memeriksa kadar air dan distribusi ukuran serbuk.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa audit kualitas menyeluruh antar-batch</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum titik inspeksi utama agar variasi kualitas MIM dan serbuk polimer tetap terkendali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan seluruh gerbang kualitas dari bahan baku hingga pengiriman tercatat lengkap. (Heaney, 2012).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batch bahan baku: verifikasi sertifikat serbuk (PSD, O/C, tap density) dan homogenitas feedstock/MVR.</li>
+    <li>Proses cetak/debind: log bobot green part, radiografi X-ray sampel awal, dan verifikasi %ML debinding.</li>
+    <li>Sintering/pemanasan: grafik profil suhu-atmosfer, pengujian Archimedes densitas, dan kadar C/O akhir.</li>
+    <li>Akhir: inspeksi CMM dimensi kritis (CTQ), kekasaran Ra, dan uji kekuatan kupon saksi.</li>
+    <li>Pemisahan tegas lot ditahan (quarantine) sampai seluruh hasil pengujian lulus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gerbang inspeksi antar-batch, lot quarantine, keterlacakan dokumen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prinsip utama: tidak ada lot baru yang boleh melewati satu tahap ke tahap berikutnya sebelum memenuhi gerbang verifikasi tahap sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: biaya memeriksa 3 sampel %ML pasca-debinding jauh lebih murah dibanding membuang seluruh muatan tungku sintering berisi ribuan komponen melepuh. Latihan: sebutkan satu data verifikasi paling krusial pada tiap tahap (feedstock, green part, debinding, sintering).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan operasional terpadu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab troubleshooting sebelum penegasan cakupan Bab 17 dan sintesis Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meloloskan pengiriman komponen berdasarkan pengamatan visual luar tanpa memverifikasi densitas dan kadar karbon.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Navigasi Cakupan dan Pemisahan dengan Buku Tetangga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menegaskan kembali garis batas antara Buku 39 dengan buku-buku terkait di bidang Teknik Mesin serta Teknik Produksi dan Manufaktur.</p>
+  <details>
+  <summary><h3>A. Pemisahan tegas terhadap Buku 38 (Pemadatan dan Sintering PM)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembagian materi antara PM press-and-sinter konvensional dan MIM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengarahkan pembaca yang membutuhkan mekanika tekan uniaksial, CIP, atau teori sintering dasar ke Buku 38. (ASM International, 2015).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 38 membahas tekan die uniaksial, lubrikan PM, CIP/HIP umum, dan teori difusi dua bola sintering.</li>
+    <li>Buku 39 (buku ini) berfokus khusus pada cetak injeksi feedstock, debinding multi-tahap, dan sintering padat 95-98% MIM.</li>
+    <li>Keduanya berbagi kosakata densitas relatif dan pori tertutup, namun berbeda metode pembentukan awal.</li>
+    <li>Tipe komponen juga berbeda: Buku 38 kuat di bushing/roda gigi silinder; Buku 39 kuat di geometri 3D mikro kompleks.</li>
+    <li>Gunakan keduanya secara berurutan untuk menguasai spektrum penuh metalurgi serbuk.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Press-and-sinter PM (Buku 38) vs MIM (Buku 39).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pemilah: jika proses memakai cetakan injeksi dengan 35-40% volume binder polimer, rujuk Buku 39; jika memakai penekanan mekanis kering dalam die baja, rujuk Buku 38.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pembuatan bantalan perunggu berpori pelumas diri adalah topik khas Buku 38, sedangkan pembuatan braket ortodonti padat 17-4 PH adalah ranah penuh Buku 39. Latihan: sebutkan dua perbedaan paling menonjol antara serbuk Buku 38 dan serbuk Buku 39.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga kepatuhan batas cakupan tanpa duplikasi panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penjelasan batas eksplisit terhadap buku sebelumnya (Buku 38).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap persamaan penyusutan green compact kering Buku 38 identik dengan penyusutan 15-20% feedstock MIM.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemisahan tegas terhadap Buku 40 (Paduan Keras WC-Co dan Tool Steel PM)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan batas menuju material keras tahan aus tinggi pada buku berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan tujuan buku ini (alur proses MIM umum) dari buku khusus sifat paduan keras karbida. (German, 2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 39 fokus pada teknologi alur MIM untuk baja, titanium, CoCr, dan serbuk polimer mikro.</li>
+    <li>Buku 40 fokus khusus pada struktur WC-Co, ukuran butir submikron, baja perkakas PM, dan insert potong.</li>
+    <li>Meski beberapa komponen WC-Co juga dapat dicetak melalui MIM (CIM/WC-Co), kajian metalurgi karbidanya berada di Buku 40.</li>
+    <li>Pengantar singkat SLPS pada Bab 6D menjadi jembatan wawasan menuju sintering fasa cair Buku 40.</li>
+    <li>Urutan baca ideal: kuasai alur umum di Buku 39 sebelum mendalami grade keras di Buku 40.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>WC-Co (Buku 40), alur MIM umum (Buku 39).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Navigasi seri: rujuk Buku 40 bila Anda perlu membandingkan kekerasan insert pembubutan WC-Co terhadap HSS dan keramik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pemilihan ukuran butir karbida tungsten submikron vs ultra-halus untuk mata bor PCB merupakan ranah penuh Buku 40. Latihan: sebutkan satu titik irisan teknis antara teknologi MIM Buku 39 dan sintering fasa cair Buku 40.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga batas ketat terhadap buku berikutnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan transisi yang akan ditegaskan kembali di Bab 18E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berharap menemukan tabel pemilihan grade insert potong ISO (P/M/K) di dalam Buku 39.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemisahan tegas terhadap Buku 81 (Injection Molding Polimer Biasa)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa teori umum mesin cetak injeksi plastik tidak diulang panjang di buku ini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan perbedaan mendasar antara cetak injeksi plastik murni dan cetak injeksi feedstock logam. (Osswald dkk., 2008).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 81 membahas cetak injeksi polimer murni (ABS, PP, PC, desain runner plastik, siklus pendinginan).</li>
+    <li>Buku 39 hanya mengambil adaptasi khusus ketika polimer bertindak sebagai binder pengangkut 60-65% vol serbuk logam.</li>
+    <li>Setelah dicetak, produk Buku 81 langsung jadi; produk Buku 39 masih harus melewati debinding dan sintering.</li>
+    <li>Penyusutan polimer murni sangat kecil (~0,5-2%); penyusutan MIM sangat besar (~15-20% linier).</li>
+    <li>Sifat termal, keausan barrel, dan risiko separation pada MIM jauh lebih ekstrem.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Injection molding polimer biasa (Buku 81) vs MIM (Buku 39).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pemilah: jika produk akhir berupa komponen plastik padat (botol, kasing ABS), rujuk Buku 81; jika produk akhir berupa logam padat, rujuk Buku 39.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: prinsip dasar sistem pencegahan sink mark dan tata letak gerbang plastik umum dipelajari di Buku 81, sementara aturan mengatasi pemisahan serbuk-binder dibahas khusus di Buku 39. Latihan: sebutkan perbedaan besaran penyusutan linier antara cetak injeksi PP murni dan MIM baja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kepatuhan penuh pada Batas Cakupan awal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari pengulangan materi bidang polimer umum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan buku panduan penyetelan mesin plastik ABS langsung untuk mencetak feedstock baja 316L.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pemisahan tegas terhadap proses AM (Buku 14 Teknik Produksi)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pembaca memahami batas antara produksi serta sifat serbuk polimer (di sini) vs proses pencetakan 3D/AM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengarahkan pembaca ke buku Teknik Produksi dan Manufaktur bila ingin mempelajari strategi pemindaian laser SLS/MJF. (Gibson dkk., 2021).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 39 hanya membahas bagaimana serbuk polimer mikro dibuat (kriogenik, TIPS, spray drying, sferoidisasi) dan sifat dasarnya (PSD, circularity, DSC, alir).</li>
+    <li>Buku 14 (Material dan Metalurgi di Teknik Produksi dan Manufaktur) membahas proses AM, parameter laser, dukungan cetak, dan sifat bagian jadi AM.</li>
+    <li>Pemisahan ini memastikan fokus ilmu material hulu tetap tajam dan bebas duplikasi.</li>
+    <li>Data DSC (jendela sintering) dan PSD dari buku ini menjadi syarat input penting bagi buku proses AM.</li>
+    <li>Sinergi jelas: produsen serbuk memakai Buku 39, operator/desainer printer 3D memakai Buku 14.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produksi dan sifat serbuk (Buku 39) vs proses pencetakan AM (Buku 14).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pemilah: bila pertanyaan Anda tentang cara membuat partikel PA12 bulat 55 mikrometer, gunakan Buku 39; bila tentang kecepatan gerak laser dan hatch spacing, rujuk Buku 14.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: optimasi parameter energi volumetrik laser untuk mencetak roda gigi PA12 adalah ranah Buku 14, sedangkan pengendalian distribusi ukuran dan jendela sintering PA12 melalui TIPS berada di Buku 39. Latihan: sebutkan dua properti bahan serbuk polimer yang menjadi jembatan input menuju buku proses AM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kepatuhan mutlak terhadap instruksi Batas Cakupan awal berkas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga disiplin struktur lintas-cabang di repositori.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan panduan pengaturan slicer atau laser SLS di dalam Buku 39.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rujukan standar dan literatur otoritatif lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan daftar dokumen teknis resmi yang wajib dirujuk saat menyusun spesifikasi industri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan standar resmi untuk sifat MIM, metode uji densitas, dan pengujian serbuk polimer. (ISO, 2012).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>ISO 22068:2012 (dan EN ISO 22068:2014): spesifikasi internasional material sinter MIM.</li>
+    <li>MPIF Standard 35 (2025): pedoman sifat mekanis minimum dan tipikal MIM di Amerika Utara.</li>
+    <li>ISO 3369 dan ASTM D2638/D4892: metode uji densitas Archimedes dan piknometer gas.</li>
+    <li>Buku German &amp; Bose (1997) dan Heaney (2012): rujukan akademik lengkap ilmu dan industri MIM.</li>
+    <li>Selalu verifikasi edisi terbaru standar sebelum dituangkan dalam kontrak pengadaan resmi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ISO 22068, MPIF Standard 35, ISO 3369, literatur rujukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja profesional: gunakan buku ini untuk menguasai konsep dan alur kalkulasi; rujuk dokumen ISO/MPIF edisi aktif untuk nilai legal desain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: angka kekuatan tarik minimum 316L MIM dalam kontrak rumah sakit wajib dikutip langsung dari tabel edisi aktif ISO 22068 atau MPIF 35, bukan dari angka ilustrasi ringkas. Latihan: sebutkan satu standar uji densitas dan satu standar spesifikasi sifat mekanis komponen MIM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyalin penuh tabel berhak cipta standar ISO/MPIF.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca memasuki bab penutup (Bab 18).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai sifat 'tipikal' brosur pemasok sebagai dasar perhitungan keamanan desain tanpa mengacu nilai 'minimum' standar.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Sintesis Metal Injection Molding, Serbuk Polimer, dan Estafet ke Buku 40</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum keseluruhan rantai nilai dari partikel mikro hingga komponen padat presisi, serta membuka transisi menuju Buku 40.</p>
+  <details>
+  <summary><h3>A. Peta sintesis alur terpadu MIM dari serbuk hingga produk akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan keempat tahap inti beserta titik kendali kritisnya dalam satu pandangan utuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan rantai ketergantungan kuat antara kualitas bahan baku hulu dan sifat akhir komponen. (German dan Bose, 1997).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kualitas serbuk (sub-20 mikrometer, O/C rendah, tap density tinggi) menentukan solids loading phi.</li>
+    <li>Solids loading phi dan homogenitas feedstock menentukan viskositas cetak serta besar susut linier 15-20%.</li>
+    <li>Pencetakan injeksi terkendali menghasilkan green part stabil bebas void dan powder-binder separation.</li>
+    <li>Debinding bertahap (%ML lebih dari 95%) melindungi brown part dari retak dan residu karbon.</li>
+    <li>Sintering atmosfer kontrol mengunci densitas 95-98% teoritis dengan toleransi plus minus 0,3-0,5%.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai ketergantungan proses, titik kendali kritis (CCP).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prinsip utama: tidak ada satu tahap hilir pun yang mampu memperbaiki cacat mendasar yang diwariskan dari tahap hulu (contoh: void injeksi atau residu karbon).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hanya variasi 0,5% volume pada pencampuran feedstock sudah cukup menggeser dimensi sintering di luar toleransi ketat komponen engsel ponsel. Latihan: petakan satu contoh rantai sebab-akibat apabila kadar oksigen awal serbuk terlalu tinggi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan konseptual tanpa persamaan baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis keseluruhan isi Bagian 1 (Bab 1-10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tiap tahap MIM (cetak, debind, sinter) berdiri sendiri tanpa saling mengunci mutu.</p>
+  </details>
+  <details>
+  <summary><h3>B. Sintesis benang merah ilmu partikel pada MIM dan serbuk polimer</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kesamaan hukum fisika pengendali pada serbuk logam maupun serbuk polimer mikro.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bagaimana ukuran, kebulatan, dan kontrol atmosfer menentukan mutu kedua bidang. (Callister dan Rethwisch, 2020).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baik MIM maupun serbuk polimer coating/AM sama-sama bergantung pada distribusi ukuran sempit (Span rendah).</li>
+    <li>Kebulatan partikel (circularity tinggi) melancarkan aliran serta menaikkan densitas penumpukan.</li>
+    <li>Pengotor permukaan (oksigen pada logam, kelembapan pada polimer) langsung merusak proses peleburan/sintering.</li>
+    <li>Keselamatan debu halus (ledakan K_st/MIE dan ventilasi LEV) wajib diterapkan ketat di kedua fasilitas.</li>
+    <li>Pemahaman dasar morfologi dan reologi serbuk bersifat universal melintasi kelas material.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip universal ilmu serbuk, kendali PSD/morfologi/kelembapan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan tiga pertanyaan universal tiap menilai bahan baku serbuk baru: (1) bagaimana PSD/Span-nya? (2) seberapa bulat dan bebas gumpalan partikelnya? (3) seberapa bersih permukaannya dari oksigen/air?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rasio Hausner di bawah 1,25 dipakai sama efektifnya sebagai penanda aliran baik bagi serbuk baja 316L gas-atomized maupun serbuk PA12 hasil presipitasi TIPS. Latihan: sebutkan satu perbedaan fisik mencolok antara serbuk MIM dan serbuk polimer meski sama-sama mengikuti prinsip rasio Hausner.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan lintas bagian buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bagian 1 dan Bagian 2 buku secara koheren.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan serbuk polimer dan serbuk logam seolah tidak berbagi kaidah karakterisasi dasar apa pun.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kapan memilih MIM vs rute alternatif dalam satu paragraf keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan kembali keunggulan strategis MIM sebagai solusi manufaktur volume tinggi presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum profil ideal proyek yang paling diuntungkan oleh teknologi MIM. (Heaney, 2012).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilih MIM untuk komponen logam 3D kompleks, massa 0,1-100 gram, tebal dinding seragam di bawah 6 mm.</li>
+    <li>Volume produksi cukup tinggi untuk melewati titik impas investasi cetakan (umumnya di atas 5.000-50.000 unit).</li>
+    <li>Paduan bernilai tinggi atau sulit dimesin (17-4 PH, 316L, Ti-6Al-4V, CoCrMo) mempercepat penghematan biaya.</li>
+    <li>Toleransi as-sintered plus minus 0,3-0,5% dan Ra 0,8-1,2 mikrometer memadai, dengan finishing lokal untuk fitur super-ketat.</li>
+    <li>Untuk komponen datar 2D, silinder putar, volume sangat rendah, atau massa besar, pilih rute konvensional.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Profil ideal komponen MIM, ambang ekonomi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan daftar lima kriteria ini pada pertemuan tinjauan desain awal untuk menyaring kandidat terbaik secara cepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: engsel ponsel lipat, braket ortodonti, dan baling-baling mini turbocharger semuanya berada tepat di pusat irisan profil ideal MIM. Latihan: sebutkan dua alasan mengapa komponen sederhana berdiameter 80 mm tidak masuk profil ideal MIM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan keputusan strategis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penegasan kembali Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira MIM adalah teknologi universal pengganti seluruh mesin bubut dan pengecoran.</p>
+  </details>
+  <details>
+  <summary><h3>D. Daftar periksa penguasaan materi bagi pembaca mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan indikator capaian kompetensi setelah menyelesaikan seluruh 18 bab Buku 39.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memvalidasi kesiapan pembaca untuk merancang komponen, mengevaluasi pemasok, atau mengolah serbuk polimer. (German dan Bose, 1997).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mampu menguraikan 4 tahap alur MIM serta perbedaan densitas dan ukuran serbuk terhadap PM biasa.</li>
+    <li>Mampu menghitung fraksi berat logam, oversize factor OF, toleransi as-sintered, dan titik impas Q*.</li>
+    <li>Mampu menerapkan skala waktu debinding kuadratik dan mengecek gerbang %ML.</li>
+    <li>Mampu membedakan 4 metode produksi serbuk polimer (kriogenik, TIPS, spray drying, sferoidisasi).</li>
+    <li>Mampu menjelaskan parameter PSD/Span, circularity, rasio Hausner, DSC sintering window, dan keselamatan debu.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi mandiri, capaian kompetensi terukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek penguasaan: tutuplah buku dan gambarkan alur empat tahap MIM beserta rentang ukuran serbuk, persen solids loading, persen susut linier, dan densitas sinter akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pembaca yang sanggup menyelesaikan soal hitungan OF, debinding, dan titik impas Q* di Bab 15 dengan benar telah menguasai kompetensi inti Buku 39. Latihan: hitung ulang oversize factor OF jika solids loading dinaikkan dari 60% menjadi 64% pada densitas relatif 97%.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti sertifikasi resmi operator mesin atau auditor ISO 22068.</p>
+  <h4>Keterkaitan</h4>
+  <p>Evaluasi akhir sebelum jembatan menuju Buku 40.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sekadar menghafal akronim MIM, TIPS, dan OF tanpa memahami hubungan fisik di baliknya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jembatan konseptual menuju Buku 40: Paduan Keras WC-Co dan Tool Steel PM</h3></summary>
+  <p><strong>Catatan:</strong> Membuka estafet menuju puncak kekerasan dan ketahanan aus di rumpun Metalurgi Serbuk dan Material Maju.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bagaimana prinsip serbuk halus dan sintering padat berlanjut ke dunia karbida tungsten dan baja perkakas PM. (German, 2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada Buku 39, kita mempelajari alur cetak injeksi dan sintering padat baja, titanium, serta serbuk polimer.</li>
+    <li>Pada Buku 40, pembaca akan menyelami paduan super keras WC-Co (karbida tungsten dengan pengikat kobalt) dan baja perkakas metalurgi serbuk.</li>
+    <li>Konsep ukuran serbuk submikron, sintering fasa cair terkendali, dan kontrol porositas menjadi kunci menghasilkan kekerasan ekstrem.</li>
+    <li>Aplikasi beralih dari komponen mekanis presisi menjadi mata potong bubut, milling, dan cetakan tahan aus berat.</li>
+    <li>Selamat melanjutkan estafet pembangunan pengetahuan metalurgi serbuk ke Buku 40.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>WC-Co, karbida tungsten, sintering fasa cair, baja perkakas PM.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Transisi konseptual: bila Buku 39 mengejar efisiensi bentuk 3D kompleks pada logam struktural, Buku 40 mengejar kekerasan dan ketahanan aus tertinggi melalui ikatan komposit keramik-logam (cermet) WC-Co.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: insert potong pembubutan berbahan WC-Co yang memotong baja keras berkecepatan tinggi lahir dari proses penekanan dan sintering fasa cair serbuk karbida ultra-halus. Latihan: renungkan mengapa fasa cair kobalt dibutuhkan untuk mengikat butir keras WC yang memiliki titik lebur sangat tinggi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan detail grade WC-Co dan baja perkakas PM sepenuhnya menjadi milik Buku 40.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 39 sekaligus menyambungkan estafet menuju Buku 40.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira paduan WC-Co dapat dibentuk melalui pengecoran lebur biasa seperti baja karbon.</p>
+  </details>
+</details>
