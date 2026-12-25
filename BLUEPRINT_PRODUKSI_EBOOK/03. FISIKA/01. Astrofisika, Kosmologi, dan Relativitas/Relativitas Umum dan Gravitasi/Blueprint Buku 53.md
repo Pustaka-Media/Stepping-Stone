@@ -1,1896 +1,1283 @@
 <h1>Gelombang Gravitasi: Dari Teori ke Deteksi</h1>
 
-<h2>Identitas Buku dan Peta Cakupan</h2>
+<p><strong>Bidang:</strong> 03. FISIKA</p>
+<p><strong>Cabang:</strong> 01. Astrofisika, Kosmologi, dan Relativitas</p>
+<p><strong>Rumpun:</strong> Relativitas Umum dan Gravitasi</p>
+<p><strong>Identitas Buku:</strong> Buku 53</p>
+<p><strong>Status Kurasi:</strong> Draf Lengkap untuk Audit AI dan Gerbang Blueprint</p>
+<p><strong>Target Pembaca:</strong> Mahasiswa sarjana fisika/astrofisika tingkat menengah–akhir, pembaca sains lanjut dengan dasar kalkulus vektor, aljabar linear, dan pengantar relativitas umum.</p>
+<p><strong>Batas Cakupan:</strong> Prediksi Einstein (1916); quadrupolen rumus; energi yang dibawa; LIGO: interferometri laser, noise removal, deteksi GW150914; multi-messenger (GW170817); future missions (LISA, Einstein Telescope); aplikasi (mengukur H0, melihat alam semesta awal). TIDAK membahas observasi LIGO secara instrumental (rumpun Astronomi Observasional dan Astrofotografi), tidak membahas relativitas umum penuh (milik Buku 50 (Astrofisika, Kosmologi, dan Relativitas)).</p>
 
-<p><strong>Bidang:</strong> 03. FISIKA<br>
-<strong>Cabang:</strong> 01. Astrofisika, Kosmologi, dan Relativitas<br>
-<strong>Rumpun:</strong> Relativitas Umum dan Gravitasi<br>
-<strong>Nomor Buku:</strong> 53<br>
-<strong>Judul:</strong> Gelombang Gravitasi: Dari Teori ke Deteksi<br>
-<strong>Level Pembaca:</strong> Sarjana Fisika / Astrofisika tingkat menengah–lanjut (prasyarat: mekanika klasik, elektrodinamika Maxwell, kalkulus vektor/tensor dasar, dan persamaan medan Einstein dari Buku 50).<br>
-<strong>Konvensi Notasi:</strong> Satuan SI penuh; tanda metrik Minkowski $(-,+,+,+)$; $c = 2{,}99792458\times 10^8\,\mathrm{m\,s^{-1}}$; $G = 6{,}67430\times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$; $M_\odot = 1{,}98847\times 10^{30}\,\mathrm{kg}$.</p>
-
-<p><strong>Batas Cakupan:</strong> Prediksi Einstein (1916, 1918); linearisasi gravitasi dan gauge Lorenz/TT; rumus kuadrupol dan tensor energi Isaacson; radiasi sistem biner dan bukti tak langsung Hulse–Taylor (PSR B1913+16); prinsip fisik interferometri laser Michelson–Fabry–Pérot, derau fundamental, dan pengolahan sinyal (<em>whitening</em>, <em>matched filtering</em>, FAR); deteksi langsung GW150914 dan triangulasi jaringan LVK; astronomi multi-messenger (GW170817 dan GRB 170817A); kosmologi sirine standar ($H_0$) dan katalog populasi GWTC-3; detektor generasi ketiga (Einstein Telescope, Cosmic Explorer), misi luar angkasa (LISA), serta <em>Pulsar Timing Arrays</em> (NANOGrav 15-yr). <strong>TIDAK</strong> membahas rekayasa optomekanik laboratorium LIGO secara instrumental (ranah Astronomi Observasional dan Astrofotografi), <strong>TIDAK</strong> menurunkan ulang persamaan medan Einstein penuh (milik Buku 50), <strong>TIDAK</strong> membahas <em>gravitational lensing</em> (milik Buku 51), <strong>TIDAK</strong> membahas GPS/perihelion Merkurius (milik Buku 52), <strong>TIDAK</strong> menurunkan metrik Kerr (milik Buku 54), dan <strong>TIDAK</strong> mendalami nukleosintesis proses-<em>r</em> serta opasitas kilonova (milik Buku 46).</p>
+<p><strong>Catatan Struktur:</strong> Blueprint ini memuat 18 bab dan 96 subbab yang disusun bertahap dari fondasi linearisasi metrik, gauge transversal-tanpajejak, rumus kuadrupol Einstein, dan radiasi biner kompak, menuju prinsip interferometri laser, anggaran derau, deteksi bersejarah GW150914 dan GW151226, astronomi multi-pembawa pesan GW170817/GRB 170817A, pengukuran konstanta Hubble (<em>standard siren</em>), katalog GWTC-3, misi generasi berikut (LISA dan Einstein Telescope), hingga kosmologi gelombang gravitasi purba.</p>
 
 <h2>Daftar Bab Buku 53</h2>
 
 <details>
-<summary><h2>Bab 1: Peta Konsep dan Gelombang Gravitasi dalam Relativitas Umum</h2></summary>
-
-<p><strong>Catatan:</strong> Bab pembuka memetakan perjalanan gelombang gravitasi dari prediksi teoretis Einstein (1916) hingga deteksi interferometrik dan astronomi multi-messenger, sekaligus menetapkan batas cakupan tegas terhadap Buku 50 (persamaan medan Einstein penuh), Buku 51 (lensing), Buku 52 (GPS dan perihelion Merkurius), Buku 54 (solusi Kerr), dan Buku 46 (detail astrofisika kilonova/merger).</p>
-
+<summary><h2>Bab 1: Kedudukan Gelombang Gravitasi dan Sejarah Prediksi Einstein (1916–1918)</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menempatkan gelombang gravitasi dalam peta fisika modern, menelusuri prediksi awal Einstein 1916–1918, dan membedakan radiasi gravitasi dari radiasi elektromagnetik.</p>
   <details>
-  <summary><h3>A. Kedudukan Buku 53 dalam rumpun Relativitas Umum dan Gravitasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan peta prasyarat, alur deduksi 18 bab, dan pembagian batas cakupan terhadap buku tetangga.</p>
-
+  <summary><h3>A. Gelombang Gravitasi sebagai Riak Kelengkungan Ruang-Waktu</h3></summary>
+  <p><strong>Catatan:</strong> Konsep fisis gelombang gravitasi sebagai gangguan metrik yang merambat pada kelajuan cahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Memetakan posisi gelombang gravitasi sebagai konsekuensi dinamis relativitas umum serta merumuskan batas cakupan buku terhadap buku-buku tetangga dalam cabang Astrofisika, Kosmologi, dan Relativitas.</p>
-  <h4>Poin bahasan</h4><p>Posisi gelombang gravitasi antara teori klasik (persamaan medan Einstein) dan observasi modern (LIGO, Virgo, KAGRA, LISA, PTA); struktur empat fase buku: (1) formulasi teori linear & energi (Bab 2–7), (2) fisika deteksi & pengolahan sinyal (Bab 8–10), (3) penemuan, multi-messenger, & kosmologi (Bab 11–15), serta (4) masa depan spektrum frekuensi & sintesis (Bab 16–18).</p>
-  <h4>Definisi &amp; notasi</h4><p>Geometri latar belakang $g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}$ dengan syarat perturbasi $|h_{\mu\nu}| \ll 1$; tanda metrik Minkowski $(-,+,+,+)$; satuan SI dengan konstanta $c = 2.99792458\times 10^8\,\mathrm{m\,s^{-1}}$ dan $G = 6.67430\times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan diagram ketergantungan konseptual: Persamaan medan Einstein $G_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$ (Buku 50) $\to$ linearisasi medan lemah (Bab 2) $\to$ gauge TT dan polarisasi (Bab 3) $\to$ rumus kuadrupol dan fluks energi (Bab 4–5) $\to$ respons interferometer dan matched filtering (Bab 8–10) $\to$ inferensi parameter dan kosmologi (Bab 11–15).</p>
-  <h4>Contoh &amp; latihan</h4><p>Misalkan seorang mahasiswa telah menyelesaikan Buku 50 dan ingin menghitung perubahan panjang lengan interferometer sepanjang $L = 4\,\mathrm{km}$ akibat regangan $h = 10^{-21}$; hitung $\Delta L \approx \frac{1}{2} h L$ (memperoleh $2\times 10^{-18}\,\mathrm{m}$). Latihan: petakan masing-masing topik berikut ke buku yang tepat—perihelion Merkurius, lensing kuat, GW150914, dan ergosfer Kerr.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan ulang tensor Riemann atau solusi Schwarzschild penuh (milik Buku 50), tidak mengulas pembengkokan cahaya (Buku 51), tidak mengulas GPS/perihelion (Buku 52), tidak mengulas solusi Kerr (Buku 54), dan tidak merinci mekanika rekayasa optomekanik LIGO tingkat laboratorium (rumpun Astronomi Observasional).</p>
-  <h4>Keterkaitan</h4><p>Berangkat dari Buku 49 dan Buku 50; menjadi panduan navigasi bagi seluruh Bab 2–18 dan prasyarat pembacaan Buku 55 (uji teori relativitas di lapangan dan langit).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap gelombang gravitasi sekadar analogi mekanis gelombang suara atau mengira buku ini hanya membahas instrumen LIGO tanpa landasan teori perturbasi metrik.</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1916); Schutz, B. F. (2009); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan arti fisis gangguan metrik h_μν dan membedakannya dari gelombang mekanik dalam medium.</p>
+  <h4>Poin bahasan</h4><p>Gangguan kecil pada ruang-waktu datar; perambatan kausal dengan kelajuan c; polarisasi transversal; regangan tanpa dimensi ΔL/L.</p>
+  <h4>Definisi &amp; notasi</h4><p>g_μν = η_μν + h_μν dengan |h_μν| ≪ 1; tanda tangan metrik (−,+,+,+); regangan (strain) h = ΔL/L.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi skala gangguan: h ~ (2G/c⁴)(E_kin,asimetris / r). Untuk astronomi, h berada di kisaran 10⁻²³ hingga 10⁻²¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sumber di jarak r = 100 Mpc (≈ 3,09×10²⁴ m) dengan regangan h = 10⁻²¹, perubahan panjang pada lengan L = 4 km adalah ΔL = hL = 4×10⁻¹⁸ m. Latihan: hitung ΔL pada lengan L = 10 km jika h = 5×10⁻²².</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan medan Einstein penuh (milik Buku 50); hanya membahas interpretasi gangguan medan lemah.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan konseptual bagi linearisasi persamaan medan pada Bab 2 dan deteksi interferometri pada Bab 9. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Mengira gelombang gravitasi merambat melalui eter material atau sama seperti gelombang suara di udara.</p>
   </details>
-
   <details>
-  <summary><h3>B. Sejarah prediksi teoretis Einstein (1916–1918) dan koreksi faktor dua</h3></summary>
-
-  <p><strong>Catatan:</strong> Melacak perkembangan awal teori radiasi gravitasi dari makalah 1916 ke 1918 hingga penyelesaian perdebatan realitas fisiknya.</p>
-
+  <summary><h3>B. Makalah Einstein 1916 dan Tiga Jenis Gelombang Awal</h3></summary>
+  <p><strong>Catatan:</strong> Konteks historis makalah pertama Einstein (1916) tentang integrasi aproksimasi persamaan medan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan evolusi konseptual prediksi gelombang gravitasi oleh Einstein (1916, 1918), koreksi kesalahan faktor 2 pada rumus kuadrupol, serta penyelesaian keraguan Einstein–Rosen (1937) melalui argumen bola-di-atas-tongkat (<em>sticky bead</em>).</p>
-  <h4>Poin bahasan</h4><p>Keterbatasan medan Newtonian yang merambat seketika; analogi radiasi elektromagnetik Maxwell versus ketiadaan radiasi monopol/dipol gravitasi; kesalahan aljabar pada makalah Einstein (1916) yang diperbaiki pada (1918); kontribusi debat Eddington (1922) tentang 'kecepatan pikiran' bagi mode gauge murni dan pembuktian fisis oleh Bondi–Pirani–Feynman (1957).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konstanta kuadrupol $Q_{ij}$ (momen kuadrupol massa terreduksi tanpa jejak, satuan $\mathrm{kg\,m^2}$); laju energi terpancar $P = \frac{G}{5c^5}\langle \dddot{Q}_{ij}\dddot{Q}^{ij}\rangle$ ($\mathrm{W}$); pembedaan antara <em>coordinate wave</em> (artefak transformasi koordinat) dan gelombang fisis yang membawa kelengkungan tensor Riemann $R_{\mu\nu\rho\sigma} \neq 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kronologis: (1) periksa syarat konservasi energi-momentum $\partial_\mu T^{\mu\nu} = 0$ yang meniadakan radiasi monopol dan dipol; (2) tunjukkan bahwa komponen fisis pertama adalah kuadrupol; (3) uji realitas energi melalui gesekan manik-manik pada tongkat elastis yang tegak lurus arah rambat gelombang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan makalah Einstein 1916 dan 1918: identifikasi mengapa faktor numerik pada daya radiasi berubah menjadi $\frac{G}{5c^5}$ setelah pembuangan suku jejak ($Q_{ij}$ <em>trace-free</em>). Latihan: susun argumen tiga kalimat mengapa mode koordinat $h_{\mu\nu}$ yang bisa dihapus oleh transformasi gauge tidak memanaskan <em>sticky bead</em>.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada lintasan sejarah dan makna fisis; penurunan formal rumus kuadrupol ditunda ke Bab 4 dan tensor energi Isaacson ke Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Buku 50 dengan motivasi fisik linearisasi pada Bab 2 dan bukti tak langsung Hulse–Taylor pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa Einstein langsung menemukan rumus kuadrupol akhir yang tepat pada makalah 1916, atau mencampuradukkan perdebatan 1936 dengan pembuktian eksperimental 1974.</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1916); Einstein, A. (1918); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merangkum kontribusi utama makalah Einstein 1916 dan kesalahan koordinat yang sempat muncul.</p>
+  <h4>Poin bahasan</h4><p>Pendekatan medan lemah Einstein (1916) pasca-1915; pengaruh surat de Sitter; kemunculan tiga tipe gelombang (longitudinal, transversal, dan tipe ketiga).</p>
+  <h4>Definisi &amp; notasi</h4><p>γ_μν = g_μν − η_μν dalam notasi historis Einstein; syarat koordinat harmonik; pseudotensor energi t_μν.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk persamaan gelombang linier 1916 (□γ′_μν = −2κT_μν) dengan identifikasi mode fisis versus mode koordinat (gauge).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua dari tiga tipe gelombang pada makalah 1916 ternyata artefak koordinat murni yang tidak membawa energi fisis. Latihan: telusuri mengapa kondisi √(−g) = 1 menghambat interpretasi energi pada medan titik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas biografi Einstein secara umum; fokus pada evolusi teknis perumusan gelombang gravitasi.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani sejarah 1916 ke koreksi rumus kuadrupol 1918 pada subbab C. Sumber: Einstein (1916); Weinstein (2016, arXiv:1602.04040).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengapa gelombang gravitasi sangat lemah: skala kekakuan ruang-waktu</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengestimasi orde besaran amplitudo regangan $h$ menggunakan parameter kopling $G/c^4$ dan analisis dimensional.</p>
-
+  <summary><h3>C. Makalah Einstein 1918 dan Koreksi Faktor Dua oleh Eddington (1922)</h3></summary>
+  <p><strong>Catatan:</strong> Lahirlah rumus kuadrupol pertama 1918 dan peran verifikasi Eddington 1922.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menghitung orde besaran amplitudo gelombang gravitasi dan kekakuan ruang-waktu menggunakan faktor kopling $\frac{G}{c^4}$ dan menunjukkan mengapa hanya sumber astrofisika ekstrem yang dapat terdeteksi.</p>
-  <h4>Poin bahasan</h4><p>Nilai numerik kopling Einstein $\frac{8\pi G}{c^4}$; hubungan antara amplitudo $h$, energi kinetik tak simetris bola $E_{\mathrm{ns}}$, dan jarak sumber $r$; perbandingan skala lab (batang baja berputar) versus sistem astrofisika (bintang neutron atau lubang hitam biner).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor kopling $\kappa = \frac{8\pi G}{c^4} \approx 2.0766\times 10^{-43}\,\mathrm{N^{-1}}$; estimasi kuadrupol $h \sim \frac{4G}{c^4 r} E_{\mathrm{kin}}^{\mathrm{ns}}$; luminositas Planck $L_{\mathrm{P}} = \frac{c^5}{G} \approx 3.63\times 10^{52}\,\mathrm{W}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi orde besaran: (1) hitung $E_{\mathrm{kin}}^{\mathrm{ns}} \sim \frac{1}{2} M v^2$ atau $I \omega^2$ untuk bagian gerak asimetris; (2) kalikan dengan $\frac{G}{c^4 r}$ pada jarak pengamat $r$; (3) bandingkan dengan sensitivitas detektor saat ini ($h \sim 10^{-22}$–$10^{-21}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung $h$ untuk silinder baja bermassa $M = 10^3\,\mathrm{kg}$, panjang $L = 2\,\mathrm{m}$, berputar pada $f = 100\,\mathrm{Hz}$ di jarak $r = 10\,\mathrm{m}$: $I \approx \frac{1}{12}ML^2 \approx 333\,\mathrm{kg\,m^2}$, $\omega = 2\pi f \approx 628\,\mathrm{rad\,s^{-1}}$, $E_{\mathrm{kin}} \approx 6.6\times 10^7\,\mathrm{J}$, sehingga $h \sim \frac{4G}{c^4 r} E_{\mathrm{kin}} \approx 2.2\times 10^{-37}$. Latihan: hitung ulang untuk dua massa $30\,M_\odot$ yang mengorbit pada $v \approx 0.3c$ di jarak $r = 400\,\mathrm{Mpc}$ ($1.23\times 10^{25}\,\mathrm{m}$).</p>
-  <h4>Batas Cakupan</h4><p>Analisis dimensional dan estimasi kasar; penurunan eksak amplitudo biner koalesens dan bentuk gelombang <em>chirp</em> dibahas pada Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Memotivasi mengapa deteksi memerlukan interferometer laser berskala kilometer (Bab 8) dan teknik <em>matched filtering</em> (Bab 10).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pangkat $c^4$ atau $c^5$ dalam estimasi energi sehingga menyimpulkan generator mekanis laboratorium dapat menghasilkan gelombang gravitasi terukur.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009); Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan koefisien numerik pada rumus kuadrupol Einstein 1918 dan hasil koreksi Eddington 1922.</p>
+  <h4>Poin bahasan</h4><p>Penghapusan syarat √(−g) = 1; radiasi kuadrupol terendah; selisih koefisien 16/5 (1918) vs 32/5 (1922) untuk bintang biner melingkar.</p>
+  <h4>Definisi &amp; notasi</h4><p>I: momen inersia kuadrupol biner; ω: frekuensi sudut orbit; P_GW: laju kehilangan energi gelombang gravitasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk biner melingkar sederhana (satuan geometri), Einstein (1918) menulis 16/5 I²ω⁶, sedangkan Eddington (1922) menemukan faktor tepat 32/5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesalahan faktor dua tersebut berasal dari kekeliruan aljabar minor dalam menurunkan proyeksi komponen kuadrupol. Latihan: periksa rasio laju penyusutan orbit jika daya radiasi dikalikan 2.</p>
+  <h4>Batas Cakupan</h4><p>Penurunan formal tensor kuadrupol modern ditunda ke Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan tonggak 1916–1918 dengan perdebatan realitas fisis gelombang gravitasi di subbab D. Sumber: Einstein (1918); Weinstein (2016, arXiv:1602.04040).</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan fisis gelombang gravitasi dan gelombang elektromagnetik</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan mekanisme pembangkitan, kecepatan rambat, polarisasi, dan interaksi materi antara kedua jenis radiasi.</p>
-
+  <summary><h3>D. Perdebatan Eksistensi Fisis dan Argumen Sticky Bead (1957)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana fisika memastikan gelombang gravitasi benar-benar membawa energi dan dapat dideteksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membandingkan gelombang gravitasi (GW) dan gelombang elektromagnetik (EM) secara kuantitatif berdasarkan spin medan, momen radiasi terendah, sifat polarisasi, transparansi materi, serta magnitudo penampang hamburan.</p>
-  <h4>Poin bahasan</h4><p>Ketiadaan muatan gravitasi negatif sehingga momen dipol massa terkonservasi; sifat transversal dengan spin-2 (GW) vs spin-1 (EM); ketergantungan sinyal GW pada amplitudo $h \propto 1/r$ dibandingkan intensitas EM $I \propto 1/r^2$; transparansi GW melewati awan debu dan plasma padat yang buram terhadap foton.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kecepatan rambat vakum $c_{\mathrm{GW}} = c$ (dalam GR); hukum peluruhan amplitudo $h \propto r^{-1}$ vs fluks energi $F \propto r^{-2}$; sudut rotasi polarisasi $\pi/2$ untuk GW (invasi $180^\circ$) vs $\pi$ untuk EM (invasi $360^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan lima dimensi: (1) sumber radiasi (muatan vs massa-energi), (2) orde multipol terendah (dipol vs kuadrupol), (3) kuantitas terukur langsung (intensitas/foton vs regangan fase koheren), (4) penyerapan materi antarbintang, (5) resolusi sudut dan bidang pandang (<em>all-sky</em> vs <em>pointed</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika jarak sumber biner digandakan dari $r$ ke $2r$, berapa faktor penurunan volume jangkauan detektor EM berbasis fluks vs detektor GW berbasis amplitudo? (Jawab: jangkauan GW turun $1/2$ sehingga volume pencarian berbanding lurus $h_{\mathrm{min}}^{-3}$). Latihan: jelaskan mengapa detektor GW mengamati amplitudo $h \propto 1/r$ dan bukan fluks $\propto 1/r^2$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perambatan polarisasi ekstra dalam teori gravitasi alternatif secara mendalam (ditunda ke Bab 15) maupun koreksi optik plasma untuk foton.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi intuitif untuk memahami polarisasi $+$ dan $\times$ (Bab 3) dan sinergi observasi multi-messenger GW170817 (Bab 13).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa detektor gelombang gravitasi memiliki medan pandang sempit seperti teleskop optik, padahal interferometer merespons hampir seluruh langit secara omnidireksional.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Abbott, B. P., et al. (2017a); Abbott, B. P., et al. (2017b).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan argumen sticky bead Feynman dan peran Konferensi Chapel Hill 1957.</p>
+  <h4>Poin bahasan</h4><p>Keraguan Einstein–Rosen (1936) mengenai gelombang silinder; resolusi Bondi dan argumen sticky bead Feynman pada 1957; pembuktian bahwa gelombang memindahkan energi ke materi.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_gesek: gaya gesek antara manik dan batang; Q_panas: energi panas hasil disipasi gerak relatif pasang surut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gelombang gravitasi melintas tegak lurus batang bermuatan dua manik bebas; regangan ruang-waktu mengubah jarak antarmanik sehingga gesekan menghasilkan panas nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika ruang-waktu hanya bergoyang akibat perubahan koordinat, jarak fisis dan gesekan manik bernilai nol; munculnya panas membuktikan sifat fisis gelombang. Latihan: jelaskan mengapa orientasi batang paralel arah rambat tidak menghasilkan gesekan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas formalisme Bondi news function secara penuh (ranah riset lanjutan Bidang 01/03).</p>
+  <h4>Keterkaitan</h4><p>Mendukung pembahasan formal aliran energi pada Bab 6. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>E. Spektrum frekuensi gelombang gravitasi dan jendela astrofisika</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan spektrum frekuensi GW dari skala nanohertz ($10^{-9}\,\mathrm{Hz}$) hingga kilohertz ($10^3\,\mathrm{Hz}$) beserta sumber dan detektornya.</p>
-
+  <summary><h3>E. Perbandingan Spektrum Gelombang Gravitasi dan Elektromagnetik</h3></summary>
+  <p><strong>Catatan:</strong> Perbedaan mendasar sumber, panjang gelombang, frekuensi, dan daya tembus GW terhadap cahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mengklasifikasikan empat pita utama spektrum gelombang gravitasi beserta sumber fisik dominan dan teknologi deteksi yang sesuai pada masing-masing pita frekuensi.</p>
-  <h4>Poin bahasan</h4><p>Empat pita utama: (1) <em>high-frequency</em> ($10$–$10^4\,\mathrm{Hz}$: merger lubang hitam bermassa bintang dan bintang neutron, dideteksi LIGO/Virgo/KAGRA/ET/CE); (2) <em>low-frequency</em> ($10^{-4}$–$10^{-1}\,\mathrm{Hz}$: merger SMBH, EMRI, biner katai putih galaktik, dideteksi LISA); (3) <em>very-low-frequency</em> ($10^{-9}$–$10^{-7}\,\mathrm{Hz}$: latar belakang stokastik biner SMBH, dideteksi PTA seperti NANOGrav); (4) <em>ultra-low-frequency</em> ($10^{-18}$–$10^{-15}\,\mathrm{Hz}$: mode-B CMB dari inflasi).</p>
-  <h4>Definisi &amp; notasi</h4><p>Relasi frekuensi orbital ke frekuensi GW $f_{\mathrm{GW}} = 2 f_{\mathrm{orb}}$; frekuensi karakteristik di sekitar horizon Schwarzschild $f_{\mathrm{ISCO}} = \frac{c^3}{6^{3/2}\pi G M} \approx 4.4\times 10^3\,\mathrm{Hz}\,\left(\frac{M_\odot}{M}\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan hubungan $f_{\mathrm{ISCO}} \propto M^{-1}$ untuk memetakan massa total sumber $M$ ke pita frekuensi detektor yang tepat: hitung $f_{\mathrm{ISCO}}$, tentukan panjang gelombang $\lambda = c/f$, lalu cocokan dengan panjang lengan interferometer $L \ll \lambda$ (atau skala jarak pulsar untuk PTA).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung $f_{\mathrm{ISCO}}$ untuk: (a) biner bintang neutron $M = 2.8\,M_\odot$ ($\approx 1.57\times 10^3\,\mathrm{Hz}$, pita LIGO/ET); (b) biner SMBH $M = 10^6\,M_\odot$ ($\approx 4.4\times 10^{-3}\,\mathrm{Hz}$, pita LISA). Latihan: tentukan panjang gelombang $\lambda_{\mathrm{GW}}$ untuk sinyal pada $f = 10^{-8}\,\mathrm{Hz}$ (pita NANOGrav) dan bandingkan dengan jarak Bumi ke pulsar ($\sim 1\,\mathrm{kpc}$).</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain misi masa depan ET, LISA, dan PTA secara teknis (dibahas di Bab 16–17) maupun derivasi mode-B polarisasi CMB.</p>
-  <h4>Keterkaitan</h4><p>Memberi konteks spektral sebelum masuk ke teori linear (Bab 2) dan menjadi peta acuan bagi perbandingan detektor darat, ruang angkasa, dan PTA (Bab 16–17).</p>
-  <h4>Kesalahan umum</h4><p>Mengira satu detektor seperti LIGO dapat menangkap semua jenis merger lubang hitam dari massa bintang hingga supermasif, tanpa memperhitungkan batas kebisingan seismik di bawah $10\,\mathrm{Hz}$.</p>
-
-  <p><strong>Sumber:</strong> Amaro-Seoane, P., et al. (2023); Agazie, G., et al. (2023); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan orde frekuensi, panjang gelombang, dan mekanisme atenuasi antara gelombang gravitasi dan EM.</p>
+  <h4>Poin bahasan</h4><p>Radiasi dipol (EM) vs kuadrupol (GW); amplitudo h ∝ 1/r vs intensitas I ∝ 1/r²; interaksi lemah dengan materi sehingga hampir tanpa serapan.</p>
+  <h4>Definisi &amp; notasi</h4><p>f_GW = c/λ_GW; untuk biner f_GW = 2 f_orb; pita audio LIGO (10 Hz–10 kHz), pita mHz LISA (0,1 mHz–1 Hz), pita nHz PTA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi cepat: λ_GW = c/f_GW. Karena h ∝ 1/r, peningkatan sensitivitas regangan sebesar 10 kali lipat meningkatkan volume jangkauan kosmik sebesar 10³ = 1000 kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada f = 100 Hz, λ_GW ≈ 3.000 km — jauh lebih besar daripada ukuran fisik detektor LIGO (4 km). Latihan: hitung λ_GW untuk sinyal LISA pada f = 1 mHz.</p>
+  <h4>Batas Cakupan</h4><p>Detail desain LISA dan Einstein Telescope dibahas khusus di Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan skala frekuensi pada Bab 9–12 dan misi masa depan Bab 18. Sumber: Maggiore (2007, Bab 1); CNES LISA (2025).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Gravitasi Terlinearisasi dan Kondisi Gauge Lorenz</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menurunkan persamaan gelombang gravitasi dalam ruang-waktu datar dari perturbasi kecil metrik Einstein, termasuk konstruksi perturbasi jejak-terbalik, simetri transformasi gauge infinitesim, dan pemilihaan gauge Lorenz.</p>
-
+<summary><h2>Bab 2: Linearisasi Persamaan Medan Einstein dan Gauge Harmonik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan gelombang gravitasi dari pendekatan medan lemah secara ringkas tanpa mengulang derivasi penuh persamaan medan Einstein.</p>
   <details>
-  <summary><h3>A. Perturbasi metrik medan lemah di sekitar ruang-waktu Minkowski</h3></summary>
-
-  <p><strong>Catatan:</strong> Mendefinisikan ekspansi linear metrik $g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}$ beserta metrik invers dan simbol Christoffel orde pertama.</p>
-
+  <summary><h3>A. Pendekatan Medan Lemah di Sekitar Metrik Minkowski</h3></summary>
+  <p><strong>Catatan:</strong> Memecah metrik ruang-waktu menjadi latar datar ditambah gangguan orde pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan ekspresi metrik invers $g^{\mu\nu}$ dan simbol Christoffel $\Gamma^\rho_{\mu\nu}$ tepat hingga orde linear $\mathcal{O}(h)$ dengan menaikkan dan menurunkan indeks menggunakan $\eta_{\mu\nu}$.</p>
-  <h4>Poin bahasan</h4><p>Kondisi medan lemah $|h_{\mu\nu}| \ll 1$; metrik latar $\eta_{\mu\nu} = \mathrm{diag}(-1,+1,+1,+1)$; invers linear $g^{\mu\nu} = \eta^{\mu\nu} - h^{\mu\nu} + \mathcal{O}(h^2)$; aturan pengindeksan $h^\mu_\nu = \eta^{\mu\alpha} h_{\alpha\nu}$ dan jejak $h = \eta^{\mu\nu} h_{\mu\nu}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Gamma^\rho_{\mu\nu} = \frac{1}{2}\eta^{\rho\sigma}\left(\partial_\mu h_{\nu\sigma} + \partial_\nu h_{\mu\sigma} - \partial_\sigma h_{\mu\nu}\right) + \mathcal{O}(h^2)$; syarat ortogonalitas $g^{\mu\alpha}g_{\alpha\nu} = \delta^\mu_\nu + \mathcal{O}(h^2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur linearisasi: (1) substitusi $g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}$ ke dalam definisi invers dan simbol Christoffel; (2) buang seluruh suku kuadratik $\mathcal{O}(h^2)$ seperti $h\partial h$; (3) verifikasi simetri $\Gamma^\rho_{\mu\nu} = \Gamma^\rho_{\nu\mu}$ dan konsistensi dimensi ($[\Gamma] = \mathrm{m}^{-1}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Buktikan bahwa $\left(\eta^{\mu\alpha} - h^{\mu\alpha}\right)\left(\eta_{\alpha\nu} + h_{\alpha\nu}\right) = \delta^\mu_\nu + \mathcal{O}(h^2)$ dan hitung komponen $\Gamma^0_{0i}$ untuk medan statis $h_{00} = -2\Phi/c^2$ (memperoleh $\Gamma^0_{0i} = \partial_i \Phi / c^2$, konsisten dengan batas Newtonian). Latihan: verifikasi bahwa $\Gamma^i_{00} = \partial_i \Phi / c^2$ untuk perturbasi statis diagonal.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan perturbasi di sekitar latar belakang melengkung seperti metrik FLRW atau Schwarzschild (untuk latar melengkung skala kosmologis cukup dirujuk secara singkat di Bab 14 dan 5).</p>
-  <h4>Keterkaitan</h4><p>Menggunakan konvensi metrik dan indeks dari Buku 50; menyediakan komponen $\Gamma^\rho_{\mu\nu}$ bagi penurunan tensor Riemann linear (Subbab B) dan persamaan Einstein linear (Subbab D).</p>
-  <h4>Kesalahan umum</h4><p>Menaikkan indeks perturbasi $h_{\mu\nu}$ dengan metrik penuh $g^{\mu\nu}$ pada persamaan orde pertama alih-alih $\eta^{\mu\nu}$, atau membuang tanda minus pada $g^{\mu\nu} = \eta^{\mu\nu} - h^{\mu\nu}$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009); Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan metrik terlinearisasi, metrik invers, dan koneksi Christoffel orde pertama.</p>
+  <h4>Poin bahasan</h4><p>Ekspansi g_μν = η_μν + h_μν; aturan menaikkan dan menurunkan indeks dengan η^μν; pengabaian suku O(h²).</p>
+  <h4>Definisi &amp; notasi</h4><p>η_μν = diag(−1, +1, +1, +1); h = η^μν h_μν (jejak); h^μν = η^μα η^νβ h_αβ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metrik invers: g^μν = η^μν − h^μν + O(h²). Christoffel orde-1: Γ^μ_νρ = ½ η^μσ(∂_ν h_ρσ + ∂_ρ h_νσ − ∂_σ h_νρ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi g^μα g_αν = (η^μα − h^μα)(η_αν + h_αν) = δ^μ_ν + O(h²). Latihan: hitung ∂_t g_00 untuk gangguan harmonik h_00 = A cos(ωt − kz).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku di dekat horizon lubang hitam atau tahap akhir merger kuat yang menuntut relativitas numerik.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi transformasi gauge dan tensor Einstein terlinearisasi pada subbab B–D. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>B. Tensor Riemann, Ricci, dan Einstein pada orde linear</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan ekspresi linear untuk tensor kelengkungan dari simbol Christoffel orde pertama.</p>
-
+  <summary><h3>B. Transformasi Gauge Koordinat Infinitesimal</h3></summary>
+  <p><strong>Catatan:</strong> Memahami kebebasan koordinat orde pertama yang menjaga sifat medan lemah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menghitung tensor Riemann $R_{\mu\nu\rho\sigma}$, tensor Ricci $R_{\mu\nu}$, skalar Ricci $R$, dan tensor Einstein $G_{\mu\nu}$ pada orde $\mathcal{O}(h)$ dan mengidentifikasi suku d'Alembertian.</p>
-  <h4>Poin bahasan</h4><p>Pengabaian suku $\Gamma\Gamma = \mathcal{O}(h^2)$ dalam tensor Riemann; operator d'Alembertian datar $\Box \equiv \eta^{\mu\nu}\partial_\mu\partial_\nu = -\frac{1}{c^2}\partial_t^2 + \nabla^2$; simetri indeks Riemann $R_{\mu\nu\rho\sigma} = -R_{\nu\mu\rho\sigma} = -R_{\mu\nu\sigma\rho} = R_{\rho\sigma\mu\nu}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$R_{\mu\nu\rho\sigma} = \frac{1}{2}\left(\partial_\nu\partial_\rho h_{\mu\sigma} + \partial_\mu\partial_\sigma h_{\nu\rho} - \partial_\mu\partial_\rho h_{\nu\sigma} - \partial_\nu\partial_\sigma h_{\mu\rho}\right)$; $R_{\mu\nu} = \frac{1}{2}\left(\partial_\rho\partial_\mu h^\rho_\nu + \partial_\rho\partial_\nu h^\rho_\mu - \partial_\mu\partial_\nu h - \Box h_{\mu\nu}\right)$; $R = \partial_\mu\partial_\nu h^{\mu\nu} - \Box h$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Turunkan secara bertahap: (1) masukkan $\Gamma^\rho_{\mu\nu}$ ke $R^\alpha_{\ \beta\mu\nu} = \partial_\mu \Gamma^\alpha_{\beta\nu} - \partial_\nu \Gamma^\alpha_{\beta\mu}$; (2) turunkan indeks $\alpha$ dengan $\eta_{\alpha\sigma}$; (3) kontraksikan untuk $R_{\mu\nu}$ dan $R$; (4) bentuk $G_{\mu\nu} = R_{\mu\nu} - \frac{1}{2}\eta_{\mu\nu} R$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi bahwa $R_{\mu\nu\rho\sigma}$ linear memenuhi identitas Bianchi pertama $R_{\mu[\nu\rho\sigma]} = 0$ dengan substitusi langsung. Latihan: tunjukkan bahwa $G_{\mu\nu}$ linear memenuhi $\partial^\mu G_{\mu\nu} = 0$ secara identik tanpa menggunakan persamaan medan.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada orde pertama $\mathcal{O}(h)$; ekspansi orde kedua $R^{(2)}_{\mu\nu}$ yang mendefinisikan energi gelombang dibahas khusus pada Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab A; menjadi dasar untuk memperkenalkan variabel <em>trace-reversed</em> pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan suku $-\frac{1}{2}\eta_{\mu\nu} R$ saat membentuk $G_{\mu\nu}$ atau salah tanda pada $\Box = -\frac{1}{c^2}\partial_t^2 + \nabla^2$ sehingga memperoleh persamaan eliptik alih-alih hiperbolik.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan perubahan h_μν di bawah transformasi x′^μ = x^μ + ξ^μ(x).</p>
+  <h4>Poin bahasan</h4><p>Difeomorfisme infinitesimal; syarat |∂_ν ξ^μ| ≪ 1; invariansi tensor Riemann terlinearisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>ξ^μ(x): vektor pergeseran koordinat infinitesimal; h′_μν = h_μν − ∂_μ ξ_ν − ∂_ν ξ_μ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan Jacobian ∂x^α/∂x′^μ = δ^α_μ − ∂_μ ξ^α ke hukum transformasi metrik hingga orde pertama dalam h dan ξ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perubahan koordinat sederhana pada ruang datar (h_μν = 0) memunculkan h′_μν = −∂_μ ξ_ν − ∂_ν ξ_μ yang tetap memiliki R_μνρσ = 0. Latihan: uji bahwa jejak berubah sebagai h′ = h − 2∂_μ ξ^μ.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas difeomorfisme nonlinier penuh (ranah geometri diferensial Buku 50 / Bidang 01).</p>
+  <h4>Keterkaitan</h4><p>Memungkinkan pemilihan gauge harmonik (Lorenz) pada subbab D. Sumber: Carroll (2004, Bab 7); Wald (1984, Bab 4).</p>
   </details>
-
   <details>
-  <summary><h3>C. Transformasi koordinat infinitesim dan invariansi gauge</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami kebebasan gauge pada gravitasi linear sebagai sisa simetri difeomorfisme relativitas umum.</p>
-
+  <summary><h3>C. Gangguan Tanpa Jejak-Balik (Trace-Reversed Perturbation)</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan bentuk aljabar tensor Einstein terlinearisasi melalui definisi h̄_μν.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan hukum transformasi perturbasi metrik $h_{\mu\nu}$ di bawah transformasi koordinat infinitesim $x'^\mu = x^\mu + \xi^\mu(x)$ dan membuktikan invariansi tensor Riemann linear.</p>
-  <h4>Poin bahasan</h4><p>Vektor medan infinitesim $\xi^\mu(x)$ dengan syarat $|\partial_\mu \xi_\nu| \sim \mathcal{O}(h)$ agar kondisi medan lemah tetap terjaga; perbandingan langsung dengan transformasi gauge elektromagnetik $A'_\mu = A_\mu - \partial_\mu \Lambda$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$h'_{\mu\nu} = h_{\mu\nu} - \partial_\mu \xi_\nu - \partial_\nu \xi_\mu$; transformasi jejak $h' = h - 2\partial_\alpha \xi^\alpha$; invariansi Riemann $R'_{\mu\nu\rho\sigma} = R_{\mu\nu\rho\sigma}$ pada orde $\mathcal{O}(h)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian invariansi: (1) gunakan hukum transformasi tensor $g'_{\mu\nu}(x') = \frac{\partial x^\alpha}{\partial x'^\mu}\frac{\partial x^\beta}{\partial x'^\nu} g_{\alpha\beta}(x)$; (2) ekspansi Jacobian hingga orde pertama $\delta^\alpha_\mu - \partial_\mu \xi^\alpha$; (3) identifikasi $h'_{\mu\nu}$; (4) substitusikan ke $R_{\mu\nu\rho\sigma}$ linear dan periksa pembatalan semua turunan ketiga $\xi$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan bahwa jika sebuah gelombang metrik berbentuk $h_{\mu\nu} = \partial_\mu \xi_\nu + \partial_\nu \xi_\mu$ (murni gauge), maka tensor Riemann $R_{\mu\nu\rho\sigma}$ bernilai nol di semua titik. Latihan: hitung perubahan $h'_{\mu\nu}$ untuk pilihan vektor $\xi^\mu = (0, \epsilon \sin(kz - \omega t), 0, 0)$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas transformasi koordinat hingga (<em>finite diffeomorphisms</em>) atau teori perturbasi gauge-invariant orde kedua.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan perdebatan historis Subbab 1.B tentang mode koordinat dengan prosedur formal eliminasi 4 derajat kebebasan gauge pada Subbab D dan Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Berpikir bahwa transformasi gauge mengubah kelengkungan fisik ruang-waktu atau hanya membuang suku $\partial_\mu \xi_\nu$ pada salah satu indeks.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009); Misner, C. W., Thorne, K. S., & Wheeler, J. A. (1973).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi h_μν menjadi h̄_μν dan sebaliknya secara aljabar.</p>
+  <h4>Poin bahasan</h4><p>Definisi h̄_μν = h_μν − ½ η_μν h; sifat involusi (h̄̄_μν = h_μν); analogi dengan potensial vektor elektromagnetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>h̄ = η^μν h̄_μν = −h; operator d'Alembertian □ = η^μν ∂_μ ∂_ν = −(1/c²)∂_t² + ∇².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jejak h̄ = h − ½(4)h = −h, sehingga kebalikannya h_μν = h̄_μν − ½ η_μν h̄.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika h_μν bersifat tanpa jejak (h = 0), maka h̄_μν = h_μν secara identik. Latihan: buktikan h̄̄_μν = h_μν dalam dimensi D = 4.</p>
+  <h4>Batas Cakupan</h4><p>Sifat involusi h̄ = −h khusus berlaku di ruang-waktu berdimensi D = 4.</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan penulisan persamaan gelombang terlinearisasi di subbab D. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>D. Perturbasi jejak-terbalik dan kondisi gauge Lorenz (de Donder)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyederhanakan persamaan Einstein linear menjadi persamaan gelombang standar menggunakan variabel $\bar{h}_{\mu\nu}$.</p>
-
+  <summary><h3>D. Gauge Harmonik (Lorenz) dan Persamaan Gelombang</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk persamaan gelombang klasik dari persamaan Einstein terlinearisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mendefinisikan perturbasi <em>trace-reversed</em> $\bar{h}_{\mu\nu}$, menerapkan kondisi gauge Lorenz (de Donder/harmonik) $\partial^\mu \bar{h}_{\mu\nu} = 0$, dan menurunkan persamaan gelombang dengan sumber $\Box \bar{h}_{\mu\nu} = -\frac{16\pi G}{c^4} T_{\mu\nu}$.</p>
-  <h4>Poin bahasan</h4><p>Definisi $\bar{h}_{\mu\nu} \equiv h_{\mu\nu} - \frac{1}{2}\eta_{\mu\nu} h$ sehingga jejaknya $\bar{h} = -h$; kondisi gauge Lorenz (juga disebut gauge harmonik atau de Donder) memberikan 4 syarat skalar yang dapat selalu dipenuhi oleh $\Box \xi_\nu = \partial^\mu \bar{h}_{\mu\nu}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$G_{\mu\nu} = -\frac{1}{2}\left(\Box \bar{h}_{\mu\nu} + \eta_{\mu\nu}\partial^\alpha\partial^\beta \bar{h}_{\alpha\beta} - \partial^\alpha\partial_\mu \bar{h}_{\nu\alpha} - \partial^\alpha\partial_\nu \bar{h}_{\mu\alpha}\right)$; dengan $\partial^\mu \bar{h}_{\mu\nu} = 0$, diperoleh $\Box \bar{h}_{\mu\nu} = -\frac{16\pi G}{c^4} T_{\mu\nu}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyederhanaan: (1) definisikan $\bar{h}_{\mu\nu}$ dan verifikasi inversi $h_{\mu\nu} = \bar{h}_{\mu\nu} - \frac{1}{2}\eta_{\mu\nu}\bar{h}$; (2) substitusikan ke $G_{\mu\nu}$ linear; (3) terapkan $\partial^\mu \bar{h}_{\mu\nu} = 0$; (4) periksa konsistensi $\partial^\mu \Box \bar{h}_{\mu\nu} = 0 \implies \partial^\mu T_{\mu\nu} = 0$ (konservasi energi-momentum linear).</p>
-  <h4>Contoh &amp; latihan</h4><p>Buktikan bahwa di bawah transformasi gauge $h'_{\mu\nu} = h_{\mu\nu} - \partial_\mu \xi_\nu - \partial_\nu \xi_\mu$, divergensi berubah menjadi $\partial^\mu \bar{h}'_{\mu\nu} = \partial^\mu \bar{h}_{\mu\nu} - \Box \xi_\nu$. Latihan: tunjukkan bahwa solusi statis $\nabla^2 \bar{h}_{00} = -\frac{16\pi G}{c^2}\rho$ mengembalikan potensial Newtonian $\bar{h}_{00} = -4\Phi/c^2$ dan $h_{00} = -2\Phi/c^2$.</p>
-  <h4>Batas Cakupan</h4><p>Syarat konservasi $\partial^\mu T_{\mu\nu} = 0$ berlaku pada orde linear (sumber tidak mengalami <em>back-reaction</em> gravitasi sendiri dalam limit ini); kasus <em>back-reaction</em> dan energi dibahas di Bab 5 dan 6.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Subbab C ke solusi gelombang bidang vakum pada Bab 3 dan solusi potensial teretardasi dengan sumber pada Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menukar $\bar{h}_{\mu\nu}$ dengan $h_{\mu\nu}$ dalam persamaan gelombang bersumber atau lupa faktor 2 pada konstanta sisi kanan ($-\frac{16\pi G}{c^4}$ bukan $-\frac{8\pi G}{c^4}$).</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1916); Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan □h̄_μν = −(16πG/c⁴)T_μν menggunakan syarat gauge harmonik.</p>
+  <h4>Poin bahasan</h4><p>Syarat gauge ∂^μ h̄_μν = 0; pembatalan suku campuran pada tensor Einstein linier; kondisi sisa □ξ^μ = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>κ = 8πG/c⁴; □h̄_μν = −2κ T_μν; hukum kekekalan sumber orde-0: ∂^μ T_μν = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih ξ^μ sehingga □ξ_ν = ∂^μ h̄_μν; setelah transformasi, ∂^μ h̄′_μν = 0 dan persamaan Einstein tereduksi menjadi □h̄_μν = −(16πG/c⁴)T_μν.</p>
+  <h4>Contoh &amp; latihan</h4><p>Syarat ∂^μ h̄_μν = 0 secara otomatis konsisten dengan kekekalan energi-momentum ∂^μ T_μν = 0 (identitas Bianchi terlinearisasi). Latihan: periksa dimensi SI ruas kiri dan kanan persamaan □h̄_μν = −(16πG/c⁴)T_μν.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada latar datar; mengabaikan gaya tarik balik diri gravitasi orde tinggi (T_μν hanya pada orde nol).</p>
+  <h4>Keterkaitan</h4><p>Persamaan ini menjadi titik awal solusi vakum di subbab E dan solusi sumber kuadrupol di Bab 5. Sumber: Carroll (2004, Bab 7); Einstein (1916).</p>
   </details>
-
   <details>
-  <summary><h3>E. Kebebasan gauge residu dan penghitungan derajat kebebasan fisis</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung sisa derajat kebebasan setelah menerapkan gauge Lorenz untuk mengisolasi dua polarisasi fisis.</p>
-
+  <summary><h3>E. Solusi Gelombang Datar di Ruang Vakum</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan □h̄_μν = 0 dalam ruang hampa menggunakan ansatz gelombang bidang kompleks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan jumlah komponen independen metrik simetris $4\times 4$ dari 10 menjadi 2 derajat kebebasan radiatif fisis melalui pengenaan gauge Lorenz dan gauge residu.</p>
-  <h4>Poin bahasan</h4><p>Metrik simetris $h_{\mu\nu}$ memiliki 10 komponen independen; 4 syarat Lorenz $\partial^\mu \bar{h}_{\mu\nu} = 0$ menyisakan 6 komponen; solusi homogen $\Box \xi_\nu = 0$ (gauge residu) memungkinkan penghapusan 4 komponen tambahan dalam ruang hampa sehingga tersisa tepat 2 derajat kebebasan polarisasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hitung derajat kebebasan: $10 - 4\,(\text{Lorenz}) - 4\,(\text{residu }\Box \xi_\nu = 0) = 2$ polarisasi fisis; bandingkan dengan medan elektromagnetik $A_\mu$: $4 - 1\,(\text{Lorenz}) - 1\,(\text{residu }\Box \Lambda = 0) = 2$ polarisasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji syarat preservasi gauge: (1) mulai dari $\partial^\mu \bar{h}_{\mu\nu} = 0$; (2) terapkan transformasi kedua dengan vektor $\xi^\mu$ yang memenuhi $\Box \xi_\nu = 0$; (3) tunjukkan bahwa $\partial^\mu \bar{h}'_{\mu\nu} = 0$ tetap terpenuhi sementara komponen $\bar{h}'_{0\mu}$ dan jejak $\bar{h}'$ dapat diatur nol di vakum.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk gelombang bidang vakum $\bar{h}_{\mu\nu} = A_{\mu\nu} e^{ik_\alpha x^\alpha}$ dengan $k_\alpha k^\alpha = 0$, pilih vektor gauge $\xi_\mu = i C_\mu e^{ik_\alpha x^\alpha}$ dan tuliskan 4 syarat aljabar pada $C_\mu$ agar $\bar{h}' = 0$ dan $\bar{h}'_{0i} = 0$. Latihan: jelaskan mengapa dalam ruang berisi materi ($T_{\mu\nu} \neq 0$) kita tidak dapat secara serentak menetapkan seluruh $h_{0\mu} = 0$.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan khusus di vakum; representasi eksplisit matriks $h^{\mathrm{TT}}_{\mu\nu}$ dan transformasi proyektor $\Lambda_{ij,kl}$ dibahas pada Bab 3.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 2 dengan peta tepat menuju gauge <em>Transverse-Traceless</em> (TT) pada Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa keempat syarat Lorenz saja sudah cukup untuk menghapus semua komponen non-fisis, tanpa memanfaatkan kebebasan gauge residu $\Box \xi_\nu = 0$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa gelombang gravitasi bergerak pada kelajuan c dan bersifat transversal terhadap k^μ.</p>
+  <h4>Poin bahasan</h4><p>Ansatz h̄_μν = Re[A_μν exp(i k_α x^α)]; syarat nul k_α k^α = 0; syarat transversal k^μ A_μν = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>A_μν: tensor amplitudo konstan simetris (10 komponen awal); k^μ = (ω/c, k): empat-vektor gelombang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi ke □h̄_μν = 0 memberi k_α k^α = 0 ⇒ ω = c|k|; syarat gauge memberi k^μ A_μν = 0 (4 kendala, menyisakan 6 komponen).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sisa kebebasan gauge □ξ^μ = 0 dapat menghilangkan 4 komponen lagi, menyisakan tepat 2 derajat kebebasan fisis (dibahas di Bab 3). Latihan: tuliskan relasi ω dan k_z untuk gelombang yang merambat ke arah +z.</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas polarisasi spesifik h_+ dan h_× (fokus Bab 3).</p>
+  <h4>Keterkaitan</h4><p>Mengarah langsung ke gauge transversal-tanpa-jejak (TT) pada Bab 3. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Gauge Transverse-Traceless, Polarisasi, dan Efek pada Cincin Partikel</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengisolasi dua mode polarisasi gelombang gravitasi fisis (+ dan ×) dalam gauge Transverse-Traceless (TT), menurunkannya melalui proyektor tensorial, serta menganalisis efek pasang surut pada susunan partikel uji menggunakan persamaan deviasi geodesik.</p>
-
+<summary><h2>Bab 3: Gauge Transversal-Tanpa-Jejak (TT) dan Dua Polarisasi (h_+, h_×)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengisolasi tepat dua derajat kebebasan fisis gelombang gravitasi dan memformalkan proyektor TT.</p>
   <details>
-  <summary><h3>A. Solusi gelombang bidang vakum dan kecepatan rambat $c$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis solusi persamaan gelombang vakum $\Box \bar{h}_{\mu\nu} = 0$ dalam bentuk gelombang bidang.</p>
-
+  <summary><h3>A. Reduksi ke 2 Derajat Kebebasan Fisis</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan 4 komponen gauge residual untuk memperoleh gauge TT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membuktikan bahwa solusi gelombang bidang dalam gauge Lorenz merambat pada kecepatan cahaya $c$ dan memenuhi syarat ortogonalitas $k^\mu A_{\mu\nu} = 0$.</p>
-  <h4>Poin bahasan</h4><p>Ansatz gelombang bidang $\bar{h}_{\mu\nu}(x) = \mathrm{Re}\!\left[A_{\mu\nu} e^{i k_\alpha x^\alpha}\right]$; vektor gelombang empat $k^\mu = (\omega/c, \mathbf{k})$; kondisi vakum $T_{\mu\nu} = 0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Relasi dispersi null $k_\mu k^\mu = -\frac{\omega^2}{c^2} + |\mathbf{k}|^2 = 0 \implies v_{\mathrm{fase}} = v_{\mathrm{grup}} = \frac{\omega}{|\mathbf{k}|} = c$; syarat Lorenz $k^\mu A_{\mu\nu} = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) substitusi ansatz ke $\Box \bar{h}_{\mu\nu} = 0$; (2) peroleh $k_\alpha k^\alpha = 0$ untuk amplitudo tak nol; (3) substitusikan ke $\partial^\mu \bar{h}_{\mu\nu} = 0$ untuk menghasilkan 4 kendala ortogonalitas aljabar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk gelombang merambat ke arah $+z$, tuliskan $k^\mu = (\omega/c, 0, 0, \omega/c)$ dan turunkan hubungan antara komponen $A_{0\nu}$ dan $A_{3\nu}$ dari $k^\mu A_{\mu\nu} = 0$ (memperoleh $A_{0\nu} = A_{3\nu}$). Latihan: buktikan bahwa kecepatan grup $\partial \omega / \partial k = c$ bebas dispersi di vakum.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku pada ruang-waktu vakum datar tanpa batas; modifikasi relasi dispersi oleh massa graviton dibahas pada Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 2.E; memberikan kondisi $A_{0\nu} = A_{3\nu}$ untuk konstruksi matriks TT pada Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa gelombang gravitasi mengalami dispersi frekuensi di vakum ruang hampa menurut relativitas umum.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa h^TT_μν hanya menyisakan 2 komponen bebas di ruang vakum.</p>
+  <h4>Poin bahasan</h4><p>Gauge residual ξ^μ = C^μ exp(i k_α x^α); pemilihan h^TT_0μ = 0 dan h^TT = 0; sifat simetris 10 − 4 − 4 = 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>h^TT_0μ = 0; η^μν h^TT_μν = 0; ∂^i h^TT_ij = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari 10 komponen simetris → 4 kendala Lorenz (6) → 4 pilihan C^μ (2). Di arah rambat +z, hanya h_xx = −h_yy ≡ h_+ dan h_xy = h_yx ≡ h_×.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tidak ada gelombang gravitasi skalar (spin-0) maupun vektor (spin-1) di ruang vakum menurut Relativitas Umum. Latihan: tuliskan matriks 4×4 lengkap h^TT_μν untuk gelombang ke arah +z.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku secara global di ruang vakum di luar sumber radiasi.</p>
+  <h4>Keterkaitan</h4><p>Dasar untuk definisi polarisasi h_+ dan h_× di subbab B. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>B. Definisi gauge Transverse-Traceless (TT) dan matriks polarisasi $+$ serta $\times$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menuliskan bentuk kanonik matriks amplitudo $h^{\mathrm{TT}}_{\mu\nu}$ untuk gelombang merambat sepanjang sumbu $z$.</p>
-
+  <summary><h3>B. Polarisasi Plus (h_+) dan Silang (h_×)</h3></summary>
+  <p><strong>Catatan:</strong> Interpretasi geometris dua mode polarisasi linier gelombang gravitasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mendefinisikan syarat gauge TT secara lengkap ($h^{\mathrm{TT}}_{0\mu} = 0$, $h^{\mathrm{TT}\,i}_{\ \ \ i} = 0$, $\partial^j h^{\mathrm{TT}}_{ij} = 0$) dan merepresentasikan dua polarisasi bebas $h_+$ dan $h_\times$.</p>
-  <h4>Poin bahasan</h4><p>Di dalam gauge TT, $\bar{h}^{\mathrm{TT}}_{\mu\nu} = h^{\mathrm{TT}}_{\mu\nu}$ karena jejaknya nol; untuk arah rambat $\hat{\mathbf{n}} = \hat{\mathbf{z}}$, komponen tak nol hanya berada pada blok $2\times 2$ bidang $xy$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$h^{\mathrm{TT}}_{\mu\nu}(t,z) = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & h_+ & h_\times & 0 \\ 0 & h_\times & -h_+ & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix} \cos\!\left[\omega\!\left(t - \frac{z}{c}\right)\right]$; tensor polarisasi $e^+_{ij} = \hat{x}_i\hat{x}_j - \hat{y}_i\hat{y}_j$ dan $e^\times_{ij} = \hat{x}_i\hat{y}_j + \hat{y}_i\hat{x}_j$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga syarat TT pada matriks: (1) periksa $h_{0\mu} = 0$ (spasial murni); (2) periksa jejak $h_+ + (-h_+) = 0$; (3) periksa divergensi $\partial^j h_{ij} = \partial_z h_{iz} = 0$ karena $h_{iz} = 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi sifat ortogonalitas tensor polarisasi $e^A_{ij} e^{B\,ij} = 2\delta^{AB}$ untuk $A, B \in \{+, \times\}$. Latihan: tuliskan matriks $h^{\mathrm{TT}}_{\mu\nu}$ untuk gelombang yang merambat sepanjang arah sumbu $+x$.</p>
-  <h4>Batas Cakupan</h4><p>Gauge TT hanya dapat diterapkan secara global pada wilayah vakum tanpa sumber; proyeksi dari sumber berhingga dibahas melalui operator $\Lambda_{ij,kl}$ pada Subbab C.</p>
-  <h4>Keterkaitan</h4><p>Menjadi bahasa notasi utama bagi seluruh sisa buku (Bab 4–18), terutama dalam perhitungan fluks energi (Bab 5) dan respons antena interferometer (Bab 8 dan 12).</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan komponen $h_{xx}$ dan $h_{yy}$ dengan tanda sama (itu adalah mode pernapasan skalar yang tidak ada dalam GR).</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambarkan dan menghitung matriks polarisasi h_+ dan h_× serta rotasinya sebesar 45°.</p>
+  <h4>Poin bahasan</h4><p>Tensor polarisasi e^+_ij dan e^×_ij; ortogonalitas tensor; sifat transformasi di bawah rotasi sumbu z.</p>
+  <h4>Definisi &amp; notasi</h4><p>e^+ = diag(1, −1, 0) pada blok xy; e^× memiliki entri (1,2) dan (2,1) sama dengan 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Di bawah rotasi sudut ψ di bidang xy: h′_+ = h_+ cos(2ψ) + h_× sin(2ψ) dan h′_× = −h_+ sin(2ψ) + h_× cos(2ψ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotasi ψ = 45° (π/4) mengubah polarisasi + menjadi × sepenuhnya, bukan 90° seperti polarisasi cahaya! Latihan: uji hasil rotasi untuk ψ = 90° dan ψ = 180°.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas polarisasi ekstra (mode breathing/longitudinal) teori gravitasi alternatif secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kunci pemahaman respons antena interferometer di Bab 4 dan Bab 9. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>C. Operator proyektor $\Lambda_{ij,kl}$ untuk arah rambat sembarang</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengeneralisasi ekstraksi bagian <em>transverse-traceless</em> dari tensor simetris sembarang $h_{kl}$ ke arah $\hat{\mathbf{n}}$.</p>
-
+  <summary><h3>C. Polarisasi Melingkar dan Hubungannya dengan Spin-2 Graviton</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan polarisasi gelombang klasik dengan helisitas ±2 kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membangun operator proyektor <em>transverse</em> $P_{ij}(\hat{\mathbf{n}})$ dan proyektor TT $\Lambda_{ij,kl}(\hat{\mathbf{n}})$ serta membuktikan sifat idempoten dan ortogonalnya.</p>
-  <h4>Poin bahasan</h4><p>Vektor satuan arah rambat $\hat{\mathbf{n}}$; proyektor bidang tegak lurus $P_{ij} = \delta_{ij} - n_i n_j$ dengan jejak $P^i_i = 2$; proyektor TT $\Lambda_{ij,kl}$ membuang komponen longitudinal dan jejak sekaligus.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Lambda_{ij,kl}(\hat{\mathbf{n}}) = P_{ik}P_{jl} - \frac{1}{2}P_{ij}P_{kl}$; proyeksi $h^{\mathrm{TT}}_{ij} = \Lambda_{ij,kl}(\hat{\mathbf{n}}) h_{kl}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa sifat aljabar proyektor: (1) transversalitas $n^i \Lambda_{ij,kl} = 0$; (2) bebas jejak $\delta^{ij}\Lambda_{ij,kl} = 0$; (3) idempotensi $\Lambda_{ij,mn}\Lambda^{mn}_{\ \ \ kl} = \Lambda_{ij,kl}$; (4) terapkan pada $h_{kl}$ yang berasal dari rumus kuadrupol (Bab 4).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $\hat{\mathbf{n}} = (0,0,1)$, hitung komponen $\Lambda_{xx,xx} = 1 - \frac{1}{2} = \frac{1}{2}$, $\Lambda_{xx,yy} = -\frac{1}{2}$, dan $\Lambda_{xy,xy} = 1$. Latihan: buktikan bahwa $\Lambda_{ij,kl} \delta^{kl} = 0$ untuk sembarang $\hat{\mathbf{n}}$.</p>
-  <h4>Batas Cakupan</h4><p>Diformulasikan dalam kerangka koordinat gelombang bidang (zona jauh); koreksi medan dekat (<em>near-zone</em>) tidak dicakup oleh proyektor statis ini.</p>
-  <h4>Keterkaitan</h4><p>Alat utama untuk menurunkan tensor polarisasi sumber biner sebagai fungsi sudut inklinasi $\iota$ pada Bab 4 dan Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Lupa suku $-\frac{1}{2}P_{ij}P_{kl}$ sehingga bagian jejak (<em>breathing mode</em>) ikut terhitung dalam fluks energi atau sinyal detektor.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membangun basis polarisasi melingkar kanan/kiri dan mengaitkannya dengan spin-2.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi kompleks e^R/L = (e^+ ± i e^×)/√2; transformasi fasa exp(∓2iψ); alasan fisika helisitas ±2.</p>
+  <h4>Definisi &amp; notasi</h4><p>s = 2 (spin graviton); helisitas h_hel = ±2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rotasi sudut ψ mengalikan e^R dengan exp(−2iψ); faktor 2 di eksponen mencerminkan sifat spin-2 medan metrik tensorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada cahaya (spin-1), rotasi 360° memberi 1 siklus fasa; pada GW (spin-2), pola regangan kembali sama setiap rotasi 180°! Latihan: verifikasi normalisasi Tr(e^R (e^R)*) = 2.</p>
+  <h4>Batas Cakupan</h4><p>Diskusi murni klasik-simetri; tidak mengembangkan teori medan kuantum graviton.</p>
+  <h4>Keterkaitan</h4><p>Membantu pembaca memahami pola radiasi biner melingkar pada Bab 7. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>D. Efek fisik pada cincin partikel uji melalui persamaan deviasi geodesik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis mengapa koordinat TT partikel bebas tetap konstan sedangkan jarak sejati (<em>proper distance</em>) berubah secara kuadrupolar.</p>
-
+  <summary><h3>D. Operator Proyektor Lambda (Λ_ij,kl) ke Gauge TT</h3></summary>
+  <p><strong>Catatan:</strong> Alat matematis utama untuk mengekstrak bagian transversal-tanpa-jejak dari sembarang tensor simetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan percepatan pasang surut relatif antara dua partikel uji bebas menggunakan persamaan deviasi geodesik dan menjelaskan pola deformasi cincin partikel akibat polarisasi $+$ dan $\times$.</p>
-  <h4>Poin bahasan</h4><p>Persamaan deviasi geodesik untuk dua partikel uji diam awal ($u^\mu = (c,0,0,0)$) yang dipisahkan vektor $\zeta^i$; dalam koordinat TT partikel bebas tetap pada koordinat tetap ($\Gamma^i_{00} = 0$ karena $h^{\mathrm{TT}}_{0\mu}=0$), namun kelengkungan Riemann $R_{i0j0} = -\frac{1}{2c^2}\ddot{h}^{\mathrm{TT}}_{ij}$ menghasilkan perubahan jarak sejati.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\frac{d^2 \zeta_i}{dt^2} = \frac{1}{2}\ddot{h}^{\mathrm{TT}}_{ij} \zeta^j$; untuk polarisasi $+$, $\Delta L_x = +\frac{1}{2}h_+ L_x \cos\omega t$ dan $\Delta L_y = -\frac{1}{2}h_+ L_y \cos\omega t$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur visualisasi kuantitatif: (1) tempatkan cincin partikel berjari-jari $L_0$ di bidang $xy$ ($z=0$); (2) integrasikan persamaan deviasi geodesik dua kali terhadap $t$ pada orde $\mathcal{O}(h)$; (3) evaluasi bentuk elips pada fase $\omega t = 0, \pi/2, \pi, 3\pi/2$ untuk mode $+$ dan $\times$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih panjang dua lengan interferometer tegak lurus ($\hat{\mathbf{x}}$ dan $\hat{\mathbf{y}}$) masing-masing $L = 4\,\mathrm{km}$ akibat gelombang polarisasi $+$ murni beramplitudo $h_+ = 10^{-21}$ pada $\omega t = 0$: $\Delta L_x - \Delta L_y = h_+ L = 4\times 10^{-18}\,\mathrm{m}$. Latihan: tunjukkan bahwa luas elips cincin partikel tetap konstan hingga orde $\mathcal{O}(h)$.</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi panjang gelombang panjang ($L \ll \lambda_{\mathrm{GW}}$) diperlukan agar $h^{\mathrm{TT}}_{ij}$ dapat dianggap seragam sepanjang separasi $\zeta^i$; kasus $L \sim \lambda_{\mathrm{GW}}$ pada LISA dibahas di Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori kelengkungan Bab 2 langsung dengan prinsip pengukuran fase interferometri laser pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa gelombang gravitasi tidak berefek fisik karena koordinat TT partikel bebas tidak berubah, padahal instrumen mengukur jarak sejati $\int \sqrt{g_{ij}dx^i dx^j}$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menggunakan proyektor Λ_ij,kl(n̂) untuk menghitung h^TT_ij.</p>
+  <h4>Poin bahasan</h4><p>Proyektor transversal P_ij = δ_ij − n_i n_j; definisi Λ_ij,kl = P_ik P_jl − ½ P_ij P_kl; sifat idempoten Λ² = Λ.</p>
+  <h4>Definisi &amp; notasi</h4><p>n̂ = k/|k|: vektor satuan arah rambat; h^TT_ij = Λ_ij,kl h_kl.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk n̂ = ẑ: P_ij = diag(1, 1, 0). Aplikasi pada tensor simetris sembarang M menghasilkan (M^TT)_xx = −(M^TT)_yy = ½(M_xx − M_yy) dan (M^TT)_xy = M_xy.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk M = diag(3, 1, 5) dan n̂ = ẑ, bagian TT-nya adalah diag(1, −1, 0). Latihan: hitung M^TT untuk M = [[2, 4, 1], [4, 2, 0], [1, 0, 7]].</p>
+  <h4>Batas Cakupan</h4><p>Hanya valid di zona jauh (far-field / plane-wave approximation) di mana n̂ dapat dianggap konstan lokal.</p>
+  <h4>Keterkaitan</h4><p>Digunakan berulang pada rumus kuadrupol (Bab 5) dan fluks energi (Bab 6). Sumber: Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>E. Transformasi rotasi polarisasi dan sifat spin-2 graviton</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana $h_+$ dan $h_\times$ bercampur di bawah rotasi sumbu transversal sebesar sudut $\psi$ serta kaitan dengan helisitas $\pm 2$.</p>
-
+  <summary><h3>E. Tensor Riemann dalam Gauge TT sebagai Kuantitas Tak-Bergantung Gauge</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan komponen kelengkungan terukur yang bebas dari ambiguitas koordinat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan matriks transformasi rotasi $2\times 2$ untuk amplitudo $(h_+, h_\times)$ di bawah rotasi sudut $\psi$ di bidang $xy$ dan menyimpulkan bahwa gelombang gravitasi memiliki helisitas $\pm 2$.</p>
-  <h4>Poin bahasan</h4><p>Rotasi pasif sumbu $(x,y)$ sebesar $\psi$ sekitar arah rambat $\hat{\mathbf{z}}$; sudut polarisasi $\psi$; kombinasi sirkular $h_{\pm 2} = h_+ \mp i h_\times$ sebagai eigenstate operator rotasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>$h'_+ = h_+\cos(2\psi) + h_\times\sin(2\psi)$; $h'_\times = -h_+\sin(2\psi) + h_\times\cos(2\psi)$; $h'_{\pm 2} = e^{\pm 2i\psi} h_{\pm 2}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buktikan dengan mengalikan $h'_{ij} = R_{ik} R_{jl} h_{kl}$ menggunakan matriks rotasi $R(\psi)$; periksa sudut inversi: saat $\psi = \pi/4$, mode $+$ berubah murni menjadi mode $\times$; saat $\psi = \pi$, seluruh konfigurasi kembali tepat ke diri sendiri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan bahwa rotasi $\psi = 45^\circ$ mengubah gelombang polarisasi $+$ murni menjadi polarisasi $\times$ murni. Latihan: bandingkan dengan gelombang EM (spin-1, argumen $\psi$) dan jelaskan secara fisis mengapa invasi elips mode GW berulang setiap $180^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tinjauan klasik berbasis simetri rotasi; tidak membahas kuantisasi graviton secara penuh atau teori medan kuantum gravitasi.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung untuk mendefinisikan fungsi pola antena $F_+(\theta,\phi,\psi)$ dan $F_\times(\theta,\phi,\psi)$ pada Bab 8 dan Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan faktor $\cos\psi$ dan $\sin\psi$ (aturan vektor/spin-1) alih-alih $\cos(2\psi)$ dan $\sin(2\psi)$ saat memutar bingkai polarisasi detector.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung R_i0j0 langsung dari turunan waktu kedua h^TT_ij.</p>
+  <h4>Poin bahasan</h4><p>Invariansi R_μνρσ pada orde linier; hubungan R_i0j0 = −(1/2c²) ∂_t² h^TT_ij; hubungan langsung ke gaya pasang surut.</p>
+  <h4>Definisi &amp; notasi</h4><p>R_i0j0: komponen listrik tensor Riemann; ∂_t² h^TT_ij = −ω² h^TT_ij untuk gelombang monokromatik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam gauge TT (h_0μ = 0), rumus Riemann terlinearisasi tereduksi drastis menjadi R_i0j0 = −½ ∂_0² h^TT_ij = −(1/2c²) ∂_t² h^TT_ij.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h_+ = 10⁻²¹ pada f = 100 Hz (ω = 200π rad/s), besar |R_x0x0| ≈ ω² h_+/(2c²) ≈ 2,2×10⁻³³ m⁻². Latihan: hitung |R_x0x0| pada f = 1 kHz untuk amplitudo sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan tensor Weyl penuh pada medan kuat (ranah Buku 50/54).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penurunan efek regangan cincin partikel di Bab 4. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Gelombang Gravitasi untuk Sembarang Arah Rambat</h3></summary>
+  <p><strong>Catatan:</strong> Melampaui sumbu z agar mampu menghitung respons detektor di posisi langit arbitrer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membangun basis ortonormal (û, v̂, n̂) untuk sembarang arah langit (θ, φ).</p>
+  <h4>Poin bahasan</h4><p>Kerangka gelombang vs kerangka detektor; matriks rotasi Euler (θ, φ, ψ); sudut polarisasi ψ.</p>
+  <h4>Definisi &amp; notasi</h4><p>e^+_ij = u_i u_j − v_i v_j; e^×_ij = u_i v_j + v_i u_j.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan vektor bola standar: û = θ̂, v̂ = φ̂, n̂ = r̂; terapkan proyeksi h_AB = D^ij h_ij dengan tensor detektor D^ij = ½(x̂^i x̂^j − ŷ^i ŷ^j).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika gelombang datang tegak lurus bidang detektor (θ = 0), respons maksimum diperoleh saat ψ = 0 (untuk h_+) dan nol saat ψ = 45°. Latihan: periksa apakah ada arah datang di mana kedua polarisasi tak terdeteksi pada interferometer berbentuk L.</p>
+  <h4>Batas Cakupan</h4><p>Fungsi pola antena lengkap F_+ dan F_× dibahas pada Bab 4E.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju geometri respons detektor di Bab 4 dan lokalisasi langit jaringan di Bab 14. Sumber: Maggiore (2007, Bab 7).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Persamaan Gelombang dengan Sumber dan Rumus Kuadrupol Einstein</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menghubungkan dinamika sumber materi berkecepatan rendah dengan radiasi gelombang gravitasi pada zona jauh melalui integral potensial teretardasi dan ekspansi multipol Einstein.</p>
-
+<summary><h2>Bab 4: Respon Cincin Partikel Uji dan Efek Regangan pada Interferometer</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan metrik h^TT_ij menjadi perubahan jarak fisis dan beda waktu tempuh cahaya pada detektor laser.</p>
   <details>
-  <summary><h3>A. Solusi fungsi Green dan integral potensial teretardasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyelesaikan persamaan gelombang tak homogen $\Box \bar{h}_{\mu\nu} = -\frac{16\pi G}{c^4} T_{\mu\nu}$ menggunakan fungsi Green teretardasi.</p>
-
+  <summary><h3>A. Persamaan Geodesik dalam Gauge TT: Partikel Tetap Diam secara Koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan paradoks umum mengapa koordinat partikel tidak berubah meski jarak fisis berubah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan ekspresi integral potensial teretardasi $\bar{h}_{\mu\nu}(t,\mathbf{x})$ dan menjelaskan makna fisis waktu teretardasi $t_r = t - |\mathbf{x}-\mathbf{x}'|/c$.</p>
-  <h4>Poin bahasan</h4><p>Fungsi Green teretardasi $G(x-x') = -\frac{1}{4\pi |\mathbf{x}-\mathbf{x}'|}\delta(t_r - t')$; syarat batas tanpa radiasi masuk (<em>no-incoming radiation</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\bar{h}_{\mu\nu}(t,\mathbf{x}) = \frac{4G}{c^4}\int \frac{T_{\mu\nu}\!\left(t - \frac{|\mathbf{x}-\mathbf{x}'|}{c}, \mathbf{x}'\right)}{|\mathbf{x}-\mathbf{x}'|}\,d^3x'$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) terapkan transformasi Fourier waktu atau sifat fungsi delta $\Box G = \delta^{(4)}(x-x')$; (2) konvolusikan dengan sumber $-\frac{16\pi G}{c^4} T_{\mu\nu}$; (3) buang solusi <em>advanced</em> berdasarkan prinsip kausalitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Periksa konsistensi batas statis ($\partial_t T_{\mu\nu} = 0$): untuk massa titik $M$ di pusat ($T_{00} = Mc^2 \delta^{(3)}(\mathbf{x}')$), tunjukkan bahwa $\bar{h}_{00}(r) = \frac{4GM}{c^2 r}$. Latihan: verifikasi satuan SI sisi kanan integral ($\frac{\mathrm{m^3 kg^{-1} s^{-2}}}{\mathrm{m^4 s^{-4}}} \cdot \frac{\mathrm{kg\,m^{-1}\,s^{-2}}}{\mathrm{m}} \cdot \mathrm{m^3} = 1$, tak berdimensi).</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada limit gravitasi lemah ($r_{\mathrm{s}}/R \ll 1$); koreksi pasca-Newtonian (PN) orde tinggi hanya diringkas sebagai rujukan di Bab 6 dan 11.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan langsung hasil Bab 2 ($\Box \bar{h}_{\mu\nu} = -\frac{16\pi G}{c^4} T_{\mu\nu}$) dan menjadi basis ekspansi zona jauh pada Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan waktu pengamatan $t$ alih-alih waktu teretardasi $t_r$ di dalam argumen tensor tegangan-energi sumber.</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1916); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa partikel bebas mula-mula diam tetap memiliki koordinat spasial konstan dalam gauge TT.</p>
+  <h4>Poin bahasan</h4><p>Simbol Christoffel Γ^i_00 = 0 dalam gauge TT; percepatan koordinat nol; pentingnya membedakan koordinat vs jarak fisis sejati.</p>
+  <h4>Definisi &amp; notasi</h4><p>dx^i/dτ = 0 pada τ = 0 ⇒ d²x^i/dτ² = −Γ^i_00 (dx^0/dτ)² = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena h^TT_0μ = 0, turunan ∂_0 h_0i = 0 dan ∂_i h_00 = 0, sehingga Γ^i_00 = 0 di seluruh ruang-waktu vakum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci fisika: penggaris kaku maupun sinar laser ikut merasakan perubahan metrik, sehingga jarak sejati dL = √(g_ij dx^i dx^j) tetap berubah! Latihan: hitung perubahan jarak sejati antara x = 0 dan x = L saat h_xx = h_+(t).</p>
+  <h4>Batas Cakupan</h4><p>Hanya tepat untuk partikel uji bebas (tidak diikat oleh gaya elektromagnetik kuat).</p>
+  <h4>Keterkaitan</h4><p>Mengarah ke perhitungan jarak sejati dan deviasi geodesik di subbab B–C. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>B. Aproksimasi zona jauh dan gerakan sumber non-relativistik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyederhanakan integral teretardasi ketika jarak pengamat $r$ jauh melebihi ukuran sumber $d$ dan kecepatan internal $v \ll c$.</p>
-
+  <summary><h3>B. Deformasi Cincin Partikel Uji oleh Gelombang + dan ×</h3></summary>
+  <p><strong>Catatan:</strong> Visualisasi kuantitatif gerak elips kuadrupolar pada satu periode gelombang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan ekspresi orde terdepan $\bar{h}_{ij}(t,\mathbf{x}) \approx \frac{4G}{c^4 r}\int T_{ij}(t - r/c, \mathbf{x}')\,d^3x'$ beserta syarat validitas ekspansinya.</p>
-  <h4>Poin bahasan</h4><p>Ukuran sumber $d$, jarak pengamat $r \gg d$, panjang gelombang radiasi $\lambda \sim c d / v$; aproksimasi kecepatan lambat $d/\lambda \sim v/c \ll 1$ (<em>long-wavelength/quadrupole approximation</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p>$|\mathbf{x}-\mathbf{x}'| \approx r - \hat{\mathbf{n}}\cdot\mathbf{x}'$; dalam ekspansi Taylor, $T_{ij}(t - r/c + \hat{\mathbf{n}}\cdot\mathbf{x}'/c, \mathbf{x}') \approx T_{ij}(t - r/c, \mathbf{x}') + \mathcal{O}(v/c)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penyederhanaan: (1) ganti penyebut $|\mathbf{x}-\mathbf{x}'|$ dengan $r$; (2) uraikan waktu teretardasi dengan suku $\hat{\mathbf{n}}\cdot\mathbf{x}'/c$; (3) tunjukkan bahwa suku orde pertama sebanding dengan $(v/c)$ sehingga untuk gerak lambat cukup dipertahankan suku orde nol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji keabsahan aproksimasi untuk biner bintang neutron pada $f_{\mathrm{GW}} = 100\,\mathrm{Hz}$ ($M = 2.8\,M_\odot$, separasi $d \approx 1.1\times 10^5\,\mathrm{m}$): $\lambda = c/f = 3\times 10^6\,\mathrm{m}$, sehingga $d/\lambda \approx 0.037 \ll 1$. Latihan: hitung nilai $d/\lambda$ tepat saat merger ketika $v \approx 0.4c$ untuk menunjukkan di mana aproksimasi kuadrupol mulai gagal.</p>
-  <h4>Batas Cakupan</h4><p>Suku orde lebih tinggi (oktupol massa dan kuadrupol arus) diabaikan; ini tidak valid untuk <em>plunge</em> dan <em>merger</em> relativistik penuh yang membutuhkan simulasi relativitas numerik.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan integral Subbab A dengan identitas konservasi untuk mengubah $\int T_{ij}\,d^3x'$ menjadi turunan kedua momen kuadrupol pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Memakai aproksimasi kuadrupol mentah untuk menghitung bentuk gelombang fase <em>merger</em> dan <em>ringdown</em> pada biner lubang hitam ($v \sim 0.5c$).</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung posisi sejati (x, y) setiap titik pada cincin partikel saat fasa ωt = 0, π/2, π, 3π/2.</p>
+  <h4>Poin bahasan</h4><p>Kontraksi sumbu x berbarengan dengan peregangan sumbu y; pemertahanan luas cincin orde pertama; beda sudut 45° antara pola + dan ×.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δx ≈ ½ h_+(t) x₀; Δy ≈ −½ h_+(t) y₀ untuk polarisasi +; Δx ≈ ½ h_×(t) y₀ dan Δy ≈ ½ h_×(t) x₀ untuk polarisasi ×.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada ωt = 0 (cos = +1): sumbu x memanjang menjadi L(1 + h/2) dan sumbu y memendek menjadi L(1 − h/2); pada ωt = π sebaliknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Luas elips π a b = π L²(1 + h/2)(1 − h/2) = π L²(1 − h²/4) tetap konstan hingga orde pertama O(h). Latihan: sketsa posisi 8 titik pada cincin untuk h_× sin(ωt) pada ωt = π/2 dan 3π/2.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan ukuran cincin jauh lebih kecil dari panjang gelombang (L ≪ λ_GW).</p>
+  <h4>Keterkaitan</h4><p>Dasar pemahaman mengapa lengan interferometer LIGO dibuat saling tegak lurus (90°). Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>C. Identitas konservasi $\partial_\mu T^{\mu\nu}=0$ dan penurunan rumus kuadrupol</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengubah integral spasial $\int T_{ij}\,d^3x'$ menjadi turunan waktu kedua momen massa kuadrupol $I_{ij}$.</p>
-
+  <summary><h3>C. Jarak Sejati versus Deviasi Geodesik (Proper Detector Frame)</h3></summary>
+  <p><strong>Catatan:</strong> Dua cara setara menghitung efek gelombang: gauge TT dan kerangka lokal detektor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membuktikan identitas $\int T^{ij}\,d^3x = \frac{1}{2c^2}\frac{d^2}{dt^2}\int T^{00} x^i x^j\,d^3x$ dan menuliskan rumus kuadrupol Einstein untuk $\bar{h}_{ij}(t,\mathbf{x})$.</p>
-  <h4>Poin bahasan</h4><p>Tensor momen kuadrupol massa $I^{ij}(t) = \int \rho(t,\mathbf{x}) x^i x^j\,d^3x$ (dengan $T^{00} \approx \rho c^2$); momen kuadrupol tanpa jejak (<em>trace-free</em>) $Q_{ij} = I_{ij} - \frac{1}{3}\delta_{ij} I^k_k$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\bar{h}_{ij}(t,\mathbf{x}) = \frac{2G}{c^4 r}\,\ddot{I}_{ij}\!\left(t - \frac{r}{c}\right)$; setelah proyeksi TT: $h^{\mathrm{TT}}_{ij}(t,\mathbf{x}) = \frac{2G}{c^4 r}\,\Lambda_{ij,kl}(\hat{\mathbf{n}})\,\ddot{Q}^{kl}\!\left(t - \frac{r}{c}\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tiga langkah integral parsial: (1) gunakan $\partial_0 T^{00} = -\partial_k T^{0k}$; (2) turunkan kedua kali terhadap waktu untuk memperoleh $\partial_0^2(T^{00} x^i x^j) = -\partial_0(\partial_k T^{0k} x^i x^j)$; (3) integralkan parsial dan buang suku batas di tak hingga karena sumber terlokalisasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji mengapa $Q_{ij}$ dan $I_{ij}$ memberikan $h^{\mathrm{TT}}_{ij}$ yang identik: substitusikan $I_{kl} = Q_{kl} + \frac{1}{3}\delta_{kl} I$ dan gunakan sifat $\Lambda_{ij,kl}\delta^{kl} = 0$. Latihan: tunjukkan bahwa untuk distribusi massa simetris bola berdenyut $\rho(t,r)$, $Q_{ij}(t) = 0$ sehingga tidak ada radiasi.</p>
-  <h4>Batas Cakupan</h4><p>Memakai konservasi linear $\partial_\mu T^{\mu\nu}=0$ (mengabaikan energi-momentum medan gravitasi di dalam sumber).</p>
-  <h4>Keterkaitan</h4><p>Menggunakan proyektor $\Lambda_{ij,kl}$ dari Bab 3.C; menjadi rumus dasar bagi seluruh perhitungan polarisasi sumber pada Subbab E dan Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa $\frac{d}{dt}\int \rho x^i\,d^3x = P^i$ (momentum total) dan $\frac{d^2}{dt^2}\int \rho x^i x^j\,d^3x$ menuntut suku jejak dibuang saat menghitung daya radiasi.</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1918); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa kerangka lokal detektor memberi gaya pasang surut F^i = ½ m ξ^j ∂_t² h^TT_ij.</p>
+  <h4>Poin bahasan</h4><p>Deviasi geodesik D²ξ^i/dτ² = −R^i_0j0 c² ξ^j; gaya ekuivalen Newtonian pada pegas/massa uji; kesetaraan hasil dengan gauge TT.</p>
+  <h4>Definisi &amp; notasi</h4><p>ξ^i: vektor pemisah fisis antar dua cermin; F_pasang_surut = ½ m ξ^j ∂_t² h^TT_ij.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan R^i_0j0 = −(1/2c²) ∂_t² h^TT_ij ke deviasi geodesik untuk mendapatkan d²ξ^i/dt² = ½ (∂_t² h^TT_ij) ξ^j.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada f = 100 Hz, suspensi cermin LIGO memiliki frekuensi resonansi ~1 Hz sehingga cermin berperilaku hampir bebas secara horizontal. Latihan: bandingkan besar percepatan untuk L = 4 km dan h = 10⁻²¹ pada f = 100 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Syarat berlakunya kerangka detektor lokal adalah L ≪ λ_GW (batas panjang gelombang panjang).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori TT ke fisika cermin terpasang di Bab 9–10. Sumber: Maggiore (2007, Bab 1).</p>
   </details>
-
   <details>
-  <summary><h3>D. Ketiadaan radiasi monopol dan dipol dalam gravitasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan secara aljabar bahwa momen monopol dan dipol massa/arus tidak memancarkan gelombang gravitasi dalam GR.</p>
-
+  <summary><h3>D. Waktu Tempuh Cahaya pada Lengan Interferometer</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pergeseran fasa optik menggunakan lintasan nul ds² = 0.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan hubungan antara hukum kekekalan massa-energi, kekekalan momentum linear, serta kekekalan momentum sudut dengan lenyapnya radiasi monopol dan dipol gravitasi.</p>
-  <h4>Poin bahasan</h4><p>Momen monopol $M = \int \rho\,d^3x$; momen dipol massa $D^i = \int \rho x^i\,d^3x$; momen dipol arus (momentum sudut) $J^i = \int \epsilon^{ijk} x_j T^{0k}/c\,d^3x$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\dot{M} = 0$ (kekekalan massa-energi), $\ddot{D}^i = \dot{P}^i = 0$ (kekekalan momentum linear), dan $\dot{J}^i = 0$ (kekekalan momentum sudut).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa satu per satu: (1) turunan pertama monopol bernilai nol karena tidak ada penciptaan massa terisolasi; (2) turunan kedua dipol massa adalah laju perubahan momentum total yang bernilai nol untuk sistem tertutup; (3) turunan pertama dipol arus adalah torsi total yang juga bernilai nol.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan dengan sistem dua muatan listrik berlawanan ($+q, -q$) yang berosilasi (memiliki $\ddot{\mathbf{d}}_{\mathrm{EM}} \neq 0$) versus sistem dua massa ($m_1, m_2$) yang saling mengorbit (pusat massa tetap sehingga $\ddot{\mathbf{D}} = 0$). Latihan: jelaskan mengapa bintang yang berputar simetris aksial sempurna tidak memancarkan GW meskipun memiliki momentum sudut besar.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada gravitasi umum standar; teori alternatif skalar-tensor (seperti Brans–Dicke) dapat memprediksi radiasi dipol skalar pada biner asimetris (dirujuk singkat pada Bab 15).</p>
-  <h4>Keterkaitan</h4><p>Memperkuat penjelasan kualitatif Bab 1.B dan 1.D dengan bukti formal dari hukum kekekalan.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa bintang neutron yang berputar sempurna dan halus (tanpa tonjolan <em>ellipticity</em> $\epsilon = 0$) tetap memancarkan gelombang gravitasi karena percepatan sentripetal.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan selisih waktu pulang-pergi cahaya Δt = 2 h_+ L / c dalam batas frekuensi rendah.</p>
+  <h4>Poin bahasan</h4><p>Integrasi ds² = 0 sepanjang lengan x dan y; faktor sinkronisasi pada frekuensi tinggi (f ~ c/(2L)); selisih fasa Δφ = 4π L h / λ_laser.</p>
+  <h4>Definisi &amp; notasi</h4><p>T₀ = 2L/c: waktu pulang-pergi tanpa gelombang; λ_laser = 1064 nm untuk LIGO.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada batas λ_GW ≫ L: t_x ≈ (2L/c)(1 + ½ h_+), t_y ≈ (2L/c)(1 − ½ h_+), sehingga Δt = t_x − t_y = (2L/c) h_+.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk L = 4 km dan h = 10⁻²¹, Δt ≈ 2,67×10⁻²⁶ s — terlalu kecil untuk jam biasa, sehingga diukur lewat interferometri fasa laser (Δφ ≈ 4,7×10⁻¹¹ rad sebelum penguatan Fabry–Pérot)! Latihan: hitung Δφ untuk L = 10 km.</p>
+  <h4>Batas Cakupan</h4><p>Efek rongga Fabry–Pérot dan power recycling dijelaskan pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rumus jembatan langsung antara Bab 3–4 dan detektor optik Bab 9. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>E. Penerapan kuadrupol ke rotor kaku dan amplitudo $h_+$, $h_\times$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung $h_+(t)$ dan $h_\times(t)$ untuk contoh prototipe: batang kaku atau <em>dumbbell</em> berputar di bidang $xy$.</p>
-
+  <summary><h3>E. Fungsi Pola Antena Detektor L (F_+ dan F_×)</h3></summary>
+  <p><strong>Catatan:</strong> Respons directional detektor interferometer terhadap sumber di berbagai koordinat langit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menghitung tensor kuadrupol $Q_{ij}(t)$ dan polarisasi $h_+(t,\iota)$, $h_\times(t,\iota)$ untuk sistem dua massa sama $m$ yang berputar pada jari-jari $R$ dengan frekuensi sudut $\omega_s$ sebagai fungsi sudut inklinasi $\iota$.</p>
-  <h4>Poin bahasan</h4><p>Koordinat lintasan $x(t) = R\cos(\omega_s t)$, $y(t) = R\sin(\omega_s t)$; sudut inklinasi $\iota$ antara sumbu rotasi ($\hat{\mathbf{z}}$) dan arah pandang pengamat $\hat{\mathbf{n}}$; frekuensi gelombang $\omega_{\mathrm{GW}} = 2\omega_s$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$h_+(t) = -\frac{4G\mu R^2 \omega_s^2}{c^4 r}\left(\frac{1+\cos^2\iota}{2}\right)\cos(2\omega_s t_r)$; $h_\times(t) = -\frac{4G\mu R^2 \omega_s^2}{c^4 r}\cos\iota\sin(2\omega_s t_r)$, dengan massa terreduksi $\mu = m/2$ dan $a = 2R$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah komputasi: (1) tuliskan komponen $I_{xx}, I_{yy}, I_{xy}$ dengan identitas sudut ganda $\cos^2(\omega_s t) = \frac{1+\cos 2\omega_s t}{2}$; (2) turunkan dua kali terhadap $t$ sehingga muncul faktor $-4\omega_s^2$; (3) proyeksikan dengan $\Lambda_{ij,kl}(\hat{\mathbf{n}})$ pada sudut $\iota$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi dua kasus ekstrem: (a) tampak muka (<em>face-on</em>, $\iota = 0$): polarisasi melingkar penuh ($|h_+| = |h_\times|$); (b) tampak samping (<em>edge-on</em>, $\iota = \pi/2$): polarisasi linear murni ($h_\times = 0$, $|h_+|$ setengah dari kasus <em>face-on</em>). Latihan: jelaskan mengapa frekuensi GW tepat dua kali frekuensi rotasi ($\omega_{\mathrm{GW}} = 2\omega_s$).</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan orbit melingkar sempurna dengan periode konstan ($\dot{\omega}_s = 0$); penurunan evolusi orbit akibat kehilangan energi ditangani di Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi pemodelan sistem biner astrofisika pada Bab 6 dan degenerasi jarak–inklinasi ($d_L$–$\cos\iota$) pada Bab 12 dan Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan frekuensi gelombang gravitasi dengan frekuensi rotasi orbital ($f_{\mathrm{GW}} = f_{\mathrm{orb}}$ alih-alih $2f_{\mathrm{orb}}$) atau melupakan faktor $(1+\cos^2\iota)/2$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung F_+(θ, φ, ψ) dan F_×(θ, φ, ψ) untuk interferometer berlengan 90°.</p>
+  <h4>Poin bahasan</h4><p>Sinyal terukur h(t) = F_+ h_+(t) + F_× h_×(t); titik buta (blind spots) di bidang detektor pada azimuth 45°; sifat omnidirectional parsial.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_+ = ½(1 + cos²θ)cos(2φ)cos(2ψ) − cosθ sin(2φ)sin(2ψ); F_× = ½(1 + cos²θ)cos(2φ)sin(2ψ) + cosθ sin(2φ)cos(2ψ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi respons rms rata-rata seluruh langit dan polarisasi: ⟨F_+²⟩ = ⟨F_×²⟩ = 1/5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di zenit tepat di atas detektor (θ = 0), |F_+² + F_×²| = 1 (sensitivitas maksimum); di bidang horizontal pada φ = 45°, keduanya nol. Latihan: evaluasi F_+ dan F_× untuk θ = 90°, φ = 0°, ψ = 0°.</p>
+  <h4>Batas Cakupan</h4><p>Rumus ini berlaku untuk sudut lengan 90° (LIGO/Virgo); untuk sudut 60° (LISA/ET) muncul faktor sin(60°) = √3/2.</p>
+  <h4>Keterkaitan</h4><p>Digunakan pada rekonstruksi jarak GW170817 (Bab 15–16) dan perbandingan segitiga ET (Bab 18). Sumber: Maggiore (2007, Bab 7 &amp; 9).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Energi, Fluks, dan Tensor Tegangan-Energi Isaacson</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas paradoks lokalisasi energi gravitasi dan menyelesaikannya pada limit frekuensi tinggi melalui perataan Brill–Hartle dan tensor tegangan-energi efektif Isaacson (1968), hingga menghasilkan rumus luminositas kuadrupol Einstein.</p>
-
+<summary><h2>Bab 5: Pembangkitan Gelombang: Formula Kuadrupol Einstein</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan hubungan antara gerak massa sumber dan amplitudo gelombang gravitasi pada zona jauh.</p>
   <details>
-  <summary><h3>A. Kesulitan lokalisasi energi gravitasi dan solusi pemisahan skala</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami mengapa tidak ada kerapatan energi gravitasi lokal yang kovarian dan bagaimana pemisahan skala panjang gelombang memungkinkan definisi energi efektif.</p>
-
+  <summary><h3>A. Solusi Potensial Terbelakang (Retarded Potential)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan □h̄_μν = −(16πG/c⁴)T_μν menggunakan fungsi Green terbelakang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan prinsip kesetaraan sebagai penghalang kerapatan energi gravitasi titik-demi-titik serta menguraikan kriteria pemisahan skala Isaacson ($\lambda \ll \mathcal{R}$) untuk memisahkan riak gelombang dari kelengkungan latar belakang.</p>
-  <h4>Poin bahasan</h4><p>Metrik total $g_{\mu\nu} = \bar{g}_{\mu\nu} + h_{\mu\nu}$; panjang gelombang karakteristik riak $\lambda$ (variasi cepat); jari-jari kelengkungan latar belakang $\mathcal{R}$ (variasi lambat).</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat pemisahan skala (limit <em>short-wavelength</em> / <em>high-frequency</em>): $\frac{\lambda}{\mathcal{R}} \ll 1$; ukuran kotak perataan $d$ memenuhi $\lambda \ll d \ll \mathcal{R}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemisahan: (1) ekspansikan persamaan medan Einstein $R_{\mu\nu} = 0$ hingga orde kedua $\mathcal{O}(h^2)$ di sekitar $\bar{g}_{\mu\nu}$; (2) pisahkan suku frekuensi tinggi (yang saling meniadakan untuk gelombang bebas) dan suku frekuensi rendah (yang bertindak sebagai sumber kelengkungan latar belakang).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi mengapa seorang pengamat jatuh bebas lokal tidak dapat mengukur kerapatan energi medan gravitasi pada satu titik ($g_{\mu\nu}=\eta_{\mu\nu}, \Gamma^\rho_{\mu\nu}=0$), namun dapat mengukur kelengkungan rata-rata atas daerah beberapa panjang gelombang. Latihan: periksa syarat $\lambda \ll \mathcal{R}$ untuk gelombang $f = 100\,\mathrm{Hz}$ ($\lambda = 3000\,\mathrm{km}$) di sekitar galaksi Bima Sakti ($\mathcal{R} \sim 10^{20}\,\mathrm{m}$).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada limit frekuensi tinggi ($\lambda \ll \mathcal{R}$); definisi energi ADM atau Bondi untuk ruang-waktu asimtotik datar secara global tidak diturunkan di sini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Buku 49 (prinsip kesetaraan) dan menjadi landasan rigor bagi rumus tensor Isaacson pada Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba mendefinisikan tensor energi gravitasi dari suku orde pertama $\mathcal{O}(h)$ padahal suku tersebut berosilasi dengan rata-rata nol.</p>
-
-  <p><strong>Sumber:</strong> Isaacson, R. A. (1968a); Isaacson, R. A. (1968b).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan solusi integral potensial terbelakang dan menjelaskan konsep waktu emisi t_r = t − r/c.</p>
+  <h4>Poin bahasan</h4><p>Analogi langsung dengan elektrodinamika; kausalitas emisi pada t_r = t − |x − x′|/c; ekspansi zona jauh (r ≫ d_sumber).</p>
+  <h4>Definisi &amp; notasi</h4><p>t_r = t − r/c: waktu terbelakang; h̄_μν(t, x) = (4G/c⁴) ∫ T_μν(t − |x − x′|/c, x′) / |x − x′| d³x′.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam batas r ≫ d_sumber, ganti penyebut |x − x′| ≈ r dan keluarkan faktor 1/r ke luar integral volume.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gelombang dari penggabungan GW150914 (r ≈ 410 Mpc) mencapai Bumi sekitar 1,3 miliar tahun setelah peristiwa emisi t_r! Latihan: hitung beda waktu tempuh antara sisi dekat dan sisi jauh sumber berdiameter 100 km.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan kelengkungan ruang-waktu latar selama perambatan (cukup untuk sumber lemah–menengah dan jarak lokal).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat bagi penurunan identitas momen kuadrupol di subbab B–D. Sumber: Carroll (2004, Bab 7); Maggiore (2007, Bab 3).</p>
   </details>
-
   <details>
-  <summary><h3>B. Tensor tegangan-energi efektif Isaacson $t_{\mu\nu}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menuliskan rumus efektif energi-momentum gelombang gravitasi pada orde $\mathcal{O}(h^2)$ melalui perataan ruang-waktu.</p>
-
+  <summary><h3>B. Mengapa Tidak Ada Radiasi Monopol dan Dipol Gravitasi?</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara tegas dari hukum kekekalan bahwa kuadrupol adalah orde radiasi terendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan bentuk eksplisit tensor tegangan-energi efektif Isaacson $t_{\mu\nu}$ dalam gauge TT dan membuktikan sifat invariansi gauge-nya di bawah perataan Brill–Hartle.</p>
-  <h4>Poin bahasan</h4><p>Perataan Brill–Hartle $\langle \cdots \rangle$ atas beberapa panjang gelombang; suku Ricci orde kedua $\bar{R}_{\mu\nu} = -\langle R^{(2)}_{\mu\nu}\rangle$ mendefinisikan $t_{\mu\nu}$ sehingga $\bar{G}_{\mu\nu} = \frac{8\pi G}{c^4} t_{\mu\nu}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$t_{\mu\nu} = \frac{c^4}{32\pi G}\left\langle \partial_\mu h^{\mathrm{TT}}_{ij}\,\partial_\nu h^{\mathrm{TT}\,ij}\right\rangle$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perataan: (1) gunakan sifat integral parsial $\langle \partial_\alpha A \cdot B \rangle = -\langle A \cdot \partial_\alpha B \rangle$ karena suku batas hilang akibat ukuran kotak $\gg \lambda$; (2) terapkan persamaan gelombang $\Box h^{\mathrm{TT}}_{ij} = 0$ dan syarat bebas jejak/transversal untuk membuang seluruh suku silang; (3) periksa hukum konservasi $\partial^\mu t_{\mu\nu} = 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Substitusikan gelombang bidang $h_+ = A_+\cos[\omega(t-z/c)]$ dan $h_\times = A_\times\cos[\omega(t-z/c)]$ ke komponen $t_{00}$ (memperoleh $t_{00} = \frac{c^2\omega^2}{32\pi G}(A_+^2 + A_\times^2)$ dengan menggunakan $\langle\sin^2\rangle = \frac{1}{2}$ dan faktor $h_{ij}h^{ij} = 2(h_+^2 + h_\times^2)$). Latihan: buktikan bahwa $t_{0z} = -t_{00}$ untuk gelombang yang merambat ke $+z$.</p>
-  <h4>Batas Cakupan</h4><p>Memerlukan perataan minimal atas satu siklus penuh gelombang; tidak dapat mendefinisikan energi sesaat pada fraksi fase kurang dari $\lambda$.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan tensor $h^{\mathrm{TT}}_{ij}$ dari Bab 3; menurunkan rumus fluks daya pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Lupa faktor 2 dari penjumlahan indeks ganda $h_{ij}h^{ij} = 2(h_+^2 + h_\times^2)$ sehingga fluks energi meleset sebesar faktor setengah.</p>
-
-  <p><strong>Sumber:</strong> Isaacson, R. A. (1968b); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dM/dt = 0, dP/dt = 0, dan d²D/dt² = 0 untuk sistem terisolasi.</p>
+  <h4>Poin bahasan</h4><p>Kekekalan massa-energi (monopol); kekekalan momentum linier (dipol massa); kekekalan momentum sudut (dipol arus).</p>
+  <h4>Definisi &amp; notasi</h4><p>M = ∫ T^00/c² d³x; D^i = ∫ (T^00/c²) x^i d³x; dD^i/dt = P^i (momentum total).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena sistem terisolasi memenuhi ∂_μ T^μν = 0, maka d²D^i/dt² = dP^i/dt = 0 sehingga tidak ada radiasi dipol listrik-gravitasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berbeda dari EM yang memiliki muatan + dan − sehingga dipol bisa berosilasi bebas, massa gravitasi hanya bertanda positif! Latihan: tunjukkan mengapa bintang berdenyut simetris bola tidak memancarkan gelombang gravitasi.</p>
+  <h4>Batas Cakupan</h4><p>Dalam teori skalar-tensor alternatif (misal Brans–Dicke), radiasi dipol dapat muncul dan diuji oleh pulsar biner (Bab 17).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat alasan mengapa asimetri kuadrupol wajib untuk memancarkan GW. Sumber: Maggiore (2007, Bab 3); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>C. Kerapatan energi dan fluks gelombang gravitasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung daya per satuan luas (fluks energi) yang dibawa oleh gelombang gravitasi melalui pengamat.</p>
-
+  <summary><h3>C. Tensor Momen Kuadrupol Massa (I_ij dan Q_ij)</h3></summary>
+  <p><strong>Catatan:</strong> Definisi momen kuadrupol biasa dan momen kuadrupol tanpa jejak (reduced quadrupole).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan rumus fluks energi $F = \frac{c^3}{16\pi G}\langle \dot{h}_+^2 + \dot{h}_\times^2 \rangle$ serta membandingkan kerapatan energi gelombang gravitasi astrofisika dengan sinar matahari.</p>
-  <h4>Poin bahasan</h4><p>Fluks energi $F$ ($\mathrm{W\,m^{-2}}$) diberikan oleh komponen Poynting gravitasi $F = c\,t^{0z} = -c\,t_{0z}$; rata-rata waktu $\langle\dot{h}_+^2 + \dot{h}_\times^2\rangle$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$F = \frac{c^3}{32\pi G}\left\langle \dot{h}^{\mathrm{TT}}_{ij}\,\dot{h}^{\mathrm{TT}\,ij}\right\rangle = \frac{c^3}{16\pi G}\left\langle \dot{h}_+^2 + \dot{h}_\times^2\right\rangle$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi fluks: (1) hitung turunan waktu $\dot{h}_+, \dot{h}_\times$ dalam satuan $\mathrm{s}^{-1}$; (2) kuadratkan dan rata-ratakan atas beberapa siklus; (3) kalikan dengan faktor $\frac{c^3}{16\pi G} \approx 5.36\times 10^{34}\,\mathrm{W\,m^{-2}\,s^2}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sinyal mirip GW150914 di Bumi ($h \sim 10^{-21}$, $f = 150\,\mathrm{Hz}$, $\omega = 2\pi f \approx 942\,\mathrm{rad\,s^{-1}}$), hitung fluks sesaat puncak: $F \approx \frac{c^3}{32\pi G} h^2 \omega^2 \approx 2.4\times 10^{-2}\,\mathrm{W\,m^{-2}}$ (lebih besar dari intensitas cahaya bulan purnama $\sim 2\times 10^{-3}\,\mathrm{W\,m^{-2}}$!). Latihan: bandingkan daya per satuan luas tersebut dengan konstanta surya ($1361\,\mathrm{W\,m^{-2}}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku di zona radiasi gelombang bidang; nilai puncak sesaat GW150914 bersifat transien (berlangsung beberapa milidetik).</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan hasil Subbab B dengan daya radiasi total pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa karena $h \sim 10^{-21}$ sangat kecil, fluks energi gelombang gravitasi di Bumi pun harus sangat kecil tanpa memperhitungkan besarnya prefaktor $c^3/(16\pi G)$.</p>
-
-  <p><strong>Sumber:</strong> Isaacson, R. A. (1968b); Abbott, B. P., et al. (2016); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung komponen tensor I_ij dan Q_ij untuk konfigurasi massa diskrit maupun kontinu.</p>
+  <h4>Poin bahasan</h4><p>Momen kuadrupol I_ij = ∫ ρ(t, x) x_i x_j d³x; momen tereduksi Q_ij = I_ij − (1/3)δ_ij I_kk; sifat simetris dan tanpa jejak Q_kk = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>ρ = T^00/c²: kerapatan massa; I_kk = Tr(I) = ∑_k I_kk.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sistem dua benda bermassa m₁, m₂ dengan jarak pisah vektor r_i = x_1i − x_2i di kerangka pusat massa, I_ij = μ r_i r_j dengan μ = m₁m₂/(m₁+m₂).</p>
+  <h4>Contoh &amp; latihan</h4><p>Batang bermassa homogen M dan panjang L yang berputar di bidang xy memiliki I_xx = (1/12)ML² cos²(ωt). Latihan: hitung seluruh elemen matriks Q_ij untuk dua massa m yang terpisah sejauh d pada sumbu x.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada aproksimasi kecepatan rendah (v ≪ c) dan ukuran sumber kecil (d ≪ λ_GW).</p>
+  <h4>Keterkaitan</h4><p>Input langsung ke rumus kuadrupol Einstein di subbab D. Sumber: Maggiore (2007, Bab 3); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>D. Rumus luminositas kuadrupol Einstein</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengintegrasikan fluks energi $F$ atas seluruh bola di tak hingga untuk memperoleh daya total terpancar $P$.</p>
-
+  <summary><h3>D. Formula Kuadrupol Einstein untuk Amplitudo h^TT_ij</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan hubungan terkenal antara h^TT_ij dan turunan waktu kedua momen kuadrupol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan rumus daya radiasi kuadrupol Einstein $P = \frac{G}{5c^5}\left\langle \dddot{Q}_{ij}\dddot{Q}^{ij}\right\rangle$ menggunakan identitas integral sudut proyektor $\Lambda_{ij,kl}$.</p>
-  <h4>Poin bahasan</h4><p>Luminositas gelombang gravitasi $P = -\frac{dE}{dt}$ ($\mathrm{W}$); integral sudut $\int \Lambda_{ij,kl}(\hat{\mathbf{n}})\,d\Omega = \frac{8\pi}{5}\left(\frac{\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}}{2} - \frac{1}{3}\delta_{ij}\delta_{kl}\right)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$P = \frac{G}{5c^5}\left\langle \dddot{Q}_{ij}\,\dddot{Q}^{ij}\right\rangle$; koefisien pra-faktor $\frac{G}{5c^5} \approx 5.51\times 10^{-54}\,\mathrm{W\,kg^{-2}\,m^{-4}\,s^6}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah integrasi bola: (1) masukkan $h^{\mathrm{TT}}_{ij} = \frac{2G}{c^4 r}\Lambda_{ij,kl}\ddot{Q}^{kl}$ ke rumus fluks $F$; (2) kalikan dengan elemen luas $r^2 d\Omega$ sehingga $r^2$ saling meniadakan; (3) integrasikan $\Lambda_{ij,kl}$ atas $4\pi$ steradian (menggunakan $\langle n_i n_j\rangle = \frac{1}{3}\delta_{ij}$ dan $\langle n_i n_j n_k n_l\rangle = \frac{1}{15}(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi koefisien numerik: $\frac{c^3}{32\pi G} \cdot \left(\frac{2G}{c^4}\right)^2 \cdot \frac{8\pi}{5} = \frac{G}{5c^5}$. Latihan: periksa dimensi SI dari $\frac{G}{5c^5}\dddot{Q}_{ij}\dddot{Q}^{ij}$ untuk memastikan hasilnya $\mathrm{kg\,m^2\,s^{-3}}$ (Watt).</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi kuadrupol orde terendah ($v/c \ll 1$); tidak mencukupi untuk luminositas puncak merger relativistik penuh ($\sim 3.6\times 10^{49}\,\mathrm{W}$ pada GW150914) yang membutuhkan relativitas numerik.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Bab 3.C ($\Lambda_{ij,kl}$), Bab 4.C ($Q_{ij}$), dan Subbab 5.C ($F$) menjadi satu rumus utama yang dipakai pada Bab 6 dan Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan momen kuadrupol berjejak $I_{ij}$ langsung di dalam $\dddot{I}_{ij}\dddot{I}^{ij}$ alih-alih $Q_{ij}$ <em>trace-free</em>, sehingga gagal membuang kontribusi jejak non-radiatif.</p>
-
-  <p><strong>Sumber:</strong> Einstein, A. (1918); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan h^TT_ij(t, x) = (2G/(c⁴r)) Λ_ij,kl Ï_kl(t_r) untuk memperkirakan orde amplitudo.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan identitas kekekalan ∫ T_ij d³x = ½ d²/dt² ∫ (T^00/c²) x_i x_j d³x; proyeksi TT di arah pengamat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ï_kl = d²I_kl/dt²; prefaktor universal 2G/c⁴ ≈ 1,65×10⁻⁴⁴ s²/(kg·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung I_ij(t), (2) diferensiasi dua kali terhadap t, (3) terapkan proyektor Λ_ij,kl(n̂), (4) kalikan 2G/(c⁴r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Betapa kecilnya faktor 2G/c⁴ ≈ 1,65×10⁻⁴⁴ m/J membuat sumber laboratorium (batang baja 1 ton, 2 m, 100 rad/s) hanya menghasilkan h ~ 10⁻⁴⁰ pada jarak 10 m! Latihan: hitung orde h untuk sumber laboratorium dengan M = 1000 kg, L = 10 m, ω = 10 rad/s, r = 100 m.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan koreksi post-Newtonian orde v/c (momen oktupol dan kuadrupol arus).</p>
+  <h4>Keterkaitan</h4><p>Rumus inti untuk Bab 6 (fluks energi) dan Bab 7 (sistem biner). Sumber: Einstein (1918); Maggiore (2007, Bab 3).</p>
   </details>
-
   <details>
-  <summary><h3>E. Laju kehilangan momentum sudut dan radiasi momentum linear (<em>kick</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Meringkas transport momentum sudut dan momentum linear oleh gelombang gravitasi sebagai pelengkap energi.</p>
-
+  <summary><h3>E. Contoh Aplikasi: Silinder/Bar Berputar dan Ketidaksempurnaan Bintang Neutron</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung frekuensi dan regangan dari gunung kecil di permukaan bintang neutron berputar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menuliskan rumus laju kehilangan momentum sudut $\frac{dJ^i}{dt}$ dan menjelaskan mekanisme fisis <em>gravitational-wave recoil</em> (<em>kick</em>) pada sistem biner tak simetris.</p>
-  <h4>Poin bahasan</h4><p>Laju kehilangan momentum sudut membawa informasi spin dan sirkularisasi orbit; radiasi momentum linear (memerlukan interferensi antara mode kuadrupol dan oktupol/kuadrupol-arus) menyebabkan lubang hitam hasil merger meluncur dengan kecepatan <em>recoil</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\frac{dJ^i}{dt} = -\frac{2G}{5c^5}\epsilon^{ikl}\left\langle \ddot{Q}_{ka}\,\dddot{Q}^a_{\ l}\right\rangle$; untuk orbit melingkar, $\frac{dE}{dt} = \omega_s \frac{dJ_z}{dt}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) hitung $\frac{dE}{dt}$ dan $\frac{dJ_z}{dt}$ untuk orbit biner melingkar; (2) periksa rasio $\frac{dE/dt}{dJ_z/dt} = \omega_s$; (3) identifikasi mengapa <em>recoil</em> lenyap untuk dua massa sama tanpa spin (simetri pertukaran).</p>
-  <h4>Contoh &amp; latihan</h4><p>Buktikan bahwa bagi sistem <em>dumbbell</em> berputar di bidang $xy$, rasio kehilangan energi terhadap momentum sudut memenuhi $\frac{dE/dt}{dJ_z/dt} = \omega_s$. Latihan: jelaskan secara kualitatif mengapa kecepatan <em>kick</em> dapat mencapai ratusan hingga ribuan $\mathrm{km\,s^{-1}}$ pada biner lubang hitam berputar miring.</p>
-  <h4>Batas Cakupan</h4><p>Penurunan formal tensor momentum linear $dP^i/dt$ memerlukan perluasan multipol orde lebih tinggi (oktupol) yang hanya dikutip secara fisis di sini.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan analisis sirkularisasi eksentrisitas orbit pada Bab 6 dan efek <em>kick</em> pada astrofisika populasi GWTC-3 (Bab 15).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa energi hilang dari orbit tanpa momentum sudut, yang akan melanggar hukum kekekalan momentum sudut pada sistem biner melingkar.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung h₀ dari pulsar berputar asimetris dengan eliptisitas ε.</p>
+  <h4>Poin bahasan</h4><p>Hubungan eliptisitas ε = (I_xx − I_yy)/I_zz; frekuensi emisi f_GW = 2 f_rot; batas amplitudo untuk LIGO.</p>
+  <h4>Definisi &amp; notasi</h4><p>I_zz ≈ 10³⁸ kg·m² (momen inersia bintang neutron tipikal); ε: eliptisitas ekuatorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amplitudo karakteristik: h₀ = (4π²G/c⁴)(I_zz ε f_GW² / r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bintang neutron berotasi f_rot = 500 Hz (f_GW = 1 kHz) pada r = 1 kpc dengan ε = 10⁻⁶ menghasilkan h₀ ≈ 1,06×10⁻²⁴—masih menantang bagi LIGO tetapi masuk jangkauan sinyal kontinu berintegrasi panjang! Latihan: hitung ε maksimum agar h₀ &lt; 10⁻²⁵ pada r = 100 pc, f_GW = 200 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Hanya sumber rotasi kaku; tidak membahas ketidakstabilan mode-r fluida bintang neutron.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sumber transien biner (Bab 7) sebagai target pencarian gelombang kontinu. Sumber: Maggiore (2007, Bab 4).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Radiasi dari Sistem Biner dan Evolusi Inspiral Newtonian</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menerapkan rumus kuadrupol Einstein pada dua benda titik dalam orbit Keplerian, menurunkan massa chirp $\mathcal{M}_c$, hukum evolusi frekuensi <em>chirp</em>, waktu koalesens, serta efek sirkularisasi eksentrisitas Peters–Mathews.</p>
-
+<summary><h2>Bab 6: Aliran Energi, Fluks, dan Pseudotensor Energi-Momentum Gelombang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus daya radiasi kuadrupol Einstein (luminositas L_GW) dan membahas subtilitas lokalisasi energi gravitasi.</p>
   <details>
-  <summary><h3>A. Daya radiasi biner melingkar dan definisi massa chirp $\mathcal{M}_c$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan rumus luminositas kuadrupol pada sistem dua massa $m_1, m_2$ berorbit melingkar dengan separasi $a$.</p>
-
+  <summary><h3>A. Masalah Lokalisasi Energi Gravitasi dan Pendekatan Isaacson</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa energi gravitasi tidak dapat dilokalisasi pada satu titik, namun terdefinisi baik saat dirata-rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan daya radiasi $P(a)$ untuk biner melingkar serta menunjukkan bahwa evolusi fase inspiral orde terdepan hanya bergantung pada satu kombinasi massa tunggal: massa chirp $\mathcal{M}_c$.</p>
-  <h4>Poin bahasan</h4><p>Massa total $M = m_1 + m_2$; massa terreduksi $\mu = \frac{m_1 m_2}{M}$; rasio massa simetris $\eta = \frac{\mu}{M} = \frac{m_1 m_2}{(m_1+m_2)^2}$; hukum Kepler ketiga $\omega_s^2 = \frac{GM}{a^3}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$P = \frac{32}{5}\frac{G^4}{c^5}\frac{m_1^2 m_2^2 (m_1+m_2)}{a^5}$; massa chirp $\mathcal{M}_c = \mu^{3/5} M^{2/5} = \frac{(m_1 m_2)^{3/5}}{(m_1+m_2)^{1/5}}$; $P = \frac{32}{5}\frac{c^5}{G}\left(\frac{G\mathcal{M}_c \omega_{\mathrm{GW}}}{2c^3}\right)^{10/3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penurunan: (1) hitung $\dddot{Q}_{ij}$ dari $Q_{ij}$ biner (Subbab 4.E); (2) hitung kontraksi $\langle\dddot{Q}_{ij}\dddot{Q}^{ij}\rangle = 32\mu^2 a^4 \omega_s^6$; (3) eliminasi $a$ menggunakan hukum Kepler dan substitusikan $f_{\mathrm{GW}} = \omega_s/\pi$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung massa chirp $\mathcal{M}_c$ dan daya radiasi untuk sistem biner lubang hitam GW150914-like dengan $m_1 = 36\,M_\odot$, $m_2 = 29\,M_\odot$ (memperoleh $\mathcal{M}_c \approx 28.1\,M_\odot$) pada frekuensi $f_{\mathrm{GW}} = 100\,\mathrm{Hz}$. Latihan: buktikan bahwa $\eta \le 1/4$ dengan kesamaan tercapai untuk $m_1 = m_2$.</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi orbit melingkar quasi-stasioner ($|\dot{\omega}_s| \ll \omega_s^2$); efek koreksi relativistik <em>post-Newtonian</em> (PN) untuk memisahkan $m_1$ dan $m_2$ secara individual hanya disebut singkat.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan langsung hasil Bab 4.E dan Bab 5.D; mendefinisikan $\mathcal{M}_c$ yang menjadi parameter terukur paling presisi pada GW150914 (Bab 11) dan GW170817 (Bab 13).</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa pengamatan fase inspiral Newtonian saja sudah mampu menentukan $m_1$ dan $m_2$ secara terpisah tanpa koreksi PN yang melibatkan rasio massa $\eta$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep rata-rata ruang-waktu Isaacson pada pemisahan skala λ_GW ≪ L_latar.</p>
+  <h4>Poin bahasan</h4><p>Prinsip ekuivalensi membuat Γ^μ_νρ = 0 di satu titik; pemisahan skala frekuensi tinggi vs rendah; tensor Isaacson t^GW_μν.</p>
+  <h4>Definisi &amp; notasi</h4><p>⟨…⟩: rata-rata Brill–Hartle atas beberapa panjang gelombang λ_GW; L_latar: jari-jari kelengkungan latar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ekspansi persamaan Einstein ke orde kedua O(h²) dan rata-rata menghilangkan suku turunan total, menyisakan bentuk tak-bergantung gauge.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sama seperti tidak mungkin mengukur panjang gelombang laut dari satu titik foto sesaat, energi GW baru terdefinisi jelas ketika dirata-rata atas minimal satu periode λ_GW. Latihan: bandingkan λ_GW = 3000 km terhadap jarak ke pusat galaksi (~26.000 ly).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas massa ADM/Bondi secara formal (ranah buku geometri diferensial lanjutan).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar sahih bagi definisi fluks energi di subbab B. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>B. Evolusi frekuensi <em>chirp</em> dan amplitudo gelombang inspiral</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan persamaan diferensial $df_{\mathrm{GW}}/dt$ dari neraca energi orbital $dE_{\mathrm{orb}}/dt = -P$.</p>
-
+  <summary><h3>B. Fluks Energi Gelombang Gravitasi per Satuan Luas</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus kerapatan energi dan fluks F = dE/(dA dt) dalam gauge TT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan laju kenaikan frekuensi $\dot{f}_{\mathrm{GW}}$ dan pertumbuhan amplitudo regangan $h(t)$ selama fase inspiral sebelum merger.</p>
-  <h4>Poin bahasan</h4><p>Energi orbital Newtonian $E_{\mathrm{orb}} = -\frac{G\mu M}{2a} = -\frac{1}{2}\left(\frac{G^2 \pi^2 \mathcal{M}_c^5}{1}\right)^{1/3} f_{\mathrm{GW}}^{2/3}$ (dalam variabel $f_{\mathrm{GW}}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\dot{f}_{\mathrm{GW}} = \frac{96}{5}\pi^{8/3}\left(\frac{G\mathcal{M}_c}{c^3}\right)^{5/3} f_{\mathrm{GW}}^{11/3}$; amplitudo $h_0(t) = \frac{4}{r}\left(\frac{G\mathcal{M}_c}{c^2}\right)^{5/3}\left(\frac{\pi f_{\mathrm{GW}}}{c}\right)^{2/3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah integrasi: (1) turunkan $E_{\mathrm{orb}}$ terhadap $f_{\mathrm{GW}}$; (2) samakan dengan $-P(f_{\mathrm{GW}})$; (3) selesaikan untuk $\dot{f}_{\mathrm{GW}}$; (4) integrasikan mundur dari waktu koalesens $t_c$ untuk memperoleh $f_{\mathrm{GW}}(\tau) \propto \tau^{-3/8}$ dengan $\tau = t_c - t$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Gunakan $\dot{f}_{\mathrm{GW}}$ untuk mengestimasi berapa lama sinyal GW170817 ($\mathcal{M}_c = 1.188\,M_\odot$) berada di dalam pita sensitif LIGO dari $f_0 = 30\,\mathrm{Hz}$ hingga merger ($\tau \approx 75\,\mathrm{s}$). Latihan: hitung $\tau$ untuk biner lubang hitam $\mathcal{M}_c = 28\,M_\odot$ mulai dari $f_0 = 30\,\mathrm{Hz}$ (hanya $\sim 0.37\,\mathrm{s}$!).</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada rezim inspiral adiabatic Newtonian; gagal saat mendekati orbit stabil terdalam (<em>ISCO</em>).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan bentuk gelombang <em>chirp</em> ikonik (frekuensi dan amplitudo sama-sama meningkat tajam) yang teramati langsung pada Bab 11 (GW150914) dan Bab 13 (GW170817).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa biner yang lebih masif berada lebih lama di pita frekuensi LIGO, padahal $\tau \propto \mathcal{M}_c^{-5/3}$ membuat sinyal bermassa besar jauh lebih singkat.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Abbott, B. P., et al. (2017a).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fluks energi rata-rata dari amplitudo h_+ dan h_× serta frekuensi ω.</p>
+  <h4>Poin bahasan</h4><p>Tensor Isaacson t_00 = (c²/(32πG)) ⟨∂_t h^TT_ij ∂_t h^TT_ij⟩; arah fluks radial c t_00.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_GW: fluks energi (W/m²); satuan SI: c³/(32πG) ≈ 4,02×10³³ W·s²/m².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk gelombang monokromatik dengan amplitudo h_+ dan h_×: F_GW = (c³ ω² / (32πG))(h_+² + h_×²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Amplitudo satu polarisasi h_+ = 10⁻²¹ (h_× = 0) pada f = 100 Hz (ω = 200π) membawa fluks ≈ 1,59×10⁻³ W/m² (atau ≈ 3,17×10⁻³ W/m² bila h_+ = h_× = 10⁻²¹) — sebanding dengan cahaya bulan purnama (~2,5×10⁻³ W/m²), namun nyaris tak diserap materi! Latihan: hitung F_GW untuk h = 10⁻²¹ pada f = 250 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada rata-rata beberapa siklus gelombang di zona radiasi jauh.</p>
+  <h4>Keterkaitan</h4><p>Integrasi F_GW terhadap bola berjari-jari r menghasilkan rumus luminositas di subbab C. Sumber: Maggiore (2007, Bab 1); Carroll (2004, Bab 7).</p>
   </details>
-
   <details>
-  <summary><h3>C. Waktu koalesens dan penyusutan orbit biner</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung sisa waktu hingga tumbukan $t_{\mathrm{coal}}$ untuk orbit melingkar awal berjari-jari $a_0$.</p>
-
+  <summary><h3>C. Luminositas Kuadrupol Einstein (Daya Radiasi Total)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus P_GW = (G/(5c⁵)) ⟨Q⃛_ij Q⃛_ij⟩.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan rumus waktu koalesens $t_{\mathrm{coal}}(a_0)$ dan menerapkannya pada sistem tata surya serta biner kompak astrofisika.</p>
-  <h4>Poin bahasan</h4><p>Energi orbital $E = -\frac{G m_1 m_2}{2a}$; laju perubahan separasi $\frac{da}{dt} = -\frac{64}{5}\frac{G^3}{c^5}\frac{m_1 m_2 (m_1+m_2)}{a^3}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$t_{\mathrm{coal}} = \frac{5}{256}\frac{c^5}{G^3}\frac{a_0^4}{m_1 m_2 (m_1+m_2)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur integrasi: (1) pisahkan variabel pada persamaan $da/dt \propto -a^{-3}$; (2) integrasikan $a^3 da$ dari $a_0$ ke $0$; (3) evaluasi waktu koalesens dan bandingkan dengan usia alam semesta $t_0 \approx 13.8\,\mathrm{Gyr}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung waktu koalesens sistem Bumi–Matahari ($a_0 = 1\,\mathrm{AU} = 1.496\times 10^{11}\,\mathrm{m}$, $m_1 = M_\odot$, $m_2 = M_\oplus$): $t_{\mathrm{coal}} \approx 1.1\times 10^{23}\,\mathrm{tahun}$ (jauh melampaui usia alam semesta!). Latihan: cari separasi awal maksimum $a_0$ agar biner dua bintang neutron $1.4\,M_\odot$ dapat bergabung dalam waktu kurang dari $13.8\,\mathrm{Gyr}$.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan orbit tetap melingkar sempurna ($e=0$); koreksi eksentrisitas kuat dibahas pada Subbab D.</p>
-  <h4>Keterkaitan</h4><p>Membandingkan mengapa sistem planet tidak terganggu oleh radiasi GW sementara biner kompak seperti Hulse–Taylor (Bab 7) menyusut nyata.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan pangkat $a_0^3$ alih-alih $a_0^4$, yang menyebabkan kesalahan orde besaran besar dalam estimasi waktu merger.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan rumus luminositas kuadrupol menggunakan turunan ketiga momen kuadrupol tereduksi.</p>
+  <h4>Poin bahasan</h4><p>Integrasi sudut ⟨Λ_ij,kl⟩ = (2/5) identitas tanpa-jejak; prefaktor G/(5c⁵); sifat selalu tak-negatif (sistem selalu kehilangan energi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_ij = I_ij − (1/3)δ_ij I_kk; Q⃛_ij = d³Q_ij/dt³; skala luminositas Planck L_P = c⁵/G ≈ 3,63×10⁵² W.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan h^TT_ij dari Bab 5D ke fluks Bab 6B lalu integrasikan atas permukaan bola 4πr² untuk memperoleh P_GW = (G/(5c⁵)) ⟨Q⃛_ij Q⃛_ij⟩.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena c⁵/G ≈ 3,63×10⁵² W sangat besar, sistem hanya memancarkan daya kolosal jika mendekati kecepatan cahaya dan massa sangat kompak (M ~ r_s c²/(2G)). Latihan: periksa dimensi SI dari (G/c⁵) × (kg·m²/s³)².</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi kuadrupol medan lemah; pada merger akhir lubang hitam diperlukan simulasi relativitas numerik.</p>
+  <h4>Keterkaitan</h4><p>Langsung diterapkan ke orbit biner Keplerian pada Bab 7. Sumber: Maggiore (2007, Bab 3); Einstein (1918).</p>
   </details>
-
   <details>
-  <summary><h3>D. Orbit elips: faktor penguatan Peters–Mathews $f(e)$ dan sirkularisasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis radiasi gelombang gravitasi dari orbit bereksentrisitas $e > 0$ yang memicu penyusutan cepat di periapsis.</p>
-
+  <summary><h3>D. Aliran Momentum Linier dan Fenomena Tendangan (Recoil / Kick)</h3></summary>
+  <p><strong>Catatan:</strong> Gelombang gravitasi juga membawa momentum linier jika radiasi tidak simetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan ketergantungan daya radiasi pada eksentrisitas melalui faktor penguatan Peters–Mathews $f(e)$ serta membuktikan kecenderungan alami orbit biner menuju sirkularisasi ($e \to 0$).</p>
-  <h4>Poin bahasan</h4><p>Sumbu semi-mayor $a$, eksentrisitas $e$; jarak periapsis $r_p = a(1-e)$ di mana percepatan dan radiasi GW paling kuat; perata-rataan atas satu periode orbital.</p>
-  <h4>Definisi &amp; notasi</h4><p>$f(e) = \frac{1 + \frac{73}{24}e^2 + \frac{37}{96}e^4}{(1-e^2)^{7/2}}$; daya rata-rata $\langle P(a,e) \rangle = P_{\mathrm{melingkar}}(a)\,f(e)$; evolusi $de/dt < 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi fisis: (1) periksa batas $e = 0$ ($f(0) = 1$); (2) hitung $f(e)$ untuk pulsar biner Hulse–Taylor ($e = 0.617$); (3) jelaskan mengapa kehilangan energi terkonsentrasi di periapsis sehingga menurunkan apoapsis lebih cepat dan mengurangi eksentrisitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung faktor penguatan $f(e)$ untuk PSR B1913+16 ($e = 0.617$): pembilang $\approx 1 + 1.158 + 0.056 = 2.214$, penyebut $(1 - 0.3807)^{3.5} \approx 0.1868$, sehingga $f(0.617) \approx 11.84$. Latihan: hitung $f(e)$ untuk $e = 0.8$ dan jelaskan implikasinya pada waktu hidup biner eksentris di gugus bola.</p>
-  <h4>Batas Cakupan</h4><p>Hanya menyajikan rumus Peters–Mathews rata-rata orbit orde kuadrupol; evolusi eksentrisitas ekstrem akibat tangkapan dinamis ($e \approx 1$) membutuhkan koreksi orde tinggi.</p>
-  <h4>Keterkaitan</h4><p>Sangat krusial untuk perhitungan akurat laju peluruhan periode $\dot{P}_b$ PSR B1913+16 pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan faktor $f(0.617) \approx 11.84$ saat memodelkan pulsar Hulse–Taylor sehingga prediksi peluruhan periode meleset lebih dari satu orde besaran.</p>
-
-  <p><strong>Sumber:</strong> Hulse, R. A., & Taylor, J. H. (1975); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara kualitatif mekanisme recoil lubang hitam pasca-merger.</p>
+  <h4>Poin bahasan</h4><p>Fluks momentum dP_i/dt = −(c²/(32πG)) r² ∫ dΩ ⟨∂_t h^TT_jk ∂_i h^TT_jk⟩; syarat asimetri massa (q ≠ 1) atau spin miring.</p>
+  <h4>Definisi &amp; notasi</h4><p>v_kick: kecepatan lontar lubang hitam akhir (bisa ratusan hingga &gt;1000 km/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Interferensi antara mode kuadrupol (ℓ=2) dan oktupol (ℓ=3) menghasilkan pancaran momentum bersih pada satu arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sistem dua lubang hitam bermassa sama dan tanpa spin tidak mendapat kick karena simetri inversi. Latihan: perkirakan energi kinetik kick jika M_f = 60 M☉ dan v_kick = 100 km/s.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan akurat v_kick dari merger kuat masuk kajian relativitas numerik (lihat pula Buku 46).</p>
+  <h4>Keterkaitan</h4><p>Menjaga kelengkapan hukum kekekalan (energi, momentum linier, dan momentum sudut). Sumber: Maggiore (2007, Bab 3).</p>
   </details>
-
   <details>
-  <summary><h3>E. Fase gelombang $\Phi(t)$, <em>stationary phase approximation</em>, dan sirine standar</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana hukum evolusi inspiral melahirkan fase Fourier $\Psi(f)$ untuk <em>matched filtering</em> serta properti jarak luminositas.</p>
-
+  <summary><h3>E. Aliran Momentum Sudut (dJ/dt)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana radiasi gravitasi menyedot momentum sudut sehingga eksentrisitas orbit menyusut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan ketergantungan fase sinyal domain frekuensi $\Psi(f)$ pada massa chirp $\mathcal{M}_c$ dan membuktikan secara konseptual sifat biner inspiral sebagai <em>self-calibrating standard siren</em>.</p>
-  <h4>Poin bahasan</h4><p>Aproksimasi fase stasioner (<em>stationary phase approximation</em>, SPA) untuk transformasi Fourier $\tilde{h}(f)$; parameter jarak luminositas $d_L$ yang muncul pada amplitudo tetapi tidak pada fase.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\tilde{h}_+(f) \propto \frac{\mathcal{M}_c^{5/6}}{d_L} f^{-7/6} \frac{1+\cos^2\iota}{2} e^{i\Psi(f)}$; suku fase Newtonian terdepan $\Psi(f) = 2\pi f t_c - \phi_c - \frac{\pi}{4} + \frac{3}{128}\left(\frac{\pi G \mathcal{M}_c f}{c^3}\right)^{-5/3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) turunkan $\dot{f}_{\mathrm{GW}}$ dan amplitudo $h_0(t)$ dalam Bab 6.B; (2) perhatikan bahwa dari laju <em>chirp</em> $\dot{f}$ kita dapat mengukur $\mathcal{M}_c$ secara langsung; (3) begitu $\mathcal{M}_c$ diketahui dari fase, amplitudo $h_0$ memberikan jarak luminositas $d_L$ secara absolut (hingga faktor inklinasi $\cos\iota$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan bahwa perbandingan $\frac{h_0(t)}{\dot{f}(t)}$ mengeliminasi ketergantungan pada $\mathcal{M}_c$ dan memberikan kombinasi $d_L^{-1}$ secara langsung tanpa tangga jarak kosmik. Latihan: identifikasi parameter mana yang terukur dari fase $\Psi(f)$ dan mana yang terukur dari amplitudo $|\tilde{h}(f)|$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan ekspansi fase pasca-Newtonian (1PN, 1.5PN, 2PN) atau memasukkan koreksi <em>redshift</em> kosmologis $\mathcal{M}_c^{\mathrm{det}} = (1+z)\mathcal{M}_c$ (dibahas penuh di Bab 14).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori biner Bab 6 dengan konstruksi bank <em>template</em> pada Bab 10 dan pengukuran $H_0$ pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa pengukuran jarak gelombang gravitasi membutuhkan kalibrasi bintang Cepheid atau supernova Tipe Ia sebagai tangga jarak.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan rumus dJ_i/dt dalam fungsi turunan kuadrupol dan mengaitkannya dengan sirkularisasi orbit.</p>
+  <h4>Poin bahasan</h4><p>Rumus dJ_i/dt = −(2G/(5c⁵)) ε_ijk ⟨Q̈_jl Q⃛_kl⟩; perbandingan laju kehilangan J terhadap E.</p>
+  <h4>Definisi &amp; notasi</h4><p>ε_ijk: tensor Levi-Civita 3D; L_orb: momentum sudut orbit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus dJ_i/dt dan dE/dt secara simultan (metode Peters 1964) untuk menghitung evolusi eksentrisitas e(t).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pancaran GW di dekat periapsis lebih efisien membuang momentum sudut relatif sehingga orbit elips cepat membulat (sirkularisasi) sebelum merger. Latihan: tunjukkan bahwa rasio dE/dJ = ω untuk orbit melingkar.</p>
+  <h4>Batas Cakupan</h4><p>Detail persamaan evolusi eksentrisitas penuh Peters–Mathews dibahas di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Penghubung konseptual menuju evolusi inspiral dan sirkularisasi Bab 7. Sumber: Maggiore (2007, Bab 3 &amp; 4).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Perbandingan Efisiensi Energi Radiasi: Merger vs Fusi Nuklir</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan energi gelombang gravitasi GW150914 dalam skala astrofisika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan fraksi konversi massa menjadi energi (ΔM/M) antara merger lubang hitam, fusi bintang, dan pembakaran kimia.</p>
+  <h4>Poin bahasan</h4><p>Fusi H→He (~0,7%); akresi lubang hitam (~5,7% Schwarzschild); merger BBH (~5%–10%); puncak luminositas sesaat melampaui seluruh bintang di alam semesta teramati.</p>
+  <h4>Definisi &amp; notasi</h4><p>η = E_rad / (M c²); E_GW150914 ≈ 3,0 M☉c² dari total 65 M☉ (η ≈ 4,6%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung daya puncak orde L_peak ~ (c⁵/G)(v/c)¹⁰; untuk GW150914 tercapai L_peak ≈ 200 M☉c²/s ≈ 3,6×10⁴⁹ W.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selama ~0,02 detik puncak merger, GW150914 memancarkan energi lebih besar daripada gabungan seluruh cahaya bintang di alam semesta teramati! Latihan: hitung berapa tahun Matahari (L☉ = 3,83×10²⁶ W) harus bersinar untuk menyamai 3,0 M☉c².</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan angka teramati GW150914 sebagai tolok ukur; detail analisis sinyal di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup fondasi teori gelombang gravitasi (Bab 1–6) sebelum masuk aplikasi biner dan deteksi. Sumber: Abbott et al. (2016a, PRL 116, 061102); Maggiore (2007, Bab 4).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Bukti Tak Langsung: Pulsar Biner Hulse–Taylor (PSR B1913+16)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menghubungkan rumus kuadrupol dan faktor Peters–Mathews dengan verifikasi observasional pertama radiasi gelombang gravitasi melalui peluruhan periode orbit sistem pulsar biner PSR B1913+16 (Hulse & Taylor, 1975).</p>
-
+<summary><h2>Bab 7: Radiasi Sistem Biner dan Evolusi Inspiral Keplerian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan rumus kuadrupol Einstein pada dua benda yang saling mengorbit, menurunkan massa chirp, evolusi frekuensi, dan waktu koalesensi.</p>
   <details>
-  <summary><h3>A. Penemuan pulsar biner PSR B1913+16 dan parameter orbital</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengenalkan karakteristik sistem PSR B1913+16 sebagai laboratorium relativitas medan kuat terbaik abad ke-20.</p>
-
+  <summary><h3>A. Biner Melingkar Keplerian dan Dua Polarisasi Gelombang</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk gelombang h_+(t) dan h_×(t) sebagai fungsi sudut inklinasi ι.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan penemuan pulsar biner Hulse–Taylor (1975) serta parameter Keplerian utama sistem (periode putar, periode orbit, eksentrisitas, dan massa komponen).</p>
-  <h4>Poin bahasan</h4><p>Pulsar radio berputar cepat ($P_s \approx 59\,\mathrm{ms}$) yang bertindak sebagai jam atom alami di dalam medan gravitasi bintang pendamping kompak; periode orbit $P_b \approx 7.75\,\mathrm{jam}$ ($27\,907\,\mathrm{s}$); eksentrisitas besar $e \approx 0.617$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Massa pulsar $m_p \approx 1.44\,M_\odot$ dan massa pendamping $m_c \approx 1.39\,M_\odot$ (total $M \approx 2.83\,M_\odot$); kecepatan maksimum di periapsis $v/c \sim 10^{-3}$ (jauh lebih relativistik dibanding tata surya).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis observasional: (1) ukur variasi waktu tiba pulsa radio (<em>time-of-arrival</em>, TOA) akibat efek Doppler orbital; (2) cocokkan kurva kecepatan radial Keplerian untuk memperoleh lima parameter Keplerian ($P_b, e, x = a_p\sin i/c, T_0, \omega$); (3) perhatikan pergeseran sistematis kurva dari prediksi Newtonian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung sumbu semi-mayor relatif $a$ dari hukum Kepler ketiga menggunakan $M = 2.83\,M_\odot$ dan $P_b = 27\,907\,\mathrm{s}$ (memperoleh $a \approx 1.95\times 10^9\,\mathrm{m} \approx 2.8\,R_\odot$). Latihan: bandingkan jarak periapsis $r_p = a(1-e)$ terhadap radius Matahari.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme emisi magnetosfer radio pulsar secara rinci; fokus pada perannya sebagai jam presisi penguji GR.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan empiris antara teori biner Bab 6 dan kebutuhan deteksi langsung gelombang gravitasi pada Bab 8–11.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa teleskop radio Arecibo menangkap gelombang gravitasi secara langsung dari PSR B1913+16, padahal yang diamati adalah efek balik (<em>back-reaction</em>) pada periode orbit pulsa radio.</p>
-
-  <p><strong>Sumber:</strong> Hulse, R. A., & Taylor, J. H. (1975); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan amplitudo h_+ dan h_× untuk sistem biner melingkar dengan frekuensi f_GW = 2 f_orb.</p>
+  <h4>Poin bahasan</h4><p>Posisi relatif r(t) = (a cos ω_orb t, a sin ω_orb t, 0); turunan kedua kuadrupol; faktor inklinasi (1 + cos²ι)/2 untuk + dan cos ι untuk ×.</p>
+  <h4>Definisi &amp; notasi</h4><p>μ = m₁m₂/M: massa tereduksi; M = m₁ + m₂: massa total; ι: sudut antara sumbu orbit dan garis pandang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>h_+(t) = A [(1 + cos²ι)/2] cos(2π f_GW t); h_×(t) = A cos ι sin(2π f_GW t), dengan A = (4Gμ ω_orb² a²)/(c⁴ r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pengamatan face-on (ι = 0), gelombang terpolarisasi melingkar murni; pada edge-on (ι = 90°), h_× = 0 sehingga hanya h_+ yang tampak! Latihan: hitung rasio |h_+|/|h_×| pada ι = 60°.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada fase inspiral adiabatik ketika v/c ≪ 1 dan eksentrisitas e = 0.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penurunan massa chirp pada subbab B dan degenerasi jarak–inklinasi GW170817 (Bab 16). Sumber: Maggiore (2007, Bab 4).</p>
   </details>
-
   <details>
-  <summary><h3>B. Parameter pasca-Keplerian dan pemisahan massa komponen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana efek relativistik tambahan memecah degenerasi $\sin i$ pada sistem biner.</p>
-
+  <summary><h3>B. Konsep Massa Chirp (ℳ_c) dan Evolusi Frekuensi</h3></summary>
+  <p><strong>Catatan:</strong> Kombinasi massa tunggal yang paling presisi terukur dari evolusi frekuensi gelombang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan tiga parameter pasca-Keplerian (PK) utama pada PSR B1913+16—presesi periastron $\dot{\omega}$, dilasi waktu/redshift gravitasi $\gamma$, dan tunda Shapiro ($r, s$)—untuk menentukan massa $m_p, m_c$ secara unik.</p>
-  <h4>Poin bahasan</h4><p>Dalam mekanika Newtonian, hanya fungsi massa $f(m_p, m_c, \sin i)$ yang dapat diukur. Dalam GR, setiap parameter PK adalah fungsi independen dari $(m_p, m_c)$ tanpa melibatkan $\sin i$ secara terpisah (kecuali $s = \sin i$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Presesi periastron $\dot{\omega} = 3\left(\frac{P_b}{2\pi}\right)^{-5/3} (T_\odot M)^{2/3} (1-e^2)^{-1}$ dengan $T_\odot \equiv \frac{GM_\odot}{c^3} \approx 4.9255\,\mu\mathrm{s}$; untuk PSR B1913+16, $\dot{\omega} \approx 4.2266^\circ\,\mathrm{tahun}^{-1}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan massa (uji <em>mass–mass diagram</em>): (1) plot kurva yang diizinkan oleh $\dot{\omega}$ di bidang $(m_p, m_c)$; (2) plot kurva kedua dari parameter $\gamma$; (3) cari titik potong unik untuk memperoleh $(m_p, m_c)$; (4) uji konsistensi GR menggunakan parameter PK ketiga ($\dot{P}_b$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan presesi periastron PSR B1913+16 ($\approx 4.23^\circ/\mathrm{tahun}$) dengan presesi perihelion Merkurius ($\approx 43''/\mathrm{abad} \approx 0.012^\circ/\mathrm{abad}$, dirujuk dari Buku 52): laju pada PSR B1913+16 sekitar $3.5\times 10^4$ kali lebih cepat. Latihan: jelaskan mengapa dua parameter PK sudah cukup untuk mengunci massa sedangkan parameter ketiga menjadi uji teori GR.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan ulang rumus presesi perihelion geodesik Schwarzschild (milik Buku 52); hanya digunakan sebagai alat ukur massa biner.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Buku 52 (uji jam dan perihelion) dengan konteks biner medan kuat sebelum menghitung $\dot{P}_b$ di Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa massa $m_p$ dan $m_c$ sudah diketahui dari spektrum optik padahal bintang pendamping PSR B1913+16 adalah bintang neutron gelap yang tak teramati secara optik.</p>
-
-  <p><strong>Sumber:</strong> Hulse, R. A., & Taylor, J. H. (1975); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendefinisikan massa chirp ℳ_c dan menghitung df_GW/dt.</p>
+  <h4>Poin bahasan</h4><p>Daya radiasi biner P_GW = (32/5)(G⁴/c⁵)(m₁²m₂²M/a⁵); keseimbangan dE_orb/dt = −P_GW; kemunculan alami ℳ_c = μ^(3/5) M^(2/5).</p>
+  <h4>Definisi &amp; notasi</h4><p>ℳ_c = (m₁m₂)^(3/5) / (m₁ + m₂)^(1/5); f_GW: frekuensi gelombang gravitasi (Hz).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Laju kenaikan frekuensi (chirp): df_GW/dt = (96/5) π^(8/3) (G ℳ_c / c³)^(5/3) f_GW^(11/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sistem dua bintang neutron 1,4 M☉ + 1,4 M☉, ℳ_c ≈ 1,22 M☉; pada f_GW = 100 Hz, df_GW/dt ≈ 17,4 Hz/s! Latihan: hitung ℳ_c untuk GW150914 (m₁ = 36 M☉, m₂ = 29 M☉).</p>
+  <h4>Batas Cakupan</h4><p>Hanya fase inspiral kuadrupol; tidak memisahkan m₁ dan m₂ tanpa koreksi post-Newtonian orde lebih tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menentukan durasi sinyal di pita LIGO (subbab C) dan pencarian matched filtering (Bab 12). Sumber: Maggiore (2007, Bab 4).</p>
   </details>
-
   <details>
-  <summary><h3>C. Perhitungan peluruhan periode orbit $\dot{P}_b$ dan faktor Peters–Mathews</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung prediksi kuantitatif GR untuk penyusutan periode orbit PSR B1913+16 akibat radiasi gelombang gravitasi.</p>
-
+  <summary><h3>C. Waktu Koalesensi (τ) dan Sinyal Chirp</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sisa waktu sebelum merger dimulai dari frekuensi f_GW tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan rumus laju perubahan periode orbit $\dot{P}_b$ dari hubungan $\frac{\dot{P}_b}{P_b} = -\frac{3}{2}\frac{\dot{E}}{E}$ dan memasukkan faktor eksentrisitas Peters–Mathews $f(e)$.</p>
-  <h4>Poin bahasan</h4><p>Dari hukum Kepler ketiga $P_b \propto a^{3/2}$ dan energi $E \propto -a^{-1}$, diperoleh relasi $\frac{\dot{P}_b}{P_b} = \frac{3}{2}\frac{\dot{a}}{a} = -\frac{3}{2}\frac{\dot{E}}{E}$; massa $m_p, m_c$, periode $P_b$, dan eksentrisitas $e$ diambil dari parameter PK.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\dot{P}_b^{\mathrm{GR}} = -\frac{192\pi}{5}\left(\frac{P_b}{2\pi}\right)^{-5/3} T_\odot^{5/3}\frac{m_p m_c}{(m_p+m_c)^{1/3}}\,f(e) \approx -2.40\times 10^{-12}\,\mathrm{s\,s^{-1}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah komputasi: (1) substitusikan $m_p = 1.44\,M_\odot$, $m_c = 1.39\,M_\odot$, $P_b = 27\,907\,\mathrm{s}$; (2) hitung nilai untuk orbit melingkar ($e=0$); (3) kalikan dengan faktor Peters–Mathews $f(0.617) \approx 11.84$; (4) konversikan ke penyusutan tahunan ($\Delta P_b \approx -76\,\mu\mathrm{s\,tahun}^{-1}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih pergeseran fase kumulatif waktu periastron $\Delta t(t) \approx \frac{1}{2}\frac{\dot{P}_b}{P_b} t^2$ selama $t = 30\,\mathrm{tahun}$ ($\approx 9.46\times 10^8\,\mathrm{s}$): memperoleh pergeseran kumulatif sekitar $-38.5\,\mathrm{s}$ yang terdeteksi secara sangat jelas! Latihan: tunjukkan mengapa tanda minus pada $\dot{P}_b$ berarti bintang bergerak semakin cepat saat orbit menyusut.</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan rumus kuadrupol orde terdepan; koreksi radiasi PN orde lebih tinggi pada PSR B1913+16 berada di bawah $10^{-5}$ sehingga belum relevan terhadap presisi saat ini.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan langsung hasil Bab 6.D ($f(e)$) dan Bab 5.D ($P$ kuadrupol).</p>
-  <h4>Kesalahan umum</h4><p>Salah menafsirkan kehilangan energi orbital sebagai perlambatan gerak bintang; pada gravitasi terikat (<em>kapasitas panas negatif</em>), kehilangan energi justru memperkecil jari-jari orbit dan meningkatkan kelajuan orbital.</p>
-
-  <p><strong>Sumber:</strong> Hulse, R. A., & Taylor, J. H. (1975); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan rumus waktu koalesensi τ(f_GW) untuk memperkirakan durasi sinyal dalam pita detektor.</p>
+  <h4>Poin bahasan</h4><p>Integrasi df_GW/dt dari f₀ ke ∞; ketergantungan kuat τ ∝ ℳ_c^(−5/3) f₀^(−8/3); alasan mengapa BNS berada jauh lebih lama di pita LIGO daripada BBH.</p>
+  <h4>Definisi &amp; notasi</h4><p>τ = t_c − t: waktu tersisa hingga koalesensi (detik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>τ(f₀) = (5/256) (c³/(G ℳ_c))^(5/3) (π f₀)^(−8/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>BNS GW170817 (ℳ_c ≈ 1,19 M☉) memasuki f₀ = 24 Hz selama ~100 detik, sedangkan BBH GW150914 (ℳ_c ≈ 28 M☉) hanya terlihat ~0,2 detik di atas 35 Hz! Latihan: hitung perbandingan durasi τ jika ℳ_c naik 10 kali pada f₀ sama.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan batas atas f → ∞; dalam praktik merger berhenti pada frekuensi ISCO.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan bentuk spektrogram waktu-frekuensi ikonik GW150914 dan GW170817 (Bab 13 &amp; 15). Sumber: Maggiore (2007, Bab 4); Abbott et al. (2017a, PRL 119, 161101).</p>
   </details>
-
   <details>
-  <summary><h3>D. Koreksi kinematik galaksi (efek Shklovskii) dan kecocokan teori–data</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan koreksi gerak relatif sistem terhadap pusat Bima Sakti yang wajib dikurangkan sebelum menguji prediksi GR.</p>
-
+  <summary><h3>D. Efek Eksentrisitas: Faktor Peningkatan Peters–Mathews</h3></summary>
+  <p><strong>Catatan:</strong> Dampak orbit elips terhadap daya pancaran gelombang dan laju penyusutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan efek kinematik Shklovskii (gerak diri transversal) dan percepatan diferensial potensial galaksi terhadap pengukuran $\dot{P}_b^{\mathrm{obs}}$ sehingga diperoleh rasio $\dot{P}_b^{\mathrm{corr}}/\dot{P}_b^{\mathrm{GR}} \approx 1$.</p>
-  <h4>Poin bahasan</h4><p>Efek Shklovskii adalah pergeseran Doppler orde kedua akibat gerak transversal $\mu$ pada jarak $d$ yang menghasilkan $\dot{P}_b^{\mathrm{kin}} > 0$ semu; percepatan diferensial ke pusat Bima Sakti menyumbang koreksi tambahan $\dot{P}_b^{\mathrm{gal}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\left(\frac{\dot{P}_b}{P_b}\right)_{\mathrm{Shk}} = \frac{\mu^2 d}{c} = \frac{v_\perp^2}{cd}$; nilai bersih $\dot{P}_b^{\mathrm{corr}} = \dot{P}_b^{\mathrm{obs}} - \dot{P}_b^{\mathrm{kin}} - \dot{P}_b^{\mathrm{gal}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit data: (1) ukur $\dot{P}_b^{\mathrm{obs}}$ dari penentuan waktu tiba pulsa; (2) ukur gerak diri $\mu$ dan jarak $d$ untuk menghitung efek Shklovskii; (3) estimasi perbedaan percepatan gravitasi di bidang Bima Sakti; (4) bandingkan $\dot{P}_b^{\mathrm{corr}}$ terhadap $\dot{P}_b^{\mathrm{GR}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi ketidakpastian jarak $d \sim 6$–$9\,\mathrm{kpc}$ sebagai sumber utama galat dalam pengujian Hulse–Taylor ($\sim 0.1$–$0.2\%$). Latihan: jika $\mu = 1\,\mathrm{mas\,yr}^{-1}$ dan $d = 5\,\mathrm{kpc}$, hitung orde besaran $\frac{\mu^2 d}{c}$ dalam $\mathrm{s^{-1}}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemetaan model potensial gravitasi Bima Sakti secara terperinci (ranah astronomi galaktik).</p>
-  <h4>Keterkaitan</h4><p>Mengontraskan metode uji tak langsung berbasis kurva waktu (Bab 7) dengan pengukuran bentuk gelombang langsung interferometer (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan koreksi Shklovskii dan menyimpulkan terdapat ketidaksesuaian $\sim 1\%$ antara data PSR B1913+16 dan relativitas umum.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi faktor penguat f(e) Peters–Mathews dan menjelaskan sirkularisasi orbit.</p>
+  <h4>Poin bahasan</h4><p>Radiasi diperkuat tajam saat periapsis; f(e) = (1 + (73/24)e² + (37/96)e⁴)/(1 − e²)^(7/2); laju de/dt &lt; 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>e: eksentrisitas orbit; a: sumbu semi-mayor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung f(e) untuk e = 0,617 (nilai pulsar Hulse–Taylor) dan bandingkan terhadap orbit melingkar e = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada e = 0,617, f(e) ≈ 11,86—artinya daya radiasi hampir 12 kali lipat lebih besar dibandingkan orbit melingkar ber-semi-mayor sama! Latihan: hitung f(e) untuk e = 0,5.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan integral Fourier koefisien Bessel J_n(ne) secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk perhitungan eksak PSR B1913+16 pada Bab 8. Sumber: Maggiore (2007, Bab 4); Weisberg &amp; Taylor (2005).</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas bukti tak langsung dan kebutuhan deteksi langsung</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai mengapa bukti Hulse–Taylor masih menyisakan motivasi kuat untuk membangun detektor gelombang gravitasi langsung.</p>
-
+  <summary><h3>E. Keterbatasan Kuadrupol: Batas Post-Newtonian dan Merger Kuat</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui titik batas di mana pendekatan biner Keplerian gagal dan metode baru dibutuhkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mengidentifikasi pertanyaan fisis yang tidak dapat dijawab oleh pengamatan peluruhan orbit pulsar biner (sifat polarisasi, kecepatan rambat langsung, dinamika horizon saat merger) dan mengantarkan kebutuhan deteksi interferometrik.</p>
-  <h4>Poin bahasan</h4><p>Bukti Hulse–Taylor hanya menguji fluks energi rata-rata pada rezim medan lemah ($v/c \sim 10^{-3}$) dan tidak mengukur langsung regangan $h_+, h_\times$, sifat spin-2, maupun kelengkungan dinamis di sekitar merger lubang hitam ($v/c \sim 0.5$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Perbandingan parameter medan: PSR B1913+16 memiliki $v/c \sim 10^{-3}$ dan $f_{\mathrm{GW}} \approx 7.2\times 10^{-5}\,\mathrm{Hz}$; merger biner lubang hitam di LIGO memiliki $v/c \sim 0.5$ dan $f_{\mathrm{GW}} \sim 30$–$300\,\mathrm{Hz}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi empat pertanyaan terbuka setelah 1974: (1) apakah GW benar-benar merambat dengan kecepatan $c$? (2) apakah hanya ada 2 polarisasi tensorial $+$ dan $\times$? (3) bagaimana bentuk gelombang saat horizon menyatu? (4) apakah ada sumber tak terlihat secara EM (BBH)?</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rasio kekuatan gravitasi $\Phi/c^2 \sim (v/c)^2$ antara PSR B1913+16 ($\sim 10^{-6}$) dan merger GW150914 ($\sim 0.25$): perbedaan lebih dari lima orde besaran! Latihan: susun satu tabel ringkas membandingkan kelebihan dan keterbatasan PSR B1913+16 versus GW150914.</p>
-  <h4>Batas Cakupan</h4><p>Tinjauan konseptual sebagai penutup bagian teori (Bab 2–7) dan pembuka bagian fisika deteksi (Bab 8–10).</p>
-  <h4>Keterkaitan</h4><p>Mengakhiri bagian pertama buku dan memberikan transisi logis ke prinsip interferometri laser pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa karena PSR B1913+16 sudah cocok pada tingkat $<1\%$, detektor langsung seperti LIGO tidak memberikan informasi fisis baru selain konfirmasi ulang.</p>
-
-  <p><strong>Sumber:</strong> Hulse, R. A., & Taylor, J. H. (1975); Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali skala frekuensi f_ISCO tempat inspirasi adiabatik berakhir dan transisi ke merger dimulai.</p>
+  <h4>Poin bahasan</h4><p>Parameter pasca-Newtonian x = (v/c)²; batas f_ISCO ≈ 4400 Hz / (M/M☉); penggabungan (merger) dan ringdown kuasinormal.</p>
+  <h4>Definisi &amp; notasi</h4><p>f_ISCO = c³ / (6^(3/2) π G M) ≈ 4397 Hz · (M☉/M).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi f_ISCO untuk biner total massa M = 65 M☉ (GW150914) dan M = 2,74 M☉ (GW170817).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk GW150914 (M = 65 M☉), f_ISCO ≈ 68 Hz—sehingga bagian akhir sinyal (~68–250 Hz) murni didominasi fase merger dan ringdown! Latihan: hitung f_ISCO untuk lubang hitam supermasif 10⁶ M☉ (masuk pita LISA).</p>
+  <h4>Batas Cakupan</h4><p>Detail simulasi relativitas numerik dan teori perturbasi merger tidak dibahas penuh (lihat Buku 46).</p>
+  <h4>Keterkaitan</h4><p>Menjadi alasan mengapa LIGO membutuhkan template lengkap IMR (Inspiral–Merger–Ringdown) pada Bab 12. Sumber: Maggiore (2007, Bab 4 &amp; 5); Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Prinsip Dasar Interferometri Michelson dan Rongga Fabry–Pérot</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas fisika dasar pengukuran regangan ruang-waktu $h$ menggunakan interferometer laser Michelson yang diperkuat rongga Fabry–Pérot dan cermin daur ulang daya, dengan batas tegas tidak masuk ke rekayasa optomekanik laboratorium (ranah Astronomi Observasional).</p>
-
+<summary><h2>Bab 8: Bukti Tidak Langsung: Pulsar Biner Hulse–Taylor (PSR B1913+16)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas konfirmasi eksperimental pertama bahwa gelombang gravitasi benar-benar menguras energi dari sistem astrofisika nyata.</p>
   <details>
-  <summary><h3>A. Respons dasar interferometer Michelson terhadap gelombang gravitasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan beda fase optik $\Delta\phi$ antara dua lengan tegak lurus akibat gelombang gravitasi yang datang tegak lurus bidang detektor.</p>
-
+  <summary><h3>A. Penemuan PSR B1913+16 oleh Hulse dan Taylor (1974)</h3></summary>
+  <p><strong>Catatan:</strong> Sejarah penemuan pulsar biner pertama menggunakan teleskop radio Arecibo.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menghitung pergeseran waktu tempuh bolak-balik cahaya $\Delta T$ dan beda fase optik $\Delta\phi$ dalam limit panjang lengan jauh lebih kecil dari panjang gelombang ($L \ll \lambda_{\mathrm{GW}}$).</p>
-  <h4>Poin bahasan</h4><p>Dua lengan sepanjang $L$ di sepanjang sumbu $x$ dan $y$; cahaya laser monokromatik berpanjang gelombang $\lambda_L$ (pada LIGO, $\lambda_L = 1064\,\mathrm{nm}$); gelombang GW polarisasi $+$ datang dari arah $+z$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Waktu tempuh bolak-balik $T_x \approx \frac{2L}{c}\left(1 + \frac{1}{2}h_+\right)$ dan $T_y \approx \frac{2L}{c}\left(1 - \frac{1}{2}h_+\right)$; beda fase $\Delta\phi = \frac{4\pi L}{\lambda_L} h_+(t)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penurunan dalam gauge TT: (1) tetapkan $ds^2 = 0$ sepanjang lintasan sinar di lengan $x$ ($dx^2 = (1 - h_+) c^2 dt^2$); (2) integrasikan dari $0$ ke $L$ dan kembali ke $0$; (3) ulangi untuk lengan $y$ (tanda $h_+$ berlawanan); (4) hitung $\Delta\phi = \frac{2\pi c}{\lambda_L}(T_x - T_y)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk LIGO ($L = 4\,\mathrm{km}$, $\lambda_L = 1064\,\mathrm{nm}$) dan sinyal $h_+ = 10^{-21}$, hitung perubahan panjang diferensial $\Delta L = h_+ L = 4\times 10^{-18}\,\mathrm{m}$ dan beda fase $\Delta\phi \approx 4.7\times 10^{-11}\,\mathrm{rad}$. Latihan: periksa apakah asumsi $L \ll \lambda_{\mathrm{GW}}$ terpenuhi pada $f_{\mathrm{GW}} = 100\,\mathrm{Hz}$ ($\lambda_{\mathrm{GW}} = 3000\,\mathrm{km}$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada fisika fase optik dan prinsip konseptual; tidak membahas desain blok <em>beamsplitter</em>, lapisan dielektrik, atau mekanika suspensi kuarsa laboratorium.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan efek deviasi geodesik Bab 3.D langsung dengan alat ukur fase; menjadi dasar penguatan sinyal Fabry–Pérot pada Subbab C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa pergeseran fase terjadi karena panjang gelombang cahaya tidak berubah sementara cermin didorong oleh gaya mekanis; dalam gauge TT, koordinat cermin tetap dan waktu tempuh cahaya berubah.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan parameter orbit utama PSR B1913+16 dan mengapa sistem ini menjadi laboratorium gravitasi ideal.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran modulasi periode pulsa Doppler (P_pulse ≈ 59 ms); periode orbit pendek P_b ≈ 7,75 jam; eksentrisitas tinggi e ≈ 0,617; Hadiah Nobel Fisika 1993.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_b: periode orbit; e: eksentrisitas; massa masing-masing bintang neutron ≈ 1,44 M☉ dan 1,39 M☉.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati variasi periode pulsa ΔP/P = v_r/c secara berkala untuk merekonstruksi kurva kecepatan radial dan parameter Keplerian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kedua bintang neutron sangat kompak sehingga efek hambatan pasang surut klasik maupun kehilangan massa angin bintang nyaris nol. Latihan: hitung ukuran sumbu semi-mayor a dari hukum Kepler III untuk M_tot = 2,83 M☉ dan P_b = 7,75 jam.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas instrumentasi penerima radio Arecibo secara teknis.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan data parameter input untuk prediksi peluruhan orbit pada subbab C. Sumber: Hulse &amp; Taylor (1975); Maggiore (2007, Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>B. Fungsi pola antena $F_+(\theta,\phi,\psi)$ dan $F_\times(\theta,\phi,\psi)$</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperluas respons interferometer untuk arah datang gelombang sembarang $(\theta, \phi)$ dan sudut polarisasi $\psi$.</p>
-
+  <summary><h3>B. Parameter Post-Keplerian (PK) dan Penentuan Massa</h3></summary>
+  <p><strong>Catatan:</strong> Cara mengukur efek relativistik berorde tinggi untuk mengunci massa kedua komponen tanpa asumsi inklinasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan respons regangan terukur $h(t) = F_+ h_+(t) + F_\times h_\times(t)$ untuk interferometer berbentuk huruf L dengan sudut lengan $90^\circ$.</p>
-  <h4>Poin bahasan</h4><p>Tensor detektor $D^{ij} = \frac{1}{2}(\hat{u}^i \hat{u}^j - \hat{v}^i \hat{v}^j)$ dengan $\hat{u}, \hat{v}$ vektor satuan kedua lengan; sudut polar $(\theta, \phi)$ di bingkai detektor; sudut polarisasi $\psi$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$F_+ = \frac{1}{2}(1+\cos^2\theta)\cos(2\phi)\cos(2\psi) - \cos\theta\sin(2\phi)\sin(2\psi)$; $F_\times = \frac{1}{2}(1+\cos^2\theta)\cos(2\phi)\sin(2\psi) + \cos\theta\sin(2\phi)\cos(2\psi)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah komputasi: (1) definisikan $h(t) = D^{ij} h^{\mathrm{TT}}_{ij}(t)$; (2) nyatakan $h^{\mathrm{TT}}_{ij}$ sebagai kombinasi $h_+ e^+_{ij} + h_\times e^\times_{ij}$ yang telah diputar sudut $\psi$; (3) identifikasi $F_+ = D^{ij} e^+_{ij}$ dan $F_\times = D^{ij} e^\times_{ij}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi empat titik blind-spot (<em>null directions</em>) interferometer L: pada bidang detektor ($\theta = \pi/2$) di garis bisektor $\phi = \pm 45^\circ, \pm 135^\circ$, buktikan bahwa $F_+ = 0$ dan $F_\times = 0$. Latihan: hitung rata-rata kuadrat sudut $\langle F_+^2 + F_\times^2 \rangle = \frac{2}{5}$ atas seluruh langit.</p>
-  <h4>Batas Cakupan</h4><p>Rumus berlaku untuk sudut lengan $90^\circ$ (LIGO/Virgo/KAGRA); untuk sudut lengan $60^\circ$ (Einstein Telescope/LISA) terdapat faktor koreksi $\sin(60^\circ) = \frac{\sqrt{3}}{2}$.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan aturan transformasi rotasi Bab 3.E; sangat penting untuk memahami triangulasi langit dan jaringan multi-detektor pada Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa kepekaan interferometer bersifat isotropis sempurna atau lupa adanya empat titik mati (<em>blind spots</em>) pada bidang horizontal detektor.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan peran tiga parameter PK utama: presesi periastron (ω̇), pelebaran waktu/redshift (γ), dan peluruhan periode (Ṗ_b).</p>
+  <h4>Poin bahasan</h4><p>Uji konsistensi berlebih (over-determination): dua parameter PK menentukan (m₁, m₂), parameter ketiga menguji Relativitas Umum.</p>
+  <h4>Definisi &amp; notasi</h4><p>ω̇ ≈ 4,226°/tahun; γ ≈ 4,29 ms; Ṗ_b (satuan tak berdimensi s/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot kurva kendala masing-masing parameter PK pada bidang (m₁, m₂); jika GR benar, seluruh kurva wajib berpotongan pada satu titik tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Presesi periastron PSR B1913+16 mencapai ~4,2°/tahun—lebih dari 35.000 kali lebih cepat daripada presesi Merkurius (43″/abad)! Latihan: hitung total sudut presesi orbit PSR B1913+16 selama 30 tahun pengamatan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pulsar ganda PSR J0737−3039 secara mendalam (hanya disebut sebagai pembanding).</p>
+  <h4>Keterkaitan</h4><p>Menjadi kunci penentuan massa presisi sebelum membandingkan Ṗ_b terukur dengan prediksi GR di subbab C. Sumber: Maggiore (2007, Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>C. Penguatan sinyal melalui rongga Fabry–Pérot dan panjang efektif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan secara konseptual bagaimana resonansi optik memperpanjang waktu simpan foton di lengan interferometer.</p>
-
+  <summary><h3>C. Peluruhan Periode Orbit (Ṗ_b) vs Prediksi Kuadrupol</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan kuantitatif langsung antara data observasi dan formula Peters–Mathews.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan prinsip kerja rongga Fabry–Pérot pada lengan interferometer, parameter <em>finesse</em> $\mathcal{F}$, serta penguatan beda fase $\Delta\phi_{\mathrm{FP}}$ beserta kompromi lebar pita frekuensi (kutub rongga $f_p$).</p>
-  <h4>Poin bahasan</h4><p>Pada $f_{\mathrm{GW}} = 100\,\mathrm{Hz}$, panjang lengan optimal seperempat panjang gelombang adalah $L_{\mathrm{opt}} = \frac{\lambda_{\mathrm{GW}}}{4} = 750\,\mathrm{km}$ (mustahil dibangun di Bumi). Rongga Fabry–Pérot melipat cahaya bolak-balik $N \sim \frac{2\mathcal{F}}{\pi}$ kali sehingga meningkatkan waktu simpan efektif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor penguatan fase $\Delta\phi_{\mathrm{FP}} \approx \frac{2\mathcal{F}}{\pi}\Delta\phi_{\mathrm{Mich}}$ pada limit $f_{\mathrm{GW}} \ll f_p$; frekuensi kutub rongga $f_p \approx \frac{c}{4\mathcal{F}L}$; fungsi transfer $\left|H(f)\right| \propto \frac{1}{\sqrt{1 + (f/f_p)^2}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Analisis kompromi: (1) hitung <em>finesse</em> $\mathcal{F}$ dari reflektivitas cermin masukan; (2) hitung waktu simpan rata-rata $\tau_s \approx \frac{\mathcal{F}L}{\pi c}$; (3) pastikan $2\pi f_{\mathrm{GW}} \tau_s \lesssim 1$ agar foton tidak membatalkan perubahan fase akibat pembalikan tanda gelombang gravitasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Advanced LIGO ($L = 4\,\mathrm{km}$, $\mathcal{F} \approx 450$), hitung jumlah pantulan efektif $N \approx \frac{2\mathcal{F}}{\pi} \approx 286$ (panjang efektif $\approx 1145\,\mathrm{km}$) dan frekuensi kutub rongga $f_p \approx \frac{c}{4\mathcal{F}L} \approx 42\,\mathrm{Hz}$. Latihan: jelaskan mengapa memperbesar $\mathcal{F}$ sepuluh kali lipat justru menurunkan sensitivitas pada frekuensi tinggi ($f \gg f_p$).</p>
-  <h4>Batas Cakupan</h4><p>Model rongga satu dimensi ideal; tidak membahas kontrol penyelarasan sudut aktif (<em>alignment sensing</em>), distorsi termal cermin, atau <em>parametric instability</em>.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab A; menyiapkan analisis kebisingan kuantum pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa jumlah pantulan cahaya di dalam rongga dapat ditingkatkan tanpa batas untuk meningkatkan sensitivitas di semua frekuensi tanpa memperhitungkan penurunan respons di atas $f_p$.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Acernese, F., et al. (2015); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan hubungan Ṗ_b/P_b = −(3/2) Ė/E dan membandingkannya dengan nilai terukur.</p>
+  <h4>Poin bahasan</h4><p>Rumus Ṗ_b = −(192π/5)(G^(5/3)/c⁵)(P_b/(2π))^(−5/3) [m₁m₂/M^(1/3)] f(e); koreksi gerak galaksi (efek Shklovskii).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ṗ_b,GR ≈ −2,4026×10⁻¹² s/s; pengamatan setelah koreksi galaksi selaras hingga ketelitian &lt; 0,2%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah energi orbit E = −GMμ/(2a) dan hukum Kepler P_b ∝ a^(3/2) untuk membuktikan Ṗ_b/P_b = −(3/2) P_GW/|E|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setiap orbit, kedua bintang neutron saling mendekat sekitar ~3,1 mm, dan waktu kedatangan periastron bergeser kumulatif puluhan detik dalam 30 tahun! Latihan: hitung berapa lama sisa waktu hidup (merger time) PSR B1913+16 dari orde ~300 juta tahun.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi percepatan galaksi menentukan batas ketidakpastian akhir (~0,2%).</p>
+  <h4>Keterkaitan</h4><p>Menegaskan perlunya detektor langsung di Bumi (Bab 9) untuk menangkap fase merger terakhir. Sumber: Maggiore (2007, Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>D. Daur ulang daya (<em>power recycling</em>) dan daur ulang sinyal (<em>signal recycling</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami secara fisik mengapa laser berdaya menengah dapat dinaikkan menjadi ratusan kilowatt di dalam rongga lengan.</p>
-
+  <summary><h3>D. Efek Shklovskii dan Koreksi Dinamika Galaksi</h3></summary>
+  <p><strong>Catatan:</strong> Pentingnya memisahkan efek kinematik Bima Sakti dari peluruhan gravitasi sejati.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan konsep fisik <em>power recycling</em> (meningkatkan daya sirkulasi untuk menekan <em>shot noise</em>) dan <em>signal recycling</em> (membentuk lebar pita detektor) dalam arsitektur interferometer generasi kedua.</p>
-  <h4>Poin bahasan</h4><p>Interferometer bekerja pada <em>dark fringe</em> sehingga hampir seluruh cahaya laser dipantulkan kembali ke arah laser; cermin <em>power recycling</em> mengembalikan cahaya ini secara koheren ke dalam lengan. Cermin <em>signal recycling</em> membentuk rongga tambahan di porta keluaran untuk mengatur ulang respons frekuensi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada Advanced LIGO, laser masukan $\sim 20$–$125\,\mathrm{W}$ diperkuat oleh <em>power recycling</em> dan rongga lengan hingga daya sirkulasi ratusan kilowatt (rancangan penuh $\sim 750\,\mathrm{kW}$); daya tinggi menurunkan <em>shot noise</em> ($\propto P^{-1/2}$) namun menaikkan <em>radiation pressure noise</em> ($\propto P^{1/2}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi fungsional: (1) lacak arah berkas pembawa (laser) ke cermin <em>power recycling</em>; (2) lacak arah <em>sideband</em> sinyal GW ke cermin <em>signal recycling</em>; (3) catat efek <em>resonant sideband extraction</em> untuk memperlebar pita sensitif di frekuensi tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung faktor peningkatan daya yang dibutuhkan untuk menaikkan sensitivitas batas <em>shot noise</em> sebesar faktor 2 (jawab: daya laser sirkulasi harus dinaikkan $2^2 = 4$ kali lipat). Latihan: bandingkan dampak penaikan daya terhadap derau di $10\,\mathrm{Hz}$ versus di $1000\,\mathrm{Hz}$.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan tingkat konsep fisika optik; tidak merinci rangkaian penguncian fase Pound–Drever–Hall maupun skema kendali digital.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Subbab C menuju keseimbangan <em>Standard Quantum Limit</em> (SQL) pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan fungsi <em>power recycling</em> (menguatkan berkas pembawa laser) dengan <em>signal recycling</em> (membentuk kurva respons <em>sideband</em> sinyal).</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Acernese, F., et al. (2015).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung besar koreksi Shklovskii Ṗ_b,Shk / P_b = μ_T² d / c.</p>
+  <h4>Poin bahasan</h4><p>Gerak diri (proper motion) pulsar terhadap Bumi; percepatan diferensial rotasi Bima Sakti; ketidakpastian jarak pulsar.</p>
+  <h4>Definisi &amp; notasi</h4><p>μ_T: gerak diri total (rad/s); d: jarak ke pulsar (~6,4 kpc untuk PSR B1913+16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kontribusi Ṗ_b,gal = Ṗ_b,Shk + Ṗ_b,akselerasi lalu kurangkan dari Ṗ_b,teramati untuk mengisolasi Ṗ_b,intrinsik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa koreksi galaksi sekitar ~−0,027×10⁻¹² s/s, deviasi semu terhadap prediksi GR akan terlihat lebih besar dari galat statistik! Latihan: jelaskan mengapa ketidakpastian jarak d membatasi uji GR pada PSR B1913+16.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model potensial gravitasi Bima Sakti penuh.</p>
+  <h4>Keterkaitan</h4><p>Memberi contoh nyata bagaimana efek astrofisika sistemik dikendalikan dalam uji presisi. Sumber: Maggiore (2007, Bab 6).</p>
   </details>
-
   <details>
-  <summary><h3>E. Ringkasan arsitektur interferometer generasi kedua (LIGO, Virgo, KAGRA)</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan parameter fisik inti ketiga detektor utama jaringan global LVK tanpa masuk ke detail rekayasa lokal.</p>
-
+  <summary><h3>E. Dari Bukti Tidak Langsung ke Kebutuhan Deteksi Langsung</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa konfirmasi Hulse–Taylor belum cukup untuk menggantikan interferometri di Bumi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membandingkan panjang lengan, lokasi, orientasi, dan fitur fisika utama Advanced LIGO (Hanford dan Livingston), Advanced Virgo, dan KAGRA.</p>
-  <h4>Poin bahasan</h4><p>Panjang lengan $L$: LIGO ($4\,\mathrm{km}$), Virgo ($3\,\mathrm{km}$), KAGRA ($3\,\mathrm{km}$); fitur fisik pembeda: KAGRA terletak di bawah tanah (reduksi <em>gravity gradient</em> dan derau seismik) serta memakai cermin safir kriogenik ($\sim 20\,\mathrm{K}$ untuk menekan derau termal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak garis dasar (<em>baseline</em>) antar-detektor: LIGO Hanford–Livingston $\approx 3002\,\mathrm{km}$ (waktu tempuh cahaya maksimum $\tau_{\max} = d/c \approx 10.0\,\mathrm{ms}$); LIGO–Virgo $\sim 7000$–$8000\,\mathrm{km}$ ($\tau_{\max} \approx 25$–$27\,\mathrm{ms}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun matriks perbandingan empat parameter: (1) panjang lengan $L$, (2) daya optik dan jenis media/suhu cermin, (3) lokasi lingkungan (permukaan vs bawah tanah), (4) waktu tunda cahaya antar-situs terhadap triangulasi langit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih waktu tiba maksimum antara Hanford dan Livingston jika jarak lurus menembus Bumi adalah $3002\,\mathrm{km}$ ($\tau_{\max} = 3.002\times 10^6 / 3\times 10^8 \approx 10.0\,\mathrm{ms}$). Latihan: jelaskan mengapa orientasi kedua lengan Hanford dan Livingston sengaja dibuat hampir sejajar (dengan sedikit kelengkungan Bumi).</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci protokol operasional <em>duty cycle</em>, kalibrasi aktuator elektrostatis, atau pemeliharaan vakum.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar langsung untuk analisis derau (Bab 9) dan triangulasi jaringan multi-detektor (Bab 11–12).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa ketiga detektor memiliki panjang lengan identik $4\,\mathrm{km}$ atau mengabaikan fakta bahwa orientasi lengan yang berbeda antar-situs sangat membantu memisahkan polarisasi $h_+$ dan $h_\times$.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Acernese, F., et al. (2015); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan keterbatasan pulsar biner (hanya medan sedang, tak melihat merger/horizon) dan keunggulan deteksi langsung.</p>
+  <h4>Poin bahasan</h4><p>PSR B1913+16 hanya memancarkan GW ~0,07 mHz; hanya menangkap perubahan rata-rata orbit; deteksi langsung membuka frekuensi audio 10–1000 Hz dan uji horizon lubang hitam.</p>
+  <h4>Definisi &amp; notasi</h4><p>v/c PSR B1913+16 ~ 10⁻³ vs v/c GW150914 ~ 0,6 saat merger.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan daya radiasi P_GW PSR B1913+16 (~7,3×10²⁴ W) terhadap puncak GW150914 (~3,6×10⁴⁹ W) — selisih 25 orde besar!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk melihat perubahan dinamis ruang-waktu dalam rezim v ~ 0,5 c, manusia wajib menangkap gelombang secara langsung menggunakan interferometer laser. Latihan: hitung perbandingan (v/c)¹⁰ antara v/c = 0,5 dan v/c = 10⁻³.</p>
+  <h4>Batas Cakupan</h4><p>Rancangan interferometer dimulai pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Jembatan naratif dari era astronomi radio (1974) menuju era interferometer laser (2015). Sumber: Maggiore (2007, Bab 6); Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sumber Derau Fundamental dan Kurva Sensitivitas Detektor</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menjelaskan bahasa statistik derau ($S_n(f)$ dan ASD $\sqrt{S_n(f)}$), batas fundamental lingkungan dan kuantum (seismik, gradien gravitasi, termal, shot noise, radiation pressure), serta Standard Quantum Limit (SQL) sebagai penentu bentuk 'ember' kurva sensitivitas.</p>
-
+<summary><h2>Bab 9: Prinsip Fisika Deteksi Interferometri Laser (Michelson–Fabry–Pérot)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas konsep fisika di balik interferometer laser (bukan perancangan perangkat keras instrumental detail yang menjadi cakupan rumpun Astronomi Observasional).</p>
   <details>
-  <summary><h3>A. Kerapatan spektral daya derau $S_n(f)$ dan amplitudo $\sqrt{S_n(f)}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Mendefinisikan besaran statistik standar untuk mengkarakterisasi derau interferometer pada domain frekuensi.</p>
-
+  <summary><h3>A. Prinsip Dasar Interferometer Michelson untuk Gelombang Gravitasi</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana beda fasa dua berkas laser ortogonal mengukur ΔL_x − ΔL_y.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mendefinisikan <em>power spectral density</em> (PSD) satu sisi $S_n(f)$ dan <em>amplitude spectral density</em> (ASD) $\sqrt{S_n(f)}$ beserta satuan SI-nya dan perbedaannya terhadap regangan karakteristik $h_c(f)$.</p>
-  <h4>Poin bahasan</h4><p>Derau stasioner Gaussian dengan rata-rata nol $\langle n(t)\rangle = 0$; transformasi Fourier $\tilde{n}(f)$; hubungan korelasi $\langle \tilde{n}^*(f)\tilde{n}(f')\rangle = \frac{1}{2} S_n(f)\delta(f-f')$ untuk $f>0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Satuan $[S_n(f)] = \mathrm{Hz}^{-1}$ dan $[\sqrt{S_n(f)}] = \mathrm{Hz}^{-1/2}$; regangan derau terintegrasi dalam lebar pita $\Delta f$ adalah $h_{\mathrm{rms}} = \sqrt{S_n(f)\,\Delta f}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi sensitivitas: (1) baca nilai ASD $\sqrt{S_n(f)}$ pada frekuensi sinyal utama (misalnya $100\,\mathrm{Hz}$); (2) kalikan dengan $\sqrt{\Delta f}$ (misalnya $\Delta f \approx 100\,\mathrm{Hz}$) untuk memperoleh amplitudo derau rms $h_{\mathrm{rms}}$ dalam pita tersebut; (3) bandingkan dengan $h$ sinyal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kurva sensitivitas Advanced LIGO di $f = 100\,\mathrm{Hz}$, misalkan $\sqrt{S_n(100)} \approx 4\times 10^{-24}\,\mathrm{Hz}^{-1/2}$. Untuk lebar pita $\Delta f = 100\,\mathrm{Hz}$, hitung $h_{\mathrm{rms}} = 4\times 10^{-24} \times 10 = 4\times 10^{-23}$. Latihan: jelaskan secara dimensional mengapa faktor $\Delta f$ muncul di bawah tanda akar.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan derau stasioner dan Gaussian; gangguan non-stasioner (<em>glitches</em>) dan garis spektral (<em>violin modes</em>, $60\,\mathrm{Hz}$) dibahas singkat di Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menjadi notasi kunci untuk menurunkan rumus <em>signal-to-noise ratio</em> (SNR) optimal pada Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan langsung angka $h \sim 10^{-21}$ dengan nilai ASD $\sqrt{S_n} \sim 10^{-24}\,\mathrm{Hz}^{-1/2}$ tanpa memperhitungkan satuan $\mathrm{Hz}^{-1/2}$ maupun lebar pita sinyal.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan relasi antara daya keluar port gelap dan pergeseran fasa Δφ akibat regangan h.</p>
+  <h4>Poin bahasan</h4><p>Pembagi berkas (beam splitter); dua lengan tegak lurus L_x dan L_y; interferensi destruktif di dark fringe untuk memaksimalkan SNR.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_out = P_in sin²(Δφ/2); Δφ = (4π L / λ_laser) h_+ (untuk orientasi optimal).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat ΔL = hL mengubah beda panjang efektif 2ΔL = 2hL, pergeseran fasa optik adalah Δφ = 2π(2ΔL)/λ_laser = 4π L h / λ_laser.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada LIGO (L = 4 km, λ_laser = 1064 nm), h = 10⁻²¹ hanya memberi Δφ ≈ 4,7×10⁻¹¹ rad—sehingga dibutuhkan penguatan rongga optik! Latihan: hitung panjang lengan efektif bila kita ingin Δφ ≈ 10⁻⁸ rad.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas toleransi mekanis meja optik atau prosedur alignment laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Dasar fisika bagi penambahan rongga Fabry–Pérot pada subbab B. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>B. Derau seismik dan derau gradien gravitasi (<em>Newtonian noise</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis pembatas sensitivitas pada frekuensi rendah ($f \lesssim 10$–$20\,\mathrm{Hz}$) akibat getaran tanah dan fluktuasi massa lokal.</p>
-
+  <summary><h3>B. Rongga Fabry–Pérot untuk Memperpanjang Lengan Efektif</h3></summary>
+  <p><strong>Catatan:</strong> Memantulkan cahaya ratusan kali di antara dua cermin tanpa menggali terowongan 1000 km.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme perambatan derau seismik, peredaman melalui pendulum bertingkat ($f^{-2N}$), dan <em>Newtonian gravity gradient noise</em> yang tidak dapat disaring oleh isolasi mekanis.</p>
-  <h4>Poin bahasan</h4><p>Getaran tanah beramplitudo mikrometer ($10^{-6}\,\mathrm{m}$) harus ditekan lebih dari 12 orde besaran ke skala $10^{-18}\,\mathrm{m}$; isolator pendulum $N$-tingkat melemahkan gerak tanah sebanding $(f_0/f)^{2N}$ untuk $f \gg f_0$. <em>Newtonian noise</em> berasal dari fluktuasi kepadatan tanah/atmosfer yang menggandeng cermin secara gravitasi langsung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Redaman pendulum bertingkat: $T(f) \sim \left(\frac{f_0}{f}\right)^{2N}$ untuk $f \gg f_0$; batas dinding seismik curam membatasi detektor darat permukaan sekitar $10\,\mathrm{Hz}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis batas frekuensi rendah: (1) hitung rasio redaman yang diperlukan pada $10\,\mathrm{Hz}$ jika $f_0 = 0.5\,\mathrm{Hz}$ dan $N = 4$; (2) bandingkan isolasi mekanis versus <em>Newtonian noise</em>; (3) simpulkan mengapa detektor generasi ketiga (ET) dibangun di bawah tanah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan $f_0 = 0.5\,\mathrm{Hz}$ dan $f = 10\,\mathrm{Hz}$ ($f/f_0 = 20$), hitung redaman 4 tingkat pendulum ideal: $T \sim 20^{-8} = 3.9\times 10^{-11}$. Latihan: jelaskan mengapa isolasi suspensi paling canggih pun tidak dapat menghalangi <em>Newtonian noise</em>.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain mekanis pegas <em>blade</em>, damper arus eddy, atau algoritma <em>active seismic feedback</em>.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan bentuk dinding vertikal kiri pada kurva sensitivitas LIGO/Virgo serta alasan pembangunan bawah tanah KAGRA dan Einstein Telescope (Bab 16).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa detektor darat dapat mendeteksi sinyal $1\,\mathrm{Hz}$ hanya dengan memperbesar daya laser, padahal batas utamanya adalah dinding seismik dan <em>Newtonian noise</em>.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Punturo, M., et al. (2010).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor penguatan fasa rongga berdasarkan kehalusan optik (finesse ℱ).</p>
+  <h4>Poin bahasan</h4><p>Cermin masukan (ITM) dan cermin ujung (ETM); waktu simpan cahaya (storage time τ_s); kompromi penguatan vs frekuensi kutub f_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>ℱ ≈ π / T_ITM: finesse rongga; penguatan fasa efektif N_eff ≈ (2/π) ℱ; frekuensi kutub f_p = c / (4 ℱ L).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung L_eff = N_eff · L untuk finesse LIGO Advanced (ℱ ≈ 450) dan L = 4 km.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan ℱ ≈ 450, cahaya memantul rata-rata ~280 kali pulang-pergi sehingga lengan efektif L_eff ~ 1100 km! Namun di atas f_p ≈ 42 Hz, respons mulai turun seperti 1/f. Latihan: hitung f_p untuk L = 10 km dan ℱ = 450.</p>
+  <h4>Batas Cakupan</h4><p>Membahas konsep fisika optik penguatan; tidak merinci pelapisan dielektrik cermin.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan bentuk kurva respons frekuensi detektor sebelum penggabungan anggaran derau (Bab 10). Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>C. Derau termal suspensi dan lapisan cermin (<em>Brownian thermal noise</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami fluktuasi termal acak pada suhu ruang sebagai pembatas lantai sensitivitas frekuensi menengah ($40$–$200\,\mathrm{Hz}$).</p>
-
+  <summary><h3>C. Power Recycling dan Signal Recycling</h3></summary>
+  <p><strong>Catatan:</strong> Dua cermin tambahan untuk meningkatkan daya sirkulasi dan membentuk pita sensitivitas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan asal-usul derau termal suspensi dan <em>coating Brownian noise</em> berdasarkan teorema fluktuasi–disipasi Callen–Welton serta faktor kualitas mekanis $Q$.</p>
-  <h4>Poin bahasan</h4><p>Energi termal $k_B T$ menggerakkan mode normal suspensi dan atom-atom pada lapisan tipis optik cermin; teorema fluktuasi–disipasi menghubungkan spektrum getaran acak dengan bagian imajiner suseptibilitas (disipasi/gesekan internal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Spektrum perpindahan termal di luar resonansi: $S_x(f) \propto \frac{k_B T}{f}\, \phi(f)$ (untuk redaman struktural, dengan sudut rugi $\phi = Q^{-1}$); karenanya peningkatan $Q$ (serat kuarsa lebur) dan penurunan suhu $T$ (kriogenik) menekan derau termal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) pisahkan kontribusi derau termal suspensi (dominan di $\sim 10$–$50\,\mathrm{Hz}$) dan derau lapisan cermin (dominan di $\sim 40$–$200\,\mathrm{Hz}$); (2) evaluasi skala ketergantungan pada $T$, $Q$, dan jari-jari berkas laser $w$ ($S_x^{\mathrm{coat}} \propto w^{-2}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika suhu cermin diturunkan dari suhu ruang $T = 300\,\mathrm{K}$ ke suhu kriogenik $T = 20\,\mathrm{K}$ (seperti strategi KAGRA dan ET-LF) dengan $\phi$ konstan, hitung faktor penurunan ASD regangan termal ($\sqrt{20/300} \approx 0.26$, yaitu perbaikan hampir 4 kali lipat!). Latihan: jelaskan mengapa <em>coating noise</em> mendominasi di 'dasar ember' sensitivitas LIGO.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan tingkat fisis berdasarkan teorema fluktuasi–disipasi; tidak merinci rekayasa deposisi lapisan tipis $\mathrm{Ta_2O_5/SiO_2}$.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan peran strategi kriogenik KAGRA (Bab 8.E) dan Einstein Telescope (Bab 16.A).</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa energi termal $k_B T$ hanya memicu getaran pada frekuensi resonansi pendulum, padahal <em>damping</em> struktural menyebarkan ekor derau termal ke seluruh pita sensitif.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan fungsi cermin Power Recycling (PRM) dan Signal Recycling (SRM).</p>
+  <h4>Poin bahasan</h4><p>Pemanfaatan kembali cahaya yang keluar ke port terang; peningkatan daya dari puluhan watt menjadi ratusan kW; perluasan bandwidth pita sinyal.</p>
+  <h4>Definisi &amp; notasi</h4><p>G_PR: faktor penguatan daya (Power Recycling Gain); P_arm: daya sirkulasi dalam rongga lengan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan penguatan daya G_PR ≈ 40–50 dan laser input ~100 W, daya dalam lengan mencapai ratusan kW guna menekan derau tembakan foton (shot noise ∝ 1/√P).</p>
+  <h4>Contoh &amp; latihan</h4><p>Peningkatan daya mengurangi derau kuantum frekuensi tinggi tetapi menaikkan tekanan radiasi frekuensi rendah (mengarah pada batas kuantum standar di Bab 10). Latihan: hitung faktor penurunan shot noise jika daya dalam lengan naik 4 kali.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skema loop kontrol servo pengunci rongga.</p>
+  <h4>Keterkaitan</h4><p>Penghubung menuju diskusi derau kuantum pada Bab 10C. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>D. Derau kuantum: <em>shot noise</em> dan <em>radiation pressure noise</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan ketergantungan kedua derau kuantum optik terhadap daya laser $P$ dan frekuensi $f$.</p>
-
+  <summary><h3>D. Peran Panjang Gelombang Laser dan Stabilitas Frekuensi</h3></summary>
+  <p><strong>Catatan:</strong> Alasan pemilihan laser inframerah-dekat Nd:YAG 1064 nm dalam detektor generasi ke-2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan sifat berlawanan antara <em>shot noise</em> (ketidakpastian statistik jumlah foton, dominan di frekuensi tinggi) dan <em>quantum radiation pressure noise</em> (ketidakpastian momentum foton, dominan di frekuensi rendah).</p>
-  <h4>Poin bahasan</h4><p>Sifat kuantum cahaya laser: pada $N$ foton per waktu pengukuran $\tau$, fluktuasi Poissonian memberikan $\Delta N \sim \sqrt{N}$. <em>Shot noise</em> menskalakan sebagai $P^{-1/2}$; sebaliknya momentum yang dipindahkan ke cermin bermassa $m$ menghasilkan gaya acak yang menskalakan sebagai $P^{1/2}/(m f^2)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\sqrt{S_h^{\mathrm{shot}}(f)} \propto \frac{1}{L}\sqrt{\frac{\hbar \lambda_L c}{P}}\sqrt{1+(f/f_p)^2}$; $\sqrt{S_h^{\mathrm{RP}}(f)} \propto \frac{1}{m L f^2}\sqrt{\frac{\hbar P}{\lambda_L c}}\frac{1}{\sqrt{1+(f/f_p)^2}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penurunan kompromi daya: (1) tulis $S_h^{\mathrm{q}}(f) = S_h^{\mathrm{shot}}(f) + S_h^{\mathrm{RP}}(f)$; (2) amati hasil kali keduanya bersifat independen terhadap daya laser $P$ (merupakan manifestasi prinsip ketidakpastian Heisenberg posisi–momentum cermin); (3) cari daya optimal $P_{\mathrm{opt}}(f)$ yang meminimumkan $S_h^{\mathrm{q}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tunjukkan bahwa pada $f \gg f_p$, <em>shot noise</em> meningkat sebanding $f$ (membentuk lereng naik sebelah kanan kurva sensitivitas LIGO), sementara di $f \ll f_p$ <em>radiation pressure</em> menurun sebanding $f^{-2}$. Latihan: hitung bagaimana peningkatan massa cermin $m$ (misal dari $40\,\mathrm{kg}$ ke $200\,\mathrm{kg}$) memengaruhi $S_h^{\mathrm{RP}}$.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan cahaya koheren standar (<em>coherent state</em>); penggunaan <em>frequency-dependent squeezed light</em> untuk menembus SQL diringkas pada Subbab E.</p>
-  <h4>Keterkaitan</h4><p>Menutup penjelasan fisik daya optik pada Bab 8.D dan menyiapkan penurunan SQL pada Subbab E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa menaikkan daya laser selalu memperbaiki sensitivitas di semua frekuensi tanpa memperhitungkan lonjakan <em>radiation pressure noise</em> pada frekuensi rendah.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Maggiore, M. (2007).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan pengaruh kestabilan frekuensi Δν/ν dan daya laser pada batas sensitivitas regangan.</p>
+  <h4>Poin bahasan</h4><p>Fluktuasi frekuensi menghasilkan derau fasa semu jika panjang kedua lengan tak identik (δL = L_x − L_y); kestabilan laser tinggi wajib dipenuhi.</p>
+  <h4>Definisi &amp; notasi</h4><p>λ = 1064 nm (ν ≈ 2,82×10¹⁴ Hz); δh_freq ≈ (δL/L)(Δν/ν).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika perbedaan panjang lengan statis δL = 1 cm pada L = 4 km, agar δh_freq &lt; 10⁻²³ diperlukan Δν/ν &lt; 4×10⁻¹⁸!</p>
+  <h4>Contoh &amp; latihan</h4><p>Inilah mengapa interferometer didesain sesimetris mungkin agar fluktuasi frekuensi laser saling meniadakan (common-mode rejection). Latihan: hitung persyaratan Δν (Hz) bila δL = 1 mm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konstruksi ruang hampa pipa sinar atau sistem pompa vakum.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan salah satu sumber derau teknis utama di pita menengah. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>E. <em>Standard Quantum Limit</em> (SQL) dan pengenalan <em>squeezed light</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan batas bawah teoretis sensitivitas kuantum interferometer konvensional dan pengenalan konsep melampauinya.</p>
-
+  <summary><h3>E. Respons Frekuensi Tinggi dan Efek Free Spectral Range</h3></summary>
+  <p><strong>Catatan:</strong> Apa yang terjadi ketika panjang gelombang GW menjadi sebanding atau lebih kecil dari panjang lengan L.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan ekspresi <em>Standard Quantum Limit</em> (SQL) untuk pengukuran posisi cermin bebas bermassa $m$ serta menjelaskan secara konseptual bagaimana keadaan cahaya tertekan (<em>squeezed light</em>) dapat mengurangi derau kuantum.</p>
-  <h4>Poin bahasan</h4><p>SQL diperoleh saat kontribusi <em>shot noise</em> dan <em>radiation pressure noise</em> sama besar ($S_h^{\mathrm{shot}} = S_h^{\mathrm{RP}}$); berhubungan langsung dengan prinsip ketidakpastian Heisenberg $\Delta x \Delta p \ge \hbar/2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$S_h^{\mathrm{SQL}}(f) = \frac{2\hbar}{\pi^2 m L^2 f^2}$ (untuk dua lengan independen); $\sqrt{S_h^{\mathrm{SQL}}(f)} \propto \frac{1}{L f \sqrt{m}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) minimumkan jumlah $S_h^{\mathrm{shot}}(P) + S_h^{\mathrm{RP}}(P)$ terhadap $P$ menggunakan ketaksamaan AM–GM; (2) catat bahwa kurva SQL menurun sebagai $f^{-1}$; (3) terangkan ide <em>squeezing</em>: memampatkan ketidakpastian fase (menekan <em>shot noise</em>) dengan mengorbankan ketidakpastian amplitudo (memperbesar <em>radiation pressure</em>) atau menggunakan rongga filter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi $\sqrt{S_h^{\mathrm{SQL}}}$ pada $f = 100\,\mathrm{Hz}$ untuk cermin bermassa $m = 40\,\mathrm{kg}$ dan lengan $L = 4\,\mathrm{km}$: $\sqrt{\frac{2\hbar}{\pi^2 \cdot 40 \cdot (4000)^2 \cdot 100^2}} \approx 1.8\times 10^{-24}\,\mathrm{Hz}^{-1/2}$. Latihan: berapa massa cermin $m$ agar SQL turun setengahnya pada frekuensi yang sama?</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas konsep fisika SQL dan prinsip <em>squeezing</em>; tidak menguraikan rangkaian optik non-linear kristal OPO penghasil <em>squeezed vacuum</em>.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh pembatas sensitivitas Bab 9 sebelum masuk ke ekstraksi sinyal dari derau menggunakan <em>matched filtering</em> pada Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap SQL sebagai batas absolut hukum alam yang mustahil ditembus oleh teknologi apa pun, padahal teknik <em>quantum non-demolition</em> dan <em>frequency-dependent squeezing</em> mampu melewatinya.</p>
-
-  <p><strong>Sumber:</strong> Aasi, J., et al. (2015); Maggiore, M. (2007); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan frekuensi Free Spectral Range f_FSR = c/(2L) dan menjelaskan penurunan sensitivitas di atasnya.</p>
+  <h4>Poin bahasan</h4><p>Batas panjang gelombang panjang L ≪ λ_GW mulai gagal; pembatalan parsial pergeseran fasa cahaya ketika GW berbalik tanda saat cahaya masih di lengan.</p>
+  <h4>Definisi &amp; notasi</h4><p>f_FSR = c / (2L).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk LIGO (L = 4 km), f_FSR = 37,5 kHz; untuk Einstein Telescope (L = 10 km), f_FSR = 15 kHz; untuk LISA (L = 2,5×10⁶ km), f_FSR = 60 mHz!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada LISA, efek pembatalan di atas 60 mHz muncul tepat di dalam pita observasi utamanya (0,1 mHz–1 Hz), sehingga analisis respons penuh tanpa aproksimasi L ≪ λ wajib dipakai. Latihan: hitung f_FSR untuk lengan Cosmic Explorer sepanjang 40 km.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas konsep fisis batas frekuensi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kunci memahami kurva sensitivitas LISA dan ET pada Bab 18. Sumber: Maggiore (2007, Bab 9); CNES LISA (2025).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Dari Pergeseran Fasa ke Data Time-Series Regangan h(t)</h3></summary>
+  <p><strong>Catatan:</strong> Alur konsep pengukuran dari arus fotodioda menuju deret waktu h(t) yang dianalisis ilmuwan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan makna kerapatan spektral regangan (ASD, satuan Hz⁻¹/²) dan membedakannya dari regangan tak berdimensi h.</p>
+  <h4>Poin bahasan</h4><p>Transformasi Fourier h̃(f); kerapatan spektral daya derau S_n(f) dan amplitudo √S_n(f); konversi fasa → ΔL → h(t).</p>
+  <h4>Definisi &amp; notasi</h4><p>S_n(f): PSD derau (satuan Hz⁻¹); ASD = √S_n(f) (satuan Hz⁻¹/²); h_c(f) = √f · |h̃(f)|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sinyal dengan pita lebar Δf, regangan rms derau dalam pita tersebut kira-kira h_rms ≈ √(S_n(f) · Δf).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sensitivitas terbaik LIGO (~10⁻²³ Hz⁻¹/² di 100 Hz) dengan bandwidth Δf = 100 Hz, derau rms adalah h_rms ≈ 10⁻²³ × 10 = 10⁻²²—cukup untuk melihat GW150914 (h ~ 10⁻²¹)! Latihan: hitung h_rms untuk ASD = 2×10⁻²³ Hz⁻¹/² dan Δf = 250 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perangkat keras digitizer ADC.</p>
+  <h4>Keterkaitan</h4><p>Fondasi langsung bagi kurva sensitivitas anggaran derau di Bab 10. Sumber: Maggiore (2007, Bab 7 &amp; 9).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pengolahan Sinyal, Whitening, dan Matched Filtering</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menjelaskan cara mengekstraksi sinyal lemah yang tenggelam di dalam derau interferometer melalui pemutihan spektral (<em>whitening</em>), produk dalam berbobot derau, filter cocok (<em>matched filtering</em>), konstruksi bank template, serta penilaian signifikansi statistik (SNR dan FAR).</p>
-
+<summary><h2>Bab 10: Anggaran Derau (Noise Budget): Seismik, Termal, dan Kuantum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan dinding-dinding fisika fundamental yang membentuk kurva sensitivitas berbentuk huruf U pada detektor gelombang gravitasi.</p>
   <details>
-  <summary><h3>A. Struktur data deret waktu $s(t) = h(t) + n(t)$ dan <em>whitening</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami representasi data mentah detektor dan transformasi <em>whitening</em> untuk mempermudah identifikasi fitur waktu–frekuensi.</p>
-
+  <summary><h3>A. Derau Seismik dan Derau Gravitasi Newtonian (Gravity Gradient)</h3></summary>
+  <p><strong>Catatan:</strong> Batas bawah frekuensi (~1–10 Hz) akibat getaran tanah dan fluktuasi massa lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mendefinisikan sinyal terukur $s(t) = h(t) + n(t)$, menjelaskan perlunya <em>whitening</em> (pembagian domain frekuensi dengan ASD $\sqrt{S_n(f)}$), dan menafsirkan spektrogram <em>Q-transform</em>.</p>
-  <h4>Poin bahasan</h4><p>Data keluaran detektor $s(t)$ didominasi oleh derau berwarna (<em>colored noise</em>, tinggi di frekuensi rendah dan tinggi) ditambah garis spektral sempit (<em>notch lines</em>). <em>Whitening</em> meratakan spektrum derau sehingga setiap pita frekuensi memiliki varians setara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Data terputihkan domain frekuensi: $\tilde{s}_w(f) = \frac{\tilde{s}(f)}{\sqrt{S_n(f)}}$; dalam domain waktu, derau <em>white</em> memenuhi $\langle n_w(t) n_w(t')\rangle \propto \delta(t-t')$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pra-pemrosesan: (1) estimasi PSD $S_n(f)$ menggunakan metode Welch dari segmen data di sekitar kandidat kejadian; (2) lakukan filter <em>bandpass</em> (mis. $30$–$350\,\mathrm{Hz}$ untuk BBH) dan <em>notch filter</em> untuk membuang garis $60\,\mathrm{Hz}$ dan <em>violin modes</em>; (3) bagi $\tilde{s}(f)$ dengan $\sqrt{S_n(f)}$ dan transformasikan balik ke waktu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bayangkan sebuah sinyal GW150914 memiliki puncak $h \sim 10^{-21}$ pada $150\,\mathrm{Hz}$, sementara derau seismik di $10\,\mathrm{Hz}$ memiliki amplitudo $10^{-19}$. Jelaskan mengapa sebelum <em>whitening</em> sinyal tersebut sama sekali tak terlihat di grafik $s(t)$ mentah. Latihan: gambarkan secara kualitatif bagaimana bentuk kurva <em>chirp</em> muncul pada spektrogram <em>Q-transform</em> setelah <em>whitening</em>.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan fisis dan algoritmik tingkat prinsip; tidak membahas implementasi kode Python/PyCBC/GWpy baris demi baris.</p>
-  <h4>Keterkaitan</h4><p>Menjadi langkah awal wajib sebelum korelasi silang <em>matched filtering</em> pada Subbab B dan visualisasi GW150914 pada Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan <em>bandpass</em> terlalu sempit sehingga memotong bagian <em>merger/ringdown</em> sinyal, atau mengestimasi PSD tepat di atas segmen sinyal kuat sehingga menekan sinyal itu sendiri.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan mekanisme kopling derau seismik mekanis vs derau gravitasi Newtonian.</p>
+  <h4>Poin bahasan</h4><p>Spektrum getaran tanah (∝ f⁻²); redaman pendulum bertingkat (∝ f⁻²ⁿ); mengapa derau gravitasi Newtonian tak dapat diisolasi oleh suspensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>x_seis(f): perpindahan tanah (m/√Hz); derau Newtonian (NN): tarikan gravitasi langsung dari gelombang seismik/atmosfer lokal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pendulum n-tingkat di atas frekuensi resonansi f₀ menekan getaran sebesar (f₀/f)^(2n). Empat tingkat dengan f₀ = 1 Hz meredam f = 10 Hz sebesar 10⁻⁸!</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu-satunya cara mengurangi derau Newtonian secara efektif adalah membangun detektor jauh di bawah tanah (seperti 250–300 m pada Einstein Telescope) dan menguranginya lewat pemantauan seismometer. Latihan: hitung faktor redaman pada f = 20 Hz untuk suspensi 4 tingkat ber-f₀ = 1 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa pegas blade atau hidraulika HEPI secara mendetail.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan dinding kiri kurva sensitivitas LIGO dan alasan ET dibangun di bawah tanah (Bab 18). Sumber: Maggiore (2007, Bab 9); Maggiore et al. (2020, JCAP 03, 050).</p>
   </details>
-
   <details>
-  <summary><h3>B. Produk dalam berbobot derau (<em>noise-weighted inner product</em>) dan <em>matched filtering</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan korelasi optimal antara data $s(t)$ dan model <em>template</em> $h_T(t)$ ketika derau bersifat stasioner Gaussian.</p>
-
+  <summary><h3>B. Derau Termal Brownian pada Suspensi dan Lapisan Cermin</h3></summary>
+  <p><strong>Catatan:</strong> Getaran acak atomik yang diatur Teorema Fluktuasi–Disipasi pada suhu kamar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mendefinisikan produk dalam berbobot derau $(a|b)$ dan membuktikan (teorema filter optimal Wiener) bahwa <em>matched filter</em> memaksimalkan <em>signal-to-noise ratio</em> (SNR) untuk bentuk gelombang yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Untuk derau stasioner Gaussian, probabilitas logaritma (<em>log-likelihood ratio</em>) untuk keberadaan sinyal $h$ di dalam data $s$ adalah $\ln \Lambda = (s|h) - \frac{1}{2}(h|h)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$(a|b) \equiv 4\,\mathrm{Re}\int_0^\infty \frac{\tilde{a}^*(f)\,\tilde{b}(f)}{S_n(f)}\,df$; SNR optimal $\rho_{\mathrm{opt}} = \sqrt{(h|h)} = 2\left[\int_0^\infty \frac{|\tilde{h}(f)|^2}{S_n(f)}\,df\right]^{1/2}$; keluaran <em>matched filter</em> $\rho(t) = \frac{(s|h_T(t))}{\sqrt{(h_T|h_T)}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur korelasi: (1) siapkan <em>template</em> ter-normalisasi $\hat{h}_T(f) = \tilde{h}_T(f)/\sqrt{(h_T|h_T)}$; (2) kalikan $\tilde{s}^*(f)\tilde{h}_T(f)/S_n(f)$ lalu integrasikan; (3) manfaatkan FFT untuk memindai seluruh pergeseran waktu tiba $t_c$ secara serentak; (4) laporkan puncak $\rho$ yang melampaui ambang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Perkirakan penguatan SNR dari <em>matched filtering</em> dibandingkan pencarian transien sederhana: jika sinyal biner berada di pita selama $N_{\mathrm{cyc}} \sim 100$ siklus, SNR meningkat kira-kira sebanding $\sqrt{N_{\mathrm{cyc}}} \sim 10$ kali lipat! Latihan: tunjukkan bahwa untuk derau putih ($S_n(f) = S_0$ konstan), produk dalam $(a|b)$ tereduksi menjadi korelasi waktu standar dibagi $S_0/2$.</p>
-  <h4>Batas Cakupan</h4><p>Optimal secara matematis hanya bila derau benar-benar Gaussian/stasioner dan <em>template</em> tepat cocok dengan sinyal alam; ketidakcocokan fase merusak puncak SNR secara cepat.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan $S_n(f)$ dari Bab 9.A dan bentuk gelombang $\tilde{h}(f)$ dari Bab 6.E.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa <em>matched filtering</em> hanya berlaku untuk sinyal yang lebih tinggi dari derau mentah; justru kekuatannya adalah mengangkat sinyal koheren lemah di bawah kurva derau dengan koherensi fase panjang.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan ketergantungan suhu T dan faktor rugi mekanik φ pada derau termal.</p>
+  <h4>Poin bahasan</h4><p>Derau termal suspensi (serat silika); derau termal pelapis cermin (coating Brownian noise) di pita ~40–200 Hz; strategi pendinginan kriogenik.</p>
+  <h4>Definisi &amp; notasi</h4><p>S_x(f) ∝ k_B T φ / (f ω₀² m): bentuk dasar Teorema Fluktuasi–Disipasi Callen–Welton.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menurunkan √S_x(f), kurangi suhu T (kriogenik 10–20 K pada KAGRA dan ET-LF), gunakan material berugi mekanik sangat rendah (φ ≪ 1), atau perbesar ukuran berkas laser w₀.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pendinginan cermin dari 300 K ke 15 K menurunkan daya derau termal sebesar 20 kali (amplitudo √20 ≈ 4,5 kali) jika φ tetap sama! Latihan: hitung berapa faktor penurunan √S_x jika T turun dari 300 K ke 20 K dan φ turun 2 kali.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kimia deposisi lapisan Ta₂O₅/SiO₂.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alasan utama penggunaan desain ET-LF kriogenik di Bab 18. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bank <em>template</em> (<em>template bank</em>) dan metrik ketidakcocokan (<em>mismatch</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana ruang parameter massa dan spin didiskretisasi agar tidak kehilangan sinyal biner.</p>
-
+  <summary><h3>C. Derau Kuantum: Shot Noise dan Radiation Pressure Noise</h3></summary>
+  <p><strong>Catatan:</strong> Dua wajah Prinsip Ketidakpastian Heisenberg pada interferometri laser.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan konsep <em>match</em> ($\mathcal{M}$), <em>mismatch</em> ($1-\mathcal{M}$), dan syarat minimal <em>minimal match</em> (umumnya $0.97$) dalam merancang bank <em>template</em> untuk pencarian biner kompak.</p>
-  <h4>Poin bahasan</h4><p>Parameter intrinsik ($m_1, m_2, \chi_{1z}, \chi_{2z}$) mengubah fase gelombang $\Psi(f)$. Karena satu siklus pergeseran fase saja sudah merusak korelasi silang, <em>template</em> harus ditempatkan sangat rapat di daerah massa chirp kecil.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Match</em> $\mathcal{M} = \max_{t_c,\phi_c} (\hat{h}_1 | \hat{h}_2)$; kehilangan laju deteksi kira-kira $1 - \mathcal{M}^3$; untuk $\mathcal{M}_{\min} = 0.97$, kehilangan volume jangkauan hanya $\approx 9\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prinsip konstruksi bank: (1) tetapkan rentang pencarian massa dan spin; (2) definisikan metrik jarak <em>mismatch</em> di ruang parameter $\theta^i$; (3) letakkan <em>template</em> secara geometris atau stokastik agar setiap sinyal acak memiliki setidaknya satu <em>template</em> dengan $\mathcal{M} \ge 0.97$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung kehilangan volume pencarian ($\propto \text{jangkauan}^3$) jika <em>minimal match</em> diturunkan dari $0.97$ ke $0.90$ ($1 - 0.90^3 \approx 27\%$, jauh lebih merugikan!). Latihan: jelaskan mengapa biner bintang neutron ($\mathcal{M}_c \sim 1.2\,M_\odot$, ribuan siklus) membutuhkan jauh lebih banyak <em>template</em> dibanding biner lubang hitam berat ($\mathcal{M}_c \sim 30\,M_\odot$, belasan siklus).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail komputasi akselerasi GPU atau metode <em>singular value decomposition</em> (SVD) pada <em>pipeline</em> GstLAL/PyCBC.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan fase $\Psi(f)$ Bab 6.E dengan efisiensi pencarian katalog GWTC-3 (Bab 15).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa satu kurva <em>chirp</em> umum cukup untuk menangkap semua merger biner tanpa bank <em>template</em> beresolusi tinggi terhadap $\mathcal{M}_c$.</p>
-
-  <p><strong>Sumber:</strong> Creighton, J. D. E., & Anderson, W. G. (2011); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan ketergantungan daya laser P pada shot noise (∝ 1/√P) dan tekanan radiasi (∝ √P).</p>
+  <h4>Poin bahasan</h4><p>Shot noise (ketidakpastian fasa/jumlah foton, dominan frekuensi tinggi &gt; 200 Hz); radiation pressure noise (gaya balik foton ke cermin, dominan frekuensi rendah).</p>
+  <h4>Definisi &amp; notasi</h4><p>S_h,shot ∝ 1/P; S_h,RP ∝ P / (m² f⁴).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada frekuensi tertentu, meminimalkan jumlah S_h,shot + S_h,RP menghasilkan daya laser optimal P_opt dan Batas Kuantum Standar (Standard Quantum Limit, SQL).</p>
+  <h4>Contoh &amp; latihan</h4><p>Batas SQL: h_SQL(f) = √(8 ħ / (m (2πf)² L²)). Untuk cermin m = 40 kg, L = 4 km, f = 100 Hz, h_SQL ≈ 1,83×10⁻²⁴ Hz⁻¹/²! Latihan: hitung bagaimana h_SQL berubah jika massa cermin dinaikkan 4 kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Teknik squeezed light untuk menembus SQL dijelaskan ringkas pada Bab 11B.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan dinding kanan kurva sensitivitas LIGO. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pencarian tak bermodel (<em>coherent burst</em>) dan uji veto $\chi^2$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan cara membedakan sinyal astrofisika asli dari gangguan impulsif lokal (<em>glitches</em>).</p>
-
+  <summary><h3>D. Derau Gas Residual dan Sumber Derau Teknis Lainnya</h3></summary>
+  <p><strong>Catatan:</strong> Hamburan cahaya oleh molekul udara sisa serta gangguan magnetik dan garis daya listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan peran uji veto $\chi^2$ (Allen $\chi^2$) untuk menolak <em>glitch</em> instrumental ber-SNR tinggi serta metode pencarian <em>burst</em> koheren tanpa <em>template</em> untuk sinyal tak terduga.</p>
-  <h4>Poin bahasan</h4><p>Derau interferometer nyata mengandung <em>glitches</em> (kilatan singkat non-Gaussian). Sebuah <em>glitch</em> dapat memicu SNR tinggi pada <em>matched filter</em>, tetapi tidak mendistribusikan SNR tersebut sesuai profil frekuensi <em>template</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Uji $\chi^2$ membagi pita frekuensi menjadi $p$ sub-pita yang masing-masing memberi kontribusi SNR yang diharapkan $\rho/p$; statistik $\chi_r^2 = \frac{1}{2p-2}\sum_{i=1}^p |\rho_i - \rho/p|^2$ bernilai $\approx 1$ untuk sinyal asli dan $\gg 1$ untuk <em>glitch</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur verifikasi kandidat: (1) periksa <em>coincidence</em> antar-detektor dalam jendela waktu tempuh cahaya ($\Delta t \le d/c$); (2) hitung $\chi_r^2$ pada setiap detektor; (3) bentuk <em>ranking statistic</em> terboboti ulang ($\hat{\rho}$); (4) jalankan saluran pencarian <em>burst</em> (mis. cWB) untuk mendeteksi peristiwa tanpa asumsi bentuk gelombang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah <em>blip glitch</em> berdurasi $10\,\mathrm{ms}$ memicu $\rho = 12$ pada satu <em>template</em> BBH, namun seluruh daya terkonsentrasi di 2 dari 16 sub-pita $\chi^2$. Jelaskan mengapa $\chi_r^2$ akan melonjak jauh di atas 1 sehingga kandidat tersebut ditolak. Latihan: mengapa pencarian GW150914 awalnya tertangkap terlebih dahulu oleh <em>pipeline burst</em> berlatensi rendah sebelum <em>matched filtering</em> offline?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada prinsip statistik <em>veto</em> dan <em>coherent excess power</em>; tidak merinci daftar kanal sensor lingkungan (<em>auxiliary channels</em>).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab B dan menyiapkan dasar pembuktian signifikansi $5.1\sigma$ GW150914 pada Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa setiap puncak $\rho > 8$ pada satu detektor saja pasti merupakan gelombang gravitasi sejati.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa pipa lengan sepanjang kilometer harus berada pada vakum ultra-tinggi (UHV).</p>
+  <h4>Poin bahasan</h4><p>Fluktuasi indeks bias oleh molekul H₂/N₂/H₂O sisa (∝ √P_gas); garis harmonik listrik 50/60 Hz; derau violin mode kawat suspensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tekanan vakum LIGO: ~10⁻⁹ Torr (~10⁻¹² atm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika terlalu banyak molekul melintas di berkas laser, perubahan indeks bias meniru perubahan panjang ΔL acak sepanjang pipa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Volume ruang hampa pipa LIGO mencapai ~10.000 m³—salah satu sistem vakum ultra-tinggi terbesar di dunia. Latihan: sebutkan mengapa garis listrik 60 Hz (AS) dan 50 Hz (Eropa) mudah dikenali di plot ASD sebagai puncak tajam sempit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengelasan atau pemanggangan tabung baja UHV.</p>
+  <h4>Keterkaitan</h4><p>Menutup daftar derau stasioner sebelum masuk redaman dan filter data. Sumber: Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>E. Estimasi latar belakang (<em>time slides</em>) dan <em>False Alarm Rate</em> (FAR)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung seberapa jarang suatu kandidat dapat dihasilkan murni oleh kebetulan derau antar-detektor.</p>
-
+  <summary><h3>E. Membaca Kurva Sensitivitas Total (LIGO, Virgo, dan O3)</h3></summary>
+  <p><strong>Catatan:</strong> Sintesis seluruh komponen derau menjadi grafik ASD total dan konsep BNS Inspiral Range.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan metode penggeseran waktu (<em>time slides</em>) untuk mengestimasi distribusi latar belakang empiris tanpa mengasumsikan derau Gaussian sempurna, serta arti <em>False Alarm Rate</em> (FAR).</p>
-  <h4>Poin bahasan</h4><p>Dengan menggeser waktu data salah satu detektor relatif terhadap detektor lain sebesar $\Delta t_{\mathrm{slide}} \gg \tau_{\max}$ (mis. $> 10\,\mathrm{ms}$ untuk H–L), semua koinsidensi astrofisika asli hancur, sementara karakter statistik <em>glitches</em> asli tetap terjaga.</p>
-  <h4>Definisi &amp; notasi</h4><p>Nilai-p (<em>p-value</em>) $p = 1 - e^{-T_{\mathrm{obs}} \cdot \mathrm{FAR}}$; konversi ke signifikansi Gaussian (jumlah $\sigma$); untuk GW150914, $\mathrm{FAR} < 1$ per $203\,000\,\mathrm{tahun}$ ($\sigma > 5.1$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan signifikansi: (1) lakukan ribuan hingga jutaan <em>time slides</em> non-fisis; (2) hitung berapa banyak latar belakang yang memiliki <em>ranking statistic</em> $\ge$ kandidat; (3) bagi dengan total waktu latar belakang efektif untuk memperoleh FAR; (4) terapkan ambang katalog (umumnya $\mathrm{FAR} \le 1\,\mathrm{tahun}^{-1}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika suatu kandidat memiliki $\mathrm{FAR} = 10^{-4}\,\mathrm{tahun}^{-1}$ dalam periode pengamatan $T_{\mathrm{obs}} = 0.5\,\mathrm{tahun}$, hitung probabilitas alarm palsu $p \approx 5\times 10^{-5}$ ($\approx 3.9\sigma$ satu sisi). Latihan: mengapa analisis <em>time slides</em> lebih tepercaya daripada rumus probabilitas Gaussian teoretis?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan teori inferensi Bayesian penuh (<em>posterior sampling</em> MCMC/nested sampling untuk parameter biner hanya diperkenalkan konseptual di Bab 11–12).</p>
-  <h4>Keterkaitan</h4><p>Menutup blok metode deteksi (Bab 8–10) dengan kriteria statistik ketat yang dipakai pada GW150914 (Bab 11) dan GWTC-3 (Bab 15).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan SNR = 8 secara otomatis dengan signifikansi $8\sigma$, padahal akibat <em>trial factor</em> jutaan <em>template</em> dan <em>glitch</em> non-Gaussian, ambang SNR = 8 sering kali hanya memiliki FAR beberapa kali per tahun.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan jangkauan jarak BNS (BNS range) sebagai metrik tunggal performa detektor.</p>
+  <h4>Poin bahasan</h4><p>Penjumlahan kuadratur S_total(f) = ∑ S_i(f); pita optimal ~40–400 Hz; pengertian BNS range (jarak rata-rata langit SNR = 8 untuk BNS 1,4+1,4 M☉).</p>
+  <h4>Definisi &amp; notasi</h4><p>D_BNS: BNS inspiral range (Mpc); horizon distance ≈ 2,26 × D_BNS.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari O1 ke O3, BNS range LIGO meningkat dari ~70–80 Mpc ke ~110–140 Mpc, sehingga volume ruang yang dipantau meningkat lebih dari (130/75)³ ≈ 5 kali lipat!</p>
+  <h4>Contoh &amp; latihan</h4><p>Horizon distance untuk BBH bermassa total 65 M☉ jauh lebih besar (&gt; 1 Gpc) daripada BNS karena amplitudo GW sebanding dengan ℳ_c^(5/6). Latihan: jika D_BNS naik dari 100 Mpc ke 160 Mpc, berapa faktor peningkatan laju deteksi tahunan?</p>
+  <h4>Batas Cakupan</h4><p>BNS range tidak sama persis dengan jarak maksimum ke arah zenit (horizon distance).</p>
+  <h4>Keterkaitan</h4><p>Acuan untuk memahami lonjakan jumlah deteksi GWTC-3 (Bab 14). Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Deteksi Langsung Pertama: Anatomi GW150914</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedah peristiwa bersejarah GW150914 (14 September 2015) dari kurva regangan kedua detektor LIGO hingga verifikasi parameter massa, energi terpancar, luminositas puncak, serta pengamatan fase <em>inspiral–merger–ringdown</em> (IMR).</p>
-
+<summary><h2>Bab 11: Strategi Redaman Derau dan Kalibrasi Regangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas metode fisika untuk menekan derau non-stasioner (glitch), menembus batas kuantum, dan memastikan akurasi kalibrasi regangan h(t).</p>
   <details>
-  <summary><h3>A. Kronologi deteksi GW150914 dan koinsidensi Hanford–Livingston</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan catatan waktu, selisih waktu tiba $\Delta t \approx 6.9\,\mathrm{ms}$, dan kesamaan morfologi gelombang di kedua situs.</p>
-
+  <summary><h3>A. Pemisahan Derau Stasioner vs Transien (Glitches)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa lonjakan singkat tak terduga bisa menyamar menjadi sinyalmerger lubang hitam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan jalannya deteksi GW150914 pada 14 September 2015 pukul 09:50:45 UTC oleh LIGO Livingston dan LIGO Hanford beserta arti fisik selisih waktu tiba $6.9\,\mathrm{ms}$ dan kebalikan tanda fase.</p>
-  <h4>Poin bahasan</h4><p>Sinyal tiba pertama kali di Livingston (L1) lalu $6.9\,\mathrm{ms}$ kemudian di Hanford (H1) (kurang dari $\tau_{\max} = 10.0\,\mathrm{ms}$). Sinyal terekam di pita $35$–$250\,\mathrm{Hz}$ selama $\sim 0.2\,\mathrm{s}$ dengan puncak regangan $h \approx 1.0\times 10^{-21}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jaringan SNR tergabung $\rho_{\mathrm{net}} \approx 24$ (dari $\rho_{\mathrm{H1}}$ dan $\rho_{\mathrm{L1}}$); selisih waktu tiba membatasi sudut terhadap sumbu penghubung H1–L1 melalui $\cos\theta = \frac{c\Delta t}{d_{\mathrm{HL}}} \approx \frac{6.9}{10.0} \approx 0.69$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi langsung: (1) geser waktu data Livingston maju $+6.9\,\mathrm{ms}$; (2) balikkan tanda amplitudo ($-1$) karena orientasi kedua lengan H1 dan L1 diputar $\approx 90^\circ$; (3) tumpuk kedua kurva terputihkan dan verifikasi kesesuaian fase selama 8 siklus terakhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari $\cos\theta \approx 0.69$, hitung sudut polar terhadap garis penghubung H1–L1 ($\theta \approx 46^\circ$), yang membentuk sebuah lingkaran besar di langit sebelum pembatasan pola antena. Latihan: mengapa sinyal terdeteksi terlebih dahulu di Livingston (Louisiana) dan bukan di Hanford (Washington)?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada anatomi fisis sinyal dan verifikasi lintas situs; tidak membahas sejarah manajemen kolaborasi atau prosedur <em>blind injection</em> terdahulu secara panjang.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan secara nyata konsep Bab 8 (respons lengan), Bab 10 (<em>whitening</em> dan FAR), dan menyiapkan dasar triangulasi langit pada Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa hanya ada satu detektor LIGO yang aktif saat GW150914, atau lupa mengapa data H1 harus dibalik tandanya saat ditumpuk di atas data L1.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan derau Gaussian stasioner dan glitch serta peran saluran pemantau lingkungan.</p>
+  <h4>Poin bahasan</h4><p>Contoh glitch: blip, scattered light, whistle; koinsidensi waktu antar detektor; kanal veto lingkungan (seismometer, magnetometri, mikrofon).</p>
+  <h4>Definisi &amp; notasi</h4><p>Glitch: transien non-Gaussian berdurasi milidetik–detik yang hanya muncul lokal di satu detektor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sinyal astrofisika sejati wajib lolos syarat waktu tempuh cahaya antar-lokasi (maks. ~10 ms antara Hanford dan Livingston) dan konsisten bentuk gelombangnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada GW170817, muncul glitch sangat kuat di LIGO-Livingston ~1,1 detik sebelum merger; glitch itu berhasil dipotong (subtracted) secara presisi sebelum estimasi parameter! Latihan: hitung selisih waktu tempuh cahaya maksimum antara dua detektor berjarak garis lurus 3002 km.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci kode algoritma Omicron atau Gravity Spy.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat bagi keandalan deteksi GW150914 dan GW170817 di Bab 13 dan 15. Sumber: Abbott et al. (2017a, PRL 119, 161101); LIGO–Virgo–KAGRA (2021).</p>
   </details>
-
   <details>
-  <summary><h3>B. Tiga fase bentuk gelombang: <em>inspiral</em>, <em>merger</em>, dan <em>ringdown</em> (IMR)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis perubahan morfologi amplitudo dan frekuensi GW150914 melalui tiga rezim fisika berbeda.</p>
-
+  <summary><h3>B. Cahaya Terperas Kuantum (Frequency-Dependent Squeezing)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan optik kuantum untuk menekan shot noise sekaligus radiation pressure noise.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membedakan fase <em>inspiral</em> (evolusi adiabatik pasca-Newtonian), <em>merger</em> (tabrakan non-linear penuh yang dimodelkan relativitas numerik), dan <em>ringdown</em> (osilasi teredam <em>quasinormal mode</em> lubang hitam akhir).</p>
-  <h4>Poin bahasan</h4><p>Sepanjang $0.2\,\mathrm{s}$ sinyal GW150914, frekuensi menyapu naik dari $35\,\mathrm{Hz}$ ke puncak sekitar $250\,\mathrm{Hz}$ sebelum meluruh eksponensial sebagai gelombang sinus teredam (QNM dominan $l=2, m=2$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Estimasi kecepatan relatif puncak $v/c \sim \left(\frac{\pi G M f}{c^3}\right)^{1/3} \approx 0.6$ pada separasi $R \sim 350\,\mathrm{km}$ (sekitar 2 kali jari-jari Schwarzschild total); energi puncak terjadi saat merger.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Peta metode perhitungan per fase: (1) <em>inspiral</em> $\to$ ekspansi <em>post-Newtonian</em> (Bab 6 diperluas); (2) <em>merger</em> $\to$ simulasi relativitas numerik (NR); (3) <em>ringdown</em> $\to$ teori perturbasi lubang hitam Kerr (QNM: frekuensi $f_{\mathrm{QNM}}$ dan waktu redam $\tau_{\mathrm{QNM}}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Gunakan frekuensi puncak $f \approx 250\,\mathrm{Hz}$ sebagai perkiraan orde besaran $f_{\mathrm{QNM}}$ untuk memeriksa apakah massa total sisa $M_f \approx 62\,M_\odot$ konsisten dengan skala $c^3/(GM_f)$. Latihan: jelaskan mengapa kedua benda dalam GW150914 tidak mungkin merupakan bintang neutron (radius bintang neutron $\sim 12\,\mathrm{km}$ tidak cukup padat untuk mencapai $M \sim 65\,M_\odot$ dalam $R \sim 350\,\mathrm{km}$ tanpa menjadi lubang hitam).</p>
-  <h4>Batas Cakupan</h4><p>Penurunan persamaan Teukolsky untuk <em>quasinormal modes</em> berada di luar cakupan (merujuk ke konteks Buku 44 dan Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas validitas rumus kuadrupol Bab 4–6 dengan dinamika horizon dinamis GW150914.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa rumus kuadrupol Newtonian Bab 6 berlaku eksak hingga puncak gelombang GW150914 tanpa koreksi relativitas numerik.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan prinsip penekanan ketidakpastian kuadratur fasa atau amplitudo pada cahaya laser.</p>
+  <h4>Poin bahasan</h4><p>Keadaan vakum terperas (squeezed vacuum); kompromi ketidakpastian Heisenberg ΔX ΔP ≥ ħ/2; rongga filter panjang untuk rotasi sudut squeezing bergantung frekuensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Squeezing dalam dB: pengurangan variansi derau (misal 3 dB ≈ penurunan variansi 2× atau amplitudo √2×).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada frekuensi tinggi, peras kuadratur fasa untuk menekan shot noise; pada frekuensi rendah, putar elips squeezing untuk menekan radiation pressure noise.</p>
+  <h4>Contoh &amp; latihan</h4><p>Injeksi cahaya terperas pada LIGO O3 meningkatkan jangkauan deteksi BNS sekitar ~15%, menambah laju deteksi kosmik hampir ~50%! Latihan: hitung peningkatan volume deteksi jika sensitivitas jarak meningkat 15%.</p>
+  <h4>Batas Cakupan</h4><p>Hanya konsep fisis; tidak membahas sintesis kristal nonlinier PPKTP.</p>
+  <h4>Keterkaitan</h4><p>Teknologi kunci yang juga diwajibkan untuk Einstein Telescope (Bab 18). Sumber: Maggiore et al. (2020, JCAP 03, 050); Maggiore (2007, Bab 9).</p>
   </details>
-
   <details>
-  <summary><h3>C. Estimasi massa, energi yang diradiasikan, dan luminositas puncak</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan hasil inferensi parameter GW150914 dan memverifikasi neraca energi Einstein $E = \Delta M c^2$.</p>
-
+  <summary><h3>C. Koinsidensi Multi-Detektor dan Pengujian Jarak Waktu</h3></summary>
+  <p><strong>Catatan:</strong> Cara memanfaatkan banyak interferometer yang terpisah ribuan kilometer untuk membunuh alarm palsu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan massa komponen awal ($m_1 \approx 36\,M_\odot$, $m_2 \approx 29\,M_\odot$), massa akhir ($M_f \approx 62\,M_\odot$), energi terpancar ($\approx 3.0\,M_\odot c^2$), jarak luminositas ($\approx 410\,\mathrm{Mpc}$), dan luminositas puncak.</p>
-  <h4>Poin bahasan</h4><p>Massa yang diradiasikan $\Delta M = (m_1 + m_2) - M_f \approx 3.0\,M_\odot$ diubah seluruhnya menjadi energi gelombang gravitasi dalam waktu sekitar $0.1\,\mathrm{s}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$E_{\mathrm{rad}} \approx 3.0\,M_\odot c^2 \approx 5.4\times 10^{47}\,\mathrm{J}$; luminositas puncak $L_{\mathrm{peak}} \approx 3.6\times 10^{49}\,\mathrm{W} \approx 200\,M_\odot c^2\,\mathrm{s}^{-1}$ (sekitar $10^{-3}$ luminositas Planck $L_{\mathrm{P}} = c^5/G$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pemeriksaan fisika: (1) pastikan neraca massa memenuhi $(m_1 + m_2) - M_f = E_{\mathrm{rad}}/c^2$; (2) bandingkan $L_{\mathrm{peak}}$ terhadap luminositas gabungan seluruh bintang di alam semesta teramati ($\sim 10^{45}$–$10^{46}\,\mathrm{W}$); (3) periksa <em>redshift</em> kosmologis $z \approx 0.09$ antara kerangka sumber dan detektor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi $3.0\,M_\odot c^2$ dalam Joule: $3.0 \times 1.989\times 10^{30} \times (2.998\times 10^8)^2 \approx 5.36\times 10^{47}\,\mathrm{J}$. Latihan: hitung perbandingan $L_{\mathrm{peak}}$ terhadap luminositas Matahari ($L_\odot = 3.828\times 10^{26}\,\mathrm{W}$).</p>
-  <h4>Batas Cakupan</h4><p>Parameter yang dikutip adalah nilai median standar dari publikasi penemuan Abbott et al. (2016) beserta konteks rentang ketidakpastian tipikal.</p>
-  <h4>Keterkaitan</h4><p>Membandingkan luminositas puncak ekstrem dengan estimasi skala Planck di Bab 1.C dan rumus fluks Isaacson Bab 5.C.</p>
-  <h4>Kesalahan umum</h4><p>Lupa membedakan massa kerangka detektor $M^{\mathrm{det}} = (1+z)M^{\mathrm{src}}$ dari massa kerangka sumber intrinsik $M^{\mathrm{src}}$ saat membandingkan dengan teori bintang.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jendela koinsidensi waktu dan tingkat alarm palsu (FAR) dari pergeseran waktu tak-fisis (time slides).</p>
+  <h4>Poin bahasan</h4><p>Metode time slides (&gt; 100 ms); triangulasi waktu kedatangan untuk lokalisasi langit; konsistensi polarisasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>FAR (False Alarm Rate): laju rata-rata derau meniru sinyal sejati (satuan tahun⁻¹).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika dua detektor berjarak D, beda waktu maksimum adalah Δt_max = D/c. Geser data satu detektor &gt; Δt_max untuk mengukur latar murni alarm palsu secara empiris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada GW150914, L1 (Livingston) mendeteksi sinyal ~6,9 ms lebih awal dari H1 (Hanford), jauh di dalam batas maksimum ~10,0 ms! Latihan: hitung Δt_max antara LIGO-Livingston dan Virgo (jarak garis lurus ~7900 km).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas jaringan penuh 5 detektor di masa depan.</p>
+  <h4>Keterkaitan</h4><p>Konsep inti verifikasi signifikansi statistik GW150914 (Bab 13). Sumber: Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji konsistensi <em>inspiral–merger–ringdown</em> (IMR) pada GW150914</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami bagaimana satu sinyal biner lubang hitam menguji teori relativitas umum di rezim medan sangat kuat.</p>
-
+  <summary><h3>D. Kalibrasi Regangan dengan Photon Calibrator (PCal)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana memastikan pembacaan h = 10⁻²¹ benar-benar akurat dan bebas bias skala jarak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan uji konsistensi IMR (membandingkan prediksi massa akhir $M_f$ dan spin akhir $a_f$ dari bagian <em>inspiral</em> versus pengukuran independen dari <em>merger–ringdown</em>) serta batas atas massa graviton.</p>
-  <h4>Poin bahasan</h4><p>Jika relativitas umum benar, pasangan $(M_f, a_f)$ yang dihitung dari bagian frekuensi rendah (<em>inspiral</em>, $f < 132\,\mathrm{Hz}$) melalui relativitas numerik harus tumpang tindih dengan $(M_f, a_f)$ dari bagian frekuensi tinggi (<em>ringdown</em>, $f > 132\,\mathrm{Hz}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih relatif $\Delta M_f/\bar{M}_f$ dan $\Delta a_f/\bar{a}_f$ konsisten dengan $(0,0)$ dalam batas kredibilitas 90%; batas atas massa graviton awal dari ketiadaan dispersi fase: $m_g \le 1.2\times 10^{-22}\,\mathrm{eV}/c^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji konsistensi: (1) bagi analisis sinyal pada frekuensi potong $f_c = 132\,\mathrm{Hz}$; (2) lakukan inferensi parameter terpisah pada tiap bagian; (3) bandingkan distribusi posterior pada bidang $(M_f, a_f)$; (4) uji deviasi koefisien fase <em>post-Newtonian</em> ($\delta\hat{\phi}_i = 0$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan secara kualitatif mengapa ketiadaan dispersi (<em>frequency-dependent delay</em>) pada sinyal GW150914 yang menempuh perjalanan $1.3\,\mathrm{miliar}$ tahun cahaya memungkinkan penentuan batas atas ketat pada massa graviton $m_g$. Latihan: mengapa sinyal bermassa kecil dengan banyak siklus lebih kuat membatasi koefisien PN rendah dibandingkan GW150914?</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan tingkat peristiwa tunggal; uji gabungan dari puluhan peristiwa dan pengujian polarisasi ekstra dibahas lengkap di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan transisi dari konfirmasi keberadaan GW ke pengujian GR medan kuat (diperluas ke GWTC-3 di Bab 15 dan Buku 55).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa GW150914 hanya membuktikan keberadaan gelombang gravitasi tanpa menguji validitas prediksi non-linear merger lubang hitam dalam GR.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan prinsip Photon Calibrator yang mendorong cermin menggunakan tekanan radiasi laser bantu.</p>
+  <h4>Poin bahasan</h4><p>Kaitan langsung ketidakpastian kalibrasi amplitudo terhadap galat jarak luminositas d_L dan H₀; garis kalibrasi sinusoidal.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_rad = 2 P_aux cos θ / c: gaya dorong foton terpantul dari laser kalibrasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kirim berkas laser bantu termodulasi pada frekuensi tertentu ke cermin uji, lalu bandingkan perpindahan teoretis Δx = F_rad / (m ω²) terhadap keluaran interferometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketelitian kalibrasi amplitudo LIGO mencapai ~2–5%, menjamin galat sistematis pengukuran jarak d_L (seperti H₀ dari GW170817) tetap sangat kecil. Latihan: hitung besar gaya dorong radiasi dari laser P_aux = 1 W yang dipantulkan tegak lurus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur kalibrasi elektronik kumparan magnet.</p>
+  <h4>Keterkaitan</h4><p>Menjamin validitas jarak kosmik pada Bab 16. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
   <details>
-  <summary><h3>E. Keterbatasan lokalisasi langit dua detektor pada GW150914</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengilustrasikan mengapa jaringan hanya dua situs (H1 dan L1) menghasilkan area ketidakpastian langit sangat lebar.</p>
-
+  <summary><h3>E. Data Release Publik dan Konsep GWOSC</h3></summary>
+  <p><strong>Catatan:</strong> Keterbukaan sains: bagaimana data regangan terkalibrasi tersedia bagi seluruh peneliti dunia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan secara geometris mengapa GW150914 hanya terlokalisasi dalam busur sabit sebesar ratusan derajat persegi ($\sim 600\,\mathrm{deg}^2$, 90% kredibilitas) sehingga menyulitkan pencarian <em>follow-up</em> teleskop optik.</p>
-  <h4>Poin bahasan</h4><p>Dua detektor hanya memberikan satu selisih waktu tiba $\Delta t_{12}$, yang mendefinisikan satu cincin di bola langit. Informasi rasio amplitudo dan pola antena hanya memangkas cincin menjadi satu atau dua busur sabit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Area lokalisasi GW150914 $\approx 600\,\mathrm{deg}^2$ ($\sim 1.5\%$ seluruh bola langit $41\,253\,\mathrm{deg}^2$); tidak ditemukan pasangan elektromagnetik terkonfirmasi (sesuai ekspektasi merger BBH di ruang hampa).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa geometri: (1) satu pasang detektor $\to$ 1 lingkaran; (2) dua pasang independen (3 detektor) $\to$ perpotongan dua lingkaran (2 titik simetri cermin); (3) tambahkan perbedaan amplitudo/fase polarisasi $\to$ memilih satu wilayah langit kecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung berapa banyak bidang pandang teleskop optik selebar $1\,\mathrm{deg}^2$ yang dibutuhkan untuk memindai $600\,\mathrm{deg}^2$ dibandingkan $28\,\mathrm{deg}^2$ (GW170817 dengan 3 detektor!). Latihan: jelaskan mengapa orientasi lengan Virgo yang berbeda membantu mempersempit area langit meski SNR Virgo lebih kecil.</p>
-  <h4>Batas Cakupan</h4><p>Pengenalan kualitatif sebagai jembatan menuju perhitungan triangulasi formal di Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan motivasi kuat bagi masuknya Virgo ke jaringan LIGO–Virgo pada tahun 2017 (Bab 12 dan GW170817 di Bab 13).</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa kegagalan menemukan cahaya dari GW150914 disebabkan karena LIGO tidak cukup sensitif, padahal secara astrofisika merger BBH hampir tidak memancarkan foton dan area $600\,\mathrm{deg}^2$ terlalu lebar.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016); Abbott, B. P., et al. (2017a).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi jenis produk data GWOSC (time-series h(t), katalog parameter posterior, saluran kualitas data).</p>
+  <h4>Poin bahasan</h4><p>Format data 4 kHz dan 16 kHz; segmen sains vs bitmask kualitas data; reproduksibilitas ilmiah.</p>
+  <h4>Definisi &amp; notasi</h4><p>GWOSC: Gravitational Wave Open Science Center.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah standar analisis publik: (1) unduh data h(t) di sekitar waktu GPS event, (2) periksa bitmask kualitas, (3) hitung PSD, (4) terapkan whitening dan bandpass.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh data mentah GW150914, GW170817, dan katalog GWTC-3 dapat diunduh serta dianalisis ulang secara independen oleh mahasiswa maupun peneliti. Latihan: hitung rentang Nyquist untuk data sampling 4096 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyajikan tutorial sintaks kode Python lengkap (lihat panduan pemrograman terkait).</p>
+  <h4>Keterkaitan</h4><p>Mendukung pendekatan reproduksibilitas saat masuk pengolahan sinyal Bab 12. Sumber: LIGO–Virgo–KAGRA (2021, O3b Catalog).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Rekonstruksi pita $35$–$350\,\mathrm{Hz}$ dan evaluasi signifikansi $5.1\sigma$ GW150914</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedah langkah verifikasi statistik dan konsistensi bentuk gelombang GW150914 di antara hasil <em>burst</em> tanpa model dan <em>matched filtering</em> ber-<em>template</em>.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana kolaborasi LIGO–Virgo memverifikasi GW150914 sebagai deteksi pertama berkekuatan $5.1\sigma$ melalui perbandingan dua jalur pencarian independen dan rekonstruksi pita $35$–$350\,\mathrm{Hz}$.</p>
-  <h4>Poin bahasan</h4><p>Alasan pemilihan pita filter <em>bandpass</em> $35$–$350\,\mathrm{Hz}$ untuk menonjolkan 8 siklus terakhir GW150914; kesesuaian antara rekonstruksi <em>wavelet</em> tak bermodel (cWB) dan gelombang <em>template</em> relativitas numerik GR; evaluasi <em>False Alarm Rate</em> melalui 203.000 tahun ekuivalen <em>time slides</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pita <em>bandpass</em> $[f_{\mathrm{low}}, f_{\mathrm{high}}] = [35, 350]\,\mathrm{Hz}$; batas signifikansi $p$-value $&lt; 2\times 10^{-7}$ ($\sigma &gt; 5.1$); residu perbedaan bentuk gelombang $\Delta h(t) = h_{\mathrm{rec}}(t) - h_{\mathrm{NR}}(t)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lintas saluran: (1) jalankan filter <em>whitening</em> dan <em>bandpass</em> $35$–$350\,\mathrm{Hz}$ pada H1 dan L1; (2) bandingkan hasil rekonstruksi tak bermodel dengan <em>template</em> GR terbaik; (3) periksa konsistensi $\mathrm{FAR} &lt; 1$ per $203\,000\,\mathrm{tahun}$ dari penggeseran waktu latar belakang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sebuah kandidat memiliki $\mathrm{FAR} &lt; 4.9\times 10^{-6}\,\mathrm{tahun}^{-1}$ dalam durasi data koinsiden $T_{\mathrm{obs}} = 16\,\mathrm{hari} \approx 0.0438\,\mathrm{tahun}$, hitung batas atas $p = 1 - e^{-\mathrm{FAR}\cdot T_{\mathrm{obs}}} \approx 2.1\times 10^{-7}$ (sepadan dengan signifikansi Gaussian satu sisi $&gt; 5.1\sigma$). Latihan: jelaskan mengapa kecocokan antara metode tak bermodel (tanpa asumsi GR) dan <em>matched filtering</em> sangat penting untuk menyingkirkan bias <em>confirmation</em>.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada metodologi verifikasi statistik GW150914; rincian konstruksi uji <em>time slides</em> umum sudah dijelaskan pada Bab 10.E.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan <em>whitening</em> dan FAR Bab 10 dengan anatomi GW150914 (Bab 11.A–E) sebelum melangkah ke triangulasi jaringan Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa angka $5.1\sigma$ dihitung langsung dari rasio SNR puncak tunggal $\rho_{\mathrm{net}} \approx 24$, padahal angka tersebut berasal dari distribusi latar belakang empiris <em>time slides</em> yang memuat <em>glitches</em> non-Gaussian.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016).</p>
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Lokalisasi Langit, Triangulasi, dan Degenerasi Jarak–Inklinasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan fisika geometris dan statistik penentuan posisi sumber 3D di ruang angkasa menggunakan jaringan multi-detektor (LIGO–Virgo–KAGRA), sekaligus membedah degenerasi fundamental $d_L$–$\cos\iota$.</p>
-
+<summary><h2>Bab 12: Ekstraksi Sinyal: Matched Filtering, Whitening, dan Rasio Sinyal-Derau</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa sinyal lemah seperti GW151226 yang terkubur di bawah derau dapat ditarik keluar secara presisi melalui teori probabilitas.</p>
   <details>
-  <summary><h3>A. Triangulasi waktu tiba pada jaringan tiga dan empat detektor</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan ketergantungan posisi sudut sumber terhadap perbedaan waktu tiba $\Delta t_{ij}$ dan galat waktu $\sigma_t$.</p>
-
+  <summary><h3>A. Pemutihan Spektrum (Whitening) dan Filter Bandpass</h3></summary>
+  <p><strong>Catatan:</strong> Menyetarakan kontribusi seluruh frekuensi agar bentuk gelombang chirp terlihat oleh mata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan prinsip triangulasi gelombang gravitasi dan menghitung skala resolusi sudut $\Delta\theta$ sebagai fungsi panjang garis dasar $d_{ij}$, SNR, dan lebar pita efektif $\sigma_f$.</p>
-  <h4>Poin bahasan</h4><p>Ketidakpastian penentuan waktu tiba pada satu detektor memenuhi batas Cramér–Rao: $\sigma_t = \frac{1}{2\pi \rho \sigma_f}$; lebar pita efektif $\sigma_f$ bergantung pada distribusi daya sinyal terhadap kurva $S_n(f)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta t_{ij} = \frac{(\mathbf{r}_i - \mathbf{r}_j)\cdot \hat{\mathbf{n}}}{c}$; resolusi sudut satu dimensi $\Delta\theta \approx \frac{c\,\sigma_t}{d_{ij}\sin\alpha}$ dengan $\alpha$ sudut antara arah sumber dan garis dasar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi presisi: (1) hitung $\sigma_t$ untuk setiap detektor dari $\rho$ dan $\sigma_f$; (2) gabungkan selisih waktu dua garis dasar independen (mis. H–L dan L–V); (3) perhatikan penurunan resolusi bila sumber sejajar garis dasar ($\sin\alpha \to 0$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk detektor dengan $\rho = 15$ dan $\sigma_f = 100\,\mathrm{Hz}$, hitung $\sigma_t = \frac{1}{2\pi \cdot 15 \cdot 100} \approx 0.11\,\mathrm{ms}$. Pada garis dasar $d = 7000\,\mathrm{km}$ dan $\sin\alpha = 1$, hitung resolusi sudut $\Delta\theta \approx \frac{3\times 10^8 \cdot 1.1\times 10^{-4}}{7\times 10^6} \approx 0.0047\,\mathrm{rad} \approx 0.27^\circ$. Latihan: hitung bagaimana penambahan detektor keempat (KAGRA) memecah simetri bidang segitiga H–L–V.</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi batas Cramér–Rao berlaku optimal pada SNR tinggi ($\rho \gtrsim 10$); pada SNR rendah ekor distribusi menjadi non-Gaussian.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.E dan menjelaskan keberhasilan lokalisasi $28\,\mathrm{deg}^2$ GW170817 pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa ketelitian penentuan posisi sudut ditentukan semata oleh panjang lengan interferometer $L$, padahal faktor penentunya adalah garis dasar antar-situs $d_{ij} \sim 3000$–$10\,000\,\mathrm{km}$.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2018); Abbott, B. P., et al. (2017a).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan cara kerja whitening h̃_w(f) = h̃(f)/√S_n(f) dan mengapa bandpass 30–350 Hz dipakai pada visualisasi GW150914.</p>
+  <h4>Poin bahasan</h4><p>Dominasi derau seismik frekuensi rendah menyembunyikan sinyal mentah; pembagian oleh ASD √S_n(f); filter notch untuk garis listrik 60/120/180 Hz.</p>
+  <h4>Definisi &amp; notasi</h4><p>h̃_w(f) = h̃(f) / √S_n(f): sinyal yang telah diputihkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelah dibagi ASD, seluruh pita frekuensi memiliki daya derau yang sama rata sehingga sinyal astrofisika terfokus kuat di pita sensitivitas terbaik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam data mentah LIGO, amplitudo derau frekuensi rendah bisa 10.000 kali lebih besar daripada sinyal GW150914; setelah whitening dan bandpass, gelombang chirp langsung tampak jelas! Latihan: jelaskan efek buruk jika bandpass terlalu sempit (misal 100–120 Hz).</p>
+  <h4>Batas Cakupan</h4><p>Whitening hanya untuk prapemrosesan/visualisasi; estimasi parameter memakai likelihood penuh.</p>
+  <h4>Keterkaitan</h4><p>Langkah pertama sebelum korelasi template di subbab B–C. Sumber: Maggiore (2007, Bab 7); Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
   <details>
-  <summary><h3>B. Koherensi fase dan perbedaan polarisasi antar-situs</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan mengapa informasi amplitudo dan fase pada tiap detektor mempertajam lokalisasi melampaui triangulasi waktu semata.</p>
-
+  <summary><h3>B. Inner Product Berbobot Derau dan Rasio Sinyal-Derau (SNR)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan ukuran kesesuaian optimal antara data s(t) dan template h(t).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan cara jaringan multi-detektor menggunakan perbedaan fungsi pola antena $(F_+^{(k)}, F_\times^{(k)})$ untuk memecah ambiguitas lokasi langit dan mengekstrak kedua polarisasi $h_+$ dan $h_\times$.</p>
-  <h4>Poin bahasan</h4><p>Setiap detektor $k$ mengukur kombinasi linear $s_k(t) = F_+^{(k)} h_+(t-\tau_k) + F_\times^{(k)} h_\times(t-\tau_k) + n_k(t)$. Karena Bumi melengkung, detektor di benua berbeda memiliki orientasi bidang yang berbeda pula.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengan minimal 3 detektor non-segaris yang tidak sejajar orientasi lengannya, matriks pola antena dapat diinversi untuk memisahkan $h_+$ dan $h_\times$ dari arah langit yang dipilih.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur inferensi koheren: (1) uji hipotesis arah langit $(\alpha, \delta)$; (2) untuk tiap titik langit, hitung jeda waktu $\tau_k$ dan $(F_+^{(k)}, F_\times^{(k)})$; (3) evaluasi kecocokan fase dan rasio amplitudo di seluruh jaringan secara simultan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada peristiwa GW170817, sinyal berada sangat dekat dengan titik mati (<em>blind spot</em>) detektor Virgo. Jelaskan mengapa ketidakdeteksian (<em>non-detection</em> atau sinyal lemah) di Virgo justru secara luar biasa memangkas wilayah lokalisasi langit menjadi hanya $28\,\mathrm{deg}^2$! Latihan: mengapa dua detektor sejajar sempurna tidak dapat memisahkan polarisasi $h_+$ dan $h_\times$?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada prinsip fisis koherensi jaringan; rincian algoritma pemetaan <em>BAYESTAR</em> dan <em>LALInference</em> tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan rumus pola antena Bab 8.B dan mendasari uji polarisasi ekstra di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa detektor yang merekam SNR rendah tidak berguna untuk lokalisasi langit, padahal informasi batas atas amplitudonya sangat efektif mengeliminasi lokasi palsu.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017a); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menginterpretasikan inner product berbobot derau (a|b) dan SNR optimal ρ_opt.</p>
+  <h4>Poin bahasan</h4><p>Korelasi domain frekuensi dibobot 1/S_n(f); penguatan SNR proporsional terhadap √N_siklus; alasan sinyal panjang BNS (GW170817) mencapai SNR tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>(a|b) = 4 Re ∫_0^∞ [ã*(f) b̃(f) / S_n(f)] df; ρ_opt = √(h|h).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sinyal dengan banyak siklus N_siklus di pita sensitif, SNR meningkat kira-kira ρ ∝ √(N_siklus) × (amplitudo/derau sesaat).</p>
+  <h4>Contoh &amp; latihan</h4><p>GW151226 memiliki amplitudo sesaat lebih kecil dari derau, tetapi karena bertahan ~1 detik (~55 siklus) di pita LIGO, matched filtering mengangkat SNR-nya ke ~13! Latihan: hitung kenaikan SNR jika jumlah siklus bertambah 4 kali pada amplitudo sama.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan derau stasioner Gaussian.</p>
+  <h4>Keterkaitan</h4><p>Menjadi inti algoritma pencarian matched filtering di subbab C. Sumber: Maggiore (2007, Bab 7); Abbott et al. (2016b, PRL 116, 241103).</p>
   </details>
-
   <details>
-  <summary><h3>C. Degenerasi jarak luminositas $d_L$ dan sudut inklinasi $\iota$</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedah sumber ketidakpastian terbesar dalam pengukuran jarak gelombang gravitasi dan konstanta Hubble $H_0$.</p>
-
+  <summary><h3>C. Konstruksi Template Bank dan Kecocokan Fasa (Match)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana jutaan bentuk gelombang diuji terhadap data tanpa melewatkan satu pun sistem biner.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan korelasi kuat antara jarak luminositas $d_L$ dan kosinus sudut inklinasi $\cos\iota$ pada amplitudo mode kuadrupol dominan $(l=2, |m|=2)$.</p>
-  <h4>Poin bahasan</h4><p>Dari Subbab 4.E, amplitudo polarisasi bergantung pada kombinasi $\frac{1+\cos^2\iota}{2 d_L}$ (untuk $h_+$) dan $\frac{\cos\iota}{d_L}$ (untuk $h_\times$). Dekat tampak muka ($\iota \approx 0$ atau $\pi$), kedua koefisien bernilai hampir sama ($\approx \pm 1/d_L$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $\iota \ll 1$, $\frac{1+\cos^2\iota}{2} \approx 1 - \frac{\iota^2}{2}$ dan $\cos\iota \approx 1 - \frac{\iota^2}{2}$; akibatnya peningkatan jarak $d_L$ dapat dikompensasi dengan memutar sumber lebih menghadap pengamat ($\iota \to 0$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis statistik: (1) periksa korelasi berbentuk 'pisang' (<em>banana shape</em>) di bidang posterior $(d_L, \cos\iota)$; (2) identifikasi bahwa ketidakpastian pengukuran $d_L$ tanpa informasi polarisasi penuh sering mencapai $20$–$40\%$; (3) evaluasi dua cara memecah degenerasi (mode harmonik tinggi dan pengamatan <em>afterglow</em> jet EM).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih amplitudo $h_+$ antara biner <em>face-on</em> ($\iota = 0$) pada jarak $d_L = 40\,\mathrm{Mpc}$ versus biner miring ($\iota = 60^\circ$, $\cos\iota = 0.5$) pada jarak $d_L = 25\,\mathrm{Mpc}$: $\frac{1+1}{2\cdot 40} = 0.025\,\mathrm{Mpc}^{-1}$ dan $\frac{1+0.25}{2\cdot 25} = 0.025\,\mathrm{Mpc}^{-1}$ (identik!). Latihan: mengapa efek ini menjadi sumber galat sistematik utama dalam pengukuran $H_0$ pada GW170817?</p>
-  <h4>Batas Cakupan</h4><p>Hanya membedah mode kuadrupol dominan $(2,2)$; efek presesi spin dan mode $(3,3)$ dirujuk secara ringkas di Subbab D.</p>
-  <h4>Keterkaitan</h4><p>Langsung menentukan besarnya galat $H_0 = 70^{+12}_{-8}\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ pada GW170817 (Bab 14).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa pengukuran jarak luminositas $d_L$ dari sinyal GW bebas dari degenerasi geometris hanya karena sinyal GW bersifat <em>self-calibrating</em>.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c); Maggiore, M. (2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep minimal match (biasanya 0,97) dan jarak metrik parameter pada template bank.</p>
+  <h4>Poin bahasan</h4><p>Sensitivitas tinggi terhadap fasa (berbeda 1 radian saja sudah merusak SNR); penggunaan ℳ_c, rasio massa q, dan spin efektif χ_eff.</p>
+  <h4>Definisi &amp; notasi</h4><p>Match = max_t,φ (h_1|h_2) / √((h_1|h_1)(h_2|h_2)); χ_eff = (m₁χ₁ + m₂χ₂)/M.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semakin rendah massa total, semakin banyak siklus dalam pita, sehingga kerapatan template bank harus meningkat tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kerugian kecocokan 3% (minimal match = 0,97) mengurangi volume deteksi maksimum sekitar 1 − 0,97³ ≈ 9% — kompromi praktis terhadap beban komputasi. Latihan: hitung kerugian volume deteksi untuk minimal match 0,95.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas algoritma paralelisasi GPU atau pipelines PyCBC/GstLAL secara mendetail.</p>
+  <h4>Keterkaitan</h4><p>Mengarah ke pemodelan estimasi parameter Bayesian di subbab D. Sumber: Maggiore (2007, Bab 7); LIGO–Virgo–KAGRA (2021).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemecahan degenerasi melalui mode harmonik tinggi dan presesi spin</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan secara konseptual bagaimana struktur gelombang di luar mode kuadrupol $(2,2)$ memutus korelasi $d_L$–$\cos\iota$.</p>
-
+  <summary><h3>D. Inferensi Bayesian dan Distribusi Posterior Parameter</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah sinyal terdeteksi menjadi pengukuran massa, spin, dan jarak beserta ketidakpastiannya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan peran mode harmonik lebih tinggi (<em>higher-order multipoles</em> seperti $(l,m)=(3,3)$) pada biner massa tak sama dan efek presesi bidang orbit akibat spin miring dalam menentukan $\iota$ secara presisi.</p>
-  <h4>Poin bahasan</h4><p>Mode $(2,2)$ mencapai maksimum pada $\iota = 0$, sedangkan mode $(3,3)$ bernilai nol pada $\iota = 0$ dan menguat saat $\iota$ menjauh dari $0$ (<em>edge-on</em>). Rasio amplitudo kedua mode bergantung langsung pada $\sin\iota$ dan rasio massa $q = m_2/m_1$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perbandingan angular: $|Y_{-2}^{22}(\iota)| \propto (1+\cos\iota)^2$, sedangkan mode oktupol $|Y_{-2}^{33}(\iota)| \propto \sin\iota (1+\cos\iota)^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) periksa asimetri massa ($q = m_2/m_1 < 1$) yang membangkitkan mode $(3,3)$ secara signifikan; (2) periksa komponen spin transversal ($\chi_p$) yang memicu presesi bidang orbit sehingga sudut inklinasi efektif berubah sepanjang inspiral; (3) ukur pengurangan lebar posterior $d_L$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan kekuatan mode $(3,3)$ pada dua peristiwa katalog: biner bermassa simetris ($q \approx 1$) versus biner sangat asimetris ($q \approx 0.1$, seperti GW190814). Latihan: jelaskan secara geometris mengapa presesi bidang orbit memecah kebingungan antara 'jauh menghadap kita' dan 'dekat miring'.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan fisis tanpa menurunkan ekspansi harmonik bola berbobot spin ($_{-2}Y_{lm}$).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri radiasi Bab 4 dengan perbaikan presisi sirine standar di masa depan (Bab 14 dan GWTC-3 Bab 15).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa mode $(3,3)$ kuat pada semua merger biner lubang hitam termasuk pasangan bermassa sama persis tanpa spin.</p>
-
-  <p><strong>Sumber:</strong> Abbott, R., et al. (2023); Maggiore, M. (2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan Teorema Bayes untuk parameter GW θ dan menginterpretasikan interval kredibel 90%.</p>
+  <h4>Poin bahasan</h4><p>Likelihood Gaussian log ℒ = −½ (s − h(θ) | s − h(θ)); pemilihan prior fisik; pengambilan sampel MCMC/Nested Sampling.</p>
+  <h4>Definisi &amp; notasi</h4><p>p(θ|s) ∝ p(s|θ) p(θ); interval kredibel 90% (standar katalog LVK).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Marginalisasi posterior atas seluruh parameter lain untuk menghasilkan kurva probabilitas 1D atau kontur 2D (misal d_L vs cos ι).</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena parameter massa m₁ dan m₂ serta jarak d_L dan inklinasi ι saling berkorelasi, laporan GW selalu mencantumkan interval kredibel (misal M_f = 62 ± 4 M☉) alih-alih satu angka pasti. Latihan: jelaskan mengapa massa kerangka detektor (1+z)m harus dikonversi ke massa sumber m.</p>
+  <h4>Batas Cakupan</h4><p>Hanya konsep inferensi statistik; tidak merinci derivasi sampler Dynesty/Bilby.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai untuk membaca hasil GW150914, GW170817, dan H₀ (Bab 13–16). Sumber: Abbott et al. (2016a, PRL 116, 061102); Abbott et al. (2017c, Nature 551, 85).</p>
   </details>
-
   <details>
-  <summary><h3>E. Efek bias seleksi (<em>Malmquist bias</em>) pada sudut inklinasi dan jarak</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis mengapa populasi deteksi gelombang gravitasi lebih sering menemukan sumber tampak muka (<em>face-on</em>).</p>
-
+  <summary><h3>E. Pencarian Tidak Dimodelkan (Burst / Coherent WaveBurst)</h3></summary>
+  <p><strong>Catatan:</strong> Strategi menangkap sinyal tak terduga seperti supernova atau eksentrisitas ekstrem tanpa template.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan bias seleksi pengamatan bahwa biner tampak muka ($\iota \approx 0$ atau $\pi$) menghasilkan amplitudo lebih kuat sehingga dapat terdeteksi hingga jarak sekitar dua kali lebih jauh dibandingkan biner tampak samping ($\iota = \pi/2$).</p>
-  <h4>Poin bahasan</h4><p>Rasio amplitudo <em>face-on</em> terhadap <em>edge-on</em> untuk mode $h_+$ adalah $2:1$ (dan $h_\times$ hilang di <em>edge-on</em>). Karena volume pengamatan $V \propto d_{\max}^3$, sumber <em>face-on</em> mendominasi populasi terdeteksi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak jangkauan maksimum $d_{\max}(\iota) \propto \sqrt{\left(\frac{1+\cos^2\iota}{2}\right)^2 + \cos^2\iota}$ (untuk sinyal melingkar); rata-rata sudut $\langle \cos\iota \rangle$ di sampel terdeteksi tidak seragam di $[-1,1]$, melainkan memuncak dekat $\pm 1$ (distribusi <em>Schutz</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah koreksi statistik: (1) ketahui <em>prior</em> fisik isotropis $p(\cos\iota) = \frac{1}{2}$ pada $[-1,1]$; (2) evaluasi fungsi seleksi $p(\mathrm{det}|d_L, \cos\iota)$ dari sensitivitas jaringan; (3) koreksi probabilitas <em>rate</em> merger dan inferensi $H_0$ dari bias <em>Malmquist</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rasio volume pencarian maksimum antara biner <em>face-on</em> ($\sqrt{1^2+1^2} = \sqrt{2}$) dan <em>edge-on</em> ($\sqrt{0.5^2+0^2} = 0.5$): rasio jarak $\approx 2.83$, sehingga rasio volume $V_{\mathrm{face}}/V_{\mathrm{edge}} \approx 22.6$! Latihan: jelaskan mengapa saat menaksir laju merger galaktik kita tidak boleh sekadar membagi jumlah deteksi dengan volume maksimum <em>face-on</em>.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas bias seleksi amplitudo pada SNR ambang; koreksi seleksi populasi lengkap pada katalog GWTC-3 dirujuk di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri polarisasi Bab 4.E dengan inferensi populasi kosmologis (Bab 14–15).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan <em>prior</em> inklinasi datar saat melakukan penyesuaian populasi tanpa memperhitungkan bahwa instrumen secara alami lebih mudah menangkap biner yang mengarah ke Bumi.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan keunggulan pencarian matched filtering vs pencarian koheren burst (tanpa template).</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan template pada keabsahan GR; kelebihan algoritma wavelets/energi koheren untuk menangkap ledakan tak terduga; sensitivitas lebih rendah dibanding matched filter untuk biner.</p>
+  <h4>Definisi &amp; notasi</h4><p>cWB: coherent WaveBurst; ρ_cWB: statistik energi koheren jaringan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika energi berlebih muncul simultan dan koheren pada ≥2 detektor di atas ambang tertentu, kandidat dicatat meski tak ada template biner yang cocok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menariknya, GW150914 pertama kali dibunyikan oleh pipeline pencarian burst cWB hanya beberapa menit setelah terjadi karena sinyalnya sangat kuat (SNR ~24)! Latihan: sebutkan satu jenis sumber astrofisika yang lebih cocok dicari dengan metode burst daripada template biner.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci transformasi Wilson–Daubechies–Meyer.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pipeline ekstraksi sinyal untuk peristiwa langka. Sumber: Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Uji Konsistensi Residual dan Pengurangan Sinyal</h3></summary>
+  <p><strong>Catatan:</strong> Cara membuktikan bahwa tidak ada sisa fisika tersembunyi (atau glitch) di balik sinyal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep uji residual r(t) = s(t) − h_MAP(t) untuk memvalidasi kecocokan template GR.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan sisa r(t); perbandingan spektrum residual terhadap derau latar; uji kesesuaian fasa inspiral vs merger-ringdown (IMR test).</p>
+  <h4>Definisi &amp; notasi</h4><p>h_MAP(t): waveform terbaik (maximum a posteriori); r(t): data residual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika model GR akurat dan bebas glitch, residual r(t) wajib tampak sebagai derau Gaussian murni yang tak berkorelasi antar detektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada GW150914, pengurangan template relativitas numerik terbaik meninggalkan residual yang konsisten penuh dengan derau latar (tingkat kecocokan &gt; 99%). Latihan: apa makna fisis bila residual r(t) masih menunjukkan puncak energi konsisten di dua detektor sekaligus?</p>
+  <h4>Batas Cakupan</h4><p>Detail uji deviasi pasca-Newtonian dilanjutkan di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian ekstraksi sinyal sebelum studi kasus deteksi nyata di Bab 13. Sumber: Abbott et al. (2016a, PRL 116, 061102).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Astronomi Multi-Messenger: GW170817, GRB 170817A, dan Kilonova</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menelaah tonggak sejarah astronomi multi-messenger GW170817 (17 Agustus 2017) dari sudut pandang gelombang gravitasi, jeda waktu terhadap GRB 170817A, dan uji kecepatan gravitasi. Pembahasan detail nukleosintesis proses-r dan fisika astrofisika kilonova dibatasi tegas karena menjadi cakupan Buku 46.</p>
-
+<summary><h2>Bab 13: Deteksi Langsung Pertama: Studi Kasus GW150914 dan GW151226</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah secara ringkas anatomi fisik dua deteksi bersejarah pertama Advanced LIGO (O1) tanpa mengulang simulasi merger biner mendalam di Buku 46.</p>
   <details>
-  <summary><h3>A. Sinyal GW170817: inspiral bintang neutron biner berdurasi panjang</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis karakteristik sinyal GW170817 pada jaringan tiga detektor LIGO Hanford, LIGO Livingston, dan Virgo.</p>
-
+  <summary><h3>A. Kronologi dan Geometri Sinyal GW150914 (14 September 2015)</h3></summary>
+  <p><strong>Catatan:</strong> Momen bersejarah penangkapan gelombang gravitasi pertama tepat satu abad pasca-prediksi Einstein.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan parameter utama GW170817 (massa komponen, massa chirp, SNR, durasi sinyal, dan area lokalisasi $28\,\mathrm{deg}^2$) serta perbedaannya terhadap sinyal BBH seperti GW150914.</p>
-  <h4>Poin bahasan</h4><p>Terdeteksi 17 Agustus 2017 pukul 12:41:04 UTC; SNR jaringan gabungan $\rho_{\mathrm{net}} = 32.4$; massa chirp $\mathcal{M}_c = 1.188^{+0.004}_{-0.002}\,M_\odot$ (kerangka detektor); massa total $2.74^{+0.04}_{-0.01}\,M_\odot$ (prior <em>low-spin</em>); jarak luminositas $d_L = 40^{+8}_{-14}\,\mathrm{Mpc}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rentang massa komponen (<em>low-spin prior</em>): $1.17$–$1.60\,M_\odot$; durasi dalam pita LIGO ($\ge 24\,\mathrm{Hz}$): $\sim 100\,\mathrm{s}$ ($\approx 3000$ siklus gelombang); area lokalisasi 90%: $28\,\mathrm{deg}^2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan sinyal: (1) bandingkan durasi GW170817 ($\sim 100\,\mathrm{s}$) dengan GW150914 ($\sim 0.2\,\mathrm{s}$) menggunakan hukum $\tau \propto \mathcal{M}_c^{-5/3}$ (Bab 6.B); (2) catat peran Virgo dalam memotong area langit menjadi $28\,\mathrm{deg}^2$; (3) perhatikan adanya <em>glitch</em> singkat di L1 $1.1\,\mathrm{s}$ sebelum merger yang dibersihkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rasio durasi sinyal teoretis antara GW170817 ($\mathcal{M}_c = 1.188\,M_\odot$) dan GW150914 ($\mathcal{M}_c = 28.1\,M_\odot$) dari frekuensi awal yang sama: $(28.1/1.188)^{5/3} \approx 195$ kali lebih lama! Latihan: mengapa efek deformabilitas pasang surut ($\tilde{\Lambda}$) pada BNS hanya tampak nyata di ratusan Hz terakhir sebelum merger?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara rinci persamaan keadaan materi nuklir inti bintang neutron (ditangani di Buku 46 dan rumpun terkait).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan hasil triangulasi Bab 12.A–B dan evolusi inspiral Bab 6.B pada peristiwa nyata ber-SNR tertinggi dalam O2.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa sinyal merger BNS berhenti seketika pada $250\,\mathrm{Hz}$ seperti GW150914, padahal ia terus menyapu hingga di atas $1000\,\mathrm{Hz}$.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017a).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merangkum fakta kunci deteksi GW150914 di Hanford (H1) dan Livingston (L1).</p>
+  <h4>Poin bahasan</h4><p>Waktu tiba ~09:50:45 UTC; keterlambatan L1→H1 ~6,9 ms; frekuensi sapuan ~35–250 Hz dalam ~0,2 detik; regangan puncak ~10⁻²¹; SNR jaringan ~24.</p>
+  <h4>Definisi &amp; notasi</h4><p>Event ID: GW150914; detektor aktif: H1 dan L1 (Virgo sedang dalam tahap peningkatan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rekonstruksi kecepatan orbit dari frekuensi puncak f ~ 250 Hz (v/c ~ (π G M f / c³)^(1/3)) dan pemisahan jarak mendekati jumlah jari-jari Schwarzschild.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di puncak merger, kedua lubang hitam bergerak dengan kecepatan sekitar ~0,6 c tepat sebelum bersatu! Latihan: hitung perkiraan jari-jari Schwarzschild total sistem bermassa 65 M☉ (r_s = 2GM/c²).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan detail teknis arsitektur optik atau simulasi SXS penuh (lihat Buku 46).</p>
+  <h4>Keterkaitan</h4><p>Membuka pembahasan parameter fisik GW150914 pada subbab B. Sumber: Abbott et al. (2016a, PRL 116, 061102); LIGO Press Kit (2016).</p>
   </details>
-
   <details>
-  <summary><h3>B. Koinsidensi GW170817 dengan GRB 170817A dan batas kecepatan $c_{\mathrm{GW}}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung batas presisi tinggi perbedaan kecepatan rambat gelombang gravitasi terhadap cahaya dari jeda $1.7\,\mathrm{s}$.</p>
-
+  <summary><h3>B. Parameter Sumber GW150914: Massa, Energi, dan Jarak</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan hasil inferensi Bayesian pada penggabungan dua lubang hitam berat pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan batas atas empiris pada perbedaan fraksional kecepatan gravitasi dan cahaya $\frac{\Delta v}{c} = \frac{c_{\mathrm{GW}} - c}{c}$ menggunakan jeda waktu $\Delta t = 1.74 \pm 0.05\,\mathrm{s}$ antara GW170817 dan GRB 170817A.</p>
-  <h4>Poin bahasan</h4><p>Teleskop luar angkasa Fermi-GBM dan INTEGRAL mendeteksi ledakan sinar gamma pendek GRB 170817A sekitar $1.7\,\mathrm{s}$ setelah waktu koalesens GW170817 pada jarak $d_L \approx 40\,\mathrm{Mpc}$ (waktu tempuh $\approx 130\,\mathrm{juta}$ tahun).</p>
-  <h4>Definisi &amp; notasi</h4><p>$-3\times 10^{-15} \le \frac{c_{\mathrm{GW}} - c}{c} \le +7\times 10^{-16}$ (asumsi konservatif jeda emisi intrinsik $0$ hingga $10\,\mathrm{s}$); menggunakan formula $\frac{\Delta v}{c} \approx c\,\frac{\Delta t}{d_L}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembatasan kecepatan: (1) tetapkan jarak konservatif bawah $d_L = 26\,\mathrm{Mpc}$ ($8.02\times 10^{23}\,\mathrm{m}$); (2) hitung waktu tempuh cahaya $T = d_L/c \approx 2.68\times 10^{15}\,\mathrm{s}$; (3) evaluasi rasio $\Delta t_{\mathrm{prop}} / T$ untuk rentang asumsi keterlambatan emisi GRB ($0\,\mathrm{s}$ hingga $10\,\mathrm{s}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi batas atas: jika gelombang gravitasi tiba lebih dulu sehingga $\Delta t_{\mathrm{prop}} \le 1.74\,\mathrm{s}$ pada jarak $d_L = 26\,\mathrm{Mpc}$, maka $\frac{c_{\mathrm{GW}}-c}{c} \le \frac{1.74}{2.68\times 10^{15}} \approx 6.5\times 10^{-16} \approx 7\times 10^{-16}$. Latihan: jelaskan mengapa batas ini menyingkirkan banyak model energi gelap modifikasi gravitasi (seperti teori Horndeski tertentu).</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan teori model jet relativistik terstruktur GRB 170817A secara penuh (cakupan astrofisika energi tinggi dan Buku 46).</p>
-  <h4>Keterkaitan</h4><p>Menjawab pertanyaan terbuka Bab 7.E dan membuktikan secara langsung prediksi kecepatan $c$ dari Bab 3.A.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa perbedaan $1.7\,\mathrm{s}$ membuktikan gelombang gravitasi pasti lebih cepat $1.7\,\mathrm{s}$ dari cahaya, padahal jeda tersebut wajar berasal dari waktu pembentukan jet dan tembus selubung ejekta (<em>breakout delay</em>).</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017b); Maggiore, M. (2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kekekalan energi massa dari parameter GW150914.</p>
+  <h4>Poin bahasan</h4><p>Massa awal m₁ ≈ 36 M☉ dan m₂ ≈ 29 M☉; massa akhir M_f ≈ 62 ± 4 M☉; energi terpancar E_rad ≈ 3,0 ± 0,5 M☉c².</p>
+  <h4>Definisi &amp; notasi</h4><p>m₁, m₂: massa komponen; M_f: massa lubang hitam sisa; d_L ≈ 410 Mpc (z ≈ 0,09).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa neraca massa: (m₁ + m₂) − M_f = (36 + 29) − 62 = 3 M☉ yang sepenuhnya berubah menjadi energi gelombang gravitasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keberadaan lubang hitam bermassa &gt; 30 M☉ mengejutkan astrofisika karena sistem biner sinar-X sebelumnya hampir seluruhnya &lt; 15 M☉. Latihan: hitung persentase efisiensi radiasi E_rad / (m₁ + m₂)c².</p>
+  <h4>Batas Cakupan</h4><p>Ketidakpastian parameter dilaporkan sebagai interval kredibel 90%.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding langsung terhadap GW151226 yang jauh lebih ringan di subbab C. Sumber: Abbott et al. (2016a, PRL 116, 061102).</p>
   </details>
-
   <details>
-  <summary><h3>C. Identifikasi galaksi inang NGC 4993 dan jejak optik AT 2017gfo</h3></summary>
-
-  <p><strong>Catatan:</strong> Merangkum kampanye pengamatan lanjutan global yang berhasil menemukan rekan elektromagnetik dari peta langit $28\,\mathrm{deg}^2$.</p>
-
+  <summary><h3>C. Signifikansi Statistik dan Pengumuman 11 Februari 2016</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana kolaborasi LIGO–Virgo membuktikan GW150914 bukan gangguan acak maupun injeksi rahasia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan alur koordinasi deteksi dari peringatan GW170817 hingga penemuan transien optik/inframerah AT 2017gfo (SSS17a) di galaksi eliptis/lentikular NGC 4993 sekitar $11\,\mathrm{jam}$ setelah merger.</p>
-  <h4>Poin bahasan</h4><p>Penggabungan tiga detektor LIGO–Virgo dan katalog galaksi dalam radius $\sim 40\,\mathrm{Mpc}$ memfokuskan observasi puluhan teleskop optik ke wilayah kecil NGC 4993. Transien AT 2017gfo memudar cepat dan memerah dari sinar-X/UV menuju inframerah-dekat, diikuti emisi sinar-X (hari ke-9) dan radio (hari ke-16).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak NGC 4993 sesuai <em>redshift</em> dan indikator jarak independen $\approx 40\,\mathrm{Mpc}$ ($z \approx 0.0098$); <em>time delay</em> identifikasi optik pertama $\sim 10.9\,\mathrm{jam}$ pasca-merger.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rantai konfirmasi multi-messenger: (1) peringatan latensi rendah LIGO–Virgo ($28\,\mathrm{deg}^2$); (2) <em>tile search</em> berprioritas galaksi terdekat; (3) penemuan sumber baru SSS17a/AT 2017gfo di NGC 4993; (4) verifikasi spektrum kilonova; (5) pengukuran <em>redshift</em> galaksi inang untuk Bab 14.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung jarak dari hukum Hubble kasar untuk $cz \approx 3000\,\mathrm{km\,s^{-1}}$ (NGC 4993) dan $H_0 = 70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$: $d \approx 42.9\,\mathrm{Mpc}$, sangat dekat dengan hasil GW ($40^{+8}_{-14}\,\mathrm{Mpc}$). Latihan: mengapa katalog galaksi 3D sangat mempercepat penemuan AT 2017gfo dibandingkan pemindaian acak?</p>
-  <h4>Batas Cakupan</h4><p>Batas tegas: detail spektroskopi lantanida dan pemodelan opasitas kilonova serta nukleosintesis <em>r-process</em> adalah materi Buku 46.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan data <em>redshift</em> $z$ galaksi inang NGC 4993 yang mutlak diperlukan untuk pengukuran konstanta Hubble di Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa detektor LIGO–Virgo sendiri yang mengukur spektrum cahaya atau <em>redshift</em> galaksi NGC 4993.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017b); Abbott, B. P., et al. (2017c).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan signifikansi statistik &gt; 5σ, FAR, dan protokol blind injection.</p>
+  <h4>Poin bahasan</h4><p>Waktu pengamatan efektif O1 awal (16 hari); estimasi FAR &lt; 1 per 203.000 tahun; protokol verifikasi independen.</p>
+  <h4>Definisi &amp; notasi</h4><p>p-value &lt; 2×10⁻⁷ (&gt; 5,1σ); blind injection dimatikan selama periode penemuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pergeseran waktu tak-fisis (time slides) sepanjang jutaan kali untuk menaksir seberapa sering derau kebetulan mencapai SNR ≥ 24.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tidak adanya sinyal EM yang teramati meski lebih dari 90 kelompok astronomi melakukan follow-up konsisten dengan merger BBH di ruang hampa. Latihan: jelaskan mengapa satu detektor saja tidak cukup untuk mengklaim penemuan pertama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses editorial internal atau aspek media massa.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan standar ketat bukti penemuan ilmiah. Sumber: Abbott et al. (2016a, PRL 116, 061102); CERN Presentation (2017).</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji prinsip kesetaraan lemah (<em>Shapiro time delay</em>) pada GW dan foton</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan perambatan bersama GW dan sinar gamma melintasi medan gravitasi galaksi Bima Sakti untuk menguji WEP.</p>
-
+  <summary><h3>D. GW151226: Kekuatan Matched Filtering pada Sinyal Lemah</h3></summary>
+  <p><strong>Catatan:</strong> Deteksi kedua yang membuktikan pentingnya pencarian berbasis template untuk sistem bermassa lebih rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana keterlambatan tiba $\Delta t \le 1.7\,\mathrm{s}$ antara GW170817 dan GRB 170817A membatasi perbedaan parameter pasca-Newtonian $\Delta\gamma = |\gamma_{\mathrm{GW}} - \gamma_{\mathrm{EM}}|$ dalam uji <em>Weak Equivalence Principle</em>.</p>
-  <h4>Poin bahasan</h4><p>Menurut GR, baik gelombang gravitasi maupun foton mengalami tunda waktu gravitasi Shapiro yang sama ($\gamma_{\mathrm{GW}} = \gamma_{\mathrm{EM}} = 1$) saat melintasi sumur potensial galaksi Bima Sakti.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta t_{\mathrm{Shapiro}} = \frac{\gamma_{\mathrm{GW}} - \gamma_{\mathrm{EM}}}{c^3}\int_{r_e}^{r_o} U(\mathbf{r})\,dr$; batas dari GW170817–GRB 170817A memberikan $|\gamma_{\mathrm{GW}} - \gamma_{\mathrm{EM}}| \lesssim 10^{-6}$ hingga $10^{-5}$ (bergantung model potensial Bima Sakti).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis uji WEP: (1) modelkan potensial gravitasi Bima Sakti di sepanjang garis pandang ke NGC 4993; (2) hitung besarnya tunda Shapiro total ($\sim 10^6$–$10^7\,\mathrm{s}$ untuk skala galaksi); (3) bagi batas atas selisih waktu tiba ($\sim 1.7\,\mathrm{s}$) dengan tunda Shapiro total.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika total tunda Shapiro melintasi potensial galaksi adalah $\sim 10^6\,\mathrm{s}$ dan kedua sinyal tiba berselisih kurang dari $1.7\,\mathrm{s}$, taksir batas atas $|\gamma_{\mathrm{GW}} - \gamma_{\mathrm{EM}}|$ ($\sim 10^{-6}$). Latihan: mengapa uji ini menguji sifat kopling gravitasi terhadap energi medan gravitasi dibandingkan uji jatuh bebas materi biasa?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan ulang tunda Shapiro klasik untuk cahaya tata surya (milik Buku 51/52).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pengujian kecepatan $c_{\mathrm{GW}}$ Subbab B dan uji relativitas di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan batas kecepatan vakum $\Delta v/c \sim 10^{-15}$ dengan batas parameter Shapiro $\Delta\gamma \sim 10^{-6}$ (yang berbeda sekitar sembilan orde besaran).</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017b).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan parameter dan jumlah siklus GW151226 terhadap GW150914.</p>
+  <h4>Poin bahasan</h4><p>Massa awal m₁ = 14,2 (+8,3/−3,7) M☉ dan m₂ = 7,5 ± 2,3 M☉; massa akhir M_f = 20,8 (+6,1/−1,7) M☉; energi terpancar ~1,0 M☉c²; d_L = 440 (+180/−190) Mpc; spin tak-nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Event ID: GW151226 (26 Desember 2015).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena massa total lebih kecil (~21,7 M☉), sinyal bertahan lebih lama (~1 detik, ~55 siklus) sebelum merger sehingga amplitudo tersembunyi di bawah derau dapat diekstrak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berbeda dari GW150914 yang tampak di plot whitening, GW151226 hampir tak terlihat oleh mata telanjang dan hanya muncul melalui matched filtering! Latihan: hitung rasio perkiraan waktu koalesensi τ(35 Hz) antara GW151226 dan GW150914.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pelajaran deteksi; tidak mengulang semua parameter katalog.</p>
+  <h4>Keterkaitan</h4><p>Membuktikan perlunya template bank penuh yang dijelaskan di Bab 12C. Sumber: Abbott et al. (2016b, PRL 116, 241103).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sinergi dan batas informasi antara saluran GW, EM, dan neutrino</h3></summary>
-
-  <p><strong>Catatan:</strong> Merangkum arsitektur pengamatan multi-messenger modern beserta jenis informasi fisik unik dari masing-masing pembawa pesan.</p>
-
+  <summary><h3>E. Peran Virgo dan Deteksi Tiga-Detektor (Contoh GW170814)</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana penambahan Virgo di Italia memotong luas daerah lokalisasi langit secara drastis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membandingkan peran komplementer gelombang gravitasi, spektrum elektromagnetik (gamma, sinar-X, optik/IR, radio), dan neutrino berenergi tinggi pada peristiwa astrofisika ekstrem serta menjelaskan batas cakupan terhadap Buku 46.</p>
-  <h4>Poin bahasan</h4><p>Setiap <em>messenger</em> menembus kedalaman dan skala waktu berbeda: GW memetakan dinamika massa/orbit inti sebelum merger; neutrino melacak proses lemah/inti sangat rapat; foton memetakan ejekta, jet, dan galaksi inang pasca-merger.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tidak ada deteksi neutrino terkonfirmasi pada GW170817 oleh IceCube/ANTARES/Pierre Auger (konsisten dengan geometri sudut pandang <em>off-axis</em> terhadap jet).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun matriks perbandingan tiga <em>messenger</em> menurut empat sumbu: (1) fase peristiwa yang terekam, (2) kedalaman optik/tembus materi, (3) resolusi sudut khas, (4) parameter fisis utama yang dihasilkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa ketidakdeteksian neutrino pada GW170817 tidak membatalkan teori pembentukan jet, melainkan memberi batas atas fluks neutrino pada sudut miring $\sim 20^\circ$–$30^\circ$. Latihan: identifikasi tiga contoh fenomena astrofisika selain BNS yang berpotensi menjadi target multi-messenger masa depan (mis. supernova keruntuhan inti di Bima Sakti).</p>
-  <h4>Batas Cakupan</h4><p>Menegaskan kembali bahwa buku ini fokus pada informasi gelombang gravitasi dan pengujian teori; model hidrodinamika kilonova/GRB terperinci berada di Buku 46.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan menyerahkan nilai jarak GW170817 ($d_L$) serta <em>redshift</em> NGC 4993 ($z$) ke Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa setiap merger biner lubang hitam (BBH) seharusnya menghasilkan sinyal multi-messenger terang seperti GW170817.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017b).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan manfaat penambahan detektor ketiga bagi triangulasi langit dan pengukuran polarisasi.</p>
+  <h4>Poin bahasan</h4><p>Virgo bergabung pada 1 Agustus 2017 (O2); pergeseran dari cincin langit (2 detektor) menjadi patch sempit (3 detektor); pemisahan polarisasi h_+ dan h_×.</p>
+  <h4>Definisi &amp; notasi</h4><p>Luas 90% langit GW150914 (~600 deg²) vs GW170817 dengan 3 detektor (28 deg²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan 2 detektor, selisih waktu menentukan satu lingkaran di langit; detektor ke-3 memotong lingkaran tersebut di dua titik (satu tereliminasi oleh pola antena).</p>
+  <h4>Contoh &amp; latihan</h4><p>Keterlibatan Virgo memungkinkan lokalisasi 28 deg² pada GW170817 sehingga teleskop optik berhasil menemukan galaksi induk NGC 4993 dalam beberapa jam! Latihan: jelaskan mengapa tiga detektor tak segaris merupakan syarat minimal triangulasi langit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas secara rinci jaringan masa depan LIGO-India.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju katalog GWTC-3 (Bab 14) dan penemuan multi-messenger GW170817 (Bab 15). Sumber: Abbott et al. (2017a, PRL 119, 161101).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Kosmologi Gelombang Gravitasi: Sirine Standar dan Pengukuran $H_0$</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menjelaskan cara sinyal gelombang gravitasi dari sistem biner digunakan untuk mengukur jarak luminositas absolut dan laju ekspansi alam semesta ($H_0$) tanpa tangga jarak kosmik, serta membahas degenerasi massa–redshift.</p>
-
+<summary><h2>Bab 14: Katalog Deteksi Awal hingga GWTC-3 dan Jaringan Global Detektor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum lonjakan populasi deteksi dari O1 hingga O3b (GWTC-3) dan arsitektur jaringan detektor global.</p>
   <details>
-  <summary><h3>A. Degenerasi massa–<em>redshift</em> dalam alam semesta mengembang (FLRW)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana ekspansi kosmologis menggeser frekuensi dan massa teramati pada gelombang gravitasi.</p>
-
+  <summary><h3>A. Evolusi Run Pengamatan O1, O2, O3a, dan O3b</h3></summary>
+  <p><strong>Catatan:</strong> Peningkatan sensitivitas bertahap dari beberapa event per tahun menjadi lebih dari satu event per minggu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menurunkan transformasi besaran sinyal gelombang gravitasi akibat <em>redshift</em> kosmologis $z$: frekuensi $f_{\mathrm{det}} = f_{\mathrm{src}}/(1+z)$, massa teramati $\mathcal{M}_c^{\mathrm{det}} = (1+z)\mathcal{M}_c^{\mathrm{src}}$, dan jarak luminositas $d_L(z)$.</p>
-  <h4>Poin bahasan</h4><p>Dalam ruang-waktu FLRW datar, gelombang gravitasi mengalami <em>redshift</em> yang persis sama dengan foton. Namun karena bentuk gelombang vakum GR bersifat <em>scale-invariant</em> (tidak memiliki garis spektral tetap seperti atom), faktor $(1+z)$ terikat langsung dengan massa.</p>
-  <h4>Definisi &amp; notasi</h4><p>$f_{\mathrm{det}} = \frac{f_{\mathrm{src}}}{1+z}$; $\mathcal{M}_c^{\mathrm{det}} = (1+z)\mathcal{M}_c^{\mathrm{src}}$; $h(t) \propto \frac{\mathcal{M}_c^{\mathrm{det}}}{d_L(z)}$ dengan $d_L(z) = (1+z) c \int_0^z \frac{dz'}{H(z')}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah konversi kerangka sumber–detektor: (1) ukur $\mathcal{M}_c^{\mathrm{det}}$ dan $d_L$ langsung dari bentuk gelombang di detektor; (2) bila <em>redshift</em> $z$ diketahui dari rekan EM (atau model kosmologi), bagi massa detektor dengan $(1+z)$ untuk memperoleh massa intrinsik sumber.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sinyal GW150914 dengan jarak $d_L \approx 410\,\mathrm{Mpc}$ ($z \approx 0.09$), jika massa total terukur di detektor adalah $\approx 70.6\,M_\odot$, hitung massa total intrinsik di kerangka sumber: $70.6 / 1.09 \approx 64.8\,M_\odot$. Latihan: jelaskan mengapa detektor GW saja tidak dapat mengukur <em>redshift</em> $z$ dari merger biner lubang hitam vakum.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan metrik FLRW dari persamaan Einstein maupun parameter energi gelap penuh (cakupan rumpun Kosmologi dan Alam Semesta Awal).</p>
-  <h4>Keterkaitan</h4><p>Memperluas konsep sirine standar Bab 6.E ke skala kosmologis.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa pergeseran <em>redshift</em> $z$ dapat dibaca langsung dari garis spektral sinyal biner lubang hitam seperti spektrum galaksi.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2018); Abbott, B. P., et al. (2017c).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan perkembangan jumlah deteksi kumulatif dari GWTC-1 hingga GWTC-3.</p>
+  <h4>Poin bahasan</h4><p>O1–O2 (GWTC-1); O3a (membawa total menjadi 55 event); O3b (Nov 2019–Mar 2020, +35 event → total 90 event terkonfirmasi di GWTC-3).</p>
+  <h4>Definisi &amp; notasi</h4><p>GWTC-3: Gravitational-Wave Transient Catalog ke-3 (LIGO, Virgo, KAGRA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Laju deteksi mengikuti volume ruang terpantau: N_deteksi ∝ (D_BNS)³ × T_obs.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hanya dalam 5 tahun setelah deteksi pertama yang langka, jaringan LVK telah mengatalogkan 90 penggabungan objek kompak! Latihan: perkirakan laju deteksi per bulan selama O3b (5 bulan, 35 event).</p>
+  <h4>Batas Cakupan</h4><p>Membahas batas katalog GWTC-3 terbitan 2021; data O4 penuh di luar lingkup ringkasan ini.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan transisi dari era penemuan tunggal ke astronomi populasi statistik. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
   <details>
-  <summary><h3>B. Konsep sirine standar (<em>bright siren</em> vs <em>dark siren</em>)</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan metode pengukuran $H_0$ ketika rekan elektromagnetik tersedia versus ketika hanya mengandalkan katalog galaksi.</p>
-
+  <summary><h3>B. Ragam Populasi: BBH, BNS, dan NSBH</h3></summary>
+  <p><strong>Catatan:</strong> Tiga kelas utama sumber biner kompak yang telah tertangkap di pita frekuensi audio.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan prinsip kerja <em>bright standard siren</em> (contoh: GW170817 dengan galaksi inang NGC 4993) dan <em>dark/statistical standard siren</em> (menggunakan distribusi <em>redshift</em> katalog galaksi atau fitur spektrum massa).</p>
-  <h4>Poin bahasan</h4><p>Pengukuran $H_0$ memerlukan dua besaran independen: jarak luminositas $d_L$ (dari GW) dan kecepatan resesi/redshift $z$ (dari sumber EM atau statistik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada <em>redshift</em> rendah ($z \ll 1$), hukum Hubble linear berlaku: $v_H = H_0 d_L \approx cz - v_{\mathrm{pec}}$, dengan $v_{\mathrm{pec}}$ kecepatan gerak khusus (<em>peculiar velocity</em>) galaksi inang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan $H_0$: (1) <em>bright siren</em>: identifikasi satu galaksi inang unik, ukur $z$ dan koreksi $v_{\mathrm{pec}}$; (2) <em>dark siren</em>: boboti posterior $H_0$ menggunakan seluruh galaksi di dalam volume ketidakpastian 3D sinyal GW (seperti untuk GW190814 atau kumpulan GWTC-3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung kecepatan resesi $cz$ untuk NGC 4993 ($z \approx 0.0098$, $cz \approx 2940\,\mathrm{km\,s^{-1}}$) dan bandingkan dengan ketidakpastian kecepatan gerak khusus lokal $v_{\mathrm{pec}} \sim 150$–$300\,\mathrm{km\,s^{-1}}$ ($\sim 5$–$10\%$ galat pada satu sumber dekat!). Latihan: mengapa efek $v_{\mathrm{pec}}$ menjadi makin kecil untuk sirine standar pada jarak jauh ($z \gtrsim 0.1$)?</p>
-  <h4>Batas Cakupan</h4><p>Ringkasan metodologis untuk menghubungkan GW ke $H_0$; tidak membahas analisis data katalog galaksi GLADE+ secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis hasil pengukuran $H_0$ GW170817 pada Subbab C dan prospek <em>Hubble tension</em> pada Subbab D.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa metode sirine standar tidak berguna sama sekali untuk merger BBH gelap (<em>dark sirens</em>).</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan rentang massa BBH, BNS, dan kandidat NSBH dalam GWTC-3.</p>
+  <h4>Poin bahasan</h4><p>Dominasi lubang hitam biner (BBH); kelangkaan relatif BNS; kandidat pertama NSBH (contoh GW200210_092254: ~24 M☉ + ~2,8 M☉).</p>
+  <h4>Definisi &amp; notasi</h4><p>BBH: Binary Black Hole; BNS: Binary Neutron Star; NSBH: Neutron Star–Black Hole.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batas pragmatis klasifikasi katalog: komponen bermassa &lt; 3 M☉ dikategorikan sebagai kandidat bintang neutron.</p>
+  <h4>Contoh &amp; latihan</h4><p>Massa total BBH teringan pada O3b (GW191129_134029) adalah ~17,5 M☉ (10,7 + 6,7 M☉), sedangkan objek sekunder 2,8 M☉ di GW200210 berada tepat di 'celah massa' astrofisika! Latihan: hitung rasio massa q = m₂/m₁ untuk GW191129.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skenario evolusi bintang masif secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Memberi konteks mengapa penggabungan BBH jauh lebih sering terdeteksi daripada BNS. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
   <details>
-  <summary><h3>C. Hasil pengukuran konstanta Hubble dari GW170817</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedah hasil historis $H_0 = 70^{+12}_{-8}\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ dan anggaran sumber ketidakpastiannya.</p>
-
+  <summary><h3>C. Bias Seleksi Observasi dan Massa Total</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa lubang hitam bermassa besar tampak mendominasi katalog padahal belum tentu terbanyak di alam semesta.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan analisis pengukuran $H_0$ pertama dari sirine standar GW170817 (Abbott et al., 2017c), termasuk peran degenerasi $d_L$–$\cos\iota$ dan kontribusi koreksi gerak khusus grup galaksi NGC 4993.</p>
-  <h4>Poin bahasan</h4><p>Penggabungan posterior jarak GW170817 ($d_L = 43.8^{+2.9}_{-6.9}\,\mathrm{Mpc}$ atau $\sim 40\,\mathrm{Mpc}$ pada analisis deteksi awal) dengan kecepatan resesi kosmik NGC 4993 ($v_H \approx 3017 \pm 166\,\mathrm{km\,s^{-1}}$) menghasilkan nilai $H_0$ yang independen dari tangga jarak kosmik.</p>
-  <h4>Definisi &amp; notasi</h4><p>$H_0 = 70.0^{+12.0}_{-8.0}\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (interval kredibilitas 68% simetris/MAP pada Abbott et al., 2017c); perbandingkan dengan jarak Tully–Fisher NGC 4993 ($d_{\mathrm{TF}} = 41.1 \pm 5.8\,\mathrm{Mpc}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit dua komponen galat utama: (1) korelasi $d_L$–$\cos\iota$ (dominan; mencapai $\sim 15\%$) akibat ketiadaan pengukuran inklinasi independen hanya dari sinyal GW; (2) ketidakpastian koreksi kecepatan gerak khusus grup galaksi ($\sim 5.5\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung nilai $H_0$ kasar menggunakan $v_H = 3017\,\mathrm{km\,s^{-1}}$ dan $d_L = 43\,\mathrm{Mpc}$ ($3017/43 \approx 70.2\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$). Latihan: bagaimana pengukuran sudut pandang jet dari radio VLBI pasca-merger kemudian membantu mempersempit lebar ketidakpastian $H_0$?</p>
-  <h4>Batas Cakupan</h4><p>Catatan penting: angka tunggal GW170817 tidak boleh dibesar-besarkan untuk mengklaim penyelesaian <em>Hubble tension</em>.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan hasil degenerasi Bab 12.C dengan data <em>redshift</em> Bab 13.C secara langsung.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa satu peristiwa GW170817 saja sudah mampu membedakan nilai $H_0$ Planck ($\approx 67.4$) versus SH0ES ($\approx 73.0$).</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan pengaruh jangkauan jarak berbasis massa terhadap distribusi katalog GWTC.</p>
+  <h4>Poin bahasan</h4><p>Amplitudo h ∝ ℳ_c^(5/6) / d_L; volume pantau V ∝ ℳ_c^(5/2) untuk inspiral; batas penurunan sensitivitas pada massa sangat tinggi (f_ISCO turun ke pita seismik).</p>
+  <h4>Definisi &amp; notasi</h4><p>R_det = ∫ ρ_rate(M) V_sens(M) dM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan volume jangkauan BBH 30+30 M☉ (ℳ_c ≈ 26 M☉) terhadap BNS 1,4+1,4 M☉ (ℳ_c ≈ 1,22 M☉).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio volume ~(26/1,22)^(5/2) ≈ 2100 kali! Artinya BBH jauh lebih mudah terlihat dari jarak miliaran tahun cahaya dibandingkan BNS lokal. Latihan: hitung perkiraan rasio V_sens jika ℳ_c naik 4 kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci model fungsi laju merger kosmik R(z).</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan tafsir statistik saat membaca diagram 'Stellar Graveyard'. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
   <details>
-  <summary><h3>D. Ketegangan Hubble (<em>Hubble tension</em>) dan jumlah sirine untuk presisi $1$–$2\%$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung secara statistik berapa banyak <em>bright sirens</em> yang dibutuhkan untuk mencapai presisi kosmologis penentu.</p>
-
+  <summary><h3>D. Jaringan Detektor Global: LIGO, Virgo, KAGRA, dan GEO600</h3></summary>
+  <p><strong>Catatan:</strong> Peran geografis masing-masing fasilitas dalam meningkatkan duty cycle dan ketepatan langit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan posisi pengukuran sirine standar dalam perdebatan <em>Hubble tension</em> (CMB Planck versus supernova Tipe Ia SH0ES) dan hukum penurunan galat statistik $\sigma_{H_0} \propto N^{-1/2}$.</p>
-  <h4>Poin bahasan</h4><p>Saat ini terdapat ketegangan signifikan antara estimasi $H_0$ alam semesta awal ($\sim 67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$) dan lokal ($\sim 73\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$). Karena satu <em>bright siren</em> memiliki galat $\sim 10$–$15\%$, penggabungan $N$ peristiwa independen memangkas galat statistik sebesar $1/\sqrt{N}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\frac{\sigma_{H_0}}{H_0} \approx \frac{15\%}{\sqrt{N}}$; untuk mencapai presisi $\approx 2\%$, dibutuhkan sekitar $N \approx (15/2)^2 \approx 50$–$60$ <em>bright sirens</em> dengan rekan EM terkonfirmasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi statistik: (1) tetapkan target galat relatif $\epsilon$ (mis. $2\%$ untuk memisahkan $67$ vs $73$); (2) hitung $N \approx (\sigma_1/\epsilon)^2$; (3) evaluasi potensi galat sistematik baru yang muncul pada presisi $1\%$ (seperti kalibrasi amplitudo detektor $<1\%$ dan <em>weak lensing</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika galat per peristiwa tunggal berhasil ditekan menjadi $7\%$ dengan bantuan pemodelan inklinasi jet, berapa peristiwa $N$ yang diperlukan untuk mencapai presisi $1\%$? ($N \approx 49$ peristiwa). Latihan: sebutkan dua galat sistematik non-statistik yang mulai penting ketika $N > 100$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci metode pengukuran <em>cosmic microwave background</em> atau kalibrasi Cepheid (milik rumpun Kosmologi).</p>
-  <h4>Keterkaitan</h4><p>Memotivasi peningkatan sensitivitas jaringan generasi ketiga ET/CE (Bab 16) yang akan menemukan ribuan BNS per tahun.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan kalibrasi amplitudo absolut detektor dan bias seleksi <em>Malmquist</em> (Bab 12.E) ketika menggabungkan ratusan sirine standar.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017c); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan panjang lengan dan lokasi detektor utama di jaringan LVK.</p>
+  <h4>Poin bahasan</h4><p>LIGO Hanford &amp; Livingston (4 km, AS); Virgo (3 km, Italia); KAGRA (3 km, bawah tanah &amp; kriogenik, Jepang); GEO600 (600 m, Jerman).</p>
+  <h4>Definisi &amp; notasi</h4><p>Duty cycle: persentase waktu suatu detektor aktif dalam mode sains.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semakin banyak detektor tersebar antar-benua, semakin panjang garis dasar D untuk triangulasi langit dan semakin tinggi peluang minimal 2 detektor aktif serentak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada akhir O3b, KAGRA resmi bergabung dalam pengamatan bersama GEO600 (April 2020), membuka era jaringan 4 detektor antar-benua. Latihan: hitung waktu tempuh cahaya antara Jepang (KAGRA) dan AS (LIGO) dengan jarak tali busur ~9.000 km.</p>
+  <h4>Batas Cakupan</h4><p>Detail perangkat keras kriogenik KAGRA hanya dibahas ringkas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi batu loncatan menuju jaringan generasi ke-3 di Bab 18. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Flyer).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengintip alam semesta awal: latar belakang gelombang gravitasi primordial</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperkenalkan potensi gelombang gravitasi stokastik (SGWB) untuk menembus tabir rekombinasi CMB ($z \approx 1100$).</p>
-
+  <summary><h3>E. Peringatan Dini (Low-Latency Alerts) dan Astronomi Follow-Up</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana jaringan GW mengirim koordinat langit dalam hitungan menit ke ratusan teleskop EM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan mengapa gelombang gravitasi primordial dapat membawa informasi langsung dari zaman inflasi atau transisi fase elektroweak ($t \ll 1\,\mathrm{s}$) serta mendefinisikan parameter spektral $\Omega_{\mathrm{GW}}(f)$.</p>
-  <h4>Poin bahasan</h4><p>Foton tidak dapat merambat bebas sebelum rekombinasi ($\sim 380\,000\,\mathrm{tahun}$ setelah Big Bang). Sebaliknya, karena gravitasi berinteraksi sangat lemah, alam semesta transparan terhadap GW sejak era Planck ($\sim 10^{-43}\,\mathrm{s}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kerapatan energi fraksional logaritmik: $\Omega_{\mathrm{GW}}(f) \equiv \frac{1}{\rho_c}\frac{d\rho_{\mathrm{GW}}}{d\ln f}$, dengan kerapatan kritis $\rho_c = \frac{3H_0^2 c^2}{8\pi G}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis latar belakang stokastik: (1) pahami perbedaan sinyal koheren terisolasi versus sinyal latar acak isotropis; (2) ukur korelasi silang antara dua detektor terpisah menggunakan fungsi reduksi tumpang tindih (<em>overlap reduction function</em> $\gamma(f)$); (3) bedakan asal astrofisika (superposisi ribuan merger tak terpecahkan) dari asal kosmologis (inflasi/transisi fase).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan secara kualitatif mengapa sinyal kosmologis dari inflasi memiliki spektrum mendekati datar dalam $\Omega_{\mathrm{GW}}(f)$, sedangkan superposisi biner inspiral astrofisika memiliki kemiringan khas $\Omega_{\mathrm{GW}}(f) \propto f^{2/3}$. Latihan: mengapa satu detektor tunggal sangat sulit membedakan SGWB lemah dari derau instrumennya sendiri?</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan teori inflasi kuantum atau dinamika transisi fase kosmologis secara formal (cakupan Kosmologi dan Alam Semesta Awal).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan dasar teori bagi pembahasan latar belakang nanohertz PTA (NANOGrav 15-yr) pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa latar belakang gelombang gravitasi stokastik yang terdeteksi pasti berasal dari Big Bang, padahal di pita LIGO dan PTA latar belakang astrofisika dari biner kompak sangat dominan.</p>
-
-  <p><strong>Sumber:</strong> Amaro-Seoane, P., et al. (2023); Agazie, G., et al. (2023); Maggiore, M. (2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alur kerja pengiriman peringatan cepat (public alert) dan peta langit probabilitas.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi sinyal dalam latensi detik–menit; pembuatan peta langit skymap BAYESTAR; sistem peringatan GCN bagi teleskop gamma, sinar-X, optik, dan radio.</p>
+  <h4>Definisi &amp; notasi</h4><p>Latensi rendah: waktu dari koalesensi hingga publikasi koordinat langit ke komunitas astronomi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan matched filter cepat untuk menghitung SNR, estimasi kelas sumber (BNS/NSBH/BBH), dan probabilitas ada materi (HasRemnant).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kecepatan pengiriman skymap menjadi penentu mutlak keberhasilan menangkap cahaya optik awal kilonova yang cepat memudar dalam beberapa hari. Latihan: urutkan urutan pita spektrum EM yang biasanya muncul dari merger BNS (detik → jam → minggu).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas format file FITS/HEALPix secara teknis.</p>
+  <h4>Keterkaitan</h4><p>Persiapan langsung untuk kisah sukses GW170817 di Bab 15. Sumber: Abbott et al. (2017a, PRL 119, 161101); LIGO–Virgo–KAGRA (2021).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Katalog Populasi GWTC-3 dan Uji Konsistensi Relativitas Umum</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mensintesis hasil utama katalog gelombang gravitasi kumulatif ketiga (GWTC-3) dari jaringan LIGO–Virgo–KAGRA (O1–O3) dan merangkum pengujian relativitas umum secara gabungan pada puluhan sinyal.</p>
-
+<summary><h2>Bab 15: Astronomi Multi-Pembawa Pesan: Studi Kasus GW170817 dan GRB 170817A</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah peristiwa paling bersejarah dalam astronomi multi-messenger: penggabungan dua bintang neutron yang diamati serentak oleh gelombang gravitasi dan seluruh spektrum elektromagnetik.</p>
   <details>
-  <summary><h3>A. Pertumbuhan deteksi dari GWTC-1 hingga GWTC-3 (O1–O3)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan evolusi katalog pengamatan LIGO–Virgo–KAGRA dari 1 peristiwa pada 2015 menuju 90 kandidat koalesens biner pada GWTC-3.</p>
-
+  <summary><h3>A. Sinyal Gelombang Gravitasi GW170817 (17 Agustus 2017)</h3></summary>
+  <p><strong>Catatan:</strong> Sinyal inspiral bintang neutron terlama, terdekat, dan terkuat di era O2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Merangkum cakupan observasi O1, O2, O3a, dan O3b serta distribusi kelas sumber dalam katalog GWTC-3 (BBH, BNS, dan NSBH) pada ambang $p_{\mathrm{astro}} > 0.5$.</p>
-  <h4>Poin bahasan</h4><p>Pada akhir O3b, katalog kumulatif GWTC-3 mencatat total *<em>90</em><em> kandidat koalesens biner kompak (</em>compact binary coalescences*) dengan probabilitas asal astrofisika $p_{\mathrm{astro}} > 0.5$, yang didominasi oleh merger lubang hitam biner (BBH) beserta beberapa kandidat BNS dan NSBH (seperti GW200105 dan GW200115).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lonjakan laju deteksi seiring kenaikan sensitivitas: karena volume pengamatan $V \propto R^3$, peningkatan jarak jangkauan sebesar 2 kali lipat meningkatkan jumlah deteksi hingga $2^3 = 8$ kali lipat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi katalog: (1) periksa konsistensi ambang pemilihan (<em>threshold</em> FAR atau $p_{\mathrm{astro}}$); (2) klasifikasikan jenis sumber berdasarkan massa komponen terhadap batas maksimum massa bintang neutron ($\sim 2$–$3\,M_\odot$); (3) perhatikan bahwa sebagian kandidat bermassa berada di 'celah massa bawah' (<em>lower mass gap</em> $3$–$5\,M_\odot$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung peningkatan laju deteksi teoretis bila jarak jangkauan BNS naik dari $80\,\mathrm{Mpc}$ (O2) ke $130\,\mathrm{Mpc}$ (O3): $(130/80)^3 \approx 4.3$ kali lebih banyak peristiwa per unit waktu. Latihan: mengapa deteksi BBH jauh mendominasi katalog GWTC-3 dibanding BNS meski laju intrinsik merger BNS di alam semesta lebih tinggi?</p>
-  <h4>Batas Cakupan</h4><p>Angka merujuk khusus pada publikasi GWTC-3 (Abbott et al., 2023) hingga akhir O3b; data pengamatan O4 tidak dicampuradukkan sebagai angka GWTC-3.</p>
-  <h4>Keterkaitan</h4><p>Memperluas studi kasus tunggal GW150914 (Bab 11) dan GW170817 (Bab 13) ke populasi statistik.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa dominasi jumlah deteksi BBH membuktikan lubang hitam biner lebih sering bergabung di alam semesta dibanding bintang neutron biner (mengabaikan bias jangkauan volume $V \propto \mathcal{M}_c^{5/2}$).</p>
-
-  <p><strong>Sumber:</strong> Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memaparkan parameter utama GW170817 dan membedakannya dari GW150914.</p>
+  <h4>Poin bahasan</h4><p>Waktu 12:41:04 UTC; durasi ~100 detik mulai 24 Hz; SNR gabungan 32,4; massa komponen 1,17–1,60 M☉; massa total 2,74 M☉; jarak ~40 Mpc; luas lokalisasi 28 deg².</p>
+  <h4>Definisi &amp; notasi</h4><p>Event ID: GW170817 (BNS inspiral).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan durasi ~100 detik (&gt; 3000 siklus gelombang) terhadap GW150914 (~0,2 detik) menggunakan rumus waktu koalesensi Bab 7C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lokalisasi super tajam (28 deg²) dicapai karena Virgo turut aktif dan sumber berada tepat di titik buta Virgo sehingga membantu mengeliminasi arah langit lainnya! Latihan: hitung massa chirp ℳ_c untuk dua bintang neutron masing-masing 1,37 M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas persamaan keadaan (EoS) nuklir padat secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi sinyal pembuka bagi rangkaian penemuan elektromagnetik pada subbab B–D. Sumber: Abbott et al. (2017a, PRL 119, 161101).</p>
   </details>
-
   <details>
-  <summary><h3>B. Distribusi massa, celah massa, dan spin efektif $\chi_{\mathrm{eff}}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengenalkan parameter populasi utama yang dipakai untuk menguji jalur pembentukan astrofisika biner lubang hitam.</p>
-
+  <summary><h3>B. Koinsidensi Sinar Gamma: GRB 170817A dan Keterlambatan 1,7 Detik</h3></summary>
+  <p><strong>Catatan:</strong> Konfirmasi pertama bahwa merger bintang neutron menghasilkan semburan sinar gamma pendek (sGRB).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan makna fisis distribusi massa (fitur puncak $\sim 10\,M_\odot$ dan $\sim 35\,M_\odot$) serta parameter spin efektif sejajar orbit $\chi_{\mathrm{eff}}$ untuk membedakan evolusi biner terisolasi dari pembentukan dinamis.</p>
-  <h4>Poin bahasan</h4><p>Parameter spin efektif $\chi_{\mathrm{eff}}$ merupakan kombinasi berbobot massa dari proyeksi spin kedua komponen sepanjang sumbu momentum sudut orbit $\hat{\mathbf{L}}$. Nilai $\chi_{\mathrm{eff}} > 0$ mengindikasikan spin cenderung sejajar orbit (jalur biner terisolasi), sedangkan distribusi simetris di sekitar $0$ (termasuk $\chi_{\mathrm{eff}} < 0$) mengindikasikan perakitan dinamis acak di gugus padat.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\chi_{\mathrm{eff}} = \frac{m_1 \chi_{1z} + m_2 \chi_{2z}}{m_1 + m_2} \in [-1, 1]$, dengan $\chi_{iz} = \frac{c\,\mathbf{S}_i \cdot \hat{\mathbf{L}}}{G m_i^2}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah interpretasi populasi: (1) periksa fitur lokal pada spektrum massa utama ($m_1$) di sekitar $\sim 10\,M_\odot$ dan $\sim 35\,M_\odot$; (2) bandingkan jumlah peristiwa dengan $\chi_{\mathrm{eff}} > 0$ vs $\chi_{\mathrm{eff}} < 0$; (3) kaitkan dengan teori supernova ketidakstabilan pasangan (<em>pair-instability</em>) untuk lubang hitam bermassa tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah BBH memiliki $m_1 = 30\,M_\odot$, $m_2 = 15\,M_\odot$, $\chi_{1z} = +0.6$, dan $\chi_{2z} = -0.3$. Hitung $\chi_{\mathrm{eff}} = \frac{30(0.6) + 15(-0.3)}{45} = +0.30$. Latihan: jelaskan secara fisik mengapa komponen bermassa lebih berat ($m_1$) mendominasi nilai $\chi_{\mathrm{eff}}$.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan fisis populasi dari kacamata parameter GW; tidak menurunkan simulasi sintesis populasi bintang secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan parameter intrinsik yang diukur melalui <em>matched filtering</em> (Bab 10) dengan implikasi astrofisika galaksi.</p>
-  <h4>Kesalahan umum</h4><p>Menafsirkan $\chi_{\mathrm{eff}} \approx 0$ sebagai bukti pasti bahwa kedua lubang hitam tidak berputar sama sekali, padahal spin bisa saja besar namun mengarah berlawanan ($\chi_{1z} = -\chi_{2z}$) atau terletak di bidang orbit.</p>
-
-  <p><strong>Sumber:</strong> Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan signifikansi keterlambatan Δt = 1,74 s antara GW170817 dan GRB 170817A.</p>
+  <h4>Poin bahasan</h4><p>Deteksi Fermi-GBM dan INTEGRAL; probabilitas kebetulan 5,0×10⁻⁸; keterbatasan jet off-axis dan sifat GRB terlemah yang pernah diamati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δt_obs ≈ 1,74 s; E_peak ≈ 185 keV (pulsa utama ~0,6 s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio Δt_obs / T_tempuh di mana T_tempuh = 40 Mpc / c ≈ 1,30×10⁸ tahun ≈ 4,1×10¹⁵ detik!</p>
+  <h4>Contoh &amp; latihan</h4><p>Fakta bahwa dua sinyal berbeda jenis ini tiba berselang hanya 1,7 detik setelah menempuh perjalanan 130 juta tahun sungguh mencengangkan! Latihan: hitung batas atas |v_g − c|/c sederhana dari 1,74 s dibagi 4,1×10¹⁵ s.</p>
+  <h4>Batas Cakupan</h4><p>Model hidrodinamika jet terstruktur off-axis dibahas sebatas garis besar.</p>
+  <h4>Keterkaitan</h4><p>Penentu batas kecepatan gravitasi di subbab E. Sumber: Abbott et al. (2017b, ApJL 848); NASA HEASARC (2017).</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji polarisasi tambahan (mode skalar dan vektor)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan cara jaringan multi-detektor menguji apakah ada polarisasi di luar mode tensorial $+$ dan $\times$ prediksi GR.</p>
-
+  <summary><h3>C. Penemuan Optik Kilonova AT 2017gfo di Galaksi NGC 4993</h3></summary>
+  <p><strong>Catatan:</strong> Pencarian teleskop dunia dalam 11 jam yang mengunci galaksi induk dan melahirkan bukti nukleosintesis unsur berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan enam mode polarisasi gelombang gravitasi pada teori metrik gravitasi umum (2 tensor: $+, \times$; 2 vektor: $x, y$; 2 skalar: <em>breathing</em> $b$ dan <em>longitudinal</em> $l$) serta bagaimana perbandingan Bayes faktor menguji hipotesis GR.</p>
-  <h4>Poin bahasan</h4><p>Teori relativitas umum hanya membolehkan 2 polarisasi tensorial. Teori metrik alternatif dapat memuat hingga 4 polarisasi tambahan. Karena setiap mode memiliki fungsi pola antena berbeda ($F_b, F_l, F_x, F_y$), jaringan multi-detektor dengan orientasi berbeda dapat membedakannya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor Bayes perbandingan hipotesis: $\mathcal{B}^{\mathrm{T}}_{\mathrm{V}} = \frac{p(\mathrm{data}|\text{tensor murni})}{p(\mathrm{data}|\text{vektor murni})}$ dan $\mathcal{B}^{\mathrm{T}}_{\mathrm{S}}$ untuk hipotesis skalar murni.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian: (1) uji sinyal kuat dengan minimal 3 detektor aktif (LIGO H1, L1, dan Virgo); (2) hitung <em>evidence</em> untuk model tensor murni ($+, \times$) versus model vektor murni atau skalar murni; (3) perhatikan bahwa pada sinyal tunggal BNS GW170817, hipotesis tensor murni jauh lebih disukai dibandingkan skalar atau vektor murni.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan secara geometris mengapa mode <em>breathing</em> skalar memiliki fungsi respons yang sama untuk kedua sumbu yang berputar di bidang detektor ($F_b(\theta,\phi) = -\frac{1}{2}\sin^2\theta \cos(2\phi)$, tidak bergantung sudut polarisasi $\psi$). Latihan: mengapa diperlukan setidaknya 5–6 detektor independen untuk memecah semua 6 polarisasi sekaligus tanpa asumsi <em>prior</em>?</p>
-  <h4>Batas Cakupan</h4><p>Tinjauan empiris berbasis uji hipotesis; tidak menurunkan aksi teori gravitasi alternatif (Brans–Dicke, Einstein-Æther) secara formal.</p>
-  <h4>Keterkaitan</h4><p>Memperluas klaim Bab 3.B dan Bab 2.E ke pengujian eksperimental langsung.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa satu detektor interferometer saja mampu membedakan apakah gelombang yang lewat bertipe tensor ($+$) atau skalar (<em>breathing</em>).</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2017a); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan kaitan kilonova dengan peluruhan radioaktif inti proses-r (emas, platinum, lantanida).</p>
+  <h4>Poin bahasan</h4><p>Identifikasi sumber optik oleh kolaborasi 1M2H/Swope/DECam/DLT40 dkk.; galaksi elips NGC 4993 (~40 Mpc); pergeseran warna dari biru (panas) ke inframerah-dekat (opasitas lantanida).</p>
+  <h4>Definisi &amp; notasi</h4><p>AT 2017gfo: nama sementara optik/NIR kilonova GW170817; proses-r (rapid neutron capture).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ejekta kaya neutron mengalami peluruhan radioaktif cepat yang memanaskan materi dan memancarkan cahaya optik–inframerah selama beberapa hari hingga minggu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lebih dari 3.000 astronom di seluruh dunia terlibat memantau GW170817 dari gelombang gamma hingga radio—sebuah kampanye observasi terbesar dalam sejarah astronomi! Latihan: jelaskan mengapa unsur lantanida membuat kilonova cepat memerah.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan jaringan reaksi nuklir proses-r secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Identifikasi NGC 4993 menjadi kunci pengukuran redshift kosmik H₀ di Bab 16. Sumber: Abbott et al. (2017c, Nature 551, 85); Galaxies (2018).</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji koefisien <em>post-Newtonian</em> dan propagasi gelombang</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji keakuratan ekspansi <em>post-Newtonian</em> (PN) di medan kuat serta ketiadaan dispersi dan pelanggaran Lorentz.</p>
-
+  <summary><h3>D. Afterglow Sinar-X dan Radio serta Struktur Jet</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa pancaran energi rendah baru muncul berhari-hari setelah merger.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan pengujian parametrik deviasi fase $\delta\hat{\phi}_i$ pada setiap orde <em>post-Newtonian</em> serta pengetatan batas atas massa graviton $m_g$ dari penggabungan seluruh peristiwa katalog GWTC-3.</p>
-  <h4>Poin bahasan</h4><p>Pada <em>inspiral</em> GR, setiap koefisien fase $\phi_i$ (seperti 0PN, 1PN, 1.5PN <em>tail term</em>, 2PN) adalah fungsi unik dari massa dan spin. Penyimpangan $\delta\hat{\phi}_i \neq 0$ menandakan kegagalan GR dalam dinamika pembangkitan gelombang. Selain itu, relasi dispersi modifikasi $E^2 = p^2 c^2 + A_\alpha p^\alpha c^\alpha$ menguji perambatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kasus $\alpha = 0$ dan $A_0 = m_g^2 c^4 > 0$ mengembalikan massa graviton dengan panjang gelombang Compton $\lambda_g = \frac{h}{m_g c}$; batas gabungan GWTC-3 memperketat $m_g$ hingga skala $\sim 10^{-23}\,\mathrm{eV}/c^2$ (sekitar satu orde lebih ketat dari GW150914 tunggal).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis parametrik gabungan: (1) lakukan inferensi posterior untuk satu koefisien deviasi $\delta\hat{\phi}_i$ per peristiwa sambil menjaga koefisien lain sesuai GR; (2) kalikan likelihood gabungan dari puluhan peristiwa independen; (3) periksa apakah nilai $\delta\hat{\phi}_i = 0$ berada dalam pita kredibilitas 90%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bandingkan batas massa graviton dari GW150914 ($\le 1.2\times 10^{-22}\,\mathrm{eV}/c^2$) dengan batas gabungan katalog (~$1.3\times 10^{-23}\,\mathrm{eV}/c^2$): peningkatan hampir satu orde besaran! Latihan: mengapa sinyal pada jarak kosmologis lebih jauh memberikan batas dispersi yang jauh lebih ketat?</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci formulasi ekspansi fase 3.5PN secara aljabar; fokus pada logika uji konsistensi GR.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas awal GW150914 (Bab 11.D) dengan uji menyeluruh yang dirujuk lebih lanjut pada Buku 55.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa kegagalan menemukan deviasi $\delta\hat{\phi}_i \neq 0$ membuktikan GR benar secara absolut pada semua skala energi termasuk gravitasi kuantum.</p>
-
-  <p><strong>Sumber:</strong> Abbott, B. P., et al. (2016); Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan penundaan kemunculan afterglow sinar-X (9 hari) dan radio (16 hari).</p>
+  <h4>Poin bahasan</h4><p>Jet relativistik off-axis; perlambatan oleh medium antarbintang; pelebaran sudut pancaran Doppler hingga mencapai Bumi.</p>
+  <h4>Definisi &amp; notasi</h4><p>θ_v: sudut pandang pengamat terhadap sumbu jet (~20–30°).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat faktor Lorentz jet Γ melambat akibat menabrak gas di sekitar merger, sinar radiasi melebar (1/Γ) sehingga akhirnya menyapu garis pandang pengamat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Naiknya kecerlangan afterglow selama ~100 hari pertama membuktikan struktur jet relativistik yang kompleks dari merger BNS. Latihan: sebutkan mengapa GRB 170817A tampak jauh lebih redup dibanding sGRB tipikal lainnya.</p>
+  <h4>Batas Cakupan</h4><p>Detail model numerik synchrotron afterglow di luar lingkup buku ini.</p>
+  <h4>Keterkaitan</h4><p>Membantu mempersempit sudut inklinasi ι yang berguna mengurangi galat H₀ (Bab 16). Sumber: Galaxies (2018); Abbott et al. (2017c, Nature 551, 85).</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji residu sinyal dan <em>no-hair theorem</em> pada <em>ringdown</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai apakah data setelah dikurangi model GR murni hanya menyisakan derau murni serta menguji spektrum lubang hitam akhir.</p>
-
+  <summary><h3>E. Kendala Kecepatan Gravitasi (v_g ≈ c hingga 10⁻¹⁵)</h3></summary>
+  <p><strong>Catatan:</strong> Dampak dramatis selisih waktu 1,74 detik terhadap teori gravitasi alternatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan uji residu (<em>residuals test</em>) dan uji spektroskopi lubang hitam (<em>ringdown</em>) untuk memeriksa apakah objek hasil merger sesuai dengan prediksi solusi Kerr (teorema <em>no-hair</em>).</p>
-  <h4>Poin bahasan</h4><p>Dalam GR, lubang hitam stasioner berputar sepenuhnya ditentukan oleh dua parameter: massa $M_f$ dan spin tak berdimensi $a_f$. Karenanya, frekuensi dan waktu redam semua mode <em>quasinormal</em> (seperti mode dasar $(2,2,0)$ dan <em>overtone</em> $(2,2,1)$ atau harmonik $(3,3,0)$) harus konsisten satu sama lain.</p>
-  <h4>Definisi &amp; notasi</h4><p>Residu data: $r(t) = s(t) - h_{\mathrm{GR}}(t)$; uji dilakukan dengan memeriksa apakah SNR residu konsisten dengan distribusi derau instrumental latar belakang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi <em>ringdown</em>: (1) kurangkan gelombang <em>best-fit</em> GR dari data $s(t)$; (2) jalankan pencarian kelebihan daya koheren pada residu $r(t)$; (3) untuk peristiwa ber-SNR tinggi, ukur frekuensi mode lebih dari satu secara independen untuk menguji konsistensi prediksi $(M_f, a_f)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika pengukuran mode dominan $(2,2,0)$ mengunci nilai $(M_f, a_f)$, maka setiap mode tambahan (mis. $(3,3,0)$) memiliki nilai $(f, \tau)$ yang terkunci tanpa parameter bebas. Jelaskan bagaimana penyimpangan terukur akan membuktikan adanya <em>hair</em> eksotik atau benda kompak bukan lubang hitam. Latihan: mengapa detektor saat ini (LIGO/Virgo) masih kesulitan mengukur beberapa mode <em>ringdown</em> sekaligus dengan presisi tinggi?</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan tingkat konsep pengujian GR; metrik Kerr eksplisit adalah milik Buku 54.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Buku 53 ke Buku 54 (solusi Kerr) dan Buku 55 (uji teori relativitas di lapangan dan langit).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa uji <em>residuals</em> yang menghasilkan SNR kecil otomatis menjamin tidak ada kesalahan sistematik pemodelan bentuk gelombang pada SNR ekstrem detektor generasi ketiga.</p>
-
-  <p><strong>Sumber:</strong> Abbott, R., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung batas selisih relatif (v_g − c)/c dari GW170817 dan menafsirkan konsekuensinya.</p>
+  <h4>Poin bahasan</h4><p>Asumsi emisi foton terjadi dalam 0–10 detik setelah merger; batas bawah (v_g − c)/c ≥ −3×10⁻¹⁵ dan batas atas ~ +7×10⁻¹⁶; gugurnya berbagai model modifikasi gravitasi (misal teori tanpa materi gelap tertentu).</p>
+  <h4>Definisi &amp; notasi</h4><p>v_g: kelajuan perambatan gelombang gravitasi; c: kelajuan cahaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan selisih waktu tiba Δt ≈ (d/c)(1 − v_g/c) + Δt_emisi dengan d ≈ 40 Mpc.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan satu pengamatan tunggal, sebagian besar teori energi gelap modifikasi (Horndeski) yang memprediksi v_g ≠ c langsung tersingkir! Latihan: berapa perbedaan jarak tempuh bila v_g dan c berbeda 10⁻¹⁵ pada jarak 40 Mpc?</p>
+  <h4>Batas Cakupan</h4><p>Batas berlaku pada pita frekuensi audio LIGO (~10–1000 Hz).</p>
+  <h4>Keterkaitan</h4><p>Penghubung kuat antara astronomi multi-messenger (Bab 15) dan uji gravitasi fundamental (Bab 17). Sumber: Abbott et al. (2017b, ApJL 848); Indico CERN (2025).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Pencarian Neutrino Energi Tinggi dan Keterbatasannya</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi spektrum multi-messenger dengan detektor neutrino (IceCube, ANTARES, Pierre Auger).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa tidak terdeteksinya neutrino pada GW170817 tetap memberi informasi fisis penting.</p>
+  <h4>Poin bahasan</h4><p>Pencarian dalam jendela ±500 detik dan 14 hari pasca-merger; batas atas fluks neutrino energi GeV–PeV; konsisten dengan geometri jet off-axis.</p>
+  <h4>Definisi &amp; notasi</h4><p>E_ν: energi neutrino; konsistensi non-deteksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan batas atas energi terdeteksi terhadap model pancaran neutrino dari jet GRB on-axis vs off-axis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Non-deteksi neutrino memberi dukungan tambahan bahwa jet relativistik tidak mengarah langsung ke Bumi. Latihan: sebutkan dua jenis pesan kosmik lain selain GW dan foton yang menyusun astronomi multi-messenger.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme Cherenkov detektor IceCube secara teknis.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus multi-messenger GW170817 sebelum aplikasi kosmologi di Bab 16. Sumber: Abbott et al. (2017a, PRL 119, 161101).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Detektor Generasi Ketiga Darat: Einstein Telescope dan Cosmic Explorer</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas lompatan kepekaan satu orde besaran melalui desain observatorium darat generasi ketiga (3G)—Einstein Telescope (ET) di Eropa dan Cosmic Explorer (CE) di Amerika Serikat—yang akan mengamati merger lubang hitam hingga z ~ 20.</p>
-
+<summary><h2>Bab 16: Aplikasi Kosmologi: Sirene Standar dan Pengukuran Konstanta Hubble H₀</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan bagaimana gelombang gravitasi mengukur skala ekspansi alam semesta secara mandiri tanpa tangga jarak astronomis.</p>
   <details>
-  <summary><h3>A. Keterbatasan observatorium 2G dan motivasi sensitivitas 3G</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan batas fisik struktural fasilitas darat 3–4 km (2G) yang memicu pembangunan fasilitas 10–40 km (3G).</p>
-
+  <summary><h3>A. Konsep Sirene Standar (Standard Siren) oleh Schutz (1986)</h3></summary>
+  <p><strong>Catatan:</strong> Analog akustik dari lilin standar supernova, namun sepenuhnya terkalibrasi oleh Relativitas Umum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menganalisis mengapa peningkatan bertahap pada terowongan vakum sepanjang $3$–$4\,\mathrm{km}$ akan segera mentok pada batas seismik/gradien gravitasi dan bagaimana peningkatan panjang lengan memperbesar rasio sinyal terhadap derau perpindahan.</p>
-  <h4>Poin bahasan</h4><p>Sinyal regangan $\Delta L = hL$ meningkat sebanding lurus dengan panjang lengan $L$, sedangkan banyak sumber derau perpindahan (seperti derau termal cermin dan derau suspensi) tidak bertambah secepat $L$ sehingga sensitivitas regangan $\sqrt{S_h} = \sqrt{S_x}/L$ membaik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target peningkatan sensitivitas regangan generasi ketiga (3G) adalah sekitar $\sim 10$ kali lebih baik daripada Advanced LIGO desain, yang meningkatkan volume pengamatan ($V \propto R^3$) sekitar $10^3 = 1000$ kali lipat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis skala: (1) bandingkan ASD regangan Advanced LIGO ($\sim 10^{-23}$–$10^{-24}\,\mathrm{Hz}^{-1/2}$) dengan target 3G ($\sim 10^{-24}$–$10^{-25}\,\mathrm{Hz}^{-1/2}$); (2) petakan perluasan pita frekuensi rendah dari $10\,\mathrm{Hz}$ turun hingga $\sim 2$–$5\,\mathrm{Hz}$; (3) evaluasi lonjakan SNR peristiwa (dari $\sim 20$ menjadi ratusan hingga $>1000$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika suatu sumber BBH seperti GW150914 memiliki $\rho \approx 24$ di Advanced LIGO, perkirakan SNR-nya di detektor 3G yang 10 kali lebih sensitif pada pita frekuensi sama ($\rho \approx 240$!). Latihan: mengapa peningkatan sensitivitas frekuensi rendah ke $2$–$5\,\mathrm{Hz}$ memperpanjang durasi sinyal BNS di dalam pita dari $\sim 100\,\mathrm{s}$ menjadi puluhan menit hingga beberapa jam?</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada fisika sensitivitas dan jangkauan astrofisika; tidak membahas anggaran proyek politik atau pemilihan lokasi geografis rinci.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan batas fundamental Bab 9 dengan lompatan instrumen masa depan pada Subbab B dan C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa detektor 3G cukup menggunakan lubang terowongan $4\,\mathrm{km}$ yang sama hanya dengan memperbesar daya laser tanpa memperpanjang lengan atau membangun isolasi bawah tanah.</p>
-
-  <p><strong>Sumber:</strong> Punturo, M., et al. (2010); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan keunggulan sirene standar terhadap tangga jarak berbasis Cepheid–Supernova Tipe Ia.</p>
+  <h4>Poin bahasan</h4><p>Jarak luminositas d_L langsung dibaca dari amplitudo regangan h dan evolusi frekuensi ḟ; tidak bergantung pada debu antarbintang maupun kalibrasi empiris berjenjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sirene standar: sumber GW yang memberi d_L secara absolut dari hukum GR murni.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari rumus inspiral Bab 7, eliminasi massa chirp ℳ_c memakai ḟ untuk menyisakan hubungan langsung d_L ∝ (ḟ / f^(11/3)) / h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika teleskop EM mengukur redshift z (atau kecepatan resesi v_H) galaksi induk, maka H₀ ≈ v_H / d_L dapat dihitung langsung tanpa 'tangga jarak'! Latihan: jelaskan mengapa supernova Tipe Ia tidak dapat menghilangkan risiko galat kalibrasi tahap awal.</p>
+  <h4>Batas Cakupan</h4><p>Membutuhkan identifikasi galaksi induk (bright siren) atau korelasi statistik katalog galaksi (dark siren).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung hasil identifikasi NGC 4993 dari Bab 15C. Sumber: Abbott et al. (2017c, Nature 551, 85).</p>
   </details>
-
   <details>
-  <summary><h3>B. Desain segitiga <em>Einstein Telescope</em> (ET) dan konsep <em>xylophone</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan arsitektur unik ET: tiga interferometer berbentuk segitiga sama sisi $10\,\mathrm{km}$ di bawah tanah dengan dua detektor terpisah untuk frekuensi rendah dan tinggi.</p>
-
+  <summary><h3>B. Hasil Pengukuran H₀ dari GW170817</h3></summary>
+  <p><strong>Catatan:</strong> Angka pertama konstanta Hubble dari sirene standar dan posisinya di antara ketegangan kosmologi modern.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan fitur fisik <em>Einstein Telescope</em> (geometri segitiga $60^\circ$, lokasi bawah tanah sedalam $\sim 200$–$300\,\mathrm{m}$, dan konfigurasi <em>xylophone</em> ET-LF kriogenik serta ET-HF daya tinggi).</p>
-  <h4>Poin bahasan</h4><p>Satu terowongan segitiga sama sisi ($L = 10\,\mathrm{km}$) menampung tiga pasang interferometer bersudut lengan $60^\circ$ (masing-masing terdiri dari ET-LF untuk $2$–$40\,\mathrm{Hz}$ dan ET-HF untuk $40\,\mathrm{Hz}$–$10\,\mathrm{kHz}$). Pemisahan <em>xylophone</em> menyelesaikan dilema daya laser versus pemanasan cermin kriogenik (Bab 9).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor geometri sudut lengan $60^\circ$: respons antena berkurang sebesar $\sin(60^\circ) = \frac{\sqrt{3}}{2}$, namun tiga detektor bersarang secara keseluruhan memulihkan faktor penguatan $\frac{3}{2}$ dan menghilangkan seluruh titik mati (<em>blind spots</em>) serta membentuk <em>null stream</em>!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi keunggulan desain segitiga: (1) pemisahan <em>null stream</em> ($h_1 + h_2 + h_3 = n_1 + n_2 + n_3$ karena sinyal GW saling meniadakan dalam lintasan tertutup); (2) eliminasi titik mati arah datang; (3) penekanan <em>Newtonian noise</em> di bawah tanah; (4) suhu kriogenik $10$–$20\,\mathrm{K}$ khusus pada ET-LF.</p>
-  <h4>Contoh &amp; latihan</h4><p>Buktikan bahwa untuk segitiga tertutup tiga detektor dengan vektor lengan $\hat{u}_1, \hat{u}_2, \hat{u}_3$ yang memenuhi $\hat{u}_1 + \hat{u}_2 + \hat{u}_3 = 0$, jumlah respon gelombang gravitasi $h_1 + h_2 + h_3$ bernilai nol untuk sembarang arah datang dalam limit $L \ll \lambda_{\mathrm{GW}}$. Latihan: mengapa sinyal nol ini sangat berharga untuk mengidentifikasi <em>glitch</em> instrumental?</p>
-  <h4>Batas Cakupan</h4><p>Merujuk desain dasar segitiga $10\,\mathrm{km}$ Punturo et al. (2010) dan Maggiore et al. (2020); kajian alternatif dua detektor berbentuk L tidak dibahas mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menjawab masalah derau termal dan <em>Newtonian noise</em> (Bab 9.B–C) melalui arsitektur <em>xylophone</em> dan bawah tanah.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa sudut lengan $60^\circ$ membuat ET lebih buruk daripada satu detektor $90^\circ$ tanpa memperhitungkan bahwa ET berisi tiga detektor bersarang sekaligus.</p>
-
-  <p><strong>Sumber:</strong> Punturo, M., et al. (2010); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan nilai H₀ = 70,0 (+12,0/−8,0) km·s⁻¹·Mpc⁻¹ dan mengapa ketidakpastiannya masih lebar.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan aliran Hubble NGC 4993 (v_H ≈ 3017 km/s setelah koreksi gerak pekuliar); jarak GW d_L = 43,8 (+2,9/−6,9) Mpc; perbandingan terhadap Planck (~67,4) dan SHoES (~73).</p>
+  <h4>Definisi &amp; notasi</h4><p>H₀ = 70,0 (+12,0/−8,0) km·s⁻¹·Mpc⁻¹ (interval kredibel 68,3%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan H₀ ≈ v_H / d_L untuk memeriksa kompatibilitas kedua nilai utama Planck dan SHoES dengan kurva posterior GW170817.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu peristiwa GW170817 saja sudah konsisten dengan nilai Planck maupun SHoES sekaligus membuktikan metode baru ini bekerja! Latihan: hitung perkiraan galat statistik H₀ bila kita berhasil mengumpulkan N = 25 peristiwa sirene serupa (∝ 1/√N).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengeklaim penyelesaian ketegangan Hubble hanya dari satu peristiwa.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa pengukuran sudut inklinasi di subbab C sangat menentukan presisi H₀. Sumber: Abbott et al. (2017c, Nature 551, 85; arXiv:1710.05835).</p>
   </details>
-
   <details>
-  <summary><h3>C. <em>Cosmic Explorer</em> (CE): keunggulan lengan permukaan $40\,\mathrm{km}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan strategi Amerika Serikat (lengan panjang $40\,\mathrm{km}$ berbentuk L di permukaan) dengan strategi segitiga bawah tanah Eropa (ET).</p>
-
+  <summary><h3>C. Degenerasi Jarak–Inklinasi (d_L – cos ι)</h3></summary>
+  <p><strong>Catatan:</strong> Sumber ketidakpastian sistematis terbesar dalam pengukuran H₀ dari satu deteksi GW.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan konsep fisik <em>Cosmic Explorer</em> (lengan $40\,\mathrm{km}$, sudut $90^\circ$, peningkatan sensitivitas ekstrem melalui rasio $L = 10\times L_{\mathrm{LIGO}}$) serta sinerginya ketika beroperasi bersama ET.</p>
-  <h4>Poin bahasan</h4><p>Memperpanjang lengan dari $4\,\mathrm{km}$ ke $40\,\mathrm{km}$ secara langsung menekan hampir seluruh derau perpindahan (derau termal lapisan, derau suspensi, dan derau kuantum) sebesar faktor 10 relatif terhadap regangan sinyal, sambil mempertahankan geometri L $90^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perbandingan skala: $L_{\mathrm{CE}} = 40\,\mathrm{km}$ (panjang lengan 10× LIGO), sudut $90^\circ$; untuk frekuensi sangat rendah ($f \lesssim 5\,\mathrm{Hz}$), ET bawah tanah tetap unggul dalam menekan <em>Newtonian noise</em>.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan ET versus CE pada empat sumbu: (1) panjang lengan dan sudut ($10\,\mathrm{km}, 60^\circ$ vs $40\,\mathrm{km}, 90^\circ$), (2) lokasi (bawah tanah vs permukaan), (3) keunggulan spektral (ET di $2$–$10\,\mathrm{Hz}$ vs CE di $>10\,\mathrm{Hz}$), (4) peran bersama dalam jaringan global untuk triangulasi antar-benua.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung selisih waktu tempuh cahaya maksimum antar-situs Eropa (ET) dan Amerika Serikat (CE) ($\sim 7000\,\mathrm{km} \implies \tau_{\max} \approx 23\,\mathrm{ms}$). Latihan: mengapa operasi tunggal ET di Eropa ditambah CE di Amerika Serikat menghasilkan lokalisasi langit jauh lebih presisi dibanding masing-masing beroperasi sendiri?</p>
-  <h4>Batas Cakupan</h4><p>Hanya merangkum prinsip fisik dasar dan perbandingan komplementer dengan ET tanpa detail studi lokasi sipil.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan logika garis dasar triangulasi multi-detektor dari Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Memperlakukan ET dan CE sebagai proyek saling meniadakan yang identik, padahal keduanya saling melengkapi secara spektral dan geografis.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa sistem jauh yang face-on menghasilkan amplitudo GW hampir sama dengan sistem dekat yang miring.</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan h_+ ∝ (1 + cos²ι)/(2 d_L) dan h_× ∝ (cos ι)/d_L; kemiripan fungsi di sekitar cos ι ≈ ±1; pemecahan degenerasi lewat afterglow jet atau banyak detektor.</p>
+  <h4>Definisi &amp; notasi</h4><p>ι: inklinasi orbit; cos ι ∈ [−1, +1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai (1 + cos²ι)/2 pada ι = 0° (1,0) vs ι = 30° (0,875) — selisih amplitudo hanya 12,5% tetapi dapat menggeser d_L secara signifikan!</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pengamatan radio/optik berhasil mengunci sudut pandang jet θ_v, batas lebar cos ι pada posterior GW langsung menyempit tajam. Latihan: hitung perubahan relatif d_L jika ι diasumsikan 0° padahal sebenarnya 45°.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas degenerasi utama pada mode kuadrupol (ℓ=2, m=2).</p>
+  <h4>Keterkaitan</h4><p>Mengarah ke strategi dark sirens ketika tidak ada cahaya EM (subbab D). Sumber: Abbott et al. (2017c, Nature 551, 85).</p>
   </details>
-
   <details>
-  <summary><h3>D. Jangkauan kosmologis 3G: merger BBH hingga $z \sim 20$ dan laju deteksi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan transformasi skala dari puluhan peristiwa/tahun menjadi ratusan ribu peristiwa/tahun pada era 3G.</p>
-
+  <summary><h3>D. Sirene Gelap (Dark Sirens) dari Katalog BBH</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur H₀ bahkan tanpa kilonova maupun GRB menggunakan katalog galaksi 3D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan kemampuan detektor 3G (ET/CE) mendeteksi hampir seluruh merger lubang hitam bermassa bintang di alam semesta teramati hingga <em>redshift</em> $z \sim 20$ (termasuk benih lubang hitam bintang Populasi III).</p>
-  <h4>Poin bahasan</h4><p>Pada sensitivitas 3G, jangkauan BBH mencapai $z \sim 10$–$20$ (era fajar kosmik sebelum galaksi dewasa terbentuk), sedangkan jangkauan BNS mencapai $z \sim 2$–$3$ (puncak pembentukan bintang kosmik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Perkiraan orde laju deteksi ET/CE: $\sim 10^4$–$10^5$ merger BBH dan $\sim 10^4$–$10^5$ merger BNS per tahun; sinyal tumpang tindih (<em>overlapping signals</em>) menjadi tantangan analisis data baru.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis jangkauan: (1) bandingkan horizon deteksi <em>redshift</em> 2G ($z \sim 1$ untuk BBH) vs 3G ($z \sim 20$); (2) perhatikan bahwa pada $z = 10$, massa detektor $(1+z)M = 11M$ menggeser sinyal ke frekuensi 11 kali lebih rendah; (3) identifikasi kebutuhan pita $2$–$10\,\mathrm{Hz}$ di ET untuk melihat merger BBH ber-redshift tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah biner lubang hitam $m_1 = m_2 = 30\,M_\odot$ ($f_{\mathrm{ISCO}}^{\mathrm{src}} \approx 73\,\mathrm{Hz}$) bergabung di $z = 10$. Hitung frekuensi ISCO di kerangka detektor Bumi ($73/11 \approx 6.6\,\mathrm{Hz}$). Latihan: mengapa Advanced LIGO yang terpotong di $\sim 10$–$15\,\mathrm{Hz}$ tidak dapat melihat fase <em>inspiral</em> sistem tersebut?</p>
-  <h4>Batas Cakupan</h4><p>Angka laju deteksi merupakan estimasi rentang populasi standar dalam literatur <em>science case</em> ET (Maggiore et al., 2020) yang bergantung pada model laju merger bintang.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan rumus <em>redshift</em> massa Bab 14.A langsung dengan motivasi teknis frekuensi rendah Bab 16.B.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa biner lubang hitam bermassa bintang $30\,M_\odot$ di $z = 10$ tetap muncul pada pita frekuensi $100\,\mathrm{Hz}$ yang sama seperti GW150914.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan ide statistik di balik pengukuran H₀ menggunakan penggabungan lubang hitam biner (GWTC-3).</p>
+  <h4>Poin bahasan</h4><p>Tidak ada cahaya EM untuk BBH; korelasi silang volume lokalisasi GW dengan daftar galaksi ber-redshift diketahui; konvergensi probabilitas saat puluhan–ratusan event digabung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dark siren: sumber GW tanpa counterpart elektromagnetik teridentifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Likelihood akhir merupakan penjumlahan berbobot atas seluruh galaksi kandidat di dalam volume lokalisasi 3D (d_L, α, δ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun satu BBH memberi informasi H₀ sangat lemah, penggabungan puluhan peristiwa dari GWTC-3 mulai memberi batas statistik yang independen dan tajam. Latihan: sebutkan syarat utama katalog galaksi agar metode dark siren bebas bias.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode fitur spektral distribusi massa (spectral sirens) secara teknis.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan bahwa katalog 90 event GWTC-3 (Bab 14) juga memiliki nilai kosmologis. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 Cosmology).</p>
   </details>
-
   <details>
-  <summary><h3>E. Tantangan baru era 3G: sinyal tumpang tindih dan akurasi <em>waveform</em></h3></summary>
-
-  <p><strong>Catatan:</strong> Mengidentifikasi pergeseran masalah analisis data ketika detektor menjadi terlalu sensitif dan terlalu ramai sinyal.</p>
-
+  <summary><h3>E. Prospek Presisi H₀ di Era Jaringan Masa Depan</h3></summary>
+  <p><strong>Catatan:</strong> Menuju ketidakpastian H₀ &lt; 1–2% yang sanggup memutus ketegangan Hubble.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan dua tantangan utama era 3G: (1) pemisahan ribuan sinyal BNS yang saling tumpang tindih (<em>overlapping signals</em>) dalam data deret waktu kontinu; (2) tuntutan model bentuk gelombang <em>post-Newtonian</em>/NR yang sangat presisi untuk menghindari bias sistematik pada SNR $\sim 1000$.</p>
-  <h4>Poin bahasan</h4><p>Ketika BNS berada dalam pita selama puluhan menit hingga jam dan laju deteksi mencapai satu per beberapa menit, sinyal tidak lagi terisolasi seperti GW150914 atau GW170817. Selain itu, galat model teoretis $\delta h$ menjadi lebih besar dari derau instrumen saat SNR $\rho \gtrsim 100$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat keakuratan <em>waveform</em> agar bebas bias: ketidakcocokan (<em>mismatch</em>) harus memenuhi $1 - \mathcal{M} \lesssim \frac{1}{2\rho^2}$; untuk $\rho = 1000$, diperlukan $1 - \mathcal{M} \lesssim 5\times 10^{-7}$!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi kesiapan analisis: (1) hitung syarat <em>mismatch</em> terhadap target $\rho$ maksimum; (2) bandingkan dengan bank <em>template</em> 2G ($1-\mathcal{M} \sim 0.03$ untuk deteksi); (3) perhatikan perlunya <em>global fit</em> serentak dan akselerasi <em>surrogate modeling</em> berbasis fisika.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung <em>mismatch</em> maksimum yang diizinkan untuk $\rho = 20$ (GW150914-like: $1.25\times 10^{-3}$) dibandingkan $\rho = 500$ (era 3G: $2\times 10^{-6}$, menuntut ketepatan lebih dari 600 kali lipat lebih tinggi!). Latihan: mengapa sinyal BNS yang berlangsung 1 jam mengalami modulasi amplitudo akibat rotasi Bumi di dalam satu pengamatan tunggal?</p>
-  <h4>Batas Cakupan</h4><p>Tinjauan konseptual kesiapan teoretis dan komputasional tanpa membahas algoritma <em>machine learning</em> tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan syarat <em>mismatch</em> Bab 10.C dengan kebutuhan teoretis masa depan.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa peningkatan SNR menjadi $1000$ otomatis menghilangkan semua galat, padahal pada SNR tinggi galat sistematik model teoretis mendominasi galat statistik.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan jumlah deteksi sirene standar yang diperlukan untuk mencapai presisi kosmologis tinggi.</p>
+  <h4>Poin bahasan</h4><p>Penskalaan galat σ(H₀)/H₀ ~ 15% / √N untuk bright siren setipe GW170817; peran Einstein Telescope dan LISA pada jarak kosmik z &gt; 0,5.</p>
+  <h4>Definisi &amp; notasi</h4><p>z: redshift kosmologis; σ_H0: ketidakpastian relatif H₀.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika satu event memberi ~14% galat relatif, untuk menekan galat ke ~2% diperlukan N ≈ (14/2)² ≈ 49 peristiwa setara (tergantung sebaran inklinasi dan gerak pekuliar).</p>
+  <h4>Contoh &amp; latihan</h4><p>Presisi 1–2% yang bebas tangga jarak akan menjadi wasit penentu apakah ketegangan Hubble berasal dari galat sistematis lokal atau fisika baru di alam semesta awal. Latihan: hitung N yang dibutuhkan untuk mencapai target galat 1%.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi penskalaan sederhana 1/√N mengabaikan perbaikan pemodelan inklinasi dan lensing lemah pada z tinggi.</p>
+  <h4>Keterkaitan</h4><p>Mengarah ke kemampuan misi generasi ke-3 di Bab 18. Sumber: Abbott et al. (2017c, Nature 551, 85); Maggiore (2007, Bab 1).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Detektor Luar Angkasa (LISA) dan Pulsar Timing Arrays (NANOGrav)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memperluas jendela pengamatan dari pita darat ke frekuensi milihertz (LISA di luar angkasa) dan nanohertz (<em>Pulsar Timing Arrays</em> skala galaksi seperti NANOGrav), lengkap dengan korelasi kuadrupolar Hellings–Downs.</p>
-
+<summary><h2>Bab 17: Uji Relativitas Umum dan Gravitasi Kuantum Fenomenologis lewat Gelombang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana sinyal dari rezim medan kuat dan dinamis (v ~ 0,5 c) membuka pengujian Relativitas Umum yang sebelumnya mustahil.</p>
   <details>
-  <summary><h3>A. Arsitektur misi luar angkasa LISA: segitiga laser $2.5\,\mathrm{juta\,km}$</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan mengapa observatorium gelombang gravitasi harus keluar dari Bumi untuk mengamati pita $10^{-4}$–$10^{-1}\,\mathrm{Hz}$.</p>
-
+  <summary><h3>A. Uji Koefisien Post-Newtonian pada Fase Inspiral</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah setiap suku evolusi fasa GW cocok persis dengan prediksi Relativitas Umum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menguraikan konfigurasi fisik <em>Laser Interferometer Space Antenna</em> (LISA): tiga wahana antariksa membentuk segitiga sama sisi sepanjang $L = 2.5\times 10^6\,\mathrm{km}$ dalam orbit heliosentris mengikuti Bumi, bebas dari dinding seismik dan <em>Newtonian noise</em>.</p>
-  <h4>Poin bahasan</h4><p>Di pita milihertz, Bumi sendiri terlalu bising secara seismik dan terlalu kecil untuk menampung lengan jutaan kilometer. LISA menggunakan massa uji jatuh bebas (<em>drag-free</em>) di dalam wahana yang melindungi mereka dari angin surya dan tekanan radiasi Matahari.</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang lengan $L = 2.5\times 10^9\,\mathrm{m}$; pita sensitivitas optimal $f \sim 10^{-4}$–$10^{-1}\,\mathrm{Hz}$; frekuensi karakteristik transfer $f_* = \frac{c}{2\pi L} \approx 19.1\,\mathrm{mHz}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis perbedaan terhadap LIGO: (1) bandingkan $L$ ($2.5\times 10^6\,\mathrm{km}$ vs $4\,\mathrm{km}$); (2) perhatikan bahwa pada $f \gtrsim f_* \approx 19\,\mathrm{mHz}$, asumsi $L \ll \lambda_{\mathrm{GW}}$ gagal sehingga fungsi respons mengalami modulasi frekuensi; (3) gunakan <em>Time-Delay Interferometry</em> (TDI) untuk meniadakan derau frekuensi laser.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung frekuensi transfer $f_* = \frac{c}{2\pi L}$ untuk $L = 2.5\times 10^9\,\mathrm{m}$ ($\approx 0.0191\,\mathrm{Hz} = 19.1\,\mathrm{mHz}$). Latihan: mengapa sinyal tidak memantul bolak-balik di dalam rongga Fabry–Pérot pada LISA seperti di LIGO (pikirkan jarak difraksi berkas laser sejauh $2.5\,\mathrm{juta\,km}$)?</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci desain mekanik sensor inersia GRS atau subsistem propulsi mikro-Newton.</p>
-  <h4>Keterkaitan</h4><p>Menjawab batas pita rendah Bab 1.E dan Bab 9.B yang mustahil ditembus di permukaan Bumi.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa LISA akan memakai cermin pasif untuk memantulkan laser kembali sepanjang $2.5\,\mathrm{juta\,km}$ tanpa <em>transponder</em> aktif pengunci fase.</p>
-
-  <p><strong>Sumber:</strong> Amaro-Seoane, P., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep uji deviasi δφ_k pada deret ekspansi fasa post-Newtonian.</p>
+  <h4>Poin bahasan</h4><p>Ekspansi fasa inspiral dalam pangkat (v/c); pengukuran deviasi δφ̂_i terhadap nilai GR = 0; sensitivitas tinggi berkat koherensi banyak siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>δφ̂_i: parameter deviasi fraksional pada koefisien PN ke-i (nol jika GR eksak).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Variasikan koefisien fasa satu per satu dalam Bayesian parameter estimation dan periksa apakah nilai nol (GR) berada di dalam interval kredibel 90%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinyal panjang seperti GW170817 sangat tajam menguji suku PN rendah, sedangkan BBH berat lebih peka pada suku orde merger. Latihan: mengapa deviasi fasa kecil saja (1 radian) mudah tertangkap oleh matched filtering?</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus eksplisit koefisien 1,5PN atau 2PN.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar uji konsistensi keseluruhan katalog GWTC-3. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 TGR); Abbott et al. (2016a).</p>
   </details>
-
   <details>
-  <summary><h3>B. Sumber astrofisika pita milihertz: SMBH, EMRI, dan biner katai putih</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan empat kelas sumber utama yang menjadikan langit LISA penuh dengan jutaan sinyal bersamaan.</p>
-
+  <summary><h3>B. Uji Konsistensi Inspiral–Merger–Ringdown (IMR)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan massa dan spin akhir yang diprediksi dari awal sinyal terhadap yang diukur dari akhir sinyal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mengklasifikasikan target sains utama LISA: merger lubang hitam supermasif (SMBH, $10^4$–$10^7\,M_\odot$), <em>extreme mass-ratio inspirals</em> (EMRI), biner katai putih galaktik (<em>verification binaries</em>), serta sinyal latar stokastik kosmologis.</p>
-  <h4>Poin bahasan</h4><p>Di pita LISA, puluhan juta biner katai putih di Bima Sakti menghasilkan sinyal kontinu yang membentuk <em>confusion foreground</em> di sekitar $0.5$–$3\,\mathrm{mHz}$. Sementara itu, merger SMBH memiliki SNR hingga ribuan di seluruh alam semesta.</p>
-  <h4>Definisi &amp; notasi</h4><p>Skala frekuensi ISCO: untuk SMBH $M = 10^6\,M_\odot$, $f_{\mathrm{ISCO}} \approx 4.4\,\mathrm{mHz}$; untuk EMRI (lubang hitam bintang $10\,M_\odot$ mengorbit SMBH $10^6\,M_\odot$), objek kecil menyelesaikan $10^4$–$10^5$ orbit di dalam medan kuat sebelum jatuh.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan target: (1) gunakan $f_{\mathrm{ISCO}} \propto M^{-1}$ untuk memetakan massa ke frekuensi LISA; (2) kenali peran <em>multiband GW astronomy</em> (merger BBH bermassa $30$–$100\,M_\odot$ muncul pertama di LISA pada beberapa mHz selama bertahun-tahun sebelum bergabung di LIGO/ET!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung jarak maksimum atau frekuensi awal untuk biner seperti GW150914 ($M = 65\,M_\odot$, $\mathcal{M}_c \approx 28\,M_\odot$) sekitar $5\,\mathrm{tahun}$ sebelum merger (berada di kisaran $\sim 15$–$20\,\mathrm{mHz}$, tepat di puncak sensitivitas LISA!). Latihan: mengapa EMRI menjadi penguji paling ketat bagi metrik Kerr (<em>no-hair theorem</em>) dibanding BBH simetris?</p>
-  <h4>Batas Cakupan</h4><p>Tinjauan astrofisika tingkat konsep; tidak merinci pemodelan orbit geodesik Kerr (milik Buku 54).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan pita frekuensi Bab 1.E dengan potensi observasi multi-pita (LISA $\to$ LIGO/ET).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa seluruh lubang hitam di alam semesta berada pada pita LIGO, tanpa memperhitungkan populasi SMBH jutaan massa Matahari.</p>
-
-  <p><strong>Sumber:</strong> Amaro-Seoane, P., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menginterpretasikan uji konsistensi (ΔM_f, Δa_f) pada bidang deviasi fraksional.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran (m₁, m₂, χ₁, χ₂) hanya dari inspiral → prediksi (M_f, a_f) memakai NR; pengukuran ulang (M_f, a_f) hanya dari ringdown; pemeriksaan ΔM_f = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔM_f / M̄_f; Δa_f / ā_f.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika GR valid dari rezim lemah hingga horizon lubang hitam, kedua estimasi massa-spin akhir wajib tumpang tindih di sekitar titik (0, 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh deteksi kuat termasuk GW150914 dan katalog GWTC-3 menunjukkan titik (0, 0) berada tepat di dalam kontur 90%! Latihan: apa implikasi fisis jika ΔM_f / M̄_f secara konsisten tak nol pada banyak event?</p>
+  <h4>Batas Cakupan</h4><p>Detail frekuensi kuasinormal Kerr dirujuk ke Buku 54.</p>
+  <h4>Keterkaitan</h4><p>Membuktikan konsistensi konservasi energi-massa dalam medan gravitasi ekstrem. Sumber: Abbott et al. (2016a, PRL 116, 061102); CERN Presentation (2017).</p>
   </details>
-
   <details>
-  <summary><h3>C. Prinsip <em>Pulsar Timing Arrays</em> (PTA) skala galaksi pada pita nanohertz</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana jaringan puluhan pulsar milidetik yang tersebar di Bima Sakti bekerja sebagai detektor GW berukuran kiloparsek.</p>
-
+  <summary><h3>C. Batas Atas Massa Graviton (m_g) dan Dispersi Gelombang</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah gelombang gravitasi frekuensi rendah merambat lebih lambat daripada frekuensi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan mekanisme deteksi gelombang gravitasi berfrekuensi nanohertz ($10^{-9}$–$10^{-7}\,\mathrm{Hz}$, periode bulan hingga dekade) melalui pemantauan residual waktu tiba (<em>timing residuals</em>) pada jaringan <em>millisecond pulsars</em> (MSP).</p>
-  <h4>Poin bahasan</h4><p>Setiap <em>millisecond pulsar</em> berfungsi sebagai jam stabil jangka panjang ($P_s \sim 1$–$10\,\mathrm{ms}$). Ketika gelombang gravitasi melintasi ruang di antara Bumi dan pulsar, panjang lintasan cahaya berubah sehingga menghasilkan deviasi berkala pada waktu tiba pulsa yang disebut <em>timing residual</em> $R(t)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hubungan residual terhadap regangan GW: $R(t) = \int_0^t \frac{\Delta\nu(t')}{\nu}\,dt' \sim \frac{h}{2\pi f_{\mathrm{GW}}}$; untuk $f = 10^{-8}\,\mathrm{Hz}$ dan $h \sim 10^{-15}$, diperoleh $R \sim 16\,\mathrm{ns}$!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis data PTA: (1) kurangkan seluruh efek deterministik (gerak Bumi di tata surya, efek orbit biner pulsar, dispersi plasma antarbintang); (2) cari sinyal korelasi frekuensi sangat rendah (<em>common red noise</em>) yang hadir serentak di seluruh pulsar; (3) uji pola korelasi sudut antar-pasangan pulsar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung skala waktu pengamatan minimum yang diperlukan untuk menyelesaikan satu siklus penuh gelombang gravitasi pada frekuensi $f = 2\,\mathrm{nHz}$ ($T = 1/f = 5\times 10^8\,\mathrm{s} \approx 15.8\,\mathrm{tahun}$!). Latihan: mengapa sinyal di Bumi (<em>Earth term</em>) bersifat koheren antar-semua pulsar, sedangkan sinyal di posisi masing-masing pulsar (<em>pulsar term</em>) saling tidak berkorelasi?</p>
-  <h4>Batas Cakupan</h4><p>Tidak merinci pemodelan dispersi medium antarbintang (DM) atau kalibrasi teleskop radio secara instrumental.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum frekuensi terendah pada peta Bab 1.E dan konsep SGWB pada Bab 14.E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa satu pulsar milidetik saja sudah cukup untuk mengklaim deteksi gelombang gravitasi nanohertz tanpa korelasi silang antar-banyak pulsar.</p>
-
-  <p><strong>Sumber:</strong> Agazie, G., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan relasi dispersi E² = p²c² + m_g²c⁴ untuk menjelaskan pencarian dispersi fasa.</p>
+  <h4>Poin bahasan</h4><p>Hubungan panjang gelombang Compton graviton λ_g = h/(m_g c); keterlambatan fasa pada jarak kosmologis besar; penggabungan batas dari banyak peristiwa GWTC.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_g: massa diam graviton (eV/c²); batas GW150914: m_g &lt; 1,2×10⁻²² eV/c².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena kelajuan grup v_g/c ≈ 1 − ½(m_g c² / (h f))², gelombang berfrekuensi rendah akan sedikit tertinggal dibanding frekuensi tinggi selama ratusan Mpc perjalanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Batas massa graviton dari GW150914 (dan diperkuat lebih lanjut oleh GWTC-3) mengungguli batas Tata Surya statis karena efek dispersi terakumulasi sepanjang miliaran tahun cahaya! Latihan: hitung λ_g dalam meter untuk m_g = 1,2×10⁻²² eV/c².</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan fenomenologis murni; tidak membahas teori massive gravity penuh.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan uji kelajuan v_g ≈ c dari GW170817 (Bab 15E). Sumber: CERN Presentation (2017, arXiv:1602.03841); LIGO–Virgo–KAGRA (2021).</p>
   </details>
-
   <details>
-  <summary><h3>D. Korelasi Hellings–Downs dan bukti latar belakang NANOGrav 15-yr (2023)</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedah tanda tangan spasial unik gelombang gravitasi kuadrupolar pada PTA serta hasil penting NANOGrav 2023.</p>
-
+  <summary><h3>D. Uji Polarisasi Ekstra dan Teori Gravitasi Alternatif</h3></summary>
+  <p><strong>Catatan:</strong> Mencari apakah alam semesta memiliki mode polarisasi skalar atau vektor di luar h_+ dan h_×.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menjelaskan kurva korelasi sudut kuadrupolar Hellings–Downs $\Gamma(\theta_{ab})$ dan merangkum bukti latar belakang gelombang gravitasi nanohertz dalam <em>NANOGrav 15-year Data Set</em> (Agazie et al., 2023).</p>
-  <h4>Poin bahasan</h4><p>Gangguan jam atom darat menghasilkan korelasi monopol ($\Gamma = \text{konstan}$). Galat efemeris tata surya menghasilkan korelasi dipol ($\Gamma \propto \cos\theta$). Hanya latar belakang gelombang gravitasi isotropis tak terpolarisasi (spin-2) yang menghasilkan kurva kuadrupolar Hellings–Downs.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kurva Hellings–Downs (untuk dua pulsar terpisah sudut $\theta$ di langit): $\Gamma(\theta) = \frac{1}{2} + \frac{3}{2} x \ln x - \frac{1}{4} x + \frac{1}{2}\delta_{ab}$, dengan $x = \frac{1 - \cos\theta}{2}$. Pada NANOGrav 15-yr, teramati sinyal <em>common-spectrum</em> dengan amplitudo karakteristik $h_c \sim 2.4\times 10^{-15}$ pada $f = 1\,\mathrm{yr}^{-1}$ dan bukti kuat korelasi Hellings–Downs ($\sim 3$–$4\sigma$, <em>evidence</em> signifikan dibanding model tanpa korelasi spasial).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi korelasi: (1) bagi seluruh pasangan pulsar ke dalam bin sudut pisah $\theta_{ab} \in [0^\circ, 180^\circ]$; (2) ukur koefisien korelasi residual antar-pasangan; (3) bandingkan kecocokan kurva Hellings–Downs terhadap model monopol (error jam) dan dipol (efemeris tata surya).</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi nilai kurva Hellings–Downs (untuk pasangan pulsar berbeda, $\delta_{ab}=0$) di tiga titik kunci: $\theta \to 0^\circ$ ($x \to 0$, $\Gamma \to +0.5$); $\theta = 90^\circ$ ($x = 0.5$, $\Gamma \approx -0.145$); dan $\theta = 180^\circ$ ($x = 1$, $\Gamma = +0.25$). Latihan: jelaskan secara fisis mengapa korelasi berbalik negatif di sekitar sudut $90^\circ$!</p>
-  <h4>Batas Cakupan</h4><p>Hasil NANOGrav 15-yr (2023) dilaporkan sebagai bukti kuat (<em>evidence</em>, sekitar $3$–$4\sigma$), bukan klaim $5\sigma$ absolut, dan asal sumber fisiknya (populasi biner SMBH versus proses kosmologis awal) masih terus diteliti.</p>
-  <h4>Keterkaitan</h4><p>Menjadi validasi kontemporer dari sifat kuadrupolar spin-2 (Bab 3.E) pada skala frekuensi $10^{10}$ kali lebih rendah dibanding LIGO!</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa sinyal <em>common red noise</em> yang seragam tanpa memandang kurva Hellings–Downs sudah cukup sebagai bukti gelombang gravitasi, atau mengklaim asal sinyal 2023 sudah dipastikan $100\%$ dari Big Bang.</p>
-
-  <p><strong>Sumber:</strong> Agazie, G., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa minimal tiga (ideal lima) detektor berorientasi berbeda diperlukan untuk memisahkan mode polarisasi.</p>
+  <h4>Poin bahasan</h4><p>Enam kemungkinan polarisasi dalam teori metrik umum (2 tensor, 2 vektor, 2 skalar); uji Bayes rasio dukungan tensor murni vs skalar/vektor.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_b (breathing), F_L (longitudinal), F_x, F_y (vektor).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai bukti Bayes (Bayes factor) hipotesis tensor murni GR terhadap hipotesis skalar murni atau vektor murni menggunakan jaringan LIGO–Virgo.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengamatan GW170814 dan GW170817 secara meyakinkan mengunggulkan polarisasi tensor murni atas skalar/vektor dengan faktor Bayes sangat tinggi. Latihan: mengapa dua detektor LIGO yang hampir sejajar kurang optimal menguji polarisasi ekstra?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas secara rinci model f(R) atau TeVeS penuh.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan keutamaan struktur spin-2 yang diperkenalkan di Bab 3C. Sumber: LIGO–Virgo–KAGRA (2021, GWTC-3 TGR).</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan komprehensif seluruh pita deteksi GW</h3></summary>
-
-  <p><strong>Catatan:</strong> Mensintesis perbandingan parameter utama dari empat generasi/pita instrumen: LVK (2G), ET/CE (3G), LISA, dan PTA.</p>
-
+  <summary><h3>E. Gema Lubang Hitam (Echoes) dan Batas Eksperimentalnya</h3></summary>
+  <p><strong>Catatan:</strong> Pencarian tanda-tanda eksotis struktur kuantum di dekat horizon peristiwa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Membandingkan panjang lengan/skala detektor, pita frekuensi, jenis sumber dominan, amplitudo regangan khas, serta kematangan teknologi lintas seluruh spektrum observasi GW.</p>
-  <h4>Poin bahasan</h4><p>Tidak ada satu instrumen tunggal yang dapat mendeteksi seluruh rentang frekuensi gelombang gravitasi sepanjang lebih dari 12 orde besaran ($10^{-9}$ hingga $10^3\,\mathrm{Hz}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tabel kuantitatif lintas empat pita: LVK ($4\,\mathrm{km}$, $10$–$10^3\,\mathrm{Hz}$, $h\sim 10^{-22}$–$10^{-21}$); ET/CE ($10$–$40\,\mathrm{km}$, $2$–$10^4\,\mathrm{Hz}$, $h\sim 10^{-24}$); LISA ($2.5\times 10^6\,\mathrm{km}$, $10^{-4}$–$10^{-1}\,\mathrm{Hz}$, $h\sim 10^{-20}$–$10^{-16}$); PTA ($\sim \mathrm{kpc}$, $10^{-9}$–$10^{-7}\,\mathrm{Hz}$, $h\sim 10^{-15}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah sintesis: (1) petakan hubungan skala detektor $L$ terhadap $\lambda_{\mathrm{GW}}$; (2) tunjukkan sinergi <em>multi-band</em> (mis. biner SMBH: PTA mendeteksi inspiral latar, LISA mendeteksi merger); (3) tinjau keterbatasan utama masing-masing instrumen (seismik di darat, <em>confusion foreground</em> di LISA, waktu observasi dekade di PTA).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung rasio frekuensi kerja antara puncak pita LIGO ($100\,\mathrm{Hz}$) dan puncak pita NANOGrav ($10^{-8}\,\mathrm{Hz}$) — tepat $10^{10}$ (sepuluh miliar kali!). Latihan: pilih instrumen paling tepat untuk mendeteksi: (a) merger BNS di $z=1$; (b) EMRI di pusat galaksi; (c) latar biner SMBH di seluruh langit.</p>
-  <h4>Batas Cakupan</h4><p>Merangkum arsitektur fisis tanpa masuk ke jadwal pendanaan atau kebijakan antariksa spesifik.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju bab sintesis akhir (Bab 18).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan bahwa peluncuran LISA di luar angkasa akan membuat detektor darat seperti LIGO, ET, dan CE menjadi usang.</p>
-
-  <p><strong>Sumber:</strong> Amaro-Seoane, P., et al. (2023); Agazie, G., et al. (2023); Maggiore, M., et al. (2020).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan ide dasar pencarian gema pasca-ringdown dan status batas buktinya.</p>
+  <h4>Poin bahasan</h4><p>Hipotesis objek kompak eksotis (ECO/gravastar/firewall); pantulan gelombang di antara penghalang potensial sudut dan struktur permukaan dekat horizon; status saat ini belum terkonfirmasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>t_echo: selisih waktu antar gema pasca-merger (sebanding ~2 M ln(r_s/ℓ)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa residual pasca-ringdown pada interval waktu t_echo yang diperkirakan secara periodik untuk mendeteksi kelebihan daya terstruktur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hingga era GWTC-3, belum ada bukti statistik signifikan yang mengonfirmasi keberadaan gema lubang hitam, sehingga model lubang hitam klasik Kerr tetap tak tergoyahkan. Latihan: jelaskan mengapa peningkatan SNR oleh Einstein Telescope sangat krusial untuk uji ini.</p>
+  <h4>Batas Cakupan</h4><p>Spekulasi gravitasi kuantum hanya disajikan sebagai uji fenomenologis yang dapat dibantah.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab uji teori dasar sebelum memandang masa depan di Bab 18. Sumber: CERN Presentation (2017); LIGO–Virgo–KAGRA (2021).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis Akhir, Batasan Metode, dan Peta Jalan Riset</h2></summary>
-
-<p><strong>Catatan:</strong> Bab penutup mengintegrasikan seluruh lintasan buku dari persamaan gelombang linear Einstein hingga astronomi multi-messenger dan kosmologi, mengevaluasi secara kritis batasan metode, serta memetakan jembatan ke buku-buku lanjutan.</p>
-
+<summary><h2>Bab 18: Misi Masa Depan: LISA, Einstein Telescope, dan Latar Stokastik Alam Semesta Awal</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menatap dekade mendatang: observatorium luar angkasa, terowongan bawah tanah generasi ketiga, serta upaya melihat dentuman awal alam semesta melalui gelombang gravitasi.</p>
   <details>
-  <summary><h3>A. Rantai deduksi terpadu dari persamaan Einstein ke observasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun kembali seluruh jalur logis Buku 53 dalam satu peta konseptual kohesif.</p>
-
+  <summary><h3>A. Misi Luar Angkasa LISA (Laser Interferometer Space Antenna)</h3></summary>
+  <p><strong>Catatan:</strong> Observatorium tiga satelit ESA yang membuka pita frekuensi miliHertz di luar gangguan seismik Bumi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Merangkum keterkaitan deduktif dari perturbasi medan lemah (Bab 2), gauge TT (Bab 3), rumus kuadrupol (Bab 4–5), evolusi biner dan bukti Hulse–Taylor (Bab 6–7), hingga prinsip deteksi dan kosmologi (Bab 8–17).</p>
-  <h4>Poin bahasan</h4><p>Lima mata rantai utama: (1) linearisasi GR $\to$ gelombang transversal spin-2; (2) sumber berakselerasi asimetris $\to$ rumus kuadrupol & tensor energi Isaacson; (3) sistem biner $\to$ sinyal <em>chirp</em> & peluruhan orbit; (4) interferometri & <em>matched filtering</em> $\to$ ekstraksi regangan $h \sim 10^{-21}$; (5) jaringan multi-detektor & <em>multi-messenger</em> $\to$ $c_{\mathrm{GW}}$, $H_0$, dan populasi GWTC-3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rangkuman persamaan jangkar: $\Box \bar{h}_{\mu\nu} = -\frac{16\pi G}{c^4} T_{\mu\nu}$; $h^{\mathrm{TT}}_{ij} = \frac{2G}{c^4 r}\Lambda_{ij,kl}\ddot{Q}^{kl}$; $P = \frac{G}{5c^5}\langle\dddot{Q}_{ij}\dddot{Q}^{ij}\rangle$; $\rho_{\mathrm{opt}} = \sqrt{(h|h)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji penguasaan menyeluruh: telusuri jalur perhitungan dari massa awal biner $(m_1, m_2)$ pada jarak $d_L$ hingga estimasi apakah detektor LVK/ET/LISA dapat mendeteksinya dengan SNR $> 8$ beserta prediksi area langitnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan integratif: diberikan biner BBH $m_1 = m_2 = 20\,M_\odot$ di $d_L = 500\,\mathrm{Mpc}$, hitung berurutan: (1) massa chirp $\mathcal{M}_c$; (2) frekuensi ISCO; (3) orde amplitudo $h$; (4) estimasi pita detektor; (5) apakah mungkin diamati rekan optiknya.</p>
-  <h4>Batas Cakupan</h4><p>Merangkum substansi tanpa membuka penurunan teoretis baru di luar Bab 1–17.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke peta pembuka Bab 1.A sebagai penutup siklus belajar buku.</p>
-  <h4>Kesalahan umum</h4><p>Menghafal rumus akhir tanpa mengingat syarat domain masing-masing (mis. memakai rumus kuadrupol Newtonian untuk merger relativistik atau memakai batas $L \ll \lambda_{\mathrm{GW}}$ pada LISA).</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Maggiore, M. (2018); Schutz, B. F. (2009).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merangkum arsitektur, panjang lengan, pita frekuensi, dan jadwal misi LISA.</p>
+  <h4>Poin bahasan</h4><p>Adopsi resmi ESA 25 Januari 2024; rencana peluncuran 2035 (operasi sains 2037); 3 wahana membentuk segitiga berlengan L = 2,5 juta km; pita 0,1 mHz–1 Hz; presisi jarak ~10⁻¹¹ m (shot noise 4,5 pm/Hz¹/²).</p>
+  <h4>Definisi &amp; notasi</h4><p>LISA: 3 satelit bebas jatuh (free-falling test mass tanpa suspensi), orbit heliosentris mengikuti Bumi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung frekuensi Free Spectral Range f_FSR = c/(2L) = 60 mHz dan panjang gelombang optimal λ ~ 2L.</p>
+  <h4>Contoh &amp; latihan</h4><p>LISA Pathfinder (2015) telah membuktikan kemampuan menjaga massa uji dalam jatuh bebas gravitasi murni hingga jauh melampaui syarat desain LISA! Latihan: hitung waktu tempuh cahaya satu arah antar dua satelit LISA sejauh 2,5×10⁶ km.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skema propulsi mikro-newton atau navigasi orbit detail.</p>
+  <h4>Keterkaitan</h4><p>Membuka sumber astrofisika baru yang tak terlihat LIGO (subbab B). Sumber: CNES LISA (2025); INFN LISA (2024).</p>
   </details>
-
   <details>
-  <summary><h3>B. Katalog batasan metode dan syarat validitas utama dalam buku</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengaudit secara jujur asumsi penyederhanaan yang dipakai sepanjang buku agar pembaca terhindar dari ekstrapolasi keliru.</p>
-
+  <summary><h3>B. Sumber Utama LISA: SMBH, EMRI, dan Biner Katai Putih</h3></summary>
+  <p><strong>Catatan:</strong> Jendela baru ke pusat galaksi dan dinamika jutaan bintang biner kompak di Bima Sakti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menginventarisasi enam asumsi utama dalam teori dan deteksi gelombang gravitasi beserta titik kegagalan fisiknya dan metode koreksi yang dibutuhkan di luar cakupan buku ini.</p>
-  <h4>Poin bahasan</h4><p>Enam batasan kunci: (1) gravitasi lemah $|h_{\mu\nu}| \ll 1$; (2) pemisahan skala Isaacson $\lambda \ll \mathcal{R}$; (3) kecepatan lambat $v/c \ll 1$ (kuadrupol); (4) panjang lengan pendek $L \ll \lambda_{\mathrm{GW}}$; (5) derau stasioner Gaussian; (6) isolasi sinyal tunggal tanpa tumpang tindih.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tabel syarat domain: tuliskan ketaksamaan validitas tiap aproksimasi dan alternatif lanjutannya (mis. $v/c \sim 0.5 \to$ <em>post-Newtonian</em> tinggi & relativitas numerik; derau non-Gaussian $\to$ veto $\chi^2$ & <em>time slides</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Checklist audit kritis: sebelum menerapkan rumus apa pun dari buku ini pada kasus baru, periksa keenam syarat validitas terlebih dahulu dan catat parameter mana yang melampaui ambang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Evaluasi dua kasus kegagalan: (a) menerapkan rumus $h_0$ kuadrupol Newtonian tepat pada puncak GW150914 ($v \approx 0.6c$); (b) menerapkan rumus respons Michelson $L \ll \lambda_{\mathrm{GW}}$ untuk LISA pada $f = 0.1\,\mathrm{Hz}$ ($\lambda_{\mathrm{GW}} = 3\times 10^6\,\mathrm{km} \approx L$). Latihan: jelaskan koreksi apa yang dibutuhkan pada masing-masing kasus.</p>
-  <h4>Batas Cakupan</h4><p>Inventarisasi kritis tanpa menurunkan teori alternatif secara panjang.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat disiplin keilmuan fisika (memeriksa domain dan asumsi sebelum menghitung) sepanjang buku.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap rumus-rumus di buku teks dasar berlaku universal pada segala rezim energi, kecepatan, dan ukuran instrumen.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan karakteristik sinyal SMBH merger, EMRI, dan biner katai putih galaktik di pita mHz.</p>
+  <h4>Poin bahasan</h4><p>Merger lubang hitam supermasif (10⁴–10⁷ M☉) hingga redshift sangat tinggi; Extreme Mass Ratio Inspirals (EMRI) untuk pemetaan metrik Kerr presisi; latar derau kebingungan biner katai putih Bima Sakti.</p>
+  <h4>Definisi &amp; notasi</h4><p>SMBH: Supermassive Black Hole; EMRI: bintang kompak mengorbit SMBH.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan f_ISCO ≈ 4400 Hz / (M/M☉) untuk memastikan M = 10⁶ M☉ beresonansi tepat pada f_ISCO ≈ 4,4 mHz (pusat pita LISA)!</p>
+  <h4>Contoh &amp; latihan</h4><p>LISA bahkan mampu mengamati sinyal lubang hitam bermassa menengah beberapa tahun lebih awal sebelum masuk ke pita LIGO/ET (multiband astronomy)! Latihan: hitung f_ISCO untuk merger SMBH bermassa total 4×10⁶ M☉.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fisika akresi gas di sekitar SMBH secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi detektor darat generasi ke-3 di subbab C. Sumber: CNES LISA (2025); INFN LISA (2024).</p>
   </details>
-
   <details>
-  <summary><h3>C. Tantangan terbuka dan pertanyaan riset gelombang gravitasi terkini</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan frontier riset aktif yang belum terselesaikan hingga era GWTC-3 dan NANOGrav 15-yr.</p>
-
+  <summary><h3>C. Einstein Telescope (ET): Detektor Generasi Ketiga Bawah Tanah</h3></summary>
+  <p><strong>Catatan:</strong> Desain terowongan segitiga Eropa sepanjang 10 km untuk menembus dinding seismik dan termal menuju ~1–3 Hz.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Mengidentifikasi lima pertanyaan riset terbuka utama dalam fisika gelombang gravitasi: asal sinyal latar belakang nanohertz, resolusi <em>Hubble tension</em>, deteksi supernova keruntuhan inti dan <em>continuous waves</em> pulsar, persamaan keadaan bintang neutron, serta kemungkinan deviasi GR di medan ekstrem.</p>
-  <h4>Poin bahasan</h4><p>Walaupun GW150914, GW170817, dan NANOGrav 15-yr telah membuka jendela observasi baru, banyak fenomena yang belum terdeteksi langsung—termasuk gelombang kontinu dari pulsar asimetris berputar (<em>continuous GW</em>) dan gelombang dari supernova keruntuhan inti galaktik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target sensitivitas masa depan: batas <em>ellipticity</em> pulsar $\epsilon \lesssim 10^{-8}$ pada gelombang kontinu; resolusi $H_0 \lesssim 2\%$ dengan $\sim 50$ <em>bright sirens</em>; uji mode <em>overtone/harmonik</em> berganda pada <em>ringdown</em> ber-SNR tinggi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun peta riset lima kolom: (1) pertanyaan terbuka, (2) pembawa sinyal/sumber, (3) instrumen penentu (O4/O5, ET/CE, LISA, PTA), (4) hambatan utama saat ini, (5) dampak fisika bila terpecahkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Analisis salah satu tantangan: mengapa hingga akhir GWTC-3 belum terdeteksi gelombang gravitasi kontinu dari pulsar berputar cepat di Bima Sakti? (Hubungkan dengan batas <em>ellipticity</em> kerak bintang neutron dan kecilnya amplitudo $h \propto \epsilon$). Latihan: pilih satu topik riset terbuka dan usulkan observasi lintas instrumen untuk mengujinya.</p>
-  <h4>Batas Cakupan</h4><p>Membedakan secara tegas fakta terkonfirmasi versus hipotesis riset terbuka; tidak berspekulasi tanpa bukti.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan hasil GWTC-3 (Bab 15), ET/CE (Bab 16), dan LISA/PTA (Bab 17) dengan arah penelitian mahasiswa tingkat lanjut.</p>
-  <h4>Kesalahan umum</h4><p>Menyajikan klaim spekulatif (seperti deteksi gelombang gravitasi inflasi yang pasti) sebagai fakta mapan.</p>
-
-  <p><strong>Sumber:</strong> Abbott, R., et al. (2023); Agazie, G., et al. (2023); Maggiore, M., et al. (2020); Amaro-Seoane, P., et al. (2023).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan desain segitiga 60° bawah tanah dan konsep xylophone ET-LF/ET-HF.</p>
+  <h4>Poin bahasan</h4><p>Terowongan segitiga 10 km pada kedalaman 250–300 m; ET-LF kriogenik 10–20 K (daya lengan ~18 kW) untuk frekuensi rendah; ET-HF suhu kamar (daya lengan ~3 MW) untuk frekuensi tinggi; null stream untuk veto derau.</p>
+  <h4>Definisi &amp; notasi</h4><p>ET-LF: Low Frequency; ET-HF: High Frequency; konfigurasi segitiga 1T (3 interferometer 60°).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan faktor proyeksi sudut lengan sin(60°) = √3/2 terhadap 90° (1,0), yang terkompensasi oleh tiga interferometer simultan dan penghilangan titik buta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan sensitivitas satu orde lebih baik dari LIGO, ET diproyeksikan menangkap puluhan ribu hingga ratusan ribu merger BBH per tahun hingga z &gt; 10! Latihan: hitung berapa kali lipat volume pantau meningkat jika sensitivitas regangan membaik 10 kali.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan rinci lokasi kandidat Sardinia vs Euregio Meuse-Rhine.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan sinergi bersama Cosmic Explorer (AS, 40 km L-shape) dan LISA. Sumber: Maggiore et al. (2020, JCAP 03, 050); ET Steering Committee (2020, Design Report).</p>
   </details>
-
   <details>
-  <summary><h3>D. Jembatan menuju buku lanjutan (Buku 54, Buku 55, dan literatur primer)</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengorientasikan pembaca pada langkah belajar berikutnya di dalam seri Astrofisika, Kosmologi, dan Relativitas.</p>
-
+  <summary><h3>D. Time-Delay Interferometry (TDI) dan Tantangan Operasional LISA</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana mengatasi perbedaan panjang lengan yang terus berubah (breathing constellation) di luar angkasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Menunjukkan hubungan prasyarat dari Buku 53 menuju Buku 54 (<em>Relativitas Umum Lanjut: Solusi Kerr dan Rotasi</em>), Buku 55 (<em>Studi Kasus Relativitas: Uji Teori di Lapangan dan di Langit</em>), serta buku teks spesialis Maggiore (Vol. 1–2) dan Creighton–Anderson.</p>
-  <h4>Poin bahasan</h4><p>Buku 53 telah membekali pembaca dengan teori perturbasi linear dan metode observasi gelombang gravitasi. Pendalaman lubang hitam berputar dan perturbasi Teukolsky dilanjutkan di Buku 54; integrasi seluruh uji GR di tata surya hingga kosmologi dirangkum di Buku 55.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rute belajar lanjutan bertingkat: (1) tingkat pengantar–menengah (Schutz, 2009); (2) tingkat teori–eksperimen lengkap (Maggiore, 2007 & 2018); (3) analisis data praktis (Creighton & Anderson, 2011); (4) makalah rujukan primer (GWTC-3, ET Science Case, LISA, NANOGrav 15-yr).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun rencana baca 3 tahap bagi pembaca yang ingin melanjutkan ke riset gelombang gravitasi (teori perturbasi, analisis data berbasis Python/PyCBC/GWpy, atau instrumen optik lanjut).</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan refleksi akhir: petakan satu topik lanjutan (mis. persamaan Teukolsky untuk <em>ringdown</em>, model <em>effective-one-body</em>, atau <em>Bayesian parameter estimation</em>) ke buku atau literatur rujukan spesifik yang sesuai.</p>
-  <h4>Batas Cakupan</h4><p>Panduan navigasi studi; tidak mengulang materi teknis Buku 54 dan 55.</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan batas cakupan antar-buku yang dibuka di Bab 1.A.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba langsung membaca makalah relativitas numerik penuh atau <em>Time-Delay Interferometry</em> LISA tanpa menguasai linearisasi gauge TT dan <em>matched filtering</em> terlebih dahulu.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Maggiore, M. (2018); Schutz, B. F. (2009); Creighton, J. D. E., & Anderson, W. G. (2011).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan prinsip fisis TDI untuk membatalkan derau frekuensi laser tanpa lengan identik.</p>
+  <h4>Poin bahasan</h4><p>Variasi jarak antar satelit ±30.000 km akibat dinamika orbit; variasi sudut 60° ± 1,5°; penggabungan linier sinyal satu arah bertunda waktu untuk mensintesis interferometer ber-lengan sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>TDI: Time-Delay Interferometry (membutuhkan ketelitian penentuan jarak ~1 m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bentuk kombinasi linier sinyal fasa satu-arah (6 link) dengan penundaan waktu tepat sebesar L_i/c agar fluktuasi fasa laser saling meniadakan sementara sinyal GW tetap utuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa algoritma TDI, derau frekuensi laser pada orbit yang 'bernapas' akan menenggelamkan seluruh sinyal astrofisika sebesar delapan orde besar! Latihan: jelaskan mengapa LIGO tidak memerlukan TDI penuh.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci aljabar polinomial TDI generasi kedua.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman prinsip stabilitas laser dari Bab 9D. Sumber: INFN LISA (2024).</p>
   </details>
-
   <details>
-  <summary><h3>E. Checklist kompetensi dan evaluasi mandiri pembaca</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyediakan instrumen evaluasi diri terukur bagi pembaca untuk memastikan seluruh capaian belajar inti terkuasai.</p>
-
+  <summary><h3>E. Latar Gelombang Gravitasi Stokastik (SGWB) dan Alam Semesta Awal</h3></summary>
+  <p><strong>Catatan:</strong> Mencari 'gema Dentuman Besar' yang jauh lebih tua daripada Latar Gelombang Mikro Kosmik (CMB).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4><p>Merumuskan daftar periksa kompetensi kuantitatif dan konseptual yang mencakup keenam blok bahasan buku beserta rubrik penyelesaian soal mandiri.</p>
-  <h4>Poin bahasan</h4><p>Enam kompetensi inti: (1) linearisasi GR dan transformasi gauge TT; (2) penurunan rumus kuadrupol dan fluks Isaacson; (3) evolusi biner <em>chirp</em> dan koreksi Peters–Mathews pada PSR B1913+16; (4) fisika interferometri, derau fundamental, dan SQL; (5) <em>whitening</em>, <em>matched filtering</em>, dan evaluasi FAR; (6) interpretasi GW150914, GW170817, sirine standar $H_0$, GWTC-3, ET/CE, LISA, dan PTA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target penguasaan minimum: pembaca mampu menyelesaikan soal kalkulasi dimensi dan orde besaran tanpa menghafal konstanta serta mengidentifikasi batas domain validitas dari setiap rumus utama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi diri: (1) jawab 6 pertanyaan kunci lintas blok tanpa melihat buku; (2) periksa konsistensi dimensi SI dan tanda metrik; (3) tinjau kembali subbab terkait bila ada satu pertanyaan yang gagal dijelaskan secara fisis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Soal proyek mini mandiri: buat ringkasan analisis 1 halaman untuk sebuah sinyal merger fiktif (diberikan $m_1, m_2, d_L, \iota, \text{dan } \Delta t_{\mathrm{HL}}$), lengkap dengan estimasi $\mathcal{M}_c$, $f_{\mathrm{ISCO}}$, durasi inspiral, dan kelayakan deteksi multi-messenger. Latihan: bandingkan hasil hitungan analitis Anda dengan parameter GW150914 dan GW170817.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mencakup instrumen evaluasi pembelajaran; kunci jawaban rinci tidak dimasukkan karena berkas ini adalah blueprint buku.</p>
-  <h4>Keterkaitan</h4><p>Menutup keseluruhan struktur 18 bab Buku 53 secara utuh dan terukur.</p>
-  <h4>Kesalahan umum</h4><p>Menilai penguasaan materi hanya dari kemampuan mengingat angka (seperti massa GW150914) tanpa mampu menurunkan skala fisis atau memahami batas aproksimasinya.</p>
-
-  <p><strong>Sumber:</strong> Maggiore, M. (2007); Schutz, B. F. (2009); Abbott, B. P., et al. (2016); Abbott, B. P., et al. (2017a).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa GW dapat menembus zaman sebelum rekombinasi (z ≈ 1100) yang buram bagi foton.</p>
+  <h4>Poin bahasan</h4><p>Sumber astrofisika (tumpukan jutaan biner tak terurai) vs sumber kosmologis (inflasi, transisi fasa orde pertama, tali kosmik); parameter kerapatan energi Ω_GW(f).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ω_GW(f) = (1/ρ_c) dρ_GW / d(ln f): kerapatan energi GW per interval logaritmik frekuensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan teknik korelasi silang antara dua detektor terpisah agar derau lokal tak berkorelasi saling hilang saat waktu integrasi T meningkat (SNR ∝ √T).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sementara foton CMB hanya membawa citra alam semesta pada usia ~380.000 tahun, gelombang gravitasi primordial berasal langsung dari pecahan pertama detik pasca-Big Bang! Latihan: jelaskan perbedaan spektrum datar inflasi terhadap spektrum miring biner (Ω_GW ∝ f^(2/3)).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan secara penuh model inflasi kosmik (ranah buku Kosmologi).</p>
+  <h4>Keterkaitan</h4><p>Menjawab poin akhir Batas Cakupan mengenai 'melihat alam semesta awal'. Sumber: Maggiore (2007, Bab 1); CNES LISA (2025).</p>
   </details>
-
+  <details>
+  <summary><h3>F. Sintesis: Peta Jalan Astronomi Multi-Pita Dekade 2030–2040</h3></summary>
+  <p><strong>Catatan:</strong> Merangkai seluruh spektrum gelombang gravitasi dari nanoHertz (PTA) hingga kiloHertz (ET/CE).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel/peta perbandingan PTA, LISA, LIGO/Virgo/KAGRA, dan ET berdasarkan frekuensi, panjang lengan, dan target utama.</p>
+  <h4>Poin bahasan</h4><p>Sinergi PTA (nHz, pulsar timing), LISA (mHz, luar angkasa), LVK (10–1000 Hz, darat gen-2), ET/CE (1 Hz–10 kHz, darat gen-3); transisi fisika teori ke observatorium presisi tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang dinamis spektrum GW: lebih dari 12 orde besar frekuensi (10⁻⁹ Hz hingga 10⁴ Hz).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun matriks perbandingan (Instrumen, Lengan, Pita Frekuensi, Target Kunci, Status/Jadwal) untuk mengintegrasikan seluruh materi Bab 1–18.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perjalanan satu abad dari coretan persamaan linier Einstein (1916) hingga rencana konstelasi laser 2,5 juta km di luar angkasa (2035) membuktikan kesatuan fisika teoretis, rekayasa presisi, dan astronomi. Latihan: pilih satu objek biner 100 M☉ dan lacak perjalanannya melintasi pita LISA menuju ET.</p>
+  <h4>Batas Cakupan</h4><p>Proyeksi jadwal peluncuran/operasi mengacu pada status rencana resmi 2024–2026 dan dapat bergeser.</p>
+  <h4>Keterkaitan</h4><p>Penutup utuh seluruh Blueprint Buku 53; siap dilanjutkan ke Buku 54 (Kerr/lubang hitam berputar) atau kosmologi lanjutan. Sumber: CNES LISA (2025); Maggiore et al. (2020, JCAP 03, 050); LIGO–Virgo–KAGRA (2021).</p>
+  </details>
 </details>
 
 <h2>Daftar Pustaka Utama</h2>
-
-<ol>
-<li>Aasi, J., et al. (LIGO Scientific Collaboration). (2015). Advanced LIGO. <em>Classical and Quantum Gravity</em>, 32(7), 074001. <a href="https://doi.org/10.1088/0264-9381/32/7/074001">https://doi.org/10.1088/0264-9381/32/7/074001</a></li>
-<li>Abbott, B. P., et al. (LIGO Scientific Collaboration and Virgo Collaboration). (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. <em>Physical Review Letters</em>, 116(6), 061102. <a href="https://doi.org/10.1103/PhysRevLett.116.061102">https://doi.org/10.1103/PhysRevLett.116.061102</a></li>
-<li>Abbott, B. P., et al. (LIGO Scientific Collaboration and Virgo Collaboration). (2017a). GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral. <em>Physical Review Letters</em>, 119(16), 161101. <a href="https://doi.org/10.1103/PhysRevLett.119.161101">https://doi.org/10.1103/PhysRevLett.119.161101</a></li>
-<li>Abbott, B. P., et al. (2017b). Multi-messenger Observations of a Binary Neutron Star Merger. <em>The Astrophysical Journal Letters</em>, 848(2), L12. <a href="https://doi.org/10.3847/2041-8213/aa91c9">https://doi.org/10.3847/2041-8213/aa91c9</a></li>
-<li>Abbott, B. P., et al. (2017c). A gravitational-wave standard siren measurement of the Hubble constant. <em>Nature</em>, 551(7678), 85–88. <a href="https://doi.org/10.1038/nature24471">https://doi.org/10.1038/nature24471</a></li>
-<li>Abbott, R., et al. (LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration). (2023). GWTC-3: Compact Binary Coalescences Observed by LIGO and Virgo during the Second Part of the Third Observing Run. <em>Physical Review X</em>, 13(4), 041039. <a href="https://doi.org/10.1103/PhysRevX.13.041039">https://doi.org/10.1103/PhysRevX.13.041039</a></li>
-<li>Acernese, F., et al. (Virgo Collaboration). (2015). Advanced Virgo: a second-generation interferometric gravitational wave detector. <em>Classical and Quantum Gravity</em>, 32(2), 024001. <a href="https://doi.org/10.1088/0264-9381/32/2/024001">https://doi.org/10.1088/0264-9381/32/2/024001</a></li>
-<li>Agazie, G., et al. (NANOGrav Collaboration). (2023). The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background. <em>The Astrophysical Journal Letters</em>, 951(1), L8. <a href="https://doi.org/10.3847/2041-8213/acdac6">https://doi.org/10.3847/2041-8213/acdac6</a></li>
-<li>Amaro-Seoane, P., et al. (2023). Astrophysics with the Laser Interferometer Space Antenna. <em>Living Reviews in Relativity</em>, 26, 2. <a href="https://doi.org/10.1007/s41114-022-00041-y">https://doi.org/10.1007/s41114-022-00041-y</a></li>
-<li>Creighton, J. D. E., &amp; Anderson, W. G. (2011). <em>Gravitational-Wave Physics and Astronomy: An Introduction to Theory, Experiment and Data Analysis</em>. Wiley-VCH.</li>
+<ul>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration &amp; Virgo Collaboration). (2016a). Observation of Gravitational Waves from a Binary Black Hole Merger (GW150914). <em>Physical Review Letters</em>, 116(6), 061102.</li>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration &amp; Virgo Collaboration). (2016b). GW151226: Observation of Gravitational Waves from a 22-Solar-Mass Binary Black Hole Coalescence. <em>Physical Review Letters</em>, 116(24), 241103.</li>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration &amp; Virgo Collaboration). (2017a). GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral. <em>Physical Review Letters</em>, 119(16), 161101.</li>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration, Virgo Collaboration, Fermi-GBM, &amp; INTEGRAL). (2017b). Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A. <em>The Astrophysical Journal Letters</em>, 848(2), L13.</li>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration, Virgo Collaboration, et al.). (2017c). A gravitational-wave standard siren measurement of the Hubble constant. <em>Nature</em>, 551, 85–88. <a href="https://arxiv.org/abs/1710.05835">https://arxiv.org/abs/1710.05835</a></li>
+<li>Carroll, S. M. (2004). <em>Spacetime and Geometry: An Introduction to General Relativity</em>. Addison-Wesley. (Bab 7: Perturbation Theory and Gravitational Waves).</li>
+<li>Abbott, B. P., et al. (LIGO Scientific Collaboration &amp; Virgo Collaboration). (2016c). Properties of the Binary Black Hole Merger GW150914. <em>Physical Review Letters</em>, 116(24), 241102 (arXiv:1602.03841; dirangkum pada CERN Presentation, 2017).</li>
+<li>CNES. (2025). <em>LISA — Laser Interferometer Space Antenna</em>. <a href="https://cnes.fr/en/projects/lisa">https://cnes.fr/en/projects/lisa</a></li>
 <li>Einstein, A. (1916). Näherungsweise Integration der Feldgleichungen der Gravitation. <em>Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften (Berlin)</em>, 688–696.</li>
 <li>Einstein, A. (1918). Über Gravitationswellen. <em>Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften (Berlin)</em>, 154–167.</li>
-<li>Hulse, R. A., &amp; Taylor, J. H. (1975). Discovery of a pulsar in a binary system. <em>The Astrophysical Journal</em>, 195, L51–L53. <a href="https://doi.org/10.1086/181708">https://doi.org/10.1086/181708</a></li>
-<li>Isaacson, R. A. (1968a). Gravitational Radiation in the Limit of High Frequency. I. The Linear Approximation and Geometrical Optics. <em>Physical Review</em>, 166(5), 1263–1271. <a href="https://doi.org/10.1103/PhysRev.166.1263">https://doi.org/10.1103/PhysRev.166.1263</a></li>
-<li>Isaacson, R. A. (1968b). Gravitational Radiation in the Limit of High Frequency. II. Nonlinear Terms and the Effective Stress Tensor. <em>Physical Review</em>, 166(5), 1272–1280. <a href="https://doi.org/10.1103/PhysRev.166.1272">https://doi.org/10.1103/PhysRev.166.1272</a></li>
-<li>Maggiore, M. (2007). <em>Gravitational Waves. Volume 1: Theory and Experiments</em>. Oxford University Press.</li>
-<li>Maggiore, M. (2018). <em>Gravitational Waves. Volume 2: Astrophysics and Cosmology</em>. Oxford University Press.</li>
-<li>Maggiore, M., et al. (2020). Science case for the Einstein Telescope. <em>Journal of Cosmology and Astroparticle Physics</em>, 2020(03), 050. <a href="https://doi.org/10.1088/1475-7516/2020/03/050">https://doi.org/10.1088/1475-7516/2020/03/050</a></li>
-<li>Misner, C. W., Thorne, K. S., &amp; Wheeler, J. A. (1973). <em>Gravitation</em>. W. H. Freeman.</li>
-<li>Punturo, M., et al. (2010). The Einstein Telescope: A third-generation gravitational wave observatory. <em>Classical and Quantum Gravity</em>, 27(19), 194002. <a href="https://doi.org/10.1088/0264-9381/27/19/194002">https://doi.org/10.1088/0264-9381/27/19/194002</a></li>
-<li>Schutz, B. F. (2009). <em>A First Course in General Relativity</em> (2nd ed.). Cambridge University Press.</li>
-</ol>
+<li>ET Steering Committee. (2020). <em>Einstein Telescope Design Report Update 2020</em>. Einstein Telescope Collaboration. <a href="https://www.et-gw.eu/">https://www.et-gw.eu/</a></li>
+<li>Maggiore, M., Van Den Broeck, C., Bartolo, N., et al. (2020). Science case for the Einstein Telescope. <em>Journal of Cosmology and Astroparticle Physics (JCAP)</em>, 2020(03), 050.</li>
+<li>Ezquiaga, J. M., &amp; Zumalacárregui, M. (2018). Dark Energy in Light of Multi-Messenger Gravitational-Wave Astronomy. <em>Frontiers in Astronomy and Space Sciences</em>, 5, 44 (pelengkap tinjauan <em>Galaxies</em>, 2018).</li>
+<li>Hulse, R. A., &amp; Taylor, J. H. (1975). Discovery of a pulsar in a binary system. <em>The Astrophysical Journal</em>, 195, L51–L53.</li>
+<li>Indico CERN. (2025). <em>Gravitational-Wave Multi-Messenger Constraints and Speed of Gravity Tests</em> (ringkasan seminar LIGO–Virgo–KAGRA atas batas |c_GW/c − 1| dari GW170817/GRB 170817A).</li>
+<li>INFN / Weber, W. J. (2024). <em>LISA Mission Adoption and Laser Interferometry Payload Overview</em>. <a href="https://agenda.infn.it/event/36661/contributions/230288/attachments/122497/179321/weber_crismac_2024024_pub.pdf">PDF</a></li>
+<li>LIGO Caltech. (2016). <em>LIGO Press Kit: Observation of Gravitational Waves</em>. <a href="https://www.ligo.caltech.edu/system/media_files/binaries/306/original/ligo-press-kit.pdf">https://www.ligo.caltech.edu/system/media_files/binaries/306/original/ligo-press-kit.pdf</a></li>
+<li>LIGO Scientific Collaboration, Virgo Collaboration, &amp; KAGRA Collaboration. (2021). <em>GWTC-3: Compact Binary Coalescences Observed by LIGO and Virgo During the Second Part of the Third Observing Run</em> (O3b Catalog, Cosmology, Tests of General Relativity, dan Flyer). <a href="https://ligo.org/wp-content/uploads/2023/09/flyer.pdf">https://ligo.org/wp-content/uploads/2023/09/flyer.pdf</a></li>
+<li>Maggiore, M. (2007). <em>Gravitational Waves, Volume 1: Theory and Experiments</em>. Oxford University Press. (Bab 1, 3, 4, 5, 6, 7, dan 9).</li>
+<li>NASA HEASARC. (2017). <em>GW170817 and GRB 170817A: First Multi-Messenger Detection</em>. <a href="https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/gw170817.html">https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/gw170817.html</a></li>
+<li>Wald, R. M. (1984). <em>General Relativity</em>. University of Chicago Press. (Bab 4: Linearized Gravity).</li>
+<li>Weinstein, G. (2016). <em>Why did Einstein miss the factor of 2 in the 1918 gravitational-wave formula?</em> <a href="https://arxiv.org/pdf/1602.04040">https://arxiv.org/pdf/1602.04040</a></li>
+<li>Weisberg, J. M., &amp; Taylor, J. H. (2005). Relativistic Binary Pulsar B1913+16: Thirty Years of Observations and Analysis. <em>ASP Conference Series</em>, 328, 25–31.</li>
+</ul>
