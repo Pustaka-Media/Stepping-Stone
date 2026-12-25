@@ -19,7 +19,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan alur utuh transformasi serbuk lepas dari pengisian cetakan, pemadatan green, delubing, hingga sintering dan kalibrasi akhir.</p>
 <details>
 <summary><h3>A. Empat Tahap Utama Konsolidasi Metalurgi Serbuk</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memetakan urutan operasi dari serbuk terukur (Buku 37) hingga komponen presisi siap pakai.</p>
+<p><strong>Catatan:</strong> Konteks Bab 1 (Peta Proses Pemadatan hingga Benda Jadi): Landasan seluruh Bab 2–18.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memetakan urutan operasi dari serbuk terukur (Buku 37) hingga komponen presisi siap pakai.</p>
 <h4>Poin bahasan</h4><p>Konsolidasi serbuk padat terdiri atas: <strong>(1)</strong> pengisian rongga cetakan (<em>die filling</em>), <strong>(2)</strong> <strong>pemadatan</strong> (<em>compaction</em>) menjadi benda green, <strong>(3)</strong> <strong>delubing dan sintering</strong> (ikatan difusi atom), dan <strong>(4)</strong> <strong>operasi sekunder</strong> (<em>sizing/coining/HIP</em>).</p>
@@ -32,7 +32,7 @@
 </details>
 <details>
 <summary><h3>B. Definisi Densitas Relatif dan Fraksi Porositas</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung persentase kepadatan aktual benda tekan maupun sinter terhadap densitas logam padat murni.</p>
+<p><strong>Catatan:</strong> Konteks Bab 1 (Peta Proses Pemadatan hingga Benda Jadi): Metrik kualitas utama di sepanjang Bab 2–18.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung persentase kepadatan aktual benda tekan maupun sinter terhadap densitas logam padat murni.</p>
 <h4>Poin bahasan</h4><p>Dalam metalurgi serbuk, performa mekanik ditentukan oleh <strong>densitas relatif (<code>ρ_rel = ρ / ρ_th</code>)</strong>. Porositas adalah ruang kosong tersisa (<strong><code>θ = 1 − ρ_rel</code></strong>) yang melemahkan kekuatan tarik dan kelelahan secara tajam!</p>
@@ -45,7 +45,7 @@
 </details>
 <details>
 <summary><h3>C. Pengisian Cetakan (<em>Die Filling</em>) dan Rasio Isi (<code>Fill Ratio</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung kedalaman rongga cetakan yang dibutuhkan berdasarkan <code>AD</code> serbuk dan target densitas green.</p>
+<p><strong>Catatan:</strong> Konteks Bab 1 (Peta Proses Pemadatan hingga Benda Jadi): Menghubungkan langsung karakterisasi serbuk ke <em>tooling</em> pemadatan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung kedalaman rongga cetakan yang dibutuhkan berdasarkan <code>AD</code> serbuk dan target densitas green.</p>
 <h4>Poin bahasan</h4><p>Karena serbuk mengisi rongga secara gravitasi pada nilai <strong><code>apparent density</code> (<code>AD</code>)</strong>, tinggi pengisian <strong><code>H_fill</code></strong> selalu jauh lebih besar daripada tinggi benda akhir <strong><code>H_green</code></strong> sesuai <strong>rasio kompresi <code>CR</code></strong>.</p>
@@ -58,20 +58,20 @@
 </details>
 <details>
 <summary><h3>D. Perbedaan Mekanisme Pemadatan Dingin vs Panas</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan peran tekanan mekanis dingin (mengunci &amp; memadatkan) terhadap tekanan + panas (difusi &amp; <em>creep</em>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 1 (Peta Proses Pemadatan hingga Benda Jadi): Peta klasifikasi metode pemadatan Bab 2–5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan peran tekanan mekanis dingin (mengunci &amp; memadatkan) terhadap tekanan + panas (difusi &amp; <em>creep</em>).</p>
 <h4>Poin bahasan</h4><p><strong>Pemadatan dingin</strong> (uniaksial/CIP) mengandalkan <strong>rearranging partikel</strong> dan <strong>deformasi plastis</strong> sehingga masih menyisakan porositas (<code>10–15%</code>). <strong>Pemadatan panas</strong> (HIP/hot press) menambahkan <strong>difusi dan creep</strong> hingga pori lenyap total (<code>~100%</code> padat!).</p>
 <h4>Definisi &amp; notasi</h4><p>Batas densitas praktis: <code>Press-Sinter</code> (<code>85–93%</code>), <code>CIP+Sinter</code> (<code>92–97%</code>), <code>HIP</code> (<code>99,8–100%</code>) (ASM Handbook Vol. 7, 2015).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cek target densitas dan kompleksitas bentuk. 2. Gunakan tekan uniaksial untuk jutaan komponen simetris; gunakan <strong>CIP/HIP</strong> untuk benda besar/kritis.</p>
 <h4>Contoh &amp; latihan</h4><p>Menekan komponen <strong>baja perkakas PM</strong> dengan mesin tekan dingin biasa hanya mencapai <code>~90%</code> padat, sedangkan <strong>HIP pada <code>1150 °C, 100 MPa</code></strong> menutup seluruh rongga hingga <strong><code>100%</code> padat bebas pori</strong>! Latihan: mengapa HIP juga sangat populer untuk menghilangkan pori <em>internal</em> benda cor dan cetak 3D AM? Jawaban: tekanan gas isostatik menutup rongga gas maupun <em>lack-of-fusion</em> dari segala arah.</p>
-<h4>Batas Cakupan</h4><p>Rincian CIP dan HIP dibahas penuh pada Bab 3 dan Bab 15.</p>
+<h4>Batas Cakupan</h4><p>Rincian CIP dan HIP dibahas penuh pada Bab 3 dan Bab 14.</p>
 <h4>Keterkaitan</h4><p>Peta klasifikasi metode pemadatan Bab 2–5.</p>
 <h4>Kesalahan umum</h4><p>Menaikkan tekanan tekan dingin melebihi <code>1000 MPa</code> untuk mengejar densitas <code>100%</code>.</p>
 </details>
 <details>
 <summary><h3>E. Pentingnya Pengendalian Toleransi dari <em>Green</em> hingga <em>Sintered</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Merancang kompensasi ukuran cetakan dengan memperhitungkan <em>springback</em> sekaligus <em>shrinkage</em> sintering.</p>
+<p><strong>Catatan:</strong> Konteks Bab 1 (Peta Proses Pemadatan hingga Benda Jadi): Alasan utama keunggulan <em>net-shape</em> metalurgi serbuk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang kompensasi ukuran cetakan dengan memperhitungkan <em>springback</em> sekaligus <em>shrinkage</em> sintering.</p>
 <h4>Poin bahasan</h4><p>Dimensi rongga cetakan tidak pernah sama persis dengan ukuran akhir benda jadi: saat <em>ejection</em>, benda <strong>mengembang sedikit</strong> (<em>springback</em> <code>+0,2%</code>); saat <em>sintering</em>, benda <strong>menyusut</strong> (<em>shrinkage</em> <code>−0,2%</code> hingga <code>−2%</code>, atau hingga <code>−16%</code> di MIM!).</p>
@@ -88,7 +88,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas mekanika penekanan serbuk di dalam cetakan kaku, kurva tekanan–densitas, dan perbedaan <em>single-action</em> vs <em>double-action</em>.</p>
 <details>
 <summary><h3>A. Tiga Tahap Pemadatan Serbuk di dalam Cetakan</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengidentifikasi pergeseran partikel, deformasi plastis, dan pemecahan oksida seiring naiknya tekanan tekan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Landasan fisik kurva <code>ρ_green</code> vs <code>P</code>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengidentifikasi pergeseran partikel, deformasi plastis, dan pemecahan oksida seiring naiknya tekanan tekan.</p>
 <h4>Poin bahasan</h4><p>Saat punch turun: <strong>(1) tekanan rendah</strong> (<em>rearrangement</em> partikel mengisi rongga besar), <strong>(2) tekanan menengah</strong> (<strong>deformasi plastis</strong> memperluas bidang kontak dan mematahkan film oksida), dan <strong>(3) tekanan tinggi</strong> (pengerasan regangan menghambat pemadatan lanjut).</p>
@@ -101,7 +101,7 @@
 </details>
 <details>
 <summary><h3>B. <em>Single-Action</em> vs <em>Double-Action</em> (<em>Floating Die</em>) Pressing</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan mengapa penekanan dari dua arah menghasilkan distribusi densitas jauh lebih seragam dibanding satu arah.</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Menjelaskan penyebab bengkoknya komponen tinggi saat <em>sintering</em> (Bab 12).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan mengapa penekanan dari dua arah menghasilkan distribusi densitas jauh lebih seragam dibanding satu arah.</p>
 <h4>Poin bahasan</h4><p>Pada <strong>single-action</strong> (hanya <em>punch</em> atas bergerak), gesekan dinding memangkas tekanan menuju dasar sehingga bagian <strong>atas padat, bawah keropos</strong>! Pada <strong>double-action</strong> (kedua <em>punch</em> bergerak atau <em>floating die</em>), <strong>zona densitas terendah bergeser ke tengah</strong> dengan variasi jauh lebih kecil.</p>
@@ -114,7 +114,7 @@
 </details>
 <details>
 <summary><h3>C. Aturan Rasio <code>H / D</code> dan Desain Multi-Tingkat (<em>Multi-Platen</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengetahui batas bentuk geometris yang layak diproduksi melalui pemadatan uniaksial kaku.</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Batas pemisah kapan harus beralih ke CIP (Bab 3) atau MIM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengetahui batas bentuk geometris yang layak diproduksi melalui pemadatan uniaksial kaku.</p>
 <h4>Poin bahasan</h4><p>Karena serbuk logam <strong>tidak mengalir ke samping seperti cairan</strong>, komponen bertingkat tinggi–pendek wajib memakai <strong>multiple lower punches</strong> agar rasio kompresi <strong><code>CR</code></strong> sama di tiap ketebalan! Tanpa itu, bagian tipis terlalu padat dan bagian tebal retak.</p>
@@ -127,7 +127,7 @@
 </details>
 <details>
 <summary><h3>D. Material Cetakan (<em>Tooling</em>) dan Gaya <em>Ejection</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami mengapa cetakan tekan industri wajib memakai <em>cemented carbide</em> (<code>WC–Co</code>) atau baja perkakas keras (<code>D2</code>/<code>M2</code>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Menautkan tekanan tekan ke ukuran mesin dan umur <em>tooling</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami mengapa cetakan tekan industri wajib memakai <em>cemented carbide</em> (<code>WC–Co</code>) atau baja perkakas keras (<code>D2</code>/<code>M2</code>).</p>
 <h4>Poin bahasan</h4><p>Pemadatan <strong><code>600 MPa</code></strong> selama jutaan siklus menuntut dinding cetakan ekstra keras tahan aus dan kaku (<code>E</code> tinggi). Gaya pendorong keluar (<strong>ejection force</strong>) mencapai <strong><code>10–30%</code></strong> dari gaya tekan puncak akibat gesekan sisa <em>springback</em>!</p>
@@ -140,7 +140,7 @@
 </details>
 <details>
 <summary><h3>E. Cacat Pemadatan Uniaksial: <em>Lamination</em>, <em>Capping</em>, dan Retak Sudut</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mendiagnosis tiga cacat retak klasik akibat udara terjebak, gesekan tinggi, atau urutan <em>ejection</em> yang salah.</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Menutup pembahasan uniaksial sebelum masuk isostatik Bab 3.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mendiagnosis tiga cacat retak klasik akibat udara terjebak, gesekan tinggi, atau urutan <em>ejection</em> yang salah.</p>
 <h4>Poin bahasan</h4><p><strong>Lamination</strong> adalah retak horizontal berlapis akibat udara terperangkap atau <em>springback</em> tak merata. <strong>Capping</strong> adalah terkelupasnya bagian tutup atas benda saat <em>punch</em> atas diangkat mendadak tanpa menahan <em>punch</em> bawah.</p>
@@ -153,7 +153,7 @@
 </details>
 <details>
 <summary><h3>F. Distribusi Tegangan dan Densitas di Dalam Benda Tekan (Efek <em>Neutral Zone</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memetakan lokasi zona terlemah (<em>neutral zone</em>) pada pemadatan <em>double-action</em> agar desain komponen tidak retak.</p>
+<p><strong>Catatan:</strong> Konteks Bab 2 (Pemadatan Uniaksial (Die Compaction)): Melengkapi Bab 2/B (<em>double-action</em>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memetakan lokasi zona terlemah (<em>neutral zone</em>) pada pemadatan <em>double-action</em> agar desain komponen tidak retak.</p>
 <h4>Poin bahasan</h4><p>Pada <em>double-action pressing</em>, tekanan maksimum selalu berada di dekat <strong>muka punch atas dan bawah</strong>, sedangkan <strong>zona terlemah (densitas terendah, neutral zone)</strong> terletak tepat di <strong>bidang tengah</strong> benda!</p>
@@ -170,7 +170,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas teknik penekanan seragam dari segala arah melalui fluida bertekanan tinggi untuk komponen besar, panjang, dan kompleks.</p>
 <details>
 <summary><h3>A. Prinsip Dasar <em>Cold Isostatic Pressing</em> (<code>CIP</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan bagaimana cetakan lentur (<em>elastomeric bag</em>) dan fluida bertekanan menghasilkan densitas merata di seluruh volume.</p>
+<p><strong>Catatan:</strong> Konteks Bab 3 (Pemadatan Isostatik Dingin (CIP) dan Perbandingan dengan Uniaksial): Solusi langsung atas keterbatasan rasio <code>H / D</code> uniaksial Bab 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bagaimana cetakan lentur (<em>elastomeric bag</em>) dan fluida bertekanan menghasilkan densitas merata di seluruh volume.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong>CIP</strong>, serbuk dimasukkan ke dalam <strong>cetakan karet/poliuretan lentur</strong> yang disegel kedap air, lalu direndam dalam bejana fluida (air/oli) bertekanan <strong><code>100–400 MPa</code></strong>. Tekanan bekerja <strong>tegak lurus seragam dari segala arah (<code>isostatik</code>)</strong>!</p>
@@ -183,7 +183,7 @@
 </details>
 <details>
 <summary><h3>B. <em>Wet-Bag CIP</em> vs <em>Dry-Bag CIP</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan kedua arsitektur CIP berdasarkan kecepatan siklus produksi dan fleksibilitas ukuran komponen.</p>
+<p><strong>Catatan:</strong> Konteks Bab 3 (Pemadatan Isostatik Dingin (CIP) dan Perbandingan dengan Uniaksial): Melengkapi proses pemadatan Bab 3/A.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan kedua arsitektur CIP berdasarkan kecepatan siklus produksi dan fleksibilitas ukuran komponen.</p>
 <h4>Poin bahasan</h4><p>Pada <strong>wet-bag CIP</strong>, kantong cetakan diisi di luar bejana lalu dicelupkan langsung ke fluida (fleksibel, benda sangat besar, siklus lambat <strong><code>5–20 menit</code></strong>). Pada <strong>dry-bag CIP</strong>, membran karet menyatu permanen di dalam bejana sehingga tidak perlu dibasahi (otomatis, cepat <strong><code>&lt; 1 menit</code></strong>!).</p>
@@ -196,7 +196,7 @@
 </details>
 <details>
 <summary><h3>C. Keuntungan Tanpa Lubrikan dan Kemudahan <em>Green Machining</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan fleksibilitas membentuk fitur kompleks (<em>ulir, alur</em>) dengan membubut benda <em>green</em> hasil CIP.</p>
+<p><strong>Catatan:</strong> Konteks Bab 3 (Pemadatan Isostatik Dingin (CIP) dan Perbandingan dengan Uniaksial): Keunggulan praktis penting CIP.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan fleksibilitas membentuk fitur kompleks (<em>ulir, alur</em>) dengan membubut benda <em>green</em> hasil CIP.</p>
 <h4>Poin bahasan</h4><p>Karena <strong>tidak ada gesekan dinding cetakan</strong>, CIP <strong>tidak memerlukan lubrikan wax</strong> (menghilangkan risiko residu karbon dan <em>delubing</em>!). Benda <em>green</em> CIP berdensitas seragam sehingga kuat untuk dibubut ringan (<strong>green machining</strong>) sebelum di-<em>sinter</em>!</p>
@@ -209,7 +209,7 @@
 </details>
 <details>
 <summary><h3>D. Matriks Perbandingan: Uniaksial vs <code>CIP</code> vs <code>HIP</code></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membandingkan ketiga teknologi utama pemadatan berdasarkan tekanan, suhu, densitas akhir, laju produksi, dan biaya.</p>
+<p><strong>Catatan:</strong> Konteks Bab 3 (Pemadatan Isostatik Dingin (CIP) dan Perbandingan dengan Uniaksial): Sintesis seluruh metode pemadatan Bab 2–3.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membandingkan ketiga teknologi utama pemadatan berdasarkan tekanan, suhu, densitas akhir, laju produksi, dan biaya.</p>
 <h4>Poin bahasan</h4><p><strong>Uniaksial</strong> tercepat &amp; termurah untuk benda kecil simetris (<code>H/D ≤ 2,5</code>). <strong>CIP</strong> seragam untuk benda besar/panjang (<code>H/D</code> tinggi, tetap butuh <em>sintering</em>!). <strong>HIP</strong> paling mahal namun langsung menghasilkan <strong><code>100%</code> padat</strong> tanpa <em>sintering</em> terpisah.</p>
@@ -222,7 +222,7 @@
 </details>
 <details>
 <summary><h3>E. Desain Kantong <em>Elastomer</em> dan Efek <em>Elephant Foot</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mencegah distorsi ujung benda pada CIP akibat perbedaan kekakuan tutup logam vs dinding karet lentur.</p>
+<p><strong>Catatan:</strong> Konteks Bab 3 (Pemadatan Isostatik Dingin (CIP) dan Perbandingan dengan Uniaksial): Melengkapi Bab 3 sebelum masuk pengaruh tekanan &amp; lubrikan Bab 4.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mencegah distorsi ujung benda pada CIP akibat perbedaan kekakuan tutup logam vs dinding karet lentur.</p>
 <h4>Poin bahasan</h4><p>Pada ujung kantong karet CIP yang ditutup <strong>pelat logam kaku (end plug)</strong>, deformasi radial tertahan oleh gesekan pelat sehingga ujung tabung sering melebar berbentuk <strong>elephant foot</strong> (<em>bell-mouth</em>).</p>
@@ -239,7 +239,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkuantifikasi hubungan antara dosis lubrikan, tekanan pemadatan, <em>friction loss</em>, dan risiko retak <em>delubing</em>.</p>
 <details>
 <summary><h3>A. Hubungan Tekanan Pemadatan terhadap Densitas <em>Green</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memprediksi lonjakan densitas <em>green</em> dari <code>200</code> ke <code>800 MPa</code> beserta hukum hasil berkurang (<em>diminishing returns</em>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 4 (Tekanan, Lubrikan, dan Kerapatan Green): Dasar pemilihan tekanan mesin Bab 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memprediksi lonjakan densitas <em>green</em> dari <code>200</code> ke <code>800 MPa</code> beserta hukum hasil berkurang (<em>diminishing returns</em>).</p>
 <h4>Poin bahasan</h4><p>Saat tekanan naik dari <strong><code>200</code> ke <code>500 MPa</code></strong>, densitas <em>green</em> baja melompat tajam dari <code>~5,8</code> ke <code>~6,9 g/cm³</code>. Namun dari <strong><code>600</code> ke <code>900 MPa</code></strong>, tambahan densitas hanya tipis (<code>+0,2 g/cm³</code>) sementara <strong>keausan cetakan melonjak drastis!</strong></p>
@@ -252,7 +252,7 @@
 </details>
 <details>
 <summary><h3>B. Peran dan Jenis Lubrikan PM (<em>Zinc Stearate</em>, <em>Acrawax</em>, <em>EBS</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memilih jenis lubrikan padat organik berdasarkan residu abu pasca-<em>delubing</em> dan efisiensi pelumasan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 4 (Tekanan, Lubrikan, dan Kerapatan Green): Menghubungkan sifat serbuk Buku 37 ke proses pemadatan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih jenis lubrikan padat organik berdasarkan residu abu pasca-<em>delubing</em> dan efisiensi pelumasan.</p>
 <h4>Poin bahasan</h4><p>Dua lubrikan utama industri PM: <strong>Zinc Stearate</strong> (sangat licin, murah, <strong>tetapi meninggalkan abu oksida <code>ZnO</code></strong>!) dan <strong>Ethylene Bis-Stearamide (<code>EBS / Acrawax</code>)</strong> (<strong>tanpa residu logam / clean-burning</strong>, standar modern!).</p>
@@ -265,7 +265,7 @@
 </details>
 <details>
 <summary><h3>C. Batas Densitas Teoritis Bebas Pori (<em>Pore-Free Density</em>, <code>ρ_PF</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung plafon maksimum absolut densitas <em>green</em> akibat ruang yang ditempati lubrikan <em>wax</em> ringan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 4 (Tekanan, Lubrikan, dan Kerapatan Green): Kunci evaluasi efisiensi proses tekan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung plafon maksimum absolut densitas <em>green</em> akibat ruang yang ditempati lubrikan <em>wax</em> ringan.</p>
 <h4>Poin bahasan</h4><p>Lubrikan organik memiliki densitas sangat rendah (<strong><code>~1,0 g/cm³</code></strong>). Dalam campuran besi (<code>7,86 g/cm³</code>) + <code>0,8% wax</code>, <strong><code>0,8%</code> massa tersebut memakan <code>~6%</code> volume!</strong> Artinya benda <em>green</em> tidak pernah bisa menembus densitas <strong><code>~7,42 g/cm³</code></strong> selama masih berisi <em>wax</em>.</p>
@@ -278,7 +278,7 @@
 </details>
 <details>
 <summary><h3>D. <em>Warm Compaction</em> (<code>130–150 °C</code>) untuk Densitas Tinggi</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami peningkatan densitas <code>+0,15–0,25 g/cm³</code> hanya dengan memanaskan ringan serbuk dan cetakan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 4 (Tekanan, Lubrikan, dan Kerapatan Green): Menunjukkan inovasi peningkatan densitas <em>green</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami peningkatan densitas <code>+0,15–0,25 g/cm³</code> hanya dengan memanaskan ringan serbuk dan cetakan.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong>warm compaction</strong>, serbuk dan cetakan dipanaskan ke <strong><code>~130–150 °C</code></strong> memakai lubrikan khusus suhu hangat. Tegangan luluh besi sedikit <strong>turun</strong> dan lubrikan menjadi lebih efektif sehingga densitas <em>green</em> menembus <strong><code>7,3–7,4 g/cm³</code></strong> dalam sekali tekan!</p>
@@ -291,7 +291,7 @@
 </details>
 <details>
 <summary><h3>E. Pengaruh <em>Green Density</em> terhadap Kekuatan Akhir <em>Sintered</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung dampak lompatan kecil <code>+0,2 g/cm³</code> pada densitas <em>green</em> terhadap kekuatan tarik dan kelelahan akhir.</p>
+<p><strong>Catatan:</strong> Konteks Bab 4 (Tekanan, Lubrikan, dan Kerapatan Green): Menutup bagian pemadatan sebelum masuk ke fisika <em>sintering</em> Bab 5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung dampak lompatan kecil <code>+0,2 g/cm³</code> pada densitas <em>green</em> terhadap kekuatan tarik dan kelelahan akhir.</p>
 <h4>Poin bahasan</h4><p>Hampir semua sifat mekanik baja sinter (kekuatan tarik, elongasi, <strong>dan terutama kekuatan lelah!</strong>) meningkat <strong>sangat tajam (eksponensial)</strong> seiring turunnya porositas. Kenaikan <strong><code>+0,2 g/cm³</code></strong> di rentang atas bisa mendongkrak umur lelah <strong><code>+30–50%</code>!</strong></p>
@@ -308,7 +308,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan fisika fundamental mengapa partikel serbuk dapat menyatu menjadi padatan kuat di bawah titik lelehnya.</p>
 <details>
 <summary><h3>A. Apa Itu <em>Sintering</em> dan Berapa Suhu Homolognya?</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menentukan rentang suhu <em>sintering</em> standar (<code>0,7–0,85 T_m</code>) untuk baja, tembaga, aluminium, dan tungsten.</p>
+<p><strong>Catatan:</strong> Konteks Bab 5 (Prinsip Dasar Sintering dan Gaya Dorong Energi Permukaan): Fondasi utama seluruh Bab 5–14.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan rentang suhu <em>sintering</em> standar (<code>0,7–0,85 T_m</code>) untuk baja, tembaga, aluminium, dan tungsten.</p>
 <h4>Poin bahasan</h4><p><strong>Sintering</strong> adalah pemanasan benda tekan pada suhu <strong>di bawah titik leleh logam utama</strong> (umumnya <strong><code>0,7–0,85 T_m</code></strong> dalam <strong>kelvin</strong>!) agar difusi atom menyatukan partikel melalui pertumbuhan <strong>leher (neck)</strong> dan penutupan pori.</p>
@@ -321,7 +321,7 @@
 </details>
 <details>
 <summary><h3>B. Gaya Dorong Termodinamika: Penurunan Energi Permukaan (<code>Δγ A</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung besar gaya dorong <em>sintering</em> dan mengapa partikel halus (<code>&lt; 10 μm</code>) menyatu jauh lebih cepat daripada kasar.</p>
+<p><strong>Catatan:</strong> Konteks Bab 5 (Prinsip Dasar Sintering dan Gaya Dorong Energi Permukaan): Menjawab alasan fisis di balik seluruh mekanisme difusi Bab 6.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung besar gaya dorong <em>sintering</em> dan mengapa partikel halus (<code>&lt; 10 μm</code>) menyatu jauh lebih cepat daripada kasar.</p>
 <h4>Poin bahasan</h4><p>Serbuk halus menyimpan <strong>energi permukaan bebas (<code>γ_sv · A</code>) yang sangat besar</strong>. <em>Sintering</em> terjadi secara spontan karena sistem meminimalkan energi total dengan <strong>menggantikan permukaan bebas (<code>γ_sv</code>) menjadi batas butir (<code>γ_gb &lt; 2 γ_sv</code>)</strong>!</p>
@@ -334,7 +334,7 @@
 </details>
 <details>
 <summary><h3>C. Tiga Tahap Evolusi Mikrostruktur <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan tahap awal (leher), tahap menengah (pori saluran kontinu), dan tahap akhir (pori bulat terisolasi).</p>
+<p><strong>Catatan:</strong> Konteks Bab 5 (Prinsip Dasar Sintering dan Gaya Dorong Energi Permukaan): Panduan visual evolusi mikrostruktur sepanjang Bab 6–13.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan tahap awal (leher), tahap menengah (pori saluran kontinu), dan tahap akhir (pori bulat terisolasi).</p>
 <h4>Poin bahasan</h4><p>Proses <em>sintering</em> berjalan dalam tiga tahap: <strong>(1) Tahap Awal</strong> (pertumbuhan <strong>leher</strong> tanpa banyak <em>shrinkage</em>, <code>ρ &lt; 70%</code>), <strong>(2) Tahap Menengah</strong> (jaringan <strong>pori saluran terbuka</strong> menyusut cepat, <code>70 → 92%</code>), dan <strong>(3) Tahap Akhir</strong> (pori pecah menjadi <strong>bola terisolasi tertutup</strong>, <code>&gt; 92%</code>, melambat!).</p>
@@ -347,7 +347,7 @@
 </details>
 <details>
 <summary><h3>D. Mengapa <em>Sintering</em> Murni Tanpa <em>Shrinkage</em> Tidak Menutup Pori?</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan mekanisme <strong>non-densifying</strong> (hanya menumbuhkan leher) vs <strong>densifying</strong> (menarik pusat partikel saling mendekat).</p>
+<p><strong>Catatan:</strong> Konteks Bab 5 (Prinsip Dasar Sintering dan Gaya Dorong Energi Permukaan): Pemahaman terpenting dalam sains <em>sintering</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan mekanisme <strong>non-densifying</strong> (hanya menumbuhkan leher) vs <strong>densifying</strong> (menarik pusat partikel saling mendekat).</p>
 <h4>Poin bahasan</h4><p>Jika atom hanya berpindah dari <strong>permukaan partikel ke permukaan leher</strong>, leher memang membesar sehingga kekuatan naik, <strong>tetapi pusat kedua partikel tidak bergerak saling mendekat</strong> (<em>no shrinkage, pori tetap besar</em>!).</p>
@@ -360,7 +360,7 @@
 </details>
 <details>
 <summary><h3>E. Efek Pertumbuhan Butir dan <em>Pore-Grain Boundary Separation</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan bahaya menahan suhu terlalu tinggi terlalu lama sehingga pori terperangkap di <strong>dalam butir</strong>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 5 (Prinsip Dasar Sintering dan Gaya Dorong Energi Permukaan): Menutup prinsip fundamental sebelum masuk mekanisme transportasi massa Bab 6.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bahaya menahan suhu terlalu tinggi terlalu lama sehingga pori terperangkap di <strong>dalam butir</strong>.</p>
 <h4>Poin bahasan</h4><p>Selama pori masih berada <strong>di atas batas butir</strong>, difusi batas butir cepat menyedot keluar ruang kosong (<em>densifikasi cepat</em>). Jika butir tumbuh terlalu cepat, batas butir <strong>terlepas meninggalkan pori di tengah butir</strong> sehingga densifikasi <strong>nyaris terhenti permanen</strong>!</p>
@@ -377,7 +377,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas enam jalur difusi atom (<em>surface, grain boundary, volume, evaporation–condensation</em>) serta tahap penting pembakaran lubrikan awal.</p>
 <details>
 <summary><h3>A. Enam Jalur Transportasi Massa Saat <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan keenam jalur atom berdasarkan sumber atom dan apakah menghasilkan <em>shrinkage</em>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 6 (Mekanisme Transportasi Massa dan Delubing): Penjelasan atomik menyeluruh dari Bab 5/D.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan keenam jalur atom berdasarkan sumber atom dan apakah menghasilkan <em>shrinkage</em>.</p>
 <h4>Poin bahasan</h4><p>Tiga jalur <strong>non-densifying</strong> (sumber = permukaan): <strong>difusi permukaan</strong>, <strong>evaporasi–kondensasi</strong>, dan <strong>difusi volume dari permukaan</strong>. Tiga jalur <strong>densifying</strong> (sumber = batas butir/dislokasi): <strong>difusi batas butir</strong>, <strong>difusi volume dari batas butir</strong>, dan <strong>aliran plastis</strong>.</p>
@@ -390,7 +390,7 @@
 </details>
 <details>
 <summary><h3>B. Hukum Skala <em>Herring</em> untuk Waktu <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung seberapa jauh lebih cepat <em>sintering</em> berlangsung bila ukuran partikel <code>D</code> diperkecil separuh.</p>
+<p><strong>Catatan:</strong> Konteks Bab 6 (Mekanisme Transportasi Massa dan Delubing): Menjelaskan dominasi serbuk halus di MIM dan keramik presisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung seberapa jauh lebih cepat <em>sintering</em> berlangsung bila ukuran partikel <code>D</code> diperkecil separuh.</p>
 <h4>Poin bahasan</h4><p><strong>Hukum skala Herring</strong> menunjukkan hubungan dramatis waktu <em>sintering</em> <strong><code>t</code></strong> terhadap ukuran partikel <strong><code>D</code></strong>: <strong><code>t_2 / t_1 = (D_2 / D_1)^m</code></strong>, di mana <strong><code>m = 3</code></strong> untuk difusi volume dan <strong><code>m = 4</code></strong> untuk difusi batas butir!</p>
@@ -403,7 +403,7 @@
 </details>
 <details>
 <summary><h3>C. Tahap Kritis <em>Delubing</em> (<em>Dewaxing</em>) Sebelum <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Merancang laju pemanasan awal agar lubrikan <em>wax</em> keluar tuntas tanpa menggelembung atau meninggalkan jelaga karbon.</p>
+<p><strong>Catatan:</strong> Konteks Bab 6 (Mekanisme Transportasi Massa dan Delubing): Langkah penghubung wajib antara pemadatan (Bab 4) dan <em>sintering</em> (Bab 7).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang laju pemanasan awal agar lubrikan <em>wax</em> keluar tuntas tanpa menggelembung atau meninggalkan jelaga karbon.</p>
 <h4>Poin bahasan</h4><p>Sebelum memasuki zona panas <code>1120 °C</code>, lubrikan internal (<code>0,5–0,8% wax</code>) wajib dibakar/diuapkan habis di <strong><code>400–600 °C</code></strong> (<em>delubing zone</em>). Pemanasan terlalu cepat menghasilkan <strong>tekanan uap internal yang membelah benda green</strong> (<em>blistering/cracking</em>)!</p>
@@ -416,7 +416,7 @@
 </details>
 <details>
 <summary><h3>D. Difusi Permukaan vs Difusi Batas Butir pada Suhu Rendah vs Tinggi</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan fakta bahwa energi aktivasi difusi permukaan lebih rendah daripada difusi volume untuk merancang <em>heating rate</em>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 6 (Mekanisme Transportasi Massa dan Delubing): Menjelaskan interaksi kinetika antar-mekanisme.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan fakta bahwa energi aktivasi difusi permukaan lebih rendah daripada difusi volume untuk merancang <em>heating rate</em>.</p>
 <h4>Poin bahasan</h4><p>Karena <strong>energi aktivasi <code>Q_s &lt; Q_gb &lt; Q_v</code></strong>, pemanasan terlalu lambat di suhu rendah memberi waktu berlebih bagi <strong>difusi permukaan (non-densifying)</strong> untuk menumpulkan leher — <strong>mengurangi gaya dorong shrinkage saat mencapai suhu puncak!</strong></p>
@@ -429,7 +429,7 @@
 </details>
 <details>
 <summary><h3>E. Kurva Siklus Termal <em>Sintering</em> Ideal (4 Zona)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Merangkum profil suhu–waktu lengkap di dalam tungku <em>sintering</em> industri dari masuk hingga keluar.</p>
+<p><strong>Catatan:</strong> Konteks Bab 6 (Mekanisme Transportasi Massa dan Delubing): Jembatan ke desain atmosfer tungku Bab 7–9.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merangkum profil suhu–waktu lengkap di dalam tungku <em>sintering</em> industri dari masuk hingga keluar.</p>
 <h4>Poin bahasan</h4><p>Siklus penuh terdiri atas empat zona: <strong>(1) Preheat / Delubing</strong> (<code>400–600 °C</code>), <strong>(2) Heating</strong> (naik cepat ke <code>T_sinter</code>), <strong>(3) High-Heat / Soaking</strong> (<code>1120 °C</code>, <code>20–45 menit</code>), dan <strong>(4) Controlled Cooling</strong> (mencegah oksidasi &amp; mengatur mikrostruktur perlit/ferit).</p>
@@ -446,7 +446,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas peran krusial atmosfer tungku untuk mencegah oksidasi, mereduksi oksida permukaan, dan menjaga kadar karbon tetap akurat.</p>
 <details>
 <summary><h3>A. Tiga Fungsi Utama Atmosfer <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan peran atmosfer dalam melindungi, membersihkan oksida, dan mengendalikan potensi karbon benda sinter.</p>
+<p><strong>Catatan:</strong> Konteks Bab 7 (Atmosfer Sintering: Hidrogen (H_2), Vakum, dan Nitrogen (N_2)): Fondasi seluruh pemilihan atmosfer Bab 7–9.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan peran atmosfer dalam melindungi, membersihkan oksida, dan mengendalikan potensi karbon benda sinter.</p>
 <h4>Poin bahasan</h4><p>Atmosfer <em>sintering</em> menjalankan tiga tugas sekaligus: <strong>(1) mencegah oksidasi</strong> baru saat panas, <strong>(2) mereduksi oksida</strong> permukaan partikel agar difusi terbuka, dan <strong>(3) mengontrol kadar karbon</strong> (<em>carburizing</em> vs <em>decarburizing</em>).</p>
@@ -459,7 +459,7 @@
 </details>
 <details>
 <summary><h3>B. Atmosfer Hidrogen (<code>H_2</code>) dan Disosiasi Amonia (<code>DA</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami keunggulan daya reduksi tinggi hidrogen serta prosedur keselamatan bahaya ledakan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 7 (Atmosfer Sintering: Hidrogen (H_2), Vakum, dan Nitrogen (N_2)): Pilihan utama untuk mereduksi oksida membandel.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami keunggulan daya reduksi tinggi hidrogen serta prosedur keselamatan bahaya ledakan.</p>
 <h4>Poin bahasan</h4><p><strong>Hidrogen (<code>H_2</code>)</strong> adalah gas pereduksi paling kuat dan memiliki konduktivitas termal tertinggi (mempercepat pemanasan/pendinginan). <strong>Disosiasi amonia (<code>DA</code>: <code>75% H_2 + 25% N_2</code>)</strong> adalah sumber hidrogen ekonomis dari pemecahan <code>NH_3</code>.</p>
@@ -472,7 +472,7 @@
 </details>
 <details>
 <summary><h3>C. Atmosfer Nitrogen (<code>N_2</code>) dan Campuran <code>N_2–H_2</code> Ekonomis</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan campuran <strong><code>90–95% N_2 + 5–10% H_2</code></strong> sebagai standar paling aman dan hemat untuk baja karbon PM.</p>
+<p><strong>Catatan:</strong> Konteks Bab 7 (Atmosfer Sintering: Hidrogen (H_2), Vakum, dan Nitrogen (N_2)): Pembanding ekonomis bagi <code>H_2</code> murni dan vakum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan campuran <strong><code>90–95% N_2 + 5–10% H_2</code></strong> sebagai standar paling aman dan hemat untuk baja karbon PM.</p>
 <h4>Poin bahasan</h4><p>Gas <strong><code>N_2</code> murni</strong> bersifat inert bagi baja karbon namun <strong>tidak sanggup mereduksi oksida</strong>. Menambahkan <strong><code>5–10% H_2</code></strong> sudah memberi daya reduksi memadai sekaligus tetap <strong>di bawah batas mudah terbakar</strong> (<em>non-flammable</em>!).</p>
@@ -485,7 +485,7 @@
 </details>
 <details>
 <summary><h3>D. Atmosfer Vakum (<code>10^-2</code> hingga <code>10^-5 mbar</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memilih tungku vakum untuk logam super reaktif (<code>Ti</code>), paduan <code>Cr</code> tinggi, dan komponen <em>MIM</em> presisi tinggi.</p>
+<p><strong>Catatan:</strong> Konteks Bab 7 (Atmosfer Sintering: Hidrogen (H_2), Vakum, dan Nitrogen (N_2)): Menjelaskan pilihan atmosfer untuk material reaktif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih tungku vakum untuk logam super reaktif (<code>Ti</code>), paduan <code>Cr</code> tinggi, dan komponen <em>MIM</em> presisi tinggi.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong>vakum</strong>, oksigen, nitrogen, dan uap air dipompa keluar dari ruang panas sehingga <strong>permukaan keluar mengilap perak bebas oksidasi dan bebas nitrida</strong>! Vakum juga sangat efektif menguapkan <strong>gas terperangkap</strong> dari dalam pori.</p>
@@ -498,7 +498,7 @@
 </details>
 <details>
 <summary><h3>E. Perbandingan Cepat: <code>H_2</code> vs <code>N_2–H_2</code> vs Vakum</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menyandingkan keempat opsi atmosfer berdasarkan biaya, keamanan, daya reduksi, dan kecocokan material.</p>
+<p><strong>Catatan:</strong> Konteks Bab 7 (Atmosfer Sintering: Hidrogen (H_2), Vakum, dan Nitrogen (N_2)): Panduan seleksi utama untuk insinyur produksi PM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyandingkan keempat opsi atmosfer berdasarkan biaya, keamanan, daya reduksi, dan kecocokan material.</p>
 <h4>Poin bahasan</h4><p><strong><code>N_2–H_2</code></strong> termurah &amp; paling aman untuk baja karbon massal. <strong><code>H_2</code> murni</strong> terkuat mereduksi oksida pada tungku kontinu (<em>belt</em>). <strong>Vakum</strong> terbersih untuk <code>Ti</code>, <em>cemented carbide</em>, dan <code>SS 316L</code> kinerja puncak (namun bertipe <em>batch</em>).</p>
@@ -515,7 +515,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkuantifikasi tingkat kekeringan gas (<em>dew point</em>) yang dibutuhkan agar oksida logam tereduksi dan kadar karbon tidak hilang.</p>
 <details>
 <summary><h3>A. Arti <em>Dew Point</em> (Titik Embun) pada Gas <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghubungkan angka suhu <em>dew point</em> (<code>°C</code>) dengan kadar uap air (<code>ppm</code>) di dalam atmosfer tungku.</p>
+<p><strong>Catatan:</strong> Konteks Bab 8 (Diagram Ellingham, Dew Point, dan Kontrol Karbon): Kunci kendali mutu harian tungku <em>sintering</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghubungkan angka suhu <em>dew point</em> (<code>°C</code>) dengan kadar uap air (<code>ppm</code>) di dalam atmosfer tungku.</p>
 <h4>Poin bahasan</h4><p><strong>Dew point</strong> adalah suhu saat uap air di dalam gas mulai mengembun. Semakin <strong>rendah (negatif)</strong> angka <em>dew point</em>, semakin <strong>kering dan bersih</strong> gas tersebut!</p>
@@ -528,7 +528,7 @@
 </details>
 <details>
 <summary><h3>B. Membaca Rasio <code>H_2O / H_2</code> dan <code>CO_2 / CO</code> (Diagram Ellingham)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menentukan apakah suatu atmosfer bersikap <strong>mereduksi</strong> atau <strong>mengoksidasi</strong> logam tertentu pada suhu <code>T</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 8 (Diagram Ellingham, Dew Point, dan Kontrol Karbon): Menjelaskan mengapa <code>T_sinter</code> tinggi (<code>1250–1300 °C</code>) sangat membantu <code>sintering</code> baja tahan karat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan apakah suatu atmosfer bersikap <strong>mereduksi</strong> atau <strong>mengoksidasi</strong> logam tertentu pada suhu <code>T</code>.</p>
 <h4>Poin bahasan</h4><p>Menurut termodinamika (diagram Ellingham), untuk mereduksi oksida logam <strong><code>MO</code></strong>, tekanan parsial uap air harus berada di bawah ambang kesetimbangan <strong><code>(P_H2O / P_H2)_eq</code></strong>. Makin stabil oksidanya (<code>Cr_2O_3</code>, <code>Al_2O_3</code>), makin rendah <em>dew point</em> yang dituntut!</p>
@@ -541,7 +541,7 @@
 </details>
 <details>
 <summary><h3>C. Keseimbangan Karbon (<em>Decarburization</em> vs <em>Carburization</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung kehilangan karbon akibat oksigen serbuk dan kelembapan atmosfer agar kekerasan akhir akurat.</p>
+<p><strong>Catatan:</strong> Konteks Bab 8 (Diagram Ellingham, Dew Point, dan Kontrol Karbon): Kunci keseragaman kekerasan dan kekuatan baja PM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung kehilangan karbon akibat oksigen serbuk dan kelembapan atmosfer agar kekerasan akhir akurat.</p>
 <h4>Poin bahasan</h4><p>Pada baja karbon PM, uap air atau oksigen langsung membakar karbon menjadi gas <code>CO</code>: <strong><code>C + H_2O ⇌ CO + H_2</code></strong> (<strong>dekarburisasi</strong>). Sebaliknya, gas kaya <strong><code>CO/CH_4</code></strong> menambah karbon (<strong>karburisasi</strong>).</p>
@@ -554,7 +554,7 @@
 </details>
 <details>
 <summary><h3>D. Pengaruh <em>Soaking Time</em> dan <em>Flow Rate</em> Gas Segar</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memastikan laju alir gas cukup deras untuk membuang uap <code>H_2O</code> dan <code>CO</code> hasil reaksi keluar dari zona panas.</p>
+<p><strong>Catatan:</strong> Konteks Bab 8 (Diagram Ellingham, Dew Point, dan Kontrol Karbon): Melengkapi kontrol kimia Bab 8.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memastikan laju alir gas cukup deras untuk membuang uap <code>H_2O</code> dan <code>CO</code> hasil reaksi keluar dari zona panas.</p>
 <h4>Poin bahasan</h4><p>Sekering apa pun gas yang masuk, jika laju alirnya terlalu kecil, uap <strong><code>H_2O</code> dan <code>CO</code></strong> dari reaksi reduksi menumpuk di sekitar komponen sehingga <em>dew point</em> lokal melonjak naik.</p>
@@ -567,7 +567,7 @@
 </details>
 <details>
 <summary><h3>E. Pengendalian Warna Permukaan (<em>Surface Finish</em>) Pasca-<em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membaca warna permukaan benda yang keluar dari tungku sebagai indikator diagnosis instan atmosfer.</p>
+<p><strong>Catatan:</strong> Konteks Bab 8 (Diagram Ellingham, Dew Point, dan Kontrol Karbon): Menutup pembahasan atmosfer Bab 7–8.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membaca warna permukaan benda yang keluar dari tungku sebagai indikator diagnosis instan atmosfer.</p>
 <h4>Poin bahasan</h4><p>Benda yang disinter dengan benar keluar berwarna <strong>abu-abu metalik perak terang</strong>. Warna <strong>hitam/abu kusam</strong> menandakan <em>sooting</em> (<em>delubing</em> kurang); <strong>biru/kuning</strong> menandakan oksidasi di <strong>zona pendinginan</strong>; <strong>kehijauan</strong> pada <code>SS</code> menandakan oksidasi <code>Cr_2O_3</code>!</p>
@@ -584,7 +584,7 @@
 <p><strong>Catatan:</strong> Bab ini membandingkan tiga tipe tungku utama berdasarkan suhu maksimum, kapasitas produksi, dan kompatibilitas atmosfer.</p>
 <details>
 <summary><h3>A. Tungku <em>Mesh-Belt</em> Kontinu (<code>≤ 1150 °C</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami arsitektur tungku paling populer untuk produksi massal komponen baja karbon dan perunggu PM.</p>
+<p><strong>Catatan:</strong> Konteks Bab 9 (Tungku Sintering Industri: Mesh-Belt, Pusher, dan Vakum): Membedakan dengan tungku suhu tinggi Bab 9/B–C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami arsitektur tungku paling populer untuk produksi massal komponen baja karbon dan perunggu PM.</p>
 <h4>Poin bahasan</h4><p>Komponen diletakkan di atas <strong>sabuk jaring kawat paduan nikel-krom</strong> yang berjalan kontinu melewati zona <em>delubing</em>, <em>high-heat</em> (<code>≤ 1150 °C</code>), dan <em>cooling</em>. Kapasitas produksi sangat tinggi dengan biaya per potong paling murah!</p>
@@ -597,7 +597,7 @@
 </details>
 <details>
 <summary><h3>B. Tungku <em>Pusher</em> dan <em>Walking Beam</em> (<code>1200–1700 °C</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan tungku kontinu bersuhu lebih tinggi untuk baja tahan karat, magnet, dan logam refraktori.</p>
+<p><strong>Catatan:</strong> Konteks Bab 9 (Tungku Sintering Industri: Mesh-Belt, Pusher, dan Vakum): Menjembatani <em>mesh-belt</em> ke tungku vakum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan tungku kontinu bersuhu lebih tinggi untuk baja tahan karat, magnet, dan logam refraktori.</p>
 <h4>Poin bahasan</h4><p>Karena sabuk kawat tidak kuat di atas <code>1150 °C</code>, tungku <strong>pusher</strong> mendorong <strong>nampan keramik/grafit (boat)</strong> di atas rel tahan panas. Tungku <strong>walking beam</strong> mengangkat dan melangkahkan nampan untuk meminimalkan gesekan hingga <strong><code>1700 °C</code></strong>!</p>
@@ -610,7 +610,7 @@
 </details>
 <details>
 <summary><h3>C. Tungku Vakum <em>Batch</em> (<code>≤ 1400–2200 °C</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami keunggulan fleksibilitas, kebersihan, dan kendali <em>partial pressure</em> pada tungku vakum modern.</p>
+<p><strong>Catatan:</strong> Konteks Bab 9 (Tungku Sintering Industri: Mesh-Belt, Pusher, dan Vakum): Menautkan kembali ke Bab 7/D.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami keunggulan fleksibilitas, kebersihan, dan kendali <em>partial pressure</em> pada tungku vakum modern.</p>
 <h4>Poin bahasan</h4><p>Tungku vakum bekerja secara <strong>batch</strong> (muat → vakum → <em>debinding</em> → <em>sinter</em> → pendinginan gas cepat <code>N_2/Ar</code>). Elemen pemanas grafit atau molibdenum memungkinkan suhu tinggi super bersih bebas oksidasi dan mudah berganti resep material!</p>
@@ -623,7 +623,7 @@
 </details>
 <details>
 <summary><h3>D. Desain <em>Sintering Setter</em> dan Mencegah <em>Sagging/Sticking</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menopang benda kerja berbentuk tipis/panjang selama <em>sintering</em> agar tidak melengkung atau menempel di nampan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 9 (Tungku Sintering Industri: Mesh-Belt, Pusher, dan Vakum): Menjelaskan sumber distorsi fisik selama <em>sintering</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menopang benda kerja berbentuk tipis/panjang selama <em>sintering</em> agar tidak melengkung atau menempel di nampan.</p>
 <h4>Poin bahasan</h4><p>Pada <code>0,8 T_m</code>, logam menjadi <strong>sangat lunak</strong> sehingga dapat melendut akibat berat sendiri (<strong>sagging</strong>) atau <strong>menempel las</strong> pada nampan logam (<strong>sticking</strong>)! Gunakan pelat alas keramik rata (<em>setter plate</em>: <code>Al_2O_3</code>, <code>ZrO_2</code>, grafit).</p>
@@ -636,7 +636,7 @@
 </details>
 <details>
 <summary><h3>E. Profil Keseragaman Suhu Zona Panas (<em>Temperature Uniformity</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami toleransi <code>±5–10 °C</code> di seluruh ruang tungku agar <em>shrinkage</em> antar-posisi nampan seragam.</p>
+<p><strong>Catatan:</strong> Konteks Bab 9 (Tungku Sintering Industri: Mesh-Belt, Pusher, dan Vakum): Kendali mutu fasilitas <em>sintering</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami toleransi <code>±5–10 °C</code> di seluruh ruang tungku agar <em>shrinkage</em> antar-posisi nampan seragam.</p>
 <h4>Poin bahasan</h4><p>Jika bagian tengah <em>tray</em> berada di <code>1340 °C</code> sementara sudut tepi hanya <code>1315 °C</code>, penyusutan (<em>shrinkage</em>) dan densitas kedua lokasi akan berbeda nyata — menghancurkan toleransi dimensi komponen presisi!</p>
@@ -653,7 +653,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkuantifikasi laju pembesaran leher antar-partikel terhadap waktu dan suhu menggunakan hukum eksponen dan persamaan Arrhenius.</p>
 <details>
 <summary><h3>A. Model Dua Bola (<em>Two-Sphere Model</em>) untuk Pertumbuhan Leher</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung rasio leher <code>X / D</code> terhadap waktu <em>sintering</em> dan mengidentifikasi mekanisme dari eksponen <code>n</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 10 (Pertumbuhan Leher (Neck Growth) dan Kinetika Sintering): Pondasi kuantitatif Bab 5–6.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung rasio leher <code>X / D</code> terhadap waktu <em>sintering</em> dan mengidentifikasi mekanisme dari eksponen <code>n</code>.</p>
 <h4>Poin bahasan</h4><p>Pada tahap awal, dua bola berdiameter <code>D</code> membentuk leher berjari-jari <strong><code>X</code></strong>. Rasio <strong><code>(X / D)^n = B(T) · t / D^m</code></strong> — nilai eksponen <strong><code>n</code></strong> menjadi sidik jari mekanisme transportasi massa!</p>
@@ -666,7 +666,7 @@
 </details>
 <details>
 <summary><h3>B. Ketergantungan Suhu Arrhenius (<code>D = D_0 exp(−Q / RT)</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung percepatan laju <em>sintering</em> saat suhu tungku dinaikkan <code>50–100 °C</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 10 (Pertumbuhan Leher (Neck Growth) dan Kinetika Sintering): Alasan mengapa tungku <em>pusher/vacuum</em> menghasilkan sifat mekanik jauh di atas <em>mesh-belt</em> <code>1120 °C</code>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung percepatan laju <em>sintering</em> saat suhu tungku dinaikkan <code>50–100 °C</code>.</p>
 <h4>Poin bahasan</h4><p>Seluruh mekanisme difusi <em>sintering</em> mengikuti <strong>hukum Arrhenius</strong>. Kenaikan suhu hanya <strong><code>50 °C</code></strong> (misal <code>1100 → 1150 °C</code>) dapat menggandakan atau melipattigakan laju difusi batas butir maupun volume!</p>
@@ -679,7 +679,7 @@
 </details>
 <details>
 <summary><h3>C. <em>High-Temperature Sintering</em> (<code>HTS</code>, <code>1250–1300 °C</code>) pada Baja PM</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan keuntungan kekuatan tarik dan kelelahan dari <em>sintering</em> baja di atas <code>1200 °C</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 10 (Pertumbuhan Leher (Neck Growth) dan Kinetika Sintering): Aplikasi nyata dari kinetika Arrhenius Bab 10/B.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan keuntungan kekuatan tarik dan kelelahan dari <em>sintering</em> baja di atas <code>1200 °C</code>.</p>
 <h4>Poin bahasan</h4><p>Pada <strong>HTS (<code>1250–1300 °C</code>)</strong>, oksida <code>Cr_2O_3</code> dan <code>MnO</code> lebih mudah direduksi, difusi unsur paduan jauh lebih homogen, dan <strong>bentuk pori membulat halus</strong> — mendongkrak kekuatan tarik <strong><code>+10–20%</code></strong> dan ketangguhan impak <strong><code>+30–50%</code>!</strong></p>
@@ -692,7 +692,7 @@
 </details>
 <details>
 <summary><h3>D. Konsep <em>Master Sintering Curve</em> (<code>MSC</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memprediksi densitas akhir dari sembarang profil suhu–waktu (<code>T(t)</code>) menggunakan satu parameter integral <code>Θ</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 10 (Pertumbuhan Leher (Neck Growth) dan Kinetika Sintering): Menyatukan suhu dan waktu menjadi satu variabel desain.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memprediksi densitas akhir dari sembarang profil suhu–waktu (<code>T(t)</code>) menggunakan satu parameter integral <code>Θ</code>.</p>
 <h4>Poin bahasan</h4><p><strong>Master Sintering Curve (MSC)</strong> merangkum seluruh kombinasi <code>T(t)</code> menjadi satu angka integral <strong><code>Θ(t, T) = ∫ (1/T) exp(−Q/RT) dt</code></strong>. Dengan memplot <strong><code>ρ_rel</code> vs <code>log Θ</code></strong>, seluruh jadwal lambat maupun cepat jatuh di <strong>satu kurva tunggal</strong>!</p>
@@ -705,7 +705,7 @@
 </details>
 <details>
 <summary><h3>E. Pengaruh <em>Heating Rate</em> terhadap Transformasi <code>α → γ</code> Besi</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan fakta unik bahwa besi murni justru <em>menyusut lebih cepat</em> di fase BCC (<code>α</code>) dibanding FCC (<code>γ</code>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 10 (Pertumbuhan Leher (Neck Growth) dan Kinetika Sintering): Menautkan struktur kristal (Buku 27) ke kinetika <em>sintering</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan fakta unik bahwa besi murni justru <em>menyusut lebih cepat</em> di fase BCC (<code>α</code>) dibanding FCC (<code>γ</code>).</p>
 <h4>Poin bahasan</h4><p>Koefisien difusi diri besi pada kisi <strong>BCC (<code>α-Fe</code>)</strong> sekitar <strong><code>~100×</code> lebih cepat</strong> daripada pada kisi rapat <strong>FCC (<code>γ-Fe</code>)</strong>! Saat melewati <strong><code>912 °C</code> (<code>α → γ</code>)</strong>, laju <em>sintering</em> besi murni tiba-tiba <strong>melambat</strong>.</p>
@@ -722,7 +722,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas teknik mempercepat densifikasi hingga <code>99–100%</code> dengan menghadirkan sedikit fasa cair pembasah (<code>5–20% vol.</code>) selama <em>sintering</em>.</p>
 <details>
 <summary><h3>A. Tiga Tahap <em>Liquid-Phase Sintering</em> (<code>LPS</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menguraikan mekanisme <em>rearrangement</em>, <em>solution–reprecipitation</em>, dan <em>solid-state skeleton</em> saat sedikit cairan hadir.</p>
+<p><strong>Catatan:</strong> Konteks Bab 11 (Liquid-Phase Sintering (LPS) dan Activated Sintering): Solusi untuk material yang sangat lambat di-<em>sinter</em> padat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguraikan mekanisme <em>rearrangement</em>, <em>solution–reprecipitation</em>, dan <em>solid-state skeleton</em> saat sedikit cairan hadir.</p>
 <h4>Poin bahasan</h4><p>Pada <strong>LPS</strong>, campuran terdiri dari partikel bertitik leleh tinggi (<strong>padat</strong>) dan aditif bertitik leleh lebih rendah (<strong>cair <code>5–20% vol.</code></strong>). Begitu mencair, terjadi: <strong>(1) rearrangement</strong> cepat akibat gaya kapiler, <strong>(2) solution–reprecipitation</strong> (larut–endap membulatkan butir), dan <strong>(3) pembentukan kerangka padat</strong>.</p>
@@ -735,7 +735,7 @@
 </details>
 <details>
 <summary><h3>B. Sintering <em>Baja–Tembaga</em> (<code>Fe–Cu</code>) dan Kontrol <em>Copper Swelling</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan fenomena unik mengapa penambahan <code>2% Cu</code> menyebabkan komponen baja justru <strong>memuai</strong> saat <code>sintering</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 11 (Liquid-Phase Sintering (LPS) dan Activated Sintering): Penerapan praktis <em>LPS</em> untuk kontrol dimensi presisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan fenomena unik mengapa penambahan <code>2% Cu</code> menyebabkan komponen baja justru <strong>memuai</strong> saat <code>sintering</code>.</p>
 <h4>Poin bahasan</h4><p>Saat <strong><code>Cu</code></strong> meleleh pada <strong><code>1085 °C</code></strong> (di bawah <code>T_sinter = 1120 °C</code>), cairan tembaga mengalir masuk ke batas butir dan pori besi. Karena <code>Cu</code> <strong>sangat larut di <code>Fe</code> tetapi <code>Fe</code> hampir tak larut di <code>Cu</code></strong>, terjadi difusi satu arah yang menimbulkan <strong>swelling (pembengkakan <code>+0,5–2%</code>!)</strong>.</p>
@@ -748,20 +748,20 @@
 </details>
 <details>
 <summary><h3>C. Pembuatan <em>Cemented Carbide</em> (<code>WC–Co</code>) dengan <em>LPS</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghubungkan peran kobalt cair (<code>1420 °C</code>) dalam melarutkan butir <code>WC</code> dan menghasilkan kekerasan ekstrem.</p>
+<p><strong>Catatan:</strong> Konteks Bab 11 (Liquid-Phase Sintering (LPS) dan Activated Sintering): Melengkapi studi kasus serbuk <code>WC–Co</code> Buku 37 Bab 16/C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghubungkan peran kobalt cair (<code>1420 °C</code>) dalam melarutkan butir <code>WC</code> dan menghasilkan kekerasan ekstrem.</p>
 <h4>Poin bahasan</h4><p>Di suhu <strong><code>1400–1450 °C</code></strong>, eutektik <strong><code>Co–W–C</code></strong> mencair dengan <strong>sudut basah <code>0°</code></strong> sempurna! Butir <code>WC</code> kecil larut ke <code>Co</code> cair lalu mengendap ulang pada butir besar, menutup seluruh pori hingga <strong><code>&gt; 99,9%</code> padat</strong> (<code>shrinkage</code> linier <strong><code>~18–20%</code></strong>!).</p>
 <h4>Definisi &amp; notasi</h4><p>Fraksi pengikat khas: <code>6–15% wt Co</code> (<code>~10–24% vol.</code>) (Upadhyaya, 2002).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Kontrol ketat <strong>kadar karbon (<code>%C</code>)</strong> di tungku vakum. 2. Kekurangan karbon memicu fasa getas <strong><code>η-phase</code> (<code>Co_3W_3C</code>)</strong>; kelebihan karbon memicu <strong>grafit bebas</strong>!</p>
 <h4>Contoh &amp; latihan</h4><p>Jendela karbon <strong><code>WC–Co</code></strong> sangat sempit — hanya sekitar <strong><code>±0,05% wt C</code></strong>! Bila meleset <code>0,1%</code> saja, ketangguhan mata potong CNC langsung anjlok drastis. Latihan: mengapa <code>WC–Co</code> sering ditutup dengan proses <strong><code>Sinter-HIP</code></strong> (<code>1–10 MPa Ar</code>)? Jawaban: menutup sisa pori mikro <code>&lt; 0,1%</code> sehingga kekuatan patah melintang melonjak tajam!</p>
-<h4>Batas Cakupan</h4><p>Sinergi LPS + HIP dibahas lagi di Bab 15.</p>
+<h4>Batas Cakupan</h4><p>Sinergi LPS + HIP dibahas lagi di Bab 14 (khususnya Bab 14/E).</p>
 <h4>Keterkaitan</h4><p>Melengkapi studi kasus serbuk <code>WC–Co</code> Buku 37 Bab 16/C.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan atmosfer hidrogen basah untuk menyinter <code>WC–Co</code> (merusak keseimbangan karbon!).</p>
 </details>
 <details>
 <summary><h3>D. <em>Transient Liquid-Phase</em> vs <em>Permanent Liquid-Phase</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan fasa cair yang hilang diserap matriks (<em>perunggu <code>Cu–Sn</code></em>) dari fasa cair yang tetap ada hingga dingin (<code>WC–Co</code>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 11 (Liquid-Phase Sintering (LPS) dan Activated Sintering): Menjelaskan fleksibilitas desain paduan PM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan fasa cair yang hilang diserap matriks (<em>perunggu <code>Cu–Sn</code></em>) dari fasa cair yang tetap ada hingga dingin (<code>WC–Co</code>).</p>
 <h4>Poin bahasan</h4><p>Pada <strong>bantalan perunggu (<code>Cu + 10% Sn</code>)</strong>, timah (<code>Sn</code>) meleleh pada <code>232 °C</code> membentuk cairan <strong>sementara (transient)</strong>, lalu seluruhnya berdifusi masuk ke dalam tembaga membentuk larutan padat <code>α-bronze</code> padat sebelum <code>820 °C</code>!</p>
@@ -774,7 +774,7 @@
 </details>
 <details>
 <summary><h3>E. <em>Supersolidus Liquid-Phase Sintering</em> (<code>SLPS</code>) untuk Baja Perkakas &amp; <em>SS</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami pemanasan serbuk <em>pre-alloyed</em> sedikit di antara garis <em>solidus</em> dan <em>liquidus</em> untuk densifikasi cepat.</p>
+<p><strong>Catatan:</strong> Konteks Bab 11 (Liquid-Phase Sintering (LPS) dan Activated Sintering): Menutup bab fasa cair sebelum pengendalian <em>shrinkage</em> Bab 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami pemanasan serbuk <em>pre-alloyed</em> sedikit di antara garis <em>solidus</em> dan <em>liquidus</em> untuk densifikasi cepat.</p>
 <h4>Poin bahasan</h4><p>Pada <strong>SLPS</strong>, serbuk <em>pre-alloyed</em> kasar (<code>M2</code>, <code>SS 316L</code>) dipanaskan tepat di <strong>dalam zona dua fase <code>L + S</code></strong> sehingga cairan terbentuk di <strong>batas butir internal</strong> partikel sendiri, mendorong densifikasi hingga <strong><code>&gt; 99%</code></strong> dalam satu langkah!</p>
@@ -791,7 +791,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkuantifikasi perhitungan penyusutan linier/volumetrik agar ukuran komponen akhir tepat sasaran (<em>net-shape</em>).</p>
 <details>
 <summary><h3>A. Hubungan Matematis <em>Shrinkage</em> Linier vs Densitas (<code>ρ_green → ρ_sinter</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung persen penyusutan linier (<code>ΔL / L_0</code>) berdasarkan kenaikan densitas dari kondisi <em>green</em> ke <em>sintered</em>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Menghubungkan langsung target densitas dengan ukuran <em>tooling</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung persen penyusutan linier (<code>ΔL / L_0</code>) berdasarkan kenaikan densitas dari kondisi <em>green</em> ke <em>sintered</em>.</p>
 <h4>Poin bahasan</h4><p>Dengan asumsi massa konstan (<code>m_green = m_sinter</code>) dan penyusutan <strong>isotropik</strong>, volume menyusut berbanding terbalik dengan densitas. Penyusutan linier kira-kira <strong>sepertiga</strong> dari penyusutan volume!</p>
@@ -804,7 +804,7 @@
 </details>
 <details>
 <summary><h3>B. Faktor Pembesaran Cetakan (<em>Oversize Factor</em>, <code>OSF</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung dimensi cetakan <code>L_die</code> atau ukuran CAD <code>L_CAD</code> untuk mengompensasi <em>shrinkage</em> besar pada MIM dan <em>binder jetting</em>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Melengkapi Bab 1/E untuk <em>shrinkage</em> besar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung dimensi cetakan <code>L_die</code> atau ukuran CAD <code>L_CAD</code> untuk mengompensasi <em>shrinkage</em> besar pada MIM dan <em>binder jetting</em>.</p>
 <h4>Poin bahasan</h4><p>Untuk memastikan komponen menyusut jatuh <strong>tepat</strong> pada ukuran gambar teknik <strong><code>L_target</code></strong>, cetakan/file CAD wajib <strong>diperbesar</strong> dengan faktor <strong><code>OSF = 1 / (1 − S)</code></strong> (<code>S</code> fraksi <em>shrinkage</em> linier!).</p>
@@ -817,7 +817,7 @@
 </details>
 <details>
 <summary><h3>C. <em>Anisotropic Shrinkage</em> (Penyusutan Berbeda Arah Tekan vs Radial)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan mengapa penyusutan sejajar arah tekan (<code>Z</code>) sering berbeda dari arah radial (<code>X, Y</code>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Menautkan pemadatan uniaksial Bab 2 ke hasil dimensi akhir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan mengapa penyusutan sejajar arah tekan (<code>Z</code>) sering berbeda dari arah radial (<code>X, Y</code>).</p>
 <h4>Poin bahasan</h4><p>Pada benda hasil <strong>tekan uniaksial</strong>, distribusi tegangan dan orientasi pori pipih tidak sama di arah aksial vs radial, sehingga <strong><code>S_Z ≠ S_XY</code></strong> (selisih umumnya <code>0,2–0,5%</code> di PM dan hingga <code>1–2%</code> di <em>MIM</em>!).</p>
@@ -830,7 +830,7 @@
 </details>
 <details>
 <summary><h3>D. Distorsi Akibat Gradien Densitas <em>Green</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan mengapa bagian yang lebih <strong>keropos</strong> saat ditekan selalu <strong>menyusut lebih besar</strong> sehingga benda melengkung!</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Menghubungkan Bab 2/B langsung ke akurasi dimensi Bab 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan mengapa bagian yang lebih <strong>keropos</strong> saat ditekan selalu <strong>menyusut lebih besar</strong> sehingga benda melengkung!</p>
 <h4>Poin bahasan</h4><p>Jika sisi atas benda <em>green</em> memiliki densitas <strong><code>6,9 g/cm³</code></strong> sementara sisi bawah hanya <strong><code>6,4 g/cm³</code></strong>, maka saat di-<em>sinter</em> ke <code>7,2 g/cm³</code>, sisi bawah <strong>menyusut jauh lebih banyak</strong> sehingga bentuk silinder lurus berubah menjadi <strong>kerucut atau jam pasir (hourglass)</strong>!</p>
@@ -843,7 +843,7 @@
 </details>
 <details>
 <summary><h3>E. Operasi Kalibrasi Dimensi (<em>Sizing</em> dan <em>Coining</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memilih antara <em>sizing</em> (koreksi toleransi presisi) dan <em>coining</em> (kenaikan densitas permukaan) pasca-<em>sintering</em>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Menutup siklus toleransi Bab 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih antara <em>sizing</em> (koreksi toleransi presisi) dan <em>coining</em> (kenaikan densitas permukaan) pasca-<em>sintering</em>.</p>
 <h4>Poin bahasan</h4><p>Setelah <em>sintering</em>, komponen baja/perunggu lunak dapat dimasukkan kembali ke <strong>cetakan kalibrasi</strong> untuk <strong>sizing</strong> (merapikan dimensi hingga <strong><code>IT6–IT7</code> / <code>±0,01–0,02 mm</code></strong>!) atau <strong>coining</strong> (tekanan lebih tinggi guna <strong>menutup pori luar dan menaikkan kekerasan</strong>).</p>
@@ -856,7 +856,7 @@
 </details>
 <details>
 <summary><h3>F. Verifikasi <em>Shrinkage</em> dengan Uji Kupon Standar (<em>Dilatometri Sintering</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengukur secara <em>real-time</em> kurva penyusutan terhadap suhu dari <code>25 °C</code> hingga <code>1350 °C</code> memakai dilatometer.</p>
+<p><strong>Catatan:</strong> Konteks Bab 12 (Pengendalian Shrinkage dan Prediksi Dimensi): Melengkapi pengendalian <em>shrinkage</em> Bab 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengukur secara <em>real-time</em> kurva penyusutan terhadap suhu dari <code>25 °C</code> hingga <code>1350 °C</code> memakai dilatometer.</p>
 <h4>Poin bahasan</h4><p><strong>Sintering dilatometer</strong> mencatat persis di suhu berapa <strong>ekspansi termal</strong> berubah menjadi <strong>kontraksi delubing</strong>, <strong>copper swelling</strong>, maupun <strong>shrinkage cepat</strong> — memungkinkan penyesuaian siklus tungku berbasis data!</p>
@@ -873,7 +873,7 @@
 <p><strong>Catatan:</strong> Bab ini menganalisis mengapa bukan hanya <em>jumlah</em> porositas yang menentukan kekuatan dan kelelahan, tetapi juga <em>bentuk</em>, <em>ukuran</em>, dan <em>konektivitas</em> pori.</p>
 <details>
 <summary><h3>A. Pori Terbuka (<em>Interconnected</em>) vs Pori Tertutup (<em>Isolated</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membedakan sifat kedap tekanan dan ketahanan pelapisan antara porositas terbuka dan tertutup.</p>
+<p><strong>Catatan:</strong> Konteks Bab 13 (Kontrol Densitas, Bentuk Pori, dan Sifat Mekanik): Menghubungkan Bab 5/C dengan rekayasa aplikasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan sifat kedap tekanan dan ketahanan pelapisan antara porositas terbuka dan tertutup.</p>
 <h4>Poin bahasan</h4><p>Di bawah <strong><code>~92%</code> densitas relatif</strong>, pori saling terhubung membentuk saluran tembus (<strong>porositas terbuka</strong>) — ideal untuk <strong>filter/bantalan oli</strong>, namun <strong>bocor gas/cairan</strong> dan menyerap cairan <em>electroplating</em>! Di atas <strong><code>~92–94%</code></strong>, pori terputus menjadi <strong>pori tertutup</strong>.</p>
@@ -886,7 +886,7 @@
 </details>
 <details>
 <summary><h3>B. Pengaruh Bentuk Pori: Pori Tajam (<em>Irregular</em>) vs Pori Bulat</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menjelaskan lonjakan ketangguhan dan umur lelah saat pori dibulatkan oleh <em>HTS</em> atau <em>sintering</em> lebih lama.</p>
+<p><strong>Catatan:</strong> Konteks Bab 13 (Kontrol Densitas, Bentuk Pori, dan Sifat Mekanik): Kaitan langsung dengan <code>HTS</code> Bab 10/C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan lonjakan ketangguhan dan umur lelah saat pori dibulatkan oleh <em>HTS</em> atau <em>sintering</em> lebih lama.</p>
 <h4>Poin bahasan</h4><p>Pada tingkat porositas <strong>yang sama (<code>10%</code>)</strong>, pori berujung lancip menciptakan konsentrasi tegangan <strong><code>K_t &gt;&gt; 3</code></strong> yang memicu retak dini, sedangkan pori <strong>bulat halus</strong> (<code>aspect ratio ≈ 1</code>) menekan <code>K_t</code> mendekati <code>~2</code> sehingga energi impak dan batas lelah <strong>melonjak tinggi</strong>!</p>
@@ -899,7 +899,7 @@
 </details>
 <details>
 <summary><h3>C. Efek Porositas terhadap Modulus Elastis (<code>E</code>), Tarik, dan Impak</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membandingkan penurunan tajam modulus Young dan ketangguhan impak akibat <code>5–15%</code> porositas.</p>
+<p><strong>Catatan:</strong> Konteks Bab 13 (Kontrol Densitas, Bentuk Pori, dan Sifat Mekanik): Melengkapi sifat mekanik (Buku 28 Bab 1/E) khusus material berpori.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membandingkan penurunan tajam modulus Young dan ketangguhan impak akibat <code>5–15%</code> porositas.</p>
 <h4>Poin bahasan</h4><p>Berbeda dari pengerasan baja padat (di mana <code>E</code> tetap <code>205 GPa</code>!), pada logam berpori <strong>modulus Young <code>E</code> turun tajam</strong> seiring naiknya porositas (<code>θ</code>): <strong><code>E = E_0 · (1 − θ)^n</code></strong> (<code>n ≈ 3,4</code> pada baja PM!).</p>
@@ -912,7 +912,7 @@
 </details>
 <details>
 <summary><h3>D. <em>Double-Press Double-Sinter</em> (<code>DPDS</code>) dan Infiltrasi Tembaga</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengenal dua metode klasik untuk menaikkan densitas/kekuatan komponen tekan-sinter di atas batas <code>7,1 g/cm³</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 13 (Kontrol Densitas, Bentuk Pori, dan Sifat Mekanik): Menutup opsi densifikasi tanpa gas bertekanan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenal dua metode klasik untuk menaikkan densitas/kekuatan komponen tekan-sinter di atas batas <code>7,1 g/cm³</code>.</p>
 <h4>Poin bahasan</h4><p>Pada <strong><code>DPDS</code></strong>, benda di-<em>pre-sinter</em> ringan (<code>800 °C</code>, lunak kembali!), <strong>ditekan ulang</strong>, lalu di-<em>sinter</em> penuh (<code>1120 °C</code>) → mencapai <strong><code>7,4–7,5 g/cm³</code> (<code>~95%</code> padat)</strong>. Pada <strong>infiltrasi tembaga</strong>, balok <code>Cu</code> diletakkan di atas baja saat <em>sintering</em> sehingga <code>Cu</code> cair <strong>meresap mengisi pori</strong> hingga <strong><code>&gt; 98%</code> efektif!</strong></p>
@@ -925,7 +925,7 @@
 </details>
 <details>
 <summary><h3>E. Pengukuran Densitas dengan Metode Archimedes (<code>ASTM B962</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengukur densitas massal benda sinter berpori terbuka maupun tertutup secara akurat memakai prinsip gaya apung.</p>
+<p><strong>Catatan:</strong> Konteks Bab 13 (Kontrol Densitas, Bentuk Pori, dan Sifat Mekanik): Menutup Bab 13 dengan verifikasi eksperimen akurat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengukur densitas massal benda sinter berpori terbuka maupun tertutup secara akurat memakai prinsip gaya apung.</p>
 <h4>Poin bahasan</h4><p>Untuk komponen berpori tertutup (<code>&gt; 94%</code>), cukup timbang di udara (<code>W_a</code>) dan di air (<code>W_w</code>). Untuk komponen <strong>berpori terbuka</strong>, air akan meresap masuk sehingga benda <strong>wajib diimpregnasi oli/lilin tipis dulu</strong> (<em>oil-impregnated Archimedes</em>, <strong><code>ASTM B962</code></strong>)!</p>
@@ -942,7 +942,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas teknologi puncak konsolidasi serbuk bersuhu dan bertekanan gas tinggi (<code>Ar</code>, <code>100–200 MPa</code>) untuk menghasilkan densitas <code>100%</code> bebas cacat.</p>
 <details>
 <summary><h3>A. Prinsip Kerja <code>HIP</code>: Panas + Tekanan Gas Isostatik Argon</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami bagaimana sinergi suhu tinggi (<code>~0,7–0,8 T_m</code>) dan gas argon (<code>100–200 MPa</code>) menutup seluruh pori internal.</p>
+<p><strong>Catatan:</strong> Konteks Bab 14 (Hot Isostatic Pressing (HIP) untuk Komponen Kritis): Menautkan kembali ke Buku 37 Bab 2/E dan Buku 38 Bab 3/D.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami bagaimana sinergi suhu tinggi (<code>~0,7–0,8 T_m</code>) dan gas argon (<code>100–200 MPa</code>) menutup seluruh pori internal.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong><code>HIP</code></strong>, benda diletakkan di dalam bejana tekan berisi <strong>gas argon (<code>Ar</code>)</strong> bertekanan <strong><code>100–200 MPa</code></strong> dan dipanaskan hingga <strong><code>1000–1250 °C</code></strong> (<code>2–4 jam</code>). Tekanan seragam menekan pori melalui <strong>deformasi plastis, creep, dan ikatan difusi</strong> hingga densitas mencapai <strong><code>99,9–100%</code>!</strong></p>
@@ -955,7 +955,7 @@
 </details>
 <details>
 <summary><h3>B. Perbedaan <em>Containerized</em> (<code>PM-HIP</code>) vs <em>Containerless HIP</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menentukan kapan komponen wajib dibungkus kaleng baja kedap vakum vs cukup dimasukkan langsung ke bejana HIP.</p>
+<p><strong>Catatan:</strong> Konteks Bab 14 (Hot Isostatic Pressing (HIP) untuk Komponen Kritis): Menghindari kegagalan fatal akibat tekanan gas masuk ke dalam benda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan kapan komponen wajib dibungkus kaleng baja kedap vakum vs cukup dimasukkan langsung ke bejana HIP.</p>
 <h4>Poin bahasan</h4><p>Pada serbuk lepas atau benda berpori <strong>terbuka</strong> (<code>&lt; 93%</code>), gas <code>Ar</code> akan masuk ke sela partikel sehingga <strong>tidak ada beda tekanan</strong> — wajib memakai <strong>can baja las kedap vakum (<code>PM-HIP</code>)</strong>. Pada benda cor/AM/MIM (<code>≥ 93–95%</code>, pori tertutup), benda langsung masuk <strong>tanpa can!</strong></p>
@@ -968,7 +968,7 @@
 </details>
 <details>
 <summary><h3>C. Keterbatasan <code>HIP</code>: Pori Gas Argon Terjebak dan Cacat Terbuka Permukaan</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengenali dua jenis cacat yang <strong>tidak dapat disembuhkan permanen</strong> oleh HIP.</p>
+<p><strong>Catatan:</strong> Konteks Bab 14 (Hot Isostatic Pressing (HIP) untuk Komponen Kritis): Menautkan kembali porositas internal serbuk Buku 37 Bab 2/C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali dua jenis cacat yang <strong>tidak dapat disembuhkan permanen</strong> oleh HIP.</p>
 <h4>Poin bahasan</h4><p><strong>Retak/pori yang menembus permukaan luar</strong> tidak bisa ditutup karena gas <code>Ar</code> langsung masuk menyamakan tekanan. Di samping itu, <strong>pori berisi gas <code>Ar</code> tak larut</strong> akan mengempis selama HIP namun bisa <strong>mengembang kembali (thermal expansion)</strong> bila dipanaskan ulang ke suhu sangat tinggi!</p>
@@ -981,7 +981,7 @@
 </details>
 <details>
 <summary><h3>D. Aplikasi <code>HIP</code> Kritis: Aviasi, Nuklir, Medis, dan Minyak–Gas</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengidentifikasi alasan tekno-ekonomi di balik penggunaan HIP pada komponen bernilai tinggi.</p>
+<p><strong>Catatan:</strong> Konteks Bab 14 (Hot Isostatic Pressing (HIP) untuk Komponen Kritis): Melengkapi matriks seleksi Bab 3/D.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengidentifikasi alasan tekno-ekonomi di balik penggunaan HIP pada komponen bernilai tinggi.</p>
 <h4>Poin bahasan</h4><p><code>HIP</code> mahal (<code>biaya siklus tinggi</code> + <em>bejana tekan raksasa</em>), namun sering <strong>lebih murah dan cepat daripada penempaan raksasa (forging)</strong> untuk komponen paduan sulit tempa (<em>Inconel, super-duplex, tool steel M390</em>).</p>
@@ -994,7 +994,7 @@
 </details>
 <details>
 <summary><h3>E. <em>Sinter-HIP</em>: Menggabungkan <em>Sintering</em> Vakum dan Tekanan Gas Sedang</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengenal proses dua-dalam-satu untuk industri <em>cemented carbide</em> (<code>WC–Co</code>) yang hemat energi dan waktu.</p>
+<p><strong>Catatan:</strong> Konteks Bab 14 (Hot Isostatic Pressing (HIP) untuk Komponen Kritis): Menautkan kembali ke LPS <code>WC–Co</code> Bab 11/C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenal proses dua-dalam-satu untuk industri <em>cemented carbide</em> (<code>WC–Co</code>) yang hemat energi dan waktu.</p>
 <h4>Poin bahasan</h4><p>Dalam tungku <strong>Sinter-HIP</strong>, komponen pertama di-<em>sinter</em> vakum hingga pori tertutup (<code>&gt; 94%</code>), lalu <strong>di dalam siklus panas yang sama</strong> dimasukkan gas <code>Ar</code> bertekanan sedang (<strong><code>3–10 MPa</code></strong>) untuk menutup sisa <code>0,1–0,5%</code> pori terakhir!</p>
@@ -1011,7 +1011,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas metode inspeksi dimensi presisi (<em>CMM, pin gauge, optical</em>) serta diagnosis cacat bentuk pasca-sintering.</p>
 <details>
 <summary><h3>A. Alat Ukur Dimensi Industri PM: <em>CMM</em>, <em>Optical</em>, dan <em>Go/No-Go Gauge</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memilih alat metrologi sesuai skala produksi dan geometri komponen sinter.</p>
+<p><strong>Catatan:</strong> Konteks Bab 15 (Pengecekan Dimensi, Metrologi, dan Cacat Pasca-Sintering): Penerapan langsung bagian pengecekan dimensi pada cakupan Buku 38.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih alat metrologi sesuai skala produksi dan geometri komponen sinter.</p>
 <h4>Poin bahasan</h4><p>Untuk produksi massal ratusan ribu roda gigi PM, <strong>Go/No-Go gauge</strong> dan <strong>mesin pemindai optik</strong> memeriksa tiap komponen dalam hitungan detik. Untuk verifikasi awal <em>first-article</em> (<code>FAI</code>) dan toleransi <strong><code>±0,005 mm</code></strong>, digunakan <strong>CMM</strong> (<em>Coordinate Measuring Machine</em>).</p>
@@ -1024,7 +1024,7 @@
 </details>
 <details>
 <summary><h3>B. Inspeksi Cacat Internal dengan <code>CT Scan</code> dan Uji Ultrasonik</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mendeteksi rongga, retak <em>lamination</em>, dan inklusi tersembunyi tanpa membelah komponen.</p>
+<p><strong>Catatan:</strong> Konteks Bab 15 (Pengecekan Dimensi, Metrologi, dan Cacat Pasca-Sintering): Melengkapi verifikasi densitas Archimedes Bab 13/E.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mendeteksi rongga, retak <em>lamination</em>, dan inklusi tersembunyi tanpa membelah komponen.</p>
 <h4>Poin bahasan</h4><p>Untuk komponen kritis (<em>PM-HIP, MIM aviasi</em>), inspeksi luar tidak cukup. <strong>X-ray Computed Tomography (<code>CT</code>)</strong> memetakan ukuran dan lokasi setiap pori internal 3D hingga resolusi beberapa mikrometer!</p>
@@ -1037,7 +1037,7 @@
 </details>
 <details>
 <summary><h3>C. Diagnosis Cacat <em>Sintering</em>: <em>Blistering</em>, <em>Slumping</em>, dan <em>Distortion</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mencocokkan bentuk fisik cacat keluar tungku dengan akar masalah pemadatan, <em>delubing</em>, atau suhu.</p>
+<p><strong>Catatan:</strong> Konteks Bab 15 (Pengecekan Dimensi, Metrologi, dan Cacat Pasca-Sintering): Sintesis cacat dari Bab 2, 6, 9, dan 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mencocokkan bentuk fisik cacat keluar tungku dengan akar masalah pemadatan, <em>delubing</em>, atau suhu.</p>
 <h4>Poin bahasan</h4><p>Tiga cacat visual utama: <strong>(1) Blistering</strong> (permukaan melepuh gelembung → <strong>delubing terlalu cepat</strong> atau gas terjebak), <strong>(2) Slumping</strong> (benda melorot bulat → <strong>suhu <code>T_sinter</code> terlalu tinggi</strong> / kelebihan fasa cair), dan <strong>(3) Warping</strong> (melengkung → <code>ρ_green</code> tak seragam atau <em>setter</em> tidak rata).</p>
@@ -1050,7 +1050,7 @@
 </details>
 <details>
 <summary><h3>D. Audit <em>SPC</em> (<code>Cpk</code>) untuk Kestabilan Ukuran Antar-Lot Serbuk</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memantau pergeseran rata-rata dimensi komponen akibat variasi <code>AD</code> dan <em>shrinkage</em> antar-drum serbuk.</p>
+<p><strong>Catatan:</strong> Konteks Bab 15 (Pengecekan Dimensi, Metrologi, dan Cacat Pasca-Sintering): Kaitan akhir dengan <strong>Buku 37 Bab 15</strong> (<em>CoA</em>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memantau pergeseran rata-rata dimensi komponen akibat variasi <code>AD</code> dan <em>shrinkage</em> antar-drum serbuk.</p>
 <h4>Poin bahasan</h4><p>Produksi massal menuntut ukuran akhir selalu di dalam toleransi (<strong><code>Cpk ≥ 1,33</code></strong>). Setiap kali mengganti <strong>lot serbuk baru</strong>, jalankan <em>pilot batch</em> kecil untuk memastikan <strong><code>AD</code>, <code>O_2</code>, dan <code>S</code></strong> tidak menggeser ukuran di luar kendali!</p>
@@ -1063,7 +1063,7 @@
 </details>
 <details>
 <summary><h3>E. Daftar Periksa Pelepasan Komponen (<em>Release Checklist</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menyediakan 5 pengujian wajib sebelum <em>batch</em> komponen hasil <em>sintering</em> dikirim ke pelanggan atau perlakuan panas lanjut.</p>
+<p><strong>Catatan:</strong> Konteks Bab 15 (Pengecekan Dimensi, Metrologi, dan Cacat Pasca-Sintering): Menutup seluruh siklus verifikasi kualitas Buku 38.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyediakan 5 pengujian wajib sebelum <em>batch</em> komponen hasil <em>sintering</em> dikirim ke pelanggan atau perlakuan panas lanjut.</p>
 <h4>Poin bahasan</h4><p>Lima gerbang verifikasi akhir: <strong>(1)</strong> inspeksi visual warna &amp; retak permukaan, <strong>(2)</strong> cek dimensi kritis (<code>CMM/gauge</code>), <strong>(3)</strong> cek <strong>densitas Archimedes</strong> (<code>ASTM B962</code>), <strong>(4)</strong> cek <strong>kekerasan</strong> (<code>HRB/HRC</code>), dan <strong>(5)</strong> <strong>metalografi potong</strong> (pori &amp; <code>%C</code> bebas dekarburisasi!).</p>
@@ -1080,7 +1080,7 @@
 <p><strong>Catatan:</strong> Bab ini menuntun dua studi perhitungan lengkap dari data serbuk hingga dimensi cetakan, kapasitas mesin, dan evaluasi <em>shrinkage</em>.</p>
 <details>
 <summary><h3>A. Kasus 1: Desain Cetakan &amp; Mesin untuk Bushing Perunggu PM</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung tinggi isi cetakan, gaya tekan, dan <em>OSF</em> untuk <em>bushing</em> <code>Ø 30/20 × 20 mm</code> berdensitas <code>6,6 g/cm³</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Perhitungan Terpadu Pemadatan &amp; Sintering): Menyatukan Bab 1, 2, 4, 12, dan 13.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung tinggi isi cetakan, gaya tekan, dan <em>OSF</em> untuk <em>bushing</em> <code>Ø 30/20 × 20 mm</code> berdensitas <code>6,6 g/cm³</code>.</p>
 <h4>Poin bahasan</h4><p>Diketahui serbuk <code>Cu–10%Sn</code> memiliki <strong><code>AD = 2,8 g/cm³</code></strong>, tekanan desain <strong><code>300 MPa</code></strong>, <em>springback</em> <code>+0,2%</code>, dan <em>shrinkage</em> sintering <code>−0,5%</code>. Kita menghitung kebutuhan cetakan dan tonase mesin tekan.</p>
@@ -1093,7 +1093,7 @@
 </details>
 <details>
 <summary><h3>B. Kasus 2: Prediksi <em>Shrinkage</em> dan <em>OSF</em> pada Komponen <em>MIM <code>SS 316L</code></em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung pembesaran cetakan injeksi untuk komponen sepanjang <code>40,00 mm</code> yang menyusut dari <code>ρ_rel = 60%</code> ke <code>97,5%</code>.</p>
+<p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Perhitungan Terpadu Pemadatan &amp; Sintering): Validasi langsung rumus Bab 12/A dan 12/B.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung pembesaran cetakan injeksi untuk komponen sepanjang <code>40,00 mm</code> yang menyusut dari <code>ρ_rel = 60%</code> ke <code>97,5%</code>.</p>
 <h4>Poin bahasan</h4><p>Benda <em>brown</em> (setelah <em>debinding</em>) memiliki densitas relatif <strong><code>60%</code></strong> dan disinter vakum <strong><code>1360 °C</code></strong> hingga <strong><code>97,5%</code></strong> (<code>ρ_th = 7,98 g/cm³</code>). Kita menentukan ukuran <strong><code>L_CAD</code></strong> agar hasil akhir tepat <code>40,00 mm</code>.</p>
@@ -1106,7 +1106,7 @@
 </details>
 <details>
 <summary><h3>C. Kasus 3: Perhitungan Kompensasi Grafit dan <em>Dew Point</em> Baja PM</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menghitung kebutuhan grafit <em>premix</em> dan batas <em>dew point</em> tungku untuk mencapai <code>0,75% C</code> akhir.</p>
+<p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Perhitungan Terpadu Pemadatan &amp; Sintering): Kunci akurasi komposisi baja PM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung kebutuhan grafit <em>premix</em> dan batas <em>dew point</em> tungku untuk mencapai <code>0,75% C</code> akhir.</p>
 <h4>Poin bahasan</h4><p>Serbuk besi atomisasi air mengandung <strong><code>0,24% O_2</code></strong>. Target baja akhir adalah <strong><code>0,75% C</code></strong> pada <code>T_sinter = 1120 °C</code>. Hitung jumlah grafit awal dan pilih atmosfer tungku.</p>
@@ -1119,7 +1119,7 @@
 </details>
 <details>
 <summary><h3>D. Kasus 4: Evaluasi Pilihan <em>Press-Sinter</em> vs <code>PM-HIP</code> untuk Komponen Katup</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Membandingkan kualitas densitas, kelelahan, dan biaya untuk menentukan rute produksi paling rasional.</p>
+<p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Perhitungan Terpadu Pemadatan &amp; Sintering): Menutup studi kasus Bab 16.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membandingkan kualitas densitas, kelelahan, dan biaya untuk menentukan rute produksi paling rasional.</p>
 <h4>Poin bahasan</h4><p>Sebuah katup baja <code>SS 316L</code> bertekanan tinggi membutuhkan <strong>bebas bocor mutlak</strong> dan <strong>umur kelelahan tinggi</strong>. Pilihan <code>press-sinter</code> biasa (<code>89%</code>, pori terbuka) ditolak; bandingkan <code>MIM + Sinter</code> (<code>97%</code>) vs <strong><code>PM-HIP</code> (<code>100%</code>)</strong>.</p>
@@ -1132,14 +1132,14 @@
 </details>
 <details>
 <summary><h3>E. Kasus 5: <em>Sintering</em> Filter Logam <code>SS 316L</code> Tanpa Tekanan</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Merancang <em>loose-powder sintering</em> terkendali agar menghasilkan porositas terbuka seragam <code>35%–45%</code> dengan kekuatan leher yang memadai untuk filtrasi.</p>
+<p><strong>Catatan:</strong> Konteks Bab 16 (Studi Kasus Perhitungan Terpadu Pemadatan &amp; Sintering): Menutup rangkaian studi kasus industri Bab 16 dengan contoh komponen berpori fungsional.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang <em>loose-powder sintering</em> terkendali agar menghasilkan porositas terbuka seragam <code>35%–45%</code> dengan kekuatan leher yang memadai untuk filtrasi.</p>
 <h4>Poin bahasan</h4><p>Cakram filter baja tahan karat <code>SS 316L</code> dibuat dari serbuk bulat hasil <em>gas atomization</em> (<code>D50 = 100 µm</code>) yang dituangkan bebas (<em>gravity fill</em>) ke cetakan grafit lalu di-<em>sinter</em> pada <code>1.120 °C</code> selama <code>45 menit</code> dalam vakum atau hidrogen murni. Tanpa pemadatan tinggi, ikatan antar-partikel hanya bertumpu pada pertumbuhan leher (<em>neck growth</em>) tanpa menghilangkan saluran pori terbuka.</p>
 <h4>Definisi &amp; notasi</h4><p><strong>Porositas filter (<code>ε_open</code>)</strong>, <strong>rasio leher (<code>X / D</code>)</strong>, dan <strong>permeabilitas Darcy (<code>k_p</code>)</strong> (German, 1996; ASM Handbook Vol. 7, 2015).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pilih fraksi ukuran serbuk sempit (<code>75–125 µm</code>) agar ukuran pori konsisten (<code>~25–35 µm</code>). 2. Jaga suhu di bawah titik <em>over-sintering</em> agar densitas relatif tertahan di <code>~0,60</code> (<code>ε ≈ 40%</code>). 3. Uji <em>bubble point</em> dan penurunan tekanan (<code>ΔP</code>) sebelum serah terima produk.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika <code>D_pori ≈ 30 µm</code> dan laju alir udara melewati filter <code>t = 3 mm</code> memiliki <code>ΔP = 12 kPa</code>, menaikkan suhu <em>sintering</em> terlalu tinggi (<code>+80 °C</code>) menyusutkan <code>ε</code> dari <code>40%</code> menjadi <code>24%</code> sehingga <code>ΔP</code> melonjak drastis. Latihan: mengapa serbuk bulat <em>gas-atomized</em> lebih disukai daripada serbuk tidak beraturan untuk filter berpori? Jawaban: serbuk bulat mengemas lebih seragam dan menyisakan pori terbuka yang bersih serta mudah diprediksi ukurannya.</p>
-<h4>Batas Cakupan</h4><p>Sintesis Bab 8 (mekanisme leher) dan Bab 13 (porositas terkendali).</p>
+<h4>Batas Cakupan</h4><p>Sintesis Bab 5–6 / Bab 10 (mekanisme leher) dan Bab 13 (porositas terkendali).</p>
 <h4>Keterkaitan</h4><p>Menutup rangkaian studi kasus industri Bab 16 dengan contoh komponen berpori fungsional.</p>
 <h4>Kesalahan umum</h4><p>Memakai tekanan pemadatan tinggi (<code>600 MPa</code>) untuk membuat filter berpori lalu heran saluran filtrasi tertutup.</p>
 </details>
@@ -1149,7 +1149,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan teknologi <em>sintering</em> ultra-cepat terkini yang menekan pertumbuhan butir hingga skala nano.</p>
 <details>
 <summary><h3>A. <em>Spark Plasma Sintering</em> (<code>SPS</code> / <code>FAST</code>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Memahami bagaimana arus DC berpulsa melewati cetakan grafit memadatkan serbuk hanya dalam hitungan menit.</p>
+<p><strong>Catatan:</strong> Konteks Bab 17 (Inovasi Modern: Spark Plasma Sintering (SPS) dan Cold Sintering): Evolusi kecepatan tinggi dari <em>sintering</em> konvensional Bab 5–10.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami bagaimana arus DC berpulsa melewati cetakan grafit memadatkan serbuk hanya dalam hitungan menit.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong><code>SPS</code></strong>, tekanan uniaksial (<code>30–100 MPa</code>) digabung dengan <strong>arus listrik DC pulsa sangat besar (<code>1000–10.000 A</code>)</strong> melalui <em>die</em> grafit. Laju pemanasan mencapai <strong><code>100–500 °C/menit</code></strong>, menuntaskan <em>sintering</em> penuh hanya dalam <strong><code>5–15 menit</code></strong>!</p>
@@ -1162,7 +1162,7 @@
 </details>
 <details>
 <summary><h3>B. <em>Two-Step Sintering</em> (<code>TSS</code>) untuk Menahan Butir Halus</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menggunakan lonjakan suhu singkat lalu penurunan <code>50–150 °C</code> untuk memisahkan densifikasi dari pertumbuhan butir.</p>
+<p><strong>Catatan:</strong> Konteks Bab 17 (Inovasi Modern: Spark Plasma Sintering (SPS) dan Cold Sintering): Menautkan kembali ke hukum Hall–Petch Buku 28.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan lonjakan suhu singkat lalu penurunan <code>50–150 °C</code> untuk memisahkan densifikasi dari pertumbuhan butir.</p>
 <h4>Poin bahasan</h4><p>Dalam <strong>TSS</strong>, benda dipanaskan cepat ke <strong><code>T_1</code></strong> (mencapai densitas <code>~75%</code> agar pori mulai tidak stabil), lalu langsung <strong>diturunkan ke <code>T_2</code></strong> dan ditahan lama. Pada <code>T_2</code>, <strong>batas butir berhenti bergerak namun difusi tetap menutup pori!</strong></p>
@@ -1175,7 +1175,7 @@
 </details>
 <details>
 <summary><h3>C. <em>Cold Sintering Process</em> (<code>CSP</code>) untuk Keramik–Polimer</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengenali terobosan pemadatan keramik pada suhu <code>&lt; 300 °C</code> dengan bantuan pelarut sementara dan tekanan.</p>
+<p><strong>Catatan:</strong> Konteks Bab 17 (Inovasi Modern: Spark Plasma Sintering (SPS) dan Cold Sintering): Menutup inovasi proses <em>sintering</em> modern.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali terobosan pemadatan keramik pada suhu <code>&lt; 300 °C</code> dengan bantuan pelarut sementara dan tekanan.</p>
 <h4>Poin bahasan</h4><p><strong>Cold sintering</strong> menambahkan sedikit pelarut berair (<code>1–10%</code>) bersama tekanan (<code>100–500 MPa</code>) di suhu <strong><code>100–300 °C</code></strong>, memanfaatkan mekanisme <strong>larut–endap tekan (pressure solution)</strong> untuk memadatkan keramik dalam <code>&lt; 1 jam</code>!</p>
@@ -1188,7 +1188,7 @@
 </details>
 <details>
 <summary><h3>D. Keterkaitan <em>Sintering</em> pada <em>Binder Jetting</em> Logam Skala Pabrik</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengidentifikasi tantangan khusus <em>sintering</em> komponen <em>binder jetting</em> (<code>no die compaction</code>) di produksi modern.</p>
+<p><strong>Catatan:</strong> Konteks Bab 17 (Inovasi Modern: Spark Plasma Sintering (SPS) dan Cold Sintering): Menautkan kembali ke <strong>Buku 37 Bab 14/E</strong>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengidentifikasi tantangan khusus <em>sintering</em> komponen <em>binder jetting</em> (<code>no die compaction</code>) di produksi modern.</p>
 <h4>Poin bahasan</h4><p>Berbeda dari tekan-sinter, komponen <em>binder jetting</em> keluar dari printer dengan <strong><code>ρ_rel</code> hanya <code>~55–60%</code></strong> (sangat rapuh!). Kontrol <strong>setter penyangga</strong>, <strong>profil debinding</strong>, dan <strong>kompensasi anisotropic shrinkage (<code>15–20%</code>)</strong> menjadi kunci keberhasilan!</p>
@@ -1201,7 +1201,7 @@
 </details>
 <details>
 <summary><h3>E. Tren Keberlanjutan: Efisiensi Energi dan Minimasi Limbah PM</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menilai keuntungan jejak karbon metalurgi serbuk dibandingkan pengecoran dan pemesinan subtraktif.</p>
+<p><strong>Catatan:</strong> Konteks Bab 17 (Inovasi Modern: Spark Plasma Sintering (SPS) dan Cold Sintering): Perspektif keberlanjutan manufaktur masa depan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menilai keuntungan jejak karbon metalurgi serbuk dibandingkan pengecoran dan pemesinan subtraktif.</p>
 <h4>Poin bahasan</h4><p>Karena menghasilkan bentuk mendekati akhir (<em>near-net-shape</em>), metalurgi serbuk memanfaatkan <strong><code>&gt; 95%</code> bahan baku</strong> (dibanding hanya <code>30–50%</code> pada pemesinan dari blok padat!). Tantangan utama adalah <strong>energi atomisasi &amp; tungku sintering</strong>.</p>
@@ -1218,7 +1218,7 @@
 <p><strong>Catatan:</strong> Bab penutup merangkum seluruh rantai proses dari <em>green compact</em> hingga benda jadi serta batas cakupan ke perlakuan panas pasca-<em>sintering</em>.</p>
 <details>
 <summary><h3>A. Alur Keputusan Lengkap: Dari Serbuk ke Benda Jadi</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menyediakan <em>checklist</em> terpadu pemilihan jalur pemadatan, atmosfer, tungku, dan inspeksi akhir.</p>
+<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis Pemadatan &amp; Sintering dan Batas ke Buku Lanjutan): Peta kerja standar insinyur metalurgi serbuk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyediakan <em>checklist</em> terpadu pemilihan jalur pemadatan, atmosfer, tungku, dan inspeksi akhir.</p>
 <h4>Poin bahasan</h4><p>Tentukan urutan: <strong>(1)</strong> densitas target (<code>88%</code> vs <code>97%</code> vs <code>100%</code>), <strong>(2)</strong> metode tekan (<code>Uniaksial</code> / <code>CIP</code> / <code>HIP</code>), <strong>(3)</strong> lubrikan &amp; <em>delubing</em> (<code>400–600 °C</code>), <strong>(4)</strong> atmosfer &amp; tungku (<code>N_2/H_2</code>, <code>H_2</code>, vakum), dan <strong>(5)</strong> <em>shrinkage</em> <code>OSF</code> + inspeksi.</p>
@@ -1231,7 +1231,7 @@
 </details>
 <details>
 <summary><h3>B. Lima Kesalahan Klasik Pemadatan &amp; <em>Sintering</em></h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Merangkum jebakan fatal paling sering memicu cacat retak, oksidasi, atau meleset dimensi.</p>
+<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis Pemadatan &amp; Sintering dan Batas ke Buku Lanjutan): Kewaspadaan harian insinyur produksi dan QA.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merangkum jebakan fatal paling sering memicu cacat retak, oksidasi, atau meleset dimensi.</p>
 <h4>Poin bahasan</h4><p>Lima perangkap utama: <strong>(1)</strong> <code>H/D &gt; 2</code> ditekan <em>single-action</em>, <strong>(2)</strong> melewatkan <em>delubing</em> lambat (<code>blistering</code>), <strong>(3)</strong> memakai rumus <code>1 + S</code> untuk <em>shrinkage</em> besar <code>&gt; 10%</code>, <strong>(4)</strong> <em>containerless HIP</em> pada pori terbuka, dan <strong>(5)</strong> menimbang Archimedes tanpa segel oli.</p>
@@ -1244,7 +1244,7 @@
 </details>
 <details>
 <summary><h3>C. Keterkaitan Retrospektif ke <strong>Buku 37</strong> (<em>Produksi &amp; Karakterisasi Serbuk</em>)</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menunjukkan bagaimana setiap angka Buku 37 terpakai langsung dalam persamaan dan keputusan Buku 38.</p>
+<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis Pemadatan &amp; Sintering dan Batas ke Buku Lanjutan): Penghubung dua buku berpasangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bagaimana setiap angka Buku 37 terpakai langsung dalam persamaan dan keputusan Buku 38.</p>
 <h4>Poin bahasan</h4><p>Tidak ada proses pemadatan/sintering yang berdiri sendiri: <strong><code>AD</code></strong> masuk ke <code>H_fill</code>, <strong><code>O_2</code></strong> masuk ke kompensasi karbon <code>%C</code>, <strong><code>D50/SSA</code></strong> masuk ke hukum skala <em>Herring</em>, dan <strong><code>GS</code>/bentuk</strong> menentukan keberhasilan <em>ejection</em>!</p>
@@ -1257,7 +1257,7 @@
 </details>
 <details>
 <summary><h3>D. Batas Cakupan ke Perlakuan Panas Pasca-<em>Sintering</em> &amp; Buku Lanjutan</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Mengarahkan pembaca menuju topik pengerasan martensit, <em>tempering</em>, dan rekayasa permukaan setelah <em>sintering</em> selesai.</p>
+<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis Pemadatan &amp; Sintering dan Batas ke Buku Lanjutan): Peta navigasi resmi kurikulum Bidang 02.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengarahkan pembaca menuju topik pengerasan martensit, <em>tempering</em>, dan rekayasa permukaan setelah <em>sintering</em> selesai.</p>
 <h4>Poin bahasan</h4><p><strong>Buku 38</strong> berhenti setelah komponen keluar dari tungku <em>sintering</em>/<em>HIP</em> dan lolos pemeriksaan dimensi. Perlakuan panas lanjutan (<em>quenching</em>, <em>carburizing</em>, <em>tempering</em>) merujuk ke <strong>rumpun Perlakuan Panas dan Pengerasan</strong> di Material dan Metalurgi (<strong>Buku 27, 62, 67</strong>).</p>
@@ -1270,7 +1270,7 @@
 </details>
 <details>
 <summary><h3>E. Evaluasi Kompetensi Akhir Mandiri</h3></summary>
-<p><strong>Catatan:</strong> Fokus bahasan: Menguji penguasaan terpadu seluruh perhitungan dasar (<code>ρ_rel</code>, <code>H_fill</code>, <code>ρ_PF</code>, <em>Herring</em>, dan <code>OSF</code>).</p>
+<p><strong>Catatan:</strong> Konteks Bab 18 (Sintesis Pemadatan &amp; Sintering dan Batas ke Buku Lanjutan): Menyimpulkan keterpaduan 18 bab.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji penguasaan terpadu seluruh perhitungan dasar (<code>ρ_rel</code>, <code>H_fill</code>, <code>ρ_PF</code>, <em>Herring</em>, dan <code>OSF</code>).</p>
 <h4>Poin bahasan</h4><p>Lulusan Buku 38 mampu menghitung <strong>densitas relatif &amp; porositas</strong>, <strong>tinggi isi cetakan <code>H_fill</code></strong>, <strong>plafon <code>ρ_PF</code></strong>, <strong>hukum skala Herring</strong>, serta <strong>faktor pembesaran cetakan <code>OSF</code></strong> dan memilih <strong>atmosfer/tungku</strong> yang tepat.</p>
