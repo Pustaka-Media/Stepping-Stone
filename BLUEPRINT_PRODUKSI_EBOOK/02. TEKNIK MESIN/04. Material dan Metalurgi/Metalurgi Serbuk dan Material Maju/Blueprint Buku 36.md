@@ -8,8 +8,8 @@
 <ul>
   <li>Samal, P., &amp; Newkirk, J. (Eds.). (2015). <em>ASM Handbook, Volume 7: Powder Metallurgy</em>. ASM International. ISBN 978-1-62708-087-3 / 978-1-62708-175-7. DOI: https://doi.org/10.31399/asm.hb.v07.9781627081757</li>
   <li>German, R. M. (1994). <em>Powder Metallurgy Science</em> (ed. 2). Metal Powder Industries Federation (MPIF). ISBN 978-1-878954-42-8.</li>
-  <li>Metal Powder Industries Federation (MPIF). <em>MPIF Standard 35: Materials Standards for PM Structural Parts</em>. https://www.mpif.org/Resources/Standards.aspx</li>
-  <li>PickPM / MPIF Design Center. <em>Engineering Properties of PM Materials</em>. https://www.pickpm.com/DesignCenter/EngineeringProperties.aspx</li>
+  <li>Metal Powder Industries Federation (MPIF). (2024). <em>MPIF Standard 35: Materials Standards for PM Structural Parts</em> (2024 Edition). https://www.mpif.org/Resources/Standards.aspx</li>
+  <li>PickPM / MPIF Design Center. (2024). <em>Engineering Properties of PM Materials</em>. https://www.pickpm.com/DesignCenter/EngineeringProperties.aspx</li>
 </ul>
 
 <details>
@@ -177,7 +177,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kode penamaan MPIF (misalnya FC-0205, F-0000); nomor seri uji (misalnya MPIF 42, 43, 44, 51).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi kode material dan standar uji yang sesuai dengan mengurai awalan huruf paduan, kadar karbon, dan nilai kekuatan luluh minimum pada kode MPIF Standard 35.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kode F-0000, huruf F menandakan besi murni karbon rendah dengan densitas struktural tipikal 6,1–6,7 g/cm³ serta kuat tarik 120–170 MPa. Latihan: pasangkan pengujian kekuatan tarik, kekerasan tampak, dan kekerasan mikro dengan nomor seri MPIF yang tepat. (Rujukan: MPIF Standard 35 (2024), Materials Standards for PM Structural Parts, https://www.mpif.org/Resources/Standards.aspx).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kode CT-1000, huruf C dan T menandakan perunggu timah (Cu–10Sn) untuk bantalan swa-pelumas dengan porositas terkendali sekitar 20–25%. Latihan: pasangkan pengujian kekuatan tarik, kekerasan tampak, dan kekerasan mikro dengan nomor seri MPIF yang tepat. (Rujukan: MPIF Standard 35 (2024), Materials Standards for PM Structural Parts, https://www.mpif.org/Resources/Standards.aspx).</p>
   <h4>Batas Cakupan</h4><p>Hanya pengenalan keluarga standar; tabel mekanik terperinci dikaji di Bab 12 dan pengujian mutu di Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menjadi rujukan lintas bab bagi penulisan notasi material pada seluruh buku ini.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan kekerasan tampak (HRF/HRB) pada komponen berpori langsung dengan kekerasan mikro partikel tanpa catatan porositas.</p>
@@ -444,7 +444,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kekuatan tarik UTS [MPa]; kekuatan lelah (<em>endurance limit</em>) σf [MPa]; energi impak Charpy [J].</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan faktor koreksi porositas pada tahap seleksi awal: jangan menyamakan nilai UTS baja PM berdensitas 6,8 g/cm³ dengan baja tempa 7,85 g/cm³ meskipun komposisi kimianya tampak mirip.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon murni F-0000 berdensitas 6,1–6,7 g/cm³ memberi UTS 120–170 MPa, jauh di bawah baja tempa karbon rendah pejal (>350 MPa). Latihan: sebutkan dua jalur rekayasa bila komponen membutuhkan kekuatan kejut mendekati baja tempa namun tetap ingin efisiensi bentuk PM. (Rujukan: PickPM / MPIF Design Center (2024), Engineering Properties, https://www.pickpm.com/DesignCenter/EngineeringProperties.aspx).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja tembaga-karbon PM (seperti seri FC-0208) pada densitas struktural sedang tetap memiliki keuletan dan ketahanan impak lebih rendah dibandingkan baja tempa karbon menengah pejal akibat pori sisa yang memusatkan tegangan. Latihan: sebutkan dua jalur rekayasa bila komponen membutuhkan kekuatan kejut mendekati baja tempa namun tetap ingin efisiensi bentuk PM. (Rujukan: PickPM / MPIF Design Center (2024), Engineering Properties, https://www.pickpm.com/DesignCenter/EngineeringProperties.aspx).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus mekanika patahan linier penuh; detail sifat mekanik terstruktur dibahas di Bab 12.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kriteria dimensi subbab A agar perbandingan tidak bias hanya pada akurasi bentuk.</p>
   <h4>Kesalahan umum</h4><p>Memakai data katalog kekuatan baja tempa untuk menghitung desain komponen PM dengan kadar karbon identik.</p>
@@ -668,9 +668,9 @@
     <li>Hubungan interferensi luar (<em>press-fit</em>) terhadap pengecilan diameter dalam (<em>close-in</em>).</li>
     <li>Kebutuhan <em>burnishing</em> atau penyesuaian toleransi awal agar celah poros tetap ideal.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Konstanta K = P_r·(D − t) / (L·t²); diameter luar D, panjang L, tebal dinding t [mm].</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstanta K = P_r·(D − t) / (L·t²) [MPa]; beban patah radial P_r [N]; diameter luar D, panjang L, tebal dinding t [mm], dengan syarat domain D > t > 0 dan L > 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan pengujian tekan radial di antara dua pelat datar paralel hingga retak pertama terjadi pada bushing. Hitung konstanta K dan bandingkan terhadap nilai minimum kelas material MPIF Standard 35.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat bushing perunggu dipasang dengan <em>press-fit</em> ke rumah baja kaku, sekitar 70–90% nilai interferensi diameter luar dapat mengecilkan diameter dalam. Latihan: hitung kisaran penyusutan diameter dalam bila interferensi luar sebesar 0,04 mm pada dinding tipis. (Rujukan: MPIF Standard 35 (2024), Materials Standards for PM Structural Parts, https://www.mpif.org/Resources/Standards.aspx).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bushing berdimensi D = 25 mm, t = 3 mm, dan L = 20 mm yang patah pada beban radial P_r = 2500 N menghasilkan K = 2500 × (25 − 3) / (20 × 3²) ≈ 305,6 MPa. Saat bushing perunggu dipasang dengan <em>press-fit</em> ke rumah baja kaku, sekitar 70–90% interferensi luar dapat mengecilkan diameter dalam. Latihan: hitung kisaran penyusutan diameter dalam bila interferensi luar sebesar 0,04 mm pada dinding tipis. (Rujukan: MPIF Standard 35 (2024), Materials Standards for PM Structural Parts, https://www.mpif.org/Resources/Standards.aspx).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis elemen hingga tegangan kontak rumah aluminium bertemperatur tinggi.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan langsung sifat porositas Bab 1C dan kendali mutu penerimaan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menentukan diameter dalam akhir bushing tanpa mengompensasi penyusutan akibat <em>press-fit</em> ke housing.</p>
@@ -764,8 +764,8 @@
     <li>Aplikasi uji <em>bubble point</em> non-destruktif pada produksi massal filter.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Diameter pori maks dp [m]; tegangan permukaan cairan γ [N/m]; sudut kontak θ [°]; tekanan gelembung ΔP_bp [Pa].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Terapkan hubungan Young-Laplace ΔP_bp = (4·γ·cos θ) / dp (untuk pori silinder ideal) dengan faktor koreksi bentuk empiris guna membandingkan pori terbesar antar-batch produksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: semakin kecil ukuran pori efektif filter, semakin tinggi tekanan udara yang diperlukan untuk mendorong keluar cairan pembasah dan memunculkan gelembung pertama. Latihan: bila diameter pori dikurangi menjadi setengahnya, jelaskan perubahan tekanan <em>bubble point</em> yang terjadi. (Rujukan: ASM Handbook, Volume 7: Powder Metallurgy (Samal &amp; Newkirk, 2015)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hubungan Young-Laplace ΔP_bp = (4·γ·cos θ) / dp dengan syarat dp > 0 (untuk pori silinder ideal) dengan faktor koreksi bentuk empiris guna membandingkan pori terbesar antar-batch produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada filter terbasahi isopropanol (γ = 0,022 N/m, cos θ ≈ 1) dengan pori terbesar dp = 10 μm (10⁻⁵ m), tekanan gelembung pertama terhitung ΔP_bp = (4 × 0,022 × 1) / 10⁻⁵ = 8,8 kPa. Latihan: bila diameter pori dikurangi menjadi setengahnya, jelaskan perubahan tekanan <em>bubble point</em> yang terjadi. (Rujukan: ASM Handbook, Volume 7: Powder Metallurgy (Samal &amp; Newkirk, 2015)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan protokol uji multikategori ISO 16889 secara lengkap.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pengujian penerimaan filter yang diringkas di Bab 6E.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan ukuran partikel serbuk penyusun langsung dengan <em>micron rating</em> penyaringan absolut.</p>
@@ -878,7 +878,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Koefisien ekspansi termal CTE [ppm/K]; konduktivitas termal k [W/(m·K)]; beda regangan termal Δε.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perkirakan beda regangan termal sederhana: Δε = (CTE_spreader − CTE_cip) × ΔT. Minimalkan Δε untuk memperpanjang umur kelelahan sambungan solder pada siklus nyala-mati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tembaga murni memiliki k sangat tinggi (~390 W/m·K) tetapi CTE tinggi (~17 ppm/K); menambahkan 85% W menurunkan CTE mendekati ~7 ppm/K sehingga lebih aman bagi substrat keramik. Latihan: hitung Δε untuk ΔT = 100 K antara cip (CTE = 4 ppm/K) dengan tembaga murni vs W–Cu (7 ppm/K). (Rujukan: ASM Handbook, Volume 7: Powder Metallurgy (Samal &amp; Newkirk, 2015)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada perubahan suhu ΔT = 100 K, pasangan cip silikon (CTE = 3 ppm/K) dengan pelat tembaga murni (17 ppm/K) memicu beda regangan Δε = (17 − 3) × 100 = 1400 μm/m (0,14%), sedangkan W–Cu (7 ppm/K) menurunkannya jauh lebih rendah. Latihan: hitung Δε untuk ΔT = 120 K antara cip (CTE = 4 ppm/K) dengan tembaga murni dibanding W–Cu (7 ppm/K). (Rujukan: ASM Handbook, Volume 7: Powder Metallurgy (Samal &amp; Newkirk, 2015)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan analisis tegangan geser sambungan solder dua dimensi (model Suhir).</p>
   <h4>Keterkaitan</h4><p>Mengaitkan kembali prinsip komposisi fasa tak larut Bab 1B ke elektronika daya modern.</p>
   <h4>Kesalahan umum</h4><p>Memilih <em>heat sink</em> hanya dari nilai konduktivitas termal tertinggi tanpa mengecek tegangan lelah akibat selisih CTE.</p>
@@ -1050,7 +1050,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tingkat scrap tempa s_f [%]; biaya per menit mesin CNC c_cnc; waktu siklus t_c [detik/unit].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih biaya bahan kotor (termasuk scrap) ditambah selisih biaya waktu siklus antara kedua proses untuk volume produksi tahunan Q yang direncanakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengubah hub spline dari pembubutan batang pejal menjadi PM memangkas 50% kebutuhan bahan mentah sekaligus menghilangkan satu stasiun mesin broaching. Latihan: hitung penghematan biaya bahan per 100.000 unit jika scrap turun dari 120 g menjadi 5 g dengan harga baja USD 1,50/kg dan serbuk USD 2,20/kg. (Rujukan: German, R. M. (1994), Powder Metallurgy Science (ed. 2, MPIF)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: hub spline bermassa akhir 100 g membutuhkan 220 g batang baja (USD 1,50/kg → USD 0,33/unit bahan) dibanding 105 g serbuk baja (USD 2,20/kg → USD 0,231/unit bahan), sehingga menghemat USD 0,099/unit bahan saja sekaligus menghapus proses broaching. Latihan: hitung penghematan biaya bahan per 100.000 unit jika scrap turun dari 120 g menjadi 5 g dengan harga baja USD 1,50/kg dan serbuk USD 2,20/kg. (Rujukan: German, R. M. (1994), Powder Metallurgy Science (ed. 2, MPIF)).</p>
   <h4>Batas Cakupan</h4><p>Hanya evaluasi komponen berbeban sesuai kapasitas kekuatan PM; komponen impak ekstrem tetap membutuhkan <em>forging</em> atau <em>powder forging</em>.</p>
   <h4>Keterkaitan</h4><p>Menyokong keputusan seleksi strategis sebelum meninjau peran ukuran lot di subbab D.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim PM lebih murah dari CNC pada semua volume hanya karena biaya siklus tekan hanya beberapa detik.</p>
@@ -1066,7 +1066,7 @@
     <li>Dampak waktu tunggu (<em>lead time</em>) pembuatan cetakan (mingguan hingga bulanan) terhadap peluncuran produk.</li>
     <li>Pengaruh masa pakai cetakan sebelum pemolesan/penggantian (<em>tool life</em>) pada biaya jangka panjang.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Volume impas Q* = ΔC_tetap / Δc_var; periode pengembalian modal (<em>payback</em>) T_p = Q* / Q_tahunan [tahun].</p>
+  <h4>Definisi &amp; notasi</h4><p>Periode pengembalian modal (<em>payback</em>) T_p = Q* / Q_tahunan [tahun], dengan Q* merujuk pada definisi titik impas di Bab 5D dan syarat Q_tahunan > 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun analisis tiga skenario (pesimis, dasar, optimis) untuk Q_tahunan dan hitung periode <em>payback</em> investasi cetakan PM. Proyek umumnya layak bila T_p berada jauh di bawah umur produk di pasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: investasi cetakan bertingkat USD 40.000 yang menghemat USD 0,80/unit mencapai titik impas di Q* = 50.000 unit. Bila penjualan 100.000 unit/tahun, <em>payback</em> terjadi dalam 6 bulan. Latihan: hitung ulang T_p bila penjualan turun menjadi 40.000 unit/tahun. (Rujukan: German, R. M. (1994), Powder Metallurgy Science (ed. 2, MPIF)).</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan nilai waktu uang (<em>NPV/IRR</em>) maupun perhitungan pajak perusahaan.</p>
@@ -1447,7 +1447,7 @@
     <li>Rumus dasar metode Arhimedes dan koreksi temperatur densitas air.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Massa kering di udara A [g]; massa basah/terimpregnasi di udara B [g]; massa tercelup di air C [g]; densitas air ρw [g/cm³].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Timbang sampel kering (A), impregnasi pori terbuka dengan minyak vakum lalu bersihkan permukaannya dan timbang (B), kemudian timbang saat tergantung di air (C). Hitung densitas curah ρb = (A × ρw) / (B − C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Timbang sampel kering (A), impregnasi pori terbuka dengan minyak vakum lalu bersihkan permukaannya dan timbang (B), kemudian timbang saat tergantung di air (C). Hitung densitas curah ρb = (A × ρw) / (B − C) dengan syarat domain B > C agar penyebut positif dan sampel benar-benar tenggelam dalam air uji.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: komponen baja dengan A = 50,0 g, B = 51,2 g, C = 43,8 g pada ρw = 1,00 g/cm³ memiliki ρb = 50,0 / (51,2 − 43,8) = 6,76 g/cm³. Latihan: hitung porositas terbuka jika densitas minyak impregnasi 0,88 g/cm³. (Rujukan: MPIF Standard 35 (2024), Materials Standards for PM Structural Parts, https://www.mpif.org/Resources/Standards.aspx).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip perhitungan densitas; koreksi kawat penggantung dibahas pada dokumen asli standar MPIF 42.</p>
   <h4>Keterkaitan</h4><p>Menyediakan data densitas akurat yang wajib mendampingi laporan sifat mekanik Bab 12.</p>
