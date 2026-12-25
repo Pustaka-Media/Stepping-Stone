@@ -135,7 +135,7 @@
   <h4>Definisi &amp; notasi</h4><p>ΔV/V ≈ 3–4,5% untuk transformasi austenit → martensit pada baja karbon menengah-tinggi; ε_tr ≈ (1/3)·(ΔV/V).</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis urutan transformasi: (1) identifikasi kapan kulit melewati M_s; (2) perkirakan selisih waktu sebelum inti melewati M_s; (3) jika kulit sudah keras/getas lalu inti memuai karena transformasi martensit, kulit menerima tegangan tarik puncak yang memicu retak memanjang.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada poros baja karbon 0,6% C yang dicelup air, permukaan cepat membentuk kulit martensit kaku sementara inti masih austenit. Ketika inti berubah belakangan dan memuai ±1,3% secara linier, kulit terbelah. Latihan: jelaskan mengapa penyetaraan suhu di atas M_s pada martempering memotong risiko ini.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika difusi karbon atau struktur kristalografidetail martensit-bainit.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kinetika difusi karbon atau struktur kristalografi detail martensit-bainit.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 2.A dan menjadi inti justifikasi proses martempering di Bab 5. Sumber: Krauss (2015); Totten (2006).</p>
   <h4>Kesalahan umum</h4><p>Menganggap pendinginan yang seragam di atas M_s menghapus ekspansi volume martensit; ekspansi tetap terjadi, tetapi berlangsung jauh lebih serentak di seluruh penampang.</p>
   </details>
@@ -402,7 +402,7 @@
   <h4>Definisi &amp; notasi</h4><p>t_delay = jeda waktu antara pencapaian suhu hand-warm dan masuknya komponen ke tungku temper (target operasional sesingkat mungkin, umumnya <1–2 jam untuk baja karbon tinggi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan pasca-martempering: (1) verifikasi suhu permukaan seluruh komponen sudah turun cukup rendah agar transformasi martensit berjalan (jangan terburu-buru masuk temper sebelum dingin); (2) cuci cepat bila perlu jika residu garam mengganggu tungku temper; (3) jalankan siklus temper sesuai spesifikasi kekerasan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada komponen pisau atau pegas presisi yang dimartempering, penundaan temper hingga akhir pekan meningkatkan insiden retak tunda. Latihan: jelaskan mengapa komponen yang baru didinginkan sampai 150 °C tidak boleh langsung dimasukkan ke tungku temper 200 °C.</p>
-  <h4>Batas Cakupan</h4><p>Detail pemilihan suhu temper dan penggetasan temper bukan fokus utama (milik Buku 62 (Material dan Metalurgi)).</p>
+  <h4>Batas Cakupan</h4><p>Detail pemilihan suhu temper dan penggetasan temper bukan fokus utama (milik Buku 62 (Material dan Metalurgi)); sementara protokol rinci manajemen batas waktu tunda (t_max,delay), pelabelan stempel waktu, dan rencana kontingensi diserahkan kepada Bab 12.B.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan dasar perbandingan ekonomi terhadap austempering di Bab 13. Sumber: ASM Handbook Vol. 4A (2013); Totten (2006).</p>
   <h4>Kesalahan umum</h4><p>Mengira komponen hasil martempering langsung ulet seperti hasil austempering sehingga melewati proses temper.</p>
   </details>
@@ -568,7 +568,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menjelaskan alasan baja karbon sangat rendah (<0,40% C) umumnya kurang ideal dibanding 0,50–0,95% C untuk austempering baja tempa.</p>
   <h4>Poin bahasan</h4><p>Baja berkarbon 0,50–0,95% C mampu mencapai rentang 35–55 HRC dalam kondisi bainit bawah yang ulet; karbon terlalu rendah memicu hidung perlit sangat cepat dan kekerasan bainit rendah; paduan Cr/Mn/Mo memperbesar tebal penampang maksimum yang sanggup mengeras.</p>
-  <h4>Definisi &amp; notasi</h4><p>t_max = ketebalan penampang maksimum yang bebas perlit saat dicelup garam (°C/mm).</p>
+  <h4>Definisi &amp; notasi</h4><p>t_max = ketebalan penampang maksimum yang bebas perlit saat dicelup garam (mm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Penyaringan baja kandidat: (1) cek apakah target kekerasan kerja 35–55 HRC; (2) periksa t_nose terhadap tebal komponen; (3) bila t_max baja karbon tidak mencukupi, naikkan ke baja paduan rendah (mis. 5160, 4140, atau 4150).</p>
   <h4>Contoh &amp; latihan</h4><p>Baja pegas karbon AISI 1060 hingga 1095 sangat cocok untuk komponen tipis (umumnya ≤ 4–5 mm), sedangkan baja AISI 4140/4340 memperluas aplikasi hingga penampang lebih tebal. Latihan: jelaskan mengapa baja karbon rendah AISI 1020 hampir tidak pernah diaustemper secara konvensional.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan baja perkakas paduan tinggi (milik Buku 34 (Material dan Metalurgi)).</p>
@@ -959,7 +959,7 @@
   <h4>Poin bahasan</h4><p>Komponen biaya langsung: energi pemanas/pendingin, konsumsi garam drag-out, air bilas & pengolahan limbah, biaya pemeliharaan tangki. Komponen penghematan: penghilangan operasi temper (pada austempering), pengurangan stok gerinda, penghapusan pelurusan manual, dan penurunan scrap retak.</p>
   <h4>Definisi &amp; notasi</h4><p>TCO_part = C_HT + C_wash + C_waste + C_grind + C_straighten + C_scrap (satuan mata uang/unit).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis finansial: (1) kumpulkan biaya perlakuan panas saja (C_HT); (2) tambahkan biaya proses hilir yang berubah akibat distorsi (C_grind, C_straighten, C_scrap); (3) hitung titik impas volume produksi jika diperlukan investasi tangki garam baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Meskipun biaya C_HT martempering lebih tinggi dibanding celup minyak, penghapusan tahap pelurusan manual pada poros presisi dapat memangkas TCO total per unit secara bermakna. Latihan: susun lembar perhitungan sederhana untuk membandingkan celup minyak (scrap 4%) vs martempering (scrap 0,3%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagai ilustrasi skematis, celup minyak dengan C_HT = Rp5.000, C_straighten + C_grind = Rp8.000, dan C_scrap = Rp2.000 menghasilkan TCO = Rp15.000/unit, sedangkan martempering garam dengan C_HT + C_wash + C_waste = Rp8.500, C_grind = Rp2.500, dan C_scrap = Rp200 (tanpa pelurusan) menghasilkan TCO = Rp11.200/unit (hemat Rp3.800/unit atau 25,3%). Latihan: susun lembar perhitungan sederhana untuk membandingkan celup minyak (scrap 4%) vs martempering (scrap 0,3%).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan perhitungan depresiasi pajak lokal yang berubah antar-perusahaan.</p>
   <h4>Keterkaitan</h4><p>Mendukung pengambilan keputusan manajerial lintas divisi. Sumber: ASM Handbook Vol. 4A (2013); Dossett (2024).</p>
   <h4>Kesalahan umum</h4><p>Menilai keekonomian austempering/martempering hanya dari tarif per kilogram perlakuan panas tanpa menghitung penghematan gerinda dan scrap.</p>
@@ -1020,7 +1020,7 @@
   <h4>Poin bahasan</h4><p>Konduktivitas termal baja yang terbatas membuat laju pendinginan di tengah benda tebal ditentukan oleh difusi panas internal (bilangan Biot), bukan hanya kecepatan agitasi garam; baja karbon polos umumnya terbatas pada tebal sangat tipis (<4–5 mm) untuk austempering penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Bi = h · L_c / k (bilangan Biot); L_c = panjang karakteristik = Volume / Luas Permukaan (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur cek batas ukuran: (1) hitung L_c komponen; (2) periksa diagram CCT/TTT untuk memastikan t_8/5 di inti < t_nose; (3) jika gagal, opsi perbaikannya adalah mengganti ke baja paduan lebih mampu keras, menambah sedikit air pada garam (suhu rendah), atau beralih ke martempering/modified martempering.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pelat baja karbon AISI 1060 tebal 10 mm akan membentuk perlit di bagian tengah meski permukaan luar tampak bainit; beralih ke baja paduan rendah seperti 5160 atau 4140 memulihkan keseragaman mikrostruktur. Latihan: hitung nilai L_c untuk pelat tebal 6 mm lebar 100 mm panjang 200 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk pelat baja karbon AISI 1060 tebal t = 10 mm (aproksimasi pelat luas tak hingga), panjang karakteristiknya L_c ≈ t/2 = 5 mm = 0,005 m; pelat ini akan membentuk perlit di bagian tengah meski permukaan luar tampak bainit, beralih ke baja paduan rendah seperti 5160 atau 4140 memulihkan keseragaman mikrostruktur. Latihan: hitung nilai L_c untuk pelat tebal 6 mm lebar 100 mm panjang 200 mm.</p>
   <h4>Batas Cakupan</h4><p>Batas tebal numerik pasti harus diuji pada sampel aktual karena bergantung komposisi heat dan agitasi tangki.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 3.D dan Bab 8.C. Sumber: ASM Handbook Vol. 4A (2013); Totten (2006).</p>
   <h4>Kesalahan umum</h4><p>Mencoba mempercepat pendinginan inti komponen sangat tebal hanya dengan mengganti pompa impeler lebih besar, padahal hambatan utama sudah berada di dalam baja itu sendiri.</p>
