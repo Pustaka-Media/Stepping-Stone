@@ -9,7 +9,7 @@
 <p><strong>Catatan:</strong> Menjelaskan definisi operasional nanomaterial (1 hingga 100 nm) dan dua penyebab utama perubahan sifat material pada skala nano.</p>
   <details>
   <summary><h3>A. Batas skala nano 1 hingga 100 nm</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada batas skala nano 1 hingga 100 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Batas skala nano 1 hingga 100 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan nanomaterial berdasarkan ISO/TS 80004 dan membandingkan ukurannya terhadap atom, virus, dan rambut manusia.</p>
   <h4>Poin bahasan</h4><p>Material diklasifikasikan sebagai nanomaterial apabila minimal satu dimensinya berada pada rentang 1 hingga 100 nm dan menunjukkan sifat yang berbeda dari bentuk ruahnya. (Vollath, 2013)</p>
@@ -22,7 +22,7 @@
   </details>
   <details>
   <summary><h3>B. Dua pendorong utama perubahan sifat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada dua pendorong utama perubahan sifat.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Dua pendorong utama perubahan sifat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan efek rasio luas permukaan terhadap volume (SA/V) dan efek pengurungan kuantum (quantum confinement).</p>
   <h4>Poin bahasan</h4><p>Penurunan ukuran menaikkan fraksi atom permukaan secara tajam sekaligus membatasi gerak elektron ketika ukuran mendekati panjang gelombang de Broglie. (Cao &amp; Wang, 2011)</p>
@@ -35,7 +35,7 @@
   </details>
   <details>
   <summary><h3>C. Klasifikasi dimensi 0D, 1D, 2D, dan 3D</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada klasifikasi dimensi 0d, 1d, 2d, dan 3d.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Klasifikasi dimensi 0D, 1D, 2D, dan 3D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelompokkan nanomaterial berdasarkan jumlah dimensi yang berada di luar rentang skala nano.</p>
   <h4>Poin bahasan</h4><p>Nanopartikel (0D), kawat/tabung nano (1D), lapisan tipis/graphene (2D), dan nanokomposit ruah (3D) memiliki geometri dan aplikasi berbeda. (Cao &amp; Wang, 2011)</p>
@@ -48,7 +48,7 @@
   </details>
   <details>
   <summary><h3>D. Pendekatan top-down versus bottom-up</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pendekatan top-down versus bottom-up.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pendekatan top-down versus bottom-up.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan strategi pengecilan dari material ruah dan perakitan atom demi atom.</p>
   <h4>Poin bahasan</h4><p>Top-down (ball milling, litografi) cocok untuk produksi masif tertentu, sedangkan bottom-up (presipitasi, sol-gel, CVD) memberi kendali morfologi tinggi. (Vollath, 2013)</p>
@@ -61,7 +61,7 @@
   </details>
   <details>
   <summary><h3>E. Sejarah singkat dan tonggak nanosains</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sejarah singkat dan tonggak nanosains.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sejarah singkat dan tonggak nanosains.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menelusuri tonggak dari kuliah Richard Feynman (1959) hingga penemuan fullerene, CNT, dan graphene.</p>
   <h4>Poin bahasan</h4><p>Kemajuan instrumen seperti STM (1981) dan AFM (1986) membuka kemampuan melihat serta memanipulasi atom secara langsung. (Cao &amp; Wang, 2011)</p>
@@ -74,7 +74,7 @@
   </details>
   <details>
   <summary><h3>F. Peta keterkaitan buku ini dalam rumpun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peta keterkaitan buku ini dalam rumpun.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Peta keterkaitan buku ini dalam rumpun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan Buku 46 sebagai penghubung antara metalurgi serbuk konvensional dan aplikasi material maju.</p>
   <h4>Poin bahasan</h4><p>Buku 46 memfokuskan bahasan pada perubahan sifat akibat skala nano, sedangkan integrasi komponen makro seperti implan dan bilah turbin diulas pada Buku 47. (Callister &amp; Rethwisch, 2018)</p>
@@ -92,7 +92,7 @@
 <p><strong>Catatan:</strong> Membahas kuantifikasi SA/V, fraksi atom permukaan, dan dorongan termodinamika menuju aglomerasi.</p>
   <details>
   <summary><h3>A. Geometri SA/V pada partikel bola, silinder, dan pelat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada geometri sa/v pada partikel bola, silinder, dan pelat.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Geometri SA/V pada partikel bola, silinder, dan pelat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus luas permukaan spesifik untuk tiga geometri dasar nanomaterial.</p>
   <h4>Poin bahasan</h4><p>Untuk bola SA/V = 6/d, untuk silinder panjang SA/V = 4/d, dan untuk pelat tipis SA/V = 2/t. (Cao &amp; Wang, 2011)</p>
@@ -105,7 +105,7 @@
   </details>
   <details>
   <summary><h3>B. Fraksi atom di permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada fraksi atom di permukaan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Fraksi atom di permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkirakan persentase atom yang berada di permukaan luar nanopartikel.</p>
   <h4>Poin bahasan</h4><p>Semakin kecil diameter partikel, semakin banyak atom kehilangan tetangga terdekat (ikatan tak jenuh/dangling bonds). (Vollath, 2013)</p>
@@ -118,7 +118,7 @@
   </details>
   <details>
   <summary><h3>C. Energi bebas permukaan dan tegangan permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada energi bebas permukaan dan tegangan permukaan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Energi bebas permukaan dan tegangan permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa atom permukaan memiliki energi potensial lebih tinggi daripada atom ruah.</p>
   <h4>Poin bahasan</h4><p>Total energi permukaan sama dengan gamma × A; pada skala nano suku ini mendominasi energi bebas Gibbs sistem. (Cao &amp; Wang, 2011)</p>
@@ -131,7 +131,7 @@
   </details>
   <details>
   <summary><h3>D. Tekanan Laplace dan kelengkungan partikel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tekanan laplace dan kelengkungan partikel.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Tekanan Laplace dan kelengkungan partikel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan jari-jari kelengkungan nanopartikel dengan tekanan internal yang tinggi.</p>
   <h4>Poin bahasan</h4><p>Persamaan Young-Laplace Delta P = 2×gamma/r menunjukkan kenaikan tekanan internal drastis pada partikel nano. (Cao &amp; Wang, 2011)</p>
@@ -144,7 +144,7 @@
   </details>
   <details>
   <summary><h3>E. Aglomerasi, agregasi, dan stabilisasi koloid</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aglomerasi, agregasi, dan stabilisasi koloid.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Aglomerasi, agregasi, dan stabilisasi koloid.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan aglomerasi fisik yang reversibel dari agregasi ikatan kuat serta cara menstabilkannya.</p>
   <h4>Poin bahasan</h4><p>Gaya van der Waals memicu penggumpalan spontan; stabilisasi dilakukan lewat tolak-menolak elektrostatik atau rintangan sterik polimer. (Vollath, 2013)</p>
@@ -162,7 +162,7 @@
 <p><strong>Catatan:</strong> Menganalisis persamaan Gibbs-Thomson dan konsekuensinya bagi sintering suhu rendah serta stabilitas termal.</p>
   <details>
   <summary><h3>A. Persamaan Gibbs-Thomson untuk titik lebur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada persamaan gibbs-thomson untuk titik lebur.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Persamaan Gibbs-Thomson untuk titik lebur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan tren penurunan titik lebur sebanding dengan 1/r pada partikel nano.</p>
   <h4>Poin bahasan</h4><p>Atom permukaan berikatan lebih lemah sehingga membutuhkan energi termal lebih rendah untuk lepas dari kisi kristal. (Cao &amp; Wang, 2011)</p>
@@ -175,7 +175,7 @@
   </details>
   <details>
   <summary><h3>B. Pengaruh substrat dan pembasahan pada T_m</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengaruh substrat dan pembasahan pada t_m.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pengaruh substrat dan pembasahan pada T_m.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa nanopartikel terdukung memiliki titik lebur berbeda dari partikel bebas.</p>
   <h4>Poin bahasan</h4><p>Interaksi antarmuka partikel-substrat (sudut kontak theta) menstabilkan atau mendestabilkan fasa padat nano. (Vollath, 2013)</p>
@@ -188,7 +188,7 @@
   </details>
   <details>
   <summary><h3>C. Sintering suhu rendah pada serbuk nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintering suhu rendah pada serbuk nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sintering suhu rendah pada serbuk nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan tingginya energi permukaan dengan penurunan suhu sintering pada metalurgi serbuk nano.</p>
   <h4>Poin bahasan</h4><p>Difusi permukaan dan batas butir berlangsung jauh lebih cepat karena jarak difusi pendek dan kelengkungan leher sinter sangat besar. (Vollath, 2013)</p>
@@ -201,7 +201,7 @@
   </details>
   <details>
   <summary><h3>D. Stabilitas termal dan pertumbuhan butir nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada stabilitas termal dan pertumbuhan butir nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Stabilitas termal dan pertumbuhan butir nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi ancaman coarsening (Ostwald ripening) yang menghilangkan keunggulan sifat nano.</p>
   <h4>Poin bahasan</h4><p>Pada suhu tinggi, partikel kecil larut dan mengendap kembali ke partikel besar untuk menurunkan energi permukaan total. (Cao &amp; Wang, 2011)</p>
@@ -214,7 +214,7 @@
   </details>
   <details>
   <summary><h3>E. Konduktivitas termal pada skala nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konduktivitas termal pada skala nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Konduktivitas termal pada skala nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hamburan fonon di batas butir yang menurunkan konduktivitas termal struktur nano.</p>
   <h4>Poin bahasan</h4><p>Ketika ukuran butir lebih kecil daripada lintasan bebas rata-rata fonon (mean free path), hamburan batas mendominasi resistansi termal. (Cao &amp; Wang, 2011)</p>
@@ -232,20 +232,20 @@
 <p><strong>Catatan:</strong> Membahas batas efek Hall-Petch, invers Hall-Petch, serta kekuatan luar biasa struktur 1D dan 2D bebas cacat.</p>
   <details>
   <summary><h3>A. Hukum Hall-Petch di ranah sub-mikron</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hukum hall-petch di ranah sub-mikron.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Hukum Hall-Petch di ranah sub-mikron.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau kenaikan tegangan luluh ketika ukuran butir diperkecil hingga puluhan nanometer.</p>
   <h4>Poin bahasan</h4><p>Batas butir menghambat penumpukan dislokasi sehingga menaikkan kekuatan luluh logam nanokristalin secara drastis. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>sigma_y = sigma_0 + k_y × d^(-1/2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kenaikan kekuatan luluh dari ukuran butir 10 mikrometer menuju 25 nm untuk parameter k_y tertentu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tembaga nanokristalin berbutir 25 nm dapat mencapai kekuatan luluh lebih dari 300 MPa, jauh melampaui Cu ruah anil (~70 MPa). Hitung rasio d^(-1/2) antara d = 25 nm dan d = 10 mikrometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tembaga (sigma_0 = 25 MPa, k_y = 0,11 MPa·m^1/2): pada d = 10 mikrometer (10^-5 m), sigma_y = 25 + 0,11 / akar(10^-5) = 59,8 MPa; pada d = 25 nm (2,5×10^-8 m), sigma_y = 25 + 0,11 / akar(2,5×10^-8) = 720,7 MPa (batas atas ideal Hall-Petch sebelum invers Hall-Petch). Hitung sigma_y jika d = 100 nm.</p>
   <h4>Batas Cakupan</h4><p>Berlaku selama mekanisme deformasi masih didominasi dislokasi; rujuk Buku 03 Bab 10.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan buku cacat kristal (Buku 03) ke ranah nano.</p>
   <h4>Kesalahan umum</h4><p>Mengekstrapolasi persamaan Hall-Petch tanpa batas hingga ukuran butir 1 nm.</p>
   </details>
   <details>
   <summary><h3>B. Efek invers Hall-Petch di bawah 10 hingga 15 nm</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada efek invers hall-petch di bawah 10 hingga 15 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Efek invers Hall-Petch di bawah 10 hingga 15 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa kekerasan dan kekuatan mulai turun ketika butir terlalu kecil.</p>
   <h4>Poin bahasan</h4><p>Di bawah ukuran butir kritis, ruang tidak cukup untuk penumpukan dislokasi sehingga pergeseran batas butir (grain boundary sliding) mendominasi. (Vollath, 2013)</p>
@@ -258,7 +258,7 @@
   </details>
   <details>
   <summary><h3>C. Kekuatan teoretis dan efek bebas cacat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kekuatan teoretis dan efek bebas cacat.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kekuatan teoretis dan efek bebas cacat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis mengapa nanowire dan nanotube mendekati kekuatan geser teoretis material.</p>
   <h4>Poin bahasan</h4><p>Probabilitas ditemukannya retak mikro atau dislokasi aktif di dalam volume sangat kecil menurun tajam. (Cao &amp; Wang, 2011)</p>
@@ -271,7 +271,7 @@
   </details>
   <details>
   <summary><h3>D. Kekerasan lapisan tipis dan nanoindentasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kekerasan lapisan tipis dan nanoindentasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kekerasan lapisan tipis dan nanoindentasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip dasar pengujian kekerasan pada lapisan nano untuk menghindari pengaruh substrat.</p>
   <h4>Poin bahasan</h4><p>Kedalaman indentasi harus dijaga di bawah 10% ketebalan lapisan tipis agar modulus substrat tidak mendominasi hasil. (Vollath, 2013)</p>
@@ -284,7 +284,7 @@
   </details>
   <details>
   <summary><h3>E. Daktilitas dan kendala kegetasan logam nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daktilitas dan kendala kegetasan logam nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Daktilitas dan kendala kegetasan logam nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kompromi antara kekuatan sangat tinggi dan penurunan keuletan pada logam nanokristalin.</p>
   <h4>Poin bahasan</h4><p>Rendahnya kapasitas pengerasan kerja (strain hardening) menyebabkan regangan seragam kecil dan leher (necking) dini. (Callister &amp; Rethwisch, 2018)</p>
@@ -302,7 +302,7 @@
 <p><strong>Catatan:</strong> Menjelaskan kuantisasi tingkat energi, titik kuantum (quantum dots), dan resonansi plasmon permukaan (SPR).</p>
   <details>
   <summary><h3>A. Panjang gelombang de Broglie dan jari-jari Bohr eksiton</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada panjang gelombang de broglie dan jari-jari bohr eksiton.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Panjang gelombang de Broglie dan jari-jari Bohr eksiton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kapan suatu material memasuki rezim pengurungan kuantum.</p>
   <h4>Poin bahasan</h4><p>Ketika diameter semikonduktor lebih kecil atau setara dengan jari-jari Bohr eksiton, tingkat energi pita menjadi diskrit. (Cao &amp; Wang, 2011)</p>
@@ -315,20 +315,20 @@
   </details>
   <details>
   <summary><h3>B. Quantum dots dan pergeseran spektrum warna</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada quantum dots dan pergeseran spektrum warna.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Quantum dots dan pergeseran spektrum warna.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan ukuran titik kuantum semikonduktor dengan panjang gelombang cahaya yang dipancarkan.</p>
   <h4>Poin bahasan</h4><p>Semakin kecil diameter titik kuantum, semakin besar celah pita efektif sehingga emisi bergeser ke arah biru (blue shift). (Cao &amp; Wang, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>E = h×c / lambda; 1 eV ↔ 1240 nm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang emisi dari perubahan celah pita E_g efektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Titik kuantum CdSe 2 nm memancarkan cahaya biru (~480 nm), sedangkan 6 nm memancarkan merah (~630 nm) dari komposisi kimia yang persis sama. Hitung energi foton untuk emisi hijau pada lambda = 530 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik kuantum CdSe 2 nm memancarkan biru (lambda = 480 nm, E = 1240/480 = 2,58 eV), sedangkan 6 nm memancarkan merah (lambda = 630 nm, E = 1240/630 = 1,97 eV) dari komposisi kimia yang sama. Hitung energi foton untuk emisi hijau pada lambda = 530 nm.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip optik dasar untuk tampilan dan sensor biomedis.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 5A pada aplikasi tampilan QLED.</p>
   <h4>Kesalahan umum</h4><p>Mengira perubahan warna quantum dots disebabkan oleh penambahan zat pewarna berbeda.</p>
   </details>
   <details>
   <summary><h3>C. Resonansi plasmon permukaan (SPR) pada logam mulia</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada resonansi plasmon permukaan (spr) pada logam mulia.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Resonansi plasmon permukaan (SPR) pada logam mulia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa koloid nanopartikel emas dan perak berwarna merah anggur atau kuning cerah.</p>
   <h4>Poin bahasan</h4><p>Osilasi kolektif elektron konduksi di permukaan nanopartikel logam menyerap cahaya pada frekuensi resonansi tertentu. (Vollath, 2013)</p>
@@ -341,7 +341,7 @@
   </details>
   <details>
   <summary><h3>D. Fotokatalisis dan aktivasi semikonduktor nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada fotokatalisis dan aktivasi semikonduktor nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Fotokatalisis dan aktivasi semikonduktor nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan peran TiO2 dan ZnO nano dalam pemecahan polutan di bawah sinar UV atau tampak.</p>
   <h4>Poin bahasan</h4><p>Luas permukaan tinggi memperbanyak situs reaksi sekaligus memperpendek jarak difusi pasangan elektron-hole menuju permukaan. (Cao &amp; Wang, 2011)</p>
@@ -354,7 +354,7 @@
   </details>
   <details>
   <summary><h3>E. Hamburan cahaya Rayleigh dan transparansi nanokomposit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hamburan cahaya rayleigh dan transparansi nanokomposit.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Hamburan cahaya Rayleigh dan transparansi nanokomposit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa nanopartikel jauh lebih kecil dari panjang gelombang cahaya menghasilkan lapisan transparan.</p>
   <h4>Poin bahasan</h4><p>Intensitas hamburan Rayleigh sebanding dengan d^6 / lambda^4 sehingga partikel di bawah 40 nm nyaris tidak menghamburkan cahaya tampak. (Vollath, 2013)</p>
@@ -372,7 +372,7 @@
 <p><strong>Catatan:</strong> Mengulas hamburan elektron, superparamagnetisme, dan tingginya aktivitas katalitik permukaan nano.</p>
   <details>
   <summary><h3>A. Hamburan elektron di permukaan dan batas butir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hamburan elektron di permukaan dan batas butir.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Hamburan elektron di permukaan dan batas butir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kenaikan resistivitas listrik kawat logam nano ketika diameter mendekati lintasan bebas rata-rata elektron.</p>
   <h4>Poin bahasan</h4><p>Pantulan tak elastis elektron pada permukaan dan batas butir menaikkan hambatan efektif interkoneksi chip. (Cao &amp; Wang, 2011)</p>
@@ -385,7 +385,7 @@
   </details>
   <details>
   <summary><h3>B. Superparamagnetisme pada nanopartikel feromagnetik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada superparamagnetisme pada nanopartikel feromagnetik.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Superparamagnetisme pada nanopartikel feromagnetik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan kondisi domain tunggal dan hilangnya koersivitas magnetik pada suhu ruang.</p>
   <h4>Poin bahasan</h4><p>Di bawah diameter kritis tertentu, partikel Fe3O4 menjadi satu domain magnet dan energi termal mampu membalik arah momen magnet secara acak. (Cao &amp; Wang, 2011)</p>
@@ -398,7 +398,7 @@
   </details>
   <details>
   <summary><h3>C. Peningkatan aktivitas dan selektivitas katalis nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peningkatan aktivitas dan selektivitas katalis nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Peningkatan aktivitas dan selektivitas katalis nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran situs sudut, tepi, dan bidang kristal khusus pada reaksi kimia heterogen.</p>
   <h4>Poin bahasan</h4><p>Atom di sudut dan tepi nanopartikel memiliki bilangan koordinasi rendah sehingga mengikat molekul pereaksi secara lebih kuat dan menurunkan energi aktivasi. (Vollath, 2013)</p>
@@ -411,20 +411,20 @@
   </details>
   <details>
   <summary><h3>D. Efek kapasitansi tinggi dan antarmuka elektrokimia</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada efek kapasitansi tinggi dan antarmuka elektrokimia.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Efek kapasitansi tinggi dan antarmuka elektrokimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan luas permukaan spesifik tinggi dengan peningkatan rapat daya baterai dan superkapasitor.</p>
   <h4>Poin bahasan</h4><p>Elektroda berstruktur nano memperpendek jarak difusi ion litium serta menyediakan luas kontak elektrolit sangat besar. (Cao &amp; Wang, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>C = epsilon × A / d; waktu difusi tau ≈ L^2 / D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung penurunan waktu difusi ion ketika jarak tempuh L diperkecil sepersepuluh kali.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengecilkan partikel katoda LiFePO4 dari 1 mikrometer menjadi 100 nm memangkas waktu difusi ion menjadi seperseratusnya sehingga mendukung pengisian cepat. Sebutkan satu risiko sampingan luas permukaan berlebih terhadap degradasi elektrolit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk difusivitas ion Li+ tipikal D = 10^-14 m^2/s: pada partikel L = 1 mikrometer (10^-6 m), tau = (10^-6)^2 / 10^-14 = 100 s; pada L = 100 nm (10^-7 m), tau = (10^-7)^2 / 10^-14 = 1 s (100 kali lebih cepat). Hitung tau jika L diperkecil menjadi 50 nm.</p>
   <h4>Batas Cakupan</h4><p>Pengantar konsep elektrokimia nano tanpa desain sel baterai lengkap.</p>
   <h4>Keterkaitan</h4><p>Menjembatani ke aplikasi energi di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap partikel nano selalu meningkatkan kerapatan energi volumetrik tanpa memperhatikan densitas tap.</p>
   </details>
   <details>
   <summary><h3>E. Sensor gas dan sensitivitas permukaan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sensor gas dan sensitivitas permukaan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sensor gas dan sensitivitas permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip perubahan hambatan listrik oksida semikonduktor nano saat mengadsorpsi molekul gas.</p>
   <h4>Poin bahasan</h4><p>Daerah pengosongan elektron (depletion layer) pada nanowire SnO2 atau ZnO mendominasi seluruh penampang ketika diameternya seukuran dua kali tebal lapisan deplesi. (Vollath, 2013)</p>
@@ -442,7 +442,7 @@
 <p><strong>Catatan:</strong> Membahas rute sintesis nanopartikel secara kimia basah, fasa uap, dan pemrosesan mekanik.</p>
   <details>
   <summary><h3>A. Nukleasi homogen dan model LaMer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada nukleasi homogen dan model lamer.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Nukleasi homogen dan model LaMer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan syarat pembentukan nanopartikel dengan distribusi ukuran seragam (monodispersi).</p>
   <h4>Poin bahasan</h4><p>Pemisahan tegas antara tahap nukleasi ledakan singkat dan tahap pertumbuhan difusi terkendali mencegah ukuran partikel melebar. (Cao &amp; Wang, 2011)</p>
@@ -455,7 +455,7 @@
   </details>
   <details>
   <summary><h3>B. Reduksi kimia dan presipitasi terkendali</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada reduksi kimia dan presipitasi terkendali.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Reduksi kimia dan presipitasi terkendali.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan sintesis nanopartikel logam (Ag, Au, Cu) menggunakan reduktor dan zat penstabil.</p>
   <h4>Poin bahasan</h4><p>Reduktor mengubah ion logam menjadi atom nol-valen, sedangkan ligan/polimer membatasi pertumbuhan serta mencegah penggumpalan. (Cao &amp; Wang, 2011)</p>
@@ -468,7 +468,7 @@
   </details>
   <details>
   <summary><h3>C. Proses sol-gel untuk nanopartikel oksida</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada proses sol-gel untuk nanopartikel oksida.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Proses sol-gel untuk nanopartikel oksida.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hidrolisis dan kondensasi alkoksida untuk membuat SiO2 dan TiO2 berstruktur nano.</p>
   <h4>Poin bahasan</h4><p>Transisi larutan prekursor (sol) menuju jaringan oksida (gel) diikuti pengeringan dan kalsinasi menghasilkan oksida murni seragam. (Cao &amp; Wang, 2011)</p>
@@ -481,7 +481,7 @@
   </details>
   <details>
   <summary><h3>D. Sintesis fasa uap dan pirolisis semprot</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis fasa uap dan pirolisis semprot.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sintesis fasa uap dan pirolisis semprot.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pembuatan nanopartikel industri volume besar melalui kondensasi gas atau nyala api.</p>
   <h4>Poin bahasan</h4><p>Uap prekursor bereaksi di zona suhu tinggi dan mengalami pendinginan cepat (quenching) agar berhenti tumbuh pada skala nano. (Vollath, 2013)</p>
@@ -494,7 +494,7 @@
   </details>
   <details>
   <summary><h3>E. Ball milling energi tinggi (top-down)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada ball milling energi tinggi (top-down).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Ball milling energi tinggi (top-down).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi proses penggilingan mekanis untuk menghasilkan bubuk nanokristalin dan paduan mekanis.</p>
   <h4>Poin bahasan</h4><p>Tumbukan bola baja berulang memicu fraktur dan pengelasan dingin hingga ukuran kristalit turun di bawah 30 nm. (Vollath, 2013)</p>
@@ -512,7 +512,7 @@
 <p><strong>Catatan:</strong> Membahas pertumbuhan anisotropik kawat nano dan batang nano serta aplikasinya pada sensor dan elektronik.</p>
   <details>
   <summary><h3>A. Mekanisme VLS (Vapor-Liquid-Solid)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme vls (vapor-liquid-solid).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Mekanisme VLS (Vapor-Liquid-Solid).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pertumbuhan nanowire semikonduktor menggunakan tetesan katalis logam cair.</p>
   <h4>Poin bahasan</h4><p>Tetesan katalis Au menyerap uap prekursor hingga jenuh lalu mengendapkan kristal padat 1D secara terarah di antarmuka padat-cair. (Cao &amp; Wang, 2011)</p>
@@ -525,7 +525,7 @@
   </details>
   <details>
   <summary><h3>B. Sintesis berbasis cetakan (template-assisted)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis berbasis cetakan (template-assisted).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sintesis berbasis cetakan (template-assisted).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan penggunaan membran berpori seperti AAO untuk mencetak nanorod berdiameter seragam.</p>
   <h4>Poin bahasan</h4><p>Elektrodeposisi atau pengisian larutan ke dalam pori nanometer menghasilkan susunan nanorod paralel teratur. (Cao &amp; Wang, 2011)</p>
@@ -538,7 +538,7 @@
   </details>
   <details>
   <summary><h3>C. Pertumbuhan anisotropik dengan surfaktan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pertumbuhan anisotropik dengan surfaktan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pertumbuhan anisotropik dengan surfaktan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana ligan pengikat bidang kristal tertentu membentuk nanorod dari partikel bulat.</p>
   <h4>Poin bahasan</h4><p>Adsorpsi selektif surfaktan seperti CTAB menghambat pertumbuhan satu sisi sehingga atom hanya menempel pada ujung batang. (Cao &amp; Wang, 2011)</p>
@@ -551,7 +551,7 @@
   </details>
   <details>
   <summary><h3>D. Electrospinning untuk serat nano polimer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada electrospinning untuk serat nano polimer.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Electrospinning untuk serat nano polimer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip gaya listrik tegangan tinggi untuk menarik larutan polimer menjadi serat nano kontinu.</p>
   <h4>Poin bahasan</h4><p>Ketika tolakan elektrostatik melampaui tegangan permukaan tetesan Taylor cone, jet cairan memanjang dan mengering menjadi serat halus. (Vollath, 2013)</p>
@@ -564,7 +564,7 @@
   </details>
   <details>
   <summary><h3>E. Aplikasi struktur 1D pada optoelektronik dan sensor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aplikasi struktur 1d pada optoelektronik dan sensor.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Aplikasi struktur 1D pada optoelektronik dan sensor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi keunggulan transport muatan searah pada nanowire dibanding lapisan film partikel acak.</p>
   <h4>Poin bahasan</h4><p>Jalur kristal tunggal sepanjang kawat nano mengurangi hambatan batas antar-partikel sehingga mobilitas elektron lebih baik. (Cao &amp; Wang, 2011)</p>
@@ -582,7 +582,7 @@
 <p><strong>Catatan:</strong> Menguraikan struktur ikatan sp2, sifat unggul, sintesis CVD, dan keterbatasan dispersi CNT serta graphene.</p>
   <details>
   <summary><h3>A. Alotrop karbon sp2: fullerene, CNT, dan graphene</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada alotrop karbon sp2: fullerene, cnt, dan graphene.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Alotrop karbon sp2: fullerene, CNT, dan graphene.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan dimensi, ikatan kovalen sigma-pi, dan topologi ketiga alotrop karbon nano.</p>
   <h4>Poin bahasan</h4><p>Graphene adalah lembaran tunggal karbon heksagonal sp2 (2D), CNT adalah gulungannya (1D), dan fullerene C60 berbentuk bola (0D). (Cao &amp; Wang, 2011)</p>
@@ -595,20 +595,20 @@
   </details>
   <details>
   <summary><h3>B. Struktur kiralitas SWCNT versus MWCNT</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada struktur kiralitas swcnt versus mwcnt.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Struktur kiralitas SWCNT versus MWCNT.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan indeks kiralitas (n,m) yang menentukan apakah SWCNT bersifat logam atau semikonduktor.</p>
   <h4>Poin bahasan</h4><p>CNT berdinding tunggal (SWCNT) bergulung menurut vektor kiral C_h = n×a1 + m×a2, sedangkan MWCNT tersusun dari beberapa tabung konsentris. (Cao &amp; Wang, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>SWCNT bersifat logam bila (n - m) habis dibagi 3; sisanya semikonduktor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan sifat listrik armchair (n,n), zigzag (n,0), dan kiral menggunakan aturan (n - m) mod 3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tabung armchair (10,10) selalu bersifat logam, sedangkan tabung (10,0) bersifat semikonduktor karena 10 tidak habis dibagi 3. Tentukan sifat listrik SWCNT (9,0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi eksplisit: SWCNT armchair (10,10) memiliki (n-m) mod 3 = (10-10) mod 3 = 0 (logam); SWCNT zigzag (10,0) memiliki (10-0) mod 3 = 1 (semikonduktor). Tentukan sifat listrik SWCNT (9,0) dan (12,3).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada klasifikasi dasar tanpa penurunan struktur pita Brillouin.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa sintesis CNT menghasilkan campuran elektronik.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua karbon nanotube otomatis memiliki sifat konduktor logam murni.</p>
   </details>
   <details>
   <summary><h3>C. Sifat mekanik, termal, dan listrik CNT dan graphene</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sifat mekanik, termal, dan listrik cnt dan graphene.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sifat mekanik, termal, dan listrik CNT dan graphene.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau angka tipikal modulus Young, kekuatan tarik, dan konduktivitas tinggi serta syarat pencapaiannya.</p>
   <h4>Poin bahasan</h4><p>Graphene bebas cacat memiliki modulus Young sekitar 1 TPa dan mobilitas elektron sangat tinggi; nilai makro sangat dipengaruhi cacat dan panjang. (Vollath, 2013)</p>
@@ -621,7 +621,7 @@
   </details>
   <details>
   <summary><h3>D. Metode sintesis CVD dan pengelupasan graphene</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada metode sintesis cvd dan pengelupasan graphene.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Metode sintesis CVD dan pengelupasan graphene.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan pembuatan graphene/CNT lewat Chemical Vapor Deposition (CVD) dan pengelupasan grafit.</p>
   <h4>Poin bahasan</h4><p>CVD menumbuhkan film graphene luas di atas foil tembaga atau hutan CNT di atas katalis Fe/Ni, sedangkan pengelupasan fase cair cocok untuk bubuk tinta konduktif. (Vollath, 2013)</p>
@@ -634,7 +634,7 @@
   </details>
   <details>
   <summary><h3>E. Tantangan pemisahan, fungsionalisasi, dan dispersi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tantangan pemisahan, fungsionalisasi, dan dispersi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Tantangan pemisahan, fungsionalisasi, dan dispersi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kesulitan memisahkan bundel CNT akibat gaya van der Waals kuat dan solusi modifikasi kimianya.</p>
   <h4>Poin bahasan</h4><p>Fungsionalisasi kovalen atau non-kovalen meningkatkan kelarutan dan ikatan ke matriks polimer namun berpotensi merusak konduktivitas ikatan pi. (Cao &amp; Wang, 2011)</p>
@@ -652,7 +652,7 @@
 <p><strong>Catatan:</strong> Membahas prinsip penguatan fasa nano dalam matriks makro, antarmuka, dan ambang perkolasi.</p>
   <details>
   <summary><h3>A. Definisi nanokomposit dan peran antarmuka</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada definisi nanokomposit dan peran antarmuka.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Definisi nanokomposit dan peran antarmuka.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa fraksi volume kecil pengisi nano menghasilkan luas antarmuka sangat besar.</p>
   <h4>Poin bahasan</h4><p>Pengisi berdimensi nano (1 hingga 5% berat) dapat mengubah kekakuan, penghalang gas, atau tahan api matriks secara signifikan. (Vollath, 2013)</p>
@@ -665,20 +665,20 @@
   </details>
   <details>
   <summary><h3>B. Nanokomposit bermatriks polimer (PNC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada nanokomposit bermatriks polimer (pnc).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Nanokomposit bermatriks polimer (PNC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas pemuatan nanoklay, nanosilika, dan CNT ke dalam resin epoksi, nilon, atau polipropilena.</p>
   <h4>Poin bahasan</h4><p>Struktur terkelupas (exfoliated) nanoklay memperpanjang jalur difusi gas (tortuous path) sehingga cocok untuk kemasan penghalang oksigen. (Callister &amp; Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga morfologi lempung nano: immiscible, intercalated, exfoliated.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi keberhasilan dispersi dengan melihat hilangnya puncak difraksi lempung pada XRD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Nilon-6 berpenguat lempung nano menghasilkan peningkatan kekakuan serta suhu defleksi panas (HDT) dengan tambahan massa sangat kecil. Sebutkan satu kendala utama saat memproses lempung nano dalam ekstruder ulir ganda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Polipropilena (PP) berpenguat 3% berat nanoklay meningkatkan modulus lentur sekaligus menahan deformasi panas pada panel interior kendaraan tanpa menambah bobot signifikan. Sebutkan satu kendala utama saat memproses lempung nano dalam ekstruder ulir ganda.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada hubungan dispersi-sifat dasar.</p>
   <h4>Keterkaitan</h4><p>Penerapan langsung Bab 2E dan Bab 9E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua aditif bubuk nano otomatis terkelupas sempurna hanya dengan pencampuran biasa.</p>
   </details>
   <details>
   <summary><h3>C. Nanokomposit bermatriks logam (MMC) dan keramik (CMC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada nanokomposit bermatriks logam (mmc) dan keramik (cmc).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Nanokomposit bermatriks logam (MMC) dan keramik (CMC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme penguatan Orowan pada logam dan penghambatan retak pada keramik nano.</p>
   <h4>Poin bahasan</h4><p>Partikel oksida atau karbida nano menghalangi gerak dislokasi logam (ODS alloys) dan menahan perambatan retak mikro keramik. (Callister &amp; Rethwisch, 2018)</p>
@@ -691,7 +691,7 @@
   </details>
   <details>
   <summary><h3>D. Ambang perkolasi pada nanokomposit konduktif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada ambang perkolasi pada nanokomposit konduktif.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Ambang perkolasi pada nanokomposit konduktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis titik lonjakan konduktivitas listrik ketika jaringan pengisi nano saling terhubung.</p>
   <h4>Poin bahasan</h4><p>Rasio aspek tinggi (CNT, nanowire) menurunkan ambang perkolasi secara drastis dibandingkan partikel bulat seperti karbon hitam. (Cao &amp; Wang, 2011)</p>
@@ -704,7 +704,7 @@
   </details>
   <details>
   <summary><h3>E. Tantangan viskositas dan pencetakan nanokomposit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tantangan viskositas dan pencetakan nanokomposit.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Tantangan viskositas dan pencetakan nanokomposit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi hambatan kenaikan viskositas resin dan gelembung udara akibat luas permukaan pengisi nano.</p>
   <h4>Poin bahasan</h4><p>Kenaikan viskositas ekstrem menyulitkan proses injeksi dan infusi vakum apabila kandungan pengisi nano terlalu tinggi. (Vollath, 2013)</p>
@@ -722,7 +722,7 @@
 <p><strong>Catatan:</strong> Membahas prinsip pemilihan alat ukur ukuran, morfologi, kristalinitas, dan luas permukaan nanomaterial.</p>
   <details>
   <summary><h3>A. Mikroskopi elektron (SEM dan TEM)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mikroskopi elektron (sem dan tem).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Mikroskopi elektron (SEM dan TEM).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kemampuan resolusi dan kebutuhan preparasi sampel antara SEM dan TEM.</p>
   <h4>Poin bahasan</h4><p>SEM memetakan topografi permukaan hingga skala beberapa nanometer, sedangkan TEM menembus spesimen sangat tipis untuk melihat kisi kristal atom. (Cao &amp; Wang, 2011)</p>
@@ -735,7 +735,7 @@
   </details>
   <details>
   <summary><h3>B. Mikroskopi gaya atom (AFM)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mikroskopi gaya atom (afm).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Mikroskopi gaya atom (AFM).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara kerja ujung jarum (cantilever) dalam memetakan ketinggian 3D hingga sub-nanometer.</p>
   <h4>Poin bahasan</h4><p>AFM bekerja tanpa syarat sampel konduktif maupun vakum sehingga cocok untuk film tipis, polimer, dan lembaran graphene. (Cao &amp; Wang, 2011)</p>
@@ -748,7 +748,7 @@
   </details>
   <details>
   <summary><h3>C. Difraksi sinar-X (XRD) dan persamaan Scherrer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada difraksi sinar-x (xrd) dan persamaan scherrer.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Difraksi sinar-X (XRD) dan persamaan Scherrer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung ukuran kristalit rata-rata dari pelebaran puncak difraksi sinar-X.</p>
   <h4>Poin bahasan</h4><p>Ukuran kristalit yang sangat kecil menyebabkan pelebaran puncak Bragg sesuai persamaan Scherrer. (Vollath, 2013)</p>
@@ -761,7 +761,7 @@
   </details>
   <details>
   <summary><h3>D. Dynamic Light Scattering (DLS) dan potensial zeta</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada dynamic light scattering (dls) dan potensial zeta.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Dynamic Light Scattering (DLS) dan potensial zeta.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan ukuran hidrodinamik dan kestabilan suspensi koloid nanopartikel langsung dalam cairan.</p>
   <h4>Poin bahasan</h4><p>DLS membaca fluktuasi hamburan cahaya akibat gerak Brown partikel untuk menghitung jari-jari hidrodinamik melalui persamaan Stokes-Einstein. (Vollath, 2013)</p>
@@ -774,7 +774,7 @@
   </details>
   <details>
   <summary><h3>E. Analisis adsorpsi gas BET</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada analisis adsorpsi gas bet.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Analisis adsorpsi gas BET.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur luas permukaan spesifik dan distribusi pori bubuk nano melalui adsorpsi nitrogen pada 77 K.</p>
   <h4>Poin bahasan</h4><p>Metode BET mengukur jumlah molekul gas N2 yang membentuk lapisan tunggal (monolayer) untuk menghitung luas permukaan total termasuk pori terbuka. (Cao &amp; Wang, 2011)</p>
@@ -792,7 +792,7 @@
 <p><strong>Catatan:</strong> Menganalisis pemanfaatan nyata nanomaterial pada katalisis, pelapis fungsional, dan pengolahan lingkungan.</p>
   <details>
   <summary><h3>A. Katalis otomotif dan energi bersih</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada katalis otomotif dan energi bersih.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Katalis otomotif dan energi bersih.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara kerja nanopartikel Pt, Pd, dan Rh yang terdispersi di penyangga keramik berpori.</p>
   <h4>Poin bahasan</h4><p>Dispersi nano memaksimalkan efisiensi konversi gas buang (CO, NOx, HC) sekaligus menekan kebutuhan logam mulia yang mahal. (Vollath, 2013)</p>
@@ -805,7 +805,7 @@
   </details>
   <details>
   <summary><h3>B. Pelapis fungsional: hidrofobik dan swa-bersih</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pelapis fungsional: hidrofobik dan swa-bersih.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pelapis fungsional: hidrofobik dan swa-bersih.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan efek teratai (lotus effect) dan fotokatalisis pada pelapis bangunan, kaca, dan otomotif.</p>
   <h4>Poin bahasan</h4><p>Kekasaran ganda mikro-nano dikombinasikan dengan energi permukaan rendah menghasilkan sudut kontak air di atas 150°. (Cao &amp; Wang, 2011)</p>
@@ -818,7 +818,7 @@
   </details>
   <details>
   <summary><h3>C. Pelapis keras dan tahan aus (PVD/CVD)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pelapis keras dan tahan aus (pvd/cvd).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pelapis keras dan tahan aus (PVD/CVD).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau penggunaan lapisan tipis nanokristalin dan multilapis (TiN, TiAlN, DLC) pada perkakas potong.</p>
   <h4>Poin bahasan</h4><p>Lapisan berbutir nano dengan tebal beberapa mikrometer meningkatkan kekerasan permukaan, menurunkan gesekan, dan melindungi substrat dari panas tinggi. (Vollath, 2013)</p>
@@ -831,7 +831,7 @@
   </details>
   <details>
   <summary><h3>D. Membran filtrasi air dan remediasi lingkungan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada membran filtrasi air dan remediasi lingkungan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Membran filtrasi air dan remediasi lingkungan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran nanopartikel adsorben, membran nanofiltrasi, dan oksida besi nano dalam pemurnian air.</p>
   <h4>Poin bahasan</h4><p>Pori terkontrol skala nanometer dan luas permukaan besar menangkap ion logam berat, bakteri, serta pewarna organik lebih efektif. (Cao &amp; Wang, 2011)</p>
@@ -844,13 +844,13 @@
   </details>
   <details>
   <summary><h3>E. Pengemasan cerdas dan penghalang gas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengemasan cerdas dan penghalang gas.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pengemasan cerdas dan penghalang gas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pemanfaatan nanoklay dan nanopartikel Ag/ZnO untuk memperpanjang umur simpan pangan.</p>
   <h4>Poin bahasan</h4><p>Penurunan permeabilitas oksigen dan uap air menghambat oksidasi serta pertumbuhan mikroba kemasan. (Vollath, 2013)</p>
   <h4>Definisi &amp; notasi</h4><p>OTR = Oxygen Transmission Rate; migrasi zat aditif.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan kesesuaian standar keamanan pangan apabila nanopartikel berpeluang kontak langsung dengan makanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Film polimer berpengisi lempung nano memperpanjang kesegaran produk kering berkat jalur difusi tortuous path. Sebutkan satu alasan regulasi membatasi migrasi nanopartikel perak pada kemasan pangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Film kemasan multilayer PE/EVOH bermodifikasi nanoklay montmorillonit menekan OTR hingga separuh dari film standar pada ketebalan yang sama. Sebutkan satu alasan regulasi membatasi migrasi nanopartikel perak pada kemasan pangan.</p>
   <h4>Batas Cakupan</h4><p>Menyinggung aspek kepatuhan keamanan pangan dasar.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjembatani ke elektronik/energi Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua nanomaterial antibakteri otomatis aman untuk kontak pangan langsung.</p>
@@ -862,7 +862,7 @@
 <p><strong>Catatan:</strong> Mengulas peran nanomaterial pada semikonduktor, penyimpanan energi, tampilan optik, dan perangkat fleksibel.</p>
   <details>
   <summary><h3>A. Transistor skala nano dan interkoneksi chip</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada transistor skala nano dan interkoneksi chip.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Transistor skala nano dan interkoneksi chip.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran lapisan oksida gerbang high-k dan batas dimensi transistor modern.</p>
   <h4>Poin bahasan</h4><p>Penyusutan dimensi gerbang di bawah 10 nm memerlukan desain FinFET/GAAFET dan material dielektrik nano seperti HfO2 untuk menekan arus bocor kuantum. (Cao &amp; Wang, 2011)</p>
@@ -875,7 +875,7 @@
   </details>
   <details>
   <summary><h3>B. Baterai litium-ion dan superkapasitor nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada baterai litium-ion dan superkapasitor nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Baterai litium-ion dan superkapasitor nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai manfaat dan kekurangan elektroda berstruktur nano pada kepadatan daya serta siklus hidup.</p>
   <h4>Poin bahasan</h4><p>Jalur difusi ion pendek mempercepat laju pengisian, namun luas permukaan tinggi memperbesar reaksi samping SEI dan menurunkan kerapatan tap. (Cao &amp; Wang, 2011)</p>
@@ -888,7 +888,7 @@
   </details>
   <details>
   <summary><h3>C. Sel surya generasi baru dan titik kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sel surya generasi baru dan titik kuantum.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sel surya generasi baru dan titik kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis pemanfaatan nanopartikel TiO2 mesopori, perovskit, dan quantum dots pada konversi surya.</p>
   <h4>Poin bahasan</h4><p>Penyerapan cahaya lebar dan pemisahan muatan cepat menekan ketebalan lapisan aktif dan biaya pembuatan sel. (Vollath, 2013)</p>
@@ -901,7 +901,7 @@
   </details>
   <details>
   <summary><h3>D. Tampilan QLED dan pencitraan fotonik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tampilan qled dan pencitraan fotonik.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Tampilan QLED dan pencitraan fotonik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan kemurnian warna titik kuantum pada televisi modern dan penanda fluoresensi.</p>
   <h4>Poin bahasan</h4><p>Lebar puncak emisi yang sangat sempit (FWHM kecil) menghasilkan gamut warna lebih luas dan efisiensi cahaya tinggi. (Cao &amp; Wang, 2011)</p>
@@ -914,13 +914,13 @@
   </details>
   <details>
   <summary><h3>E. Elektronika cetak dan tinta konduktif nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada elektronika cetak dan tinta konduktif nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Elektronika cetak dan tinta konduktif nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas pemanfaatan tinta nanopartikel perak, tembaga, dan graphene untuk sirkuit fleksibel.</p>
   <h4>Poin bahasan</h4><p>Penurunan titik lebur nano memungkinkan pencetakan jalur konduktif pada kertas atau plastik PET pada suhu rendah. (Vollath, 2013)</p>
   <h4>Definisi &amp; notasi</h4><p>T_sinter tinta Ag nano ≈ 150 hingga 200 °C; resistivitas lembaran (Ohm/sq).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya, konduktivitas, dan risiko oksidasi antara tinta nanopartikel Ag dan Cu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Antena RFID fleksibel dapat dicetak cepat dengan tinta nano perak menggunakan printer roll-to-roll. Mengapa tinta nanopartikel tembaga lebih murah namun jauh lebih sulit disinter di udara terbuka?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pencetakan roll-to-roll antena RFID fleksibel, tinta Ag nano mencapai resistivitas lembaran rendah (~0,05 Ohm/sq), namun berbiaya bahan baku lebih tinggi dibanding tinta Cu nano yang rawan oksidasi saat disinter di udara terbuka. Hitung perkiraan hambatan jalur sepanjang 100 mm dengan lebar 1 mm bila resistivitas lembaran 0,05 Ohm/sq.</p>
   <h4>Batas Cakupan</h4><p>Menghubungkan sintering suhu rendah Bab 3C ke manufaktur elektronik.</p>
   <h4>Keterkaitan</h4><p>Menutup kelompok aplikasi Bab 12-13 menuju risiko/regulasi Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kebutuhan formulasi pelarut dan pengikat agar nosel printer tidak tersumbat.</p>
@@ -932,7 +932,7 @@
 <p><strong>Catatan:</strong> Membahas potensi toksisitas, jalur paparan kerja, keselamatan ledakan debu, dan kerangka regulasi nanomaterial.</p>
   <details>
   <summary><h3>A. Jalur paparan dan mekanisme toksisitas nano</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada jalur paparan dan mekanisme toksisitas nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Jalur paparan dan mekanisme toksisitas nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga jalur masuk utama (inhalasi, dermal, ingesti) dan risiko stres oksidatif.</p>
   <h4>Poin bahasan</h4><p>Ukuran yang sangat kecil memungkinkan partikel tertentu menembus alveolus paru-paru dan memicu reaksi peradangan akibat luas permukaan reaktif tinggi. (Vollath, 2013)</p>
@@ -945,7 +945,7 @@
   </details>
   <details>
   <summary><h3>B. Bahaya ledakan debu dan sifat piroforik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada bahaya ledakan debu dan sifat piroforik.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Bahaya ledakan debu dan sifat piroforik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai risiko kebakaran dan ledakan debu pada serbuk logam nano karena luas permukaan ekstrem.</p>
   <h4>Poin bahasan</h4><p>Energi penyalaan minimum (MIE) menurun drastis pada bubuk logam halus sehingga percikan statis kecil dapat memicu ledakan awan debu. (Vollath, 2013)</p>
@@ -958,7 +958,7 @@
   </details>
   <details>
   <summary><h3>C. Alat pelindung diri dan rekayasa ventilasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada alat pelindung diri dan rekayasa ventilasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Alat pelindung diri dan rekayasa ventilasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan hirarki pengendalian paparan di laboratorium dan pabrik nanomaterial.</p>
   <h4>Poin bahasan</h4><p>Pengendalian paling efektif adalah substitusi (suspensi basah) dan enclosure tertutup (glovebox/fume hood berfilter HEPA), bukan hanya mengandalkan masker. (Vollath, 2013)</p>
@@ -971,7 +971,7 @@
   </details>
   <details>
   <summary><h3>D. Kerangka regulasi global: REACH, EPA, dan ISO</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kerangka regulasi global: reach, epa, dan iso.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kerangka regulasi global: REACH, EPA, dan ISO.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pendekatan standar internasional dalam pendaftaran, pelabelan, dan pengujian nanomaterial.</p>
   <h4>Poin bahasan</h4><p>Yurisdiksi seperti Uni Eropa (REACH, aturan pelabelan nano kosmetik/pangan) dan AS (TSCA/EPA) mewajibkan identifikasi karakterisasi ukuran dan data keselamatan khusus. (Vollath, 2013)</p>
@@ -984,7 +984,7 @@
   </details>
   <details>
   <summary><h3>E. Dampak siklus hidup dan ekonomi sirkular</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada dampak siklus hidup dan ekonomi sirkular.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Dampak siklus hidup dan ekonomi sirkular.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi energi proses, daur ulang, dan nasib akhir lingkungan (end-of-life) produk nano.</p>
   <h4>Poin bahasan</h4><p>Beberapa rute sintesis nano membutuhkan energi dan pelarut tinggi sehingga manfaat kinerja harus dibandingkan secara utuh lewat LCA. (Vollath, 2013)</p>
@@ -1002,7 +1002,7 @@
 <p><strong>Catatan:</strong> Membahas hambatan biaya, konsistensi antar-batch, kontrol mutu, dan strategi komersialisasi nanomaterial.</p>
   <details>
   <summary><h3>A. Kesenjangan biaya laboratorium versus pabrik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kesenjangan biaya laboratorium versus pabrik.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kesenjangan biaya laboratorium versus pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis faktor biaya prekursor, pelarut, energi, dan pemurnian saat menaikkan skala produksi.</p>
   <h4>Poin bahasan</h4><p>Banyak sintesis presisi tinggi yang murah di skala miligram menjadi tidak ekonomis saat diperbesar ke skala ton per tahun. (Vollath, 2013)</p>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>B. Konsistensi batch-to-batch dan distribusi ukuran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konsistensi batch-to-batch dan distribusi ukuran.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Konsistensi batch-to-batch dan distribusi ukuran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kesulitan menjaga suhu, laju pencampuran, dan konsentrasi seragam pada reaktor besar.</p>
   <h4>Poin bahasan</h4><p>Gradien suhu dan aliran di tangki besar memicu pelebaran distribusi ukuran partikel yang merusak keseragaman sifat optik atau katalitik. (Cao &amp; Wang, 2011)</p>
@@ -1028,7 +1028,7 @@
   </details>
   <details>
   <summary><h3>C. Tantangan penyaringan, pengeringan, dan penyimpanan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tantangan penyaringan, pengeringan, dan penyimpanan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Tantangan penyaringan, pengeringan, dan penyimpanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatasi hilangnya produk akibat penyumbatan filter serta penggumpalan tak reversibel saat pengeringan.</p>
   <h4>Poin bahasan</h4><p>Tegangan kapiler selama penguapan air memaksa nanopartikel menyatu erat membentuk agregat keras yang sulit diredispersi kembali. (Vollath, 2013)</p>
@@ -1041,7 +1041,7 @@
   </details>
   <details>
   <summary><h3>D. Kontrol mutu cepat dan standar pengujian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kontrol mutu cepat dan standar pengujian.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kontrol mutu cepat dan standar pengujian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kebutuhan metode inspeksi inline karena TEM terlalu lambat untuk lini pabrik.</p>
   <h4>Poin bahasan</h4><p>Penggabungan instrumen cepat seperti DLS, spektroskopi UV-Vis, dan pengujian BET berkala membantu menjaga spesifikasi produksi massal. (Vollath, 2013)</p>
@@ -1054,7 +1054,7 @@
   </details>
   <details>
   <summary><h3>E. Strategi adopsi bertahap dan masterbatch</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada strategi adopsi bertahap dan masterbatch.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Strategi adopsi bertahap dan masterbatch.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan praktik industri untuk mempermudah integrasi nanomaterial ke pabrik pengguna akhir.</p>
   <h4>Poin bahasan</h4><p>Pengiriman dalam bentuk masterbatch pelet polimer atau suspensi cair siap pakai menghilangkan bahaya debu dan memperbaiki homogenitas. (Vollath, 2013)</p>
@@ -1072,7 +1072,7 @@
 <p><strong>Catatan:</strong> Mengintegrasikan teori ukuran, sintesis, karakterisasi, risiko, dan skala pada tiga kasus nyata.</p>
   <details>
   <summary><h3>A. Kasus 1: Desain pelapis surya/swa-bersih TiO2</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kasus 1: desain pelapis surya/swa-bersih tio2.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kasus 1: Desain pelapis surya/swa-bersih TiO2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun rantai keputusan teknis untuk kaca eksterior gedung tinggi berbasis film tipis TiO2 nano.</p>
   <h4>Poin bahasan</h4><p>Memadukan fasa kristal anatase, ketebalan di bawah 50 nm agar transparan, perlindungan substrat, serta pengujian tahan cuaca jangka panjang. (Cao &amp; Wang, 2011)</p>
@@ -1085,7 +1085,7 @@
   </details>
   <details>
   <summary><h3>B. Kasus 2: Formulasi anoda baterai silikon-grafit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kasus 2: formulasi anoda baterai silikon-grafit.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kasus 2: Formulasi anoda baterai silikon-grafit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kompromi ekspansi volume, ukuran partikel, dan efisiensi siklus pertama pada kendaraan listrik.</p>
   <h4>Poin bahasan</h4><p>Menggunakan persentase terukur nanopartikel silikon (kurang dari 150 nm) dalam komposit silikon-karbon untuk meningkatkan kapasitas tanpa merusak struktur elektroda. (Cao &amp; Wang, 2011)</p>
@@ -1098,7 +1098,7 @@
   </details>
   <details>
   <summary><h3>C. Kasus 3: Nanokomposit nilon-6 untuk suku cadang mesin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kasus 3: nanokomposit nilon-6 untuk suku cadang mesin.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Kasus 3: Nanokomposit nilon-6 untuk suku cadang mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang peningkatan kekakuan dan ketahanan panas penutup mesin otomotif memakai lempung nano.</p>
   <h4>Poin bahasan</h4><p>Memilih modifier organik kompatibel agar pelat lempung terkelupas merata dalam ekstruder tanpa menurunkan ketangguhan impak terlalu tajam. (Vollath, 2013)</p>
@@ -1111,10 +1111,10 @@
   </details>
   <details>
   <summary><h3>D. Daftar periksa kelayakan komersialisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar periksa kelayakan komersialisasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Daftar periksa kelayakan komersialisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan matriks 5 kriteria untuk menilai apakah sebuah inovasi nano siap keluar dari laboratorium.</p>
-  <h4>Poin bahasan</h4><p>Kelima kriteria mencakup keunggulan kinerja nyata, keterulangan batch, keamanan/regulasi, ketersediaan bahan baku, dan rasio biaya-manfaat. (Vollath, 2013)</p>
+  <h4>Poin bahasan</h4><p>Kelima kriteria mencakup keunggulan kinerja nyata, keterulangan batch, keamanan/regulasi, ketersediaan bahan baku, dan rasio biaya-manfaat. (Ashby, 2016; Vollath, 2013)</p>
   <h4>Definisi &amp; notasi</h4><p>TRL = Technology Readiness Level (skala 1 hingga 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Beri skor kualitatif pada setiap kriteria untuk mengidentifikasi titik lemah utama sebelum investasi pabrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Banyak inovasi elektroda atau katalis tertahan di TRL 4 hingga 5 karena gagal menjaga stabilitas atau biaya saat diproduksi 100 kg per batch. Mengapa keunggulan teknis 5% biasanya belum cukup untuk mengganti material industri mapan?</p>
@@ -1124,10 +1124,10 @@
   </details>
   <details>
   <summary><h3>E. Pelajaran dari klaim pemasaran nano berlebihan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pelajaran dari klaim pemasaran nano berlebihan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Pelajaran dari klaim pemasaran nano berlebihan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengasah sikap kritis insinyur terhadap produk konsumen yang memakai label nano tanpa bukti terukur.</p>
-  <h4>Poin bahasan</h4><p>Label nano tidak otomatis menjamin mutu lebih baik apabila tidak disertai data distribusi ukuran, karakterisasi terverifikasi, dan uji kinerja standar. (Vollath, 2013)</p>
+  <h4>Poin bahasan</h4><p>Label nano tidak otomatis menjamin mutu lebih baik apabila tidak disertai data distribusi ukuran, karakterisasi terverifikasi, dan uji kinerja standar. (Callister & Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>Hype cycle; uji verifikasi independen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa klaim produk memakai daftar pertanyaan: apakah benar berdimensi nano, bagaimana dispersinya, dan standar uji apa yang dipakai?</p>
   <h4>Contoh &amp; latihan</h4><p>Sejumlah produk pelapis konsumen mencantumkan kata nano padahal hanya memakai emulsi polimer konvensional tanpa perubahan sifat kuantum atau permukaan nyata. Sebutkan dua data pengujian yang wajib diminta insinyur dari pemasok.</p>
@@ -1142,7 +1142,7 @@
 <p><strong>Catatan:</strong> Meninjau arah riset nanomaterial berkelanjutan, perakitan mandiri, serta komputasi desain material.</p>
   <details>
   <summary><h3>A. Sintesis hijau dan prekursor terbarukan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis hijau dan prekursor terbarukan.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sintesis hijau dan prekursor terbarukan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelajahi pengurangan pelarut beracun serta pemanfaatan ekstrak hayati dan limbah industri sebagai bahan baku.</p>
   <h4>Poin bahasan</h4><p>Sintesis hijau berupaya menurunkan jejak karbon dan bahaya kerja tanpa mengorbankan keseragaman ukuran partikel. (Vollath, 2013)</p>
@@ -1155,7 +1155,7 @@
   </details>
   <details>
   <summary><h3>B. Perakitan mandiri terarah (self-assembly)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perakitan mandiri terarah (self-assembly).</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Perakitan mandiri terarah (self-assembly).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan potensi merakit struktur kompleks 3D secara spontan dari blok penyusun nano.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan gaya antarmolekul, kapiler, dan kimia permukaan memungkinkan penyusunan teratur tanpa mesin litografi mahal. (Cao &amp; Wang, 2011)</p>
@@ -1168,7 +1168,7 @@
   </details>
   <details>
   <summary><h3>C. Material 2D di luar graphene</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada material 2d di luar graphene.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Material 2D di luar graphene.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal keluarga material dua dimensi lain seperti MoS2, h-BN, dan MXene beserta sifat uniknya.</p>
   <h4>Poin bahasan</h4><p>Berbeda dari graphene yang tidak memiliki celah pita alami, MoS2 bersifat semikonduktor sedangkan h-BN merupakan isolator termal konduktif. (Cao &amp; Wang, 2011)</p>
@@ -1181,10 +1181,10 @@
   </details>
   <details>
   <summary><h3>D. Peran simulasi atomistik dan pembelajaran mesin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peran simulasi atomistik dan pembelajaran mesin.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Peran simulasi atomistik dan pembelajaran mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas percepatan penemuan komposisi dan prediksi kestabilan nanomaterial melalui komputasi.</p>
-  <h4>Poin bahasan</h4><p>Simulasi DFT dan dinamika molekuler digabungkan dengan algoritma machine learning untuk menyaring ribuan kandidat sebelum sintesis laboratorium. (Vollath, 2013)</p>
+  <h4>Poin bahasan</h4><p>Simulasi DFT dan dinamika molekuler digabungkan dengan algoritma machine learning untuk menyaring ribuan kandidat sebelum sintesis laboratorium. (Cao & Wang, 2011; Callister & Rethwisch, 2018)</p>
   <h4>Definisi &amp; notasi</h4><p>DFT = Density Functional Theory; MD = Molecular Dynamics.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pahami peran eksperimen sebagai validasi akhir bagi prediksi komputasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Model komputasi membantu mengidentifikasi energi ikat ligan optimal pada permukaan katalis nano tanpa harus menguji ratusan resep secara buta. Mengapa data pelatihan eksperimental bermutu tetap menentukan akurasi model AI?</p>
@@ -1194,7 +1194,7 @@
   </details>
   <details>
   <summary><h3>E. Batas fundamental miniaturisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada batas fundamental miniaturisasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Batas fundamental miniaturisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merenungkan batas fisik ketika fitur material mendekati ukuran satu atau dua atom.</p>
   <h4>Poin bahasan</h4><p>Pada skala sub-nanometer, hukum mekanika klasik benar-benar runtuh dan fluktuasi termal serta cacat tunggal menentukan nasib seluruh perangkat. (Cao &amp; Wang, 2011)</p>
@@ -1212,7 +1212,7 @@
 <p><strong>Catatan:</strong> Menyintesis prinsip dasar material nano dan membangun jembatan ke integrasi komponen makro pada Buku 47.</p>
   <details>
   <summary><h3>A. Sintesis aturan emas rasio SA/V dan kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis aturan emas rasio sa/v dan kuantum.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Sintesis aturan emas rasio SA/V dan kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum kembali mengapa sifat termal, mekanik, optik, magnetik, dan katalitik berubah pada 1 hingga 100 nm.</p>
   <h4>Poin bahasan</h4><p>Rasio SA/V tinggi mendorong perubahan energi permukaan dan katalisis, sedangkan pengurungan kuantum mengubah struktur pita energi elektron. (Cao &amp; Wang, 2011)</p>
@@ -1225,7 +1225,7 @@
   </details>
   <details>
   <summary><h3>B. Peta keputusan pemilihan rute sintesis dan uji</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peta keputusan pemilihan rute sintesis dan uji.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Peta keputusan pemilihan rute sintesis dan uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun panduan ringkas menghubungkan dimensi 0D/1D/2D/3D dengan metode sintesis dan alat karakterisasinya.</p>
   <h4>Poin bahasan</h4><p>Keberhasilan pengembangan nanomaterial menuntut keselarasan antara target morfologi, metode produksi yang dapat diperbesar, dan instrumen penguji yang tepat. (Vollath, 2013)</p>
@@ -1238,7 +1238,7 @@
   </details>
   <details>
   <summary><h3>C. Daftar periksa keselamatan dan regulasi sebelum produksi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar periksa keselamatan dan regulasi sebelum produksi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Daftar periksa keselamatan dan regulasi sebelum produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan aspek K3, potensi ledakan debu, serta kelengkapan data regulasi terverifikasi sejak tahap desain.</p>
   <h4>Poin bahasan</h4><p>Keamanan material nano tidak boleh ditambahkan di akhir proyek melainkan terintegrasi sejak pemilihan bentuk pasokan (suspensi/masterbatch). (Vollath, 2013)</p>
@@ -1251,7 +1251,7 @@
   </details>
   <details>
   <summary><h3>D. Jembatan ke Buku 47: dari nano ke komponen makro</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada jembatan ke buku 47: dari nano ke komponen makro.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Jembatan ke Buku 47: dari nano ke komponen makro.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan konsep material nano menuju aplikasi komponen kritis seperti implan, bilah turbin, dan bantalan rel.</p>
   <h4>Poin bahasan</h4><p>Pada komponen rekayasa nyata, material maju sering menggabungkan struktur mikro-nano dengan paduan logam ruah, pelapis termal, dan standar pengujian ketat. (Callister &amp; Rethwisch, 2018)</p>
@@ -1264,7 +1264,7 @@
   </details>
   <details>
   <summary><h3>E. Evaluasi penguasaan kompetensi Buku 46</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada evaluasi penguasaan kompetensi buku 46.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengkaji batasan teknis dan penerapan nyata dari Evaluasi penguasaan kompetensi Buku 46.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan latihan integratif akhir untuk menguji pemahaman menyeluruh dari definisi hingga produksi massal.</p>
   <h4>Poin bahasan</h4><p>Pembaca diharapkan mampu menganalisis perubahan sifat akibat skala nano, memilih metode sintesis/uji, dan mengevaluasi risiko serta biaya industri. (Vollath, 2013)</p>
@@ -1282,4 +1282,7 @@
 <li>Cao, G., &amp; Wang, Y. (2011). Nanostructures and Nanomaterials: Synthesis, Properties, and Applications (2nd ed.). World Scientific Publishing. ISBN 978-981-4322-50-8.</li>
 <li>Vollath, D. (2013). Nanomaterials: An Introduction to Synthesis, Properties, and Applications (2nd ed.). Wiley-VCH. ISBN 978-3-527-33379-0.</li>
 <li>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). Materials Science and Engineering: An Introduction (10th ed.). Wiley. ISBN 978-1-119-40549-8.</li>
+<li>Ashby, M. F. (2016). Materials Selection in Mechanical Design (5th ed.). Butterworth-Heinemann/Elsevier. ISBN 978-0-08-100599-6.</li>
+<li>ISO/TS 80004-1:2023. Nanotechnologies: Vocabulary, Part 1: Core vocabulary. International Organization for Standardization (ISO).</li>
+<li>OECD (2012-2023). Series on the Safety of Manufactured Nanomaterials (Testing and Assessment Guidelines). Organisation for Economic Co-operation and Development.</li>
 </ul>
