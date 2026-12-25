@@ -994,7 +994,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan arah rambat gelombang (misalnya +z). 2) Pilih arah osilasi medan listrik (misalnya +x → polarisasi linier vertikal/x). 3) Tentukan arah medan magnet menggunakan <strong>B</strong> ∝ k̂ × <strong>E</strong> (ẑ × x̂ = +ŷ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah gelombang radio merambat tepat ke arah timur (+x) dengan medan listrik saat puncak menunjuk ke atas (+z). Menggunakan k̂ × Ê = x̂ × ẑ = −ŷ, medan magnetnya saat itu pasti menunjuk ke arah utara (−y) dengan besar B₀ = E₀/c! Latihan: jika polarisasi gelombang diarahkan vertikal (sumbu z), sebaiknya antena batang penerima diletakkan vertikal atau horizontal agar menangkap sinyal maksimum?</p>
+  <p>Sebuah gelombang radio merambat tepat ke arah timur (+x) dengan medan listrik saat puncak menunjuk ke atas (+z). Menggunakan k̂ × Ê = x̂ × ẑ = −ŷ, medan magnetnya saat itu pasti menunjuk ke arah selatan (−y) dengan besar B₀ = E₀/c! Latihan: jika polarisasi gelombang diarahkan vertikal (sumbu z), sebaiknya antena batang penerima diletakkan vertikal atau horizontal agar menangkap sinyal maksimum?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada gelombang datar sederhana terpolarisasi linier; pembahasan polarisasi elips/melingkar, pelat gelombang, dan optik kristal dibahas pada rumpun Optik.</p>
   <h4>Keterkaitan</h4>
@@ -1220,7 +1220,7 @@
   <h4>Poin bahasan</h4>
   <p>Di sekitar kawat silinder berarus DC dengan hambatan R: medan listrik E mengarah sejajar sumbu kawat (mempertahankan arus); medan magnet B melingkari kawat; perkalian silang S = (E × B)/μ₀ menunjuk <em>secara radial masuk dari udara menuju permukaan kawat</em>! Artinya panas disipasi Joule I²R dipasok oleh medan ruang luar, sedangkan kabel berfungsi sebagai pemandu jalan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daya total masuk melintasi selimut kawat panjang L dan jari-jari a: P = S · (2π a L) = E · I = V · I = I² R.</p>
+  <p>Daya total masuk melintasi selimut kawat panjang L dan jari-jari a: P = S · (2π a L) = (E · L) · I = V · I = I² R.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Lukis arah E sepanjang kawat dari kutub + ke −. 2) Lukis arah B melingkari kawat memakai kaidah tangan kanan. 3) Arahkan jari kanan dari E ke B → ibu jari menunjuk masuk lurus ke dalam dinding kawat!</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1361,7 +1361,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa apakah ukuran perangkat jauh lebih kecil daripada panjang gelombang λ = c/f. 2) Jika ya, gunakan model rangkaian induksi (L, M, hukum Kirchhoff). 3) Untuk detail penurunan ggl gerak dan arus eddy, rujuk ke rumpun Magnetostatika dan Induksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada transformator listrik PLN frekuensi f = 50 Hz (λ ≈ 6.000 km), ukuran kumparan hanya ~0,5 m sehingga pendekatan kuasi-statis induksi sangat tepat. Sebuah induktor L = 0,2 H yang dialiri arus I = 5 A menyimpan energi magnetik U = ½ (0,2)(5)² = 2,5 J. Latihan: mengapa arus listrik pada kumparan motor besar tidak boleh diputus seketika dengan sakelar biasa tanpa peredam percikan?</p>
+  <p>Pada transformator daya frekuensi f = 60 Hz (λ ≈ 5.000 km), ukuran kumparan hanya ~0,5 m sehingga pendekatan kuasi-statis induksi sangat tepat. Sebuah induktor L = 0,2 H yang dialiri arus I = 5 A menyimpan energi magnetik U = ½ (0,2)(5)² = 2,5 J. Latihan: mengapa arus listrik pada kumparan motor besar tidak boleh diputus seketika dengan sakelar biasa tanpa peredam percikan?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami penurunan rangkaian RLC, impedansi kompleks AC, atau arus eddy kuantitatif (cakupan Bidang 04 Kelistrikan dan rumpun Induksi).</p>
   <h4>Keterkaitan</h4>
@@ -1454,7 +1454,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung kedalaman kulit δ pada frekuensi operasi f. 2) Bandingkan δ terhadap jari-jari kawat r. 3) Jika δ ≪ r, ketahuilah bahwa hanya lapisan kulit tipis di permukaan luar kawat yang efektif menghantarkan arus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk tembaga (σ ≈ 5,96 × 10⁷ S/m, μ ≈ μ₀): pada frekuensi daya listrik f = 50 Hz, kedalaman kulitnya δ ≈ 9,2 mm (hampir seluruh penampang kabel rumah dipakai). Namun pada frekuensi Wi-Fi f = 2,4 GHz, δ menyusut menjadi hanya ≈ 1,3 μm! Itulah sebabnya antena dan waveguide frekuensi tinggi sering cukup dilapisi perak/emas amat tipis. Latihan: bagaimana perubahan kedalaman kulit bila frekuensi AC dinaikkan 4 kali lipat?</p>
+  <p>Untuk tembaga (σ ≈ 5,96 × 10⁷ S/m, μ ≈ μ₀): pada frekuensi radio AM f = 1 MHz, kedalaman kulitnya δ ≈ 65,2 μm (jauh lebih tipis dari tebal kawat tembaga biasa). Bahkan pada radar X-band f = 10 GHz, δ menyusut menjadi hanya ≈ 0,65 μm! Itulah sebabnya antena dan waveguide frekuensi tinggi sering cukup dilapisi perak/emas amat tipis. Latihan: bagaimana perubahan kedalaman kulit bila frekuensi AC dinaikkan 4 kali lipat?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memperkenalkan konsep fisis efek kulit dan waveguide; penyelesaian mode TE/TM dalam rongga persegi/silinder dibahas pada rumpun Gelombang EM.</p>
   <h4>Keterkaitan</h4>
@@ -1755,7 +1755,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan frekuensi kerja f [Hz]. 2) Hitung panjang gelombang λ = c/f. 3) Bagi dua untuk memperoleh panjang fisik dipol L ≈ λ/2 (dengan faktor pemendekan praktis ~0,95 akibat efek ujung kawat).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung panjang fisik ideal antena dipol untuk siaran radio FM pada f = 100 MHz: λ = 3,00 m → L = λ/2 = 1,50 m. Bandingkan dengan antena Wi-Fi pada f = 2,4 GHz: λ = 12,5 cm → L = 6,25 cm! Inilah sebabnya antena router Wi-Fi pendek dan antena ponsel 5G muat tersembunyi di dalam bingkai bodi perangkat. Latihan: hitung panjang dipol ideal untuk gelombang radio AM pada frekuensi 1 MHz (1.000 kHz) dan jelaskan mengapa ponsel tak mungkin memakai antena dipol λ/2 untuk radio AM.</p>
+  <p>Hitung panjang fisik ideal antena dipol untuk siaran radio FM pada f = 100 MHz: λ = 3,00 m → L = λ/2 = 1,50 m. Bandingkan dengan antena pita seluler 4G/LTE f = 1,8 GHz: λ = 16,66 cm → L = 8,33 cm! Inilah sebabnya antena router Wi-Fi pendek dan antena ponsel 5G muat tersembunyi di dalam bingkai bodi perangkat. Latihan: hitung panjang dipol ideal untuk gelombang radio AM pada frekuensi 1 MHz (1.000 kHz) dan jelaskan mengapa ponsel tak mungkin memakai antena dipol λ/2 untuk radio AM.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep radiasi dipol sederhana; teori larik antena (array factor) dan matriks hamburan S-parameter berada di Bidang 04 Kelistrikan.</p>
   <h4>Keterkaitan</h4>
@@ -1825,7 +1825,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rincian koreksi relativitas umum 38 μs/hari pada GPS dibahas pada cabang Astrofisika/Relativitas (Buku 52).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas kelajuan kausalitas c (Bab 5B) dengan teknologi navigasi harian. Sumber: NIST/CODATA (2022) & Revisi SI (2019), μ₀ = 1,25663706127(20)×10⁻⁶ N·A⁻², ε₀ = 8,8541878188(14)×10⁻¹² F·m⁻¹, c = 299.792.458 m/s, e = 1,602176634×10⁻¹⁹ C, https://physics.nist.gov/cgi-bin/cuu/Value?mu0.</p>
+  <p>Menghubungkan batas kelajuan kausalitas c (Bab 5B) dengan teknologi navigasi harian. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735; NIST/CODATA (2022) & Revisi SI (2019), μ₀ = 1,25663706127(20)×10⁻⁶ N·A⁻², ε₀ = 8,8541878188(14)×10⁻¹² F·m⁻¹, c = 299.792.458 m/s, e = 1,602176634×10⁻¹⁹ C, https://physics.nist.gov/cgi-bin/cuu/Value?mu0.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap sinyal GPS dikirim oleh ponsel ke satelit; penerima GPS di ponsel bersifat sepenuhnya <em>pasif</em> (hanya mendengarkan siaran waktu dari satelit).</p>
   </details>
@@ -1847,7 +1847,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan terbatas pada dasar fisika energi foton; rincian batas regulasi dosis medis dan SAR diatur lembaga kesehatan internasional (Ranah Bidang 05 Kedokteran).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bab telekomunikasi dengan literasi sains praktis berakar pada peta spektrum Bab 10C. Sumber: NIST/CODATA (2022) & Revisi SI (2019), μ₀ = 1,25663706127(20)×10⁻⁶ N·A⁻², ε₀ = 8,8541878188(14)×10⁻¹² F·m⁻¹, c = 299.792.458 m/s, e = 1,602176634×10⁻¹⁹ C, https://physics.nist.gov/cgi-bin/cuu/Value?mu0.</p>
+  <p>Menutup bab telekomunikasi dengan literasi sains praktis berakar pada peta spektrum Bab 10C. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735; NIST/CODATA (2022) & Revisi SI (2019), μ₀ = 1,25663706127(20)×10⁻⁶ N·A⁻², ε₀ = 8,8541878188(14)×10⁻¹² F·m⁻¹, c = 299.792.458 m/s, e = 1,602176634×10⁻¹⁹ C, https://physics.nist.gov/cgi-bin/cuu/Value?mu0.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan kata 'radiasi' elektromagnetik pada Wi-Fi atau radio dengan 'radiasi nuklir pengion' seperti sinar gamma.</p>
   </details>
@@ -1940,7 +1940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada prinsip fisika elektromagnetik; protokol klinis dan diagnosis medis sepenuhnya berada di ranah Bidang 05 Kedokteran.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan magnetostatika (B₀), gelombang radio (RF), induksi Faraday (deteksi sinyal), dan analisis skala medan (Bab 6E) dalam satu alat nyata! Sumber: NIST/CODATA (2022) & Revisi SI (2019), μ₀ = 1,25663706127(20)×10⁻⁶ N·A⁻², ε₀ = 8,8541878188(14)×10⁻¹² F·m⁻¹, c = 299.792.458 m/s, e = 1,602176634×10⁻¹⁹ C, https://physics.nist.gov/cgi-bin/cuu/Value?mu0.</p>
+  <p>Menyatukan magnetostatika (B₀), gelombang radio (RF), induksi Faraday (deteksi sinyal), dan analisis skala medan (Bab 6E) dalam satu alat nyata! Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics, 5th ed., Cambridge University Press, ISBN 978-1-009-39775-9, doi:10.1017/9781009397735; NIST/CODATA (2022), shielded proton gyromagnetic ratio γ'p/(2π) = 42,57638543(17) MHz·T⁻¹, https://physics.nist.gov/cgi-bin/cuu/Value?gammappbar.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap mesin MRI menggunakan sinar-X berbahaya seperti CT scan; seluruh sinyal MRI berada di pita radio non-pengion.</p>
   </details>
