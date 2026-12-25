@@ -10,8 +10,8 @@
   <li>Callister, W. D., dan Rethwisch, D. G. (2020). Materials Science and Engineering: An Introduction (Edisi ke-10). Hoboken: John Wiley &amp; Sons.</li>
   <li>Dieter, G. E. (1986). Mechanical Metallurgy (Edisi ke-3). New York: McGraw-Hill.</li>
   <li>Courtney, T. H. (2000). Mechanical Behavior of Materials (Edisi ke-2). Long Grove: Waveland Press.</li>
-  <li>Watanabe, J., Shindo, J., Murakami, Y., Adachi, T., dan Miyar, K. (1974). Temper Embrittlement of 2.25Cr-1Mo Pressure Vessel Steel. ASME 29th Petroleum Mechanical Engineering Conference, Dallas.</li>
-  <li>Bruscato, R. M. (1987). Embrittlement Factors for Estimating Temper Embrittlement in 2.25Cr-1Mo, 3.5Ni-1.75Cr-0.5Mo-0.1V and 3.5Ni Steels. ASTM Conference, Miami.</li>
+  <li>Watanabe, J., Shindo, J., Murakami, Y., Adachi, T., dan Miyano, K. (1974). Temper Embrittlement of 2.25Cr-1Mo Pressure Vessel Steel. ASME 29th Petroleum Mechanical Engineering Conference, Dallas.</li>
+  <li>Bruscato, R. (1970). Temper Embrittlement and Creep Embrittlement of 2.25Cr-1Mo Shielded Metal-Arc Weld Deposits. Welding Journal, 49(4), 148s-156s.</li>
 </ul>
 
 <h2>Daftar Bab Buku 31</h2>
@@ -47,7 +47,7 @@
   <p><strong>Catatan:</strong> Mengklasifikasikan ancaman fasa rapuh, segregasi batas butir, temper embrittlement, dan pertumbuhan butir abnormal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan mekanisme penggetasan yang didorong presipitasi senyawa intermetalik dari yang didorong segregasi atom pengotor. (API, 2020).</p>
+  <p>Membedakan mekanisme penggetasan yang didorong presipitasi senyawa intermetalik dari yang didorong segregasi atom pengotor. (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fasa intermetalik rapuh (sigma, Laves, chi) merusak ketangguhan melalui kisi kristal kompleks yang sulit tergelincir.</li>
@@ -155,7 +155,7 @@
   <p><strong>Catatan:</strong> Menjelaskan paradoks industri: peralatan yang beroperasi aman bertahun-tahun tiba-tiba retak saat didinginkan untuk pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa efek penggetasan fasa sigma dan temper embrittlement paling berbahaya pada temperatur ruang. (API, 2020).</p>
+  <p>Menjelaskan mengapa efek penggetasan fasa sigma dan temper embrittlement paling berbahaya pada temperatur ruang. (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pada temperatur operasi tinggi (misalnya 450 atau 700 derajat C), baja masih berada jauh di atas DBTT-nya sehingga tetap cukup ulet.</li>
@@ -187,11 +187,11 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa kisi kristal tetragonal sigma dengan 30 atom per sel satuan menolak gerak dislokasi secara ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi komposisi tipikal, sifat mekanis keras-rapuh, dan rentang temperatur pembentukan fasa sigma. (API, 2020).</p>
+  <p>Mengidentifikasi komposisi tipikal, sifat mekanis keras-rapuh, dan rentang temperatur pembentukan fasa sigma. (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fasa sigma (struktur tetragonal kompleks D8_b) berisi 30 atom per sel satuan.</li>
-    <li>Komposisi tipikal mendekati Fe-Cr (sekitar 40-50% Fe dan 45-55% Cr), sering diperkaya Mo dan Si.</li>
+    <li>Komposisi tipikal fasa sigma biner Fe-Cr ideal mendekati 40-50% Fe dan 45-55% Cr; pada baja tahan karat dupleks/austenitik komersial kaya Mo, kadar Cr umumnya berada di sekitar 30-45% dengan pengayaan Mo 7-10% serta sedikit Si.</li>
     <li>Sifat sangat keras dan rapuh (kekerasan dapat melampaui 700-900 HV) dengan keuletan mendekati nol di suhu ruang.</li>
     <li>Rentang temperatur pembentukan utama: sekitar 540 sampai 955 derajat C (puncak laju di ~800-850 derajat C).</li>
     <li>Ketiadaan sistem gelincir sederhana membuat sigma langsung retak saat menerima tegangan lokal.</li>
@@ -214,7 +214,7 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa baja tahan karat dupleks dan logam las berferit jauh lebih cepat membentuk sigma daripada baja austenitik murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membandingkan laju difusi Cr/Mo dan kelarutan elemen pembentuk sigma pada ferit (BCC) terhadap austenit (FCC). (API, 2020).</p>
+  <p>Membandingkan laju difusi Cr/Mo dan kelarutan elemen pembentuk sigma pada ferit (BCC) terhadap austenit (FCC). (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Struktur BCC ferit lebih terbuka sehingga difusi Cr dan Mo sekitar 100 kali lebih cepat daripada dalam austenit FCC.</li>
@@ -295,7 +295,7 @@
   <p><strong>Catatan:</strong> Menyinggung secara ringkas efek sekunder fasa sigma berupa terbentuknya zona miskin Cr dan Mo di sekitarnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa ketahanan korosi sumuran (pitting) menurun bersamaan dengan hilangnya ketangguhan. (API, 2020).</p>
+  <p>Menjelaskan mengapa ketahanan korosi sumuran (pitting) menurun bersamaan dengan hilangnya ketangguhan. (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karena sigma kaya Cr (~30-45%) dan Mo (~7-10%), matriks di sekeliling partikel sigma terkuras kedua elemen tersebut.</li>
@@ -354,7 +354,7 @@
   <p><strong>Catatan:</strong> Menjelaskan kemunculan fasa chi berstruktur BCC kompleks yang sering mendahului sigma pada baja kaya Mo.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan ciri visual, komposisi, dan kecepatan nukleasi fasa chi terhadap sigma di SEM-BSE. (API, 2020).</p>
+  <p>Membedakan ciri visual, komposisi, dan kecepatan nukleasi fasa chi terhadap sigma di SEM-BSE. (API, 2020, RP 571 seksi terkait).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fasa chi (struktur kubik kompleks A12) sangat kaya molibdenum (lebih tinggi kadar Mo-nya dibanding sigma).</li>
@@ -657,7 +657,7 @@
   <p>Mengira pemanasan lebih panas selalu menumpuk pengotor lebih banyak di batas butir; secara kesetimbangan justru suhu rendah yang memperkaya batas butir.</p>
   </details>
   <details>
-  <summary><h3>C. Mekanisme pelemahan ikatan kimia (em-brittlement) oleh P, S, dan Sb</h3></summary>
+  <summary><h3>C. Mekanisme pelemahan ikatan kimia (embrittlement) oleh P, S, dan Sb</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan pada tingkat elektronik mengapa atom metaloid merobek kekuatan kohesi atom besi tetangga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -828,7 +828,7 @@
   <p><strong>Catatan:</strong> Menguraikan bagaimana industri mensimulasikan puluhan tahun layanan hanya dalam beberapa hari laboratorium.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan prinsip prosedur uji pendinginan bertahap (step cooling) untuk memverifikasi ketahanan TE baja baru. (Bruscato, 1987).</p>
+  <p>Menjelaskan prinsip prosedur uji pendinginan bertahap (step cooling) untuk memverifikasi ketahanan TE baja baru. (Bruscato, 1970).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Baja Cr-Mo keluaran pra-1970an umumnya memiliki J lebih dari 200-300 karena teknologi pemurnian lama.</li>
@@ -928,7 +928,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan operasional bertahap: naikkan tekanan hingga maksimal 20% desain saat suhu dinding rendah, panaskan reaktor secara merata melampaui MPT, baru kemudian naikkan tekanan menuju 100% operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: reaktor hidroproses buatan tahun 1972 dengan nilai J = 310 diizinkan mencapai tekanan penuh hanya setelah suhu dinding baja melampaui 121 derajat C sesuai hasil analisis MPT. Latihan: jelaskan mengapa risiko patah getas tertinggi sering muncul saat uji hidrostatik pasca-perbaikan.</p>
+  <p>Contoh: apabila hasil evaluasi memperkirakan DBTT akhir reaktor hidroproses tua naik ke +80 derajat C dan digunakan margin keselamatan +41 derajat C, maka batas MPT menjadi 80 + 41 = 121 derajat C sebelum tekanan penuh diizinkan. Latihan: jelaskan mengapa risiko patah getas tertinggi sering muncul saat uji hidrostatik pasca-perbaikan.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan rinci faktor intensitas tegangan cacat permukaan mengikuti API 579.</p>
   <h4>Keterkaitan</h4>
@@ -968,7 +968,7 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa logam las hampir selalu menjadi titik terlemah kerentanan TE pada bejana tekan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menganalisis pengaruh fluks las, kadar Si/Mn, dan pengotor kawat terhadap kenaikan nilai X-bar. (Bruscato, 1987).</p>
+  <p>Menganalisis pengaruh fluks las, kadar Si/Mn, dan pengotor kawat terhadap kenaikan nilai X-bar. (Bruscato, 1970).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fluks pengelasan busur terendam (SAW) sering membawa pengotor Mn, Si, dan P ekstra ke dalam kawah las.</li>
@@ -1321,7 +1321,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur verifikasi: siapkan pemolesan cermin (1 mikrometer atau 0,25 mikrometer), lakukan etsa selektif ringan terlebih dahulu, lalu amati pada perbesaran 500x sampai 1000x di minimal 10 bidang pandang acak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel baja dupleks 2205 yang dietas elektrolitik NaOH 10% langsung menampakkan bintik cokelat sigma tajam di batas alfa/gamma sehingga fraksi luasnya dapat dihitung cepat. Latihan: sebutkan mengapa satu kali pemotretan perbesaran 100x sering melewatkan fasa chi dan sigma tahap awal.</p>
+  <p>Contoh: sampel baja dupleks 2205 yang dietsa elektrolitik NaOH 10% langsung menampakkan bintik cokelat sigma tajam di batas alfa/gamma sehingga fraksi luasnya dapat dihitung cepat. Latihan: sebutkan mengapa satu kali pemotretan perbesaran 100x sering melewatkan fasa chi dan sigma tahap awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan prosedur standar ASTM E407 atau E562.</p>
   <h4>Keterkaitan</h4>
@@ -1906,7 +1906,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>J-factor (% berat), X-bar (ppm), konversi 1% = 10.000 ppm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi: cek satu per satu satuan tiap angka input sebelum mengalikan; kesalahan satuan 100 kali lipat langsung terlihat dari hasil tak masuk akal.</p>
+  <p>Rumus: J = (Si + Mn)(P + Sn) x 10^4 (seluruh unsur dalam % berat) dan X-bar = (10 P + 5 Sb + 4 Sn + As) / 100 (seluruh unsur dalam ppm). Langkah verifikasi: cek satu per satu satuan tiap angka input sebelum mengalikan; kesalahan satuan 100 kali lipat langsung terlihat dari hasil tak masuk akal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Soal: pelat baja 2,25Cr-1Mo memiliki Si = 0,15%, Mn = 0,45%, P = 0,009%, dan Sn = 0,005%. Deposit lasnya memiliki P = 90 ppm, Sb = 15 ppm, Sn = 50 ppm, dan As = 40 ppm. Hitung J-factor dan X-bar serta evaluasi terhadap batas J kurang dari 100 dan X-bar kurang dari 15 ppm. Pembahasan: J = (0,15 + 0,45)(0,009 + 0,005) x 10.000 = 0,60 x 0,014 x 10.000 = 84 (lulus). X-bar = (900 + 75 + 200 + 40)/100 = 12,15 ppm (lulus). Latihan: hitung ulang X-bar apabila kadar P las naik menjadi 140 ppm.</p>
   <h4>Batas Cakupan</h4>
@@ -2201,7 +2201,7 @@
   <p><strong>Catatan:</strong> Menjelaskan bahwa mencampur banyak unsur dalam proporsi tinggi tidak otomatis bebas dari fasa sigma atau Laves.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguraikan kriteria parameter fisika (VALENCE electron concentration VEC) untuk memprediksi stabilitas FCC/BCC vs fasa rapuh. (Porter dkk., 2009).</p>
+  <p>Menguraikan kriteria parameter fisika (valence electron concentration, VEC) untuk memprediksi stabilitas FCC/BCC vs fasa rapuh. (Porter dkk., 2009).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>HEA (seperti CoCrFeMnNi) awalnya diharap tetap berupa larutan padat tunggal berkat entropi pencampuran tinggi.</li>
@@ -2215,7 +2215,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan saringan awal VEC: hitung rata-rata tertimbang elektron valensi unsur; nilai lebih besar dari 8 cenderung stabil FCC ulet, nilai di bawah 6,87 cenderung BCC, sedangkan rentang menengah rawan fasa TCP/sigma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paduan Cantor (CoCrFeMnNi) yang berstruktur FCC tunggal pasca-homogenisasi ternyata mulai menumbuhkan fasa sigma kaya Cr saat ditahan ratusan jam pada 700 derajat C. Latihan: jelaskan mengapa menguji kestabilan HEA hanya selama 1 jam belum cukup membuktikan bebas fasa rapuh.</p>
+  <p>Contoh: paduan Cantor (CoCrFeMnNi) memiliki nilai VEC rata-rata = (9 + 6 + 8 + 7 + 10) / 5 = 8,0 tepat di batas bawah FCC ulet; meski tampak FCC tunggal pasca-homogenisasi, penahanan ratusan jam pada 700 derajat C tetap memicu tumbuhnya fasa sigma kaya Cr. Latihan: jelaskan mengapa menguji kestabilan HEA hanya selama 1 jam belum cukup membuktikan bebas fasa rapuh.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas detail sintesis mekanis HEA.</p>
   <h4>Keterkaitan</h4>
@@ -2484,10 +2484,10 @@
   <p>Membedakan rentang suhu, penyebab utama, dampak mekanis dominan, dan cara pencegahan terbaik. (API, 2020).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sigma: 540-955 derajat C, paduan tinggi Cr-Mo (terutama dupleks), impak jatuh drastis, cegah dengan celup air cepat &amp; imbangan Cr/Ni/N.</li>
-    <li>Laves: 550-750 derajat C, baja 9-12%Cr/W/Nb, pengurasan elemen creep &amp; rongga, cegah dengan kontrol suhu &amp; komposisi.</li>
-    <li>TE: 375-575 derajat C, baja Cr-Mo berpengotor P/Sn/Sb/Si, DBTT naik tajam saat shutdown, cegah dengan J kurang dari 100 &amp; X-bar kurang dari 15 ppm.</li>
-    <li>AGG: dekat suhu pelarutan dispersoid T_GC, butir dupleks/raksasa, Hall-Petch jatuh &amp; DBTT naik, cegah dengan Nb/Ti dan jendela suhu aman.</li>
+    <li>Sigma (skala mikro, fasa intermetalik): butuh pelarutan ulang ~1050-1100 derajat C dan celup air cepat untuk pulih.</li>
+    <li>Laves (skala mikro, pengurasan W/Mo): degradasi merangkak bersifat kumulatif; dicegah melalui kontrol suhu dan komposisi.</li>
+    <li>TE (skala atomik, ko-segregasi): reversibel melalui de-embrittling 600-650 derajat C diikuti pendinginan cepat.</li>
+    <li>AGG (skala makro, butir raksasa): dipulihkan hanya melalui siklus normalisasi ulang atau deformasi panas diikuti rekristalisasi.</li>
     <li>Pemulihan: sigma butuh solution anneal ~1080 C; TE pulih di 620 C + pendinginan cepat; alfa' pulih di 550-600 C.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
