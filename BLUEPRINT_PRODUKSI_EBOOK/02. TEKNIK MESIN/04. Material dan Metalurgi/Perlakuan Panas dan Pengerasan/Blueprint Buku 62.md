@@ -265,7 +265,7 @@
     <li>Partikel sementit membesar dan membulat (<em>coalescence/spheroidization</em>) untuk menurunkan energi antarmuka.</li>
     <li>Kerapatan dislokasi turun drastis melalui pemulihan dan rekristalisasi parsial matriks ferit.</li>
     <li>Kekuatan dan kekerasan turun kontinu, sementara ketangguhan impak mencapai puncaknya.</li>
-    <li>Pada baja berunsur Cr, Mo, V, W, muncul presipitasi karbida paduan halus (<em>secondary hardening</em>, Bab 12).</li>
+    <li>Pada baja berunsur Cr, Mo, V, W, muncul presipitasi karbida paduan halus (<em>secondary hardening</em>, Bab 10).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mekanisme pengkasaran membuat jarak antar partikel karbida ($\lambda$) makin lebar sehingga dislokasi lebih mudah bergerak ($\tau \propto 1/\lambda$).</p>
@@ -351,7 +351,7 @@
     <li>Temper terlalu singkat menyisakan tegangan tinggi di inti yang memicu retak saat digerinda.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan aman durasi temper rendah: $t_s \ge \max(90\text{ menit},\; 2{,}4\,d_e\text{ menit})$.</p>
+  <p>Aturan aman durasi temper rendah: $t_s \ge \max(90\text{ menit},\; 2{,}4\,d_e\text{ menit})$, dengan $d_e$ adalah tebal atau diameter efektif komponen (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi waktu inti mencapai suhu <code>180 °C</code> dengan termokopel beban pada balok cetakan tebal sebelum mulai menghitung mundur <em>soak</em>.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2410,10 +2410,10 @@
 </details>
 <details>
 <summary><h3>D. Checklist Akhir Penutupan Siklus Quench & Temper</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Merangkum sepuluh poin penguncian mutu sejak keluar dari tangki quench hingga barang dikirim. Batas: Tidak mencakup pengujian kelelahan komponen akhir.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Merangkum lima poin penguncian mutu sejak keluar dari tangki quench hingga barang dikirim. Batas: Tidak mencakup pengujian kelelahan komponen akhir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Merangkum sepuluh poin penguncian mutu sejak keluar dari tangki quench hingga barang dikirim.</p>
+  <p>Merangkum lima poin penguncian mutu sejak keluar dari tangki quench hingga barang dikirim.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jeda pasca-<em>quench</em> ke <em>temper</em> singkat (<code>&lt;= 1-2 jam</code>) dan benda bersih dari tetesan oli berlebih.</li>
