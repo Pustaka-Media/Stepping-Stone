@@ -136,11 +136,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan Rosenthal pelat tebal (3D): $$t_{8/5} = \frac{HI}{2\pi k} \left(\frac{1}{500 - T_0} - \frac{1}{800 - T_0}\right)$$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan $HI = 1{,}0\text{ kJ/mm}$, $k = 0{,}028\text{ kJ/(mm}\cdot\text{s}\cdot\text{K)}$, dan $T_0 = 20\text{ }^\circ\text{C}$: $t_{8/5} = \frac{1{,}0}{2\pi(0{,}028)}(1/480 - 1/780) \approx 5{,}68 \times 0{,}000801 \approx 4{,}55\text{ s}$ (cepat!). Latihan: bagaimana arah perubahan $t_{8/5}$ jika $T_0$ dinaikkan ke $150\text{ }^\circ\text{C}$? Jawaban: naik signifikan (melambat menjadi sekitar 8–9 detik).</p>
+  <p>Dengan $HI = 1{,}0\text{ kJ/mm}$, $k = 0{,}028\text{ kJ/(mm}\cdot\text{s}\cdot\text{K)}$, dan $T_0 = 20\text{ }^\circ\text{C}$: $t_{8/5} = \frac{1{,}0}{2\pi(0{,}028)}(1/480 - 1/780) \approx 5{,}68 \times 0{,}000801 \approx 4{,}55\text{ s}$ (cepat!). Latihan: bagaimana arah perubahan $t_{8/5}$ jika $T_0$ dinaikkan ke $150\text{ }^\circ\text{C}$? Jawaban: naik signifikan (melambat menjadi sekitar 7,5 detik).</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus untuk pelat tebal 3D; bentuk 2D memakai kuadrat $HI$.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan langsung pada analisis CCT Bab 2 dan <em>preheat</em> Bab 11. [Rujukan: Easterling (1992), Bab 1; Kou (2020), Bab 16]</p>
+  <p>Digunakan langsung pada analisis CCT Bab 2 dan <em>preheat</em> Bab 8. [Rujukan: Easterling (1992), Bab 1; Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengukur suhu pendinginan di luar rentang 800–500 °C saat memetakan kurva CCT baja.</p>
 </details>
@@ -152,10 +152,10 @@
   <p>Memetakan alur belajar dari dasar termal dan transformasi fasa menuju sub-zona HAZ, retak dingin, retak panas, hingga strategi pencegahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Termal las & CCT (Bab 1–2), sub-zona HAZ (Bab 3–4), transformasi fasa cepat (Bab 5–6).</li>
-    <li>Ekuivalen karbon (Bab 7), retak dingin/HIC (Bab 8–9), tegangan sisa & kekangan (Bab 10).</li>
-    <li>Dasar <em>preheat</em> (Bab 11), retak panas (Bab 12), dasar PWHT (Bab 13).</li>
-    <li>Pengujian, kasus industri, ringkasan, dan latihan akhir (Bab 14–18).</li>
+    <li>Termal las & CCT (Bab 1–2), sub-zona HAZ (Bab 3), transformasi fasa baja (Bab 4).</li>
+    <li>Ekuivalen karbon (Bab 5), retak dingin/HIC (Bab 6), tegangan sisa & kekangan (Bab 7).</li>
+    <li>Dasar <em>preheat</em> (Bab 8), retak panas (Bab 9), PWHT & <em>temper bead</em> (Bab 10).</li>
+    <li>Pengujian (Bab 11), studi kasus baja (Bab 12), investigasi (Bab 13), multi-lapis (Bab 14), dilusi (Bab 15), baja tahan karat & cacat non-retak (Bab 16), ringkasan (Bab 17), glosarium (Bab 18).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Seluruh analisis metalurgi pengelasan menghubungkan tiga sudut segitiga: masukan panas ($HI, T_0$), komposisi kimia baja ($CE, P_{cm}$), dan kondisi mekanik/lingkungan (kekangan dan hidrogen).</p>
@@ -248,7 +248,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rumus 2D berlaku saat tebal pelat jauh di bawah ketebalan kritis.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi rumus 3D Bab 1.E untuk perencanaan <em>preheat</em> Bab 11. [Rujukan: Easterling (1992), Bab 1]</p>
+  <p>Melengkapi rumus 3D Bab 1.E untuk perencanaan <em>preheat</em> Bab 8. [Rujukan: Easterling (1992), Bab 1]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus pelat tebal 3D pada pengelasan pelat tipis 4 mm sehingga $t_{8/5}$ terhitung terlalu cepat.</p>
 </details>
@@ -300,7 +300,7 @@
   <h4>Batas Cakupan</h4>
   <p>Kekerasan puncak aktual dipengaruhi pula oleh ukuran butir austenit dan penguraian <em>self-tempering</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari batas ekuivalen karbon pada Bab 7 dan retak dingin Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Mendasari batas ekuivalen karbon pada Bab 5 dan retak dingin Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan $HI$ setinggi mungkin demi menghindari martensit tanpa menyadari ketangguhan impak CGHAZ ikut anjlok.</p>
 </details>
@@ -330,7 +330,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rekayasa baja ber-TiN khusus tahan pertumbuhan butir.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fokus utama analisis retak hidrogen pada Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Menjadi fokus utama analisis retak hidrogen pada Bab 6. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji sifat mekanik las hanya pada logam las tengah tanpa menyertakan takik Charpy di batas fusi/CGHAZ.</p>
 </details>
@@ -356,7 +356,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memodelkan tumpang tindih termal 3D antar-lintasan las.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar teknik <em>temper bead welding</em> pada Bab 13. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
+  <p>Menjadi dasar teknik <em>temper bead welding</em> pada Bab 10.C. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira seluruh bagian HAZ bersifat getas; kenyataannya FGHAZ sering lebih tangguh daripada logam induk.</p>
 </details>
@@ -414,7 +414,7 @@
 </details>
 <details>
 <summary><h3>E. Zona Campuran Sebagian (PMZ) dan Batas Fusi</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Memperkenalkan zona tipis <em>Partially Melted Zone</em> tepat di antara logam las cair dan CGHAZ tempat peleburan batas butir dapat terjadi. Batas: Diulas lebih lanjut pada Bab 12 (<em>Retak Panas</em>).</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Memperkenalkan zona tipis <em>Partially Melted Zone</em> tepat di antara logam las cair dan CGHAZ tempat peleburan batas butir dapat terjadi. Batas: Diulas lebih lanjut pada Bab 9 (<em>Retak Panas</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memperkenalkan zona tipis <em>Partially Melted Zone</em> tepat di antara logam las cair dan CGHAZ tempat peleburan batas butir dapat terjadi.</p>
@@ -432,9 +432,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada baja tahan karat austenitik atau paduan nikel, peleburan batas butir kaya sulfur/niobium di PMZ merupakan penyebab umum retak mikro tepat di tepi manik las. Latihan: apa perbedaan suhu puncak PMZ dibanding CGHAZ? Jawaban: PMZ sedikit melampaui <em>solidus</em> (sebagian mencair), sedangkan CGHAZ tetap 100% padat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Diulas lebih lanjut pada Bab 12 (<em>Retak Panas</em>).</p>
+  <p>Diulas lebih lanjut pada Bab 9 (<em>Retak Panas</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan antara Bab 3 (<em>HAZ</em>) dan Bab 12 (<em>Liquation Cracking</em>). [Rujukan: Kou (2020), Bab 12 & 16]</p>
+  <p>Menjadi jembatan antara Bab 3 (<em>HAZ</em>) dan Bab 9 (<em>Liquation Cracking</em>). [Rujukan: Kou (2020), Bab 9 & 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap batas fusi hanya merupakan garis geometris tanpa ketebalan dan tanpa risiko peleburan selektif batas butir.</p>
 </details>
@@ -542,7 +542,7 @@
   <h4>Batas Cakupan</h4>
   <p>Valid untuk baja karbon hingga baja paduan rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kunci utama kerentanan retak dingin pada Bab 8. [Rujukan: Callister & Rethwisch (2018), Bab 10; Kou (2020), Bab 16]</p>
+  <p>Menentukan suhu awal pembentukan martensit yang menjadi prasyarat analisis kerentanan retak dingin pada Bab 6. [Rujukan: Callister & Rethwisch (2018), Bab 10; Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira mempertahankan baja di bawah $M_s$ tanpa menurunkan suhu tetap menambah jumlah martensit seiring waktu.</p>
 </details>
@@ -568,7 +568,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan PWHT formal pada struktur bejana tekan wajib temper.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 4.D ke dasar <em>preheat</em> Bab 11. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
+  <p>Menghubungkan Bab 4.D ke dasar <em>preheat</em> Bab 8. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengguyur air dingin langsung ke sambungan las panas (<em>quenching</em> paksa) yang langsung menghilangkan kesempatan <em>self-tempering</em>.</p>
 </details>
@@ -598,7 +598,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak akurat untuk baja tahan karat atau baja paduan sangat tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Input langsung pada estimasi suhu <em>preheat</em> Bab 11. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Input langsung pada estimasi suhu <em>preheat</em> Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai mampu las suatu baja paduan hanya dari nilai persen karbon ($C$) tunggal tanpa menghitung unsur paduan lain.</p>
 </details>
@@ -624,7 +624,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk rentang komposisi terbatas ($C \le 0{,}22\%$, $\text{Mn} \le 1{,}6\%$).</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan dalam diagram <em>zone classification</em> AWS D1.1 pada Bab 11. [Rujukan: Kou (2020), Bab 16]</p>
+  <p>Digunakan dalam diagram <em>zone classification</em> AWS D1.1 pada Bab 8. [Rujukan: Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan langsung angka $P_{cm}$ (0,20) dengan ambang batas $CE_{\text{IIW}}$ (0,40) seolah keduanya berada pada skala yang sama.</p>
 </details>
@@ -676,7 +676,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>lamellar tearing</em> akibat inklusi MnS pipih secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5 dengan retak panas Bab 12. [Rujukan: Kou (2020), Bab 12 & 16]</p>
+  <p>Menghubungkan Bab 5 dengan retak panas Bab 9. [Rujukan: Kou (2020), Bab 9 & 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca sertifikat material hanya untuk memeriksa nilai kekuatan tarik tanpa memverifikasi kadar C, Mn, S, P, dan CE.</p>
 </details>
@@ -698,11 +698,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan hitung: salin angka wt% dari MTC -> hitung CE sesuai standar proyek -> periksa ketebalan pelat dan tipe sambungan -> tetapkan level hidrogen dan <em>preheat</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misal baja $C = 0{,}17\%$, $\text{Si} = 0{,}35\%$, $\text{Mn} = 1{,}35\%$, $\text{Cr} = 0{,}10\%$, $\text{Mo} = 0{,}02\%$, $\text{Ni} = 0{,}15\%$, $\text{Cu} = 0{,}10\%$, $\text{V} = 0{,}04\%$: $CE_{\text{IIW}} = 0{,}17 + 0{,}225 + 0{,}032 + 0{,}017 = 0{,}444\%$; $\text{CET} = 0{,}17 + 0{,}137 + 0{,}010 + 0{,}004 = 0{,}321\%$. Latihan: masuk kategori <em>weldability</em> mana nilai $CE_{\text{IIW}} = 0{,}444\%$? Jawaban: kategori waspada (0,40–0,45%), disarankan elektrode <em>low-hydrogen</em> dan <em>preheat</em> terukur pada pelat tebal.</p>
+  <p>Misal baja $C = 0{,}17\%$, $\text{Si} = 0{,}35\%$, $\text{Mn} = 1{,}35\%$, $\text{Cr} = 0{,}10\%$, $\text{Mo} = 0{,}02\%$, $\text{Ni} = 0{,}15\%$, $\text{Cu} = 0{,}10\%$, $\text{V} = 0{,}04\%$: $CE_{\text{IIW}} = 0{,}17 + 0{,}225 + 0{,}032 + 0{,}017 = 0{,}444\%$; $\text{CET} = 0{,}17 + 0{,}137 + 0{,}010 + 0{,}004 = 0{,}321\%$; serta $P_{cm} = 0{,}17 + 0{,}35/30 + (1{,}35+0{,}10+0{,}10)/20 + 0{,}15/60 + 0{,}02/15 + 0{,}04/10 = 0{,}267\%$ (asumsi $B = 0\%$). Latihan: masuk kategori <em>weldability</em> mana nilai $CE_{\text{IIW}} = 0{,}444\%$? Jawaban: kategori waspada (0,40–0,45%), disarankan elektrode <em>low-hydrogen</em> dan <em>preheat</em> terukur pada pelat tebal.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum mempertimbangkan tingkat kekangan sambungan (<em>joint restraint</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori Bab 5 dengan retak dingin Bab 6–8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Menghubungkan teori Bab 5 dengan retak dingin Bab 6 (retak dingin), Bab 7 (tegangan sisa), dan Bab 8 (<em>preheat</em>). [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan perbedaan antara <em>heat analysis</em> (rata-rata leburan) dan <em>product analysis</em> (pelat nyata) di area segregasi.</p>
 </details>
@@ -732,7 +732,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas retak dingin pada pengelasan paduan non-fero.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi tema sentral Bab 6–8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Menjadi tema sentral Bab 6 (retak dingin), Bab 7 (tegangan sisa), dan Bab 8 (<em>preheat</em>). [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya melakukan inspeksi visual sesaat setelah las selesai tanpa menunggu jeda inspeksi tertunda 24–48 jam.</p>
 </details>
@@ -758,7 +758,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan difusi hidrogen tiga dimensi di sekitar ujung retak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan alasan teknis <em>post-heat hydrogen bake-out</em> pada Bab 11. [Rujukan: Kou (2020), Bab 16]</p>
+  <p>Menjelaskan alasan teknis <em>post-heat hydrogen bake-out</em> pada Bab 8. [Rujukan: Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengirim bejana tekan baja paduan langsung ke tahap pengecatan tepat setelah selesai pengelasan.</p>
 </details>
@@ -784,7 +784,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur pengujian merkuri atau gas kromatografi ISO 3690.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi parameter wajib dalam perhitungan <em>preheat</em> Bab 11. [Rujukan: Kou (2020), Bab 16; Easterling (1992)]</p>
+  <p>Menjadi parameter wajib dalam perhitungan <em>preheat</em> Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992)]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan elektrode <em>low-hydrogen</em> E7018 langsung dari kotak karton yang terbuka di ruang basah tanpa dipanggang (<em>baking</em>) ulang.</p>
 </details>
@@ -810,7 +810,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik pemindaian Phased Array UT.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi bahasan pengujian NDT Bab 14. [Rujukan: Kou (2020), Bab 16]</p>
+  <p>Melengkapi bahasan pengujian NDT Bab 11.E. [Rujukan: Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira hasil <em>liquid penetrant</em> (PT) bersih menjamin sambungan las bebas <em>underbead crack</em>.</p>
 </details>
@@ -1273,7 +1273,7 @@
   <p>Memanaskan PWHT melampaui suhu <em>tempering</em> pabrik pada baja Q&T sehingga kekuatan luluh struktur anjlok di bawah batas desain.</p>
 </details>
 <details>
-<summary><h3>B. Risiko Penggetasan Temper dan Reheat Cracking</h3></summary>
+<summary><h3>B. Risiko Penggetasan Temper (Temper Embrittlement) Saat PWHT</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 10.B: Memperingatkan dua efek samping negatif yang dapat muncul jika PWHT dilakukan pada rentang suhu atau baja paduan yang kurang tepat. Batas: Tidak menurunkan parameter indeks Bruscato ($J$-factor) lengkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2078,10 +2078,10 @@
 </details>
 <details>
 <summary><h3>B. Sensitisasi dan Korosi Batas Butir (Intergranular Corrosion)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Menguraikan mekanisme pengendapan kromium karbida ($\\text{Cr}_{23}\\text{C}_6$) di batas butir HAZ baja tahan karat austenitik pada rentang $500\text{--}850\,^\circ\text{C}$. Batas: Tidak membahas uji ASTM A262 Practice A–F secara rinci.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Menguraikan mekanisme pengendapan kromium karbida ($\text{Cr}_{23}\text{C}_6$) di batas butir HAZ baja tahan karat austenitik pada rentang $500\text{--}850\,^\circ\text{C}$. Batas: Tidak membahas uji ASTM A262 Practice A–F secara rinci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguraikan mekanisme pengendapan kromium karbida ($\\text{Cr}_{23}\\text{C}_6$) di batas butir HAZ baja tahan karat austenitik pada rentang $500\text{--}850\,^\circ\text{C}$.</p>
+  <p>Menguraikan mekanisme pengendapan kromium karbida ($\text{Cr}_{23}\text{C}_6$) di batas butir HAZ baja tahan karat austenitik pada rentang $500\text{--}850\,^\circ\text{C}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mekanisme penipisan kromium (<em>chromium depletion</em>) di dekat batas butir saat pendinginan lambat.</li>
@@ -2092,7 +2092,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sensitisasi terjadi ketika kromium berdifusi membentuk karbida di batas butir sehingga wilayah di sebelahnya kekurangan Cr (di bawah sekitar $12\%$ massa) dan kehilangan lapisan pasif tahan karat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Reaksi pengendapan: $23\\text{Cr} + 6\\text{C} \rightarrow \\text{Cr}_{23}\\text{C}_6$ pada jendela suhu $500\text{--}850\,^\circ\text{C}$ (tergantung kadar C dan waktu tahan).</p>
+  <p>Reaksi pengendapan: $23\text{Cr} + 6\text{C} \rightarrow \text{Cr}_{23}\text{C}_6$ pada jendela suhu $500\text{--}850\,^\circ\text{C}$ (tergantung kadar C dan waktu tahan).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pipa 304 standar yang dilas dengan <em>heat input</em> tinggi untuk fluida asam mengalami korosi tajam tepat beberapa milimeter dari tepi las (<em>weld decay</em>). Latihan: sebutkan dua cara memilih material agar terhindar dari sensitisasi. Jawaban: gunakan <em>L-grade</em> (304L/316L) atau <em>stabilized grade</em> (321/347).</p>
   <h4>Batas Cakupan</h4>
@@ -2146,7 +2146,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konsep energi batas butir: tegangan sisa hanya dapat mengendur melalui deformasi plastis mikro; jika dalam butir kaku, seluruh regangan menumpuk di batas butir hingga retak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bejana tekan baja $2.25\\text{Cr}-1\\text{Mo}-0.25\\text{V}$ yang tampak bebas retak setelah pengelasan justru menunjukkan retak halus di batas butir CGHAZ setelah siklus PWHT. Latihan: pada sub-zona HAZ mana <em>reheat cracking</em> paling sering terjadi? Jawaban: di CGHAZ (<em>Coarse-Grained HAZ</em>).</p>
+  <p>Bejana tekan baja $2.25\text{Cr}-1\text{Mo}-0.25\text{V}$ yang tampak bebas retak setelah pengelasan justru menunjukkan retak halus di batas butir CGHAZ setelah siklus PWHT. Latihan: pada sub-zona HAZ mana <em>reheat cracking</em> paling sering terjadi? Jawaban: di CGHAZ (<em>Coarse-Grained HAZ</em>).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan numerik laju mulur batas butir.</p>
   <h4>Keterkaitan</h4>
@@ -2438,7 +2438,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menguasai HAZ dan retak dingin (Buku 32), <em>hardenability</em> (Buku 33), serta teori baja karbon–paduan (Buku 34) membentuk fondasi utuh metalurgi fisik terapan bagi insinyur teknik mesin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur belajar seri: trasformasi las (Buku 32) -> kedalaman pengerasan/Jominy (Buku 33) -> seleksi kelas baja (Buku 34).</p>
+  <p>Alur belajar seri: transformasi las (Buku 32) -> kedalaman pengerasan/Jominy (Buku 33) -> seleksi kelas baja (Buku 34).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada Buku 33 berikutnya, pembaca akan melihat bagaimana uji Jominy mengukur secara kuantitatif pengaruh unsur paduan yang sama (Mn, Cr, Mo, B) terhadap kedalaman pengerasan saat <em>quenching</em>. Latihan: sebutkan perbedaan utama antara <em>hardness</em> (kekerasan puncak) dan <em>hardenability</em> (kemampuan mengeras dalam). Jawaban: <em>hardness</em> ditentukan oleh kadar karbon, sedangkan <em>hardenability</em> ditentukan oleh unsur paduan dan ukuran butir.</p>
   <h4>Batas Cakupan</h4>
