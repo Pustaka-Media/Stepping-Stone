@@ -1076,7 +1076,7 @@
   <h4>Poin bahasan</h4><p>Open-circuit voltage (V_oc), short-circuit current (I_sc), larangan mencabut konektor MC4 saat berbeban (arcing under load), rapid shutdown.</p>
   <h4>Definisi &amp; notasi</h4><p>Prinsip koreksi tegangan suhu dingin: V_oc,max = V_oc,STC × [1 + β_V × (T_min − 25°C)], di mana β_V negatif (tegangan naik saat suhu panel turun).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur kerja aman PV: (1) matikan inverter/beban AC dan pastikan arus string mendekati 0 A menggunakan clamp meter DC sebelum membuka konektor; (2) dilarang mencabut MC4 saat arus beban masih mengalir; (3) tutup modul dengan terpal buram tebal bila isolasi gelap diperlukan; (4) gunakan perkakas khusus pelepas konektor non-konduktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: String 16 panel PV dengan V_oc,STC = 45 V menghasilkan 720 V DC terbuka — dan bisa melebihi 780 V DC pada pagi hari yang dingin! Mencabut konektor saat berbeban 10 A akan memicu busur DC berkepanjangan yang melelehkan plastik konektor. Latihan: Hitung V_oc untuk string 14 panel (V_oc = 42 V, β = -0,003/°C) pada suhu 10°C. Sumber: NFPA 70E-2024 Art. 390 (PV); IEC 62548.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: String 16 panel PV dengan V_oc,STC = 45 V menghasilkan 720 V DC terbuka — dan bisa melebihi 780 V DC pada pagi hari yang dingin! Mencabut konektor saat berbeban 10 A akan memicu busur DC berkepanjangan yang melelehkan plastik konektor. Latihan: Hitung V_oc untuk string 14 panel (V_oc = 42 V, β = -0,003/°C) pada suhu 10°C. Sumber: NFPA 70E-2024 Art. 130; NFPA 70 (NEC) Art. 690; IEC 62548.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada keselamatan kerja bertegangan PV; tidak membahas perhitungan desain kapasitas pembangkit surya.</p>
   <h4>Keterkaitan</h4><p>Mendukung checklist penilaian risiko pekerjaan di atap (PTW ketinggian + EEWP).</p>
   <h4>Kesalahan umum</h4><p>Mengira memutus sakelar AC di ruang panel bawah membuat kabel DC dari atap panel surya menjadi tidak bertegangan.</p>
@@ -1104,7 +1104,7 @@
   <h4>Poin bahasan</h4><p>Written discharge procedure, verifikasi arus nol pada PV/DC link, deteksi kebocoran elektrolit/suhu sel berlebih, barikade area gas/percikan.</p>
   <h4>Definisi &amp; notasi</h4><p>Komponen wajib lampiran DC EEWP: V_oc/V_string max, I_sc potensial, Metode pelepasan muatan, Waktu tunggu minimum, dan Pengendalian gas/termal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan penerbitan: (1) tentukan jenis sumber DC (baterai/PV/kapasitor); (2) lampirkan lembar prosedur discharge atau isolasi gelap; (3) lakukan job briefing terkait larangan busur DC dan jalur evakuasi; (4) verifikasi tegangan sisa setelah proses selesai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum penggantian papan driver IGBT inverter 300 kW, teknisi mengisi lampiran DC dengan waktu tunggu 10 menit, resistor bleed 1 kΩ berinsulasi, dan target tegangan sisa di bawah 24 V DC sebelum tangan melintasi RAB. Latihan: Rancang 5 baris checklist tambahan khusus sistem PV/baterai untuk formulir EEWP perusahaan. Sumber: NFPA 70E-2024 Art. 320 &amp; 390.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum penggantian papan driver IGBT inverter 300 kW, teknisi mengisi lampiran DC dengan waktu tunggu 10 menit, resistor bleed 1 kΩ berinsulasi, dan target tegangan sisa di bawah 24 V DC sebelum tangan melintasi RAB. Latihan: Rancang 5 baris checklist tambahan khusus sistem PV/baterai untuk formulir EEWP perusahaan. Sumber: NFPA 70E-2024 Art. 130, 320, &amp; 360; IEC 62548.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada addendum prosedur EEWP untuk sistem DC fasilitas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi arsitektur formulir EEWP Bab 3 Subbab A.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan formulir EEWP AC murni tanpa mencatat potensi tegangan naik V_oc PV atau muatan residu kapasitor.</p>
@@ -1442,7 +1442,7 @@
   <h4>Poin bahasan</h4><p>Skenario: motor pompa pendingin trip acak saat beban puncak; tegangan 400 V AC 3-fasa; tugas awal = ukur arus beban &amp; tegangan antar-fasa.</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter batas lapangan: tegangan 400 V AC (baris 151–750 V) dengan LAB tetap = 1,07 m (bulatkan 1,1 m); RAB = 0,30 m; multimeter minimum CAT III 600 V.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah penyelesaian: (1) verifikasi pengecualian 130.2(B)(3) (murni diagnostik oleh Qualified Person, tanpa bongkar terminal); (2) susun JSP dan job briefing termasuk penempatan attendant; (3) pasang barikade 1,1 m, gunakan clamp meter &amp; probe ≤ 4 mm dengan sarung Class 00; (4) jika ditemukan kontaktor gosong, HENTIKAN dan jadwalkan shutdown ESWC untuk penggantian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Hasil pengukuran L1=402 V, L2=399 V, L3=375 V (ketidakseimbangan 6,2%), menandakan masalah koneksi di kontaktor hulu. Karena perbaikan fisik bukan diagnostik, pekerjaan digeser ke status ESWC (LOTO penuh). Latihan: Susun 4 langkah tindakan lanjutan bila ditemukan arus L3 melonjak 2× nominal. Sumber: integrasi NFPA 70E-2024 Art. 130.2(B)(3) &amp; 130.4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Hasil pengukuran L1=402 V, L2=399 V, L3=375 V (ketidakseimbangan 4,34% (berdasarkan standar NEMA/IEEE: maks |V_i − V_avg| / V_avg × 100%, dengan V_avg = 392 V dan deviasi maks 17 V; deviasi terhadap nominal 400 V sebesar 6,25%)), menandakan masalah koneksi di kontaktor hulu. Karena perbaikan fisik bukan diagnostik, pekerjaan digeser ke status ESWC (LOTO penuh). Latihan: Susun 4 langkah tindakan lanjutan bila ditemukan arus L3 melonjak 2× nominal. Sumber: integrasi NFPA 70E-2024 Art. 130.2(B)(3) &amp; 130.4.</p>
   <h4>Batas Cakupan</h4><p>Kasus sintetis operasional untuk pelatihan; tidak menggantikan data label energi insiden nyata fasilitas Anda.</p>
   <h4>Keterkaitan</h4><p>Mempraktikkan gabungan Bab 2, 3, 4, 5, 6, dan 10 dalam satu alur.</p>
   <h4>Kesalahan umum</h4><p>Langsung membongkar dan mengganti kontaktor yang dicurigai rusak saat panel masih bertegangan.</p>
@@ -1585,7 +1585,7 @@
 <details>
 <summary><strong>Daftar Pustaka dan Standar Acuan Primer</strong></summary>
 <ol>
-  <li>National Fire Protection Association (NFPA). (2024). <em>NFPA 70E: Standard for Electrical Safety in the Workplace</em> (2024 Edition) — khususnya Pasal 100, 110.2–110.6, 120.5, 130.1–130.7, 320, 390, dan Tabel 130.4(E)(a).</li>
+  <li>National Fire Protection Association (NFPA). (2024). <em>NFPA 70E: Standard for Electrical Safety in the Workplace</em> (2024 Edition) — khususnya Pasal 100, 110.2–110.6, 120.5, 130.1–130.7, 320, 360, dan Tabel 130.4(E)(a).</li>
   <li>Occupational Safety and Health Administration (OSHA). <em>29 CFR 1910.332–1910.335: Electrical Safety-Related Work Practices</em> dan <em>29 CFR 1926.1408: Power Line Safety (Cranes &amp; Derricks)</em>.</li>
   <li>International Electrotechnical Commission (IEC). (2018). <em>IEC 60900:2018 (Ed. 4.0) — Live working: Hand tools for use up to 1 000 V a.c. and 1 500 V d.c.</em></li>
   <li>ASTM International. (2026). <em>ASTM F1505-16(2026) — Standard Specification for Insulated and Insulating Hand Tools</em>.</li>
