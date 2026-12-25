@@ -64,7 +64,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Cocokkan proses dengan ukuran benda, toleransi dimensi, dan ketebalan target. 2. Untuk baut presisi berulir halus, gunakan electroplating tipis; untuk balok jembatan tebal, gunakan HDG.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rangka menara telekomunikasi menggunakan HDG sesuai ISO 1461:2022 (tebal rata-rata ≥ 85 μm untuk baja di atas 6 mm), sedangkan baut mesin dalam ruang memakai electroplating seng tipis (~8–12 μm) agar ulir tidak macet. Latihan: Jelaskan perbedaan utama antara meletakkan lapisan logam asing (plating) dan mengubah oksida substrat sendiri (anodizing).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas proses pelapisan vakum PVD/CVD atau semprot termal (thermal spray).</p>
-  <h4>Keterkaitan</h4><p>Menjadi peta jalan menuju Bab 3–13.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peta jalan menuju Bab 3–14 (serta aplikasi dan sintesis Bab 15–18).</p>
   <h4>Kesalahan umum</h4><p>Memilih HDG tebal 85 μm untuk komponen poros bantalan berpresisi mikrometer tanpa memperhitungkan toleransi ulir/dimensi.</p>
   </details>
   <details>
@@ -142,7 +142,7 @@
   <p><strong>Catatan:</strong> Fakta klasik mengejutkan: di atas 60 °C, seng justru berubah menjadi lebih mulia daripada baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan risiko pembalikan polaritas potensial seng terhadap baja pada air tawar bersuhu di atas ~60 °C.</p>
-  <h4>Poin bahasan</h4><p>Pada kondisi tertentu di dalam air tawar panas (sekitar 60–70 °C) dengan kimia air bikarbonat/oksigen tertentu, potensial pasangan seng–baja dapat berbalik sehingga lapisan seng tidak lagi menjadi anoda korban melainkan menjadi katoda yang memicu korosi pitting tajam pada baja yang terbuka (Callister &amp; Rethwisch, 2018, §17,7).</p>
+  <h4>Poin bahasan</h4><p>Pada kondisi tertentu di dalam air tawar panas (sekitar 60–70 °C) dengan kimia air bikarbonat/oksigen tertentu, potensial pasangan seng–baja dapat berbalik sehingga lapisan seng tidak lagi menjadi anoda korban melainkan menjadi katoda yang memicu korosi pitting tajam pada baja yang terbuka (Callister &amp; Rethwisch, 2018, §17.7).</p>
   <h4>Definisi &amp; notasi</h4><p>Pembalikan polaritas (polarity reversal) ~60 °C; batas suhu tangki air panas galvanis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hindari memakai pipa atau tangki galvanis tanpa pelapis internal untuk sirkulasi air panas kontinu di atas 60 °C. 2. Alihkan ke tembaga, baja tahan karat (316/444), atau tangki ber-enamel/cat epoksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa air panas domestik berbahan baja galvanis sering mengalami kebocoran pitting lebih cepat daripada pipa air dinginnya akibat pembalikan polaritas seng. Latihan: Sebutkan satu alternatif material pipa yang lebih aman untuk jalur air panas kontinu 75 °C.</p>
@@ -969,7 +969,7 @@
   <p><strong>Catatan:</strong> Logam struktural paling ringan namun paling mudah mengalami korosi galvanik ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan tantangan pelapisan magnesium dan peran konversi bebas krom serta anodizing PEO/MAO.</p>
-  <h4>Poin bahasan</h4><p>Magnesium memiliki potensial paling negatif di antara logam struktural rekayasa sehingga sangat rentan terhadap korosi cepat bila terkena air garam atau menyentuh logam lain. Perlindungannya mengandalkan konversi kimia khusus atau oksidasi elektrolitik plasma (PEO/MAO) diikuti lapisan cat penyegel (Callister &amp; Rethwisch, 2018, §17,7).</p>
+  <h4>Poin bahasan</h4><p>Magnesium memiliki potensial paling negatif di antara logam struktural rekayasa sehingga sangat rentan terhadap korosi cepat bila terkena air garam atau menyentuh logam lain. Perlindungannya mengandalkan konversi kimia khusus atau oksidasi elektrolitik plasma (PEO/MAO) diikuti lapisan cat penyegel (Callister &amp; Rethwisch, 2018, §17.7).</p>
   <h4>Definisi &amp; notasi</h4><p>Oksidasi elektrolitik plasma (PEO/MAO); isolasi galvanik ketat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jangan membiarkan magnesium telanjang bersentuhan dengan baut baja atau aluminium di area lembap. 2. Selalu tutup lapisan konversi/PEO dengan cat organik pelindung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rangka bodi kamera dan komponen ringan kendaraan dari paduan magnesium selalu dilapisi konversi/PEO lalu dicat agar tahan terhadap keringat tangan dan kelembapan. Latihan: Mengapa baut baja biasa yang dipasang langsung pada blok mesin magnesium berisiko memicu korosi parah di sekitar lubang baut?</p>
@@ -1135,8 +1135,8 @@
   <p><strong>Catatan:</strong> Menghindari tragedi patah getas hidrogen sekaligus menjaga ketahanan karat 10 tahun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pilihan zinc-flake, mechanical plating, dan zinc electroplating + baking untuk baut berkekuatan tinggi.</p>
-  <h4>Poin bahasan</h4><p>Baut kelas 10.9 dan 12.9 sangat peka terhadap penggetasan hidrogen. Pilihan paling andal adalah zinc-flake dip-spin (bebas hidrogen, tahan garam tinggi) atau mechanical plating. Jika electroplating tetap dipilih untuk kelas 8,8/10.9, baking segera 190–220 °C wajib dicatat dan diverifikasi pada sertifikat pengiriman (Callister &amp; Rethwisch, 2018, §17.9).</p>
-  <h4>Definisi &amp; notasi</h4><p>Baut kelas 8,8, 10.9, 12.9; bebas hidrogen.</p>
+  <h4>Poin bahasan</h4><p>Baut kelas 10.9 dan 12.9 sangat peka terhadap penggetasan hidrogen. Pilihan paling andal adalah zinc-flake dip-spin (bebas hidrogen, tahan garam tinggi) atau mechanical plating. Jika electroplating tetap dipilih untuk kelas 8.8/10.9, baking segera 190–220 °C wajib dicatat dan diverifikasi pada sertifikat pengiriman (Callister &amp; Rethwisch, 2018, §17.9).</p>
+  <h4>Definisi &amp; notasi</h4><p>Baut kelas 8.8, 10.9, 12.9; bebas hidrogen.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cek kelas kekuatan baut pada spesifikasi proyek. 2. Hindari electroplating tanpa baking untuk baut ≥ 10.9.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Produsen otomotif global mewajibkan lapisan zinc-flake dengan topcoat pengatur gesekan pada baut suspensi agar torsi pengencangan seragam dan bebas patah hidrogen. Latihan: Mengapa kontrol koefisien gesek ulir juga penting pada pelapisan baut struktural?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar torsi pengencangan baut EN 14399.</p>
@@ -1254,7 +1254,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi ketujuh butir pada tahap desain akhir. 2. Pastikan bengkel penerima memahami persyaratan baking dan masking tertulis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memeriksa butir (3) dan (5) menyelamatkan pabrik dari risiko ledakan pipa tertutup di bak seng dan risiko baut suspensi patah getas akibat hidrogen. Latihan: Terapkan ketujuh butir checklist tersebut pada komponen poros piston hidrolik berlapis hard chrome.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan rencana inspeksi dan pengujian (ITP) proyek.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh kaidah desain praktis Bab 4–12.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh kaidah desain praktis Bab 4–17.</p>
   <h4>Kesalahan umum</h4><p>Menyerahkan rincian baking pelepas hidrogen secara lisan tanpa dicantumkan di dokumen pemesanan.</p>
   </details>
   <details>
@@ -1267,7 +1267,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan lingkungan dan beban tiap produk. 2. Pilih proses pelapisan dengan biaya siklus hidup optimal. 3. Tulis standar penerimaan terukur.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Produk 2 (baut 10.9), mengganti electroplating seng biasa dengan zinc-flake dip-spin sekaligus menyelesaikan dua masalah: ketahanan korosi jauh lebih tinggi dan bebas risiko penggetasan hidrogen. Latihan: Pilih solusi pelapisan paling tepat untuk bingkai jendela aluminium di dekat pantai beserta tahap penutup wajibnya.</p>
   <h4>Batas Cakupan</h4><p>Hanya bersifat panduan pengantar; standar spesifik industri wajib diikuti.</p>
-  <h4>Keterkaitan</h4><p>Menyintesis keseluruhan isi Bab 1–13.</p>
+  <h4>Keterkaitan</h4><p>Menyintesis keseluruhan isi Bab 1–17.</p>
   <h4>Kesalahan umum</h4><p>Memilih proses termurah di atas kertas tanpa menghitung risiko kegagalan dini dan biaya penggantian.</p>
   </details>
   <details>
