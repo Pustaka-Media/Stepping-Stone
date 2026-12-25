@@ -67,7 +67,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan nilai tarik sesaat dari kemampuan tahan beban jangka panjang polimer.</p>
   <h4>Poin bahasan</h4>
-  <p>Kekuatan tarik dan modulus elastis plastik biasanya diukur menggunakan <strong>ASTM D638-22</strong> (spesimen dumbel tebal ≤ 14 mm) [S3], sedangkan kekakuan lentur memakai <strong>ASTM D790</strong> atau <strong>ISO 178</strong> [S4]. Sifat polimer sangat dipengaruhi suhu, kecepatan tarik, dan kondisi kelembapan — sehingga satu angka datasheet saja tidak cukup untuk desain struktural [S1] [S3].</p>
+  <p>Kekuatan tarik dan modulus elastis plastik biasanya diukur menggunakan <strong>ASTM D638-22</strong> (spesimen dumbel tebal ≤ 14 mm) [S3], sedangkan kekakuan lentur memakai <strong>ASTM D790</strong> [S5] atau <strong>ISO 178</strong> [S6]. Sifat polimer sangat dipengaruhi suhu, kecepatan tarik, dan kondisi kelembapan — sehingga satu angka datasheet saja tidak cukup untuk desain struktural [S1] [S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>UTS σ_u (MPa); modulus elastisitas E (GPa); elongation at break ε_b (%); HDT (°C pada 1,8 MPa atau 0,45 MPa).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -134,7 +134,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Orientasi cepat aplikasi; enam keluarga resin utama Buku 74.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan peta awal ini sebagai pengingat intuitif sebelum menghitung sifat rinci di Bab 10–14.</p>
+  <p>Prosedur pencocokan 3 langkah: (1) periksa batas suhu kerja kontinu (di bawah 80 °C, 80–150 °C, atau di atas 150 °C), (2) petakan paparan fluida/air/UV (lembap → cek POM/PEEK; keton/ester → hindari PC), (3) cocokkan mode beban (bentur → PC; gesekan kering → POM/PA; suhu ekstrem → PEEK/PI) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat meninjau satu unit mesin fotokopi, Anda dapat menemukan keempat resin sekaligus: casing luar ABS, roda gigi presisi POM-C, braket struktural PA66-GF30, dan bushing roll pemanas berbahan PEEK atau PI [S1]. Latihan: sebutkan dua jenis plastik dari peta tersebut yang paling cocok untuk penutup lampu pelindung bening berketahanan bentur tinggi (PC).</p>
   <h4>Batas Cakupan</h4>
@@ -1702,7 +1702,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tanyakan 3 hal saat menginvestigasi retak PC/ABS: (1) cairan/uap apa yang pernah menyentuh? (2) adakah tegangan baut/press-fit berlebih? (3) kapan retak muncul (sering tertunda berhari-hari)?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam investigasi kegagalan lapangan, bila empat lensa instrumen PC retak seragam di sekitar lubang pengencang dengan pola garis paralel buram (crazing) tanpa tanda peregangan plastis, langkah diagnosis pertama ialah memverifikasi torsi pengencangan baut dan mengaudit seluruh bahan kimia pembersih/pelumas di sekitar unit — bukan langsung menyalahkan batch resin [S1, Bab 20]. Latihan: sebutkan dua tindakan korektif langsung (hilangkan cairan agresif / ganti ke grade tahan kimia seperti POM/PBT dan turunkan torsi baut).</p>
+  <p>Dalam investigasi kegagalan lapangan, bila mangkuk transparan filter udara pneumatik (air-line bowl) atau rumah alat medis berbahan PC tiba-tiba berkabut dan pecah memanjang tepat setelah prosedur pembersihan servis, langkah diagnosis forensik pertama ialah mengaudit bahan semprot disinfektan/pelarut serta uap oli kompresor yang berkontak dengan dinding bertegangan dalam — bukan langsung menyalahkan batch resin [S1, Bab 20]. Latihan: sebutkan dua tindakan korektif langsung (hilangkan cairan agresif / ganti ke grade tahan kimia seperti POM/PBT dan turunkan torsi baut).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik fraktografi mikroskopi elektron penuh (Buku 51–52).</p>
   <h4>Keterkaitan</h4>
@@ -1806,7 +1806,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang uji validasi singkat untuk komponen plastik kritis sebelum produksi massal.</p>
   <h4>Poin bahasan</h4>
-  <p>Data datasheet diperoleh dari spesimen standar mulus (seperti dumbel <strong>ASTM D638-22</strong> atau lentur <strong>ASTM D790/ISO 178</strong>) tanpa weld line, sudut tajam, atau tegangan sisa kompleks [S3] [S4]. Oleh sebab itu komponen nyata tetap wajib diuji fungsi (uji jatuh, uji siklus klik, uji torsi baut, dan perendaman fluida) pada suhu kerja terburuk [S1].</p>
+  <p>Data datasheet diperoleh dari spesimen standar mulus (seperti dumbel <strong>ASTM D638-22</strong> [S3], lentur <strong>ASTM D790</strong> [S5] atau <strong>ISO 178</strong> [S6], serta serapan air <strong>ASTM D570</strong> [S4]) tanpa weld line, sudut tajam, atau tegangan sisa kompleks [S3] [S4]. Oleh sebab itu komponen nyata tetap wajib diuji fungsi (uji jatuh, uji siklus klik, uji torsi baut, dan perendaman fluida) pada suhu kerja terburuk [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>ASTM D638-22; ASTM D790/ISO 178; ASTM D570; uji fungsional part jadi.</p>
   <h4>Rumus &amp; prosedur</h4>
