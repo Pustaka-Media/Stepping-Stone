@@ -29,7 +29,7 @@
   <h4>Tujuan</h4><p>Memvisualisasikan pembentukan lengkung medan listrik tertutup yang merambat menjauh dari sumber dengan laju $c$.</p>
   <h4>Poin bahasan</h4><p>Evolusi kuarter-periode ($t = 0, T/4, T/2, 3T/4, T$) sepasang muatan $\pm q(t)$ pada sumbu $z$; perubahan arah arus di pusat; titik balik percepatan; pembentukan simpul medan tertutup yang bebas dari muatan sumber.</p>
   <h4>Definisi &amp; notasi</h4><p>Laju cahaya vakum $c = 299.792.458\text{ m s}^{-1}$ (eksak, CODATA 2022); periode osilasi $T = 2\pi/\omega$; panjang gelombang $\lambda = cT = 2\pi c/\omega$; momen dipole listrik $p(t)=q(t)d$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penelusuran garis medan: (1) tetapkan simpangan dipole $z_{\pm}(t) = \pm (d/2)\cos(\omega t)$; (2) catat bahwa informasi perubahan posisi menyebar dengan radius muka gelombang $r = ct$; (3) sambungkan garis medan di luar $r = ct$ dengan garis yang baru dipicu di dekat $r \ll \lambda$; (4) identifikasi daerah pembengkokan (*kink*) sebagai pulsa medan transversal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur penelusuran garis medan: (1) tetapkan simpangan dipole $z_{\pm}(t) = \pm (d/2)\cos(\omega t)$; (2) catat bahwa informasi perubahan posisi menyebar dengan radius muka gelombang $r = ct$; (3) sambungkan garis medan di luar $r = ct$ dengan garis yang baru dipicu di dekat $r \ll \lambda$; (4) identifikasi daerah pembengkokan (<em>kink</em>) sebagai pulsa medan transversal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk osilator pada $f = 300\text{ MHz}$, periode $T = 3,333\text{ ns}$ dan panjang gelombang $\lambda = c/f = 0,999\text{ m}$. Pada $t = T/4 = 0,833\text{ ns}$, muka gangguan pertama mencapai $r = 0,250\text{ m}$. Latihan: Hitung radius muka gelombang setelah $1,5$ periode untuk pemancar radio AM $f = 1,00\text{ MHz}$.</p>
   <h4>Batas Cakupan</h4><p>Uraian bersifat kualitatif-kinematis untuk membangun intuisi sebelum penurunan analitik dari potensial terlambat pada Bab 2 dan Bab 4.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Subbab 1.A dengan parameter dimensi skala sumber–gelombang pada Subbab 1.C. Sumber: [Balanis2016] Balanis (2016).</p>
@@ -59,7 +59,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Hitung $\eta_0 = \sqrt{\mu_0/\varepsilon_0} = \mu_0 c$ dari nilai CODATA 2022: $(1,25663706127 \times 10^{-6})(299.792.458) = 376,730313\text{ }\Omega$. Latihan: Verifikasi bahwa $\nabla\cdot(\nabla\times\tilde{\mathbf{B}})=0$ menghasilkan persamaan kontinuitas $\nabla\cdot\tilde{\mathbf{J}} = i\omega\tilde{\rho}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan ulang persamaan Maxwell dari eksperimen Coulomb/Ampère/Faraday maupun membandingkannya dengan satuan Gaussian/cgs secara penuh.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi notasi untuk potensial terlambat pada Bab 2 dan seluruh perhitungan fasor pada Bab 4–12. Sumber: [Jackson1998] Jackson (1998).</p>
-  <h4>Kesalahan umum</h4><p>Mencampur tanda $e^{-i\omega t}$ dengan faktor propagasi $e^{-ikr}$, yang tanpa sengaja merepresentasikan gelombang datang (*advanced wave*) alih-alih gelombang keluar (*retarded wave*).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur tanda $e^{-i\omega t}$ dengan faktor propagasi $e^{-ikr}$, yang tanpa sengaja merepresentasikan gelombang datang (<em>advanced wave</em>) alih-alih gelombang keluar (<em>retarded wave</em>).</p>
   </details>
   <details>
   <summary><h3>E. Peta isi dan batas cakupan terhadap buku tetangga</h3></summary>
@@ -68,7 +68,7 @@
   <h4>Tujuan</h4><p>Mengidentifikasi topik inti yang dibahas tuntas dan topik yang dialihkan ke buku lain dalam Seri Elektromagnetisme.</p>
   <h4>Poin bahasan</h4><p>Matriks delapan pilar isi (dipole listrik & magnetik, pola $\sin^2\theta$, daya Larmor, impedansi radiasi pengantar, dipole Hertz, polarisasi, vektor Poynting, near-field vs far-field); batas terhadap Buku 35 (antena praktis) dan rumpun gelombang umum.</p>
   <h4>Definisi &amp; notasi</h4><p>Taksonomi buku: Bidang 03 Fisika, Cabang 02 Elektromagnetisme, Rumpun Elektrodinamika Klasik dan Relativistik, Buku 06.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tabel keputusan cakupan: jika pembahasan memerlukan impedansi input antena setengah-gelombang berumpan saluran transmisi, *matching network*, atau array *phased*, pindahkan ke Buku 35; jika memerlukan persamaan gelombang umum dalam dielektrik, pandu gelombang, atau difraksi, pindahkan ke rumpun Gelombang Elektromagnetik dan Radiasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tabel keputusan cakupan: jika pembahasan memerlukan impedansi input antena setengah-gelombang berumpan saluran transmisi, <em>matching network</em>, atau array <em>phased</em>, pindahkan ke Buku 35; jika memerlukan persamaan gelombang umum dalam dielektrik, pandu gelombang, atau difraksi, pindahkan ke rumpun Gelombang Elektromagnetik dan Radiasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di dalam buku ini, model impedansi radiasi dipole Hertz $R_{\text{rad}} = 80\pi^2(d/\lambda)^2$ digunakan untuk menghitung daya $P = \frac{1}{2} I_0^2 R_{\text{rad}}$ tanpa merancang balun atau struktur penopang. Latihan: Klasifikasikan lima topik (hamburan Rayleigh, refleksi pandu gelombang persegi, daya Larmor, desain Yagi-Uda, polarisasi dipole berputar) ke dalam cakupan Buku 06 atau buku luar.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup aplikasi rekayasa antena komersial, perambatan ionosferik, atau elektrodinamika kuantum (QED).</p>
   <h4>Keterkaitan</h4><p>Melengkapi orientasi awal Bab 1 dan mengantar pembaca masuk ke konstruksi potensial terlambat pada Bab 2. Sumber: [Zangwill2013] Zangwill (2013).</p>
@@ -110,7 +110,7 @@
   <p><strong>Catatan:</strong> Memperkenalkan solusi fungsi Green kausal yang membawa informasi perubahan sumber pada laju $c$ ke pengamat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan integral potensial terlambat Jefimenko–Lorenz untuk $V(\mathbf{r},t)$ dan $\mathbf{A}(\mathbf{r},t)$.</p>
-  <h4>Poin bahasan</h4><p>Jarak sumber–pengamat $\mathcal{R} = |\mathbf{r} - \mathbf{r}'|$; waktu terlambat $t_r = t - \mathcal{R}/c$; alasan fisik membuang solusi maju (*advanced time*) $t_a = t + \mathcal{R}/c$; kondisi batas radiasi Sommerfeld di takhingga.</p>
+  <h4>Poin bahasan</h4><p>Jarak sumber–pengamat $\mathcal{R} = |\mathbf{r} - \mathbf{r}'|$; waktu terlambat $t_r = t - \mathcal{R}/c$; alasan fisik membuang solusi maju (<em>advanced time</em>) $t_a = t + \mathcal{R}/c$; kondisi batas radiasi Sommerfeld di takhingga.</p>
   <h4>Definisi &amp; notasi</h4><p>Vektor separasi $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$; potensial skalar $V(\mathbf{r},t) = \frac{1}{4\pi\varepsilon_0}\int \frac{\rho(\mathbf{r}', t_r)}{\mathcal{R}}\,d\tau'$; potensial vektor $\mathbf{A}(\mathbf{r},t) = \frac{\mu_0}{4\pi}\int \frac{\mathbf{J}(\mathbf{r}', t_r)}{\mathcal{R}}\,d\tau'$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi kausal: (1) tetapkan titik pengamatan $\mathbf{r}$ dan waktu $t$; (2) untuk setiap elemen volume sumber $d\tau'$ di $\mathbf{r}'$, hitung $\mathcal{R}$; (3) evaluasi $\rho$ dan $\mathbf{J}$ pada masa lalu $t_r = t - \mathcal{R}/c$; (4) integralkan seluruh distribusi sumber yang terlokalisasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Stasiun pemancar di bumi mengirimkan sinyal ke satelit LEO pada jarak $\mathcal{R} = 600\text{ km}$. Tundaan propagasi $\Delta t = \mathcal{R}/c = 6,00\times 10^5 / 2,9979\times 10^8 = 2,001\text{ ms}$. Latihan: Untuk dua titik pada dipole sepanjang $d = 3,0\text{ cm}$, hitung selisih waktu terlambat maksimum $\Delta t_r = d/c$ di sepanjang sumbu dipole dan bandingkan terhadap periode gelombang $f = 100\text{ MHz}$.</p>
@@ -142,7 +142,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk sumber arus seragam $\mathbf{J} = J_0\cos(\omega t)\hat{\mathbf{z}}$ pada volume sangat kecil, $|\dot{\mathbf{J}}|$ sebanding dengan $\omega J_0$, sehingga medan radiasi tumbuh linier terhadap frekuensi $\omega$. Latihan: Periksa satuan SI dari $(\mu_0/4\pi)(\dot{\mathbf{J}}\,d\tau'/\mathcal{R})$ dan tunjukkan hasilnya tepat $\text{V m}^{-1}$ (setelah menyertakan definisi $\dot{\mathbf{J}}$ dalam $\text{A m}^{-2}\text{ s}^{-1}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan seluruh aljabar integral vektor persamaan Jefimenko untuk sumber terdistribusi luas; cukup dipakai untuk membedakan asal suku $1/r$ vs $1/r^2$.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan intuitif menuju ekspansi multipol dinamis pada Bab 3 dan penurunan medan dipole listrik pada Bab 4. Sumber: [Griffiths2023] Griffiths (2023).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa perubahan medan magnet pada suatu tempat *menyebabkan* medan listrik di tempat lain secara kausal; dalam persamaan Jefimenko, baik $\mathbf{E}$ maupun $\mathbf{B}$ sama-sama ditimbulkan langsung oleh sumber muatan dan arus pada masa lalu $t_r$.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bahwa perubahan medan magnet pada suatu tempat <em>menyebabkan</em> medan listrik di tempat lain secara kausal; dalam persamaan Jefimenko, baik $\mathbf{E}$ maupun $\mathbf{B}$ sama-sama ditimbulkan langsung oleh sumber muatan dan arus pada masa lalu $t_r$.</p>
   </details>
 </details>
 
@@ -181,12 +181,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan potensial vektor dipole magnetik $\tilde{\mathbf{A}}_{M1}$ dan bentuk tensor kuadrupol listrik $\tilde{\mathbf{A}}_{E2}$.</p>
   <h4>Poin bahasan</h4><p>Identitas aljabar vektor $(\hat{\mathbf{r}}\cdot\mathbf{r}')\mathbf{J} = \frac{1}{2}[(\hat{\mathbf{r}}\cdot\mathbf{r}')\mathbf{J} - (\hat{\mathbf{r}}\cdot\mathbf{J})\mathbf{r}'] + \frac{1}{2}[(\hat{\mathbf{r}}\cdot\mathbf{r}')\mathbf{J} + (\hat{\mathbf{r}}\cdot\mathbf{J})\mathbf{r}']$; pengenalan $\mathbf{m} = \frac{1}{2}\int (\mathbf{r}'\times\mathbf{J})\,d\tau'$ sebagai bagian antisimetris.</p>
-  <h4>Definisi &amp; notasi</h4><p>Momen dipole magnetik $\mathbf{m}(t)$ ($\text{A m}^2$); potensial vektor M1 $\tilde{\mathbf{A}}_{M1} = \frac{i\mu_0 k}{4\pi}\frac{e^{ikr}}{r}(\tilde{\mathbf{m}}\times\hat{\mathbf{r}})$; tensor kuadrupol listrik $Q_{ij} = \int (3x_i'x_j' - r'^2\delta_{ij})\rho\,d\tau'$ ($\text{C m}^2$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Momen dipole magnetik $\mathbf{m}(t)$ ($\text{A m}^2$); potensial vektor M1 $\tilde{\mathbf{A}}_{M1} = -\frac{i\mu_0 k}{4\pi}\frac{e^{ikr}}{r}(\tilde{\mathbf{m}}\times\hat{\mathbf{r}}) = \frac{i\mu_0 k}{4\pi}\frac{e^{ikr}}{r}(\hat{\mathbf{r}}\times\tilde{\mathbf{m}})$; tensor kuadrupol listrik $Q_{ij} = \int (3x_i'x_j' - r'^2\delta_{ij})\rho\,d\tau'$ ($\text{C m}^2$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemisahan simetri: perhatikan bahwa bagian antisimetris tepat sama dengan $\frac{1}{2}(\mathbf{r}'\times\mathbf{J})\times\hat{\mathbf{r}}$, sedangkan bagian simetris diubah lewat persamaan kontinuitas menjadi turunan waktu momen kuadrupol listrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk lingkaran arus berjari-jari $b = 1,0\text{ cm}$ dialiri arus seragam $I_0 = 1,0\text{ A}$ pada $\lambda = 3,0\text{ m}$, $|\mathbf{m}| = \pi b^2 I_0 = 3,142\times 10^{-4}\text{ A m}^2$, sedangkan suku $k|\mathbf{m}| = 6,58\times 10^{-4}\text{ A m}$. Latihan: Buktikan bahwa untuk sistem dua muatan sama besar $q(t)$ berosilasi berlawanan fasa pada $\pm (d/2)\hat{\mathbf{z}}$, baik $\mathbf{p}$ maupun $\mathbf{m}$ bernilai nol sehingga E2 adalah radiasi terendah.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan orde pertama untuk merumuskan M1 dan menunjukkan keberadaan E2; radiasi E2 tidak diuraikan penuh di buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan matematis bagi pembahasan khusus dipole magnetik pada Bab 10. Sumber: [Jackson1998] Jackson (1998).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan suku kuadrupol listrik ketika membandingkan M1 dengan E1; keduanya muncul pada orde $(kd)$ yang *sama* dalam ekspansi umum, hanya saja untuk lingkaran arus tertutup kuadrupolnya lenyap karena $\rho = 0$.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan suku kuadrupol listrik ketika membandingkan M1 dengan E1; keduanya muncul pada orde $(kd)$ yang <em>sama</em> dalam ekspansi umum, hanya saja untuk lingkaran arus tertutup kuadrupolnya lenyap karena $\rho = 0$.</p>
   </details>
   <details>
   <summary><h3>D. Rasio kekuatan radiasi antar-multipol dan aturan seleksi klasik</h3></summary>
@@ -206,7 +206,7 @@
   <p><strong>Catatan:</strong> Menjelaskan batasan topologis yang membuat radiasi elektromagnetik transversal selalu memiliki minimal satu titik nol (simpul).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengaitkan sifat transversal medan jauh ($\hat{\mathbf{r}}\cdot\mathbf{E}=0$) dengan ketidakmungkinan pola radiasi bola sempurna.</p>
-  <h4>Poin bahasan</h4><p>Teorema bola berambut (*hairy ball theorem*) secara intuitif; ketiadaan radiasi monopol listrik karena kekekalan muatan $\dot{Q}=0$; simpul wajib di $\theta = 0$ dan $\theta = \pi$ pada sumbu dipole.</p>
+  <h4>Poin bahasan</h4><p>Teorema bola berambut (<em>hairy ball theorem</em>) secara intuitif; ketiadaan radiasi monopol listrik karena kekekalan muatan $\dot{Q}=0$; simpul wajib di $\theta = 0$ dan $\theta = \pi$ pada sumbu dipole.</p>
   <h4>Definisi &amp; notasi</h4><p>Medan vektor tangensial pada permukaan bola $S^2$; syarat transversalitas $\mathbf{k}\cdot\tilde{\mathbf{E}} = 0$ di medan jauh.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bukti singkat ketiadaan radiasi monopol: distribusi muatan simetris bola berdenyut menghasilkan medan radial $\mathbf{E} = \frac{Q}{4\pi\varepsilon_0 r^2}\hat{\mathbf{r}}$ di luar bola menurut hukum Gauss dan $\mathbf{B}=0$ menurut hukum Ampère–Maxwell, sehingga $\mathbf{S} = \mathbf{0}$ di mana-mana.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di dalam kulit bola berjejari $r > R$ yang mengelilingi bola bermuatan $Q = 1,0\text{ nC}$ dengan jari-jari berosilasi $R(t) = R_0 + \delta\cos(\omega t)$, medan listrik di luar tetap konstan $E(r) = 8,99\text{ V m}^{-1}$ (pada $r = 1,0\text{ m}$) dan daya radiasi $P = 0$. Latihan: Jelaskan mengapa gelombang akustik memiliki radiasi monopol sedangkan gelombang elektromagnetik vakum tidak.</p>
@@ -266,7 +266,7 @@
   <h4>Poin bahasan</h4><p>Turunan sudut menghasilkan $\tilde{E}_r \propto \cos\theta$; turunan radial menghasilkan $\tilde{E}_\theta \propto \sin\theta$; pembuktian $\tilde{E}_\phi = 0$; struktur polinomial $(1/r^3, -ik/r^2, -k^2/r)$.</p>
   <h4>Definisi &amp; notasi</h4><p>$\tilde{E}_r = \frac{\eta_0 I_0 d}{2\pi}\cos\theta\left(\frac{1}{r^2} + \frac{i}{kr^3}\right)e^{ikr}$; $\tilde{E}_\theta = \frac{\eta_0 I_0 d}{4\pi}\sin\theta\left(-\frac{ik}{r} + \frac{1}{r^2} + \frac{i}{kr^3}\right)e^{ikr}$; dengan $\frac{\eta_0 I_0 d}{4\pi} = \frac{p_0 k^2}{4\pi\varepsilon_0}\left(\frac{-i}{k}\right)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan batas statis ($k \to 0$): substitusi $I_0 d = -i\omega p_0 = -ik c p_0$ sehingga $\eta_0 I_0 d \cdot \frac{i}{kr^3} = \frac{p_0}{\varepsilon_0 r^3}$. Hasilnya $\tilde{E}_r \to \frac{2p_0\cos\theta}{4\pi\varepsilon_0 r^3}$ dan $\tilde{E}_\theta \to \frac{p_0\sin\theta}{4\pi\varepsilon_0 r^3}$, tepat sama dengan medan dipole elektrostatis!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk $I_0 d = 0,100\text{ A m}$, $f = 300\text{ MHz}$ ($k = 6,287\text{ rad m}^{-1}$, $\eta_0 = 376,730\text{ }\Omega$), pada $r = 1,00\text{ m}$ dan $\theta = \pi/2$, $|\tilde{E}_\theta| = 2,998\sqrt{(1 - 6,287\cdot 0)^2 + (1/6,287 - 6,287)^2}$ — dihitung tepat: bagian riil $= 1,000$, bagian imajiner $= -6,128$, sehingga $|\tilde{E}_\theta| = 2,998 \times 6,209 = 18,61\text{ V m}^{-1}$. Latihan: Verifikasi bahwa pada $\theta = 0$, hanya $\tilde{E}_r$ yang tak nol dan bandingkan nilainya dengan $r = 0,10\text{ m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk $I_0 d = 0,100\text{ A m}$, $f = 300\text{ MHz}$ ($k = 6,287\text{ rad m}^{-1}$, $\eta_0 = 376,730\text{ }\Omega$), pada $r = 1,00\text{ m}$ dan $\theta = \pi/2$, $|\tilde{E}_\theta| = 2,998\sqrt{1^2 + (1/6,287 - 6,287)^2} = \sqrt{1^2 + (-6,128)^2} = 6,209$, sehingga $|\tilde{E}_\theta| = 2,998 \times 6,209 = 18,61\text{ V m}^{-1}$. Latihan: Verifikasi bahwa pada $\theta = 0$, hanya $\tilde{E}_r$ yang tak nol dan bandingkan nilainya dengan $r = 0,10\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup suku $\delta^3(\mathbf{r})$ pada medan listrik titik asal yang hanya relevan bagi interaksi kontak hiperhalus atomik.</p>
   <h4>Keterkaitan</h4><p>Menyajikan rumus eksak utama yang dianalisis menurut zona jarak pada Bab 5. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Lupa faktor $2$ pada komponen $\tilde{E}_r$ dibandingkan koefisien $\tilde{E}_\theta$ akibat $\frac{1}{\sin\theta}\frac{\partial}{\partial\theta}(\sin^2\theta) = 2\cos\theta$.</p>
@@ -280,7 +280,7 @@
   <h4>Definisi &amp; notasi</h4><p>Untuk $p(t) = p_0\cos(\omega t)$: $E_r = \frac{2p_0\cos\theta}{4\pi\varepsilon_0}\left[\frac{\cos(\omega t_r)}{r^3} - \frac{k\sin(\omega t_r)}{r^2}\right]$; $B_\phi = \frac{\mu_0 p_0\omega\sin\theta}{4\pi}\left[-\frac{\sin(\omega t_r)}{r^2} - \frac{k\cos(\omega t_r)}{r}\right]$ (verifikasi tanda terhadap $\mathrm{Re}[-i e^{i(kr-\omega t)}] = \sin(kr-\omega t) = -\sin(\omega t_r)$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur konversi fasor ke riil: selalu tulis $e^{i(kr-\omega t)} = \cos(\omega t_r) - i\sin(\omega t_r)$ karena $\omega t_r = \omega t - kr$. Kemudian kalikan dengan koefisien kompleks masing-masing suku dan ambil bagian riilnya saja.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada $r = 10\lambda$ ($kr = 20\pi$), di $\theta = \pi/2$, suku $1/r$ memiliki rasio amplitudo terhadap suku $1/r^3$ sebesar $(kr)^2 = (20\pi)^2 \approx 3.948$, sehingga gelombang pada jarak itu praktis murni $\cos(\omega t_r)$. Latihan: Evaluasi $E_r(r,\theta,t)$ pada $t_r = 0$ dan $t_r = T/4$ untuk $p_0 = 1,0\text{ pC m}$, $f = 100\text{ MHz}$, $r = 0,50\text{ m}$, $\theta = 0$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk osilasi monokromatik murni; pulsa Gauss atau *ring-down* teredam memakai bentuk umum turunan $\dot{p}(t_r)$ dan $\ddot{p}(t_r)$ pada Subbab 4.F.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk osilasi monokromatik murni; pulsa Gauss atau <em>ring-down</em> teredam memakai bentuk umum turunan $\dot{p}(t_r)$ dan $\ddot{p}(t_r)$ pada Subbab 4.F.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar penghitungan vektor Poynting sesaat pada Bab 7. Sumber: [PurcellMorin2013] Purcell & Morin (2013).</p>
   <h4>Kesalahan umum</h4><p>Mengira tanda di dalam argumen sinus/kosinus adalah $\omega t + kr$; untuk gelombang merambat keluar, argumen wajib berbentuk $\omega(t - r/c) = \omega t - kr$.</p>
   </details>
@@ -307,7 +307,7 @@
   <p><strong>Catatan:</strong> Memaparkan batas konvensional wilayah medan di sekitar radiator dan menyesuaikan batas tersebut untuk dipole kecil elektrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kapan wilayah Fresnel (radiating near-field) muncul dan kapan ia hilang untuk dipole Hertz.</p>
-  <h4>Poin bahasan</h4><p>Tiga wilayah menurut IEEE Std 145-1993: (1) *reactive near-field* ($r < 0,62\sqrt{D^3/\lambda}$), (2) *radiating near-field*/Fresnel ($0,62\sqrt{D^3/\lambda} \le r < 2D^2/\lambda$), (3) *far-field*/Fraunhofer ($r \ge 2D^2/\lambda$); khusus dipole kecil ($D \ll \lambda$), batas fisika dikendalikan oleh $kr = 1$ ($r = \lambda/(2\pi)$).</p>
+  <h4>Poin bahasan</h4><p>Tiga wilayah menurut IEEE Std 145-1993: (1) <em>reactive near-field</em> ($r < 0,62\sqrt{D^3/\lambda}$), (2) <em>radiating near-field</em>/Fresnel ($0,62\sqrt{D^3/\lambda} \le r < 2D^2/\lambda$), (3) <em>far-field</em>/Fraunhofer ($r \ge 2D^2/\lambda$); khusus dipole kecil ($D \ll \lambda$), batas fisika dikendalikan oleh $kr = 1$ ($r = \lambda/(2\pi)$).</p>
   <h4>Definisi &amp; notasi</h4><p>Radius batas fasa dipole $r_0 \equiv 1/k = \lambda/(2\pi) \approx 0,159\lambda$ ($\text{m}$); parameter tak berdimensi $kr$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan zona untuk dipole kecil: hitung $r_0 = \lambda/(2\pi)$. Bila $r \ll r_0$ ($kr \le 0,1$), gunakan aproksimasi medan dekat reaktif; bila $0,1 < kr < 10$, pertahankan seluruh tiga suku; bila $r \ge 10 r_0$ ($kr \ge 10$), gunakan aproksimasi medan jauh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk pemancar FM $f = 100\text{ MHz}$ ($\lambda = 2,998\text{ m}$), radius transisi $r_0 = \lambda/(2\pi) = 0,477\text{ m}$; batas praktis medan jauh ($kr \ge 10$) mulai di $r \approx 4,77\text{ m}$. Latihan: Hitung $r_0$ dan $2D^2/\lambda$ untuk dipole $D = 0,05\text{ m}$ pada $f = 2,40\text{ GHz}$ ($\lambda = 0,125\text{ m}$) dan periksa apakah zona Fresnel eksis.</p>
@@ -349,7 +349,7 @@
   <h4>Poin bahasan</h4><p>Rasio kompleks $Z_w(kr) = \eta_0 \frac{1 - ikr - (kr)^2}{-ikr - (kr)^2}$; grafik amplitudo dan sudut fasa terhadap $kr$; puncak resonansi kecil di sekitar $kr \approx 1$; konvergensi asimtotik ke $\eta_0$ dan fasa $0^\circ$.</p>
   <h4>Definisi &amp; notasi</h4><p>Fungsi rasio impedansi: $\frac{Z_w}{\eta_0} = \frac{-i(kr)^2 + kr + i}{-i(kr)^2 + kr}$ (ekuivalen bentuk dari $\tilde{E}_\theta/\tilde{H}_\phi$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan numerik: tulis $x = kr$. Hitung pembilang $N = (1 - x^2) - ix$ dan penyebut $D = -x^2 - ix$ (dengan tanda sesuai konvensi Bab 4). Maka $|Z_w|/\eta_0 = |N|/|D| = \frac{\sqrt{(1-x^2)^2 + x^2}}{\sqrt{x^4 + x^2}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di $x = kr = 1$, $|N| = \sqrt{0 + 1} = 1$ dan $|D| = \sqrt{1 + 1} = \sqrt{2}$, sehingga $|Z_w|/\eta_0 = 1/\sqrt{2} \approx 0,707$ ($|Z_w| = 266,4\text{ }\Omega$) — lebih *rendah* daripada $\eta_0$! Di $x = 0,5$, $|Z_w|/\eta_0 = \sqrt{0,5625 + 0,25}/\sqrt{0,0625 + 0,25} = 1,612$. Latihan: Hitung $|Z_w|/\eta_0$ pada $x = 2,0$ dan $x = 5,0$ untuk memeriksa konvergensi ke $1,000$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di $x = kr = 1$, $|N| = \sqrt{0 + 1} = 1$ dan $|D| = \sqrt{1 + 1} = \sqrt{2}$, sehingga $|Z_w|/\eta_0 = 1/\sqrt{2} \approx 0,707$ ($|Z_w| = 266,4\text{ }\Omega$) — lebih <em>rendah</em> daripada $\eta_0$! Di $x = 0,5$, $|Z_w|/\eta_0 = \sqrt{0,5625 + 0,25}/\sqrt{0,0625 + 0,25} = 1,612$. Latihan: Hitung $|Z_w|/\eta_0$ pada $x = 2,0$ dan $x = 5,0$ untuk memeriksa konvergensi ke $1,000$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup impedansi gelombang dipole magnetik di subbab ini; perbandingan E1 vs M1 disatukan pada Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan analisis batas Bab 5.B–5.C dan menjelaskan perilaku medan di dekat batas radiasi. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Mengira $|Z_w|/\eta_0$ meluruh secara monoton dari $\infty$ menuju $1$; untuk dipole listrik, $|Z_w|/\eta_0$ memiliki titik minimum di bawah $1$ di dekat $kr \approx 1,2$ sebelum naik kembali mendekati $1$.</p>
@@ -387,14 +387,14 @@
   </details>
   <details>
   <summary><h3>B. Irisan bidang E (elevasi) dan bidang H (azimut) serta HPBW</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung lebar berkas setengah-daya (*Half-Power Beamwidth*, HPBW) dan membandingkan potongan polar bidang $E$ dengan bidang $H$.</p>
+  <p><strong>Catatan:</strong> Menghitung lebar berkas setengah-daya (<em>Half-Power Beamwidth</em>, HPBW) dan membandingkan potongan polar bidang $E$ dengan bidang $H$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa potongan bidang $E$ berbentuk angka delapan ($\sin^2\theta$), sedangkan potongan bidang $H$ berbentuk lingkaran sempurna.</p>
   <h4>Poin bahasan</h4><p>Bidang $E$ ($\phi = \text{konstan}$, memuat sumbu dipole): pola $\sin^2\theta$; bidang $H$ ($\theta = \pi/2$, ekuator): pola konstan $1$; sudut setengah-daya $\sin^2\theta = 1/2 \implies \theta = 45^\circ$ dan $135^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lebar berkas setengah-daya $\text{HPBW} = 135^\circ - 45^\circ = 90^\circ$ ($\pi/2\text{ rad}$); *first-null beamwidth* $\text{FNBW} = 180^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar berkas setengah-daya $\text{HPBW} = 135^\circ - 45^\circ = 90^\circ$ ($\pi/2\text{ rad}$); <em>first-null beamwidth</em> $\text{FNBW} = 180^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan HPBW: (1) selesaikan $F(\theta) = 0,5$ pada rentang $[0, \pi]$; (2) ambil dua solusi yang mengapit maksimum $\theta = \pi/2$; (3) hitung selisihnya dalam derajat atau radian.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk pola medan $|\sin\theta|$, titik setengah-daya berada pada $|\sin\theta| = 1/\sqrt{2} = 0,7071$, yakni $\theta = 45^\circ$ dan $135^\circ$, memberikan $\text{HPBW} = 90^\circ$. Latihan: Jika pola daya dimodifikasi secara hipotetis menjadi $\sin^4\theta$, hitung HPBW-nya dan bandingkan dengan dipole Hertz.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan *sidelobe level* karena pola dipole tunggal tidak memiliki cuping samping.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan <em>sidelobe level</em> karena pola dipole tunggal tidak memiliki cuping samping.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Subbab 6.A dan menyiapkan integrasi sudut ruang pada Subbab 6.C. Sumber: [IEEE145] IEEE (1993).</p>
   <h4>Kesalahan umum</h4><p>Mengukur HPBW dari titik daya $0,25$ (setengah amplitudo medan) alih-alih $0,50$ (setengah daya), sehingga salah memperoleh $\text{HPBW} = 120^\circ$.</p>
   </details>
@@ -407,19 +407,19 @@
   <h4>Definisi &amp; notasi</h4><p>Sudut ruang total bola $4\pi\text{ sr}$; sudut ruang berkas dipole $\Omega_A = \frac{8\pi}{3} \approx 8,378\text{ sr}$; direktivitas $D(\theta) = \frac{3}{2}\sin^2\theta$; $D_0\text{ (dBi)} = 10\log_{10}(1,5) \approx 1,761\text{ dBi}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah integrasi: substitusi $u = \cos\theta$, $du = -\sin\theta\,d\theta$, sehingga $\int_0^\pi \sin^3\theta\,d\theta = \int_{-1}^{1}(1-u^2)\,du = 2 - \frac{2}{3} = \frac{4}{3}$. Kalikan $2\pi$ untuk integrasi azimut $\phi$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pemancar dipole tanpa rugi memancarkan daya total $P_{\text{rad}} = 10,0\text{ W}$. Intensitas isotropik acuan $U_0 = P_{\text{rad}}/(4\pi) = 0,7958\text{ W sr}^{-1}$, sedangkan intensitas puncak di ekuator $U_{\text{max}} = 1,5 \times 0,7958 = 1,194\text{ W sr}^{-1}$. Latihan: Hitung rapat daya $\langle S_r\rangle$ pada jarak $r = 1,00\text{ km}$ di sudut $\theta = 60^\circ$ untuk $P_{\text{rad}} = 10,0\text{ W}$.</p>
-  <h4>Batas Cakupan</h4><p>Direktivitas $D_0$ dihitung tanpa rugi konduktor; penguatan (*gain*) $G = e_{\text{rad}} D_0$ dengan efisiensi radiasi $e_{\text{rad}}$ disinggung sekilas pada Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Direktivitas $D_0$ dihitung tanpa rugi konduktor; penguatan (<em>gain</em>) $G = e_{\text{rad}} D_0$ dengan efisiensi radiasi $e_{\text{rad}}$ disinggung sekilas pada Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menjadi acuan perbandingan terhadap dipole setengah-gelombang ($1,64 = 2,15\text{ dBi}$) pada Bab 13. Sumber: [Balanis2016] Balanis (2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa karena dipole pendek sangat kecil, direktivitasnya lebih kecil dari $1$; setiap radiator non-isotropik memiliki direktivitas maksimum *selalu* lebih besar daripada $1$.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa karena dipole pendek sangat kecil, direktivitasnya lebih kecil dari $1$; setiap radiator non-isotropik memiliki direktivitas maksimum <em>selalu</em> lebih besar daripada $1$.</p>
   </details>
   <details>
   <summary><h3>D. Representasi tiga dimensi permukaan donat dan garis kontur</h3></summary>
-  <p><strong>Catatan:</strong> Membangun deskripsi geometris permukaan radiasi 3D berbentuk torus tanpa lubang (*horn torus*) yang sumbu simetrinya berimpit dengan sumbu dipole.</p>
+  <p><strong>Catatan:</strong> Membangun deskripsi geometris permukaan radiasi 3D berbentuk torus tanpa lubang (<em>horn torus</em>) yang sumbu simetrinya berimpit dengan sumbu dipole.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan persamaan polar $R(\theta) = \sin^2\theta$ dengan proyeksi Kartesius 3D untuk pemetaan visual.</p>
   <h4>Poin bahasan</h4><p>Koordinat permukaan $(x,y,z) = (\sin^3\theta\cos\phi, \sin^3\theta\sin\phi, \sin^2\theta\cos\theta)$; lokasi maksimum radial pada $z=0$; kelengkungan nol di titik asal $(0,0,0)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Vektor posisi permukaan $\mathbf{R}(\theta,\phi) = U_{\text{norm}}(\theta)\hat{\mathbf{r}}$; luas penampang efektif terhadap arah penerimaan $A_e(\theta) = \frac{\lambda^2}{4\pi}D(\theta)$ ($\text{m}^2$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi sudut penerima: dengan prinsip resiprositas, dipole yang sama saat menerima gelombang datang dari sudut $\theta$ memiliki daya terima maksimum sebanding $\sin^2\theta$ (dengan syarat polarisasi cocok).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada $f = 100\text{ MHz}$ ($\lambda = 2,998\text{ m}$), luas efektif maksimum dipole pendek ($D_0 = 1,5$) adalah $A_{e,\text{max}} = \frac{1,5 \lambda^2}{4\pi} = 1,073\text{ m}^2$. Nilai ini *independen* dari panjang $d$ selama $d \ll \lambda$ dan tanpa rugi! Latihan: Hitung $A_e(\theta)$ pada $\theta = 30^\circ$ untuk $f = 300\text{ MHz}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada $f = 100\text{ MHz}$ ($\lambda = 2,998\text{ m}$), luas efektif maksimum dipole pendek ($D_0 = 1,5$) adalah $A_{e,\text{max}} = \frac{1,5 \lambda^2}{4\pi} = 1,073\text{ m}^2$. Nilai ini <em>independen</em> dari panjang $d$ selama $d \ll \lambda$ dan tanpa rugi! Latihan: Hitung $A_e(\theta)$ pada $\theta = 30^\circ$ untuk $f = 300\text{ MHz}$.</p>
   <h4>Batas Cakupan</h4><p>Pemetaan visual hanya menyajikan bentuk analitik dan titik kontrol; kode grafik interaktif tidak termasuk dalam cetak biru ini.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Subbab 6.C dengan batas penerimaan di zona bayangan sumbu ($\theta = 0$). Sumber: [Zangwill2013] Zangwill (2013).</p>
   <h4>Kesalahan umum</h4><p>Menyangka luas efektif dipole pendek $A_e$ harus sebanding dengan luas fisik kawatnya; secara fisik, jika tidak ada rugi ohmik dan impedansi cocok, luas tangkapan efektifnya tetap $1,5\lambda^2/(4\pi)$.</p>
@@ -429,13 +429,13 @@
   <p><strong>Catatan:</strong> Menggeneralisasi pola $\sin^2\theta$ untuk momen dipole $\mathbf{p}$ yang diarahkan sembarang $\hat{\mathbf{p}}$ terhadap pengamat $\hat{\mathbf{r}}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan pola radiasi secara bebas-koordinat melalui $|\hat{\mathbf{r}}\times\hat{\mathbf{p}}|^2$.</p>
-  <h4>Poin bahasan</h4><p>Identitas $\sin^2\psi = 1 - (\hat{\mathbf{r}}\cdot\hat{\mathbf{p}})^2 = |\hat{\mathbf{r}}\times\hat{\mathbf{p}}|^2$; kasus dipole horizontal sepanjang sumbu $x$; aplikasi pada penentuan arah *null* untuk pelacakan radio sederhana.</p>
+  <h4>Poin bahasan</h4><p>Identitas $\sin^2\psi = 1 - (\hat{\mathbf{r}}\cdot\hat{\mathbf{p}})^2 = |\hat{\mathbf{r}}\times\hat{\mathbf{p}}|^2$; kasus dipole horizontal sepanjang sumbu $x$; aplikasi pada penentuan arah <em>null</em> untuk pelacakan radio sederhana.</p>
   <h4>Definisi &amp; notasi</h4><p>Sudut antara sumbu dipole dan arah pengamatan $\psi = \arccos(\hat{\mathbf{r}}\cdot\hat{\mathbf{p}})$; faktor arah bebas-koordinat $F(\hat{\mathbf{r}}) = 1 - (\hat{\mathbf{r}}\cdot\hat{\mathbf{p}})^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi untuk dipole miring: (1) normalisasi $\hat{\mathbf{p}} = \mathbf{p}/|\mathbf{p}|$; (2) tulis $\hat{\mathbf{r}} = (\sin\theta\cos\phi, \sin\theta\sin\phi, \cos\theta)$; (3) hitung perkalian titik $\hat{\mathbf{r}}\cdot\hat{\mathbf{p}}$; (4) kuadratkan dan kurangkan dari $1$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dipole berorientasi sepanjang $\hat{\mathbf{p}} = \hat{\mathbf{x}}$ diamati di bidang horizontal ($\theta = \pi/2$): $\hat{\mathbf{r}}\cdot\hat{\mathbf{p}} = \cos\phi$, sehingga pola daya menjadi $1 - \cos^2\phi = \sin^2\phi$ (nol sepanjang $\pm x$, maksimum sepanjang $\pm y$). Latihan: Tentukan pola radiasi di bidang $xz$ untuk dipole yang miring $45^\circ$ di antara sumbu $x$ dan $z$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas array beberapa dipole dengan beda fasa; hanya orientasi satu dipole tunggal.</p>
   <h4>Keterkaitan</h4><p>Menjadi modal langsung untuk menghitung radiasi dua dipole ortogonal (polarisasi melingkar) pada Bab 9 dan hamburan Rayleigh pada Bab 16. Sumber: [Griffiths2023] Griffiths (2023).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa rotasi dipole ke sumbu horizontal membuat pola di bidang ekuator bumi tetap isotropik; pola di bidang tanah menjadi berbentuk angka delapan yang memiliki dua arah mati (*null*).</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa rotasi dipole ke sumbu horizontal membuat pola di bidang ekuator bumi tetap isotropik; pola di bidang tanah menjadi berbentuk angka delapan yang memiliki dua arah mati (<em>null</em>).</p>
   </details>
 </details>
 
@@ -460,13 +460,13 @@
   <p><strong>Catatan:</strong> Mengevaluasi vektor Poynting kompleks $\mathbf{S}_c = \frac{1}{2}\tilde{\mathbf{E}}\times\tilde{\mathbf{H}}^*$ untuk medan lengkap dipole listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan bagian riil (daya aktif/radiasi) dari bagian imajiner (daya reaktif tersimpan).</p>
-  <h4>Poin bahasan</h4><p>Perkalian silang $\tilde{S}_r = \frac{1}{2}\tilde{E}_\theta\tilde{H}_\phi^*$ dan $\tilde{S}_\theta = -\frac{1}{2}\tilde{E}_r\tilde{H}_\phi^*$; pembuktian bahwa $\mathrm{Re}[\tilde{S}_r] \propto 1/r^2$ *eksak* di semua $r > 0$, sedangkan $\mathrm{Re}[\tilde{S}_\theta] \equiv 0$.</p>
+  <h4>Poin bahasan</h4><p>Perkalian silang $\tilde{S}_r = \frac{1}{2}\tilde{E}_\theta\tilde{H}_\phi^*$ dan $\tilde{S}_\theta = -\frac{1}{2}\tilde{E}_r\tilde{H}_\phi^*$; pembuktian bahwa $\mathrm{Re}[\tilde{S}_r] \propto 1/r^2$ <em>eksak</em> di semua $r > 0$, sedangkan $\mathrm{Re}[\tilde{S}_\theta] \equiv 0$.</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathbf{S}_c = \frac{1}{2}\tilde{\mathbf{E}}\times\tilde{\mathbf{H}}^*$; komponen radial eksak $\mathrm{Re}[\tilde{S}_r] = \frac{\eta_0 k^2 I_0^2 d^2}{32\pi^2 r^2}\sin^2\theta$; bagian reaktif $\mathrm{Im}[\tilde{S}_r] \propto -\frac{1}{k r^5}(1 - \dots)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi saling-hapus: tulis $(1 - ix + \frac{i}{x})(1 + ix)$ untuk $\tilde{S}_r$. Hasilnya menghasilkan bagian riil $(1 + x^2) - 1 = x^2$ tepat tanpa suku $1/r^4$ maupun $1/r^6$! Karena semua suku daya aktif lain saling meniadakan, fluks daya aktif keluar melalui *setiap* bola berjejari $r > 0$ selalu bernilai sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi saling-hapus: tulis $(1 - ix + \frac{i}{x})(1 + ix)$ untuk $\tilde{S}_r$. Hasilnya menghasilkan bagian riil $(1 + x^2) - 1 = x^2$ tepat tanpa suku $1/r^4$ maupun $1/r^6$! Karena semua suku daya aktif lain saling meniadakan, fluks daya aktif keluar melalui <em>setiap</em> bola berjejari $r > 0$ selalu bernilai sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di $x = kr = 1$ dan $\theta = \pi/2$, bagian riil dari $(1 - i + i)(1 + i)$ bernilai $1,000$ sedangkan bagian imajinernya $+1,000$, sehingga besar daya reaktif sama dengan daya aktif. Di $x = 0,1$, rasio $|\mathrm{Im}[\tilde{S}_r]|/\mathrm{Re}[\tilde{S}_r] = 1/x^3 = 1.000$! Latihan: Hitung rasio $|\mathrm{Im}[\tilde{S}_\theta]|/\mathrm{Re}[\tilde{S}_r]$ pada $x = 0,5$ dan $\theta = 45^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Analisis mengasumsikan sumber monokromatik tunak; tidak membahas aliran energi transien saat pemancar baru dinyalakan.</p>
   <h4>Keterkaitan</h4><p>Menyambungkan medan lengkap Bab 4 dengan kekekalan fluks bola pada Subbab 7.C. Sumber: [Balanis2016] Balanis (2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengira suku daya aktif radiasi $1/r^2$ baru 'muncul' setelah melewati batas $r = \lambda/(2\pi)$; secara eksak $\mathrm{Re}[\tilde{S}_r] \propto r^{-2}$ berlaku di *semua* radius $r > 0$.</p>
+  <h4>Kesalahan umum</h4><p>Mengira suku daya aktif radiasi $1/r^2$ baru 'muncul' setelah melewati batas $r = \lambda/(2\pi)$; secara eksak $\mathrm{Re}[\tilde{S}_r] \propto r^{-2}$ berlaku di <em>semua</em> radius $r > 0$.</p>
   </details>
   <details>
   <summary><h3>C. Konservasi daya melalui bola konsentris dari dekat hingga takhingga</h3></summary>
@@ -569,7 +569,7 @@
   <p><strong>Catatan:</strong> Menentukan batas angka $v/c$ kapan rumus Larmor mulai menyimpang dan bagaimana faktor $\gamma$ mengubah daya dan pola sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung galat relatif rumus Larmor terhadap rumus Liénard pada $v/c = 0,1; 0,3; 0,5$.</p>
-  <h4>Poin bahasan</h4><p>Faktor Lorentz $\gamma = (1 - \beta^2)^{-1/2}$ dengan $\beta = v/c$; rumus Liénard $P = \frac{\mu_0 q^2 \gamma^6}{6\pi c}\left(a^2 - |\boldsymbol{\beta}\times\mathbf{a}|^2\right)$; pergeseran pola dari $\sin^2\theta$ ke kerucut sempit ke depan (*beaming*).</p>
+  <h4>Poin bahasan</h4><p>Faktor Lorentz $\gamma = (1 - \beta^2)^{-1/2}$ dengan $\beta = v/c$; rumus Liénard $P = \frac{\mu_0 q^2 \gamma^6}{6\pi c}\left(a^2 - |\boldsymbol{\beta}\times\mathbf{a}|^2\right)$; pergeseran pola dari $\sin^2\theta$ ke kerucut sempit ke depan (<em>beaming</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>Galat relatif Larmor untuk percepatan sejajar ($\mathbf{a}\parallel\mathbf{v}$): $\Delta P/P = 1 - \gamma^{-6}$; untuk percepatan tegak lurus ($\mathbf{a}\perp\mathbf{v}$): $\Delta P/P = 1 - \gamma^{-4}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan ambang praktis: bila galat yang diizinkan $\le 5\%$, batas nonrelativistik Larmor adalah $\beta \le 0,13$ untuk percepatan sejajar dan $\beta \le 0,16$ untuk percepatan melingkar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada $\beta = 0,30$ ($\gamma = 1,0483$), $\gamma^4 = 1,208$ (percepatan melingkar meleset $17,2\%$) dan $\gamma^6 = 1,327$ (percepatan linier meleset $24,6\%$). Pada $\beta = 0,50$, $\gamma^6 = 2,370$ (lebih dari dua kali lipat!). Latihan: Hitung nilai $\beta$ saat rumus Larmor untuk percepatan melingkar hanya menghasilkan setengah dari daya Liénard sebenarnya.</p>
@@ -587,7 +587,7 @@
   <p><strong>Catatan:</strong> Menunjukkan bahwa satu dipole listrik yang berosilasi sepanjang satu garis selalu menghasilkan gelombang terpolarisasi linier.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan arah polarisasi di setiap titik langit $(\theta,\phi)$ berdasarkan proyeksi $\hat{\boldsymbol{\theta}}$.</p>
-  <h4>Poin bahasan</h4><p>Di medan jauh, $\tilde{\mathbf{E}}_{\text{far}} \propto \sin\theta\,\hat{\boldsymbol{\theta}}$; vektor medan listrik selalu terletak pada bidang meridian (bidang yang memuat dipole dan garis pandang $\hat{\mathbf{r}}$); rasio sumbu aksial (*axial ratio*) bernilai takhingga.</p>
+  <h4>Poin bahasan</h4><p>Di medan jauh, $\tilde{\mathbf{E}}_{\text{far}} \propto \sin\theta\,\hat{\boldsymbol{\theta}}$; vektor medan listrik selalu terletak pada bidang meridian (bidang yang memuat dipole dan garis pandang $\hat{\mathbf{r}}$); rasio sumbu aksial (<em>axial ratio</em>) bernilai takhingga.</p>
   <h4>Definisi &amp; notasi</h4><p>Vektor polarisasi linier $\hat{\boldsymbol{\varepsilon}} = \hat{\boldsymbol{\theta}}$; parameter Stokes ternormalisasi pada sumbu lokal $(s_0, s_1, s_2, s_3) = (1, 1, 0, 0)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi polarisasi: ambil titik $(\theta,\phi)$ dan proyeksikan vektor $\hat{\mathbf{p}}$ tegak lurus terhadap $\hat{\mathbf{r}}$: $\mathbf{p}_\perp = \mathbf{p} - (\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}$. Arah $\mathbf{E}_{\text{far}}$ selalu sejajar dengan $\mathbf{p}_\perp$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dipole vertikal ($\hat{\mathbf{p}}=\hat{\mathbf{z}}$) memancarkan gelombang terpolarisasi vertikal murni di sepanjang bidang ekuator ($\theta = \pi/2$). Jika pengamat bergerak ke $\theta = 30^\circ$, vektor $\mathbf{E}$ tetap berada di bidang meridian dan membentuk sudut $30^\circ$ dari horizontal. Latihan: Tentukan arah vektor $\mathbf{E}$ di titik $\hat{\mathbf{r}} = \frac{1}{\sqrt{2}}(\hat{\mathbf{x}}+\hat{\mathbf{y}})$ untuk dipole sepanjang sumbu $x$.</p>
@@ -602,9 +602,9 @@
   <h4>Tujuan</h4><p>Membuktikan bahwa radiasi sepanjang sumbu tegak lurus kedua dipole terpolarisasi melingkar sempurna (RHCP/LHCP).</p>
   <h4>Poin bahasan</h4><p>Model $\tilde{\mathbf{p}} = p_0(\hat{\mathbf{x}} \pm i\hat{\mathbf{y}})$; medan jauh sepanjang $+\hat{\mathbf{z}}$ memiliki $|E_x|=|E_y|$ dan beda fasa $\pm 90^\circ$; aturan tangan kanan menurut konvensi IEEE (ibu jari searah propagasi).</p>
   <h4>Definisi &amp; notasi</h4><p>Momen dipole kompleks $\tilde{\mathbf{p}} = p_0(\hat{\mathbf{x}} + i\hat{\mathbf{y}})$ menghasilkan rotasi searah jarum jam/berlawanan jarum jam tergantung tanda dan arah pandang; faktor arah total $|\hat{\mathbf{r}}\times\tilde{\mathbf{p}}|^2 = p_0^2(1 + \cos^2\theta)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan kiralitas (konvensi IEEE): arahkan ibu jari kanan sepanjang arah propagasi $\hat{\mathbf{k}}=\hat{\mathbf{r}}$; evaluasi $\mathbf{E}(t)$ pada $z=0$ untuk $t = 0$ dan $t = T/4$. Bila jari kanan melengkung mengikuti rotasi $\mathbf{E}$, gelombang disebut RHCP (*right-hand circularly polarized*).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan kiralitas (konvensi IEEE): arahkan ibu jari kanan sepanjang arah propagasi $\hat{\mathbf{k}}=\hat{\mathbf{r}}$; evaluasi $\mathbf{E}(t)$ pada $z=0$ untuk $t = 0$ dan $t = T/4$. Bila jari kanan melengkung mengikuti rotasi $\mathbf{E}$, gelombang disebut RHCP (<em>right-hand circularly polarized</em>).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk $\tilde{\mathbf{p}} = p_0(\hat{\mathbf{x}} + i\hat{\mathbf{y}})$ dengan konvensi $e^{-i\omega t}$, di $z=0$ pada $t=0$ diperoleh $\mathbf{p} \propto \hat{\mathbf{x}}$; pada $t=T/4$ diperoleh $\mathrm{Re}[(\hat{\mathbf{x}}+i\hat{\mathbf{y}})(-i)] = +\hat{\mathbf{y}}$. Vektor berputar dari $+x$ ke $+y$ (berlawanan jarum jam bila dilihat dari $+z$), yaitu LHCP menurut konvensi IEEE. Latihan: Tentukan pola daya radiasi $P(\theta)$ dan buktikan direktivitas maksimum sistem ini juga $D_0 = 1,5$ (sepanjang $\pm z$).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas konstruksi *turnstile antenna* praktis atau jaringan *hybrid coupler* 90° untuk membagi daya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konstruksi <em>turnstile antenna</em> praktis atau jaringan <em>hybrid coupler</em> 90° untuk membagi daya.</p>
   <h4>Keterkaitan</h4><p>Menggeneralisasi Subbab 9.A ke dua derajat kebebasan dan menyiapkan transisi eliptik pada Subbab 9.C. Sumber: [IEEE145] IEEE (1993).</p>
   <h4>Kesalahan umum</h4><p>Mencampur konvensi kiralitas optik (melihat berlawanan arah propagasi) dengan konvensi IEEE/antena (ibu jari searah propagasi), sehingga label RHCP dan LHCP terbalik.</p>
   </details>
@@ -612,12 +612,12 @@
   <summary><h3>C. Polarisasi eliptik sebagai fungsi sudut elevasi θ</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan bahwa pasangan dipole ortogonal dengan beda fasa $90^\circ$ hanya terpolarisasi melingkar di sepanjang sumbu $\pm z$, lalu berubah menjadi eliptik di sudut miring dan linier di bidang $xy$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rasio aksial (*axial ratio*, AR) secara eksak sebagai fungsi sudut $\theta$.</p>
+  <h4>Tujuan</h4><p>Menghitung rasio aksial (<em>axial ratio</em>, AR) secara eksak sebagai fungsi sudut $\theta$.</p>
   <h4>Poin bahasan</h4><p>Komponen medan $\tilde{E}_\theta \propto \cos\theta e^{\pm i\phi}$ dan $\tilde{E}_\phi \propto \pm i e^{\pm i\phi}$; rasio $|E_\phi|/|E_\theta| = 1/|\cos\theta|$; transisi halus dari $\text{AR} = 1$ ($\theta = 0$) ke $\text{AR} \to \infty$ ($\theta = \pi/2$).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio aksial $\text{AR}(\theta) = \frac{1}{|\cos\theta|} = |\sec\theta|$; dalam desibel $\text{AR}_{\text{dB}} = 20\log_{10}|\sec\theta|$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi sudut pancaran: (1) pastikan $|\tilde{E}_\theta|$ dan $|\tilde{E}_\phi|$ memiliki beda fasa tepat $90^\circ$; (2) tentukan sumbu mayor dan minor elips; (3) hitung $\text{AR} = \max(|E_\phi|,|E_\theta|)/\min(|E_\phi|,|E_\theta|)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di $\theta = 45^\circ$, $\text{AR} = \sec 45^\circ = \sqrt{2} \approx 1,414$ ($3,01\text{ dB}$). Di $\theta = 60^\circ$, $\text{AR} = 2,000$ ($6,02\text{ dB}$). Di bidang $xy$ ($\theta = 90^\circ$), $\tilde{E}_\theta = 0$ sehingga gelombang terpolarisasi horizontal linier murni. Latihan: Tentukan sudut elevasi maksimum $\theta$ agar $\text{AR}_{\text{dB}} \le 3,0\text{ dB}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya menganalisis dipole ideal titik; tidak memasukkan efek *mutual coupling* antara dua lengan kawat.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menganalisis dipole ideal titik; tidak memasukkan efek <em>mutual coupling</em> antara dua lengan kawat.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Subbab 9.B dengan deskripsi formal vektor Jones dan parameter Stokes di Subbab 9.D. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa dua dipole ortogonal berfasa $90^\circ$ memancarkan polarisasi melingkar ke segala arah di ruang 3D.</p>
   </details>
@@ -641,7 +641,7 @@
   <h4>Tujuan</h4><p>Menerapkan faktor PLF untuk memverifikasi kondisi penerimaan nol (ortogonalitas polarisasi).</p>
   <h4>Poin bahasan</h4><p>Definisi $\text{PLF} = |\hat{\boldsymbol{\varepsilon}}_w \cdot \hat{\boldsymbol{\varepsilon}}_a^*|^2$; kasus dua dipole linier bersudut $\psi$ ($\text{PLF}=\cos^2\psi$); kasus gelombang RHCP diterima dipole linier ($\text{PLF}=0,5$, rugi $3\text{ dB}$); kasus RHCP vs LHCP ($\text{PLF}=0$).</p>
   <h4>Definisi &amp; notasi</h4><p>Rugi polarisasi dalam dB: $L_p = -10\log_{10}(\text{PLF})$ ($\text{dB}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) pastikan kedua vektor polarisasi sudah dinormalisasi ($|\hat{\boldsymbol{\varepsilon}}|=1$); (2) ambil konjugat kompleks salah satunya *jika* polarisasi bersifat eliptik/melingkar; (3) kuadratkan magnitudo hasil kali titiknya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) pastikan kedua vektor polarisasi sudah dinormalisasi ($|\hat{\boldsymbol{\varepsilon}}|=1$); (2) ambil konjugat kompleks salah satunya <em>jika</em> polarisasi bersifat eliptik/melingkar; (3) kuadratkan magnitudo hasil kali titiknya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Gelombang terpolarisasi melingkar sempurna $\hat{\boldsymbol{\varepsilon}}_w = \frac{1}{\sqrt{2}}(\hat{\mathbf{x}}+i\hat{\mathbf{y}})$ menimpa dipole linier $\hat{\boldsymbol{\varepsilon}}_a = \hat{\mathbf{x}}$. Maka $\text{PLF} = |1/\sqrt{2}|^2 = 0,500$ ($L_p = 3,01\text{ dB}$). Bila menimpa dipole melingkar berlawanan $\frac{1}{\sqrt{2}}(\hat{\mathbf{x}}-i\hat{\mathbf{y}})$, $\hat{\boldsymbol{\varepsilon}}_w\cdot\hat{\boldsymbol{\varepsilon}}_a^* = \frac{1}{2}(1 - 1) = 0$ (tidak ada sinyal sama sekali). Latihan: Hitung sudut kemiringan $\psi$ antara dua dipole linier yang menyebabkan penurunan sinyal tepat $10\text{ dB}$.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan polarisasi gelombang tidak berubah selama propagasi dari pemancar ke penerima.</p>
   <h4>Keterkaitan</h4><p>Menutup studi lengkap dipole listrik (Bab 4–9) sebelum beralih ke dipole magnetik pada Bab 10. Sumber: [Balanis2016] Balanis (2016).</p>
@@ -698,9 +698,9 @@
   <h4>Tujuan</h4><p>Menunjukkan bahwa pola daya M1 juga berbentuk donat $\sin^2\theta$ dengan direktivitas $D_0 = 1,5$, meski polarisasinya ortogonal terhadap E1.</p>
   <h4>Poin bahasan</h4><p>Kerapatan daya jauh $\langle S_r\rangle_{\text{M1}} = \frac{\mu_0 m_0^2 \omega^4}{32\pi^2 c^3 r^2}\sin^2\theta$; daya total $P_{M1} = \frac{\mu_0 m_0^2 \omega^4}{12\pi c^3} = \frac{\eta_0 \pi}{6} I_0^2 (k^2 A)^2 / \pi = 160\pi^4 (A/\lambda^2)^2 I_0^2$.</p>
   <h4>Definisi &amp; notasi</h4><p>Daya total M1: $P_{M1} = \frac{\mu_0 m_0^2 \omega^4}{12\pi c^3} = \frac{\mu_0 \pi^2 b^4 \omega^4 I_0^2}{12 c^3}$ ($\text{W}$); bentuk tahanan radiasi loop satu lilitan: $R_{\text{rad,M1}} = \frac{2P_{M1}}{I_0^2} = \frac{80\pi^2}{4}(kb)^4 \approx 31.171\left(\frac{A}{\lambda^2}\right)^2\text{ }\Omega$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan koefisien: mulai dari $P_{M1} = \frac{\eta_0}{12\pi c^2} m_0^2 k^4 c^2 = \frac{\eta_0 k^4 A^2 I_0^2}{12\pi}$. Karena $R_{\text{rad,M1}} = \frac{2P_{M1}}{I_0^2} = \frac{\eta_0}{6\pi}(k^2 A)^2$ dan $\eta_0 \approx 120\pi$, maka $R_{\text{rad,M1}} \approx 20\pi^2 (2\pi)^2 \left(\frac{A}{\lambda^2}\right)^2 \cdot 4 = 320\pi^4 \left(\frac{A}{\lambda^2}\right)^2\text{ }\Omega$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan koefisien: mulai dari $P_{M1} = \frac{\eta_0}{12\pi c^2} m_0^2 k^4 c^2 = \frac{\eta_0 k^4 A^2 I_0^2}{12\pi}$. Karena $R_{\text{rad,M1}} = \frac{2P_{M1}}{I_0^2} = \frac{\eta_0}{6\pi}(k^2 A)^2$ dan $\eta_0 \approx 120\pi$, maka $R_{\text{rad,M1}} \approx 20 \cdot (2\pi)^4 \left(\frac{A}{\lambda^2}\right)^2 = 320\pi^4 \left(\frac{A}{\lambda^2}\right)^2\text{ }\Omega$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Loop $b = 1,50\text{ cm}$ ($A = 7,069\times 10^{-4}\text{ m}^2$) pada $f = 50,0\text{ MHz}$ ($\lambda = 5,996\text{ m}$): $A/\lambda^2 = 1,966\times 10^{-5}$. Maka $R_{\text{rad,M1}} = 320\pi^4 (1,966\times 10^{-5})^2 = 1,205\times 10^{-5}\text{ }\Omega$! Dengan $I_0 = 2,00\text{ A}$, daya pancarnya hanya $P_{M1} = 24,1\text{ }\mu\text{W}$. Latihan: Hitung jumlah lilitan $N$ yang diperlukan agar $R_{\text{rad,M1}}$ mencapai $0,10\text{ }\Omega$ (ingat $R_{\text{rad}} \propto N^2$).</p>
-  <h4>Batas Cakupan</h4><p>Model loop bebas rugi; dalam praktik, resistansi ohmik kawat tembaga karena efek kulit (*skin effect*) sering jauh melampaui $R_{\text{rad,M1}}$ yang mikro-ohm.</p>
+  <h4>Batas Cakupan</h4><p>Model loop bebas rugi; dalam praktik, resistansi ohmik kawat tembaga karena efek kulit (<em>skin effect</em>) sering jauh melampaui $R_{\text{rad,M1}}$ yang mikro-ohm.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pembandingan langsung efisiensi E1 vs M1 di Bab 11 dan impedansi radiasi loop di Bab 12. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa memperbanyak jumlah lilitan $N$ secara otomatis menaikkan efisiensi radiasi tanpa batas; resistansi ohmik naik linier $N$ sedangkan $R_{\text{rad}}$ naik kuadratik $N^2$, namun kapasitansi parasitik antar-lilitan akhirnya menghancurkan kondisi arus seragam.</p>
   </details>
@@ -708,7 +708,7 @@
   <summary><h3>E. Contoh alami radiasi dipole magnetik: pulsar dan transisi spin atomik</h3></summary>
   <p><strong>Catatan:</strong> Menghubungkan formula klasik $P_{M1}$ dengan dua contoh nyata paling terkenal: perlambatan rotasi bintang neutron (pulsar) dan transisi spin hiperhalus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung orde besar daya *spin-down* magnetodipole pulsar dengan rumus klasik yang persis sama.</p>
+  <h4>Tujuan</h4><p>Menghitung orde besar daya <em>spin-down</em> magnetodipole pulsar dengan rumus klasik yang persis sama.</p>
   <h4>Poin bahasan</h4><p>Bintang neutron bermomen magnetik $\mathbf{m}$ yang miring sudut $\alpha$ terhadap sumbu rotasi $\boldsymbol{\Omega}$; komponen tegak lurus $m_\perp = m\sin\alpha$ berputar pada frekuensi $\Omega$; jumlah dua dipole ortogonal memberi faktor $2$ sehingga $P = \frac{\mu_0 m^2 \Omega^4 \sin^2\alpha}{6\pi c^3}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Momen magnetik permukaan bintang neutron $m \sim \frac{2\pi}{\mu_0} B_s R^3$ ($\text{A m}^2$); konstanta pelambatan rotasi pulsar $\dot{\Omega} \propto -\Omega^3$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan astrofisika: (1) tetapkan jari-jari bintang $R \approx 10\text{ km}$, medan magnet permukaan $B_s$, periode $P_s = 2\pi/\Omega$, dan sudut kemiringan $\alpha$; (2) hitung $m_\perp$; (3) kalikan $2$ pada rumus dipole harmonik tunggal karena ada dua sumbu ortogonal yang berosilasi dalam kuadratur.</p>
@@ -756,7 +756,7 @@
   <h4>Poin bahasan</h4><p>Superposisi medan jauh $\tilde{\mathbf{E}} \propto \hat{\mathbf{x}}(\cos\theta - 1)$ di bidang $xz$ (bergantung tanda $m_0/cp_0 = \pm 1$); pembatalan total di $\theta = \pi$ dan penguatan ganda di $\theta = 0$; konsep sumber Huygens dasar.</p>
   <h4>Definisi &amp; notasi</h4><p>Pola daya kardioid: $U(\theta) \propto (1 + \cos\theta)^2$; direktivitas maksimum sumber Huygens $D_0 = 3,0$ ($4,77\text{ dBi}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan interferensi: (1) pastikan amplitudo medan jauh E1 dan M1 tepat sama ($p_0 = m_0/c$); (2) samakan fasanya sehingga keduanya sefasa di arah $+\hat{\mathbf{z}}$; (3) karena M1 memiliki simetri ganjil pada komponen $\mathbf{E}$ relatif terhadap $\hat{\mathbf{r}}$, keduanya otomatis berlawanan fasa di $-\hat{\mathbf{z}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Evaluasi rasio depan-ke-belakang (*front-to-back ratio*) sumber Huygens ideal: di $\theta = 0$, $(1+1)^2 = 4$; di $\theta = \pi$, $(1-1)^2 = 0$; rasio takhingga! Di bidang samping ($\theta = \pi/2$), $(1+0)^2 = 1$, yaitu $-6,02\text{ dB}$ dari puncak. Latihan: Integralkan $(1+\cos\theta)^2\sin\theta$ pada $[0,\pi]$ untuk membuktikan direktivitas maksimumnya tepat $D_0 = 3$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Evaluasi rasio depan-ke-belakang (<em>front-to-back ratio</em>) sumber Huygens ideal: di $\theta = 0$, $(1+1)^2 = 4$; di $\theta = \pi$, $(1-1)^2 = 0$; rasio takhingga! Di bidang samping ($\theta = \pi/2$), $(1+0)^2 = 1$, yaitu $-6,02\text{ dB}$ dari puncak. Latihan: Integralkan $(1+\cos\theta)^2\sin\theta$ pada $[0,\pi]$ untuk membuktikan direktivitas maksimumnya tepat $D_0 = 3$.</p>
   <h4>Batas Cakupan</h4><p>Hanya memperkenalkan superposisi sepasang E1–M1 ideal; desain antena direksional praktis seperti Yagi-Uda atau horn berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan Bab 9 dan Bab 10 untuk menunjukkan bagaimana sifat polarisasi dan simetri dipakai membentuk berkas. Sumber: [Jackson1998] Jackson (1998).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa direktivitas maksimum gabungan E1 dan M1 cukup dijumlahkan menjadi $1,5 + 1,5 = 3,0$ tanpa alasan interferensi; sebenarnya angka $3,0$ muncul tepat karena penekanan sempurna di setengah bola belakang.</p>
@@ -791,7 +791,7 @@
 
 <details>
 <summary><h2>Bab 12: Impedansi Radiasi Pengantar dan Keseimbangan Energi pada Terminal Sumber</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerjemahkan fluks energi medan radiasi menjadi parameter rangkaian listrik yang akrab — impedansi radiasi $R_{\text{rad}}$, reaktansi masukan $X_{\text{in}}$, resistansi rugi $R_{\text{loss}}$, dan efisiensi radiasi $e_{\text{rad}}$ — pada tingkat pengantar fisika tanpa masuk ke teknik *impedance matching* RF kompleks.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan fluks energi medan radiasi menjadi parameter rangkaian listrik yang akrab — impedansi radiasi $R_{\text{rad}}$, reaktansi masukan $X_{\text{in}}$, resistansi rugi $R_{\text{loss}}$, dan efisiensi radiasi $e_{\text{rad}}$ — pada tingkat pengantar fisika tanpa masuk ke teknik <em>impedance matching</em> RF kompleks.</p>
   <details>
   <summary><h3>A. Definisi tahanan radiasi R_rad dari daya total</h3></summary>
   <p><strong>Catatan:</strong> Menghubungkan daya total radiasi $P_{\text{rad}}$ dengan arus puncak $I_0$ (atau RMS $I_{\text{rms}}$) pada terminal sumber melalui tahanan ekuivalen $R_{\text{rad}}$.</p>
@@ -801,7 +801,7 @@
   <h4>Definisi &amp; notasi</h4><p>Tahanan radiasi $R_{\text{rad}} = \frac{2P_{\text{rad}}}{I_0^2}$ ($\Omega$); arus RMS $I_{\text{rms}} = I_0/\sqrt{2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi faktor $2$: selalu pastikan apakah arus yang diberikan adalah amplitudo puncak fasor $I_0$ (pakai faktor $\frac{1}{2}$) atau nilai efektif RMS (tanpa faktor $\frac{1}{2}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk dipole Hertz dengan $P_{\text{rad}} = 10,0\text{ W}$ dan arus puncak $I_0 = 0,50\text{ A}$, maka $R_{\text{rad}} = \frac{2\times 10,0}{0,25} = 80,0\text{ }\Omega$. Jika nilai $0,50\text{ A}$ adalah arus RMS, $R_{\text{rad}}$ hanya $40,0\text{ }\Omega$. Latihan: Tunjukkan bahwa $R_{\text{rad}}$ dipole Hertz bernilai tepat $80\pi^2(d/\lambda)^2\text{ }\Omega$ dari rumus $P_{E1}$ Bab 8.A.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan impedansi input dengan metode EMF terinduksi (*induced EMF method*) atau metode momen (MoM) yang dibahas pada buku teknik antena.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan impedansi input dengan metode EMF terinduksi (<em>induced EMF method</em>) atau metode momen (MoM) yang dibahas pada buku teknik antena.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 8.A langsung dengan deskripsi rangkaian ekivalen sumber di Subbab 12.B. Sumber: [IEEE145] IEEE (1993).</p>
   <h4>Kesalahan umum</h4><p>Mencampurkan arus puncak $I_0$ ke dalam rumus $I^2 R_{\text{rad}}$ sehingga memperoleh tahanan radiasi yang meleset faktor $2$.</p>
   </details>
@@ -814,7 +814,7 @@
   <h4>Definisi &amp; notasi</h4><p>Koefisien eksak CODATA 2022: $\frac{2\pi}{3}\eta_0 = 789,022\text{ }\Omega$ (aproksimasi klasik $\eta_0 \approx 120\pi$ memberi $80\pi^2 \approx 789,568\text{ }\Omega$, selisih $0,07\%$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat: masukkan rasio $d/\lambda$. Bila $d/\lambda = 0,1$, $(d/\lambda)^2 = 0,01$, sehingga $R_{\text{rad}} \approx 7,89\text{ }\Omega$. Bila $d/\lambda = 0,01$, $R_{\text{rad}} \approx 0,0789\text{ }\Omega$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada $f = 1,00\text{ MHz}$ (gelombang AM, $\lambda = 299,8\text{ m}$), kawat dipole sepanjang $d = 3,00\text{ m}$ ($d/\lambda = 0,0100$) memiliki $R_{\text{rad}} = 789,02\times 10^{-4} = 0,0789\text{ }\Omega$. Untuk memancarkan $P = 100\text{ W}$, diperlukan arus puncak $I_0 = \sqrt{200/0,0789} = 50,3\text{ A}$! Latihan: Hitung $R_{\text{rad}}$ pada $d/\lambda = 0,05$ menggunakan nilai $\eta_0 = 376,730\text{ }\Omega$ dan bandingkan dengan aproksimasi $80\pi^2(d/\lambda)^2$.</p>
-  <h4>Batas Cakupan</h4><p>Rumus ini khusus untuk arus *seragam* (dipole Hertz ideal); dipole pendek kawat terbuka tanpa reservor dibahas di Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Rumus ini khusus untuk arus <em>seragam</em> (dipole Hertz ideal); dipole pendek kawat terbuka tanpa reservor dibahas di Bab 13.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Subbab 12.A dan menyiapkan analisis rugi ohmik pada Subbab 12.D. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus $R_{\text{rad}} = 80\pi^2(d/\lambda)^2$ untuk dipole setengah-gelombang ($d/\lambda = 0,5$), yang menghasilkan $197\text{ }\Omega$ alih-alih nilai benar sekitar $73,1\text{ }\Omega$.</p>
   </details>
@@ -835,9 +835,9 @@
   <summary><h3>D. Resistansi ohmik efek kulit (skin effect) dan efisiensi radiasi</h3></summary>
   <p><strong>Catatan:</strong> Menghitung rugi panas konduktor pada frekuensi tinggi menggunakan kedalaman kulit $\delta_s$ untuk membandingkan $R_{\text{loss}}$ terhadap $R_{\text{rad}}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai efisiensi radiasi $e_{\text{rad}} = R_{\text{rad}}/(R_{\text{rad}} + R_{\text{loss}})$ dan penguatan (*gain*) $G = e_{\text{rad}} D_0$.</p>
+  <h4>Tujuan</h4><p>Menilai efisiensi radiasi $e_{\text{rad}} = R_{\text{rad}}/(R_{\text{rad}} + R_{\text{loss}})$ dan penguatan (<em>gain</em>) $G = e_{\text{rad}} D_0$.</p>
   <h4>Poin bahasan</h4><p>Kedalaman kulit $\delta_s = \sqrt{\frac{2}{\omega\mu_0\sigma}}$; resistansi permukaan $R_s = \frac{1}{\sigma\delta_s} = \sqrt{\frac{\omega\mu_0}{2\sigma}}$; resistansi ohmik kawat bundar jari-jari $a$ sepanjang $d$ (arus seragam): $R_{\text{loss}} = \frac{d}{2\pi a} R_s$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konduktivitas tembaga $\sigma_{\text{Cu}} \approx 5,8\times 10^7\text{ S m}^{-1}$; efisiensi $e_{\text{rad}} = \frac{R_{\text{rad}}}{R_{\text{rad}} + R_{\text{loss}}}$; *gain* $G = e_{\text{rad}} D_0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konduktivitas tembaga $\sigma_{\text{Cu}} \approx 5,8\times 10^7\text{ S m}^{-1}$; efisiensi $e_{\text{rad}} = \frac{R_{\text{rad}}}{R_{\text{rad}} + R_{\text{loss}}}$; <em>gain</em> $G = e_{\text{rad}} D_0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung efisiensi: (1) hitung $\delta_s$ pada frekuensi $f$; (2) pastikan jari-jari kawat $a \gg \delta_s$ agar rumus permukaan sah; (3) hitung $R_{\text{loss}}$; (4) bandingkan terhadap $R_{\text{rad}}$ dalam rasio $e_{\text{rad}}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Kawat tembaga panjang $d = 0,10\text{ m}$ dan jari-jari $a = 1,0\text{ mm}$ pada $f = 10\text{ MHz}$ ($\lambda = 29,98\text{ m}$, $d/\lambda = 0,00334$): $\delta_s = \sqrt{2/(2\pi\cdot 10^7 \cdot 4\pi\cdot 10^{-7}\cdot 5,8\times 10^7)} = 20,9\text{ }\mu\text{m}$, $R_s = 8,25\times 10^{-4}\text{ }\Omega$, sehingga $R_{\text{loss}} = 0,0131\text{ }\Omega$. Sementara $R_{\text{rad}} = 789,02(0,00334)^2 = 0,00878\text{ }\Omega$! Efisiensinya hanya $e_{\text{rad}} = 0,00878/(0,00878+0,0131) = 40,1\%$ ($G = 0,603 = -2,20\text{ dBi}$). Latihan: Ulangi perhitungan untuk panjang kawat $d = 1,0\text{ m}$ pada frekuensi yang sama.</p>
   <h4>Batas Cakupan</h4><p>Hanya memasukkan rugi ohmik kawat lurus tanpa rugi dielektrik, sambungan solder, atau rugi jaringan penyesuai impedansi.</p>
@@ -848,12 +848,12 @@
   <summary><h3>E. Pengaruh ketidakcocokan impedansi (koefisien pantul Γ)</h3></summary>
   <p><strong>Catatan:</strong> Merumuskan fraksi daya yang benar-benar diterima oleh dipole ketika dihubungkan ke sumber berimpedansi karakteristik $Z_0$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan kerugian refleksi (*mismatch loss*) dari kerugian ohmik internal ($e_{\text{rad}}$).</p>
+  <h4>Tujuan</h4><p>Memisahkan kerugian refleksi (<em>mismatch loss</em>) dari kerugian ohmik internal ($e_{\text{rad}}$).</p>
   <h4>Poin bahasan</h4><p>Koefisien pantul tegangan $\Gamma = \frac{Z_{\text{in}} - Z_0}{Z_{\text{in}} + Z_0}$; efisiensi refleksi $e_r = 1 - |\Gamma|^2$; efisiensi total $e_0 = e_r e_{\text{rad}}$; mengapa reaktansi besar $X_{\text{in}}$ membuat $|\Gamma| \to 1$.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio gelombang berdiri tegangan $\text{VSWR} = \frac{1+|\Gamma|}{1-|\Gamma|}$; efisiensi total $e_0 = (1-|\Gamma|^2)e_{\text{rad}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi antarmuka: masukkan $Z_{\text{in}} = R + iX$ dan $Z_0$ riil (misal $50\text{ }\Omega$), lalu hitung $|\Gamma|^2 = \frac{(R - Z_0)^2 + X^2}{(R + Z_0)^2 + X^2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika dipole memiliki $Z_{\text{in}} = 10 + 100i\text{ }\Omega$ dihubungkan langsung ke sumber $Z_0 = 50\text{ }\Omega$, maka $|\Gamma|^2 = \frac{(-40)^2 + 100^2}{(60)^2 + 100^2} = \frac{11.600}{13.600} = 0,853$, sehingga hanya $e_r = 14,7\%$ daya sumber yang masuk ke dipole! Latihan: Hitung $|\Gamma|^2$ dan $e_r$ apabila bagian reaktif $X = 100\text{ }\Omega$ ditiadakan sempurna menjadi $Z_{\text{in}} = 10\text{ }\Omega$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain *L-network*, *stub matching*, atau *balun* — seluruh rekayasa pencocokan impedansi adalah ranah Buku 35.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain <em>L-network</em>, <em>stub matching</em>, atau <em>balun</em> — seluruh rekayasa pencocokan impedansi adalah ranah Buku 35.</p>
   <h4>Keterkaitan</h4><p>Menutup analisis impedansi pengantar sebelum melihat perbedaan model reservor vs arus segitiga pada Bab 13. Sumber: [IEEE145] IEEE (1993).</p>
   <h4>Kesalahan umum</h4><p>Menyalahkan efisiensi radiasi internal ($e_{\text{rad}}$) atas hilangnya daya yang sebenarnya terpantul balik ke generator akibat ketidakcocokan impedansi ($e_r$).</p>
   </details>
@@ -884,9 +884,9 @@
   <h4>Definisi &amp; notasi</h4><p>Tegangan puncak antar-bola $V_0 \approx \frac{q_0}{2\pi\varepsilon_0 R_b} = \frac{I_0}{2\pi\varepsilon_0 \omega R_b}$ ($\text{V}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi syarat arus seragam: bandingkan kapasitansi ujung $C_{\text{ujung}} \approx 2\pi\varepsilon_0 R_b$ terhadap kapasitansi terdistribusi kawat. Bila $C_{\text{ujung}}$ mendominasi, profil arus sepanjang $d$ mendekati konstanta datar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dua bola logam berjari-jari $R_b = 0,15\text{ m}$ (mirip aparatus Hertz asli) terpisah $d = 1,0\text{ m}$ memiliki kapasitansi ujung seri $C \approx 2\pi\varepsilon_0 R_b = 8,34\text{ pF}$. Pada $f = 50\text{ MHz}$ ($\omega = 3,142\times 10^8\text{ rad s}^{-1}$) dengan arus $I_0 = 1,0\text{ A}$, tegangan antar-bola mencapai $V_0 \approx 381\text{ V}$. Latihan: Hitung daya radiasi konfigurasi ini jika arus dianggap seragam sepanjang $1,0\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas desain *top-hat capacitive loading* praktis untuk pemancar LF/MF komersial.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain <em>top-hat capacitive loading</em> praktis untuk pemancar LF/MF komersial.</p>
   <h4>Keterkaitan</h4><p>Mewujudkan model ideal Bab 4.A menjadi perangkat fisik nyata; menghubungkan ke eksperimen Hertz pada Bab 14. Sumber: [Hertz1888a] Hertz (1888).</p>
-  <h4>Kesalahan umum</h4><p>Menyangka bahwa kawat logam lurus pendek *tanpa* bola atau pelat ujung tetap memiliki arus seragam $I(z) = I_0$ hingga ke ujung terbuka.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka bahwa kawat logam lurus pendek <em>tanpa</em> bola atau pelat ujung tetap memiliki arus seragam $I(z) = I_0$ hingga ke ujung terbuka.</p>
   </details>
   <details>
   <summary><h3>B. Dipole pendek kawat terbuka dengan profil arus segitiga</h3></summary>
@@ -931,13 +931,13 @@
   <summary><h3>E. Parameter fisis penerima: tegangan rangkaian terbuka pada dipole pendek</h3></summary>
   <p><strong>Catatan:</strong> Mengaitkan panjang efektif $h_{\text{eff}}$ dengan tegangan terbuka $V_{\text{oc}}$ yang diinduksi oleh medan listrik datang $\mathbf{E}_{\text{inc}}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung $V_{\text{oc}}$ dan daya terima maksimum terpadan (*matched load*) pada dipole pendek.</p>
+  <h4>Tujuan</h4><p>Menghitung $V_{\text{oc}}$ dan daya terima maksimum terpadan (<em>matched load</em>) pada dipole pendek.</p>
   <h4>Poin bahasan</h4><p>Hubungan resiprositas $V_{\text{oc}} = \mathbf{E}_{\text{inc}}\cdot\mathbf{h}_{\text{eff}}$; rangkaian Thévenin penerima dengan sumber tegangan $V_{\text{oc}}$ dan impedansi seri $Z_{\text{in}}$; daya maksimum ke beban terpadan $P_{\max} = \frac{|V_{\text{oc}}|^2}{8R_{\text{rad}}}$ (tanpa rugi).</p>
   <h4>Definisi &amp; notasi</h4><p>Konsistensi dengan luas efektif: $P_{\max} = \frac{E_0^2 h_{\text{eff}}^2}{8 R_{\text{rad}}} = \left(\frac{E_0^2}{2\eta_0}\right)\left(\frac{1,5\lambda^2}{4\pi}\right) = \langle S_{\text{inc}}\rangle A_{e,\max}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan konsistensi: substitusikan $R_{\text{rad}} = \frac{2\pi\eta_0}{3}(h_{\text{eff}}/\lambda)^2$ ke dalam $\frac{E_0^2 h_{\text{eff}}^2}{8R_{\text{rad}}}$. Faktor $h_{\text{eff}}^2$ *saling menghapus* secara eksak!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Gelombang bidang $E_0 = 10,0\text{ mV m}^{-1}$ pada $f = 100\text{ MHz}$ ($\lambda = 2,998\text{ m}$) menimpa dipole pendek $d = 0,20\text{ m}$ ($h_{\text{eff}} = 0,10\text{ m}$) dengan polarisasi sejajar. Maka $V_{\text{oc}} = 1,00\text{ mV}$, $R_{\text{rad}} = 0,878\text{ }\Omega$, dan $P_{\max} = \frac{10^{-6}}{8\times 0,877} = 1,425\times 10^{-7}\text{ W} = 0,143\text{ }\mu\text{W}$. Latihan: Hitung daya maksimum tersebut menggunakan $A_{e,\max} = 1,5\lambda^2/(4\pi)$ dan pastikan angkanya identik.</p>
-  <h4>Batas Cakupan</h4><p>Hanya menguraikan prinsip fisika penerimaan; analisis *noise figure* dan penguat LNA dibahas di buku rekayasa telekomunikasi.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis detektor celah percik (*spark-gap ring*) yang dipakai Hertz di Bab 14. Sumber: [Balanis2016] Balanis (2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan konsistensi: substitusikan $R_{\text{rad}} = \frac{2\pi\eta_0}{3}(h_{\text{eff}}/\lambda)^2$ ke dalam $\frac{E_0^2 h_{\text{eff}}^2}{8R_{\text{rad}}}$. Faktor $h_{\text{eff}}^2$ <em>saling menghapus</em> secara eksak!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Gelombang bidang $E_0 = 10,0\text{ mV m}^{-1}$ pada $f = 100\text{ MHz}$ ($\lambda = 2,998\text{ m}$) menimpa dipole pendek $d = 0,20\text{ m}$ ($h_{\text{eff}} = 0,10\text{ m}$) dengan polarisasi sejajar. Maka $V_{\text{oc}} = 1,00\text{ mV}$, $R_{\text{rad}} = 0,878\text{ }\Omega$, dan $P_{\max} = \frac{10^{-6}}{8\times 0,878} = 1,424\times 10^{-7}\text{ W} = 0,142\text{ }\mu\text{W}$. Latihan: Hitung daya maksimum tersebut menggunakan $A_{e,\max} = 1,5\lambda^2/(4\pi)$ dan pastikan angkanya identik.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menguraikan prinsip fisika penerimaan; analisis <em>noise figure</em> dan penguat LNA dibahas di buku rekayasa telekomunikasi.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis detektor celah percik (<em>spark-gap ring</em>) yang dipakai Hertz di Bab 14. Sumber: [Balanis2016] Balanis (2016).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa tegangan terbuka maksimum selalu terjadi saat dipole diperpendek tanpa batas; $V_{\text{oc}}$ turun linier terhadap $h_{\text{eff}}$, namun jika bebas rugi dan terpadan sempurna $P_{\max}$ tetap konstan.</p>
   </details>
 </details>
@@ -956,7 +956,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika $L = 0,20\text{ }\mu\text{H}$ dan $C = 10\text{ pF}$, maka $f_0 = \frac{1}{2\pi\sqrt{2\times 10^{-18}}} = 112,5\text{ MHz}$ ($\lambda = 2,66\text{ m}$). Untuk eksperimen UHF Hertz ($f \approx 450\text{ MHz}$), ukuran batang diperkecil drastis menjadi $\sim 26\text{ cm}$. Latihan: Hitung kapasitansi $C$ yang menghasilkan $\lambda = 6,0\text{ m}$ jika $L = 0,50\text{ }\mu\text{H}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas parameter fisika osilator historis; sejarah biografi Hertz di luar relevansi eksperimen tidak diuraikan panjang.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan geometri dipole reservor Bab 13.A ke bukti empiris bersejarah. Sumber: [Hertz1887] Hertz (1887).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa osilator Hertz memancarkan gelombang kontinu monokromatik murni; sinyalnya adalah rentetan pulsa osilasi teredam cepat (*damped wave trains*) yang dipicu setiap lonjakan percikan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa osilator Hertz memancarkan gelombang kontinu monokromatik murni; sinyalnya adalah rentetan pulsa osilasi teredam cepat (<em>damped wave trains</em>) yang dipicu setiap lonjakan percikan.</p>
   </details>
   <details>
   <summary><h3>B. Detektor cincin celah percik (resonator dipole magnetik)</h3></summary>
@@ -995,14 +995,14 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika kisi kawat berputar membentuk sudut $30^\circ$ terhadap arah polarisasi $\mathbf{E}$ dipole vertikal, komponen yang lolos adalah $E_0\sin 30^\circ = 0,5 E_0$, sehingga intensitas daya yang lolos turun menjadi $0,25 I_0$ ($-6,02\text{ dB}$). Latihan: Hitung sudut kritis refleksi total dalam prisma aspal dengan indeks bias $n = 1,69$ terhadap udara.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan hukum optika geometris dasar untuk memahami uji Hertz; tidak membahas desain lensa dielektrik RF modern.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian pembuktian eksperimental polarisasi Bab 9.A dan Bab 14. Sumber: [Hertz1888b] Hertz (1888).</p>
-  <h4>Kesalahan umum</h4><p>Mengira gelombang radio akan lolos saat arah kawat kisi *sejajar* dengan medan listrik $\mathbf{E}$ (analogi celah mekanis); yang terjadi justru sebaliknya — kawat sejajar memantulkan gelombang!</p>
+  <h4>Kesalahan umum</h4><p>Mengira gelombang radio akan lolos saat arah kawat kisi <em>sejajar</em> dengan medan listrik $\mathbf{E}$ (analogi celah mekanis); yang terjadi justru sebaliknya — kawat sejajar memantulkan gelombang!</p>
   </details>
   <details>
   <summary><h3>E. Dampak historis dan evolusi dari eksperimen Hertz menuju telekomunikasi</h3></summary>
   <p><strong>Catatan:</strong> Menelusuri secara ringkas lompatan konseptual dari deteksi jarak ruangan laboratorium (Hertz) menuju komunikasi radio lintas benua tanpa membahas detail rekayasa komersial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efisiensi dan sensitivitas sistem percik awal dengan kebutuhan daya pancar modern.</p>
-  <h4>Poin bahasan</h4><p>Konfirmasi teori medan Maxwell–Heaviside; transisi ke gelombang kontinu (CW); peran ketinggian antena dan frekuensi dalam menembus hambatan bumi; batas jangkauan garis pandang (*line-of-sight*) dipole ruang bebas.</p>
+  <h4>Poin bahasan</h4><p>Konfirmasi teori medan Maxwell–Heaviside; transisi ke gelombang kontinu (CW); peran ketinggian antena dan frekuensi dalam menembus hambatan bumi; batas jangkauan garis pandang (<em>line-of-sight</em>) dipole ruang bebas.</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan Friis dasar sebagai pembanding jangkauan: $\frac{P_r}{P_t} = G_t G_r \left(\frac{\lambda}{4\pi r}\right)^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur taksiran tautan ruang bebas sederhana: masukkan $G_t = G_r = 1,5$ (dua dipole pendek tanpa rugi), $\lambda$, dan jarak $r$ untuk melihat besarnya peluruhan daya $1/r^2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dua dipole pendek ideal ($G = 1,5$) terpisah jarak $r = 10,0\text{ m}$ pada $f = 300\text{ MHz}$ ($\lambda = 0,999\text{ m}$): $\frac{P_r}{P_t} = (1,5)^2\left(\frac{0,999}{40\pi}\right)^2 = 1,42\times 10^{-4}$ ($-38,5\text{ dB}$). Latihan: Hitung daya terima jika pemancar memancarkan $P_t = 1,0\text{ W}$ pada jarak $r = 100\text{ m}$.</p>
@@ -1037,9 +1037,9 @@
   <h4>Definisi &amp; notasi</h4><p>Konstanta waktu Abraham–Lorentz untuk elektron: $\tau_e = \frac{\mu_0 e^2}{6\pi m_e c} = \frac{2}{3}\frac{r_e}{c} \approx 6,266\times 10^{-24}\text{ s}$ (dengan radius klasik elektron $r_e \approx 2,818\times 10^{-15}\text{ m}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur integrasi parsial: tulis $\mathbf{a}\cdot\mathbf{a} = \frac{d}{dt}(\mathbf{v}\cdot\mathbf{a}) - \mathbf{v}\cdot\dot{\mathbf{a}}$. Suku batas $\left[\mathbf{v}\cdot\mathbf{a}\right]_{t_1}^{t_2}$ tepat lenyap untuk gerak periodik atau gerak yang diawali dan diakhiri dengan $a=0$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk osilator harmonik elektron $x(t) = x_0\cos(\omega t)$, $\dot{a} = -\omega^2 v$, sehingga $\mathbf{F}_{\text{rad}} = -m_e\tau_e\omega^2\mathbf{v}$, yang bekerja persis seperti gaya gesek viskos linier! Pada cahaya tampak $\omega = 3,5\times 10^{15}\text{ rad s}^{-1}$, $\tau_e\omega = 2,19\times 10^{-8} \ll 1$. Latihan: Verifikasi satuan SI dari $\frac{\mu_0 q^2}{6\pi mc}$ adalah tepat detik ($\text{s}$).</p>
-  <h4>Batas Cakupan</h4><p>Penurunan melalui integral parsial bersifat efektif untuk gerak periodik/terbatas; paradoks solusi *runaway* hanya dijelaskan batasnya pada Subbab 15.D.</p>
+  <h4>Batas Cakupan</h4><p>Penurunan melalui integral parsial bersifat efektif untuk gerak periodik/terbatas; paradoks solusi <em>runaway</em> hanya dijelaskan batasnya pada Subbab 15.D.</p>
   <h4>Keterkaitan</h4><p>Menggunakan daya Larmor Bab 8.C untuk membangun dinamika osilator teredam pada Subbab 15.C. Sumber: [Griffiths2023] Griffiths (2023).</p>
-  <h4>Kesalahan umum</h4><p>Mengira gaya reaksi radiasi sebanding dengan kecepatan $-b\mathbf{v}$ untuk *semua* jenis gerak; rumus umumnya sebanding dengan turunan percepatan (*jerk*) $\dot{\mathbf{a}}$, dan baru mereduksi ke $-m\tau\omega^2\mathbf{v}$ pada gerak harmonik.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya reaksi radiasi sebanding dengan kecepatan $-b\mathbf{v}$ untuk <em>semua</em> jenis gerak; rumus umumnya sebanding dengan turunan percepatan (<em>jerk</em>) $\dot{\mathbf{a}}$, dan baru mereduksi ke $-m\tau\omega^2\mathbf{v}$ pada gerak harmonik.</p>
   </details>
   <details>
   <summary><h3>C. Osilator harmonik dipole teredam dan lebar garis spektral alami</h3></summary>
@@ -1048,24 +1048,24 @@
   <h4>Tujuan</h4><p>Menghitung lebar garis alami $\Delta\lambda$ yang ternyata hampir konstan di seluruh spektrum optik!</p>
   <h4>Poin bahasan</h4><p>Persamaan gerak $\ddot{x} + \gamma\dot{x} + \omega_0^2 x = 0$ dengan koefisien redaman radiasi $\gamma = \tau_e\omega_0^2$ (untuk $\gamma \ll \omega_0$); peluruhan energi $E(t) = E_0 e^{-\gamma t}$; transformasi Fourier menghasilkan profil spektral Lorentzian $I(\omega) \propto \frac{1}{(\omega-\omega_0)^2 + (\gamma/2)^2}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Lebar penuh setengah maksimum (FWHM) frekuensi sudut $\Delta\omega = \gamma = \tau_e\omega_0^2$; lebar garis panjang gelombang klasik $\Delta\lambda = \frac{\lambda^2}{2\pi c}\gamma = 2\pi c\tau_e = \frac{4\pi}{3}r_e \approx 1,180\times 10^{-14}\text{ m} = 1,18\times 10^{-4}\text{ Å}$!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi *quality factor* osilator: hitung $Q = \omega_0/\gamma = 1/(\tau_e\omega_0)$. Untuk osilator atomik optik, $Q \sim 10^7\text{–}10^8$ sehingga garis emisi sangat tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi <em>quality factor</em> osilator: hitung $Q = \omega_0/\gamma = 1/(\tau_e\omega_0)$. Untuk osilator atomik optik, $Q \sim 10^7\text{–}10^8$ sehingga garis emisi sangat tajam.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk elektron berosilasi pada panjang gelombang $\lambda_0 = 500\text{ nm}$ ($\omega_0 = 3,767\times 10^{15}\text{ rad s}^{-1}$), laju peluruhan $\gamma = (6,266\times 10^{-24})(3,767\times 10^{15})^2 = 8,89\times 10^7\text{ s}^{-1}$, sehingga waktu hidup energi $\tau_{\text{life}} = 1/\gamma = 11,2\text{ ns}$ (sangat cocok dengan orde waktu hidup keadaan tereksitasi atom nyata!). Latihan: Hitung faktor kualitas $Q$ dan lebar garis $\Delta\omega/\omega_0$ pada $\lambda_0 = 500\text{ nm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas pelebaran alami klasik (*natural linewidth*); pelebaran Doppler termal dan tumbukan di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas pelebaran alami klasik (<em>natural linewidth</em>); pelebaran Doppler termal dan tumbukan di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan model respons osilator terpaksa untuk hamburan Rayleigh pada Bab 16. Sumber: [Jackson1998] Jackson (1998).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa lebar garis alami dalam satuan panjang gelombang $\Delta\lambda$ bergantung kuat pada warna cahaya; dalam model klasik elektron, $\Delta\lambda = \frac{4\pi}{3}r_e$ bersifat *universal* dan independen dari $\lambda_0$!</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa lebar garis alami dalam satuan panjang gelombang $\Delta\lambda$ bergantung kuat pada warna cahaya; dalam model klasik elektron, $\Delta\lambda = \frac{4\pi}{3}r_e$ bersifat <em>universal</em> dan independen dari $\lambda_0$!</p>
   </details>
   <details>
   <summary><h3>D. Paradoks solusi runaway, prapercepatan, dan batas elektrodinamika klasik</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan secara jujur keterbatasan persamaan Abraham–Lorentz ketika diterapkan pada skala waktu seorde $\tau_e \approx 6,27\times 10^{-24}\text{ s}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mengapa elektrodinamika klasik berhenti berlaku sebelum skala radius klasik elektron dan memunculkan koreksi Landau–Lifshitz.</p>
-  <h4>Poin bahasan</h4><p>Solusi tak fisis $a(t) = a_0 e^{t/\tau}$ pada gaya luar nol; solusi integral non-kausal (*preacceleration* selama $\sim \tau_e$ sebelum gaya bekerja); pendekatan orde-terendah Landau–Lifshitz (mengganti $\dot{\mathbf{a}}$ dengan $\dot{\mathbf{F}}_{\text{ext}}/m$).</p>
+  <h4>Poin bahasan</h4><p>Solusi tak fisis $a(t) = a_0 e^{t/\tau}$ pada gaya luar nol; solusi integral non-kausal (<em>preacceleration</em> selama $\sim \tau_e$ sebelum gaya bekerja); pendekatan orde-terendah Landau–Lifshitz (mengganti $\dot{\mathbf{a}}$ dengan $\dot{\mathbf{F}}_{\text{ext}}/m$).</p>
   <h4>Definisi &amp; notasi</h4><p>Skala waktu batas klasik $\tau_e \approx 6,27\times 10^{-24}\text{ s}$; perbandingan terhadap skala waktu kuantum Compton $\hbar/(m_e c^2) \approx 1,29\times 10^{-21}\text{ s} \approx \frac{3}{2\alpha}\tau_e$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnostik aman: selalu uji syarat $\tau_e \omega \ll 1$ (atau $\tau_e |\dot{a}| \ll |a|$). Bila terpenuhi, persamaan Landau–Lifshitz menghilangkan seluruh solusi *runaway* dan memberikan dinamika klasik yang stabil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnostik aman: selalu uji syarat $\tau_e \omega \ll 1$ (atau $\tau_e |\dot{a}| \ll |a|$). Bila terpenuhi, persamaan Landau–Lifshitz menghilangkan seluruh solusi <em>runaway</em> dan memberikan dinamika klasik yang stabil.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk medan laser terkuat saat ini dengan panjang gelombang $\lambda = 800\text{ nm}$ ($\omega = 2,35\times 10^{15}\text{ rad s}^{-1}$), rasio $\tau_e\omega = 1,47\times 10^{-8} \ll 1$, sehingga aproksimasi Landau–Lifshitz sangat akurat. Latihan: Tentukan frekuensi foton $\hbar\omega$ saat $\tau_e\omega = 1$ dan bandingkan dengan energi diam elektron $0,511\text{ MeV}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan versi relativistik Lorentz–Abraham–Dirac (LAD) secara penuh.</p>
   <h4>Keterkaitan</h4><p>Menutup bahasan fisika osilator internal sebelum masuk ke aplikasi hamburan cahaya di Bab 16. Sumber: [LandauLifshitz1980] Landau & Lifshitz (1980).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap paradoks *runaway* membuktikan teori Maxwell salah; masalahnya muncul dari asumsi muatan titik klasik berenergi diri takhingga sebelum efek kuantum (QED) mengambil alih di skala Compton.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap paradoks <em>runaway</em> membuktikan teori Maxwell salah; masalahnya muncul dari asumsi muatan titik klasik berenergi diri takhingga sebelum efek kuantum (QED) mengambil alih di skala Compton.</p>
   </details>
   <details>
   <summary><h3>E. Aplikasi radiasi dan momentum pada pendinginan atau kontrol partikel kecil</h3></summary>
@@ -1076,9 +1076,9 @@
   <h4>Definisi &amp; notasi</h4><p>Hubungan penampang hamburan $\sigma$ dengan gaya: $\langle F\rangle = \frac{\sigma\langle S_{\text{inc}}\rangle}{c}$ ($\text{N}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat: kalikan intensitas cahaya $\langle S_{\text{inc}}\rangle$ dengan penampang hamburan $\sigma$ lalu bagi dengan $c$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Partikel dielektrik kecil dengan penampang hamburan $\sigma = 1,0\times 10^{-16}\text{ m}^2$ terkena berkas laser berintensitas $1,0\times 10^6\text{ W m}^{-2}$. Gaya hamburan rata-ratanya $F = \frac{10^{-10}}{2,998\times 10^8} = 3,34\times 10^{-19}\text{ N}$ — sangat kecil namun signifikan bagi partikel bermassa femtogram! Latihan: Hitung percepatan yang dialami partikel bermassa $1,0\times 10^{-18}\text{ kg}$ akibat gaya tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail eksperimen *optical tweezers* atau pendinginan Doppler kuantum tingkat lanjut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail eksperimen <em>optical tweezers</em> atau pendinginan Doppler kuantum tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan intuitif menuju bab khusus hamburan Rayleigh (Bab 16). Sumber: [Zangwill2013] Zangwill (2013).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bahwa karena radiasi dipole tidak mempunyai momentum netto, partikel yang menghamburkan gelombang tidak menerima dorongan; dorongan netto muncul karena momentum *gelombang datang* searah $+\hat{\mathbf{k}}$ diserap lalu dipancarkan ulang secara simetris!</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa karena radiasi dipole tidak mempunyai momentum netto, partikel yang menghamburkan gelombang tidak menerima dorongan; dorongan netto muncul karena momentum <em>gelombang datang</em> searah $+\hat{\mathbf{k}}$ diserap lalu dipancarkan ulang secara simetris!</p>
   </details>
 </details>
 
@@ -1164,7 +1164,7 @@
   <h4>Definisi &amp; notasi</h4><p>Galat relatif komponen tangensial terhadap medan jauh: $\delta_E(x) = \left|\sqrt{1 - x^{-2} + x^{-4}} - 1\right|$; rasio amplitudo kontaminasi radial $|E_r|/|E_\theta| \propto x^{-1}\cot\theta$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan jarak uji: selesaikan $\delta_E(x) \le \epsilon$ dan $|E_r|/|E_\theta| \le \epsilon$ untuk $x = kr$. Gunakan nilai $x$ terbesar lalu konversi ke $r = x\lambda/(2\pi)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk $x = kr = 5$ ($r = 0,796\lambda$), $\sqrt{1 - 0,04 + 0,0016} = 0,9806$ (galat amplitudo $E_\theta$ sekitar $1,94\%$), sedangkan pada $\theta = 45^\circ$ rasio $|E_r|/|E_\theta| \approx 2/5 = 40\%$! Pada $x = 20$ ($r = 3,18\lambda$), $|E_r|/|E_\theta|$ turun menjadi $10\%$. Latihan: Tentukan jarak minimum dalam $\lambda$ agar komponen radial $|E_r|$ tidak melebihi $5\%$ dari $|E_\theta|$ pada $\theta = 45^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas detail konstruksi penyerap piramida *anechoic chamber* RF industri.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail konstruksi penyerap piramida <em>anechoic chamber</em> RF industri.</p>
   <h4>Keterkaitan</h4><p>Menggunakan ekspresi eksak Bab 4.D untuk mengaudit kualitas data eksperimen. Sumber: [IEEE145] IEEE (1993).</p>
   <h4>Kesalahan umum</h4><p>Menganggap bahwa karena amplitudo $E_\theta$ sudah akurat pada $kr = 5$, seluruh gelombang sudah berbentuk gelombang bidang; komponen radial $E_r$ masih besar dan meluruh lebih lambat ($1/kr$).</p>
   </details>
@@ -1172,21 +1172,21 @@
   <summary><h3>B. Pengukuran pola sin²θ menggunakan probe dipole kecil dan goniometer</h3></summary>
   <p><strong>Catatan:</strong> Merancang prosedur eksperimen pengukuran pola bidang $E$ dan bidang $H$ dengan memutar sumber terhadap probe tetap di ruang bebas gangguan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun kurva kalibrasi sudut, memeriksa simetri kiri–kanan, dan mengukur kedalaman *null* di $\theta = 0$.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan gangguan pantulan dinding/lantai; ketidakpastian sudut goniometer $\Delta\theta$; pengaruh kabel umpan logam yang sejajar vektor $\mathbf{E}$ (pemicu arus *common-mode* yang merusak *null*).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kedalaman *null* terukur $N_{\text{dB}} = 10\log_{10}(U(0)/U(\pi/2))$ ($\text{dB}$); ketidakpastian gabungan $u_c(U)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi data: (1) rekam daya setiap $\Delta\theta = 5^\circ$ selama putaran penuh $360^\circ$; (2) bandingkan simetri $U(\theta)$ vs $U(180^\circ-\theta)$; (3) periksa kedalaman *null* (target $\le -20\text{ dB}$ untuk setup laboratorium baik); (4) cocokkan model $A\sin^2(\theta - \theta_0) + B$ lewat regresi kuadrat terkecil.</p>
+  <h4>Tujuan</h4><p>Menyusun kurva kalibrasi sudut, memeriksa simetri kiri–kanan, dan mengukur kedalaman <em>null</em> di $\theta = 0$.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan gangguan pantulan dinding/lantai; ketidakpastian sudut goniometer $\Delta\theta$; pengaruh kabel umpan logam yang sejajar vektor $\mathbf{E}$ (pemicu arus <em>common-mode</em> yang merusak <em>null</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kedalaman <em>null</em> terukur $N_{\text{dB}} = 10\log_{10}(U(0)/U(\pi/2))$ ($\text{dB}$); ketidakpastian gabungan $u_c(U)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi data: (1) rekam daya setiap $\Delta\theta = 5^\circ$ selama putaran penuh $360^\circ$; (2) bandingkan simetri $U(\theta)$ vs $U(180^\circ-\theta)$; (3) periksa kedalaman <em>null</em> (target $\le -20\text{ dB}$ untuk setup laboratorium baik); (4) cocokkan model $A\sin^2(\theta - \theta_0) + B$ lewat regresi kuadrat terkecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Di sudut dekat sumbu $\theta = 5^\circ$, nilai teoretisnya $\sin^2 5^\circ = 0,00760$ ($-21,2\text{ dB}$). Jika ada kesalahan sudut pemasangan goniometer $\Delta\theta = \pm 2^\circ$, maka pada $\theta = 7^\circ$ daya naik menjadi $-18,3\text{ dB}$ (perubahan hampir $3\text{ dB}$!). Latihan: Hitung sensitivitas perubahan daya $\Delta U/U$ terhadap kesalahan sudut $\Delta\theta = 1^\circ$ di $\theta = 15^\circ$ dan di $\theta = 90^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup teknik kompensasi ruangan *time-gating* VNA tingkat lanjut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup teknik kompensasi ruangan <em>time-gating</em> VNA tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Menguji prediksi kuantitatif Bab 6.A–6.B secara langsung di laboratorium. Sumber: [Balanis2016] Balanis (2016).</p>
-  <h4>Kesalahan umum</h4><p>Merentangkan kabel koaksial pengukur sejajar sumbu dipole listrik; kabel tersebut bertindak sebagai radiator parasitik yang mengisi penuh *null* pada $\theta = 0^\circ$.</p>
+  <h4>Kesalahan umum</h4><p>Merentangkan kabel koaksial pengukur sejajar sumbu dipole listrik; kabel tersebut bertindak sebagai radiator parasitik yang mengisi penuh <em>null</em> pada $\theta = 0^\circ$.</p>
   </details>
   <details>
   <summary><h3>C. Membedakan probe medan listrik (E-probe) dan probe medan magnetik (H-probe)</h3></summary>
   <p><strong>Catatan:</strong> Mengaitkan prinsip dipole kecil listrik dan dipole magnetik sebagai sensor diagnostik medan lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih probe yang tepat sesuai impedansi gelombang zona pengukuran (E-probe untuk E1 dekat, H-probe untuk M1 dekat).</p>
-  <h4>Poin bahasan</h4><p>E-probe (monopole/dipole pendek) peka terhadap proyeksi $\mathbf{E}$; H-probe (loop kecil berperisai) peka terhadap fluks $\mathbf{B}$ tegak lurus loop; penggunaan perisai koaksial untuk menolak *common-mode* listrik pada H-probe.</p>
+  <h4>Poin bahasan</h4><p>E-probe (monopole/dipole pendek) peka terhadap proyeksi $\mathbf{E}$; H-probe (loop kecil berperisai) peka terhadap fluks $\mathbf{B}$ tegak lurus loop; penggunaan perisai koaksial untuk menolak <em>common-mode</em> listrik pada H-probe.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor antena probe $AF = |\tilde{E}|/|\tilde{V}_{\text{out}}|$ ($\text{m}^{-1}$); satuan dB: $AF_{\text{dB}} = 20\log_{10}(AF)$ ($\text{dB m}^{-1}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnostik polarisasi dekat sumber: putar H-probe sebesar $90^\circ$ di titik yang sama; bila pembacaan turun $> 15\text{ dB}$, medan magnetik bersifat terarah kuat dan tegangan output tidak didominasi kopling kapasitif E-field parasitik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika probe dipole memiliki faktor antena $AF = 20\text{ dB m}^{-1}$ ($10\text{ m}^{-1}$) dan tegangan keluaran terukur pada penerima adalah $V_{\text{out}} = 2,0\text{ mV}$, maka kuat medan listrik datang adalah $E = AF \times V_{\text{out}} = 20\text{ mV m}^{-1}$. Latihan: Turunkan hubungan antara $AF$ dipole pendek dan panjang efektif $h_{\text{eff}}$ pada beban terpadan $50\text{ }\Omega$ (dalam batas ideal).</p>
@@ -1198,7 +1198,7 @@
   <summary><h3>D. Analisis galat dan batas validitas model dipole titik</h3></summary>
   <p><strong>Catatan:</strong> Menginventarisasi sumber penyimpangan sistematis antara model dipole ideal dengan benda fisik nyata.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuat anggaran ketidakpastian (*error budget*) sederhana untuk besaran $d/\lambda$, $kr$, pantulan lingkungan, dan rugi konduktor.</p>
+  <h4>Tujuan</h4><p>Membuat anggaran ketidakpastian (<em>error budget</em>) sederhana untuk besaran $d/\lambda$, $kr$, pantulan lingkungan, dan rugi konduktor.</p>
   <h4>Poin bahasan</h4><p>Empat sumber galat utama: (1) ukuran sumber terhingga ($kd$ tidak nol -> kontribusi E2/M1); (2) jarak ukur terbatas ($kr$ tidak $\infty$); (3) objek sekitar/lantai (interferensi multipath); (4) ketidaksamaan profil arus terhadap model Hertz.</p>
   <h4>Definisi &amp; notasi</h4><p>Galat propagasi daya kuadratik: $\frac{\delta P}{P} \approx 2\frac{\delta I_0}{I_0} + 2\frac{\delta d}{d} + 2\frac{\delta f}{f}$ (pada arus tetap).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit validitas model: hitung suku koreksi orde $(kd)^2/24$ untuk efek panjang terhingga dan $1/(kr)^2$ untuk efek jarak terbatas. Pilih suku terbesar sebagai batas akurasi teoretis sebelum melakukan eksperimen.</p>
@@ -1256,13 +1256,13 @@
   <p><strong>Catatan:</strong> Merinci batas serah terima materi dari Buku 06 ke buku-buku lain di dalam Cabang 02 Elektromagnetisme.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membantu pembaca memilih buku lanjutan berdasarkan tujuan belajar: teoretis lanjutan vs rekayasa perangkat.</p>
-  <h4>Poin bahasan</h4><p>Peta arah lanjut: (1) perambatan gelombang umum, refleksi Fresnel, pandu gelombang, dan difraksi → rumpun Gelombang Elektromagnetik dan Radiasi; (2) desain dipole $\lambda/2$, monopole, array, Yagi-Uda, *matching network*, dan *patch antenna* → Buku 35; (3) elektrodinamika kovarian dan radiasi sinkrotron relativistik → buku lanjutan relativitas elektrodinamika.</p>
+  <h4>Poin bahasan</h4><p>Peta arah lanjut: (1) perambatan gelombang umum, refleksi Fresnel, pandu gelombang, dan difraksi → rumpun Gelombang Elektromagnetik dan Radiasi; (2) desain dipole $\lambda/2$, monopole, array, Yagi-Uda, <em>matching network</em>, dan <em>patch antenna</em> → Buku 35; (3) elektrodinamika kovarian dan radiasi sinkrotron relativistik → buku lanjutan relativitas elektrodinamika.</p>
   <h4>Definisi &amp; notasi</h4><p>Klasifikasi seri: Buku 06 sebagai fondasi radiasi sumber titik paling sederhana dalam kurikulum elektrodinamika.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur belajar yang disarankan: kuasai E1/M1 nonrelativistik di Buku 06 → lanjutkan ke perambatan gelombang dalam medium/pandu gelombang atau langsung ke teknik antena praktis (Buku 35) sesuai kebutuhan riset atau rekayasa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk merancang antena pemancar Wi-Fi $2,40\text{ GHz}$ ($\lambda = 12,5\text{ cm}$), pembaca membawa konsep $R_{\text{rad}}$, $D_0$, $e_{\text{rad}}$, dan $\text{PLF}$ dari Buku 06 lalu mempelajari geometri *half-wave*, *microstrip patch*, dan *matching* $50\text{ }\Omega$ di Buku 35. Latihan: Susun tiga pertanyaan lanjutan dari proyek nyata Anda dan arahkan masing-masing ke buku tujuan yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk merancang antena pemancar Wi-Fi $2,40\text{ GHz}$ ($\lambda = 12,5\text{ cm}$), pembaca membawa konsep $R_{\text{rad}}$, $D_0$, $e_{\text{rad}}$, dan $\text{PLF}$ dari Buku 06 lalu mempelajari geometri <em>half-wave</em>, <em>microstrip patch</em>, dan <em>matching</em> $50\text{ }\Omega$ di Buku 35. Latihan: Susun tiga pertanyaan lanjutan dari proyek nyata Anda dan arahkan masing-masing ke buku tujuan yang tepat.</p>
   <h4>Batas Cakupan</h4><p>Tidak memuat daftar isi rinci buku tetangga yang belum dipublikasikan.</p>
   <h4>Keterkaitan</h4><p>Menjaga kohesi batas cakupan seri dari Bab 1.E hingga penutup buku. Sumber: [Zangwill2013] Zangwill (2013).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bahwa menuntaskan teori dipole Hertz sudah cukup untuk langsung membangun sistem antena komersial multi-band tanpa memahami *impedance matching* dan efek lingkungan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bahwa menuntaskan teori dipole Hertz sudah cukup untuk langsung membangun sistem antena komersial multi-band tanpa memahami <em>impedance matching</em> dan efek lingkungan.</p>
   </details>
   <details>
   <summary><h3>D. Studi kasus integratif: anggaran radiasi pemancar kecil multi-parameter</h3></summary>
@@ -1279,7 +1279,7 @@
   </details>
   <details>
   <summary><h3>E. Pertanyaan terbuka, frontier optika nano, dan penutup</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas secara ringkas bagaimana konsep klasik radiasi dipole tetap relevan di riset modern: nano-antena plasmonik, emisi spontan terpurcell (*Purcell effect*), dan sumber foton tunggal.</p>
+  <p><strong>Catatan:</strong> Mengulas secara ringkas bagaimana konsep klasik radiasi dipole tetap relevan di riset modern: nano-antena plasmonik, emisi spontan terpurcell (<em>Purcell effect</em>), dan sumber foton tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan kesinambungan langsung antara dipole Hertz klasik dan elektrodinamika kavitas kuantum modern.</p>
   <h4>Poin bahasan</h4><p>Percepatan laju emisi spontan dipole di dalam kavitas resonan atau dekat nanopartikel logam (faktor Purcell $F_P = \frac{3}{4\pi^2}\left(\frac{\lambda}{n}\right)^3\frac{Q}{V}$); keterkaitan dengan laju peluruhan klasik $\gamma$ (Bab 15.C) dan impedansi radiasi lokal.</p>
