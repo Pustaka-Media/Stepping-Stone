@@ -2,6176 +2,1284 @@
 
 <h2>Daftar Bab Buku 46</h2>
 
-<p><strong>Batas Cakupan:</strong> Skala nano dan permukaan dominan; nanopartikel, nanowire, dan nanokomposit; sifat yang berubah (melting point, optik, katalitik); karbon nanotube dan graphene pengantar; aplikasi industri (katalis, coating, elektronik); risiko dan regulasi pengantar; keterbatasan produksi massal. TIDAK membahas desain nanomaterial untuk obat-obatan (bidang 05 KEDOKTERAN DAN ILMU KESEHATAN), dan tidak membahas keamanan lingkungan detil (bidang 09 ILMU LINGKUNGAN)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas konsep dasar skala nano (1 hingga 100 nm), rasio permukaan terhadap volume, penurunan titik lebur, sifat mekanik, optik (quantum dots dan SPR), listrik, magnetik, dan katalitik, sintesis 0D/1D/2D (termasuk CNT dan graphene), nanokomposit, karakterisasi (SEM/TEM/AFM/XRD/DLS/BET), aplikasi industri, risiko dan regulasi dasar, serta kendala produksi massal. Integrasi komponen makro kritis seperti implan pinggul, bilah turbin superalloy, dan bantalan rel dibahas pada Buku 47.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Definisi Skala Nano dan Paradigma Ukuran</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan definisi operasional nanomaterial (1 hingga 100 nm) dan dua penyebab utama perubahan sifat material pada skala nano.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Batas skala nano 1 hingga 100 nm</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada batas skala nano 1 hingga 100 nm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan nanomaterial berdasarkan ISO/TS 80004 dan membandingkan ukurannya terhadap atom, virus, dan rambut manusia.</p>
+  <h4>Poin bahasan</h4><p>Material diklasifikasikan sebagai nanomaterial apabila minimal satu dimensinya berada pada rentang 1 hingga 100 nm dan menunjukkan sifat yang berbeda dari bentuk ruahnya. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>d = dimensi karakteristik (nm); 1 nm = 10^-9 m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi ukuran partikel dari mikrometer ke nanometer (×1000) dan bandingkan terhadap panjang ikatan khas (~0,25 nm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Partikel Au berdiameter 10 nm tersusun dari sekitar 30.000 atom, jauh lebih kecil dari sel darah merah (~7.000 nm). Hitung rasio diameter rambut (70 mikrometer) terhadap nanopartikel 35 nm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada klasifikasi geometris skala nano; efek kuantum dibahas di Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Pembuka utama seluruh Buku 46.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap bubuk halus sub-mikron otomatis menunjukkan sifat nanomaterial.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Dua pendorong utama perubahan sifat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada dua pendorong utama perubahan sifat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan efek rasio luas permukaan terhadap volume (SA/V) dan efek pengurungan kuantum (quantum confinement).</p>
+  <h4>Poin bahasan</h4><p>Penurunan ukuran menaikkan fraksi atom permukaan secara tajam sekaligus membatasi gerak elektron ketika ukuran mendekati panjang gelombang de Broglie. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>SA/V = luas permukaan / volume (m^-1); lambda_dB = panjang gelombang de Broglie.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai SA/V untuk bola, silinder, dan pelat tipis pada dimensi karakteristik yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola berdiameter 10 nm memiliki SA/V = 6/d = 6×10^8 m^-1, seribu kali lipat bola 10 mikrometer. Hitung SA/V kubus berusuk 20 nm.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual; rumus energi permukaan dan kuantum dibahas di Bab 2 dan Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1A ke Bab 2 hingga Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira hanya efek kuantum yang menyebabkan seluruh sifat nano berubah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Klasifikasi dimensi 0D, 1D, 2D, dan 3D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada klasifikasi dimensi 0d, 1d, 2d, dan 3d.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas diukur dengan metode Archimedes. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas diukur dengan metode Archimedes); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengelompokkan nanomaterial berdasarkan jumlah dimensi yang berada di luar rentang skala nano.</p>
+  <h4>Poin bahasan</h4><p>Nanopartikel (0D), kawat/tabung nano (1D), lapisan tipis/graphene (2D), dan nanokomposit ruah (3D) memiliki geometri dan aplikasi berbeda. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>nD = jumlah dimensi makro (&gt; 100 nm) pada struktur nano.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi jumlah dimensi terkekang (kurang dari 100 nm) untuk memilih kategori 0D, 1D, 2D, atau 3D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Graphene tebal 0,34 nm namun lebar 10 mikrometer termasuk nanomaterial 2D, sedangkan titik kuantum CdSe berdiameter 5 nm termasuk 0D. Klasifikasikan karbon nanotube berdiameter 1,5 nm dan panjang 2 mikrometer.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi morfologi dasar; sintesis tiap dimensi dibahas pada Bab 7 hingga Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat klasifikasi untuk Bab 7 sampai Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengklasifikasikan nanowire sebagai 2D hanya karena tampak seperti garis pada citra mikroskop.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Pendekatan top-down versus bottom-up</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pendekatan top-down versus bottom-up.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan strategi pengecilan dari material ruah dan perakitan atom demi atom.</p>
+  <h4>Poin bahasan</h4><p>Top-down (ball milling, litografi) cocok untuk produksi masif tertentu, sedangkan bottom-up (presipitasi, sol-gel, CVD) memberi kendali morfologi tinggi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Top-down = reduksi ukuran; bottom-up = nukleasi dan pertumbuhan dari prekursor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih pendekatan berdasarkan target distribusi ukuran, kemurnian, biaya, dan kapasitas produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembuatan pola transistor 5 nm memakai litografi EUV (top-down), sedangkan sintesis nanopartikel Ag dari larutan AgNO3 memakai pendekatan bottom-up. Sebutkan satu keunggulan dan satu kelemahan ball milling.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan strategi umum; detail proses berada di Bab 7 sampai Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Landasan pemilihan proses pada Bab 14 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pendekatan bottom-up selalu lebih murah daripada top-down.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Sejarah singkat dan tonggak nanosains</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sejarah singkat dan tonggak nanosains.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menelusuri tonggak dari kuliah Richard Feynman (1959) hingga penemuan fullerene, CNT, dan graphene.</p>
+  <h4>Poin bahasan</h4><p>Kemajuan instrumen seperti STM (1981) dan AFM (1986) membuka kemampuan melihat serta memanipulasi atom secara langsung. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>STM = Scanning Tunneling Microscope; AFM = Atomic Force Microscope.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun lini masa perkembangan instrumen karakterisasi terhadap kemunculan kelas nanomaterial baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaca Lycurgus Romawi abad ke-4 mengandung nanopartikel Au-Ag yang tampak hijau saat dipantulkan dan merah saat ditembus cahaya. Jelaskan mengapa nanosains modern baru berkembang pesat setelah dekade 1980-an.</p>
+  <h4>Batas Cakupan</h4><p>Ulasan historis ringkas tanpa detail instrumen elektron; detail karakterisasi dibahas di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Memberi konteks disiplin bagi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nanomaterial baru pertama kali muncul pada abad ke-21.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Peta keterkaitan buku ini dalam rumpun</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada peta keterkaitan buku ini dalam rumpun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat dengan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan Buku 46 sebagai penghubung antara metalurgi serbuk konvensional dan aplikasi material maju.</p>
+  <h4>Poin bahasan</h4><p>Buku 46 memfokuskan bahasan pada perubahan sifat akibat skala nano, sedangkan integrasi komponen makro seperti implan dan bilah turbin diulas pada Buku 47. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumpun = Metalurgi Serbuk dan Material Maju.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan batas cakupan antara bubuk mikro metalurgi serbuk (Buku 36-45) dan nanopartikel (Buku 46).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penguatan baja dengan presipitat karbida berdiameter 20 nm memanfaatkan prinsip ukuran nano yang relevan bagi perancangan material maju. Sebutkan satu contoh perbedaan tantangan penanganan serbuk 10 mikrometer dibanding 20 nm.</p>
+  <h4>Batas Cakupan</h4><p>Batas cakupan buku terhadap Buku 45 dan Buku 47.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar ke Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah mikrokomposit konvensional dengan nanokomposit.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: material Nano: Ketika Ukuran Mengubah Sifat untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik); Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik); Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Rasio Permukaan terhadap Volume dan Energi Permukaan</h2></summary>
+<p><strong>Catatan:</strong> Membahas kuantifikasi SA/V, fraksi atom permukaan, dan dorongan termodinamika menuju aglomerasi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>A. Geometri SA/V pada partikel bola, silinder, dan pelat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada geometri sa/v pada partikel bola, silinder, dan pelat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok hubungan dasar aplikasi industri (katalis pada subbab ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ruang subbab berikutnya ("Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (katalis, coating, elektronik) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem komposit matriks aluminium berpenguat SiC untuk piston; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (katalis, coating, elektronik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sintering dalam gas argon mencegah oksidasi serbuk, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan rumus luas permukaan spesifik untuk tiga geometri dasar nanomaterial.</p>
+  <h4>Poin bahasan</h4><p>Untuk bola SA/V = 6/d, untuk silinder panjang SA/V = 4/d, dan untuk pelat tipis SA/V = 2/t. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>d = diameter (m); t = tebal pelat (m); SSA = SA/(rho × V) (m^2/g).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung luas permukaan spesifik SSA dengan membagi SA/V terhadap densitas ruah rho.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silika (rho = 2,2 g/cm^3) berdiameter 10 nm memiliki SSA = 6/(2,2e6 × 10e-9) ≈ 273 m^2/g. Hitung SSA untuk bola TiO2 (rho = 4,23 g/cm^3) berdiameter 20 nm.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi partikel bola padat tak berpori tanpa aglomerasi.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan pengantar Bab 1B secara kuantitatif.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengonversi satuan densitas dari g/cm^3 ke g/m^3 saat menghitung SSA.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fraksi atom di permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada fraksi atom di permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (katalis dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem near-net-shape menghemat material dan pemesinan lanjut diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (katalis, coating, elektronik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sintering dalam gas argon mencegah oksidasi serbuk); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memperkirakan persentase atom yang berada di permukaan luar nanopartikel.</p>
+  <h4>Poin bahasan</h4><p>Semakin kecil diameter partikel, semakin banyak atom kehilangan tetangga terdekat (ikatan tak jenuh/dangling bonds). (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>f_s = N_permukaan / N_total; r_a = jari-jari atom (nm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan aproksimasi f_s ≈ 4×d_atom / d_partikel untuk estimasi cepat orde besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada partikel emas 2 nm (diameter atom ~0,29 nm), hampir separuh atomnya berada di permukaan sehingga sangat reaktif secara katalitik. Hitung estimasi f_s untuk partikel Pt berdiameter 10 nm (d_atom ≈ 0,28 nm).</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi kasar untuk klaster bulat; tidak berlaku untuk partikel kurang dari 1 nm.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan asal-usul penurunan titik lebur di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap fraksi atom permukaan naik linier saat ukuran mengecil.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>C. Energi bebas permukaan dan tegangan permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada energi bebas permukaan dan tegangan permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri (katalis pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa atom permukaan memiliki energi potensial lebih tinggi daripada atom ruah.</p>
+  <h4>Poin bahasan</h4><p>Total energi permukaan sama dengan gamma × A; pada skala nano suku ini mendominasi energi bebas Gibbs sistem. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>gamma = energi permukaan (J/m^2); Delta G_s = gamma × Delta A.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kontribusi energi permukaan terhadap energi kisi total ketika diameter turun di bawah 20 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peningkatan luas permukaan 1 mol emas saat dipecah menjadi nanopartikel 5 nm menambah energi bebas puluhan kJ/mol. Jelaskan mengapa partikel nano cenderung membentuk bola.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas adsorpsi surfaktan organik secara rinci; dibahas di Bab 2E.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 2A ke stabilitas Bab 2D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan energi permukaan gamma padat dengan tegangan permukaan cairan tanpa catatan anisotropi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>D. Tekanan Laplace dan kelengkungan partikel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tekanan laplace dan kelengkungan partikel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (katalis dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan jari-jari kelengkungan nanopartikel dengan tekanan internal yang tinggi.</p>
+  <h4>Poin bahasan</h4><p>Persamaan Young-Laplace Delta P = 2×gamma/r menunjukkan kenaikan tekanan internal drastis pada partikel nano. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Delta P = beda tekanan (Pa); r = jari-jari partikel (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi nilai gamma dan r dalam SI untuk memperoleh tekanan internal dalam MPa atau GPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanopartikel cair berdiameter 4 nm dengan gamma = 1,0 J/m^2 mengalami Delta P = 2×1,0/(2×10^-9) = 1,0 GPa. Hitung Delta P jika diameter membesar menjadi 40 nm.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk permukaan isotropik melengkung; mengabaikan ketergantungan gamma terhadap r.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk efek Gibbs-Thomson di Bab 3A.</p>
+  <h4>Kesalahan umum</h4><p>Salah memasukkan diameter d pada penyebut persamaan 2×gamma/r.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>E. Aglomerasi, agregasi, dan stabilisasi koloid</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada aglomerasi, agregasi, dan stabilisasi koloid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (katalis dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi industri (katalis, coating, elektronik) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai karbon nanotube dan graphene pengantar". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem pelumas cetakan mengurangi gesekan serbuk-dinding die dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan aglomerasi fisik yang reversibel dari agregasi ikatan kuat serta cara menstabilkannya.</p>
+  <h4>Poin bahasan</h4><p>Gaya van der Waals memicu penggumpalan spontan; stabilisasi dilakukan lewat tolak-menolak elektrostatik atau rintangan sterik polimer. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Teori DLVO = tarik van der Waals + tolak lapisan ganda listrik; zeta potential (mV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi stabilitas dispersi berdasarkan nilai absolut potensial zeta (stabil bila di atas 30 mV).</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanopartikel SiO2 dalam air pada pH 7 memiliki potensial zeta -40 mV sehingga stabil terdispersi, sedangkan mendekati titik isoelektrik langsung mengendap. Jelaskan perbedaan aglomerat lunak dan agregat keras.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kestabilan dispersi koloid; proses pelapisan industri dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan mengantar ke sifat termal Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap aglomerat mudah dipisahkan hanya dengan pengadukan ringan setelah mengalami sintering lokal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai karbon nanotube dan graphene pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar karbon nanotube dan graphene pengantar; Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah; Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar; Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai karbon nanotube dan graphene pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Sifat Termal: Penurunan Titik Lebur dan Sintering Nano</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis persamaan Gibbs-Thomson dan konsekuensinya bagi sintering suhu rendah serta stabilitas termal.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar karbon nanotube dan graphene pengantar</h3></summary>
-
+  <summary><h3>A. Persamaan Gibbs-Thomson untuk titik lebur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada persamaan gibbs-thomson untuk titik lebur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Pada akhir subbab, pembaca sanggup membedakan karbon nanotube dari graphene pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok hubungan dasar karbon nanotube pada subbab ini</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karbon nanotube dan graphene pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Pembaca dikenalkan pada kosakata pokoknya — karbon nanotube; graphene pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai karbon nanotube dan graphene pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karbon nanotube dan graphene pengantar bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karbon nanotube dan graphene pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai karbon nanotube dan graphene pengantar diambil kasus yang memuat karbon nanotube, lalu karbon nanotube dan graphene pengantar dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karbon nanotube dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karbon nanotube dan graphene pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Ruang subbab berikutnya ("Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karbon nanotube dan graphene pengantar meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Ke depan, hasilnya diteruskan ke "Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai karbon nanotube dan graphene pengantar dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karbon nanotube dan graphene pengantar, kekeliruan khas pembaca adalah tertukar antara karbon nanotube dan graphene pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan tren penurunan titik lebur sebanding dengan 1/r pada partikel nano.</p>
+  <h4>Poin bahasan</h4><p>Atom permukaan berikatan lebih lemah sehingga membutuhkan energi termal lebih rendah untuk lepas dari kisi kristal. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>T_m(r) = T_m,bulk × [1 - (2×gamma_sl) / (rho_s × L_f × r)]; L_f = kalor laten lebur (J/kg).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio T_m(r)/T_m,bulk untuk variasi diameter 5 nm, 10 nm, dan 50 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Partikel emas ruah melebur di 1337 K, sedangkan nanopartikel Au 2 hingga 3 nm dapat melebur di bawah 700 K. Hitung persentase penurunan relatif jika suku 2×gamma_sl/(rho_s×L_f×r) = 0,15.</p>
+  <h4>Batas Cakupan</h4><p>Model termodinamika kontinu yang paling akurat untuk diameter di atas 3 nm.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan tekanan Laplace Bab 2D ke perubahan fasa.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan penurunan titik lebur hanya terjadi pada logam mulia seperti emas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pengaruh substrat dan pembasahan pada T_m</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pengaruh substrat dan pembasahan pada t_m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karbon nanotube dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karbon nanotube dan graphene pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Pembaca dikenalkan pada kosakata pokoknya — karbon nanotube; graphene pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai karbon nanotube dan graphene pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karbon nanotube dan graphene pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karbon nanotube dan graphene pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai karbon nanotube dan graphene pengantar yang memuat karbon nanotube: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada karbon nanotube dan graphene pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karbon nanotube diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karbon nanotube dan graphene pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai karbon nanotube dan graphene pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar karbon nanotube dan graphene pengantar") dan subbab berikutnya ("Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar karbon nanotube dan graphene pengantar" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karbon nanotube dan graphene pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (near-net-shape menghemat material dan pemesinan lanjut); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa nanopartikel terdukung memiliki titik lebur berbeda dari partikel bebas.</p>
+  <h4>Poin bahasan</h4><p>Interaksi antarmuka partikel-substrat (sudut kontak theta) menstabilkan atau mendestabilkan fasa padat nano. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>theta = sudut kontak pembasahan; gamma_sv, gamma_sl, gamma_lv.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tren T_m nanopartikel bebas versus nanopartikel yang tertanam dalam matriks keramik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanopartikel Pb yang tertanam koheren dalam matriks aluminium justru dapat mengalami superheating ringan di atas titik lebur ruah Pb (600 K). Jelaskan secara kualitatif mengapa matriks keras menghambat peleburan awal.</p>
+  <h4>Batas Cakupan</h4><p>Uraian fenomenologis antarmuka; tidak membahas diagram fasa biner nano secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi model partikel bebas Bab 3A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua partikel nano di dalam komposit pasti melebur lebih awal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar</h3></summary>
-
+  <summary><h3>C. Sintering suhu rendah pada serbuk nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintering suhu rendah pada serbuk nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karbon nanotube dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karbon nanotube dan graphene pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (karbon nanotube; graphene pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai karbon nanotube dan graphene pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karbon nanotube dan graphene pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karbon nanotube dan graphene pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai karbon nanotube dan graphene pengantar yang memuat karbon nanotube: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada karbon nanotube dan graphene pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karbon nanotube diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karbon nanotube dan graphene pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Ruang subbab sebelumnya ("Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme karbon nanotube dan graphene pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem pelumas cetakan mengurangi gesekan serbuk-dinding die dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karbon nanotube dan graphene pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan tingginya energi permukaan dengan penurunan suhu sintering pada metalurgi serbuk nano.</p>
+  <h4>Poin bahasan</h4><p>Difusi permukaan dan batas butir berlangsung jauh lebih cepat karena jarak difusi pendek dan kelengkungan leher sinter sangat besar. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>D = D_0 exp(-Q/RT); x = jarak difusi ≈ akar(Dt).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan suhu sintering pasta nanopartikel Ag terhadap serbuk Ag mikro untuk aplikasi elektronik cetak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pasta nanopartikel perak dapat disinter pada suhu 150 hingga 200 °C sehingga aman untuk substrat polimer fleksibel PET, jauh di bawah T_m ruah Ag (962 °C). Sebutkan satu risiko jika suhu dinaikkan terlalu cepat.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip termal; rincian mekanisme sintering konvensional berada di Buku 39.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3A ke aplikasi elektronik Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan penyusutan volume dan retak akibat hilangnya pelarut organik saat sintering cepat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar</h3></summary>
-
+  <summary><h3>D. Stabilitas termal dan pertumbuhan butir nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada stabilitas termal dan pertumbuhan butir nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Pada akhir subbab, pembaca sanggup membedakan karbon nanotube dari graphene pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karbon nanotube dan graphene pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Pembaca dikenalkan pada kosakata pokoknya — karbon nanotube; graphene pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai karbon nanotube dan graphene pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karbon nanotube dan graphene pengantar bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karbon nanotube dan graphene pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai karbon nanotube dan graphene pengantar diambil kasus yang memuat karbon nanotube, lalu karbon nanotube dan graphene pengantar dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karbon nanotube dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karbon nanotube dan graphene pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai karbon nanotube dan graphene pengantar" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karbon nanotube dan graphene pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai karbon nanotube dan graphene pengantar dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi ancaman coarsening (Ostwald ripening) yang menghilangkan keunggulan sifat nano.</p>
+  <h4>Poin bahasan</h4><p>Pada suhu tinggi, partikel kecil larut dan mengendap kembali ke partikel besar untuk menurunkan energi permukaan total. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>r^3 - r_0^3 = K×t (kinetika Ostwald ripening terbatas difusi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan penghalang batas butir atau lapisan pelindung tipis (shell) untuk menahan pertumbuhan butir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalis Pt/Al2O3 berdiameter 3 nm dapat menggumpal menjadi lebih dari 15 nm pada suhu knalpot 800 °C sehingga luas permukaan aktifnya anjlok tajam. Jelaskan mengapa partikel terisolasi dalam cangkang berpori lebih tahan panas.</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme penghambatan termal dasar; rincian desain katalis dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat bagi pemahaman umur pakai katalis Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira nanomaterial akan selalu stabil secara permanen pada suhu operasi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan karbon nanotube dan graphene pengantar</h3></summary>
-
+  <summary><h3>E. Konduktivitas termal pada skala nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada konduktivitas termal pada skala nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karbon nanotube — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karbon nanotube dan graphene pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — karbon nanotube; graphene pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karbon nanotube dan graphene pengantar bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karbon nanotube dan graphene pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai karbon nanotube dan graphene pengantar diambil kasus yang memuat karbon nanotube, lalu karbon nanotube dan graphene pengantar dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karbon nanotube dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karbon nanotube dan graphene pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang karbon nanotube dan graphene pengantar" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam karbon nanotube dan graphene pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai karbon nanotube dan graphene pengantar dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karbon nanotube dan graphene pengantar, kekeliruan khas pembaca adalah tertukar antara karbon nanotube dan graphene pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan hamburan fonon di batas butir yang menurunkan konduktivitas termal struktur nano.</p>
+  <h4>Poin bahasan</h4><p>Ketika ukuran butir lebih kecil daripada lintasan bebas rata-rata fonon (mean free path), hamburan batas mendominasi resistansi termal. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>l_mfp = lintasan bebas rata-rata fonon (nm); k = konduktivitas termal (W/m·K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ukuran fitur nano terhadap l_mfp fonon pada silikon dan bahan termoelektrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penurunan konduktivitas termal silikon berstruktur nano meningkatkan efisiensi termoelektrik (ZT) tanpa harus merusak sifat listrik secara proporsional. Mengapa isolasi termal silika aerogel memiliki nilai k sangat rendah?</p>
+  <h4>Batas Cakupan</h4><p>Konsep hamburan fonon pengantar; tidak menurunkan persamaan transport Boltzmann.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 dan menjembatani ke sifat listrik/optik Bab 4-5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira konduktivitas termal selalu meningkat hanya karena partikel lebih rapat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam karbon nanotube dan graphene pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karbon nanotube tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karbon nanotube dan graphene pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — karbon nanotube; graphene pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karbon nanotube dan graphene pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karbon nanotube dan graphene pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai karbon nanotube dan graphene pengantar yang memuat karbon nanotube: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada karbon nanotube dan graphene pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karbon nanotube diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karbon nanotube dan graphene pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai karbon nanotube dan graphene pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karbon nanotube dan graphene pengantar") dan subbab berikutnya ("Sintesis sementara mengenai karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karbon nanotube dan graphene pengantar" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai karbon nanotube dan graphene pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai karbon nanotube dan graphene pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karbon nanotube dan graphene pengantar secara tepat dalam rangkaian bukti dan data mengenai karbon nanotube dan graphene pengantar. Pada akhir subbab, pembaca sanggup membedakan karbon nanotube dari graphene pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai karbon nanotube dalam bukti dan data mengenai karbon nanotube dan graphene pengantar</li>
-    <li>Pokok graphene pengantar pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karbon nanotube dan graphene pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — karbon nanotube; graphene pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karbon nanotube dan graphene pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karbon nanotube dan graphene pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai karbon nanotube dan graphene pengantar yang memuat karbon nanotube: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada karbon nanotube dan graphene pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karbon nanotube diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karbon nanotube dan graphene pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai karbon nanotube dan graphene pengantar. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam karbon nanotube dan graphene pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam karbon nanotube dan graphene pengantar" sebagai bekal masuk; tanpa bekal itu, karbon nanotube dan graphene pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai karbon nanotube dan graphene pengantar untuk dipakai pada bab berikutnya, "Bukti dan data mengenai risiko dan regulasi pengantar". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Bukti dan data mengenai risiko dan regulasi pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar risiko dan regulasi pengantar; Mekanisme risiko dan regulasi pengantar langkah demi langkah; Batas keabsahan dan kegagalan model risiko dan regulasi pengantar; Salah tafsir yang lazim mengenai risiko dan regulasi pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai risiko dan regulasi pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Sifat Mekanik Skala Nano</h2></summary>
+<p><strong>Catatan:</strong> Membahas batas efek Hall-Petch, invers Hall-Petch, serta kekuatan luar biasa struktur 1D dan 2D bebas cacat.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar risiko dan regulasi pengantar</h3></summary>
-
+  <summary><h3>A. Hukum Hall-Petch di ranah sub-mikron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hukum hall-petch di ranah sub-mikron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok risiko tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok hubungan dasar risiko pada subbab ini</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: risiko dan regulasi pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — risiko; regulasi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai risiko dan regulasi pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada risiko dan regulasi pengantar bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal risiko dan regulasi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai risiko dan regulasi pengantar diambil kasus yang memuat risiko, lalu risiko dan regulasi pengantar dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data risiko dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga risiko dan regulasi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai risiko dan regulasi pengantar. Ruang subbab berikutnya ("Mekanisme risiko dan regulasi pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, risiko dan regulasi pengantar meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Ke depan, hasilnya diteruskan ke "Mekanisme risiko dan regulasi pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai risiko dan regulasi pengantar dengan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada risiko dan regulasi pengantar, kekeliruan khas pembaca adalah tertukar antara risiko dan regulasi pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Meninjau kenaikan tegangan luluh ketika ukuran butir diperkecil hingga puluhan nanometer.</p>
+  <h4>Poin bahasan</h4><p>Batas butir menghambat penumpukan dislokasi sehingga menaikkan kekuatan luluh logam nanokristalin secara drastis. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>sigma_y = sigma_0 + k_y × d^(-1/2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kenaikan kekuatan luluh dari ukuran butir 10 mikrometer menuju 25 nm untuk parameter k_y tertentu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tembaga nanokristalin berbutir 25 nm dapat mencapai kekuatan luluh lebih dari 300 MPa, jauh melampaui Cu ruah anil (~70 MPa). Hitung rasio d^(-1/2) antara d = 25 nm dan d = 10 mikrometer.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku selama mekanisme deformasi masih didominasi dislokasi; rujuk Buku 03 Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan buku cacat kristal (Buku 03) ke ranah nano.</p>
+  <h4>Kesalahan umum</h4><p>Mengekstrapolasi persamaan Hall-Petch tanpa batas hingga ukuran butir 1 nm.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme risiko dan regulasi pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Efek invers Hall-Petch di bawah 10 hingga 15 nm</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada efek invers hall-petch di bawah 10 hingga 15 nm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Pada akhir subbab, pembaca sanggup membedakan risiko dari regulasi pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai risiko dan regulasi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme risiko dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok regulasi pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah risiko dan regulasi pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — risiko; regulasi pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai risiko dan regulasi pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks risiko dan regulasi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada risiko dan regulasi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai risiko dan regulasi pengantar yang memuat risiko: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada risiko dan regulasi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada risiko diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada risiko dan regulasi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai risiko dan regulasi pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar risiko dan regulasi pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar risiko dan regulasi pengantar" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model risiko dan regulasi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada risiko dan regulasi pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (near-net-shape menghemat material dan pemesinan lanjut); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa kekerasan dan kekuatan mulai turun ketika butir terlalu kecil.</p>
+  <h4>Poin bahasan</h4><p>Di bawah ukuran butir kritis, ruang tidak cukup untuk penumpukan dislokasi sehingga pergeseran batas butir (grain boundary sliding) mendominasi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>d_c = ukuran butir kritis transisi (umumnya 10 hingga 15 nm pada banyak logam FCC).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi puncak kekuatan maksimum pada kurva tegangan luluh terhadap d^(-1/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Cu dan Ni nanokristalin, pelunakan mulai tampak saat ukuran butir turun di bawah ~10 hingga 15 nm akibat peningkatan fraksi volume batas butir. Sebutkan satu alasan batas butir tinggi memudahkan pergeseran plastis.</p>
+  <h4>Batas Cakupan</h4><p>Transisi mekanisme kualitatif dan rentang d_c empiris.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi dan membatasi Bab 4A.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan bahwa semua bahan nanokristalin pasti getas dan lunak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model risiko dan regulasi pengantar</h3></summary>
-
+  <summary><h3>C. Kekuatan teoretis dan efek bebas cacat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kekuatan teoretis dan efek bebas cacat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai risiko — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok kegagalan model risiko pada subbab ini</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah risiko dan regulasi pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (risiko; regulasi pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai risiko dan regulasi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks risiko dan regulasi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada risiko dan regulasi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai risiko dan regulasi pengantar yang memuat risiko: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada risiko dan regulasi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada risiko diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada risiko dan regulasi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai risiko dan regulasi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme risiko dan regulasi pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme risiko dan regulasi pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai risiko dan regulasi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem porositas diukur dengan metode Archimedes dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis mengapa nanowire dan nanotube mendekati kekuatan geser teoretis material.</p>
+  <h4>Poin bahasan</h4><p>Probabilitas ditemukannya retak mikro atau dislokasi aktif di dalam volume sangat kecil menurun tajam. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>tau_th ≈ G / (2×pi) hingga G / 10 (batas teoretis kristal sempurna).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kekuatan tarik terukur whisker atau nanotube terhadap paduan baja struktural.</p>
+  <h4>Contoh &amp; latihan</h4><p>Whisker silikon dan karbon nanotube berdinding tunggal dapat menahan tegangan tarik puluhan GPa tanpa patah dini. Jelaskan mengapa komponen logam sepanjang 1 meter tidak pernah mencapai kekuatan teoretis ini.</p>
+  <h4>Batas Cakupan</h4><p>Menekankan efek statistik volume; mekanika retak rinci berada di Buku 03 Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke mekanika CNT dan graphene di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kekuatan satu serat nano otomatis sama dengan kekuatan bundel tali makro.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai risiko dan regulasi pengantar</h3></summary>
-
+  <summary><h3>D. Kekerasan lapisan tipis dan nanoindentasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kekerasan lapisan tipis dan nanoindentasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Pada akhir subbab, pembaca sanggup membedakan risiko dari regulasi pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai risiko dan regulasi pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai risiko dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: risiko dan regulasi pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (risiko; regulasi pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai risiko dan regulasi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada risiko dan regulasi pengantar bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal risiko dan regulasi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai risiko dan regulasi pengantar diambil kasus yang memuat risiko, lalu risiko dan regulasi pengantar dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data risiko dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga risiko dan regulasi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai risiko dan regulasi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model risiko dan regulasi pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model risiko dan regulasi pengantar" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang risiko dan regulasi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai risiko dan regulasi pengantar dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada risiko dan regulasi pengantar, kekeliruan khas pembaca adalah tertukar antara risiko dan regulasi pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan prinsip dasar pengujian kekerasan pada lapisan nano untuk menghindari pengaruh substrat.</p>
+  <h4>Poin bahasan</h4><p>Kedalaman indentasi harus dijaga di bawah 10% ketebalan lapisan tipis agar modulus substrat tidak mendominasi hasil. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>h_max kurang dari 0,1 × t_film; H = P_max / A_c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kurva beban-perpindahan Oliver-Pharr untuk menentukan kekerasan dan modulus tereduksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk melapisi pahat bubut dengan film TiN setebal 2 mikrometer, kedalaman nanoindentasi sebaiknya tidak melebihi 200 nm. Mengapa uji Vickers mikro konvensional gagal mengukur kekerasan lapisan 100 nm?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengukuran skala nano; kalibrasi laboratorium terakreditasi dibahas di Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Jembatan pengukuran mekanik ke Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan nilai kekerasan film tipis yang terpengaruh substrat sebagai sifat intrinsik lapisan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang risiko dan regulasi pengantar</h3></summary>
-
+  <summary><h3>E. Daktilitas dan kendala kegetasan logam nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada daktilitas dan kendala kegetasan logam nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok risiko tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang risiko dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: risiko dan regulasi pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — risiko; regulasi pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai risiko dan regulasi pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada risiko dan regulasi pengantar bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal risiko dan regulasi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai risiko dan regulasi pengantar diambil kasus yang memuat risiko, lalu risiko dan regulasi pengantar dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data risiko dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga risiko dan regulasi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai risiko dan regulasi pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai risiko dan regulasi pengantar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai risiko dan regulasi pengantar" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan risiko dan regulasi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai risiko dan regulasi pengantar dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi kompromi antara kekuatan sangat tinggi dan penurunan keuletan pada logam nanokristalin.</p>
+  <h4>Poin bahasan</h4><p>Rendahnya kapasitas pengerasan kerja (strain hardening) menyebabkan regangan seragam kecil dan leher (necking) dini. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Struktur butir bimodal = campuran butir nano (kuat) dan butir mikro (ulet).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rancang distribusi butir bimodal untuk menjaga kekuatan tinggi sekaligus memperbaiki regangan patah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tembaga bimodal dengan 25% butir mikro mampu mempertahankan kekuatan tinggi sekaligus meningkatkan regangan tarik seragam di atas 30%. Jelaskan mengapa strategi ini mengungguli struktur nanokristalin murni.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip desain mikrostruktur dasar; rincian paduan struktural di Buku 47.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan mengantar ke sifat optik/kuantum Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kekuatan tarik tinggi selalu menjamin ketangguhan impak tinggi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan risiko dan regulasi pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai risiko — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan risiko dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: risiko dan regulasi pengantar dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Istilah penyusunnya — risiko; regulasi pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai risiko dan regulasi pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada risiko dan regulasi pengantar bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal risiko dan regulasi pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai risiko dan regulasi pengantar diambil kasus yang memuat risiko, lalu risiko dan regulasi pengantar dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data risiko dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga risiko dan regulasi pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai risiko dan regulasi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang risiko dan regulasi pengantar") dan subbab berikutnya ("Sintesis sementara mengenai risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang risiko dan regulasi pengantar" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai risiko dan regulasi pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai risiko dan regulasi pengantar dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada risiko dan regulasi pengantar, kekeliruan khas pembaca adalah tertukar antara risiko dan regulasi pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai risiko dan regulasi pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan risiko dan regulasi pengantar secara tepat dalam rangkaian bukti dan data mengenai risiko dan regulasi pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil risiko dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai risiko dalam bukti dan data mengenai risiko dan regulasi pengantar</li>
-    <li>Pokok regulasi pengantar pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah risiko dan regulasi pengantar, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (risiko; regulasi pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai risiko dan regulasi pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks risiko dan regulasi pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada risiko dan regulasi pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai risiko dan regulasi pengantar yang memuat risiko: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada risiko dan regulasi pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada risiko diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada risiko dan regulasi pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai risiko dan regulasi pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan risiko dan regulasi pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan risiko dan regulasi pengantar" sebagai bekal masuk; tanpa bekal itu, risiko dan regulasi pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai risiko dan regulasi pengantar untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi industri (katalis, coating, elektronik)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem near-net-shape menghemat material dan pemesinan lanjut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Pendalaman: aplikasi industri (katalis, coating, elektronik)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik); Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik); Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi industri (katalis, coating, elektronik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Sifat Optik dan Efek Pengurungan Kuantum</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan kuantisasi tingkat energi, titik kuantum (quantum dots), dan resonansi plasmon permukaan (SPR).</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Panjang gelombang de Broglie dan jari-jari Bohr eksiton</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada panjang gelombang de broglie dan jari-jari bohr eksiton.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri (katalis dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (katalis, coating, elektronik) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi industri (katalis, coating, elektronik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kapan suatu material memasuki rezim pengurungan kuantum.</p>
+  <h4>Poin bahasan</h4><p>Ketika diameter semikonduktor lebih kecil atau setara dengan jari-jari Bohr eksiton, tingkat energi pita menjadi diskrit. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>a_B = jari-jari Bohr eksiton (nm); E_g(r) ≈ E_g,bulk + h^2/(8×r^2) × (1/m_e* + 1/m_h*).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan diameter partikel terhadap a_B material untuk memutuskan ada tidaknya efek kuantum.</p>
+  <h4>Contoh &amp; latihan</h4><p>CdSe memiliki jari-jari Bohr eksiton sekitar 5,6 nm sehingga partikel berdiameter 3 nm mengalami pengurungan kuantum kuat. Mengapa tembaga jarang menunjukkan perubahan celah pita seperti CdSe?</p>
+  <h4>Batas Cakupan</h4><p>Persamaan Brus disederhanakan tanpa suku tarik Coulomb dan polarisasi.</p>
+  <h4>Keterkaitan</h4><p>Landasan fisika bagi quantum dots pada Bab 5B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap partikel di bawah 100 nm otomatis menunjukkan pergeseran celah pita optik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>B. Quantum dots dan pergeseran spektrum warna</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada quantum dots dan pergeseran spektrum warna.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok hubungan dasar aplikasi industri (katalis pada subbab ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi industri (katalis, coating, elektronik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (katalis, coating, elektronik), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (katalis dan coating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan ukuran titik kuantum semikonduktor dengan panjang gelombang cahaya yang dipancarkan.</p>
+  <h4>Poin bahasan</h4><p>Semakin kecil diameter titik kuantum, semakin besar celah pita efektif sehingga emisi bergeser ke arah biru (blue shift). (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>E = h×c / lambda; 1 eV ↔ 1240 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung panjang gelombang emisi dari perubahan celah pita E_g efektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik kuantum CdSe 2 nm memancarkan cahaya biru (~480 nm), sedangkan 6 nm memancarkan merah (~630 nm) dari komposisi kimia yang persis sama. Hitung energi foton untuk emisi hijau pada lambda = 530 nm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip optik dasar untuk tampilan dan sensor biomedis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5A pada aplikasi tampilan QLED.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perubahan warna quantum dots disebabkan oleh penambahan zat pewarna berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>C. Resonansi plasmon permukaan (SPR) pada logam mulia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada resonansi plasmon permukaan (spr) pada logam mulia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri (katalis pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa koloid nanopartikel emas dan perak berwarna merah anggur atau kuning cerah.</p>
+  <h4>Poin bahasan</h4><p>Osilasi kolektif elektron konduksi di permukaan nanopartikel logam menyerap cahaya pada frekuensi resonansi tertentu. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>SPR = Surface Plasmon Resonance; puncak serapan Au ~520 nm, Ag ~400 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati pergeseran puncak serapan UV-Vis ketika ukuran partikel, bentuk (rod vs sphere), atau indeks bias medium berubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Koloid nanopartikel emas bulat berdiameter 20 nm menyerap cahaya hijau (~520 nm) sehingga tampak merah ruby bagi mata manusia. Mengapa larutan garam dapat mengubah warna koloid emas merah menjadi biru keunguan?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas solusi penuh teori Mie secara matematis.</p>
+  <h4>Keterkaitan</h4><p>Dasar bagi aplikasi biosensor cepat di Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan warna koloid nanopartikel emas dengan emisi fluoresensi semikonduktor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>D. Fotokatalisis dan aktivasi semikonduktor nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada fotokatalisis dan aktivasi semikonduktor nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri (katalis dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem porositas diukur dengan metode Archimedes dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (katalis, coating, elektronik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan peran TiO2 dan ZnO nano dalam pemecahan polutan di bawah sinar UV atau tampak.</p>
+  <h4>Poin bahasan</h4><p>Luas permukaan tinggi memperbanyak situs reaksi sekaligus memperpendek jarak difusi pasangan elektron-hole menuju permukaan. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>E_g anatase TiO2 ≈ 3,2 eV (serapan UV di bawah 388 nm); e- / h+ pair.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi trade-off antara rekombinasi cepat dan ketersediaan situs permukaan saat mengecilkan ukuran partikel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan tipis TiO2 nano pada kaca swa-bersih menguraikan noda organik saat terkena sinar matahari. Jelaskan mengapa celah pita 3,2 eV membatasi efisiensi TiO2 murni di bawah cahaya tampak.</p>
+  <h4>Batas Cakupan</h4><p>Konsep dasar fotokatalisis; rekayasa doping tidak dibahas mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5A-B ke aplikasi lingkungan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap memperkecil partikel selalu menghilangkan rekombinasi elektron-hole.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>E. Hamburan cahaya Rayleigh dan transparansi nanokomposit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hamburan cahaya rayleigh dan transparansi nanokomposit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (katalis dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi industri (katalis, coating, elektronik) dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa nanopartikel jauh lebih kecil dari panjang gelombang cahaya menghasilkan lapisan transparan.</p>
+  <h4>Poin bahasan</h4><p>Intensitas hamburan Rayleigh sebanding dengan d^6 / lambda^4 sehingga partikel di bawah 40 nm nyaris tidak menghamburkan cahaya tampak. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>I_hamburan sebanding dengan d^6 / lambda^4; lambda tampak 400 hingga 700 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan transparansi tabir surya berpartikel ZnO mikro (putih) terhadap ZnO nano (bening).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabir surya modern memakai ZnO atau TiO2 nano agar menyerap sinar UV tanpa meninggalkan lapisan putih tebal di kulit. Hitung rasio intensitas hamburan jika diameter partikel diperkecil dari 200 nm menjadi 20 nm.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi partikel terdispersi homogen tanpa aglomerat besar.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan mengantar ke sifat listrik/magnetik Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh aglomerat berdiameter 500 nm yang membuat film nano menjadi keruh.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (katalis dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (katalis, coating, elektronik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sintering dalam gas argon mencegah oksidasi serbuk, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian pendalaman: aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (katalis dalam pendalaman: aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi industri (katalis, coating, elektronik) untuk dipakai pada bab berikutnya, "Model teoretis untuk nanopartikel, nanowire, dan nanokomposit". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi industri (katalis, coating, elektronik) dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Model teoretis untuk nanopartikel, nanowire, dan nanokomposit</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit; Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit; Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata; Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk nanopartikel, nanowire, dan nanokomposit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Sifat Listrik, Magnetik, dan Katalitik Nano</h2></summary>
+<p><strong>Catatan:</strong> Mengulas hamburan elektron, superparamagnetisme, dan tingginya aktivitas katalitik permukaan nano.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>A. Hamburan elektron di permukaan dan batas butir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hamburan elektron di permukaan dan batas butir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok hubungan dasar nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk nanopartikel, nanowire, dan nanokomposit dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada nanopartikel, nanowire, dan nanokomposit, kekeliruan khas pembaca adalah tertukar antara nanopartikel dan nanowire, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kenaikan resistivitas listrik kawat logam nano ketika diameter mendekati lintasan bebas rata-rata elektron.</p>
+  <h4>Poin bahasan</h4><p>Pantulan tak elastis elektron pada permukaan dan batas butir menaikkan hambatan efektif interkoneksi chip. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>l_mfp elektron pada Cu suhu ruang ≈ 39 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dimensi jalur tembaga chip (misal 10 nm) terhadap l_mfp untuk menilai penalti resistivitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat lebar jalur Cu menyusut di bawah 39 nm, resistivitas efektifnya dapat berlipat ganda dibanding tembaga ruah. Sebutkan satu dampak praktis kenaikan hambatan ini pada mikroprosesor.</p>
+  <h4>Batas Cakupan</h4><p>Konsep hamburan Fuchs-Sondheimer secara kualitatif.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan skala nano ke aplikasi elektronik Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengira konduktivitas semua logam meningkat saat ukuran kabel diperkecil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>B. Superparamagnetisme pada nanopartikel feromagnetik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada superparamagnetisme pada nanopartikel feromagnetik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung nanopartikel pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk nanopartikel, nanowire, dan nanokomposit yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas cetakan mengurangi gesekan serbuk-dinding die diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan kondisi domain tunggal dan hilangnya koersivitas magnetik pada suhu ruang.</p>
+  <h4>Poin bahasan</h4><p>Di bawah diameter kritis tertentu, partikel Fe3O4 menjadi satu domain magnet dan energi termal mampu membalik arah momen magnet secara acak. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>H_c = koersivitas (A/m); M_r = magnetisasi remanensi; T_B = suhu blocking.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kurva histeresis M-H untuk membedakan feromagnetik (loop lebar) dan superparamagnetik (tanpa loop).</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanopartikel Fe3O4 berdiameter 10 nm cepat termagnetisasi oleh medan luar namun segera kehilangan sisa magnet ketika medan dimatikan sehingga tidak menggumpal permanen di pembuluh darah. Jelaskan fungsi suhu blocking T_B.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar magnetisme nano; aplikasi medis rinci tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Contoh sifat unik nano selain optik dan termal.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nanopartikel superparamagnetik dapat dipakai sebagai magnet permanen motor listrik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Peningkatan aktivitas dan selektivitas katalis nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada peningkatan aktivitas dan selektivitas katalis nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan nanopartikel dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk nanopartikel, nanowire, dan nanokomposit yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas cetakan mengurangi gesekan serbuk-dinding die diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nanopartikel, nanowire, dan nanokomposit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan peran situs sudut, tepi, dan bidang kristal khusus pada reaksi kimia heterogen.</p>
+  <h4>Poin bahasan</h4><p>Atom di sudut dan tepi nanopartikel memiliki bilangan koordinasi rendah sehingga mengikat molekul pereaksi secara lebih kuat dan menurunkan energi aktivasi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>TOF = Turnover Frequency (s^-1); dispersi logam = atom permukaan / total atom.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan efisiensi pemakaian logam mulia Pt per gram antara partikel 2 nm dan 20 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengecilkan partikel Pt dari 20 nm ke 2 nm meningkatkan fraksi atom aktif sekitar sepuluh kali lipat sehingga menghemat biaya katalis sel bahan bakar secara signifikan. Sebutkan satu kelemahan partikel yang terlalu kecil (di bawah 1,5 nm) bagi selektivitas.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip umum katalisis heterogen; kinetika reaksi spesifik di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Dasar teknis bagi Bab 12A (aplikasi katalis industri).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan luas permukaan BET besar otomatis dengan aktivitas katalitik tinggi tanpa melihat racun katalis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Efek kapasitansi tinggi dan antarmuka elektrokimia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada efek kapasitansi tinggi dan antarmuka elektrokimia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok kegagalan model nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem porositas diukur dengan metode Archimedes; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan luas permukaan spesifik tinggi dengan peningkatan rapat daya baterai dan superkapasitor.</p>
+  <h4>Poin bahasan</h4><p>Elektroda berstruktur nano memperpendek jarak difusi ion litium serta menyediakan luas kontak elektrolit sangat besar. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>C = epsilon × A / d; waktu difusi tau ≈ L^2 / D.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung penurunan waktu difusi ion ketika jarak tempuh L diperkecil sepersepuluh kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengecilkan partikel katoda LiFePO4 dari 1 mikrometer menjadi 100 nm memangkas waktu difusi ion menjadi seperseratusnya sehingga mendukung pengisian cepat. Sebutkan satu risiko sampingan luas permukaan berlebih terhadap degradasi elektrolit.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konsep elektrokimia nano tanpa desain sel baterai lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani ke aplikasi energi di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap partikel nano selalu meningkatkan kerapatan energi volumetrik tanpa memperhatikan densitas tap.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Sensor gas dan sensitivitas permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sensor gas dan sensitivitas permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan nanopartikel dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan prinsip perubahan hambatan listrik oksida semikonduktor nano saat mengadsorpsi molekul gas.</p>
+  <h4>Poin bahasan</h4><p>Daerah pengosongan elektron (depletion layer) pada nanowire SnO2 atau ZnO mendominasi seluruh penampang ketika diameternya seukuran dua kali tebal lapisan deplesi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>L_D = panjang Debye; S = R_udara / R_gas (rasio respons sensor).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi sensitivitas sensor gas dari rasio perubahan resistansi saat terpapar gas pereduksi (CO/NO2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanowire SnO2 mampu mendeteksi gas CO hingga konsentrasi ppm karena hampir seluruh volumenya peka terhadap perubahan muatan permukaan. Jelaskan mengapa kelembapan udara dapat mengganggu pembacaan sensor.</p>
+  <h4>Batas Cakupan</h4><p>Konsep sensor resistif dasar; rangkaian pengolah sinyal tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok bab sifat (Bab 2-6) menuju sintesis Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kebutuhan kalibrasi ulang dan selektivitas silang antar-gas.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam nanopartikel dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk nanopartikel, nanowire, dan nanokomposit untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk nanopartikel, nanowire, dan nanokomposit dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah; Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik); Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik); Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Sintesis Nanopartikel (0D)</h2></summary>
+<p><strong>Catatan:</strong> Membahas rute sintesis nanopartikel secara kimia basah, fasa uap, dan pemrosesan mekanik.</p>
   <details>
-  <summary><h3>A. Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Nukleasi homogen dan model LaMer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada nukleasi homogen dan model lamer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat yang berubah (melting point dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (sifat yang berubah (melting point; optik; katalitik)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat yang berubah (melting point, optik, katalitik) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sifat yang berubah (melting point, optik, katalitik), kekeliruan khas pembaca adalah tertukar antara sifat yang berubah (melting point dan optik, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan syarat pembentukan nanopartikel dengan distribusi ukuran seragam (monodispersi).</p>
+  <h4>Poin bahasan</h4><p>Pemisahan tegas antara tahap nukleasi ledakan singkat dan tahap pertumbuhan difusi terkendali mencegah ukuran partikel melebar. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>C_min = konsentrasi nukleasi minimum; r* = jari-jari kritis inti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar skema kurva konsentrasi LaMer dan tentukan jendela waktu nukleasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam sintesis koloid emas atau quantum dots injeksi panas, supersaturasi tinggi sesaat menghasilkan jutaan inti bersamaan yang kemudian tumbuh seragam. Jelaskan akibatnya jika nukleasi terjadi berulang selama tahap pertumbuhan.</p>
+  <h4>Batas Cakupan</h4><p>Model konseptual nukleasi; rincian kinetika fluida reaktor tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Dasar bagi sintesis basah Bab 7B dan 7C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pengadukan lambat sudah cukup untuk menghasilkan partikel monodispersi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>B. Reduksi kimia dan presipitasi terkendali</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada reduksi kimia dan presipitasi terkendali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok kegagalan model sifat yang berubah (melting point pada subbab ini</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat yang berubah (melting point, optik, katalitik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat yang berubah (melting point, optik, katalitik) diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat yang berubah (melting point, optik, katalitik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat yang berubah (melting point dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada sifat yang berubah (melting point, optik, katalitik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang berubah (melting point yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat yang berubah (melting point, optik, katalitik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem komposit matriks aluminium berpenguat SiC untuk piston; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat yang berubah (melting point, optik, katalitik) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan sintesis nanopartikel logam (Ag, Au, Cu) menggunakan reduktor dan zat penstabil.</p>
+  <h4>Poin bahasan</h4><p>Reduktor mengubah ion logam menjadi atom nol-valen, sedangkan ligan/polimer membatasi pertumbuhan serta mencegah penggumpalan. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh reaksi: ion Ag+ direduksi oleh sitrat atau NaBH4 membentuk koloid Ag0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesuaikan rasio molar reduktor terhadap prekursor serta suhu untuk mengontrol diameter rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Metode Turkevich memakai natrium sitrat sebagai reduktor sekaligus penstabil pada 100 °C untuk menghasilkan koloid Au 15 hingga 20 nm. Jelaskan fungsi zat penstabil sitrat dalam mencegah pengendapan.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur konsep laboratorium; tidak menggantikan SOP keselamatan bahan kimia.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung model LaMer Bab 7A.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur prekursor tanpa penstabil sehingga langsung terbentuk endapan kasar hitam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>C. Proses sol-gel untuk nanopartikel oksida</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada proses sol-gel untuk nanopartikel oksida.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat yang berubah (melting point — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sifat yang berubah (melting point dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat yang berubah (melting point, optik, katalitik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat yang berubah (melting point, optik, katalitik) diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat yang berubah (melting point, optik, katalitik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat yang berubah (melting point dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada sifat yang berubah (melting point, optik, katalitik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang berubah (melting point yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat yang berubah (melting point, optik, katalitik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sintering dalam gas argon mencegah oksidasi serbuk; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat yang berubah (melting point, optik, katalitik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat yang berubah (melting point, optik, katalitik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem komposit matriks aluminium berpenguat SiC untuk piston, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan hidrolisis dan kondensasi alkoksida untuk membuat SiO2 dan TiO2 berstruktur nano.</p>
+  <h4>Poin bahasan</h4><p>Transisi larutan prekursor (sol) menuju jaringan oksida (gel) diikuti pengeringan dan kalsinasi menghasilkan oksida murni seragam. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Hidrolisis: M-OR + H2O → M-OH + ROH; Kondensasi membentuk ikatan M-O-M.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kendalikan pH dan rasio air/alkoksida untuk memilih morfologi bola terpisah versus jaringan gel berpori.</p>
+  <h4>Contoh &amp; latihan</h4><p>Metode Stöber memakai amonia dalam etanol untuk menghasilkan bola silika SiO2 sangat seragam dari TEOS. Sebutkan satu dampak jika kalsinasi dilakukan pada suhu terlalu tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan proses kimiawi; desain reaktor skala pabrik dibahas di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Alternatif non-logam bagi Bab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira proses kalsinasi tidak akan memicu pertumbuhan ukuran butir.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>D. Sintesis fasa uap dan pirolisis semprot</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintesis fasa uap dan pirolisis semprot.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sifat yang berubah (melting point dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat yang berubah (melting point, optik, katalitik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat yang berubah (melting point, optik, katalitik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) yang memuat sifat yang berubah (melting point: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas cetakan mengurangi gesekan serbuk-dinding die diterapkan pada sifat yang berubah (melting point, optik, katalitik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat yang berubah (melting point diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem porositas diukur dengan metode Archimedes dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pembuatan nanopartikel industri volume besar melalui kondensasi gas atau nyala api.</p>
+  <h4>Poin bahasan</h4><p>Uap prekursor bereaksi di zona suhu tinggi dan mengalami pendinginan cepat (quenching) agar berhenti tumbuh pada skala nano. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>FSP = Flame Spray Pyrolysis; CVD aerosol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kemurnian serta kapasitas produksi fasa uap dibanding metode kimia basah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pirolisis nyala digunakan secara masif untuk memproduksi karbon hitam, fumed silica, dan TiO2 nano hingga skala ton per hari. Mengapa pendinginan cepat wajib dilakukan setelah zona pembakaran?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran industri dasar; keselamatan pembakaran tidak dirinci.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sintesis 0D ke skala produksi Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sintesis larutan basah selalu lebih mudah diperbesar skalanya untuk oksida komersial.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>E. Ball milling energi tinggi (top-down)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada ball milling energi tinggi (top-down).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat yang berubah (melting point tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat yang berubah (melting point dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — sifat yang berubah (melting point; optik; katalitik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi proses penggilingan mekanis untuk menghasilkan bubuk nanokristalin dan paduan mekanis.</p>
+  <h4>Poin bahasan</h4><p>Tumbukan bola baja berulang memicu fraktur dan pengelasan dingin hingga ukuran kristalit turun di bawah 30 nm. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>BPR = Ball-to-Powder Ratio; PCA = Process Control Agent.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau risiko kontaminasi dari media giling dan oksidasi selama proses berjam-jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Paduan besi-silikon nanokristalin dapat dibuat melalui penggilingan energi tinggi dalam atmosfer argon untuk mencegah oksidasi. Mengapa penambahan PCA organik sering diperlukan selama penggilingan?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar rute top-down; rincian metalurgi serbuk umum berada di Buku 36-38.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan mengantar ke struktur 1D Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ukuran partikel akhir pasti bebas dari gumpalan atau kontaminasi besi dari bola baja.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point dalam batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (sifat yang berubah (melting point; optik; katalitik)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: pelumas cetakan mengurangi gesekan serbuk-dinding die. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang sifat yang berubah (melting point, optik, katalitik) dengan pakem porositas diukur dengan metode Archimedes; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit; Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit; Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit; Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Nanowire, Nanorod, dan Struktur 1D</h2></summary>
+<p><strong>Catatan:</strong> Membahas pertumbuhan anisotropik kawat nano dan batang nano serta aplikasinya pada sensor dan elektronik.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>A. Mekanisme VLS (Vapor-Liquid-Solid)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada mekanisme vls (vapor-liquid-solid).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok hubungan dasar nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem komposit matriks aluminium berpenguat SiC untuk piston; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sintering dalam gas argon mencegah oksidasi serbuk, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pertumbuhan nanowire semikonduktor menggunakan tetesan katalis logam cair.</p>
+  <h4>Poin bahasan</h4><p>Tetesan katalis Au menyerap uap prekursor hingga jenuh lalu mengendapkan kristal padat 1D secara terarah di antarmuka padat-cair. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter nanowire sebanding dengan diameter tetesan katalis cair.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atur ukuran nanopartikel katalis dan suhu proses di atas titik eutektik sistem logam-semikonduktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanowire silikon berdiameter 50 nm ditumbuhkan dari gas SiH4 dengan katalis emas di sekitar 500 °C. Mengapa pertumbuhan berhenti atau berbelok bila pasokan gas turun drastis?</p>
+  <h4>Batas Cakupan</h4><p>Rute VLS klasik; varian SLS tidak dirinci.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan dari sintesis 0D Bab 7 ke 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kawat nano selalu tumbuh lurus sempurna tanpa pengaruh arah kristalografi substrat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>B. Sintesis berbasis cetakan (template-assisted)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintesis berbasis cetakan (template-assisted).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung nanopartikel pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan penggunaan membran berpori seperti AAO untuk mencetak nanorod berdiameter seragam.</p>
+  <h4>Poin bahasan</h4><p>Elektrodeposisi atau pengisian larutan ke dalam pori nanometer menghasilkan susunan nanorod paralel teratur. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>AAO = Anodic Aluminum Oxide (pori heksagonal teratur 10 hingga 200 nm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Larutkan cetakan AAO secara selektif setelah pengisian pori selesai untuk memperoleh nanorod bebas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanorod emas atau nikel seragam dapat ditumbuhkan dalam pori AAO setebal beberapa mikrometer dengan rasio aspek lebih dari 20. Sebutkan satu kendala utama jika cairan prekursor gagal membasahi dinding pori.</p>
+  <h4>Batas Cakupan</h4><p>Teknik cetak dasar untuk produksi riset.</p>
+  <h4>Keterkaitan</h4><p>Alternatif larutan bagi VLS Bab 8A.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan keretakan struktur akibat tegangan kapiler saat pengeringan cetakan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>C. Pertumbuhan anisotropik dengan surfaktan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pertumbuhan anisotropik dengan surfaktan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait nanopartikel dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana ligan pengikat bidang kristal tertentu membentuk nanorod dari partikel bulat.</p>
+  <h4>Poin bahasan</h4><p>Adsorpsi selektif surfaktan seperti CTAB menghambat pertumbuhan satu sisi sehingga atom hanya menempel pada ujung batang. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>AR = rasio aspek (panjang / diameter).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atur konsentrasi surfaktan dan ion perak pendukung untuk menyetel rasio aspek nanorod emas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanorod emas menunjukkan dua puncak serapan SPR (transversal dan longitudinal) yang dapat digeser ke inframerah dekat untuk pencitraan medis. Mengapa bentuk nanorod memperlihatkan dua puncak sedangkan bola hanya satu?</p>
+  <h4>Batas Cakupan</h4><p>Konsep adsorpsi selektif bidang kristal dasar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sintesis 1D ke efek SPR Bab 5C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rasio aspek tinggi selalu terjadi secara spontan tanpa molekul pengarah pertumbuhan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Electrospinning untuk serat nano polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada electrospinning untuk serat nano polimer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang nanopartikel dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan prinsip gaya listrik tegangan tinggi untuk menarik larutan polimer menjadi serat nano kontinu.</p>
+  <h4>Poin bahasan</h4><p>Ketika tolakan elektrostatik melampaui tegangan permukaan tetesan Taylor cone, jet cairan memanjang dan mengering menjadi serat halus. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>V = tegangan (10 hingga 30 kV); jarak kolektor = 10 hingga 20 cm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kendalikan viskositas larutan, laju alir, dan tegangan agar menghasilkan serat bebas manik-manik (beads).</p>
+  <h4>Contoh &amp; latihan</h4><p>Membran serat nano PVDF atau PAN dipakai sebagai filter udara HEPA dan separator baterai berpori tinggi. Jelaskan apa yang terjadi bila konsentrasi larutan polimer terlalu encer saat electrospinning.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar serat polimer nano; bukan pengganti panduan keselamatan tegangan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke penguatan nanokomposit Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan bahaya pelarut mudah terbakar dan tegangan tinggi pada instalasi electrospinning.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Aplikasi struktur 1D pada optoelektronik dan sensor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada aplikasi struktur 1d pada optoelektronik dan sensor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam nanopartikel dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Sintesis sementara mengenai nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi keunggulan transport muatan searah pada nanowire dibanding lapisan film partikel acak.</p>
+  <h4>Poin bahasan</h4><p>Jalur kristal tunggal sepanjang kawat nano mengurangi hambatan batas antar-partikel sehingga mobilitas elektron lebih baik. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jaringan kawat nano transparan (AgNW) untuk layar sentuh fleksibel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketahanan tekuk jaringan kawat nano perak terhadap film ITO yang getas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Film tipis AgNW mampu mempertahankan konduktivitas listrik setelah ditekuk ribuan kali pada layar fleksibel. Sebutkan satu kendala stabilitas jangka panjang AgNW di udara terbuka.</p>
+  <h4>Batas Cakupan</h4><p>Ulasan aplikasi ringkas; rincian elektronik dirangkum di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan mengantar ke karbon nano Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap nanowire tunggal langsung mudah dirakit secara massal ke posisi presisi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai nanopartikel dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit untuk dipakai pada bab berikutnya, "Aplikasi industri (katalis, coating, elektronik)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang nanopartikel, nanowire, dan nanokomposit dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Aplikasi industri (katalis, coating, elektronik)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik); Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik); Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi industri (katalis, coating, elektronik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Karbon Nanotube (CNT) dan Graphene</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan struktur ikatan sp2, sifat unggul, sintesis CVD, dan keterbatasan dispersi CNT serta graphene.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Alotrop karbon sp2: fullerene, CNT, dan graphene</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada alotrop karbon sp2: fullerene, cnt, dan graphene.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian aplikasi industri (katalis, coating, elektronik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri (katalis dalam aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi industri (katalis, coating, elektronik) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (katalis, coating, elektronik) meletakkan bekal bagi seluruh rangkaian aplikasi industri (katalis, coating, elektronik). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan aplikasi industri (katalis, coating, elektronik) dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan dimensi, ikatan kovalen sigma-pi, dan topologi ketiga alotrop karbon nano.</p>
+  <h4>Poin bahasan</h4><p>Graphene adalah lembaran tunggal karbon heksagonal sp2 (2D), CNT adalah gulungannya (1D), dan fullerene C60 berbentuk bola (0D). (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak ikatan C-C ≈ 0,142 nm; tebal satu lapis graphene ≈ 0,34 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi kelas dimensi dan perbedaan hibridisasi sp2 dibanding intan (sp3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kuatnya ikatan kovalen sp2 menjadikan graphene dan CNT jauh lebih kaku serta konduktif secara termal dan listrik di bidang lembaran dibandingkan grafit tebal arah vertikal. Jelaskan mengapa grafit dapat dipakai sebagai pelumas kering.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar struktur atom; sifat ruah ikatan dibahas pada Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi Bab 9B hingga Bab 9E.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan sifat listrik grafit ruah dengan lembaran tunggal graphene.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>B. Struktur kiralitas SWCNT versus MWCNT</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada struktur kiralitas swcnt versus mwcnt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian aplikasi industri (katalis, coating, elektronik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok kegagalan model aplikasi industri (katalis pada subbab ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri (katalis, coating, elektronik) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem porositas diukur dengan metode Archimedes; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan indeks kiralitas (n,m) yang menentukan apakah SWCNT bersifat logam atau semikonduktor.</p>
+  <h4>Poin bahasan</h4><p>CNT berdinding tunggal (SWCNT) bergulung menurut vektor kiral C_h = n×a1 + m×a2, sedangkan MWCNT tersusun dari beberapa tabung konsentris. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>SWCNT bersifat logam bila (n - m) habis dibagi 3; sisanya semikonduktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sifat listrik armchair (n,n), zigzag (n,0), dan kiral menggunakan aturan (n - m) mod 3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabung armchair (10,10) selalu bersifat logam, sedangkan tabung (10,0) bersifat semikonduktor karena 10 tidak habis dibagi 3. Tentukan sifat listrik SWCNT (9,0).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada klasifikasi dasar tanpa penurunan struktur pita Brillouin.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa sintesis CNT menghasilkan campuran elektronik.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua karbon nanotube otomatis memiliki sifat konduktor logam murni.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>C. Sifat mekanik, termal, dan listrik CNT dan graphene</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sifat mekanik, termal, dan listrik cnt dan graphene.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian aplikasi industri (katalis, coating, elektronik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri (katalis dalam aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan aplikasi industri (katalis, coating, elektronik) dengan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (katalis, coating, elektronik), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (katalis dan coating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Meninjau angka tipikal modulus Young, kekuatan tarik, dan konduktivitas tinggi serta syarat pencapaiannya.</p>
+  <h4>Poin bahasan</h4><p>Graphene bebas cacat memiliki modulus Young sekitar 1 TPa dan mobilitas elektron sangat tinggi; nilai makro sangat dipengaruhi cacat dan panjang. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>E ≈ 1 TPa; sigma_tarik intrinsik ~100 GPa (teoretis/individu).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat serat CNT tunggal dengan sifat komposit epoksi/CNT nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penambahan hanya 0,5% berat CNT yang terdispersi baik dapat membuat polimer epoksi berubah dari isolator menjadi sedikit konduktif (ambang perkolasi). Mengapa kekuatan tarik epoksi/CNT jarang melampaui dua kali epoksi murni?</p>
+  <h4>Batas Cakupan</h4><p>Nilai sifat individual vs komposit makro dibedakan tegas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi penghubung ke nanokomposit Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengekstrapolasi langsung kekuatan 100 GPa CNT tunggal ke bagian bodi pesawat makro.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>D. Metode sintesis CVD dan pengelupasan graphene</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada metode sintesis cvd dan pengelupasan graphene.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (katalis dalam aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan aplikasi industri (katalis, coating, elektronik) dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan pembuatan graphene/CNT lewat Chemical Vapor Deposition (CVD) dan pengelupasan grafit.</p>
+  <h4>Poin bahasan</h4><p>CVD menumbuhkan film graphene luas di atas foil tembaga atau hutan CNT di atas katalis Fe/Ni, sedangkan pengelupasan fase cair cocok untuk bubuk tinta konduktif. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>CVD memakai gas hidrokarbon (CH4, C2H2) pada suhu 700 hingga 1050 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih rute sintesis berdasarkan target aplikasi: film layar transparan (CVD) versus aditif baterai (pengelupasan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengelupasan ultrasonik grafit menghasilkan lembaran berlapis sedikit (few-layer graphene) berbiaya rendah untuk tinta baterai. Sebutkan satu kendala utama transfer film graphene dari foil tembaga ke wafer silikon.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan proses utama; desain reaktor CVD tidak dirinci.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 ke keterbatasan skala Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap metode pengelupasan selotip (mechanical exfoliation) layak untuk produksi massal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>E. Tantangan pemisahan, fungsionalisasi, dan dispersi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tantangan pemisahan, fungsionalisasi, dan dispersi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (katalis dalam aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi industri (katalis, coating, elektronik) untuk dipakai pada bab berikutnya, "Teknik analisis terkait nanopartikel, nanowire, dan nanokomposit". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan aplikasi industri (katalis, coating, elektronik) dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kesulitan memisahkan bundel CNT akibat gaya van der Waals kuat dan solusi modifikasi kimianya.</p>
+  <h4>Poin bahasan</h4><p>Fungsionalisasi kovalen atau non-kovalen meningkatkan kelarutan dan ikatan ke matriks polimer namun berpotensi merusak konduktivitas ikatan pi. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsionalisasi = penambahan gugus (-COOH, -OH) atau surfaktan pada permukaan karbon.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kompromi antara dispersi mekanik baik dan retaknya ikatan sp2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Oksidasi asam kuat memudahkan CNT larut di air dan menyatu dengan resin, namun menurunkan konduktivitas listriknya karena terbentuk banyak cacat sp3. Mengapa metode non-kovalen sering dipilih untuk aplikasi elektronik?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan konsep dispersi; kimia sintesis organik lanjut tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 dan mengantar ke nanokomposit Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa semua graphene terdispersi di pasar berupa lembaran tunggal murni.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian nanopartikel, nanowire, dan nanokomposit dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit; Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata; Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait nanopartikel, nanowire, dan nanokomposit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Nanokomposit Polimer, Logam, dan Keramik</h2></summary>
+<p><strong>Catatan:</strong> Membahas prinsip penguatan fasa nano dalam matriks makro, antarmuka, dan ambang perkolasi.</p>
   <details>
-  <summary><h3>A. Pengertian nanopartikel, nanowire, dan nanokomposit dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi nanokomposit dan peran antarmuka</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada definisi nanokomposit dan peran antarmuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian nanopartikel dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem porositas diukur dengan metode Archimedes; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa fraksi volume kecil pengisi nano menghasilkan luas antarmuka sangat besar.</p>
+  <h4>Poin bahasan</h4><p>Pengisi berdimensi nano (1 hingga 5% berat) dapat mengubah kekakuan, penghalang gas, atau tahan api matriks secara signifikan. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>f_v = fraksi volume pengisi; interfase = zona matriks yang sifatnya berubah di dekat partikel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak antar-partikel pada fraksi volume 2% untuk partikel 10 mikrometer versus 20 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penambahan 3% berat nanosilika terdispersi baik menaikkan modulus polimer jauh lebih efektif daripada 3% silika mikro. Mengapa sifat daerah interfase menjadi penentu utama kinerja nanokomposit?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar prinsip nanokomposit; mekanika laminat serat panjang berada di buku komposit terpisah.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7-9 ke struktur 3D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menaikkan fraksi nano hingga 30% berat selalu terus menaikkan kekuatan tarik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>B. Nanokomposit bermatriks polimer (PNC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada nanokomposit bermatriks polimer (pnc).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok hubungan dasar nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem porositas diukur dengan metode Archimedes pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Pengertian nanopartikel, nanowire, dan nanokomposit dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian nanopartikel, nanowire, dan nanokomposit dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem near-net-shape menghemat material dan pemesinan lanjut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengulas pemuatan nanoklay, nanosilika, dan CNT ke dalam resin epoksi, nilon, atau polipropilena.</p>
+  <h4>Poin bahasan</h4><p>Struktur terkelupas (exfoliated) nanoklay memperpanjang jalur difusi gas (tortuous path) sehingga cocok untuk kemasan penghalang oksigen. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga morfologi lempung nano: immiscible, intercalated, exfoliated.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi keberhasilan dispersi dengan melihat hilangnya puncak difraksi lempung pada XRD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilon-6 berpenguat lempung nano menghasilkan peningkatan kekakuan serta suhu defleksi panas (HDT) dengan tambahan massa sangat kecil. Sebutkan satu kendala utama saat memproses lempung nano dalam ekstruder ulir ganda.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada hubungan dispersi-sifat dasar.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 2E dan Bab 9E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua aditif bubuk nano otomatis terkelupas sempurna hanya dengan pencampuran biasa.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Nanokomposit bermatriks logam (MMC) dan keramik (CMC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada nanokomposit bermatriks logam (mmc) dan keramik (cmc).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan nanopartikel dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem porositas diukur dengan metode Archimedes; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme penguatan Orowan pada logam dan penghambatan retak pada keramik nano.</p>
+  <h4>Poin bahasan</h4><p>Partikel oksida atau karbida nano menghalangi gerak dislokasi logam (ODS alloys) dan menahan perambatan retak mikro keramik. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguatan Orowan sebanding dengan 1 / lambda (jarak antar-partikel).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi tantangan pembasahan (wetting) antara keramik nano dan lelehan logam cair.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baja ODS yang mengandung nanopartikel Y2O3 berdiameter ~5 nm mempertahankan kekuatan rangkak tinggi di atas 650 °C. Mengapa pengadukan mekanik lelehan aluminium-nanopartikel sering memicu penggumpalan?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip dasar; fabrikasi bilah turbin berpendingin dibahas di Buku 47.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 03 Bab 14 ke rekayasa nano.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan reaksi kimia tak diinginkan antara penguat nano dan logam cair pada suhu tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Ambang perkolasi pada nanokomposit konduktif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada ambang perkolasi pada nanokomposit konduktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait nanopartikel dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem near-net-shape menghemat material dan pemesinan lanjut pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis titik lonjakan konduktivitas listrik ketika jaringan pengisi nano saling terhubung.</p>
+  <h4>Poin bahasan</h4><p>Rasio aspek tinggi (CNT, nanowire) menurunkan ambang perkolasi secara drastis dibandingkan partikel bulat seperti karbon hitam. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>phi_c = ambang perkolasi volume; sigma = sigma_0 (phi - phi_c)^t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkirakan penghematan berat aditif dengan membandingkan phi_c CNT (~0,1 hingga 1%) terhadap karbon hitam (~10 hingga 15%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan antistatik bodi pesawat atau tangki bahan bakar memanfaatkan sedikit CNT agar plastik menjadi disipatif listrik tanpa menjadi berat. Apa yang terjadi pada konduktivitas jika pencampuran terlalu lama mematahkan panjang CNT?</p>
+  <h4>Batas Cakupan</h4><p>Konsep perkolasi dasar; pemodelan numerik lanjut di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 9C ke aplikasi pelapis antistatik Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kenaikan konduktivitas selalu berlangsung mulus dan linier sejak 0,01% pengisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Tantangan viskositas dan pencetakan nanokomposit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tantangan viskositas dan pencetakan nanokomposit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang nanopartikel dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait nanopartikel, nanowire, dan nanokomposit dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi hambatan kenaikan viskositas resin dan gelembung udara akibat luas permukaan pengisi nano.</p>
+  <h4>Poin bahasan</h4><p>Kenaikan viskositas ekstrem menyulitkan proses injeksi dan infusi vakum apabila kandungan pengisi nano terlalu tinggi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>eta = viskositas dinamis (Pa·s); shear thinning = penurunan viskositas saat geser tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih strategi pengolahan (misal masterbatch atau sonikasi berdaya terukur) untuk menjaga mutu dispersi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Resin epoksi dengan 2% berat CNT dapat naik viskositasnya lebih dari sepuluh kali lipat sehingga sulit menembus serat kaca. Sebutkan satu alasan mengapa sonikasi berlebihan justru dapat merusak rantai polimer.</p>
+  <h4>Batas Cakupan</h4><p>Menekankan batas manufaktur nyata.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan mengantar ke karakterisasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap resep pencampuran resin mikro dapat langsung disalin ke resin nano.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam nanopartikel dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait nanopartikel, nanowire, dan nanokomposit untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar keterbatasan produksi massal". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan teknik analisis terkait nanopartikel, nanowire, dan nanokomposit dengan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Pertanyaan terbuka seputar keterbatasan produksi massal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui mekanisme keterbatasan produksi massal langkah demi langkah; Bukti, data, dan contoh pendukung keterbatasan produksi massal; Penerapan keterbatasan produksi massal pada kasus nyata; Pertanyaan terbuka terkait keterbatasan produksi massal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar keterbatasan produksi massal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Karakterisasi Nanomaterial</h2></summary>
+<p><strong>Catatan:</strong> Membahas prinsip pemilihan alat ukur ukuran, morfologi, kristalinitas, dan luas permukaan nanomaterial.</p>
   <details>
-  <summary><h3>A. Mekanisme keterbatasan produksi massal langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Mikroskopi elektron (SEM dan TEM)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada mikroskopi elektron (sem dan tem).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan produksi massal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keterbatasan produksi massal langkah demi langkah dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan produksi massal, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — keterbatasan produksi massal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar keterbatasan produksi massal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan produksi massal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan produksi massal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar keterbatasan produksi massal yang memuat keterbatasan produksi massal: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur diterapkan pada keterbatasan produksi massal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan produksi massal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan produksi massal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar keterbatasan produksi massal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung keterbatasan produksi massal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterbatasan produksi massal meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keterbatasan produksi massal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem porositas diukur dengan metode Archimedes dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan produksi massal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (near-net-shape menghemat material dan pemesinan lanjut); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan kemampuan resolusi dan kebutuhan preparasi sampel antara SEM dan TEM.</p>
+  <h4>Poin bahasan</h4><p>SEM memetakan topografi permukaan hingga skala beberapa nanometer, sedangkan TEM menembus spesimen sangat tipis untuk melihat kisi kristal atom. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Resolusi terbatas panjang gelombang elektron de Broglie; TEM membutuhkan tebal sampel di bawah 100 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih SEM untuk melihat ketebalan serat nano/aglomerat luar dan TEM untuk mengukur diameter inti partikel 5 nm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk memastikan nanopartikel emas benar-benar terpisah pada ukuran 12 nm, citra TEM resolusi tinggi jauh lebih akurat daripada SEM biasa. Mengapa sampel isolator polimer harus dilapisi Au/Pt tipis sebelum diamati dengan SEM?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pemilihan instrumen; operasi standar lab terakreditasi di Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan sejarah instrumen Bab 1E.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan ukuran aglomerat pada citra SEM sebagai ukuran partikel primer tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung keterbatasan produksi massal</h3></summary>
-
+  <summary><h3>B. Mikroskopi gaya atom (AFM)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada mikroskopi gaya atom (afm).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterbatasan produksi massal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keterbatasan produksi massal pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan produksi massal, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (keterbatasan produksi massal) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar keterbatasan produksi massal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan produksi massal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan produksi massal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar keterbatasan produksi massal yang memuat keterbatasan produksi massal: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur diterapkan pada keterbatasan produksi massal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan produksi massal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan produksi massal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar keterbatasan produksi massal. Ruang subbab sebelumnya ("Mekanisme keterbatasan produksi massal langkah demi langkah") dan subbab berikutnya ("Penerapan keterbatasan produksi massal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keterbatasan produksi massal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keterbatasan produksi massal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keterbatasan produksi massal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara kerja ujung jarum (cantilever) dalam memetakan ketinggian 3D hingga sub-nanometer.</p>
+  <h4>Poin bahasan</h4><p>AFM bekerja tanpa syarat sampel konduktif maupun vakum sehingga cocok untuk film tipis, polimer, dan lembaran graphene. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode contact, tapping, dan non-contact.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur ketebalan lembaran graphene atau kekasaran permukaan R_a dari profil garis AFM.</p>
+  <h4>Contoh &amp; latihan</h4><p>Profil AFM menunjukkan satu lapis graphene di atas SiO2/Si memiliki tinggi langkah sekitar 0,4 hingga 0,8 nm (termasuk efek celah air/substrat). Sebutkan satu risiko jika mode contact dipakai pada sampel polimer lunak.</p>
+  <h4>Batas Cakupan</h4><p>Konsep instrumen dasar tanpa kalibrasi gaya pegas rinci.</p>
+  <h4>Keterkaitan</h4><p>Alternatif non-vakum bagi SEM/TEM Bab 11A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lebar lateral yang terukur AFM selalu bebas dari pelebaran bentuk ujung jarum (tip convolution).</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan keterbatasan produksi massal pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Difraksi sinar-X (XRD) dan persamaan Scherrer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada difraksi sinar-x (xrd) dan persamaan scherrer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasan produksi massal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keterbatasan produksi massal pada kasus nyata dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan produksi massal, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — keterbatasan produksi massal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar keterbatasan produksi massal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas diukur dengan metode Archimedes. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan produksi massal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan produksi massal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar keterbatasan produksi massal yang memuat keterbatasan produksi massal: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan diterapkan pada keterbatasan produksi massal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan produksi massal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan produksi massal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar keterbatasan produksi massal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keterbatasan produksi massal") dan subbab berikutnya ("Pertanyaan terbuka terkait keterbatasan produksi massal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keterbatasan produksi massal" sebagai bekal masuk; tanpa bekal itu, keterbatasan produksi massal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keterbatasan produksi massal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan produksi massal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas diukur dengan metode Archimedes); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung ukuran kristalit rata-rata dari pelebaran puncak difraksi sinar-X.</p>
+  <h4>Poin bahasan</h4><p>Ukuran kristalit yang sangat kecil menyebabkan pelebaran puncak Bragg sesuai persamaan Scherrer. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>D = K×lambda / (beta × cos theta); K ≈ 0,9; beta = FWHM (radian).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kurangkan pelebaran instrumen standar sebelum memasukkan nilai beta dalam satuan radian ke persamaan Scherrer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Puncak XRD serbuk ZnO dengan lambda = 0,154 nm, 2theta = 36,2°, dan FWHM terkoreksi 0,008 rad memberi estimasi kristalit D ≈ 18 nm. Mengapa nilai Scherrer dapat berbeda jauh dari ukuran partikel total pada SEM?</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk kristalit tunggal kecil kurang dari ~100 nm tanpa regangan kisi dominan.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan difraksi Buku 02 Bab 7E ke pengukuran nano.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai FWHM dalam derajat alih-alih radian ke rumus Scherrer.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keterbatasan produksi massal</h3></summary>
-
+  <summary><h3>D. Dynamic Light Scattering (DLS) dan potensial zeta</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada dynamic light scattering (dls) dan potensial zeta.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterbatasan produksi massal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait keterbatasan produksi massal dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterbatasan produksi massal sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (keterbatasan produksi massal) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar keterbatasan produksi massal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterbatasan produksi massal diringkas oleh pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterbatasan produksi massal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterbatasan produksi massal dari awal sampai akhir: rumusan soal, penerapan pakem porositas diukur dengan metode Archimedes pada keterbatasan produksi massal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterbatasan produksi massal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterbatasan produksi massal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar keterbatasan produksi massal. Ruang subbab sebelumnya ("Penerapan keterbatasan produksi massal pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keterbatasan produksi massal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keterbatasan produksi massal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keterbatasan produksi massal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keterbatasan produksi massal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterbatasan produksi massal sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan ukuran hidrodinamik dan kestabilan suspensi koloid nanopartikel langsung dalam cairan.</p>
+  <h4>Poin bahasan</h4><p>DLS membaca fluktuasi hamburan cahaya akibat gerak Brown partikel untuk menghitung jari-jari hidrodinamik melalui persamaan Stokes-Einstein. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>D_h = diameter hidrodinamik; PDI = Indeks Polidispersitas (target kurang dari 0,2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan D_h (DLS) terhadap diameter inti kering (TEM) untuk mendeteksi lapisan surfaktan atau penggumpalan ringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nanopartikel Au berinti 15 nm (TEM) yang dilapisi PEG dapat terbaca memiliki D_h sebesar 28 nm pada DLS karena mencakup selubung polimer dan air. Mengapa satu partikel debu besar dapat mengacaukan rata-rata intensitas DLS?</p>
+  <h4>Batas Cakupan</h4><p>Khusus sampel tersuspensi cair encer dan jernih.</p>
+  <h4>Keterkaitan</h4><p>Mengukur secara langsung konsep stabilitas koloid Bab 2E.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan diameter hidrodinamik DLS langsung dengan diameter kristal padat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keterbatasan produksi massal</h3></summary>
-
+  <summary><h3>E. Analisis adsorpsi gas BET</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada analisis adsorpsi gas bet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Pada akhir subbab, pembaca sanggup membedakan keterbatasan produksi massal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar keterbatasan produksi massal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keterbatasan produksi massal dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan produksi massal, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Pembaca dikenalkan pada kosakata pokoknya — keterbatasan produksi massal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar keterbatasan produksi massal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan produksi massal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan produksi massal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar keterbatasan produksi massal yang memuat keterbatasan produksi massal: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada keterbatasan produksi massal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan produksi massal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan produksi massal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar keterbatasan produksi massal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keterbatasan produksi massal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keterbatasan produksi massal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keterbatasan produksi massal" sebagai bekal masuk; tanpa bekal itu, keterbatasan produksi massal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keterbatasan produksi massal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem near-net-shape menghemat material dan pemesinan lanjut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keterbatasan produksi massal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komposit matriks aluminium berpenguat SiC untuk piston); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengukur luas permukaan spesifik dan distribusi pori bubuk nano melalui adsorpsi nitrogen pada 77 K.</p>
+  <h4>Poin bahasan</h4><p>Metode BET mengukur jumlah molekul gas N2 yang membentuk lapisan tunggal (monolayer) untuk menghitung luas permukaan total termasuk pori terbuka. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>SSA_BET (m^2/g); isoterm tipe I hingga VI IUPAC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pemanasan penghilangan gas (degassing) terlebih dahulu sebelum pengukuran agar pori bebas uap air.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bubuk silika mesopori dapat mencapai SSA_BET lebih dari 500 m^2/g, jauh di atas bubuk silika padat mikro (kurang dari 1 m^2/g). Sebutkan satu alasan mengapa hasil SSA_BET dapat lebih kecil dari perhitungan bola ideal Bab 2A.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi data SSA dan pori.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan menjadi syarat kontrol mutu industri Bab 12-15.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan tahap degassing sehingga nilai luas permukaan terbaca jauh terlalu rendah.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam keterbatasan produksi massal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasan produksi massal secara tepat dalam rangkaian pertanyaan terbuka seputar keterbatasan produksi massal. Pada akhir subbab, pembaca sanggup membedakan keterbatasan produksi massal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar keterbatasan produksi massal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keterbatasan produksi massal dalam pertanyaan terbuka seputar keterbatasan produksi massal</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterbatasan produksi massal, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — keterbatasan produksi massal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar keterbatasan produksi massal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterbatasan produksi massal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterbatasan produksi massal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar keterbatasan produksi massal yang memuat keterbatasan produksi massal: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada keterbatasan produksi massal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterbatasan produksi massal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterbatasan produksi massal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar keterbatasan produksi massal. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan keterbatasan produksi massal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan keterbatasan produksi massal" sebagai bekal masuk; tanpa bekal itu, keterbatasan produksi massal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar keterbatasan produksi massal untuk dipakai pada bab berikutnya, "Studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit; Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit; Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit; Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Aplikasi Industri: Katalis, Pelapis, dan Lingkungan</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis pemanfaatan nyata nanomaterial pada katalisis, pelapis fungsional, dan pengolahan lingkungan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>A. Katalis otomotif dan energi bersih</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada katalis otomotif dan energi bersih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</li>
-    <li>Pokok hubungan dasar nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nanopartikel, nanowire, dan nanokomposit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (near-net-shape menghemat material dan pemesinan lanjut); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara kerja nanopartikel Pt, Pd, dan Rh yang terdispersi di penyangga keramik berpori.</p>
+  <h4>Poin bahasan</h4><p>Dispersi nano memaksimalkan efisiensi konversi gas buang (CO, NOx, HC) sekaligus menekan kebutuhan logam mulia yang mahal. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Washcoat Al2O3 berpori tinggi; dispersi logam aktif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi trade-off antara ukuran partikel awal kecil dan ketahanan terhadap sintering termal saat pemakaian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Konverter katalitik mobil modern menyebarkan partikel Pt/Pd berukuran 2 hingga 5 nm di atas sarang lebah kordierit. Mengapa senyawa sulfur dalam bahan bakar dapat melumpuhkan kinerja katalis nano?</p>
+  <h4>Batas Cakupan</h4><p>Ulasan aplikasi teknik; rancangan reaktor kimia di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 3D dan Bab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap peningkatan luas permukaan saja cukup tanpa mencegah keracunan situs aktif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>B. Pelapis fungsional: hidrofobik dan swa-bersih</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pelapis fungsional: hidrofobik dan swa-bersih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</li>
-    <li>Pokok kegagalan model nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas diukur dengan metode Archimedes. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan efek teratai (lotus effect) dan fotokatalisis pada pelapis bangunan, kaca, dan otomotif.</p>
+  <h4>Poin bahasan</h4><p>Kekasaran ganda mikro-nano dikombinasikan dengan energi permukaan rendah menghasilkan sudut kontak air di atas 150°. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>theta_c di atas 150° (superhidrofobik); sudut gelinding kurang dari 10°.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih antara pelapis superhidrofobik pasif (PTFE/SiO2 nano) dan pelapis hidrofilik fotokatalitik (TiO2 nano).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaca gedung pencakar langit dilapisi film TiO2 tipis agar noda terurai sinar UV dan terbawa rata oleh air hujan. Sebutkan satu kelemahan utama ketahanan gores pelapis superhidrofobik bertekstur nano.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada mekanisme permukaan; proses cat standar tidak dirinci.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5D dan Bab 2C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pelapis superhidrofobik kebal terhadap abrasi mekanis dan debu berminyak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>C. Pelapis keras dan tahan aus (PVD/CVD)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pelapis keras dan tahan aus (pvd/cvd).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai nanopartikel dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem komposit matriks aluminium berpenguat SiC untuk piston, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Meninjau penggunaan lapisan tipis nanokristalin dan multilapis (TiN, TiAlN, DLC) pada perkakas potong.</p>
+  <h4>Poin bahasan</h4><p>Lapisan berbutir nano dengan tebal beberapa mikrometer meningkatkan kekerasan permukaan, menurunkan gesekan, dan melindungi substrat dari panas tinggi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>PVD = Physical Vapor Deposition; DLC = Diamond-Like Carbon.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesuaikan pemilihan lapisan keras terhadap suhu pemotongan dan jenis bahan benda kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sisipan karbida berlapis nanolaminat TiAlN berumur pakai lebih panjang saat membubut baja keras tanpa pendingin berlebih. Mengapa lapisan tipis keras tetap membutuhkan substrat ulet di bawahnya?</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi rekayasa permukaan; detail uji kekerasan nano di Bab 4D.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat mekanik Bab 4 ke industri manufaktur.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan keras 3 mikrometer mampu menahan beban lentur struktural utama.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Membran filtrasi air dan remediasi lingkungan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada membran filtrasi air dan remediasi lingkungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang nanopartikel dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan peran nanopartikel adsorben, membran nanofiltrasi, dan oksida besi nano dalam pemurnian air.</p>
+  <h4>Poin bahasan</h4><p>Pori terkontrol skala nanometer dan luas permukaan besar menangkap ion logam berat, bakteri, serta pewarna organik lebih efektif. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>NF = Nanofiltration (pori ~1 nm); nZVI = nano Zero-Valent Iron.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waspadai masalah fouling membran serta potensi lepasnya nanopartikel ke air bersih olahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membran serat berongga bermodifikasi TiO2 atau Ag nano menekan pertumbuhan biofilm selama filtrasi air minum. Mengapa partikel adsorben nano umumnya perlu diimobilisasi di atas penyangga makro?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan prinsip lingkungan; desain instalasi pengolahan air lengkap tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan aspek keberlanjutan ke analisis risiko Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menaburkan nanopartikel bebas ke sungai tanpa strategi penangkapan kembali.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Pengemasan cerdas dan penghalang gas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pengemasan cerdas dan penghalang gas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam nanopartikel dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: nanopartikel, nanowire, dan nanokomposit pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi pemanfaatan nanoklay dan nanopartikel Ag/ZnO untuk memperpanjang umur simpan pangan.</p>
+  <h4>Poin bahasan</h4><p>Penurunan permeabilitas oksigen dan uap air menghambat oksidasi serta pertumbuhan mikroba kemasan. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>OTR = Oxygen Transmission Rate; migrasi zat aditif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan kesesuaian standar keamanan pangan apabila nanopartikel berpeluang kontak langsung dengan makanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Film polimer berpengisi lempung nano memperpanjang kesegaran produk kering berkat jalur difusi tortuous path. Sebutkan satu alasan regulasi membatasi migrasi nanopartikel perak pada kemasan pangan.</p>
+  <h4>Batas Cakupan</h4><p>Menyinggung aspek kepatuhan keamanan pangan dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjembatani ke elektronik/energi Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua nanomaterial antibakteri otomatis aman untuk kontak pangan langsung.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui mekanisme nanopartikel, nanowire, dan nanokomposit langkah demi langkah; Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit; Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata; Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Aplikasi Elektronik, Fotonik, dan Energi</h2></summary>
+<p><strong>Catatan:</strong> Mengulas peran nanomaterial pada semikonduktor, penyimpanan energi, tampilan optik, dan perangkat fleksibel.</p>
   <details>
-  <summary><h3>A. Mekanisme nanopartikel, nanowire, dan nanokomposit langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Transistor skala nano dan interkoneksi chip</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada transistor skala nano dan interkoneksi chip.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme nanopartikel dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada nanopartikel, nanowire, dan nanokomposit, kekeliruan khas pembaca adalah tertukar antara nanopartikel dan nanowire, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan peran lapisan oksida gerbang high-k dan batas dimensi transistor modern.</p>
+  <h4>Poin bahasan</h4><p>Penyusutan dimensi gerbang di bawah 10 nm memerlukan desain FinFET/GAAFET dan material dielektrik nano seperti HfO2 untuk menekan arus bocor kuantum. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus bocor tunneling; high-k = konstanta dielektrik tinggi (HfO2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi trade-off antara kerapatan transistor dan kenaikan panas serta hambatan jalur Cu (Bab 6A).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggantian SiO2 tipis dengan HfO2 memungkinkan ketebalan fisik lebih besar dengan kapasitansi tetap tinggi sehingga menekan kebocoran elektron. Mengapa hamburan elektron pada jalur tembaga menjadi masalah serius pada simpul 5 nm?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar material elektronik; arsitektur sirkuit terpadu berada di bidang kelistrikan/komputer.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 6A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pengecilan transistor hanya soal resolusi mesin litografi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>B. Baterai litium-ion dan superkapasitor nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada baterai litium-ion dan superkapasitor nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung nanopartikel pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: pelumas cetakan mengurangi gesekan serbuk-dinding die. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Mekanisme nanopartikel, nanowire, dan nanokomposit langkah demi langkah") dan subbab berikutnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme nanopartikel, nanowire, dan nanokomposit langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai manfaat dan kekurangan elektroda berstruktur nano pada kepadatan daya serta siklus hidup.</p>
+  <h4>Poin bahasan</h4><p>Jalur difusi ion pendek mempercepat laju pengisian, namun luas permukaan tinggi memperbesar reaksi samping SEI dan menurunkan kerapatan tap. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>SEI = Solid Electrolyte Interphase; C-rate = laju pengisian/pengosongan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan struktur sekunder mikro-nano (partikel nano teragregasi menjadi bola mikro) untuk menyeimbangkan laju dan densitas energi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Anoda silikon nano mampu mengakomodasi ekspansi volume lebih dari 300% tanpa cepat retak dibanding silikon mikro. Sebutkan satu kerugian luas permukaan berlebih terhadap efisiensi kulombik siklus pertama.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada sisi material elektroda tanpa desain BMS.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung konsep difusi Bab 6D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira anoda silikon nano langsung menggantikan grafit 100% di semua baterai komersial.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Sel surya generasi baru dan titik kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sel surya generasi baru dan titik kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan nanopartikel dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada nanopartikel, nanowire, dan nanokomposit, kekeliruan khas pembaca adalah tertukar antara nanopartikel dan nanowire, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis pemanfaatan nanopartikel TiO2 mesopori, perovskit, dan quantum dots pada konversi surya.</p>
+  <h4>Poin bahasan</h4><p>Penyerapan cahaya lebar dan pemisahan muatan cepat menekan ketebalan lapisan aktif dan biaya pembuatan sel. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>PCE = Power Conversion Efficiency; bandgap tuning.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan efisiensi laboratorium versus tantangan stabilitas kelembapan dan umur pakai luar ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel surya tersensitisasi pewarna (DSSC) memanfaatkan jaringan TiO2 nano seluas ratusan meter persegi per gram untuk menahan molekul pewarna. Sebutkan satu kendala utama stabilitas jangka panjang sel perovskit.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan konseptual material fotonik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5B dan Bab 5D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan rekor efisiensi lab kecil selama beberapa jam dengan umur pakai panel atap 25 tahun.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Tampilan QLED dan pencitraan fotonik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tampilan qled dan pencitraan fotonik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok kegagalan model nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan keunggulan kemurnian warna titik kuantum pada televisi modern dan penanda fluoresensi.</p>
+  <h4>Poin bahasan</h4><p>Lebar puncak emisi yang sangat sempit (FWHM kecil) menghasilkan gamut warna lebih luas dan efisiensi cahaya tinggi. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>FWHM emisi QD ≈ 20 hingga 30 nm; cangkang pelindung core-shell (CdSe/ZnS).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih quantum dots bebas kadmium (misal InP/ZnS) ketika regulasi RoHS membatasi logam berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Televisi QLED menyinari film titik kuantum dengan LED biru untuk memancarkan hijau dan merah yang sangat murni. Mengapa partikel inti CdSe hampir selalu dibungkus cangkang ZnS?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip desain material tampilan.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung efek pengurungan kuantum Bab 5B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua titik kuantum komersial modern masih mengandung kadmium bebas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Elektronika cetak dan tinta konduktif nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada elektronika cetak dan tinta konduktif nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan nanopartikel dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel; nanowire; dan nanokomposit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada nanopartikel, nanowire, dan nanokomposit untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nanopartikel, nanowire, dan nanokomposit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komposit matriks aluminium berpenguat SiC untuk piston); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengulas pemanfaatan tinta nanopartikel perak, tembaga, dan graphene untuk sirkuit fleksibel.</p>
+  <h4>Poin bahasan</h4><p>Penurunan titik lebur nano memungkinkan pencetakan jalur konduktif pada kertas atau plastik PET pada suhu rendah. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>T_sinter tinta Ag nano ≈ 150 hingga 200 °C; resistivitas lembaran (Ohm/sq).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya, konduktivitas, dan risiko oksidasi antara tinta nanopartikel Ag dan Cu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antena RFID fleksibel dapat dicetak cepat dengan tinta nano perak menggunakan printer roll-to-roll. Mengapa tinta nanopartikel tembaga lebih murah namun jauh lebih sulit disinter di udara terbuka?</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan sintering suhu rendah Bab 3C ke manufaktur elektronik.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok aplikasi Bab 12-13 menuju risiko/regulasi Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kebutuhan formulasi pelarut dan pengikat agar nosel printer tidak tersumbat.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit; Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata; Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit; Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Risiko Kesehatan, Keselamatan, dan Regulasi Nano</h2></summary>
+<p><strong>Catatan:</strong> Membahas potensi toksisitas, jalur paparan kerja, keselamatan ledakan debu, dan kerangka regulasi nanomaterial.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>A. Jalur paparan dan mekanisme toksisitas nano</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada jalur paparan dan mekanisme toksisitas nano.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung nanopartikel pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ruang subbab berikutnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nanopartikel, nanowire, dan nanokomposit meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi tiga jalur masuk utama (inhalasi, dermal, ingesti) dan risiko stres oksidatif.</p>
+  <h4>Poin bahasan</h4><p>Ukuran yang sangat kecil memungkinkan partikel tertentu menembus alveolus paru-paru dan memicu reaksi peradangan akibat luas permukaan reaktif tinggi. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>ROS = Reactive Oxygen Species; rasio aspek tinggi (risiko menyerupai serat asbes pada CNT kaku panjang tertentu).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan prinsip kehati-hatian (precautionary principle) saat menangani bubuk nano kering berpotensi terhirup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penelitian menunjukkan bahwa nanotube karbon yang sangat panjang, lurus, dan biopersisten dapat memicu peradangan menyerupai serat asbes bila terhirup. Mengapa partikel nano yang terikat erat dalam matriks polimer jauh lebih aman daripada bubuk lepas?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan keselamatan teknik material; bukan nasihat medis atau diagnosis klinis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kesadaran risiko di industri Bab 12 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua nanomaterial bersifat sama berbahayanya atau sama amannya tanpa melihat bentuk dan kelarutannya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Bahaya ledakan debu dan sifat piroforik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada bahaya ledakan debu dan sifat piroforik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan nanopartikel dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel, nanowire, dan nanokomposit, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas diukur dengan metode Archimedes. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel, nanowire, dan nanokomposit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit yang memuat nanopartikel: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada nanopartikel, nanowire, dan nanokomposit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel, nanowire, dan nanokomposit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nanopartikel, nanowire, dan nanokomposit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas diukur dengan metode Archimedes); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menilai risiko kebakaran dan ledakan debu pada serbuk logam nano karena luas permukaan ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Energi penyalaan minimum (MIE) menurun drastis pada bubuk logam halus sehingga percikan statis kecil dapat memicu ledakan awan debu. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>MIE = Minimum Ignition Energy (mJ); K_st = indeks keparahan ledakan debu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan atmosfer inert (argon/nitrogen), pembumian elektrostatik, dan penanganan dalam bentuk pasta/suspensi bila memungkinkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Serbuk aluminium atau besi berukuran puluhan nanometer dapat terbakar spontan (piroforik) saat langsung terpapar udara terbuka. Mengapa penyimpanan dalam cairan pembawa atau slurry jauh lebih aman dibanding bubuk kering?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip keselamatan proses industri; mengacu pada regulasi keselamatan kerja setempat.</p>
+  <h4>Keterkaitan</h4><p>Relevan bagi sintesis fasa uap dan ball milling Bab 7D-E.</p>
+  <h4>Kesalahan umum</h4><p>Menangani serbuk nano logam kering dengan vakum rumah tangga biasa yang menimbulkan percikan statis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>C. Alat pelindung diri dan rekayasa ventilasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada alat pelindung diri dan rekayasa ventilasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok kegagalan model nanopartikel pada subbab ini</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel, nanowire, dan nanokomposit pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sintering dalam gas argon mencegah oksidasi serbuk; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan hirarki pengendalian paparan di laboratorium dan pabrik nanomaterial.</p>
+  <h4>Poin bahasan</h4><p>Pengendalian paling efektif adalah substitusi (suspensi basah) dan enclosure tertutup (glovebox/fume hood berfilter HEPA), bukan hanya mengandalkan masker. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Filter HEPA/ULPA (efisiensi di atas 99,97% pada 0,3 mikrometer; efektif pula menangkap nano lewat difusi Brown).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan verifikasi aliran udara kabinet kerja dan manajemen limbah khusus nanomaterial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Masker respirator N95/FFP3 mampu menyaring nanopartikel melalui mekanisme difusi dan tarikan elektrostatik selama terpasang rapat di wajah. Mengapa filter udara justru paling sulit menangkap partikel sekitar 0,3 mikrometer dibanding 20 nm?</p>
+  <h4>Batas Cakupan</h4><p>Panduan rekayasa pengendalian umum di lingkungan kerja.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 14A-B.</p>
+  <h4>Kesalahan umum</h4><p>Membuang sisa pencucian koloid nanopartikel langsung ke saluran air umum tanpa pengolahan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>D. Kerangka regulasi global: REACH, EPA, dan ISO</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kerangka regulasi global: reach, epa, dan iso.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Pada akhir subbab, pembaca sanggup membedakan nanopartikel dari nanowire dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai nanopartikel dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nanopartikel, nanowire, dan nanokomposit sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Unsur istilah yang menyusunnya (nanopartikel; nanowire; dan nanokomposit) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nanopartikel, nanowire, dan nanokomposit diringkas oleh pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nanopartikel, nanowire, dan nanokomposit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada nanopartikel, nanowire, dan nanokomposit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nanopartikel, nanowire, dan nanokomposit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel, nanowire, dan nanokomposit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nanopartikel, nanowire, dan nanokomposit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali pendekatan standar internasional dalam pendaftaran, pelabelan, dan pengujian nanomaterial.</p>
+  <h4>Poin bahasan</h4><p>Yurisdiksi seperti Uni Eropa (REACH, aturan pelabelan nano kosmetik/pangan) dan AS (TSCA/EPA) mewajibkan identifikasi karakterisasi ukuran dan data keselamatan khusus. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO/TC 229 = komite teknis nanoteknologi; OECD guidelines untuk pengujian toksisitas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat yurisdiksi, versi aturan, dan bentuk produk (bubuk bebas vs terikat) saat menyusun dokumen kepatuhan produk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam regulasi Uni Eropa, bahan kimia yang memiliki bentuk nano harus didaftarkan dengan berkas informasi karakterisasi tambahan seperti distribusi ukuran dan bentuk. Sebutkan satu alasan mengapa satu definisi tunggal nanomaterial sulit disepakati secara global.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan orientasi regulasi; untuk kepatuhan hukum produk wajib merujuk regulasi terbaru di negara tujuan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan produk industri Bab 12-13 ke regulasi pasar.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan persetujuan keamanan bahan bentuk ruah otomatis berlaku untuk versi nanopartikelnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan nanopartikel, nanowire, dan nanokomposit</h3></summary>
-
+  <summary><h3>E. Dampak siklus hidup dan ekonomi sirkular</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada dampak siklus hidup dan ekonomi sirkular.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel, nanowire, dan nanokomposit secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan nanopartikel dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit</li>
-    <li>Pokok nanowire pada subbab ini</li>
-    <li>Pokok dan nanokomposit pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel, nanowire, dan nanokomposit dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — nanopartikel; nanowire; dan nanokomposit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nanopartikel, nanowire, dan nanokomposit bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nanopartikel, nanowire, dan nanokomposit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit diambil kasus yang memuat nanopartikel, lalu nanopartikel, nanowire, dan nanokomposit dikerjakan mengikuti pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel, nanowire, dan nanokomposit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nanopartikel, nanowire, dan nanokomposit" sebagai bekal masuk; tanpa bekal itu, nanopartikel, nanowire, dan nanokomposit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit untuk dipakai pada bab berikutnya, "Mekanisme di balik skala nano dan permukaan dominan". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan nanopartikel, nanowire, dan nanokomposit dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada nanopartikel, nanowire, dan nanokomposit, kekeliruan khas pembaca adalah tertukar antara nanopartikel dan nanowire, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi energi proses, daur ulang, dan nasib akhir lingkungan (end-of-life) produk nano.</p>
+  <h4>Poin bahasan</h4><p>Beberapa rute sintesis nano membutuhkan energi dan pelarut tinggi sehingga manfaat kinerja harus dibandingkan secara utuh lewat LCA. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>LCA = Life Cycle Assessment (cradle-to-grave); daur ulang komposit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung apakah penghematan energi selama masa pakai produk melampaui energi pembuatan bahan nanonya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penambahan nanosilika pada ban otomotif menurunkan hambatan gulir sehingga menghemat bahan bakar jauh melebihi energi produksi silikanya. Sebutkan satu tantangan daur ulang komponen plastik yang telah dicampur CNT.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14 dan mengantar ke keterbatasan produksi massal Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Membuka sudut pandang keberlanjutan bagi Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menilai keunggulan performa lab tanpa memperhitungkan limbah pelarut dan energi sintesis.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Mekanisme di balik skala nano dan permukaan dominan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar skala nano dan permukaan dominan; Mekanisme skala nano dan permukaan dominan langkah demi langkah; Bukti, data, dan contoh pendukung skala nano dan permukaan dominan; Sejarah singkat pemahaman tentang skala nano dan permukaan dominan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik skala nano dan permukaan dominan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Keterbatasan Produksi Massal dan Scale-Up</h2></summary>
+<p><strong>Catatan:</strong> Membahas hambatan biaya, konsistensi antar-batch, kontrol mutu, dan strategi komersialisasi nanomaterial.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>A. Kesenjangan biaya laboratorium versus pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kesenjangan biaya laboratorium versus pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian mekanisme di balik skala nano dan permukaan dominan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala nano — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik skala nano dan permukaan dominan</li>
-    <li>Pokok hubungan dasar skala nano pada subbab ini</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme skala nano dan permukaan dominan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala nano dan permukaan dominan meletakkan bekal bagi seluruh rangkaian mekanisme di balik skala nano dan permukaan dominan. Ke depan, hasilnya diteruskan ke "Mekanisme skala nano dan permukaan dominan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik skala nano dan permukaan dominan dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala nano dan permukaan dominan, kekeliruan khas pembaca adalah tertukar antara skala nano dan permukaan dominan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis faktor biaya prekursor, pelarut, energi, dan pemurnian saat menaikkan skala produksi.</p>
+  <h4>Poin bahasan</h4><p>Banyak sintesis presisi tinggi yang murah di skala miligram menjadi tidak ekonomis saat diperbesar ke skala ton per tahun. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>USD/kg vs USD/g; hasil rendemen (yield %); biaya pemulihan pelarut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan analisis titik impas dan bandingkan nilai tambah kinerja terhadap tambahan harga per kilogram bahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baja struktural jembatan berharga beberapa dolar per kilogram tidak akan sanggup menanggung tambahan penguat CNT mahal tanpa lompatan kinerja luar biasa. Sebutkan dua aplikasi yang mampu menyerap biaya produksi nanomaterial lebih tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Orientasi ekonomi teknik; rincian model biaya produksi di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan sintesis Bab 7-9 ke realitas industri.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap harga bahan baku skala riset selalu turun menjadi sepuluh kali lebih murah hanya karena dibeli banyak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme skala nano dan permukaan dominan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konsistensi batch-to-batch dan distribusi ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada konsistensi batch-to-batch dan distribusi ukuran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian mekanisme di balik skala nano dan permukaan dominan. Pada akhir subbab, pembaca sanggup membedakan skala nano dari permukaan dominan dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik skala nano dan permukaan dominan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme skala nano dalam mekanisme di balik skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem porositas diukur dengan metode Archimedes pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar skala nano dan permukaan dominan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala nano dan permukaan dominan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik skala nano dan permukaan dominan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sintering dalam gas argon mencegah oksidasi serbuk, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kesulitan menjaga suhu, laju pencampuran, dan konsentrasi seragam pada reaktor besar.</p>
+  <h4>Poin bahasan</h4><p>Gradien suhu dan aliran di tangki besar memicu pelebaran distribusi ukuran partikel yang merusak keseragaman sifat optik atau katalitik. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>CV = koefisien variasi diameter; reaktor aliran kontinu (microreactor).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi keunggulan reaktor aliran kontinu dibanding reaktor batch besar untuk sintesis titik kuantum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perpindahan produksi quantum dots dari labu 100 mL ke tangki 100 L dapat mengubah warna emisi karena perbedaan waktu pemanasan dan pendinginan. Mengapa reaktor aliran kontinu memberi konsistensi lebih baik?</p>
+  <h4>Batas Cakupan</h4><p>Konsep rekayasa proses skala besar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan model LaMer Bab 7A ke kontrol proses.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin langsung waktu pengadukan gelas kimia ke tangki pabrik tanpa memodelkan ulang pencampuran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>C. Tantangan penyaringan, pengeringan, dan penyimpanan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tantangan penyaringan, pengeringan, dan penyimpanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian mekanisme di balik skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik skala nano dan permukaan dominan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala nano pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala nano dan permukaan dominan, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala nano dan permukaan dominan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala nano dan permukaan dominan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik skala nano dan permukaan dominan yang memuat skala nano: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada skala nano dan permukaan dominan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala nano diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala nano dan permukaan dominan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme skala nano dan permukaan dominan langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme skala nano dan permukaan dominan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem near-net-shape menghemat material dan pemesinan lanjut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengatasi hilangnya produk akibat penyumbatan filter serta penggumpalan tak reversibel saat pengeringan.</p>
+  <h4>Poin bahasan</h4><p>Tegangan kapiler selama penguapan air memaksa nanopartikel menyatu erat membentuk agregat keras yang sulit diredispersi kembali. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Freeze-drying (liofilisasi); spray-drying; penyimpanan atmosfer inert.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih metode pengeringan lembut atau distribusikan produk langsung dalam bentuk pasta/masterbatch.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengeringkan suspensi silika nano dalam oven biasa menghasilkan kerak keras yang tidak dapat kembali ke ukuran 20 nm hanya lewat pengadukan. Jelaskan mengapa teknik freeze-drying menekan pembentukan agregat keras.</p>
+  <h4>Batas Cakupan</h4><p>Kendala operasional lini produksi.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 2E dan Bab 10E.</p>
+  <h4>Kesalahan umum</h4><p>Memanaskan endapan nanopartikel logam langsung di udara terbuka hingga membentuk oksida keras.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>D. Kontrol mutu cepat dan standar pengujian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kontrol mutu cepat dan standar pengujian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian mekanisme di balik skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang skala nano dalam mekanisme di balik skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem near-net-shape menghemat material dan pemesinan lanjut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kebutuhan metode inspeksi inline karena TEM terlalu lambat untuk lini pabrik.</p>
+  <h4>Poin bahasan</h4><p>Penggabungan instrumen cepat seperti DLS, spektroskopi UV-Vis, dan pengujian BET berkala membantu menjaga spesifikasi produksi massal. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>SPC = Statistical Process Control; spesifikasi lot (CoA).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan batas terima diameter rata-rata, PDI, dan kemurnian pada Certificate of Analysis (CoA).</p>
+  <h4>Contoh &amp; latihan</h4><p>Produsen tinta nano perak memantau viskositas dan puncak serapan UV-Vis setiap lot sebelum pengemasan alih-alih menunggu citra TEM seluruh sampel. Sebutkan satu alasan mengapa ketertelusuran standar pengukuran sangat penting bagi pemasok.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar kendali mutu pabrik; sistem akreditasi ISO/IEC 17025 dibahas pada Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Buku 48 (akreditasi laboratorium).</p>
+  <h4>Kesalahan umum</h4><p>Hanya melampirkan satu foto TEM terbaik dari laboratorium sebagai jaminan mutu pengiriman satu ton produk.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>E. Strategi adopsi bertahap dan masterbatch</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada strategi adopsi bertahap dan masterbatch.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian mekanisme di balik skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan skala nano dalam mekanisme di balik skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik skala nano dan permukaan dominan untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi industri (katalis, coating, elektronik)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan mekanisme di balik skala nano dan permukaan dominan dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala nano dan permukaan dominan, kekeliruan khas pembaca adalah tertukar antara skala nano dan permukaan dominan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan praktik industri untuk mempermudah integrasi nanomaterial ke pabrik pengguna akhir.</p>
+  <h4>Poin bahasan</h4><p>Pengiriman dalam bentuk masterbatch pelet polimer atau suspensi cair siap pakai menghilangkan bahaya debu dan memperbaiki homogenitas. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Masterbatch = pelet polimer berkonsentrasi tinggi aditif nano (misal 10 hingga 20% berat).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rancang rantai pasok di mana produsen nano menangani dispersi awal sebelum dikirim ke pabrik cetak injeksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Industri otomotif lebih memilih membeli pelet masterbatch polipropilena-nanoklay daripada menimbang bubuk nano mentah di lantai produksi injeksi. Sebutkan dua keuntungan sekaligus dari format masterbatch.</p>
+  <h4>Batas Cakupan</h4><p>Strategi implementasi industri.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan mengantar ke studi kasus Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan tanggung jawab pemecahan aglomerat nano kepada pengguna akhir yang hanya memiliki mesin campur standar.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk aplikasi industri (katalis, coating, elektronik)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik); Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik); Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi industri (katalis, coating, elektronik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Studi Kasus Perancangan Material Nano</h2></summary>
+<p><strong>Catatan:</strong> Mengintegrasikan teori ukuran, sintesis, karakterisasi, risiko, dan skala pada tiga kasus nyata.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>A. Kasus 1: Desain pelapis surya/swa-bersih TiO2</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kasus 1: desain pelapis surya/swa-bersih tio2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok hubungan dasar aplikasi industri (katalis pada subbab ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi industri (katalis, coating, elektronik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ruang subbab berikutnya ("Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (katalis, coating, elektronik) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri (katalis, coating, elektronik) dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (katalis, coating, elektronik), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (katalis dan coating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rantai keputusan teknis untuk kaca eksterior gedung tinggi berbasis film tipis TiO2 nano.</p>
+  <h4>Poin bahasan</h4><p>Memadukan fasa kristal anatase, ketebalan di bawah 50 nm agar transparan, perlindungan substrat, serta pengujian tahan cuaca jangka panjang. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketebalan optimal ≈ 20 hingga 40 nm; indeks bias dan transparansi di atas 90%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi fasa anatase lewat XRD, ukuran butir lewat SEM/AFM, dan kelayakan proses semprot/dip-coating.</p>
+  <h4>Contoh &amp; latihan</h4><p>Film TiO2 anatase 30 nm mengurangi kabut cahaya sekaligus menguraikan lapisan minyak tipis saat terkena sinar UV matahari. Sebutkan satu parameter utama yang harus dijaga selama proses pemanasan kaca.</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus rancangan konseptual.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 5D, Bab 5E, Bab 11, dan Bab 12B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan fasa rutil murni bila target utamanya aktivitas fotokatalitik UV tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kasus 2: Formulasi anoda baterai silikon-grafit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kasus 2: formulasi anoda baterai silikon-grafit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri (katalis dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri (katalis, coating, elektronik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri (katalis, coating, elektronik), kekeliruan khas pembaca adalah tertukar antara aplikasi industri (katalis dan coating, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi kompromi ekspansi volume, ukuran partikel, dan efisiensi siklus pertama pada kendaraan listrik.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan persentase terukur nanopartikel silikon (kurang dari 150 nm) dalam komposit silikon-karbon untuk meningkatkan kapasitas tanpa merusak struktur elektroda. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas retak kritis partikel silikon kristalin ≈ 150 nm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung estimasi kenaikan kapasitas spesifik campuran 10% Si (3500 mAh/g) dan 90% grafit (372 mAh/g) secara ideal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Campuran ideal 10% Si dan 90% grafit menghasilkan kapasitas teoretis sekitar 685 mAh/g, hampir dua kali grafit murni. Jelaskan mengapa pelapisan karbon tipis wajib membungkus partikel silikon nano tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan ideal kapasitas tanpa memperhitungkan kehilangan SEI.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 4, Bab 6D, dan Bab 13B.</p>
+  <h4>Kesalahan umum</h4><p>Mencampurkan 100% silikon nano langsung tanpa ruang kosong ekspansi volume.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>C. Kasus 3: Nanokomposit nilon-6 untuk suku cadang mesin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kasus 3: nanokomposit nilon-6 untuk suku cadang mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri (katalis pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri (katalis, coating, elektronik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri (katalis, coating, elektronik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merancang peningkatan kekakuan dan ketahanan panas penutup mesin otomotif memakai lempung nano.</p>
+  <h4>Poin bahasan</h4><p>Memilih modifier organik kompatibel agar pelat lempung terkelupas merata dalam ekstruder tanpa menurunkan ketangguhan impak terlalu tajam. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemuatan tipikal 2 hingga 5% berat nanoklay; pemantauan puncak XRD d-spacing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio kekakuan terhadap berat komponen nilon-nanoklay versus nilon berpenguat serat kaca 30%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penutup sabuk penggerak berbahan nilon-6/nanoklay mampu naik suhu defleksi panasnya puluhan derajat dengan kenaikan berat sangat kecil. Sebutkan satu penyebab utama jika sampel malah menjadi lebih getas.</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus perancangan material komersial.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 10B, Bab 11C, dan Bab 15E.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan pengeringan pelet nilon sebelum ekstrusi sehingga terjadi degradasi hidrolitik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>D. Daftar periksa kelayakan komersialisasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada daftar periksa kelayakan komersialisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (katalis dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem near-net-shape menghemat material dan pemesinan lanjut diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan matriks 5 kriteria untuk menilai apakah sebuah inovasi nano siap keluar dari laboratorium.</p>
+  <h4>Poin bahasan</h4><p>Kelima kriteria mencakup keunggulan kinerja nyata, keterulangan batch, keamanan/regulasi, ketersediaan bahan baku, dan rasio biaya-manfaat. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>TRL = Technology Readiness Level (skala 1 hingga 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri skor kualitatif pada setiap kriteria untuk mengidentifikasi titik lemah utama sebelum investasi pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Banyak inovasi elektroda atau katalis tertahan di TRL 4 hingga 5 karena gagal menjaga stabilitas atau biaya saat diproduksi 100 kg per batch. Mengapa keunggulan teknis 5% biasanya belum cukup untuk mengganti material industri mapan?</p>
+  <h4>Batas Cakupan</h4><p>Kerangka evaluasi teknik dasar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh Bab 12-15 ke keputusan bisnis rekayasa.</p>
+  <h4>Kesalahan umum</h4><p>Melompat langsung dari pengujian sampel miligram ke pembangunan pabrik penuh.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
+  <summary><h3>E. Pelajaran dari klaim pemasaran nano berlebihan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pelajaran dari klaim pemasaran nano berlebihan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri (katalis dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi industri (katalis, coating, elektronik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri (katalis, coating, elektronik) diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem komposit matriks aluminium berpenguat SiC untuk piston sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri (katalis, coating, elektronik) dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengasah sikap kritis insinyur terhadap produk konsumen yang memakai label nano tanpa bukti terukur.</p>
+  <h4>Poin bahasan</h4><p>Label nano tidak otomatis menjamin mutu lebih baik apabila tidak disertai data distribusi ukuran, karakterisasi terverifikasi, dan uji kinerja standar. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Hype cycle; uji verifikasi independen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa klaim produk memakai daftar pertanyaan: apakah benar berdimensi nano, bagaimana dispersinya, dan standar uji apa yang dipakai?</p>
+  <h4>Contoh &amp; latihan</h4><p>Sejumlah produk pelapis konsumen mencantumkan kata nano padahal hanya memakai emulsi polimer konvensional tanpa perubahan sifat kuantum atau permukaan nyata. Sebutkan dua data pengujian yang wajib diminta insinyur dari pemasok.</p>
+  <h4>Batas Cakupan</h4><p>Sikap kritis rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan mengantar ke Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerima brosur pemasaran tanpa memeriksa laporan pengujian laboratorium.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian model teoretis untuk aplikasi industri (katalis, coating, elektronik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (katalis dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik)</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi industri (katalis, coating, elektronik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi industri (katalis, coating, elektronik) yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi industri (katalis, coating, elektronik) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi industri (katalis, coating, elektronik) untuk dipakai pada bab berikutnya, "Model teoretis untuk sifat yang berubah (melting point, optik, katalitik)". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui besaran penentu dan hubungan dasar sifat yang berubah (melting point, optik, katalitik); Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah; Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik); Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk sifat yang berubah (melting point, optik, katalitik) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Pertanyaan Terbuka dan Tren Masa Depan</h2></summary>
+<p><strong>Catatan:</strong> Meninjau arah riset nanomaterial berkelanjutan, perakitan mandiri, serta komputasi desain material.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>A. Sintesis hijau dan prekursor terbarukan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintesis hijau dan prekursor terbarukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat yang berubah (melting point — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok hubungan dasar sifat yang berubah (melting point pada subbab ini</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ruang subbab berikutnya ("Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat yang berubah (melting point, optik, katalitik) meletakkan bekal bagi seluruh rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ke depan, hasilnya diteruskan ke "Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk sifat yang berubah (melting point, optik, katalitik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sifat yang berubah (melting point, optik, katalitik), kekeliruan khas pembaca adalah tertukar antara sifat yang berubah (melting point dan optik, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelajahi pengurangan pelarut beracun serta pemanfaatan ekstrak hayati dan limbah industri sebagai bahan baku.</p>
+  <h4>Poin bahasan</h4><p>Sintesis hijau berupaya menurunkan jejak karbon dan bahaya kerja tanpa mengorbankan keseragaman ukuran partikel. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Green nanotechnology; ekonomi atom.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi apakah metode hijau tetap memenuhi standar kemurnian dan reproduktibilitas industri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggunaan limbah sekam padi sebagai sumber silika nano murni menurunkan biaya bahan baku sekaligus menekan limbah pertanian. Sebutkan satu kendala variabilitas musiman saat memakai prekursor alami.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan arah riset masa kini.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan isu keberlanjutan Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua metode berlabel hijau otomatis memiliki jejak energi total lebih rendah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perakitan mandiri terarah (self-assembly)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada perakitan mandiri terarah (self-assembly).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat yang berubah (melting point dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat yang berubah (melting point, optik, katalitik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (sifat yang berubah (melting point; optik; katalitik)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sifat yang berubah (melting point, optik, katalitik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat yang berubah (melting point, optik, katalitik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sifat yang berubah (melting point, optik, katalitik) yang memuat sifat yang berubah (melting point: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan diterapkan pada sifat yang berubah (melting point, optik, katalitik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat yang berubah (melting point diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat yang berubah (melting point, optik, katalitik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sintering dalam gas argon mencegah oksidasi serbuk); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan potensi merakit struktur kompleks 3D secara spontan dari blok penyusun nano.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan gaya antarmolekul, kapiler, dan kimia permukaan memungkinkan penyusunan teratur tanpa mesin litografi mahal. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>DSA = Directed Self-Assembly; blok kopolimer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi kendala cacat penyusunan ketika luas area substrat diperbesar ke skala wafer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kopolimer blok dapat membentuk pola garis berjarak puluhan nanometer secara spontan sebagai pelengkap litografi semikonduktor. Mengapa tingkat cacat susunan masih menjadi penghambat utama adopsi penuh?</p>
+  <h4>Batas Cakupan</h4><p>Konsep dasar perakitan masa depan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pendekatan bottom-up Bab 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perakitan mandiri selalu menghasilkan pola bebas cacat secara otomatis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>C. Material 2D di luar graphene</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada material 2d di luar graphene.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sifat yang berubah (melting point pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — sifat yang berubah (melting point; optik; katalitik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk sifat yang berubah (melting point, optik, katalitik) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk sifat yang berubah (melting point, optik, katalitik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenal keluarga material dua dimensi lain seperti MoS2, h-BN, dan MXene beserta sifat uniknya.</p>
+  <h4>Poin bahasan</h4><p>Berbeda dari graphene yang tidak memiliki celah pita alami, MoS2 bersifat semikonduktor sedangkan h-BN merupakan isolator termal konduktif. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>TMDC = Transition Metal Dichalcogenides (misal MoS2); MXene (karbida/nitrida logam transisi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih kelas material 2D sesuai kebutuhan celah pita: konduktor, semikonduktor, atau isolator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Monolayer MoS2 menawarkan rasio on/off transistor sangat tinggi dibanding graphene murni. Sebutkan satu tantangan stabilitas kimia utama bagi lembaran MXene saat terkena oksigen dan air.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan singkat pasca-graphene.</p>
+  <h4>Keterkaitan</h4><p>Perluasan dari Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap seluruh material 2D memiliki sifat listrik identik dengan graphene.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>D. Peran simulasi atomistik dan pembelajaran mesin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada peran simulasi atomistik dan pembelajaran mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sifat yang berubah (melting point dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Unsur istilah yang menyusunnya (sifat yang berubah (melting point; optik; katalitik)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sifat yang berubah (melting point, optik, katalitik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem sintering dalam gas argon mencegah oksidasi serbuk sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk sifat yang berubah (melting point, optik, katalitik) dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengulas percepatan penemuan komposisi dan prediksi kestabilan nanomaterial melalui komputasi.</p>
+  <h4>Poin bahasan</h4><p>Simulasi DFT dan dinamika molekuler digabungkan dengan algoritma machine learning untuk menyaring ribuan kandidat sebelum sintesis laboratorium. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>DFT = Density Functional Theory; MD = Molecular Dynamics.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pahami peran eksperimen sebagai validasi akhir bagi prediksi komputasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model komputasi membantu mengidentifikasi energi ikat ligan optimal pada permukaan katalis nano tanpa harus menguji ratusan resep secara buta. Mengapa data pelatihan eksperimental bermutu tetap menentukan akurasi model AI?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran tren lintas disiplin ilmu komputer dan material.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan tren masa depan ke metode karakterisasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mempercayai hasil simulasi tanpa verifikasi eksperimen pada sampel nyata.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
+  <summary><h3>E. Batas fundamental miniaturisasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada batas fundamental miniaturisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sifat yang berubah (melting point dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat yang berubah (melting point, optik, katalitik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat yang berubah (melting point, optik, katalitik) diringkas oleh pakem kelompok berikut: near-net-shape menghemat material dan pemesinan lanjut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat yang berubah (melting point, optik, katalitik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat yang berubah (melting point dari awal sampai akhir: rumusan soal, penerapan pakem porositas diukur dengan metode Archimedes pada sifat yang berubah (melting point, optik, katalitik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang berubah (melting point yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat yang berubah (melting point, optik, katalitik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem komposit matriks aluminium berpenguat SiC untuk piston; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat yang berubah (melting point, optik, katalitik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat yang berubah (melting point, optik, katalitik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem near-net-shape menghemat material dan pemesinan lanjut, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merenungkan batas fisik ketika fitur material mendekati ukuran satu atau dua atom.</p>
+  <h4>Poin bahasan</h4><p>Pada skala sub-nanometer, hukum mekanika klasik benar-benar runtuh dan fluktuasi termal serta cacat tunggal menentukan nasib seluruh perangkat. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas fisik 1 atom (~0,2 hingga 0,3 nm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan strategi pengecilan ukuran lanjutan dengan pendekatan arsitektur 3D bertingkat dan material baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Semakin dekatnya node transistor ke ukuran atom memicu pergeseran fokus dari sekadar mengecilkan dimensi menuju integrasi vertikal 3D dan efisiensi energi sistem. Sebutkan satu contoh fenomena fisik yang membatasi pengecilan lapisan isolator.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis konseptual.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan mengantar ke rangkuman Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira hukum penskalaan eksponensial dapat berlanjut tanpa batas fisik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat yang berubah (melting point, optik, katalitik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat yang berubah (melting point, optik, katalitik) bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat yang berubah (melting point, optik, katalitik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sifat yang berubah (melting point, optik, katalitik) diambil kasus yang memuat sifat yang berubah (melting point, lalu sifat yang berubah (melting point, optik, katalitik) dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat yang berubah (melting point dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat yang berubah (melting point, optik, katalitik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk sifat yang berubah (melting point, optik, katalitik) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang skala nano dan permukaan dominan". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan model teoretis untuk sifat yang berubah (melting point, optik, katalitik) dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang skala nano dan permukaan dominan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung skala nano dan permukaan dominan; Penerapan skala nano dan permukaan dominan pada kasus nyata; Salah tafsir yang lazim mengenai skala nano dan permukaan dominan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang skala nano dan permukaan dominan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Ringkasan dan Transisi ke Buku 47</h2></summary>
+<p><strong>Catatan:</strong> Menyintesis prinsip dasar material nano dan membangun jembatan ke integrasi komponen makro pada Buku 47.</p>
   <details>
-  <summary><h3>A. Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Sintesis aturan emas rasio SA/V dan kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintesis aturan emas rasio sa/v dan kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian skala nano dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala nano dan permukaan dominan, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas diukur dengan metode Archimedes. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala nano dan permukaan dominan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala nano dan permukaan dominan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang skala nano dan permukaan dominan yang memuat skala nano: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur diterapkan pada skala nano dan permukaan dominan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala nano diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala nano dan permukaan dominan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala nano dan permukaan dominan meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum kembali mengapa sifat termal, mekanik, optik, magnetik, dan katalitik berubah pada 1 hingga 100 nm.</p>
+  <h4>Poin bahasan</h4><p>Rasio SA/V tinggi mendorong perubahan energi permukaan dan katalisis, sedangkan pengurungan kuantum mengubah struktur pita energi elektron. (Cao &amp; Wang, 2011)</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan persamaan kunci: SA/V = 6/d; Gibbs-Thomson; Scherrer; Hall-Petch.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta keputusan ukuran untuk memprediksi sifat mana yang paling sensitif saat diameter partikel diturunkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 20 nm, emas mengalami kenaikan aktivitas katalitik drastis namun titik leburnya baru turun sedikit; pada 2 nm, titik leburnya anjlok ratusan derajat. Buat ringkasan satu paragraf perbandingan efek SA/V versus kuantum.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis konseptual tanpa materi baru.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 1 hingga Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan mekanisme penyebab perubahan sifat optik logam (SPR) dan semikonduktor (quantum dots).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>B. Peta keputusan pemilihan rute sintesis dan uji</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada peta keputusan pemilihan rute sintesis dan uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Pada akhir subbab, pembaca sanggup membedakan skala nano dari permukaan dominan dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala nano pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — skala nano; permukaan dominan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan skala nano dan permukaan dominan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan skala nano dan permukaan dominan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala nano dan permukaan dominan dengan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun panduan ringkas menghubungkan dimensi 0D/1D/2D/3D dengan metode sintesis dan alat karakterisasinya.</p>
+  <h4>Poin bahasan</h4><p>Keberhasilan pengembangan nanomaterial menuntut keselarasan antara target morfologi, metode produksi yang dapat diperbesar, dan instrumen penguji yang tepat. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan standar: ukuran inti (TEM/XRD), hidrodinamik (DLS), luas permukaan (BET).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan satu target produk nyata dengan satu rute sintesis dan dua metode karakterisasi wajib.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mengembangkan serbuk katalis oksida produksi tonase, kombinasi pirolisis semprot dengan kontrol mutu BET dan XRD jauh lebih realistis dibanding sintesis labu mikro. Susun pasangan rute dan uji untuk lapisan graphene transparan.</p>
+  <h4>Batas Cakupan</h4><p>Rangkuman operasional.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 7 hingga Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memilih instrumen karakterisasi tunggal tanpa verifikasi silang antar-metode.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan skala nano dan permukaan dominan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Daftar periksa keselamatan dan regulasi sebelum produksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada daftar periksa keselamatan dan regulasi sebelum produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan skala nano dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Istilah penyusunnya — skala nano; permukaan dominan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem komposit matriks aluminium berpenguat SiC untuk piston sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala nano dan permukaan dominan dengan pakem porositas diukur dengan metode Archimedes; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala nano dan permukaan dominan, kekeliruan khas pembaca adalah tertukar antara skala nano dan permukaan dominan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan aspek K3, potensi ledakan debu, serta kelengkapan data regulasi terverifikasi sejak tahap desain.</p>
+  <h4>Poin bahasan</h4><p>Keamanan material nano tidak boleh ditambahkan di akhir proyek melainkan terintegrasi sejak pemilihan bentuk pasokan (suspensi/masterbatch). (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist: bentuk fisik, jalur paparan, ventilasi HEPA, MIE debu, dokumen yurisdiksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan peninjauan cepat apakah proses menggunakan serbuk kering bebas yang dapat disubstitusi menjadi pasta basah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengubahan proses pencampuran dari bubuk kering ke suspensi cair memangkas risiko inhalasi dan ledakan debu sekaligus memperbaiki kualitas dispersi. Sebutkan tiga butir terpenting dalam checklist keselamatan laboratorium nano.</p>
+  <h4>Batas Cakupan</h4><p>Rangkuman keselamatan dasar.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 14 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memandang dokumen K3 sebagai formalitas administratif semata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>D. Jembatan ke Buku 47: dari nano ke komponen makro</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada jembatan ke buku 47: dari nano ke komponen makro.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai skala nano dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — skala nano; permukaan dominan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Penerapan skala nano dan permukaan dominan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan skala nano dan permukaan dominan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang skala nano dan permukaan dominan dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala nano dan permukaan dominan, kekeliruan khas pembaca adalah tertukar antara skala nano dan permukaan dominan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan konsep material nano menuju aplikasi komponen kritis seperti implan, bilah turbin, dan bantalan rel.</p>
+  <h4>Poin bahasan</h4><p>Pada komponen rekayasa nyata, material maju sering menggabungkan struktur mikro-nano dengan paduan logam ruah, pelapis termal, dan standar pengujian ketat. (Callister &amp; Rethwisch, 2018)</p>
+  <h4>Definisi &amp; notasi</h4><p>Integrasi multi-skala = nano + mikro + makro.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi di mana struktur nano berperan pada komponen makro (misal pelapis hidroksiapatit berstruktur nano pada implan titanium atau presipitat gamma-prime pada bilah turbin).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bilah turbin gas modern menggabungkan kristal tunggal superalloy nikel dengan presipitat gamma-prime sub-mikron serta pelapis penghalang termal (TBC) berpori. Sebutkan satu contoh penerapan pelapis nano pada implan medis yang akan dibahas lebih luas di Buku 47.</p>
+  <h4>Batas Cakupan</h4><p>Penjembatan lintas buku dalam rumpun yang sama.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 46 langsung ke Buku 47.</p>
+  <h4>Kesalahan umum</h4><p>Mengira komponen makro kritis terbuat dari 100% nanopartikel murni.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang skala nano dan permukaan dominan</h3></summary>
-
+  <summary><h3>E. Evaluasi penguasaan kompetensi Buku 46</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada evaluasi penguasaan kompetensi buku 46.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Pada akhir subbab, pembaca sanggup membedakan skala nano dari permukaan dominan dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang skala nano dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai skala nano dan permukaan dominan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem porositas diukur dengan metode Archimedes; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan latihan integratif akhir untuk menguji pemahaman menyeluruh dari definisi hingga produksi massal.</p>
+  <h4>Poin bahasan</h4><p>Pembaca diharapkan mampu menganalisis perubahan sifat akibat skala nano, memilih metode sintesis/uji, dan mengevaluasi risiko serta biaya industri. (Vollath, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi menyeluruh Bab 1 hingga Bab 17.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kerjakan studi kasus singkat: evaluasi klaim nanopartikel TiO2 15 nm pada cat anti-polusi menggunakan perhitungan SSA, cek celah pita, metode karakterisasi XRD/BET, dan mitigasi risiko debu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selesaikan estimasi SSA bola TiO2 (rho = 4,23 g/cm^3) berdiameter 15 nm lalu bandingkan dengan partikel 1,5 mikrometer dan jelaskan dua tantangan produksi massalnya.</p>
+  <h4>Batas Cakupan</h4><p>Penutup keseluruhan buku.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 46.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal angka sifat nano tanpa memahami asumsi ukuran, dispersi, dan metode pengukurannya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian salah tafsir yang lazim tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam skala nano dalam salah tafsir yang lazim tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem porositas diukur dengan metode Archimedes pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang skala nano dan permukaan dominan untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui penerapan aplikasi industri (katalis, coating, elektronik) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik); Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik); Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan aplikasi industri (katalis, coating, elektronik) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri (katalis, coating, elektronik) meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri (katalis, coating, elektronik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem komposit matriks aluminium berpenguat SiC untuk piston, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komposit matriks aluminium berpenguat SiC untuk piston. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem sintering dalam gas argon mencegah oksidasi serbuk diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi industri (katalis, coating, elektronik) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri (katalis, coating, elektronik) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (katalis, coating, elektronik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komposit matriks aluminium berpenguat SiC untuk piston); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri (katalis, coating, elektronik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri (katalis; coating; elektronik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri (katalis, coating, elektronik) diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri (katalis, coating, elektronik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri (katalis dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada aplikasi industri (katalis, coating, elektronik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri (katalis, coating, elektronik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem near-net-shape menghemat material dan pemesinan lanjut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri (katalis, coating, elektronik) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; dimensi hitung terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini dengan pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri (katalis, coating, elektronik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: sintering dalam gas argon mencegah oksidasi serbuk. Unsur istilah yang menyusunnya (aplikasi industri (katalis; coating; elektronik)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri (katalis, coating, elektronik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini yang memuat aplikasi industri (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem near-net-shape menghemat material dan pemesinan lanjut diterapkan pada aplikasi industri (katalis, coating, elektronik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri (katalis, coating, elektronik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri (katalis, coating, elektronik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: near-net-shape menghemat material dan pemesinan lanjut</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem komposit matriks aluminium berpenguat SiC untuk piston sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini dengan pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi industri (katalis, coating, elektronik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri (katalis, coating, elektronik) secara tepat dalam rangkaian keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi industri (katalis dari coating dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri (katalis dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini</li>
-    <li>Pokok coating pada subbab ini</li>
-    <li>Pokok elektronik) pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; dimensi hitung terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri (katalis, coating, elektronik) dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — aplikasi industri (katalis; coating; elektronik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri (katalis, coating, elektronik) bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri (katalis, coating, elektronik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi industri (katalis, lalu aplikasi industri (katalis, coating, elektronik) dikerjakan mengikuti pakem near-net-shape menghemat material dan pemesinan lanjut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri (katalis, coating, elektronik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi industri (katalis, coating, elektronik)" sebagai bekal masuk; tanpa bekal itu, aplikasi industri (katalis, coating, elektronik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)". Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi industri (katalis, coating, elektronik) dengan bahasan lain di buku ini dengan pakem porositas diukur dengan metode Archimedes; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian sifat yang berubah (melting point, optik, katalitik) dan kedudukannya dalam bab ini; Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah; Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata; Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sifat yang berubah (melting point, optik, katalitik) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat yang berubah (melting point tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sifat yang berubah (melting point dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat yang berubah (melting point, optik, katalitik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Istilah penyusunnya — sifat yang berubah (melting point; optik; katalitik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat yang berubah (melting point, optik, katalitik) diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat yang berubah (melting point, optik, katalitik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat yang berubah (melting point dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada sifat yang berubah (melting point, optik, katalitik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang berubah (melting point yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat yang berubah (melting point, optik, katalitik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Ruang subbab berikutnya ("Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat yang berubah (melting point, optik, katalitik) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Ke depan, hasilnya diteruskan ke "Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem sintering dalam gas argon mencegah oksidasi serbuk; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat yang berubah (melting point, optik, katalitik) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat yang berubah (melting point dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat yang berubah (melting point, optik, katalitik) sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: pelumas cetakan mengurangi gesekan serbuk-dinding die. Istilah penyusunnya — sifat yang berubah (melting point; optik; katalitik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat yang berubah (melting point, optik, katalitik) diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat yang berubah (melting point, optik, katalitik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat yang berubah (melting point dari awal sampai akhir: rumusan soal, penerapan pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan pada sifat yang berubah (melting point, optik, katalitik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat yang berubah (melting point yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat yang berubah (melting point, optik, katalitik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Pengertian sifat yang berubah (melting point, optik, katalitik) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sifat yang berubah (melting point, optik, katalitik) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem komposit matriks aluminium berpenguat SiC untuk piston; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat yang berubah (melting point, optik, katalitik) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat yang berubah (melting point, optik, katalitik) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porositas diukur dengan metode Archimedes, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat yang berubah (melting point — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sifat yang berubah (melting point dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat yang berubah (melting point, optik, katalitik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — sifat yang berubah (melting point; optik; katalitik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat yang berubah (melting point, optik, katalitik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) yang memuat sifat yang berubah (melting point: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur diterapkan pada sifat yang berubah (melting point, optik, katalitik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat yang berubah (melting point diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat yang berubah (melting point, optik, katalitik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat yang berubah (melting point, optik, katalitik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas cetakan mengurangi gesekan serbuk-dinding die); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Pada akhir subbab, pembaca sanggup membedakan sifat yang berubah (melting point dari optik dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sifat yang berubah (melting point dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat yang berubah (melting point, optik, katalitik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Unsur istilah yang menyusunnya (sifat yang berubah (melting point; optik; katalitik)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat yang berubah (melting point, optik, katalitik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) yang memuat sifat yang berubah (melting point: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan diterapkan pada sifat yang berubah (melting point, optik, katalitik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat yang berubah (melting point diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat yang berubah (melting point, optik, katalitik) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat yang berubah (melting point, optik, katalitik) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sintering dalam gas argon mencegah oksidasi serbuk); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point, optik, katalitik)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat yang berubah (melting point, optik, katalitik) secara tepat dalam rangkaian pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat yang berubah (melting point dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat yang berubah (melting point dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik)</li>
-    <li>Pokok optik pada subbab ini</li>
-    <li>Pokok katalitik) pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; kerangka kerja terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat yang berubah (melting point, optik, katalitik), dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — sifat yang berubah (melting point; optik; katalitik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat yang berubah (melting point, optik, katalitik).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) yang memuat sifat yang berubah (melting point: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada sifat yang berubah (melting point, optik, katalitik) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat yang berubah (melting point diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat yang berubah (melting point, optik, katalitik), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sifat yang berubah (melting point, optik, katalitik)" sebagai bekal masuk; tanpa bekal itu, sifat yang berubah (melting point, optik, katalitik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar sifat yang berubah (melting point, optik, katalitik) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan". Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem near-net-shape menghemat material dan pemesinan lanjut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung skala nano dan permukaan dominan; Batas keabsahan dan kegagalan model skala nano dan permukaan dominan; Pertanyaan terbuka terkait skala nano dan permukaan dominan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian skala nano dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem sintering dalam gas argon mencegah oksidasi serbuk pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala nano dan permukaan dominan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem near-net-shape menghemat material dan pemesinan lanjut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala nano tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung skala nano pada subbab ini</li>
-    <li>Kerangka: porositas diukur dengan metode Archimedes; dimensi hitung terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — sintering dalam gas argon mencegah oksidasi serbuk. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: near-net-shape menghemat material dan pemesinan lanjut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian skala nano dan permukaan dominan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok kegagalan model skala nano pada subbab ini</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Unsur istilah yang menyusunnya (skala nano; permukaan dominan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: porositas diukur dengan metode Archimedes. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung skala nano dan permukaan dominan") dan subbab berikutnya ("Pertanyaan terbuka terkait skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem near-net-shape menghemat material dan pemesinan lanjut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait skala nano dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — komposit matriks aluminium berpenguat SiC untuk piston. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model skala nano dan permukaan dominan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Pada akhir subbab, pembaca sanggup membedakan skala nano dari permukaan dominan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang skala nano dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: sintering dalam gas argon mencegah oksidasi serbuk; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala nano dan permukaan dominan dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — porositas diukur dengan metode Archimedes. Istilah penyusunnya — skala nano; permukaan dominan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala nano dan permukaan dominan bertumpu pada pakem kelompok ini: sintering dalam gas argon mencegah oksidasi serbuk. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala nano dan permukaan dominan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan diambil kasus yang memuat skala nano, lalu skala nano dan permukaan dominan dikerjakan mengikuti pakem tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala nano dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala nano dan permukaan dominan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait skala nano dan permukaan dominan") dan subbab berikutnya ("Sintesis sementara mengenai skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai skala nano dan permukaan dominan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan dengan pakem near-net-shape menghemat material dan pemesinan lanjut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai skala nano dan permukaan dominan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala nano dan permukaan dominan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala nano dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai skala nano dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan</li>
-    <li>Pokok permukaan dominan pada subbab ini</li>
-    <li>Kerangka: komposit matriks aluminium berpenguat SiC untuk piston; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala nano dan permukaan dominan sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: porositas diukur dengan metode Archimedes. Pembaca dikenalkan pada kosakata pokoknya — skala nano; permukaan dominan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala nano dan permukaan dominan diringkas oleh pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala nano dan permukaan dominan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala nano dari awal sampai akhir: rumusan soal, penerapan pakem near-net-shape menghemat material dan pemesinan lanjut pada skala nano dan permukaan dominan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala nano yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala nano dan permukaan dominan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang skala nano dan permukaan dominan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang skala nano dan permukaan dominan" sebagai bekal masuk; tanpa bekal itu, skala nano dan permukaan dominan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang skala nano dan permukaan dominan untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat". Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem pelumas cetakan mengurangi gesekan serbuk-dinding die; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala nano dan permukaan dominan sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Material Nano: Ketika Ukuran Mengubah Sifat" (Bidang Teknik Mesin, cabang Material dan Metalurgi, kelompok Metalurgi Serbuk dan Material Maju). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: pelumas cetakan mengurangi gesekan serbuk-dinding die</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem komposit matriks aluminium berpenguat SiC untuk piston diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem sintering dalam gas argon mencegah oksidasi serbuk dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dimensi hitung terkait: komposit matriks aluminium berpenguat SiC untuk piston</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sintering dalam gas argon mencegah oksidasi serbuk. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas cetakan mengurangi gesekan serbuk-dinding die diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem komposit matriks aluminium berpenguat SiC untuk piston dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sintering dalam gas argon mencegah oksidasi serbuk); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur; kerangka kerja terkait: porositas diukur dengan metode Archimedes</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: porositas diukur dengan metode Archimedes. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pelumas cetakan mengurangi gesekan serbuk-dinding die sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; dimensi hitung terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pelumas cetakan mengurangi gesekan serbuk-dinding die. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem komposit matriks aluminium berpenguat SiC untuk piston pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Material dan Metalurgi ditopang oleh pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: near-net-shape menghemat material dan pemesinan lanjut; kerangka kerja terkait: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pelumas cetakan mengurangi gesekan serbuk-dinding die. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem porositas diukur dengan metode Archimedes sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dengan pakem komposit matriks aluminium berpenguat SiC untuk piston; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pelumas cetakan mengurangi gesekan serbuk-dinding die; kerangka kerja terkait: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Metalurgi Serbuk dan Material Maju — near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: komposit matriks aluminium berpenguat SiC untuk piston. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Material dan Metalurgi, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat dengan pakem sintering dalam gas argon mencegah oksidasi serbuk; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan; kerangka kerja terkait: sintering dalam gas argon mencegah oksidasi serbuk</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Metalurgi Serbuk dan Material Maju: near-net-shape menghemat material dan pemesinan lanjut. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tiga tahap: pencampuran, kompaksi, sintering di bawah titik lebur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas diukur dengan metode Archimedes diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: material Nano: Ketika Ukuran Mengubah Sifat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Metalurgi Serbuk dan Material Maju. Pada peta cabang Material dan Metalurgi, pokok ini bertumpu pada pakem tekanan kompaksi lebih tinggi menaikkan densitas dan kekerasan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>Cao, G., &amp; Wang, Y. (2011). Nanostructures and Nanomaterials: Synthesis, Properties, and Applications (2nd ed.). World Scientific Publishing. ISBN 978-981-4322-50-8.</li>
+<li>Vollath, D. (2013). Nanomaterials: An Introduction to Synthesis, Properties, and Applications (2nd ed.). Wiley-VCH. ISBN 978-3-527-33379-0.</li>
+<li>Callister, W. D., Jr., &amp; Rethwisch, D. G. (2018). Materials Science and Engineering: An Introduction (10th ed.). Wiley. ISBN 978-1-119-40549-8.</li>
+</ul>
