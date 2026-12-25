@@ -7,8 +7,9 @@
 <p><strong>Sumber Rujukan Utama:</strong></p>
 <ul>
   <li>Vander Voort, G. F. (Ed.). (2004). <em>ASM Handbook, Volume 9: Metallography and Microstructures</em>. ASM International. ISBN 978-0-87170-706-2 / 978-1-62708-177-1. DOI: https://doi.org/10.31399/asm.hb.v09.9781627081771</li>
-  <li>ASTM International. (2024). <em>Metallography Standards: E3 (Preparation), E407 (Microetching), E340 (Macroetching), E112 (Grain Size), E883 (Photomicrography), E1245 (Inclusions)</em>.</li>
-  <li>Metkon &amp; PACE Technologies. (2024). <em>Metallographic Sample Preparation and Etchants Guides</em>. https://www.metkon.com/metallographic-sample-preparation/</li>
+  <li>ASTM International. <em>ASTM E3-11(2017): Standard Guide for Preparation of Metallographic Specimens</em>; <em>ASTM E407-23: Standard Practice for Microetching Metals and Alloys</em>; <em>ASTM E340-23: Standard Practice for Macroetching Metals and Alloys</em>; <em>ASTM E112-13(2021): Standard Test Methods for Determining Average Grain Size</em>; <em>ASTM E883-11: Standard Guide for Reflected-Light Photomicrography</em>; dan <em>ASTM E1245-03(2008): Standard Practice for Determining the Inclusion or Second-Phase Constituent Content of Metals by Automatic Image Analysis</em>.</li>
+  <li>Metkon Instruments. <em>Metallographic Sample Preparation Guide</em>. https://www.metkon.com/metallographic-sample-preparation/</li>
+  <li>PACE Technologies. <em>Introduction to Metallography &amp; Etchants Guide</em>. https://www.metallographic.com/guides/introduction-to-metallography</li>
 </ul>
 
 <details>
@@ -63,7 +64,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Arah memanjang (<em>longitudinal</em>); arah melintang (<em>transverse</em>); <em>case depth</em>; <em>banding</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan bidang potong sesuai fitur target: gunakan potongan melintang untuk melihat gradien dari permukaan ke inti; gunakan potongan memanjang untuk memeriksa keseragaman deformasi dan bentuk inklusi MnS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: inklusi sulfida mangan (MnS) pada baja <em>free-machining</em> tampak sebagai bintik kecil bulat di potongan melintang, namun memanjang seperti garis pipih abu-abu di potongan memanjang. Latihan: pilih arah bidang potong paling tepat untuk mengukur ketebalan lapisan karburisasi pada roda gigi baja. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: inklusi sulfida mangan (MnS) pada baja <em>free-machining</em> tampak sebagai bintik kecil bulat di potongan melintang, namun memanjang seperti garis pipih abu-abu di potongan memanjang. Latihan: pilih arah bidang potong paling tepat untuk mengukur ketebalan lapisan karburisasi pada roda gigi baja. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pemetaan retak volumetrik tak merusak sebelum potong (milik Buku 49).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keputusan pemilihan sampel sebelum masuk ke teknik pemotongan fisik di Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Memotong hanya satu sisi tengah komponen tebal tanpa memeriksa tepi permukaan yang mengalami pendinginan paling cepat.</p>
@@ -194,7 +195,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kode identitas spesimen; karat kilat (<em>flash rust</em>); <em>deburring</em> tepi tajam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hilangkan <em>burr</em> (geram tajam) di tepi belakang potongan dengan kikir halus sebelum masuk ke cetakan <em>mounting</em> agar cetakan tidak tergores dan gelembung udara tidak terjebak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: meninggalkan potongan sampel baja karbon basah di meja kerja semalaman memicu karat tipis yang mengganggu pengamatan retak permukaan pada tahap selanjutnya. Latihan: sebutkan dua langkah wajib terhadap sampel baja sebelum memasukkannya ke mesin <em>hot mounting</em>. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: meninggalkan potongan sampel baja karbon basah di meja kerja semalaman memicu karat tipis yang mengganggu pengamatan retak permukaan pada tahap selanjutnya. Latihan: sebutkan dua langkah wajib terhadap sampel baja sebelum memasukkannya ke mesin <em>hot mounting</em>. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 2 dan membuka bab <em>Mounting</em> Panas dan Dingin di Bab 3.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kondisi sampel ideal sebelum masuk ke tahap <em>mounting</em> di Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menaruh lima potongan sampel mirip tanpa label bersamaan di atas meja pengering hingga orientasi dan nomor lotnya tertukar.</p>
@@ -217,7 +218,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Diameter <em>mount</em> standar (25, 30, 40 mm); <em>edge retention</em>; tinggi blok ideal (15–20 mm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan <em>mounting</em> bila sampel berukuran kecil, rapuh, atau wajib diperiksa tepi luarnya; sampel blok baja tebal sederhana kadang dapat dipoles langsung bila hanya bagian tengahnya yang diamati.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengukur ketebalan lapisan galvanis setebal 20 μm mustahil dilakukan akurat tanpa <em>mounting</em> karena tepi sampel telanjang akan membulat (<em>rounding</em>) saat pengampelasan. Latihan: sebutkan dua alasan teknis mengapa <em>mounting</em> penting saat mengevaluasi retak permukaan luar poros baja. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengukur ketebalan lapisan galvanis setebal 20 μm mustahil dilakukan akurat tanpa <em>mounting</em> karena tepi sampel telanjang akan membulat (<em>rounding</em>) saat pengampelasan. Latihan: sebutkan dua alasan teknis mengapa <em>mounting</em> penting saat mengevaluasi retak permukaan luar poros baja. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pencetakan cetakan injeksi industri.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti sampel bersih hasil Bab 2E.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan sampel tinggi kurus (rasio tinggi/diameter > 1) di dalam <em>mount</em> sehingga mudah miring atau goyang saat pengampelasan.</p>
@@ -289,7 +290,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Alat ukir (<em>engraver</em>); kode laboratorium unik; masa simpan spesimen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis kode spesimen segera setelah blok keluar dari cetakan sebelum masuk ke stasiun pengampelasan pertama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: spidol permanen di permukaan belakang resin sering luntur total oleh semprotan etanol ketika mengeringkan sampel pasca-etsa, sedangkan ukiran <em>engraver</em> tetap terbaca permanen selamanya. Latihan: sebutkan dua metode pelabelan blok resin yang tahan terhadap alkohol dan larutan etsa asam. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: spidol permanen di permukaan belakang resin sering luntur total oleh semprotan etanol ketika mengeringkan sampel pasca-etsa, sedangkan ukiran <em>engraver</em> tetap terbaca permanen selamanya. Latihan: sebutkan dua metode pelabelan blok resin yang tahan terhadap alkohol dan larutan etsa asam. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 3 dan membuka tahap pengampelasan bertahap di Bab 4.</p>
   <h4>Keterkaitan</h4><p>Menjaga ketertelusuran sampel dari preparasi hingga arsip jangka panjang.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan label spidol di sisi depan atau belakang sampel saat membilas dengan etanol 96%.</p>
@@ -461,7 +462,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kondisi <em>as-polished</em>; inklusi non-logam; ASTM E1245.</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan minimal satu foto representatif kondisi <em>as-polished</em> apabila sampel memiliki retak, porositas, atau inklusi penting—sebelum menuangkan setetes pun cairan etsa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengamati bentuk grafit bulat vs serpih pada besi cor wajib dilakukan pada kondisi <em>as-polished</em> sebelum etsa Nital menggelapkan matriks di sekitarnya. Latihan: sebutkan tiga fitur metalurgi yang sebaiknya dievaluasi dan difoto sebelum sampel di-etsa. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengamati bentuk grafit bulat vs serpih pada besi cor wajib dilakukan pada kondisi <em>as-polished</em> sebelum etsa Nital menggelapkan matriks di sekitarnya. Latihan: sebutkan tiga fitur metalurgi yang sebaiknya dievaluasi dan difoto sebelum sampel di-etsa. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens; ASTM E1245-03(2008), Inclusion Content by Automatic Image Analysis).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan tabel pemeringkatan inklusi ASTM E45 penuh.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pemolesan Bab 5 dengan etsa kimia Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Langsung meng-etsa setiap sampel begitu keluar dari mesin poles tanpa pernah memeriksa porositas atau goresan sisa.</p>
@@ -520,7 +521,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Waktu etsa t [detik]; <em>immersion</em>; <em>swabbing</em>; <em>swab</em> kapas bebas goresan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan metode celup untuk baja karbon rutin yang reaktif dengan Nital; beralih ke <em>swabbing</em> ringan untuk aluminium atau tembaga yang lapisan oksidanya perlu diangkat merata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada etsa <em>swabbing</em> aluminium dengan <em>Keller's reagent</em>, kapas diusap sangat lembut tanpa menekan keras agar tidak meninggalkan goresan baru di permukaan lunak. Latihan: sebutkan satu risiko utama apabila sampel dibiarkan diam di dasar cawan etsa tanpa digoyang perlahan. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada etsa <em>swabbing</em> aluminium dengan <em>Keller's reagent</em>, kapas diusap sangat lembut tanpa menekan keras agar tidak meninggalkan goresan baru di permukaan lunak. Latihan: sebutkan satu risiko utama apabila sampel dibiarkan diam di dasar cawan etsa tanpa digoyang perlahan. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas <em>vapor deposition etching</em> vakum.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan teknik aplikasi bagi reagen spesifik di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menunggu terlalu lama antara mengangkat sampel dari larutan etsa hingga membilasnya di bawah air.</p>
@@ -556,7 +557,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Tint etching</em>; ketebalan film interferensi [nm]; reagen Klemm/Beraha/SMB 10%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih larutan berbasis <em>sodium metabisulfite</em> (SMB 10% berair) sebagai alternatif lebih aman dibanding asam pikrat ketika ingin membedakan warna butir ferit, perlit, bainit, dan martensit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: larutan 10% SMB (K2S2O5) dalam air mewarnai butir ferit dengan kontras jelas sekaligus memisahkan fasa martensit temper tanpa risiko bahaya ledakan asam pikrat kering. Latihan: sebutkan satu keunggulan <em>tint etching</em> dibandingkan Nital 2% pada pengamatan baja multifasa. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: larutan 10% SMB (Na2S2O5) dalam air mewarnai butir ferit dengan kontras jelas sekaligus memisahkan fasa martensit temper tanpa risiko bahaya ledakan asam pikrat kering. Latihan: sebutkan satu keunggulan <em>tint etching</em> dibandingkan Nital 2% pada pengamatan baja multifasa. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan perhitungan optik interferensi lapisan tipis gelombang cahaya.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung ke teknik pencahayaan polarisasi di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengeringkan permukaan hasil <em>tint etching</em> dengan menggosok tisu hingga film tipis warnanya terkelupas.</p>
@@ -590,7 +591,7 @@
     <li>Penggunaan elektro-etsa asam oksalat 10% dibanding <em>Aqua Regia</em>/<em>Glyceregia</em> untuk baja tahan karat.</li>
     <li>Evaluasi berkala SDS setiap kali menyusun resep SOP baru di laboratorium pendidikan.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Substitusi reagen aman; 10% K2S2O5 (SMB); <em>green metallography</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Substitusi reagen aman; 10% Na2S2O5 (SMB); <em>green metallography</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil kontras foto mikro dari reagen alternatif yang lebih aman pada satu sampel kontrol baja yang sama sebelum memutuskan mengganti SOP lama secara permanen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: banyak laboratorium pendidikan beralih dari Picral berbasis etanol ke larutan berair 10% SMB guna menghilangkan risiko bahan kimia eksplosif kering sambil tetap menampilkan ferit, perlit, dan martensit secara jelas. Latihan: sebutkan dua keuntungan teknis beralih dari <em>Glyceregia</em> ke elektro-etsa asam oksalat untuk baja tahan karat 316L. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
   <h4>Batas Cakupan</h4><p>Tidak semua paduan eksotis memiliki pengganti non-asam kuat yang setara.</p>
@@ -669,7 +670,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lapisan pasif Cr2O3; <em>Glyceregia</em>; <em>Marble's reagent</em>; karbida batas butir (<em>sensitization</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Siapkan <em>Glyceregia</em> segar tepat saat akan dipakai (jangan disimpan tertutup lama karena menghasilkan gas reaktif!) dan gunakan metode <em>swab</em> lembut atau elektro-etsa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mencoba meng-etsa baja tahan karat 316L menggunakan Nital 2% selama 1 menit hanya menghasilkan permukaan tetap mengilap polos; beralih ke elektro-etsa asam oksalat 10% langsung menyingkap batas butir kembar (<em>annealing twins</em>) austenit. Latihan: jelaskan alasan kimia mengapa Nital 2% tidak mempan pada baja tahan karat austenitik. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mencoba meng-etsa baja tahan karat 316L menggunakan Nital 2% selama 1 menit hanya menghasilkan permukaan tetap mengilap polos; beralih ke elektro-etsa asam oksalat 10% langsung menyingkap batas butir kembar (<em>annealing twins</em>) austenit. Latihan: jelaskan alasan kimia mengapa Nital 2% tidak mempan pada baja tahan karat austenitik. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail uji korosi intergranular ASTM A262 Practice A secara penuh.</p>
   <h4>Keterkaitan</h4><p>Menjembatani langsung ke teknik elektro-etsa pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan sisa larutan <em>Glyceregia</em> atau <em>Aqua Regia</em> dalam botol kaca bertutup rapat yang dapat meledak akibat akumulasi gas.</p>
@@ -687,7 +688,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Pohon keputusan reagen <em>ferrous</em> (ASTM E407).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu mulai dari identifikasi kelas material pada sertifikat bahan (karbon/paduan/tahan karat), pilih reagen utama teraman, dan siapkan uji waktu singkat 5 detik terlebih dahulu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika klien hanya memberi tahu "ini potongan baja 304", pohon keputusan langsung membuang Nital dan mengarahkan operator ke <em>Glyceregia</em> segar atau elektro-etsa asam oksalat. Latihan: pilih reagen awal terbaik untuk (a) baja 1018, (b) baja bantalan 52100, dan (c) baja tahan karat 316L. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika klien hanya memberi tahu "ini potongan baja 304", pohon keputusan langsung membuang Nital dan mengarahkan operator ke <em>Glyceregia</em> segar atau elektro-etsa asam oksalat. Latihan: pilih reagen awal terbaik untuk (a) baja 1018, (b) baja bantalan 52100, dan (c) baja tahan karat 316L. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 7 dan membuka etsa logam non-ferrous serta elektro-etsa pada Bab 8.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung praktis menuju Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menganggap satu botol Nital 2% dapat dipakai meng-etsa seluruh jenis logam di laboratorium.</p>
@@ -709,7 +710,7 @@
     <li>Bahaya khusus HF: dapat menembus kulit tanpa rasa sakit awal dan meracuni ion kalsium darah.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Keller's reagent</em>; asam fluorida (HF); gel kalsium glukonat (pertolongan pertama wajib).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Sebelum membuka botol HF atau <em>Keller's reagent</em>, pastikan lemari asam aktif, kenakan <em>face shield</em> + sarung tangan tahan asam ganda, dan pastikan gel kalsium glukonat kedaluwarsa-aktif tersedia di dekat stasiun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum membuka botol HF atau <em>Keller's reagent</em>, pastikan lemari asam aktif, kenakan <em>face shield</em> + sarung tangan tahan asam ganda, dan pastikan gel kalsium glukonat yang belum kedaluwarsa dan masih aktif tersedia di dekat stasiun.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada sambungan aluminium seri 6061, celup singkat 10–20 detik di dalam <em>Keller's reagent</em> menampilkan ukuran butir dan struktur zona terpengaruh panas dengan tajam. Latihan: sebutkan mengapa kecelakaan percikan HF pada kulit sering tidak langsung terasa nyeri meski berbahaya berat. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan SOP kedaruratan medis penanganan paparan HF industri.</p>
   <h4>Keterkaitan</h4><p>Melengkapi cakupan reagen logam ringan di luar baja Bab 7.</p>
@@ -764,7 +765,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Anoda (+) = sampel; katoda (−) = elektroda lawan; rapat arus J [A/cm²]; elektrolit asam oksalat 10%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan kontak listrik ke bagian logam sampel (bila sudah di-<em>mount</em>, bor lubang belakang atau gunakan resin konduktif/klip samping). Mulai pada tegangan rendah (mis. 6 V) selama 10–30 detik lalu cek di mikroskop.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: elektro-etsa baja tahan karat 316L dalam larutan asam oksalat 10% pada 6 V DC selama 15–30 detik mengungkapkan batas butir dan potensi presipitat karbida krom secara sangat bersih tanpa gas berbahaya seperti <em>Aqua Regia</em>. Latihan: jelaskan apa yang terjadi bila polaritas kabel sampel tidak sengaja tertukar menjadi katoda (−). (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: elektro-etsa baja tahan karat 316L dalam larutan asam oksalat 10% pada 6 V DC selama 15–30 detik mengungkapkan batas butir dan potensi presipitat karbida krom secara sangat bersih tanpa gas berbahaya seperti <em>Aqua Regia</em>. Latihan: jelaskan apa yang terjadi bila polaritas kabel sampel tidak sengaja tertukar menjadi katoda (−). (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas <em>electropolishing</em> tegangan tinggi berbasis asam perklorat yang berisiko ledakan.</p>
   <h4>Keterkaitan</h4><p>Menjadi alternatif utama paling rapi untuk baja tahan karat dari Bab 7D.</p>
   <h4>Kesalahan umum</h4><p>Membalik kutub DC sehingga sampel menjadi katoda dan mengalami pelapisan gas/endapan alih-alih ter-etsa.</p>
@@ -877,7 +878,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Stage micrometer</em>; faktor kalibrasi [μm/piksel]; <em>scale bar</em> [μm atau mm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Potret <em>stage micrometer</em> tepat pada pengaturan resolusi kamera yang dipakai di laporan, lalu ukur berapa piksel jarak antara 10 skala (100 μm) untuk mengunci nilai μm/piksel masing-masing objektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika 100 μm pada <em>stage micrometer</em> membentang sepanjang 400 piksel di gambar kamera, faktor kalibrasinya adalah 0,25 μm/piksel; sehingga inklusi selebar 60 piksel berdiameter aktual 15 μm. Latihan: jelaskan mengapa <em>scale bar</em> tertanam di dalam foto jauh lebih andal daripada sekadar menuliskan teks "perbesaran 200×" di keterangan laporan. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika 100 μm pada <em>stage micrometer</em> membentang sepanjang 400 piksel di gambar kamera, faktor kalibrasinya adalah 0,25 μm/piksel; sehingga inklusi selebar 60 piksel berdiameter aktual 15 μm. Latihan: jelaskan mengapa <em>scale bar</em> tertanam di dalam foto jauh lebih andal daripada sekadar menuliskan teks "perbesaran 200×" di keterangan laporan. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sertifikasi metrologi kalibrasi lensa ISO 17025.</p>
   <h4>Keterkaitan</h4><p>Menyokong ketepatan pengukuran kuantitatif pada Bab 11 dan 12.</p>
   <h4>Kesalahan umum</h4><p>Mengganti lensa objektif atau resolusi tangkapan kamera tanpa memperbarui pengaturan <em>scale bar</em> di perangkat lunak.</p>
@@ -1030,9 +1031,9 @@
     <li>Tiga pendekatan ASTM E112: bagan pembanding (<em>comparison</em>), planimetri, dan garis potong (<em>Heyn intercept</em>).</li>
     <li>Rumus dasar <em>intercept</em> rata-rata untuk estimasi cepat ukuran butir.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4><p>Nomor ukuran butir ASTM G = 3,322·log10(N_A) − 2,954 (atau N_A = 2^(G−1) pada 100× per inci²); <em>intercept</em> l_bar [μm].</p>
+  <h4>Definisi &amp; notasi</h4><p>Nomor ukuran butir ASTM G = 3,322·log10(N_A) − 2,954 dengan N_A [butir/mm² pada perbesaran 1×]; sedangkan pada perbesaran 100× digunakan n = 2^(G−1) [butir/inci²] (setara G = 3,322·log10(n) + 1); panjang <em>intercept</em> rata-rata l_bar [μm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada gambar terkalibrasi (100×), gunakan metode garis potong: tarik beberapa garis lurus acak, hitung jumlah perpotongan batas butir (N), bagi total panjang garis nyata dengan N untuk mendapat ukuran rata-rata <em>l_bar</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: angka ukuran butir G = 8 mewakili butir jauh lebih halus daripada G = 4—karena pada 100×, jumlah butir per inci² naik dari 2^(4−1) = 8 menjadi 2^(8−1) = 128 butir/inci² (16 kali lebih banyak). Latihan: hitung nilai N_A (butir per inci² pada 100×) untuk baja berbutir halus G = 9. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: angka ukuran butir G = 8 mewakili butir jauh lebih halus daripada G = 4—karena pada 100×, jumlah butir per inci² naik dari 2^(4−1) = 8 menjadi 2^(8−1) = 128 butir/inci² (16 kali lebih banyak). Latihan: hitung nilai n (butir per inci² pada 100×) untuk baja berbutir halus G = 9. (Rujukan: ASTM E112-13(2021), Standard Test Methods for Determining Average Grain Size).</p>
   <h4>Batas Cakupan</h4><p>Hanya pengantar pengukuran; tidak membahas analisis gambar otomatis penuh ASTM E1382.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kualitas etsa batas butir (Bab 6–7) dengan keluaran data kuantitatif.</p>
   <h4>Kesalahan umum</h4><p>Mengira angka ukuran butir ASTM <em>G</em> yang lebih besar berarti diameter butir fisiknya lebih besar.</p>
@@ -1050,7 +1051,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tebal lapisan [μm]; <em>total decarburization</em>; <em>partial decarburization</em>; rata-rata &amp; rentang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tarik garis ukur tegak lurus dari tepi luar sampel yang tajam ke batas perubahan struktur (mis. hilangnya pulau perlit menuju zona ferit penuh pada baja terdekarburisasi), lalu laporkan nilai rata-rata dan maksimumnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sampel terpotong miring 30° dari sumbu tegak lurus, tebal terukur di foto akan melambung lebih besar 1/cos(30°) ≈ 15,5% dibanding tebal aslinya. Latihan: sebutkan dua kesalahan preparasi di Bab 3–4 yang membuat pengukuran ketebalan lapisan pelapisan tidak akurat. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sampel terpotong miring 30° dari sumbu tegak lurus, tebal terukur di foto akan melambung lebih besar 1/cos(30°) ≈ 15,5% dibanding tebal aslinya. Latihan: sebutkan dua kesalahan preparasi di Bab 3–4 yang membuat pengukuran ketebalan lapisan pelapisan tidak akurat. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas korelasi kurva kekerasan mikro <em>effective case depth</em> penuh.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung hasil <em>edge retention</em> (Bab 3D) dan kalibrasi <em>scale bar</em> (Bab 9E).</p>
   <h4>Kesalahan umum</h4><p>Mengukur ketebalan lapisan hanya pada satu titik yang paling rata lalu melaporkannya tanpa mengecek sudut potongan.</p>
@@ -1109,7 +1110,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>ASTM E883; <em>white balance</em>; pasangan foto pembesaran rendah-tinggi; berkas asli (<em>uncompressed/lossless</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu simpan berkas gambar asli mentah langsung dari kamera mikroskop (format TIFF atau PNG <em>lossless</em>) sebelum menempelkannya ke dokumen laporan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: foto dengan kontras dinaikkan ekstrem dapat membuat fasa perlit halus berubah menjadi hitam pekat tanpa terlihat garis lamela aslinya. Latihan: jelaskan mengapa setiap temuan penting di laporan metalografi sebaiknya memiliki minimal dua foto (pembesaran rendah dan tinggi). (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: foto dengan kontras dinaikkan ekstrem dapat membuat fasa perlit halus berubah menjadi hitam pekat tanpa terlihat garis lamela aslinya. Latihan: jelaskan mengapa setiap temuan penting di laporan metalografi sebaiknya memiliki minimal dua foto (pembesaran rendah dan tinggi). (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengeditan warna fotografi seni.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti kualitas pengamatan Bab 9–11 ke format bukti visual.</p>
   <h4>Kesalahan umum</h4><p>Memotong (<em>crop</em>) bagian pinggir foto yang memiliki <em>scale bar</em> sehingga ukuran aktual fitur di gambar hilang.</p>
@@ -1127,7 +1128,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Keterangan gambar (<em>caption</em>); <em>etchant</em>; mode optik; <em>scale bar</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pola penulisan baku satu baris untuk setiap gambar: `[ID Sampel] — [Orientasi/Lokasi] — [Etsa &amp; Waktu] — [Mode Optik] — [Ringkasan Fitur] (scale bar pada gambar)`.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: keterangan yang benar berbunyi "Sampel B12 — Melintang tepi 0,2 mm — Nital 2%, 8 dtk — BF — Ferit putih dan koloni perlit gelap, skala 50 μm". Latihan: tulis ulang keterangan buruk "Foto baja 500×" menjadi keterangan lengkap berstandar laboratorium. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: keterangan yang benar berbunyi "Sampel B12 — Melintang tepi 0,2 mm — Nital 2%, 8 dtk — BF — Ferit putih dan koloni perlit gelap, skala 50 μm". Latihan: tulis ulang keterangan buruk "Foto baja 500×" menjadi keterangan lengkap berstandar laboratorium. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Melengkapi kejelasan bukti gambar pada laporan resmi subbab C.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan keterlacakan teknis antar-laboratorium.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan belasan foto mikro di laporan tanpa menyebutkan apakah gambar tersebut sudah di-etsa atau belum.</p>
@@ -1181,7 +1182,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Red flags</em> audit laporan metalografi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa foto terlampir dengan mata kritis sebelum mempercayai narasi kesimpulan: jika foto tidak tajam, tidak berskala, atau tidak mencantumkan reagen etsa, minta pengulangan dokumentasi atau konfirmasi data mentah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan kegagalan yang menyimpulkan "ukuran butir halus G=9" tetapi melampirkan foto pembesaran sangat rendah yang kabur tidak memenuhi standar pembuktian teknis. Latihan: sebutkan tiga bukti teknis minimal yang membuat Anda yakin sebuah laporan metalografi pemasok dapat dipercaya. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan kegagalan yang menyimpulkan "ukuran butir halus G=9" tetapi melampirkan foto pembesaran sangat rendah yang kabur tidak memenuhi standar pembuktian teknis. Latihan: sebutkan tiga bukti teknis minimal yang membuat Anda yakin sebuah laporan metalografi pemasok dapat dipercaya. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 12 dan membuka blok Troubleshooting &amp; Studi Kasus Bab 13–18.</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung menuju pemecahan masalah praktis di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Langsung menyetujui sertifikat metalografi pemasok hanya karena terdapat teks kesimpulan "memenuhi standar" tanpa melihat kualitas fotonya.</p>
@@ -1319,7 +1320,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Baja 316L; silika koloidal 0,05 μm; elektro-etsa asam oksalat 10%; <em>annealing twins</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah terdapat jaringan karbida gelap kontinu (<em>ditches</em>) di sepanjang batas butir yang menandakan potensi kerentanan korosi antar-butir (<em>sensitization</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: batas butir halus tipis terputus-putus (<em>step structure</em>) menandakan 316L dalam kondisi anil sehat, sedangkan parit hitam tebal kontinu menandakan pengendapan karbida krom berlebih. Latihan: jelaskan mengapa <em>final polish</em> silika koloidal jauh lebih disukai daripada alumina biasa untuk baja 316L. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batas butir halus tipis terputus-putus (<em>step structure</em>) menandakan 316L dalam kondisi anil sehat, sedangkan parit hitam tebal kontinu menandakan pengendapan karbida krom berlebih. Latihan: jelaskan mengapa <em>final polish</em> silika koloidal jauh lebih disukai daripada alumina biasa untuk baja 316L. (Rujukan: ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan uji korosi kimia penuh ASTM A262.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung teknik elektro-etsa Bab 8D.</p>
   <h4>Kesalahan umum</h4><p>Mencoba meng-etsa sampel baja 316L menggunakan Nital 2% lalu menyimpulkan baja tidak memiliki batas butir.</p>
@@ -1336,7 +1337,7 @@
     <li>Foto kondisi <em>as-polished</em> 100× untuk mengukur <em>nodularity</em>, lalu etsa Nital 2% selama 5 detik untuk matriks ferit/perlit.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Besi cor nodular; <em>pull-out</em>; <em>bull's-eye structure</em>; <em>nodularity</em> [%].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika lubang grafit tampak tampak berlubang kosong gelap tajam tanpa warna abu-abu grafit di dalamnya, kurangi tekanan dan waktu pemolesan kain lunak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika lubang grafit tampak kosong, gelap, dan tajam tanpa warna abu-abu grafit di dalamnya, kurangi tekanan dan waktu pemolesan kain lunak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada besi cor nodular bermutu baik, grafit bulat abu-abu gelap tertanam utuh dikelilingi cincin terang ferit (<em>bull's-eye</em>) dan matriks luar perlit. Latihan: sebutkan mengapa pengukuran persentase <em>nodularity</em> besi cor wajib dilakukan pada foto <em>as-polished</em>. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004)).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyalin grafik standar pembanding ASTM A247.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan langsung pencegahan <em>pull-out</em> Bab 5C dengan struktur Bab 11B.</p>
@@ -1355,7 +1356,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p><em>Case depth</em> metalografi; <em>edge-retention resin</em>; potongan melintang gigi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tarik foto berurutan (atau <em>stitching</em>) dari tepi luar menuju inti dengan <em>scale bar</em> identik, lalu ukur secara terpisah pada puncak gigi, <em>pitch line</em>, dan akar gigi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketebalan lapisan karburisasi sering lebih tipis di sudut dalam akar gigi dibanding di ujung puncak gigi akibat perbedaan kecepatan difusi karbon dan aliran gas. Latihan: jelaskan dampak negatif <em>edge rounding</em> terhadap keakuratan pengukuran kedalaman dekarburisasi atau karburisasi tipis. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketebalan lapisan karburisasi sering lebih tipis di sudut dalam akar gigi dibanding di ujung puncak gigi akibat perbedaan kecepatan difusi karbon dan aliran gas. Latihan: jelaskan dampak negatif <em>edge rounding</em> terhadap keakuratan pengukuran kedalaman dekarburisasi atau karburisasi tipis. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pengujian kekerasan mikro HV <em>effective case depth</em> penuh.</p>
   <h4>Keterkaitan</h4><p>Menyatukan aturan <em>edge retention</em> Bab 3D dan pengukuran Bab 11D.</p>
   <h4>Kesalahan umum</h4><p>Mengambil sampel hanya dari permukaan luar puncak gigi tanpa memeriksa zona kritis akar gigi.</p>
@@ -1450,7 +1451,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>ASTM E340; <em>macroetching</em>; <em>forging flow lines</em>; segregasi makro.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan makroetsa pada penampang utuh potongan melintang terlebih dahulu bila menyelidiki kegagalan komponen besar, foto dengan skala penggaris, lalu potong kupon kecil di area kritis untuk mikroetsa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: makroetsa penampang poros engkol baja tempa langsung menunjukkan apakah aliran serat logam mengikuti kontur sudut <em>fillet</em> secara mulus atau terpotong lurus oleh permesinan. Latihan: sebutkan dua perbedaan persiapan antara sampel makroetsa (ASTM E340) dan mikroetsa (ASTM E407). (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: makroetsa penampang poros engkol baja tempa langsung menunjukkan apakah aliran serat logam mengikuti kontur sudut <em>fillet</em> secara mulus atau terpotong lurus oleh permesinan. Latihan: sebutkan dua perbedaan persiapan antara sampel makroetsa (ASTM E340) dan mikroetsa (ASTM E407). (Rujukan: ASTM E340-23 (2023), Standard Practice for Macroetching Metals and Alloys; ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis cacat las makro ISO 5817.</p>
   <h4>Keterkaitan</h4><p>Melengkapi cakupan makro vs mikro dari Bab 1A.</p>
   <h4>Kesalahan umum</h4><p>Memoles cermin seukuran telapak tangan hanya untuk melakukan uji makroetsa aliran butir tempa.</p>
@@ -1586,7 +1587,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rencana potong (<em>sectioning plan</em>); foto makro awal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan mulai memotong sebelum ada foto makro benda kerja utuh yang ditandai garis rencana potongnya—begitu sampel terbelah, konteks lokasi aslinya hilang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menandai "Potong A–A (melintang tepi gigi)" pada foto roda gigi mentah menjamin pembaca laporan mengerti persis dari mana foto mikro berasal. Latihan: buat sketsa rencana potong satu poros patah untuk memeriksa tepi permukaan dan inti batang. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menandai "Potong A–A (melintang tepi gigi)" pada foto roda gigi mentah menjamin pembaca laporan mengerti persis dari mana foto mikro berasal. Latihan: buat sketsa rencana potong satu poros patah untuk memeriksa tepi permukaan dan inti batang. (Rujukan: ASTM E3-11(2017), Standard Guide for Preparation of Metallographic Specimens).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teknik pemotongan sampel untuk TEM (Buku 51).</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung materi Bab 1C dan Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Langsung memotong habis barang bukti kecil satu-satunya tanpa menyisakan potongan cadangan atau foto makro awal.</p>
@@ -1622,7 +1623,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Pasangan foto rendah–tinggi; <em>white balance</em>; <em>scale bar</em> terkalibrasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan berkas foto asli <em>lossless</em> sebelum menyusunnya ke dalam lembar dokumen laporan agar kualitas piksel tetap maksimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengambil foto 100× untuk melihat keseragaman distribusi fasa ferit-perlit ditambah 500× untuk melihat ketajaman garis lamela perlit memberi gambaran lengkap dari makro ke mikro. Latihan: tulis satu kalimat keterangan gambar baku lengkap untuk foto hasil praktik Anda. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengambil foto 100× untuk melihat keseragaman distribusi fasa ferit-perlit ditambah 500× untuk melihat ketajaman garis lamela perlit memberi gambaran lengkap dari makro ke mikro. Latihan: tulis satu kalimat keterangan gambar baku lengkap untuk foto hasil praktik Anda. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Menerapkan langsung Bab 6–10 dan Bab 12A–B.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kualitas foto dengan pengukuran kuantitatif subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan hanya foto pembesaran tinggi ekstrem tanpa foto konteks pembesaran rendah.</p>
@@ -1658,7 +1659,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Daftar periksa <em>peer review</em> laporan; versi final siap terbit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Minta rekan yang tidak ikut memotong sampel membaca keterangan foto Anda; jika ia mampu memahami jenis logam, orientasi, reagen, dan ukuran fitur dalam 15 detik, laporan Anda lulus uji kejelasan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat <em>peer review</em>, rekan sering cepat menangkap kesalahan sederhana seperti lupa mengganti label waktu etsa dari laporan sebelumnya akibat <em>copy-paste</em>. Latihan: susun daftar periksa 5 butir untuk mengaudit laporan metalografi rekan kerja Anda. (Rujukan: ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat <em>peer review</em>, rekan sering cepat menangkap kesalahan sederhana seperti lupa mengganti label waktu etsa dari laporan sebelumnya akibat <em>copy-paste</em>. Latihan: susun daftar periksa 5 butir untuk mengaudit laporan metalografi rekan kerja Anda. (Rujukan: ASTM E883-11 (2011), Standard Guide for Reflected-Light Photomicrography).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 17 dan membuka peta jalan transisi ke Buku 51 dan 56 pada Bab 18.</p>
   <h4>Keterkaitan</h4><p>Menjadi gerbang akhir proyek terpadu buku ini.</p>
   <h4>Kesalahan umum</h4><p>Mengirim laporan akhir langsung kepada pelanggan tanpa pembacaan ulang cepat untuk menangkap salah ketik satuan (mm vs μm).</p>
@@ -1737,7 +1738,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Lembar referensi saku lintas paduan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jadikan lima baris referensi ini sebagai titik awal percobaan, lalu sesuaikan sedikit waktu etsa berdasarkan kondisi kekerasan dan perlakuan panas sampel aktual.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: melihat daftar ringkas langsung mengingatkan operator agar segera menyiapkan protokol keselamatan HF bila berhadapan dengan paduan aluminium (<em>Keller's</em>) atau titanium (<em>Kroll's</em>). Latihan: pasangkan masing-masing dari lima logam tersebut dengan reagen etsa awalnya tanpa melihat bab sebelumnya. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides; ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: melihat daftar ringkas langsung mengingatkan operator agar segera menyiapkan protokol keselamatan HF bila berhadapan dengan paduan aluminium (<em>Keller's</em>) atau titanium (<em>Kroll's</em>). Latihan: pasangkan masing-masing dari lima logam tersebut dengan reagen etsa awalnya tanpa melihat bab sebelumnya. (Rujukan: Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides; ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys).</p>
   <h4>Batas Cakupan</h4><p>Hanya ringkasan praktis pengantar; resep lengkap ratusan paduan terdapat di ASTM E407.</p>
   <h4>Keterkaitan</h4><p>Merangkum seluruh resep Bab 7, 8, 14, dan 15.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu resep preparasi baja karbon identik untuk semua jenis logam lunak dan reaktif.</p>
@@ -1755,7 +1756,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Referensi primer akademik; standar ASTM E-4; panduan laboratorium.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujuk selalu edisi terbaru standar ASTM E3 dan E407 setiap kali menyusun prosedur operasi standar (SOP) laboratorium terakreditasi atau menangani paduan eksotis baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa struktur mikro paduan super berbasis nikel atau keramik teknik yang belum dibahas di buku pengantar ini, <em>ASM Handbook Vol. 9</em> dan <em>ASTM E407</em> menyediakan resep lengkap serta foto acuan tervalidasi. Latihan: sebutkan dua standar ASTM utama yang wajib tersedia di rak laboratorium metalografi mana pun. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004); ASTM International (2024), Metallography Standards: E3, E407, E340, E112, E883, E1245; Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ketika harus memeriksa struktur mikro paduan super berbasis nikel atau keramik teknik yang belum dibahas di buku pengantar ini, <em>ASM Handbook Vol. 9</em> dan <em>ASTM E407</em> menyediakan resep lengkap serta foto acuan tervalidasi. Latihan: sebutkan dua standar ASTM utama yang wajib tersedia di rak laboratorium metalografi mana pun. (Rujukan: ASM Handbook, Volume 9: Metallography and Microstructures (Vander Voort, 2004); ASTM E407-23 (2023), Standard Practice for Microetching Metals and Alloys; Metkon / PACE Technologies (2024), Metallographic Sample Preparation &amp; Etchants Guides).</p>
   <h4>Batas Cakupan</h4><p>Menutup keseluruhan struktur 18 bab Blueprint Buku 50 dengan utuh dan siap produksi.</p>
   <h4>Keterkaitan</h4><p>Menjadi penutup tuntas seluruh isi Blueprint Buku 50.</p>
   <h4>Kesalahan umum</h4><p>Menyalin resep reagen kimia berbahaya dari forum daring tak terverifikasi tanpa memeriksa ASTM E407 atau SDS resminya.</p>
