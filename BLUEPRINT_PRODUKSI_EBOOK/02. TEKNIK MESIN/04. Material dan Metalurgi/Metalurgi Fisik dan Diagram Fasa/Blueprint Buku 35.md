@@ -157,9 +157,9 @@
   <h4>Tujuan</h4>
   <p>Mampu membandingkan perilaku aus dan retak rel perlit penuh terhadap struktur ferit–perlit lunak dan martensit rapuh.</p>
   <h4>Poin bahasan</h4>
-  <p>Peran lamela sementit ($	ext{Fe}_3	ext{C}$) keras sebagai penguat aus; matriks ferit ulet yang mampu mengalami pengerasan regangan plastis di permukaan; kemudahan pengelasan *thermit/flash-butt* relatif dibanding baja martensitik.</p>
+  <p>Peran lamela sementit ($\text{Fe}_3\text{C}$) keras sebagai penguat aus; matriks ferit ulet yang mampu mengalami pengerasan regangan plastis di permukaan; kemudahan pengelasan *thermit/flash-butt* relatif dibanding baja martensitik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada komposisi mendekati eutektoid ($\sim 0{,}72	ext{–}0{,}82	ext{ wt\% C}$ dengan Mn), mikrostruktur setelah pendinginan terkendali mendekati $100\%$ perlit.</p>
+  <p>Pada komposisi mendekati eutektoid ($\sim 0{,}72\text{–}0{,}82\text{ wt\% C}$ dengan Mn), mikrostruktur setelah pendinginan terkendali mendekati $100\%$ perlit.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) hindari pembentukan ferit proeutektoid lunak yang menurunkan ketahanan aus; (2) hindari pula jaringan sementit proeutektoid batas butir yang memicu patah getas; (3) arahkan pendinginan ke hidung transformasi perlit.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -377,7 +377,7 @@
   <h4>Tujuan</h4>
   <p>Mampu menghitung panjang retak kritis permukaan ($a_c$) menggunakan persamaan mekanika retak linear elastis sederhana.</p>
   <h4>Poin bahasan</h4>
-  <p>Makna fisik $K_{Ic}$ ($	ext{MPa}\cdot\sqrt{\text{m}}$); nilai khas baja rel perlitik modern (`~30–40 MPa√m`); pengaruh suhu rendah musim dingin terhadap penurunan $K_{Ic}$.</p>
+  <p>Makna fisik $K_{Ic}$ ($\text{MPa}\cdot\sqrt{\text{m}}$); nilai khas baja rel perlitik modern (`~30–40 MPa√m`); pengaruh suhu rendah musim dingin terhadap penurunan $K_{Ic}$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan retak kritis: $K_{Ic} = Y \sigma \sqrt{\pi a_c} \implies a_c = \frac{1}{\pi} \left(\frac{K_{Ic}}{Y \sigma}\right)^2$, dengan $Y$ faktor geometri retak.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -398,7 +398,7 @@
   <h4>Tujuan</h4>
   <p>Mampu menjelaskan peran *vacuum degassing* dalam pabrikasi baja rel modern untuk mencegah kegagalan internal.</p>
   <h4>Poin bahasan</h4>
-  <p>Asal hidrogen terlarut dalam baja cair; embrittlement lokal; peranan inklusi memanjang $	ext{Al}_2	ext{O}_3$/MnS sebagai nukleator retak bawah permukaan.</p>
+  <p>Asal hidrogen terlarut dalam baja cair; embrittlement lokal; peranan inklusi memanjang $\text{Al}_2\text{O}_3$/MnS sebagai nukleator retak bawah permukaan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kadar hidrogen baja rel modern dikontrol sangat rendah (tingkat ppm tunggal melalui degassing vakum).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1035,15 +1035,15 @@
   <p><strong>Catatan:</strong> Membedakan empat kelompok inklusi baja menurut standar ASTM E45 dan mengurutkan bahayanya terhadap kelelahan kontak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menjelaskan mengapa inklusi oksida keras dan getas ($	ext{Al}_2	ext{O}_3$, TiN) jauh lebih merusak daripada inklusi sulfida lunak (MnS).</p>
+  <p>Mampu menjelaskan mengapa inklusi oksida keras dan getas ($\text{Al}_2\text{O}_3$, TiN) jauh lebih merusak daripada inklusi sulfida lunak (MnS).</p>
   <h4>Poin bahasan</h4>
-  <p>Tipe A (sulfida, MnS — lentur/memanjang), Tipe B (alumina, $	ext{Al}_2	ext{O}_3$ — keras/terputus), Tipe C (silikat), Tipe D (oksida globular); terbentuknya *butterflies* dan *white etching cracks* di sekitar inklusi keras.</p>
+  <p>Tipe A (sulfida, MnS — lentur/memanjang), Tipe B (alumina, $\text{Al}_2\text{O}_3$ — keras/terputus), Tipe C (silikat), Tipe D (oksida globular); terbentuknya *butterflies* dan *white etching cracks* di sekitar inklusi keras.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Peringkat inklusi mengacu pada standar ASTM E45 / ISO 4967.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah evaluasi: (1) identifikasi tipe dan ukuran inklusi maksimum pada mikroskop optik; (2) fokuskan penolakan ketat pada oksida getas Tipe B/D berukuran besar; (3) periksa kesesuaian dengan grade ASTM A295.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di bawah beban Hertz berulang, matriks baja mengalami deformasi elastis–mikro sementara partikel alumina ($	ext{Al}_2	ext{O}_3$) tetap kaku sehingga memicu konsentrasi tegangan lokal dan retak mikro bawah permukaan yang berujung *spalling*. Latihan: Mengapa inklusi MnS dalam jumlah kecil yang membungkus oksida kadang dianggap tidak seburuk oksida telanjang?</p>
+  <p>Contoh: Di bawah beban Hertz berulang, matriks baja mengalami deformasi elastis–mikro sementara partikel alumina ($\text{Al}_2\text{O}_3$) tetap kaku sehingga memicu konsentrasi tegangan lokal dan retak mikro bawah permukaan yang berujung *spalling*. Latihan: Mengapa inklusi MnS dalam jumlah kecil yang membungkus oksida kadang dianggap tidak seburuk oksida telanjang?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail kalkulasi skor *severity index* ASTM E45.</p>
   <h4>Keterkaitan</h4>
@@ -1407,9 +1407,9 @@
   <p><strong>Catatan:</strong> Membandingkan pengerasan regangan terencana (penarikan dingin kawat) dengan pengerasan regangan operasional (permukaan kepala rel).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menjelaskan mengapa peningkatan kerapatan dislokasi ($ho_d$) menaikkan tegangan luluh tetapi menurunkan keuletan sisa.</p>
+  <p>Mampu menjelaskan mengapa peningkatan kerapatan dislokasi ($\rho_d$) menaikkan tegangan luluh tetapi menurunkan keuletan sisa.</p>
   <h4>Poin bahasan</h4>
-  <p>Hubungan Taylor ($\Delta \sigma \propto \sqrt{ho_d}$); evolusi *work hardening* pada kawat tarik dingin dan lapisan atas kepala rel akibat kontak roda berulang.</p>
+  <p>Hubungan Taylor ($\Delta \sigma \propto \sqrt{\rho_d}$); evolusi *work hardening* pada kawat tarik dingin dan lapisan atas kepala rel akibat kontak roda berulang.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Hukum Taylor: $\Delta \tau = \alpha G b \sqrt{\rho_d}$, dengan $G$ modulus geser dan $b$ vektor Burgers.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1546,7 +1546,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah kontrol: pertahankan suhu austenitisasi tepat di jendela rekomendasi (jangan dinaikkan sembarangan hanya untuk mempercepat pemanasan tungku).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menggunakan korelasi Andrews $M_s = 539 - 423\text{C} - 30{,}4\text{Mn} - 17{,}7\text{Ni} - 12{,}1\text{Cr} - 7{,}5\text{Mo}$, untuk titik tengah AISI 9260 (`C=0,60`, `Mn=0,875`), $M_s \approx 539 - 423(0{,}60) - 30{,}4(0{,}875) = 258{,}6\,^\circ\text{C}$. Jika karbon terlarut pada baja 52100 naik dari `0,6%` ke `1,0%`, $M_s$ jatuh drastis sekitar `169 °C`! Latihan: Hitung perkiraan $M_s$ untuk titik tengah AISI 5160 (`C=0,60`, `Mn=0,875`, `Cr=0,80`).</p>
+  <p>Contoh: Menggunakan korelasi Andrews $M_s = 539 - 423\text{C} - 30{,}4\text{Mn} - 17{,}7\text{Ni} - 12{,}1\text{Cr} - 7{,}5\text{Mo}$, untuk titik tengah AISI 9260 (`C=0,60`, `Mn=0,875`), $M_s \approx 539 - 423(0{,}60) - 30{,}4(0{,}875) = 258{,}6\,^\circ\text{C}$. Jika karbon terlarut pada baja 52100 (`~1,45% Cr`, `~0,35% Mn`) naik dari `0,6%` ke `1,0%`, $M_s$ jatuh drastis sebesar sekitar `169 °C` (dari `~257 °C` turun menjadi `~88 °C`)! Latihan: Hitung perkiraan $M_s$ untuk titik tengah AISI 5160 (`C=0,60`, `Mn=0,875`, `Cr=0,80`).</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus Andrews bersifat empiris (deviasi $\pm 20\text{–}25\,^\circ\text{C}$) dan valid untuk rentang baja paduan rendah–menengah.</p>
   <h4>Keterkaitan</h4>
