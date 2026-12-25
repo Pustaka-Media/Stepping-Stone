@@ -222,7 +222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan model kinetika Johnson–Mehl–Avrami.</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung digunakan untuk mengevaluasi kekerasan maksimum HAZ pada Bab 7–8. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
+  <p>Langsung digunakan untuk mengevaluasi kekerasan maksimum HAZ pada Subbab 2.E dan retak dingin pada Bab 6. [Rujukan: Easterling (1992), Bab 3; Kou (2020), Bab 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan diagram TTT isotermal untuk pendinginan kontinu pengelasan sehingga prediksi fasa meleset.</p>
 </details>
@@ -300,7 +300,7 @@
   <h4>Batas Cakupan</h4>
   <p>Kekerasan puncak aktual dipengaruhi pula oleh ukuran butir austenit dan penguraian <em>self-tempering</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari batas ekuivalen karbon pada Bab 5 dan retak dingin Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
+  <p>Mendasari batas ekuivalen karbon pada Bab 5 dan retak dingin pada Bab 6. [Rujukan: Kou (2020), Bab 16; Easterling (1992), Bab 3]</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan $HI$ setinggi mungkin demi menghindari martensit tanpa menyadari ketangguhan impak CGHAZ ikut anjlok.</p>
 </details>
@@ -434,7 +434,7 @@
   <h4>Batas Cakupan</h4>
   <p>Diulas lebih lanjut pada Bab 9 (<em>Retak Panas</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan antara Bab 3 (<em>HAZ</em>) dan Bab 9 (<em>Liquation Cracking</em>). [Rujukan: Kou (2020), Bab 9 & 16]</p>
+  <p>Menjadi jembatan antara Bab 3 (<em>HAZ</em>) dan Bab 9 (<em>Liquation Cracking</em>). [Rujukan: Kou (2020), Bab 12 & 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap batas fusi hanya merupakan garis geometris tanpa ketebalan dan tanpa risiko peleburan selektif batas butir.</p>
 </details>
@@ -676,7 +676,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>lamellar tearing</em> akibat inklusi MnS pipih secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5 dengan retak panas Bab 9. [Rujukan: Kou (2020), Bab 9 & 16]</p>
+  <p>Menghubungkan Bab 5 dengan retak panas Bab 9. [Rujukan: Kou (2020), Bab 12 & 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca sertifikat material hanya untuk memeriksa nilai kekuatan tarik tanpa memverifikasi kadar C, Mn, S, P, dan CE.</p>
 </details>
@@ -892,7 +892,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas parameter kekakuan <em>restraint intensity</em> ($R_F$) penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menentukan penyesuaian suhu <em>preheat</em> pada Bab 11. [Rujukan: Kou (2020), Bab 16; Easterling (1992)]</p>
+  <p>Menentukan penyesuaian suhu <em>preheat</em> pada Bab 8. [Rujukan: Kou (2020), Bab 16; Easterling (1992)]</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <em>preheat</em> yang sama untuk sambungan ujung bebas dan las tambalan terkunci penuh.</p>
 </details>
@@ -1990,7 +1990,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>dissimilar weld</em> pada suhu <em>creep</em> &gt;500 °C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti kontrol dilusi Subbab 15.A. [Rujukan: Kou (2020), Bab 9 & 16]</p>
+  <p>Menindaklanjuti kontrol dilusi Subbab 15.A. [Rujukan: Kou (2020), Bab 12 & 16]</p>
   <h4>Kesalahan umum</h4>
   <p>Mengelas langsung baja karbon dengan baja tahan karat memakai elektrode karbon biasa (memicu martensit sangat getas!).</p>
 </details>
