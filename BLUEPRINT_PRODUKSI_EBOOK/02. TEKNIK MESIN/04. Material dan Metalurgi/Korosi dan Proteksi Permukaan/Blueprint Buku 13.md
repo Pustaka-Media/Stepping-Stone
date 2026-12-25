@@ -602,7 +602,7 @@
   <h4>Poin bahasan</h4>
   <p>Langkah awal dimulai dengan mencatat semua bahan logam yang bertemu pada sambungan, pengikat, pipa, atau struktur. Jika fungsi desain memungkinkan, pilih bahan yang kompatibel untuk bagian yang bersentuhan. Tinjau kembali kebutuhan sambungan listrik dan kemungkinan paparan air, garam, atau kelembapan. Jika kontak logam berbeda tidak dapat dihindari, tandai sambungan tersebut untuk evaluasi teknik lebih lanjut, khususnya bila luas permukaan katoda besar dan luas anoda kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Kompatibilitas galvanik</em> adalah kesesuaian pasangan bahan dalam kondisi lingkungan dan rancangan tertentu sehingga risiko korosi galvanik dapat diterima. <em>Isolasi listrik</em> dalam konteks desain awal berarti mencegah hubungan listrik langsung ant logam berbeda; penerapannya harus diperiksa terhadap fungsi, kekuatan, dan persyaratan keselamatan sambungan.</p>
+  <p><em>Kompatibilitas galvanik</em> adalah kesesuaian pasangan bahan dalam kondisi lingkungan dan rancangan tertentu sehingga risiko korosi galvanik dapat diterima. <em>Isolasi listrik</em> dalam konteks desain awal berarti mencegah hubungan listrik langsung antarlogam berbeda; penerapannya harus diperiksa terhadap fungsi, kekuatan, dan persyaratan keselamatan sambungan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ikuti urutan pemeriksaan: (1) inventarisasi logam yang bersentuhan; (2) identifikasi pasangan yang berbeda; (3) nilai keberadaan hubungan listrik dan elektrolit; (4) periksa rasio luas permukaan; (5) pertimbangkan pemilihan bahan yang kompatibel atau pencegahan kontak langsung bila sesuai fungsi; dan (6) dokumentasikan titik yang masih memerlukan evaluasi. Langkah ini merupakan penyaringan desain, bukan pengganti kajian teknik rinci.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1564,9 +1564,9 @@
   <h4>Poin bahasan</h4>
   <p>Ketelitian hasil bergantung pada konsistensi satuan dan data masukan. Umur berdasarkan kelonggaran korosi merupakan perbandingan aritmetis sederhana, bukan jaminan umur aktual, sebab kondisi dan laju korosi dapat berubah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk contoh ini, W = 640 mg, ρ = 7,87 g/cm³, A = 25 cm², dan t = 1.000 jam atau 30 hari. CA adalah kelonggaran korosi yang tersedia, dinyatakan dalam mm.</p>
+  <p>Untuk contoh ini, W = 640 mg, ρ = 7,87 g/cm³, A = 25 cm², dan t = 1.000 jam (≈ 41,7 hari). CA adalah kelonggaran korosi yang tersedia, dinyatakan dalam mm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Substitusi: CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,285 mm/tahun. Konversi: 0,386 / 0,0254 ≈ 11,2 mpy. Untuk perbandingan aritmetis umur dari kelonggaran, umur = CA / CR.</p>
+  <p>Gunakan CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Substitusi: CR = (87,6 × 640) / (7,87 × 25 × 1.000) = 0,285 mm/tahun. Konversi: 0,285 / 0,0254 ≈ 11,2 mpy. Untuk perbandingan aritmetis umur dari kelonggaran, umur = CA / CR.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kupon baja dengan ketebalan awal terukur 4,00 mm menunjukkan ketebalan 3,94 mm setelah paparan selama 6 bulan. Kehilangan ketebalannya 0,06 mm, sehingga laju penipisan rata-rata berdasarkan pengukuran tersebut adalah 0,06/0,5 = 0,12 mm/tahun. Ini merupakan estimasi rata-rata; laju korosi seragam berdasarkan kehilangan massa kupon dibahas di Bab 5D, sedangkan serangan lokal dapat menghasilkan penetrasi maksimum yang lebih besar. <strong>Latihan:</strong> Jika kehilangan ketebalan 0,08 mm terjadi selama 8 bulan, berapa laju penipisan rata-rata dalam mm/tahun? <em>(Petunjuk/kunci: 8 bulan = 2/3 tahun; 0,08 ÷ 2/3 = 0,12 mm/tahun.)</em></p>
   <h4>Batas Cakupan</h4>
@@ -1787,7 +1787,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kupon terverifikasi: CR (mm/tahun) = (87,6 × W<sub>mg</sub>) / (ρ × A<sub>cm2</sub> × t<sub>jam</sub>). Konversi: 1 mpy = 0,0254 mm/tahun. Untuk taksiran sederhana umur (tahun) = CA (mm) / CR (mm/tahun). Periksa kesesuaian satuan, substitusi angka, pembulatan, serta asumsi bahwa laju tetap selama periode taksiran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kupon baja karbon: W = 640 mg, ρ = 7,87 g/cm³, A = 25 cm², dan t = 1.000 jam (30 hari). CR = (87,6 × 500) / (7,87 × 20 × 720) = 0,285 mm/tahun, setara sekitar 11,2 mpy. Jika CA = 3,5 mm, umur pendekatan = 3,0 / 0,386 = 12,28 tahun. Jawaban: CR sekitar 0,285 mm/tahun dan umur hitung sekitar 12,28 tahun; angka umur bukan jaminan layanan, terutama bila terdapat korosi setempat atau laju berubah. <strong>Latihan:</strong> Jika CA 2,4 mm dan laju korosi terukur 0,20 mm/tahun, berapa umur pendekatan berdasarkan pembagian sederhana? <em>(Petunjuk/kunci: 2,4 / 0,20 = 12 tahun; hasil ini tidak menjamin umur layanan dan perlu ditinjau terhadap korosi setempat serta perubahan laju.)</em></p>
+  <p>Contoh kupon baja karbon: W = 720 mg, ρ = 7,87 g/cm³, A = 24 cm², dan t = 1.200 jam (50 hari). CR = (87,6 × 720) / (7,87 × 24 × 1.200) = 0,278 mm/tahun, setara sekitar 10,9 mpy. Jika CA = 3,5 mm, umur pendekatan = 3,5 / 0,278 ≈ 12,59 tahun. Jawaban: CR sekitar 0,278 mm/tahun dan umur hitung sekitar 12,28 tahun; angka umur bukan jaminan layanan, terutama bila terdapat korosi setempat atau laju berubah. <strong>Latihan:</strong> Jika CA 2,4 mm dan laju korosi terukur 0,20 mm/tahun, berapa umur pendekatan berdasarkan pembagian sederhana? <em>(Petunjuk/kunci: 2,4 / 0,20 = 12 tahun; hasil ini tidak menjamin umur layanan dan perlu ditinjau terhadap korosi setempat serta perubahan laju.)</em></p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ini merupakan perkiraan berdasarkan laju terukur dan CA yang tersedia; tidak menggantikan penilaian ketebalan minimum, ketidakpastian data, atau kriteria penerimaan proyek.</p>
   <h4>Keterkaitan</h4>
