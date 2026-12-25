@@ -82,7 +82,7 @@
   <p><strong>Catatan:</strong> Merangkum standar pengamanan pintu interlock, zona panas barrel, uap dekomposisi, dan prosedur lockout/tagout (LOTO).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga bahaya mekanis, termal, dan kimia utama beserta standar pengendaliannya.</p>
-  <h4>Poin bahasan</h4><ul><li>Persyaratan interlock hidrolik/elektrik dan jarak aman sesuai ISO 20430:2020 (menggantikan EN 201) (Rauwendaal, 2014)</li><li>Pengendalian suhu permukaan barrel, purging uap panas, dan ventilasi lokal pada resin PVC/POM</li><li>Prosedur LOTO sebelum perawatan screw, heater band, atau pembersihan die</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Persyaratan interlock hidrolik/elektrik dan jarak aman sesuai ISO 20430:2020 (menggantikan EN 201) (ISO 20430:2020)</li><li>Pengendalian suhu permukaan barrel, purging uap panas, dan ventilasi lokal pada resin PVC/POM</li><li>Prosedur LOTO sebelum perawatan screw, heater band, atau pembersihan die</li></ul>
   <h4>Definisi &amp; notasi</h4><p>ISO 20430:2020 (Plastics and rubber machines — Injection moulding machines — Safety requirements); batas paparan uap dekomposisi termal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur keselamatan: (1) verifikasi dual-channel interlock pintu saat setiap pergantian shift; (2) pakai sarung tangan tahan panas dan pelindung wajah saat purging; (3) aktifkan exhaust lokal untuk POM/PVC; (4) terapkan LOTO energi listrik, hidrolik, dan pneumatik sebelum membuka guard (ISO 20430:2020).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Purging POM pada suhu di atas $230\text{°C}$ yang tertahan lama melepaskan gas formaldehida tajam sehingga operator wajib menyalakan exhaust dan menurunkan suhu ke $190\text{°C}$ sebelum flushing dengan PE. Latihan: Susun daftar periksa 5 poin keselamatan sebelum mengganti heater band zona nozzle.</p>
@@ -143,7 +143,7 @@
   <h4>Definisi &amp; notasi</h4><p>$F_{\text{clamp}} = A_{\text{proj}} \times P_{\text{cav}} \times SF$; $A_{\text{proj}}$ ($\text{m}^2$), $P_{\text{cav}}$ ($\text{Pa}$), $SF = 1,10$–$1,20$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung luas proyeksi semua rongga dan runner pada bidang parting line; (2) pilih $P_{\text{cav}}$ sesuai viskositas dan rasio L/t; (3) kalikan dengan faktor keamanan $1,15$; (4) konversi ke ton-force ($1\text{ ton-force} \approx 9,81\text{ kN}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah konektor $200\text{ mm} \times 150\text{ mm}$ ($A_{\text{proj}} = 0,030\text{ m}^2$) pada $P_{\text{cav}} = 40\text{ MPa}$ dan $SF = 1,15$ memerlukan $F_{\text{clamp}} = 0,030 \times 40 \times 10^6 \times 1,15 = 1.380\text{ kN} \approx 140,7\text{ ton-force}$, sehingga dipilih mesin kelas 160 ton. Latihan: Hitung gaya jepit bila luas proyeksi bertambah 25% akibat penambahan rongga.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis lenturan pelat cetakan$ di bawah $beban injeksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis lenturan pelat cetakan di bawah beban injeksi.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar verifikasi kecocokan mesin sebelum siklus injeksi dijalankan di Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Memakai gaya jepit jauh melebihi kebutuhan secara permanen sehingga mempercepat deformasi parting line dan menyumbat ventilasi udara.</p>
   </details>
@@ -153,8 +153,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merinci parameter operasi kritis tiga peralatan bantu utama agar kestabilan proses injeksi terjaga.</p>
   <h4>Poin bahasan</h4><ul><li>Mold Temperature Control Unit (TCU): sirkulasi air (hingga 95°C), air bertekanan (hingga 140°C), atau oli (hingga 200°C)</li><li>Chiller dan menara pendingin untuk menjaga suhu pasokan stabil tanpa pengembunan (dew point) di cetakan</li><li>Pemilihan hopper loader vakum tertutup untuk resin higroskopis agar tidak menyerap uap air kembali (Strong, 2006)</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Selisih suhu air masuk–keluar cetakan $\Delta T_w$ (target ideal$ di bawah $$3\text{°C}$ untuk pendinginan seragam); titik embun (<em>dew point</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) pastikan aliran turbulen di saluran pendingin (Bilangan Reynolds $Re$ di atas 4.000); (2) catat $\Delta T_w$ di manifold; (3) periksa suhu cetakan tidak jatuh$ di bawah $titik embun ruang produksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih suhu air masuk–keluar cetakan $\Delta T_w$ (target ideal di bawah $3\text{°C}$ untuk pendinginan seragam); titik embun (<em>dew point</em>).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) pastikan aliran turbulen di saluran pendingin (Bilangan Reynolds $Re$ di atas 4.000); (2) catat $\Delta T_w$ di manifold; (3) periksa suhu cetakan tidak jatuh di bawah titik embun ruang produksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada produksi ruang ber-AC dengan suhu 26°C dan RH 60%, titik embun sekitar 17,6°C; menyetel chiller cetakan pada 12°C menimbulkan kondensasi air yang memicu karat dan cacat splay pada produk. Latihan: Tentukan medium TCU yang tepat untuk mencetak PEEK dengan suhu cetakan 175°C.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada integrasi peralatan bantu di sisi mesin; perhitungan perpindahan panas detail merujuk ke rumpun Perpindahan Kalor.</p>
   <h4>Keterkaitan</h4><p>Mendukung bab pengeringan plastik higroskopis (Bab 10) dan pendinginan siklus (Bab 4).</p>
@@ -209,7 +209,7 @@
   <p><strong>Catatan:</strong> Menghitung lama lelehan tertahan di barrel panas dan dampaknya pada pemutusan rantai polimer (yellowing, bau hangus, turun impak).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung waktu tinggal lelehan rata-rata di barrel dan mengeceknya terhadap batas aman resin.</p>
-  <h4>Poin bahasan</h4><ul><li>Hubungan ukuran shot terhadap kapasitas barrel ($f = V_{\text{shot}} / V_{\text{max}}$) (Strong, 2006)</li><li>Batas aman khas waktu tinggal: PVC/POM$ di bawah $4–5 menit, PA/PET/PC di bawah 6–8 menit</li><li>Tindakan korektif saat shot size di bawah 20%: pindah mesin lebih kecil atau turunkan suhu belakang barrel</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Hubungan ukuran shot terhadap kapasitas barrel ($f = V_{\text{shot}} / V_{\text{max}}$) (Strong, 2006)</li><li>Batas aman khas waktu tinggal: PVC/POM di bawah 4–5 menit, PA/PET/PC di bawah 6–8 menit</li><li>Tindakan korektif saat shot size di bawah 20%: pindah mesin lebih kecil atau turunkan suhu belakang barrel</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$t_{\text{res}} = (V_{\text{barrel}} / V_{\text{shot}}) \times t_{\text{cycle}} = (1 / f) \times t_{\text{cycle}}$ ($\text{s}$), dengan asumsi rasio inventaris barrel standar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung rasio pemanfaatan $f$; (2) kalikan kebalikannya dengan $t_{\text{cycle}}$; (3) bandingkan dengan batas termal lembar data resin; (4) jadwalkan purging bila mesin berhenti melebihi batas aman.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika shot size memakai $40\%$ kapasitas barrel ($f = 0,40$) pada siklus $32\text{ s}$, maka $t_{\text{res}} = (1/0,40) \times 32 = 80\text{ s} = 1,33\text{ menit}$ (sangat aman). Jika dipindah ke mesin besar dengan $f = 0,10$, $t_{\text{res}}$ melonjak menjadi $320\text{ s} = 5,33\text{ menit}$. Latihan: Hitung $t_{\text{res}}$ bila $f = 0,15$ dan $t_{\text{cycle}} = 60\text{ s}$.</p>
@@ -222,10 +222,10 @@
   <p><strong>Catatan:</strong> Mengurai koordinasi kecepatan/langkah ejektor, air blast, dan pengambilan robot agar produk tidak terdeformasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang urutan ejeksi aman bagi produk berdinding tipis atau berpermukaan kosmetik.</p>
-  <h4>Poin bahasan</h4><ul><li>Penggunaan ejeksi bertahap (lambat di awal, cepat di tengah, lambat di akhir) untuk mencegah stress whitening (Rosato dkk., 2000)</li><li>Verifikasi suhu ejeksi ($T_e$)$ di bawah $suhu defleksi panas (HDT) material</li><li>Integrasi interlock konfirmasi robot atau sensor jatuh agar cetakan tidak menutup saat produk nyangkut</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Penggunaan ejeksi bertahap (lambat di awal, cepat di tengah, lambat di akhir) untuk mencegah stress whitening (Rosato dkk., 2000)</li><li>Verifikasi suhu ejeksi ($T_e$) di bawah suhu defleksi panas (HDT) material</li><li>Integrasi interlock konfirmasi robot atau sensor jatuh agar cetakan tidak menutup saat produk nyangkut</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Suhu ejeksi $T_e$ ($\text{°C}$); gaya ejeksi maksimum terhadap luas pin ejektor ($\text{MPa}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tunggu hingga bagian paling tebal cukup kaku; (2) jalankan ejektor dengan akselerasi awal rendah; (3) konfirmasi part jatuh lewat sensor optik atau vakum robot sebelum perintah mold close aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Produk kotak PP berdinding $2,5\text{ mm}$ diejeksi pada suhu inti$ di bawah $$90\text{°C}$ memakai stripper plate agar bekas pin tidak menembus atau memutihkan dinding. Latihan: Tentukan tiga penyebab umum produk menempel pada sisi rongga tetap (cavity) dibanding inti (core).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Produk kotak PP berdinding $2,5\text{ mm}$ diejeksi pada suhu inti di bawah $90\text{°C}$ memakai stripper plate agar bekas pin tidak menembus atau memutihkan dinding. Latihan: Tentukan tiga penyebab umum produk menempel pada sisi rongga tetap (cavity) dibanding inti (core).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain mekanis pelat ejektor atau lifter miring di dalam cetakan.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian siklus dasar sebelum pendalaman parameter kunci di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan kecepatan ejektor secara ekstrem pada produk belum dingin sehingga muncul bekas putih dan distorsi.</p>
@@ -255,7 +255,7 @@
   <h4>Tujuan</h4><p>Menentukan dampak kenaikan atau penurunan suhu cetakan terhadap dimensi dan kekuatan mekanis produk.</p>
   <h4>Poin bahasan</h4><ul><li>Suhu cetakan tinggi meningkatkan kilap, kekuatan garis las (weld line), dan menurunkan tegangan sisa (Rosato dkk., 2000)</li><li>Pada polimer semikristalin, cetakan terlalu dingin membekukan permukaan amorf yang bisa mengalami post-shrinkage di lapangan</li><li>Keseimbangan suhu antara sisi core dan cavity untuk mengendalikan kelengkungan (warpage)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Suhu dinding cetakan $T_w$ ($\text{°C}$); beda suhu core-cavity $\Delta T_{cc} = T_{\text{core}} - T_{\text{cavity}}$ ($\text{°C}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) ukur suhu permukaan baja aktual dengan termometer kontak atau kamera IR; (2) pastikan $\Delta T$ antar-titik pada satu pelat$ di bawah $$5\text{°C}$; (3) sesuaikan laju aliran air atau baffle bila ditemukan titik panas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) ukur suhu permukaan baja aktual dengan termometer kontak atau kamera IR; (2) pastikan $\Delta T$ antar-titik pada satu pelat di bawah $5\text{°C}$; (3) sesuaikan laju aliran air atau baffle bila ditemukan titik panas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mencetak PC transparan pada suhu cetakan $90\text{°C}$ dibanding $50\text{°C}$ secara signifikan menurunkan retak tegangan lingkungan (ESC) akibat sisa tegangan injeksi. Latihan: Jelaskan mengapa produk PA6 yang dicetak di cetakan dingin bisa membesar setelah terpapar suhu mesin 100°C.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas pengendalian operasi permukaan cetakan; tidak mencakup desain tata letak jalur pendingin dalam baja.</p>
   <h4>Keterkaitan</h4><p>Berkaitan erat dengan analisis warpage di Bab 8 dan waktu pendinginan di Subbab 4C.</p>
@@ -419,7 +419,7 @@
   <p><strong>Catatan:</strong> Mengukur keseragaman pengisian antar-rongga pada cetakan 4, 8, 16, atau 32 rongga melalui uji short-shot.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung persentase ketidakseimbangan massa antar-rongga dan mengidentifikasi jalur runner tidak merata.</p>
-  <h4>Poin bahasan</h4><ul><li>Pengisian bertahap 50%, 75%, dan 95% tanpa packing untuk menampakkan efek geser di percabangan runner</li><li>Ambang terima industri tipikal: variasi massa antar-rongga$ di bawah $3–5% (Strong, 2006)</li><li>Akar masalah ketidakseimbangan geser: distribusi suhu asimetris di persimpangan T runner</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Pengisian bertahap 50%, 75%, dan 95% tanpa packing untuk menampakkan efek geser di percabangan runner</li><li>Ambang terima industri tipikal: variasi massa antar-rongga di bawah 3–5% (Strong, 2006)</li><li>Akar masalah ketidakseimbangan geser: distribusi suhu asimetris di persimpangan T runner</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$\text{Ketidakseimbangan} = \frac{m_{\text{max}} - m_{\text{min}}}{m_{\text{rata}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) beri nomor setiap rongga sesuai posisi cetakan; (2) cetak 5 tembakan short-shot ~85%; (3) timbang masing-masing rongga (tanpa runner); (4) hitung persentase ketidakseimbangan dan tandai rongga tercepat vs terlambat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada cetakan 4-rongga dengan massa rata-rata $10,0\text{ g}$, diperoleh rongga 1: $10,2\text{ g}$, rongga 2: $9,7\text{ g}$, rongga 3: $10,1\text{ g}$, rongga 4: $9,8\text{ g}$. Ketidakseimbangan = $(10,2 - 9,7)/10,0 \times 100\% = 5,0\%$. Latihan: Evaluasi apakah ketidakseimbangan ini perlu perbaikan runner atau penyetelan suhu tip hot runner.</p>
@@ -447,7 +447,7 @@
   <h4>Tujuan</h4><p>Menghitung $C_p$ dan $C_{pk}$ dimensi kritis setelah uji IQ, OQ, dan PQ selesai.</p>
   <h4>Poin bahasan</h4><ul><li>Rangkaian kualifikasi: IQ (Installation), OQ (Operational — batas parameter ekstrem), PQ (Performance — kestabilan jangka panjang) (Osswald dkk., 2008)</li><li>Ambang umum industri otomotif/medis: $C_{pk} \ge 1,33$ (stabil) atau $\ge 1,67$ (kritis) (ISO 22514-2)</li><li>Penggunaan 30–100 sampel terukur untuk estimasi awal standar deviasi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$C_{pk} = \min\left(\frac{USL - \bar{x}}{3s},\, \frac{\bar{x} - LSL}{3s}\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur dimensi kritis pada minimal 30 produk dari run kontinu; (2) hitung rata-rata $\bar{x}$ dan standar deviasi sampel $s$; (3) evaluasi jarak ke USL dan LSL; (4) terapkan koreksi cetakan atau parameter bila $C_{pk}$ di bawah $1,33$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur dimensi kritis pada minimal 30 produk dari run kontinu; (2) hitung rata-rata $\bar{x}$ dan standar deviasi sampel $s$; (3) evaluasi jarak ke USL dan LSL; (4) terapkan koreksi cetakan atau parameter bila $C_{pk} di bawah 1,33$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diameter bos target $10,00 \pm 0,10\text{ mm}$ ($LSL=9,90$, $USL=10,10$) dengan $\bar{x}=10,02\text{ mm}$ dan $s=0,020\text{ mm}$ memberi $C_{pk} = \min((10,10-10,02)/0,06,\, (10,02-9,90)/0,06) = \min(1,33,\, 2,00) = 1,33$. Latihan: Hitung $C_{pk}$ baru jika proses digeser sehingga $\bar{x}=10,00\text{ mm}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup dasar statistik validasi proses injeksi; metode SPC penuh dibahas terpisah.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan dari pengaturan injeksi menuju analisis cacat Bab 8 dan Bab 9.</p>
@@ -502,7 +502,7 @@
   <p><strong>Catatan:</strong> Menjelaskan terbentuknya garis las saat dua front lelehan bertemu mengelilingi inti (lubang) dan cara memperkuatnya lewat proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan weld line dari meld line serta memilih tindakan proses untuk meningkatkan kekuatan sambungan.</p>
-  <h4>Poin bahasan</h4><ul><li>Weld line terbentuk saat sudut pertemuan$ di bawah $$135\text{°}$ (kekuatan turun 20–50% terutama pada resin berpenguat serat) (Strong, 2006)</li><li>Meld line terbentuk pada sudut pertemuan di atas $135\text{°}$ dengan ikatan rantai lebih baik</li><li>Peningkatan suhu lelehan, suhu cetakan, dan kecepatan isi memperbaiki difusi molekuler di garis las</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Weld line terbentuk saat sudut pertemuan di bawah $135\text{°}$ (kekuatan turun 20–50% terutama pada resin berpenguat serat) (Strong, 2006)</li><li>Meld line terbentuk pada sudut pertemuan di atas $135\text{°}$ dengan ikatan rantai lebih baik</li><li>Peningkatan suhu lelehan, suhu cetakan, dan kecepatan isi memperbaiki difusi molekuler di garis las</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Sudut pertemuan front aliran $\theta_w$ ($\text{°}$); faktor reduksi kekuatan weld line.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tandai lokasi lubang/bos pada produk; (2) lakukan short-shot untuk memastikan titik temu front aliran; (3) optimalkan suhu cetakan dan tekanan packing agar dua sisi menyatu penuh; (4) bila memungkinkan, geser posisi weld line ke area beban rendah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada bracket PA6-GF30 berlubang baut, serat kaca cenderung sejajar dengan garis pertemuan sehingga kekuatan tarik di weld line turun dari $160\text{ MPa}$ ke sekitar $85\text{ MPa}$. Latihan: Sebutkan dua perubahan parameter proses yang paling cepat memperbaiki tampilan visual weld line.</p>
@@ -588,7 +588,7 @@
   <h4>Poin bahasan</h4><ul><li>Poliamida (PA6, PA66) menyerap kelembapan udara dan memuai hingga 0,2–0,6% linear setelah cetak (Strong, 2006)</li><li>Pengukuran dimensi resmi dilakukan pada kondisi standar (umumnya 24–48 jam pasca-cetak pada 23°C, 50% RH)</li><li>Pelacakan stabilitas berat dan cushion sebagai indikator dini pergeseran dimensi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Perubahan dimensi relatif $\Delta L / L$ ($\text{\%}$); waktu kondisioning standar pasca-cetak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan proses stabil menggunakan grafik kontrol massa; (2) ukur sampel segar dan sampel setelah kondisioning 24 jam; (3) catat suhu/RH ruang simpan; (4) terapkan kompensasi dimensi hanya dari data stabil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Roda gigi PA66 lulus ukur $50,00\text{ mm}$ tepat saat keluar mesin, tetapi menjadi $50,18\text{ mm}$ setelah satu minggu di gudang lembap ($+0,36\%$). Latihan: Sebutkan mengapa komponen PA6 presisi perlu dicetak sedikit$ di bawah $nominal jika akan dipakai di lingkungan lembap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Roda gigi PA66 lulus ukur $50,00\text{ mm}$ tepat saat keluar mesin, tetapi menjadi $50,18\text{ mm}$ setelah satu minggu di gudang lembap ($+0,36\%$). Latihan: Sebutkan mengapa komponen PA6 presisi perlu dicetak sedikit di bawah nominal jika akan dipakai di lingkungan lembap.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada stabilitas dimensi produk di lantai produksi dan penyimpanan awal.</p>
   <h4>Keterkaitan</h4><p>Menjadi pengantar bagi cacat permukaan dan termal di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengubah ukuran baja cetakan berdasarkan sampel yang baru keluar 5 menit dari mesin saat suhu belum stabil.</p>
@@ -643,7 +643,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tanda kontaminasi antar-resin dan menerapkan prosedur purging pergantian material.</p>
   <h4>Poin bahasan</h4><ul><li>Pasangan resin tidak kompatibel (misal PP bercampur ABS, atau PE dalam PC) menyebabkan lapisan terkelupas (Strong, 2006)</li><li>Penggunaan senyawa purging komersial untuk transisi resin beda suhu/viskositas</li><li>Efek geser terlalu tinggi pada permukaan dekat gate yang memisahkan kulit dan inti</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Suhu purging transisi; persentase ambang kontaminasi kritis (sering$ di bawah $0,1% untuk pasangan inkompatibel).</p>
+  <h4>Definisi &amp; notasi</h4><p>Suhu purging transisi; persentase ambang kontaminasi kritis (sering di bawah $0,1\%$ untuk pasangan inkompatibel).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) periksa hopper, selang loader, dan granulator dari sisa resin sebelumnya; (2) jalankan purging penuh hingga lelehan jernih dan seragam; (3) bila tetap mengelupas tanpa kontaminasi, turunkan kecepatan di area gate dan naikkan suhu cetakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengelupasan lapisan tipis di dekat gate ABS terjadi setelah operator sebelumnya menggiling PP di granulator yang sama; pembersihan total granulator dan purging 3 kg ABS menghilangkan cacat. Latihan: Sebutkan dua bahaya jika PC dicampur dengan sisa PVC di dalam barrel.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup analisis FTIR laboratorium untuk identifikasi jenis kontaminan.</p>
@@ -688,7 +688,7 @@
   <h4>Tujuan</h4><p>Memeriksa kesehatan kerja dryer melalui parameter dew point, laju alir udara, dan suhu regenerasi.</p>
   <h4>Poin bahasan</h4><ul><li>Saringan molekuler (molecular sieve) menyerap uap air hingga dew point $-30\text{°C}$ hingga $-45\text{°C}$ (Osswald dkk., 2008)</li><li>Dua menara bergantian (atau roda honeycomb desiccant): satu mengeringkan, satu diregenerasi pada $180$–$230\text{°C}$</li><li>Risiko over-drying pada PA6/PA66 (terlalu kering memicu kuning/getas atau penurunan alir)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Titik embun udara kering $T_{dp}$ ($\text{°C}$); suhu udara masuk hopper $T_{\text{dry}}$ ($\text{°C}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah inspeksi: (1) periksa sensor $T_{dp}$ tetap$ di bawah $$-30\text{°C}$; (2) periksa filter udara balik agar debu halus (fines) tidak menyumbat blower; (3) pastikan laju alir udara sesuai kapasitas kg/jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah inspeksi: (1) periksa sensor $T_{dp}$ tetap di bawah $-30\text{°C}$; (2) periksa filter udara balik agar debu halus (fines) tidak menyumbat blower; (3) pastikan laju alir udara sesuai kapasitas kg/jam.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dryer PET dioperasikan pada $T_{\text{dry}} = 165\text{°C}$ dan $T_{dp} = -40\text{°C}$ selama 4–6 jam; naiknya $T_{dp}$ ke $-10\text{°C}$ menjadi sinyal wajib untuk memeriksa pemanas regenerasi atau mengganti media desiccant. Latihan: Bandingkan suhu pengeringan standar untuk ABS ($80\text{°C}$), PA6 ($80\text{°C}$), PC ($120\text{°C}$), dan PET ($165\text{°C}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup perawatan elektrikal motor blower internal dryer.</p>
   <h4>Keterkaitan</h4><p>Mendukung perhitungan kapasitas hopper pada Subbab 10C.</p>
@@ -712,10 +712,10 @@
   <p><strong>Catatan:</strong> Membandingkan metode gravimetri (moisture analyzer) dengan titrasi Karl Fischer coulometric atau sensor tekanan uap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode uji kadar air yang memiliki ketelitian memadai untuk resin ultra-kering seperti PET dan PC.</p>
-  <h4>Poin bahasan</h4><ul><li>Metode gravimetri sederhana kurang akurat untuk batas$ di bawah $$0,05\%$ (500 ppm) karena mengikutsertakan volatil lain (ASTM D6980-17) (Strong, 2006)</li><li>Titrasi Karl Fischer atau metode tekanan uap (manometric) akurat hingga skala 10–50 ppm (sesuai ASTM D6869-17 untuk poliamida)</li><li>Lokasi pengambilan sampel wajib dari corong keluaran bawah hopper tepat sebelum barrel</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Metode gravimetri sederhana kurang akurat untuk batas di bawah $0,05\%$ (500 ppm) karena mengikutsertakan volatil lain (ASTM D6980-17) (Strong, 2006)</li><li>Titrasi Karl Fischer atau metode tekanan uap (manometric) akurat hingga skala 10–50 ppm (sesuai ASTM D6869-17 untuk poliamida)</li><li>Lokasi pengambilan sampel wajib dari corong keluaran bawah hopper tepat sebelum barrel</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kadar air (% massa atau ppm; $0,01\% = 100\text{ ppm}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ambil sampel pelet kering ke dalam botol kaca kedap udara bersegel; (2) hindari pendinginan terbuka sebelum ditimbang; (3) uji memakai instrumen terkalibrasi; (4) izinkan start-up hanya bila angka$ di bawah $ambang spesifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel PET diuji di laboratorium menghasilkan $42\text{ ppm}$ ($0,0042\%$), memenuhi syarat$ di bawah $$50\text{ ppm}$ untuk pencetakan botol berkarbonasi. Latihan: Mengapa pengujian sampel dari bagian atas hopper memberikan hasil palsu bagi operator?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ambil sampel pelet kering ke dalam botol kaca kedap udara bersegel; (2) hindari pendinginan terbuka sebelum ditimbang; (3) uji memakai instrumen terkalibrasi; (4) izinkan start-up hanya bila angka di bawah ambang spesifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel PET diuji di laboratorium menghasilkan $42\text{ ppm}$ ($0,0042\%$), memenuhi syarat di bawah $50\text{ ppm}$ untuk pencetakan botol berkarbonasi. Latihan: Mengapa pengujian sampel dari bagian atas hopper memberikan hasil palsu bagi operator?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur kimia titrasi reagen Karl Fischer secara rinci.</p>
   <h4>Keterkaitan</h4><p>Memverifikasi efektivitas sistem dryer dari Subbab 10B.</p>
   <h4>Kesalahan umum</h4><p>Mengambil keputusan lulus pengeringan hanya berdasarkan timer menyala 4 jam tanpa pernah mengukur kadar air aktual.</p>
@@ -740,7 +740,7 @@
   <h4>Tujuan</h4><p>Menyusun daftar periksa efisiensi energi dan perawatan preventif unit pengering desiccant.</p>
   <h4>Poin bahasan</h4><ul><li>Penggunaan selimut insulasi (insulated hopper) menghemat panas hingga 20–30% (Strong, 2006)</li><li>Mode auto-setback menurunkan suhu udara ke level aman ketika produksi terhenti sementara</li><li>Jadwal pembersihan filter proses, after-cooler, dan pengecekan kebocoran segel selang</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Daya pemanas efektif pengering ($\text{kW}$); penghematan energi per kg resin terproses ($\text{kWh/kg}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) periksa insulasi dinding hopper dan selang masuk; (2) bersihkan saringan debu halus (cyclone/filter) tiap minggu; (3) periksa suhu pendingin udara balik (after-cooler$ di bawah $50°C agar efisiensi desiccant tidak jatuh).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) periksa insulasi dinding hopper dan selang masuk; (2) bersihkan saringan debu halus (cyclone/filter) tiap minggu; (3) periksa suhu pendingin udara balik (after-cooler di bawah $50\text{°C}$ agar efisiensi desiccant tidak jatuh).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: After-cooler dryer yang tersumbat kerak menyebabkan udara balik masuk ke desiccant pada $85\text{°C}$ alih-alih $40\text{°C}$, sehingga kapasitas serap air anjlok setengahnya. Latihan: Sebutkan tiga tanda awal bahwa desiccant perlu diremajakan atau diganti.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pemeliharaan rutin lantai produksi.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan kesiapan penuh menuju lini ekstrusi kontinu.</p>
@@ -796,7 +796,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kapan gear pump diperlukan untuk menghemat bahan baku dan menstabilkan toleransi ketebalan.</p>
   <h4>Poin bahasan</h4><ul><li>Gear pump memompa volume tetap per putaran sehingga meredam fluktuasi tekanan ekstruder (Strong, 2006)</li><li>Pengendalian close-loop: kecepatan ekstruder otomatis diatur untuk menjaga tekanan masuk gear pump konstan</li><li>Penghematan resin (material savings) dengan menekan variasi ketebalan dinding lembaran/pipa</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Fluktuasi tekanan keluar $\Delta P_{\text{out}}$ (turun dari $\pm 5$–$10\text{ bar}$ menjadi$ di bawah $$\pm 0,5\text{ bar}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fluktuasi tekanan keluar $\Delta P_{\text{out}}$ (turun dari $\pm 5$–$10\text{ bar}$ menjadi di bawah $\pm 0,5\text{ bar}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur variasi tebal produk atau tekanan kepala saat operasi normal; (2) bila surging melampaui batas toleransi presisi (misal lembaran optik atau selang medis), pertimbangkan integrasi gear pump; (3) pantau keausan gigi dari efisiensi volumetrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pemasangan gear pump pada lini lembaran thermoforming PP menurunkan variasi ketebalan dari $\pm 6\%$ menjadi $\pm 1,5\%$, sehingga target rata-rata ketebalan dapat diturunkan $4\%$ dan menghemat ribuan kilogram resin per bulan. Latihan: Mengapa gear pump sangat sensitif terhadap kontaminan logam keras?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi beban bantalan pompa roda gigi.</p>
@@ -995,7 +995,7 @@
   <h4>Poin bahasan</h4><ul><li>Sizing sleeve mempertahankan diameter luar pipa saat lapisan luar dibekukan air dingin (Strong, 2006)</li><li>Pendinginan terlalu cepat pada pipa berdinding sangat tebal menimbulkan tegangan tarik sisa di dinding dalam</li><li>Sagging internal dapat dicegah dengan distribusi suhu die sedikit lebih dingin atau centering offset</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Ovalitas $= OD_{\text{max}} - OD_{\text{min}}$ ($\text{mm}$); suhu air tangki pendingin ($15$–$25\text{°C}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur $OD_{\text{max}}$ dan $OD_{\text{min}}$ dengan kaliper melingkar atau pengukur laser; (2) periksa tekanan jepit caterpillar haul-off agar tidak memipihkan pipa hangat; (3) pastikan tangki vakum bebas kebocoran udara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa PE $110\text{ mm}$ menjadi lonjong ($OD_{\text{max}}=112,4\text{ mm}$, $OD_{\text{min}}=108,1\text{ mm}$) akibat tekanan caterpillar haul-off terlalu kencang saat inti pipa masih hangat; menurunkan tekanan jepit dan menambah panjang tangki pendingin mengembalikan ovalitas$ di bawah $$1,0\text{ mm}$. Latihan: Mengapa pipa berdinding tebal memerlukan tangki pendingin jauh lebih panjang daripada tubing tipis?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pipa PE $110\text{ mm}$ menjadi lonjong ($OD_{\text{max}}=112,4\text{ mm}$, $OD_{\text{min}}=108,1\text{ mm}$) akibat tekanan caterpillar haul-off terlalu kencang saat inti pipa masih hangat; menurunkan tekanan jepit dan menambah panjang tangki pendingin mengembalikan ovalitas di bawah $1,0\text{ mm}$. Latihan: Mengapa pipa berdinding tebal memerlukan tangki pendingin jauh lebih panjang daripada tubing tipis?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kalkulasi mekanika fluida pompa vakum.</p>
   <h4>Keterkaitan</h4><p>Berkaitan langsung dengan pendinginan profil di Bab 12C.</p>
   <h4>Kesalahan umum</h4><p>Meningkatkan kecepatan lini melebihi kapasitas pendinginan sehingga pipa melunak kembali setelah keluar tangki.</p>
@@ -1017,7 +1017,7 @@
   <summary><h3>E. Ekstrusi Tubing Medis/Presisi dan Kendali Laser Loop</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan kontrol otomatis umpan balik diameter menggunakan mikrometer laser dan tekanan udara dalam (air mandrel).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi parameter kritis untuk mempertahankan toleransi tubing$ di bawah $$\pm 0,05\text{ mm}$.</p>
+  <h4>Tujuan</h4><p>Mengidentifikasi parameter kritis untuk mempertahankan toleransi tubing di bawah $\pm 0,05\text{ mm}$.</p>
   <h4>Poin bahasan</h4><ul><li>Penggunaan pengukur laser 2-sumbu terhubung otomatis ke pengatur kecepatan puller (haul-off) (Rauwendaal, 2014)</li><li>Injeksi udara bertekanan mikro ke dalam inti tubing agar tidak kempis saat ditarik</li><li>Penggunaan gear pump dan resin kering untuk meniadakan gelembung serta fluktuasi dinding</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Toleransi $OD$ dan $ID$ ($\pm 0,02$–$0,05\text{ mm}$); tekanan udara mandrel ($\text{mbar}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) kunci tekanan kepala dengan gear pump; (2) kalibrasi mikrometer laser sebelum start; (3) aktifkan kontrol otomatis kecepatan puller untuk mengunci $OD$ dalam pita toleransi.</p>
@@ -1049,7 +1049,7 @@
   <p><strong>Catatan:</strong> Menjelaskan proses dua tahap (preform injeksi lalu pemanasan ulang & peniupan biaxial) yang menghasilkan botol jernih berkekuatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan peran peregangan mekanis (stretch rod) dan peniupan udara dalam orientasi biaxial PET.</p>
-  <h4>Poin bahasan</h4><ul><li>Preform PET dicetak dengan injection molding (kadar air$ di bawah $50 ppm) lalu didinginkan amorf jernih (Osswald, 2015)</li><li>Pemanasan ulang preform pada suhu $95$–$110\text{°C}$ (di atas $T_g$ sekitar $75\text{°C}$,$ di bawah $titik kristal)</li><li>Tekanan tiup dua tahap: pre-blow (6–12 bar) bersama stretch rod lalu final blow (25–40 bar)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Preform PET dicetak dengan injection molding (kadar air di bawah $50\text{ ppm}$) lalu didinginkan amorf jernih (Osswald, 2015)</li><li>Pemanasan ulang preform pada suhu $95$–$110\text{°C}$ (di atas $T_g$ sekitar $75\text{°C}$, di bawah titik kristal)</li><li>Tekanan tiup dua tahap: pre-blow (6–12 bar) bersama stretch rod lalu final blow (25–40 bar)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio regang aksial ($S_a$) dan melingkar ($S_h$); suhu preform aktual ($\text{°C}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) verifikasi IV dan kebebasan gelembung preform; (2) petakan zona lampu IR pemanas sesuai profil leher–badan–dasar; (3) pantau distribusi ketebalan dinding botol hasil tiup.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Botol air mineral PET 600 mL memutih keruh (pearlescence) di bagian tengah akibat suhu pemanasan berlebih melewati jendela regang; menurunkan daya lampu zona tengah sebesar 8% memulihkan kejernihan botol. Latihan: Mengapa leher botol (neck finish) tidak ikut dipanaskan saat proses reheat ISBM?</p>
@@ -1107,7 +1107,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi penyebab surging di zona umpan, pelelehan, atau pengumpan.</p>
   <h4>Poin bahasan</h4><ul><li>Pelelehan tidak stabil, bridging di hopper, atau fluktuasi kecepatan tarik puller (Rauwendaal, 2014)</li><li>Suhu zona feed terlalu tinggi menyebabkan pelet menempel di sekrup sehingga aliran tersendat</li><li>Pemasangan gear pump atau kontrol close-loop tekanan kepala meredam surging mekanis</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Rentang fluktuasi tekanan kepala ($\Delta P_{\text{head}} / P_{\text{avg}}$; target stabil$ di bawah $$\pm 2\%$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang fluktuasi tekanan kepala ($\Delta P_{\text{head}} / P_{\text{avg}}$; target stabil di bawah $\pm 2\%$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat periode fluktuasi — bila tepat sama dengan satu putaran sekrup, curigai keausan flight atau temperatur tak rata; (2) periksa suhu feed throat dan kelancaran pelet jatuh; (3) stabilkan laju alir air pendingin hopper.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tekanan kepala ekstruder LDPE berayun dari $140$ ke $175\text{ bar}$ setiap 45 detik akibat leher hopper memanas hingga $85\text{°C}$ yang menggumpalkan pelet; membuka katup pendingin leher hopper mengembalikan kestabilan di $156 \pm 2\text{ bar}$. Latihan: Bedakan surging akibat slip umpan dari surging akibat motor puller tersendat.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada diagnosis lini ekstrusi.</p>
@@ -1134,7 +1134,7 @@
   <h4>Tujuan</h4><p>Mengidentifikasi sumber gel/fish-eye dan menyusun strategi pencegahan melalui suhu, filtrasi, serta purging.</p>
   <h4>Poin bahasan</h4><ul><li>Gel lunak/jernih: butiran resin bermassa molekul tinggi belum meleleh sempurna (insufficient mixing/shear)</li><li>Gel keras/kuning: polimer terdegradasi termal/crosslink (terutama LLDPE/HDPE atau PVC) akibat zona mati (Osswald, 2015)</li><li>Peningkatan kehalusan screen pack (misal 100–200 mesh) menahan gel keras namun menaikkan tekanan kepala</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kepadatan cacat gel per meter persegi (jumlah gel / $\text{m}^2$); batas ukuran optik ($\mu\text{m}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) amati gel$ di bawah $kaca pembesar: bila ada inti hitam, sumbernya karbon/kotoran; bila bening bertepi lunak, cek suhu lelehan; (2) evaluasi efektivitas screen pack; (3) lakukan purging bersih saat pergantian grade.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) amati gel di bawah kaca pembesar: bila ada inti hitam, sumbernya karbon/kotoran; bila bening bertepi lunak, cek suhu lelehan; (2) evaluasi efektivitas screen pack; (3) lakukan purging bersih saat pergantian grade.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Peningkatan jumlah fish-eye bening pada film LDPE sesudah penggantian grade diselesaikan dengan menaikkan suhu zona transisi $10\text{°C}$ dan memasang screen halus $120$ mesh di posisi tengah. Latihan: Sebutkan dua tindakan pencegahan terbentuknya gel akibat oksidasi selama ekstruder berhenti.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup inspeksi kamera line-scan otomatis.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kebersihan resin dan waktu tinggal dengan cacat permukaan.</p>
@@ -1229,7 +1229,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi data CoA lot resin baru terhadap spesifikasi proses yang berlaku.</p>
   <h4>Poin bahasan</h4><ul><li>Parameter inti CoA: MFI/MVR (ISO 1133), densitas (ISO 1183), kadar air (ASTM D6869/D6980), kadar abu/serat (ISO 3451), dan warna (Strong, 2006)</li><li>Protokol lot traceability: mencatat nomor lot resin pada kartu produksi untuk penelusuran bila ada klaim</li><li>Aturan isolasi lot bermasalah sebelum tercampur di silo</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Nomor lot resin; deviasi MFI antar-lot (batas umum$ di bawah $$\pm 10$–$15\%$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nomor lot resin; deviasi MFI antar-lot (batas umum di bawah $\pm 10$–$15\%$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cocokkan nama grade dan kode warna pada karung dengan PO; (2) baca nilai MFI dan kadar air di CoA; (3) tandai bila ada pergeseran melebihi toleransi agar teknisi menyesuaikan jendela proses sejak awal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: CoA lot baru PC menampilkan MVR $14,5\text{ cm}^3/10\text{ min}$ dibanding lot lama $11,2\text{ cm}^3/10\text{ min}$ ($+29\%$); teknisi langsung mengecek kecenderungan flash dan menurunkan sedikit tekanan packing sebelum produksi massal dimulai. Latihan: Sebutkan dua risiko bila pabrik tidak mencatat nomor lot resin pada setiap shift.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada verifikasi penerimaan bahan baku untuk pengolahan.</p>
@@ -1281,11 +1281,11 @@
   <h4>Kesalahan umum</h4><p>Menganggap fungsi utama robot hanya menghemat upah operator padahal dampak terbesarnya adalah stabilitas termal siklus.</p>
   </details>
   <details>
-  <summary><h3>D. Pemantauan Parameter Digital dan Antarmuka Standar (EUROMAP 77 / OPC-UA)</h3></summary>
+  <summary><h3>D. Pemantauan Parameter Digital dan Antarmuka Standar (EUROMAP 77, 2018 / OPC-UA)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan konsep pencatatan otomatis parameter kunci mesin ke server pabrik tanpa ketergantungan formulir kertas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi parameter minimum mesin injeksi dan ekstrusi yang perlu dicatat untuk pelacakan mutu digital.</p>
-  <h4>Poin bahasan</h4><ul><li>Standar antarmuka terbuka OPC-UA / EUROMAP 77 memungkinkan mesin lintas merek terhubung ke MES (VDMA/EUROMAP) (Strong, 2006)</li><li>Parameter wajib log per tembakan: waktu isi, tekanan puncak, cushion, suhu barrel/cetakan, waktu siklus</li><li>Alarm penyimpangan otomatis dan pengalihan produk mencurigakan ke kotak sortir (reject chute)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Standar antarmuka terbuka OPC-UA / EUROMAP 77 memungkinkan mesin lintas merek terhubung ke MES (EUROMAP 77, 2018 / OPC-UA)</li><li>Parameter wajib log per tembakan: waktu isi, tekanan puncak, cushion, suhu barrel/cetakan, waktu siklus</li><li>Alarm penyimpangan otomatis dan pengalihan produk mencurigakan ke kotak sortir (reject chute)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Frekuensi sampling data (per tembakan pada injeksi; per detik pada ekstrusi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) petakan konektivitas jaringan mesin lama (gateway retrofit) atau baru (OPC-UA); (2) pilih 6–8 parameter paling kritis untuk disimpan; (3) aktifkan aturan reject otomatis jika nilai melewati pita batas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin injeksi otomatis mengarahkan satu tembakan ke kotak reject ketika $t_{\text{fill}}$ menyimpang lebih dari $\pm 0,08\text{ s}$ akibat butiran resin tak meleleh, sehingga 100% produk ke pelanggan terlindungi tanpa inspeksi manual satu per satu. Latihan: Mengapa menghubungkan data alarm ke diverter chute lebih efektif daripada hanya menyimpan log di server?</p>
@@ -1316,10 +1316,10 @@
   <p><strong>Catatan:</strong> Merancang proses lengkap dari pengeringan, pemilihan tonase mesin, perhitungan siklus, hingga mitigasi warpage serat kaca.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun rencana proses terintegrasi dan batas alarm untuk pencetakan rumah konektor PA6-GF30.</p>
-  <h4>Poin bahasan</h4><ul><li>Validasi kadar air pra-cetak$ di bawah $$0,15\%$ (dry-air loader tertutup) (Strong, 2006)</li><li>Verifikasi gaya jepit, volume tembakan, waktu tinggal, dan profil suhu barrel ($250$–$280\text{°C}$)</li><li>Strategi mengatasi warpage akibat orientasi serat kaca dan pencegahan keausan check ring</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Validasi kadar air pra-cetak di bawah $0,15\%$ (dry-air loader tertutup) (Strong, 2006)</li><li>Verifikasi gaya jepit, volume tembakan, waktu tinggal, dan profil suhu barrel ($250$–$280\text{°C}$)</li><li>Strategi mengatasi warpage akibat orientasi serat kaca dan pencegahan keausan check ring</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Data kasus: $A_{\text{proj}} = 0,030\text{ m}^2$, $P_{\text{cav}} = 40\text{ MPa}$, $SF = 1,15$; shot size $185\text{ cm}^3$; target kadar air $\le 0,15\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan mesin $\ge 160\text{ ton}$ dengan sekrup bimetal; (2) keringkan PA6-GF30 $4\text{ jam}$ pada $80\text{°C}$ ($T_{dp}$ di bawah $-30\text{°C}$); (3) jalankan uji viskositas &amp; gate seal; (4) validasi dimensi setelah kondisioning standar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Evaluasi lengkap menunjukkan gaya jepit minimum $140,7\text{ ton-force}$, stroke sekrup $D = 45\text{ mm}$ sebesar $116,3\text{ mm}$, dan $t_{\text{res}} = 80\text{ s}$. Penyamaan suhu cetakan sisi core–cavity pada $85\text{°C}$ mengunci flatness$ di bawah $$0,25\text{ mm}$. Latihan: Analisis dampak jika hopper dryer dimatikan 1 jam sebelum shift berakhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan mesin $\ge 160\text{ ton}$ dengan sekrup bimetal; (2) keringkan PA6-GF30 $4\text{ jam}$ pada $80\text{°C}$ ($T_{dp} di bawah -30\text{°C}$); (3) jalankan uji viskositas &amp; gate seal; (4) validasi dimensi setelah kondisioning standar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Evaluasi lengkap menunjukkan gaya jepit minimum $140,7\text{ ton-force}$, stroke sekrup $D = 45\text{ mm}$ sebesar $116,3\text{ mm}$, dan $t_{\text{res}} = 80\text{ s}$. Penyamaan suhu cetakan sisi core–cavity pada $85\text{°C}$ mengunci flatness di bawah $0,25\text{ mm}$. Latihan: Analisis dampak jika hopper dryer dimatikan 1 jam sebelum shift berakhir.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus sintetis berbasis praktik industri; toleransi akhir mengikuti gambar teknik pelanggan.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 4, 5, 6, 8, dan 10.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji kadar air awal lalu mencoba menghilangkan warpage dan kerapuhan hanya dengan menaikkan tekanan packing.</p>
@@ -1342,7 +1342,7 @@
   <p><strong>Catatan:</strong> Menghubungkan pengeringan PET, pencetakan preform injeksi, hingga peniupan ulang ISBM bebas kabut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga titik kegagalan kritis sepanjang rantai proses PET dan mekanisme pencegahannya.</p>
-  <h4>Poin bahasan</h4><ul><li>Kadar air preform wajib$ di bawah $$50\text{ ppm}$ ($0,005\%$) menggunakan desiccant dryer $165\text{°C}$ ($T_{dp}$ di bawah $-40\text{°C}$)</li><li>Pencegahan degradasi asetaldehida (AA) lewat kontrol waktu tinggal dan suhu lelehan serendah mungkin</li><li>Pemanasan ulang preform terkontrol agar orientasi biaxial jernih (Osswald, 2015)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Kadar air preform wajib di bawah $50\text{ ppm}$ ($0,005\%$) menggunakan desiccant dryer $165\text{°C}$ ($T_{dp} di bawah -40\text{°C}$)</li><li>Pencegahan degradasi asetaldehida (AA) lewat kontrol waktu tinggal dan suhu lelehan serendah mungkin</li><li>Pemanasan ulang preform terkontrol agar orientasi biaxial jernih (Osswald, 2015)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Data kasus: Throughput $120\text{ kg/jam}$, hopper PET $565\text{ L}$, batas air $\le 50\text{ ppm}$, suhu preform tiup $95$–$110\text{°C}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur kadar air Karl Fischer di keluaran hopper; (2) pantau nilai IV preform pasca-cetak; (3) petakan suhu zona lampu IR mesin ISBM; (4) uji beban tekan atas (top-load) dan retak dasar botol jadi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Botol PET mengalami retak dasar saat pengujian stress-crack minuman bersoda; investigasi mengungkap titik embun dryer sempat naik ke $-18\text{°C}$ yang menjatuhkan IV dari $0,80$ menjadi $0,69\text{ dL/g}$. Perbaikan desiccant dan isolasi hopper mengembalikan mutu. Latihan: Mengapa menaikkan suhu barrel secara berlebihan pada preform PET memperburuk rasa minuman?</p>
