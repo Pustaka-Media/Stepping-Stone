@@ -41,7 +41,7 @@
 <h4>Tujuan</h4>
 <p>Menjelaskan evolusi dari polimer alam (karet, selulosa) menuju bakelit, nilon, polietilena, dan polimer rekayasa modern.</p>
 <h4>Poin bahasan</h4>
-<p>Vulkanisasi karet Goodyear (1839), hipotesis makromolekul Staudinger (1920), sintesis Bakelit Baekeland (1907), nilon 6,6 Carothers (1935), dan katalis Ziegler–Natta (1953).</p>
+<p>Vulkanisasi karet Goodyear (1839), sintesis Bakelit Baekeland (1907), hipotesis makromolekul Staudinger (1920), nilon 6,6 Carothers (1935), dan katalis Ziegler–Natta (1953).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Polimer alam (biopolimer), polimer semisintetik (selulosa nitrat, karet tervulkanisasi), dan polimer sintetik penuh.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -69,7 +69,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan rasio kekuatan-terhadap-massa dan kekakuan ikatan antarrantai untuk menjelaskan mengapa polimer melunak jauh lebih rendah dari logam.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Polietilena ($ho \approx 0{,}94\ \mathrm{g/cm^3}$) hampir 8,4 kali lebih ringan daripada baja karbon ($ho = 7{,}85\ \mathrm{g/cm^3}$) dengan suhu leleh jauh lebih rendah. Latihan: Hitung rasio massa sebuah komponen volume $200\ \mathrm{cm^3}$ jika dibuat dari PP ($ho = 0{,}90\ \mathrm{g/cm^3}$) dibandingkan aluminium ($ho = 2{,}70\ \mathrm{g/cm^3}$).</p>
+<p>Contoh: Polietilena ($\rho \approx 0{,}94\ \mathrm{g/cm^3}$) hampir 8,4 kali lebih ringan daripada baja karbon ($\rho = 7{,}85\ \mathrm{g/cm^3}$) dengan suhu leleh jauh lebih rendah. Latihan: Hitung rasio massa sebuah komponen volume $200\ \mathrm{cm^3}$ jika dibuat dari PP ($\rho = 0{,}90\ \mathrm{g/cm^3}$) dibandingkan aluminium ($\rho = 2{,}70\ \mathrm{g/cm^3}$).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak menghitung kurva tegangan-regangan penuh (ranah Buku 73).</p>
 <h4>Keterkaitan</h4>
@@ -183,12 +183,11 @@
 <h4>Poin bahasan</h4>
 <p>Perbandingan HDPE (linear) vs LDPE (bercabang panjang) vs LLDPE (bercabang pendek); dampak cabang pada pengemasan rantai dan kerapatan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Percabangan rantai (SCB/LCB), kepadatan ikatan silang ($
-u_e$), dan titik gel jaringan.</p>
+<p>Percabangan rantai (SCB/LCB), kepadatan ikatan silang ($\nu_e$), dan titik gel jaringan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Evaluasi topologi rantai untuk memprediksi apakah polimer dapat dilelehkan ulang atau bersifat tidak dapat leleh (infusibel).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Rantai linear HDPE memungkinkan pengemasan rapat ($ho \approx 0{,}95–0{,}97\ \mathrm{g/cm^3}$), sedangkan cabang LDPE menurunkan kerapatan ke $0{,}915–0{,}930\ \mathrm{g/cm^3}$. Latihan: Urutkan LDPE, LLDPE, dan HDPE dari kerapatan terendah ke tertinggi serta kaitkan dengan jenis percabangannya.</p>
+<p>Contoh: Rantai linear HDPE memungkinkan pengemasan rapat ($\rho \approx 0{,}95–0{,}97\ \mathrm{g/cm^3}$), sedangkan cabang LDPE menurunkan kerapatan ke $0{,}915–0{,}930\ \mathrm{g/cm^3}$. Latihan: Urutkan LDPE, LLDPE, dan HDPE dari kerapatan terendah ke tertinggi serta kaitkan dengan jenis percabangannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Topologi dasar; bukan desain kinetika gelasi Flory–Stockmayer penuh.</p>
 <h4>Keterkaitan</h4>
@@ -394,15 +393,15 @@ u_e$), dan titik gel jaringan.</p>
 <p><strong>Catatan:</strong> Menjelaskan kapan jalur ionik menggantikan radikal bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan monomer pembentuk karbokation vs karbanion dan konsep polimerisasi hidup (<em>living polymerization</em>).</p>
+<p>Membedakan monomer pembentuk karbokation vs karbanion, kondisi pelarut, dan mekanisme dasar inisiasi–propagasi ionik.</p>
 <h4>Poin bahasan</h4>
 <p>Monomer kaya elektron (isobutilena, vinil eter) untuk kationik; monomer penarik elektron (stirena, butadiena, akrilat) untuk anionik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Karbokation ($C^+$), karbanion ($C^-$), pasangan ion, dan sistem tanpa terminasi (<em>living</em>).</p>
+<p>Karbokation ($C^+$), karbanion ($C^-$), pasangan ion, dan transfer rantai ke pelarut.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih mekanisme ionik berdasarkan stabilitas zat antara ionik yang dipengaruhi substituen monomer dan kepolaran pelarut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Polimerisasi anionik hidup pada stirena menghasilkan distribusi massa molekul sangat sempit ($Đ \approx 1{,}02–1{,}10$) karena ketiadaan reaksi terminasi spontan. Latihan: Tentukan apakah monomer isobutilena lebih cocok dipolimerisasi secara kationik atau anionik dan berikan alasannya.</p>
+<p>Contoh: Isobutilena dengan gugus metil pendorong elektron berpolimerisasi cepat secara kationik menggunakan inisiator asam Lewis pada suhu rendah ($-100^\circ\mathrm{C}$). Latihan: Tentukan apakah monomer isobutilena lebih cocok dipolimerisasi secara kationik atau anionik dan berikan alasannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Pengantar konseptual; tidak membahas kinetika NMR suhu rendah.</p>
 <h4>Keterkaitan</h4>
@@ -492,7 +491,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada polimerisasi anionik stirena ($M_0 = 104{,}15\ \mathrm{g/mol}$) dengan $[M]_0 = 1{,}0\ \mathrm{mol/L}$ dan $[I]_0 = 0{,}0050\ \mathrm{mol/L}$ pada konversi penuh, diperoleh $DP_n = 200$ dan $M_n = 20.830\ \mathrm{g/mol}$ dengan $Đ < 1{,}08$. Latihan: Hitung $DP_n$ dan $M_n$ teoritis polistirena hasil polimerisasi anionik hidup jika $[M]_0 = 2{,}0\ \mathrm{mol/L}$, $[I]_0 = 0{,}0040\ \mathrm{mol/L}$, dan konversi $100\%$.</p>
 <h4>Batas Cakupan</h4>
-<p>Pengantar konseptual; tidak membahas sintesis organologam laboratorium atau mekanisme ATRP/RAFT rinci.</p>
+<p>Pengantar konseptual stoikiometri hidup; juga menyinggung sekilas bahwa polimerisasi radikal terkendali (ATRP dan RAFT) hadir sebagai alternatif toleran air untuk mempersempit dispersitas ($Đ < 1{,}2$) tanpa merinci sintesis ligannya.</p>
 <h4>Keterkaitan</h4>
 <p>Menjembatani bahasan adisi menuju Bab 6 (distribusi massa molekul) dan Bab 13 (elastomer termoplastik SBS); merujuk pada Odian, <em>Principles of Polymerization</em>, ed. ke-4 (2004), ISBN 978-0-471-27400-1 dan Young &amp; Lovell, <em>Introduction to Polymers</em>, ed. ke-3 (2011), ISBN 978-0-8493-3929-5.</p>
 <h4>Kesalahan umum</h4>
@@ -736,25 +735,25 @@ u_e$), dan titik gel jaringan.</p>
 </details>
 
 <details>
-<summary><h3>F. Massa molekul rata-rata viskositas ($M_v$) dan hubungan Mark-Houwink</h3></summary>
-<p><strong>Catatan:</strong> Memperkenalkan rata-rata berbasis viskositas larutan encer yang paling sering dipakai dalam pengujian industri rutin.</p>
+<summary><h3>F. Rata-rata massa molekul z ($M_z$) dan urutan statistik $M_n < M_v \le M_w < M_z$</h3></summary>
+<p><strong>Catatan:</strong> Melengkapi hierarki momen statistik distribusi massa molekul untuk memahami peran fraksi rantai terpanjang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung $M_v$ menggunakan persamaan Mark-Houwink-Sakurada serta menempatkan posisinya di antara $M_n$ dan $M_w$.</p>
+<p>Menghitung $M_z$ dari data fraksi mol–massa dan mengurutkan seluruh rata-rata massa molekul polimer polidispers.</p>
 <h4>Poin bahasan</h4>
-<p>Viskositas intrinsik $[\eta]$, parameter empiris $K$ dan $a$ bergantung pasangan polimer-pelarut-suhu; rentang tipikal $a = 0{,}5$ (pelarut theta) hingga $0{,}8$ (pelarut baik).</p>
+<p>Definisi momen ketiga distribusi ($M_z$), sensitivitas $M_z$ terhadap ekor fraksi massa tinggi (pengaruhnya pada sifat lelehan elastis dan pembengkakan die), serta posisi relatif $M_v$ di antara $M_n$ dan $M_w$.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan Mark-Houwink: $[\eta] = K M_v^a$ dengan $M_n < M_v \le M_w$ untuk $0 < a \le 1$.</p>
+<p>$M_z = \frac{\sum N_i M_i^3}{\sum N_i M_i^2}$ dan ketaksamaan $M_n < M_v \le M_w < M_z$ (menjadi sama hanya bila monodispers $Đ = 1$).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Ukur waktu alir larutan encer pada kapiler Ubbelohde, ekstrapolasi ke konsentrasi nol untuk memperoleh $[\eta]$, lalu hitung $M_v = ([\eta]/K)^{1/a}$.</p>
+<p>Susun tabel fraksi $i$ dengan $N_i$ dan $M_i$, hitung kolom $N_i M_i$, $N_i M_i^2$, dan $N_i M_i^3$, lalu ambil rasio momen berturutan untuk memverifikasi urutan naik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika suatu sistem polimer-pelarut memiliki $K = 1{,}0\times 10^{-4}\ \mathrm{dL/g}$, $a = 0{,}70$, dan terukur $[\eta] = 0{,}50\ \mathrm{dL/g}$, maka $M_v = (5.000)^{1/0{,}70} \approx 192.417\ \mathrm{g/mol}$. Latihan: Hitung $M_v$ apabila $[\eta] = 0{,}40\ \mathrm{dL/g}$, $K = 2{,}0\times 10^{-4}\ \mathrm{dL/g}$, dan $a = 0{,}75$.</p>
+<p>Contoh: Untuk dua fraksi dengan $N_1 = 3$ ($M_1 = 20.000\ \mathrm{g/mol}$) dan $N_2 = 1$ ($M_2 = 100.000\ \mathrm{g/mol}$), diperoleh $M_n = 40.000\ \mathrm{g/mol}$, $M_w = 70.000\ \mathrm{g/mol}$, dan $M_z \approx 91.429\ \mathrm{g/mol}$ (tampak jelas $M_n < M_w < M_z$). Latihan: Tambahkan fraksi ketiga $N_3 = 1$ dengan $M_3 = 200.000\ \mathrm{g/mol}$ pada contoh di atas, lalu hitung ulang $M_n$, $M_w$, dan $M_z$ untuk melihat lonjakan $M_z$.</p>
 <h4>Batas Cakupan</h4>
-<p>Pengantar hubungan empiris; teknik kapiler praktis diuraikan ringkas di Bab 7.</p>
+<p>Fokus pada definisi momen statistik; persamaan viskositas Mark–Houwink dan prosedur kapiler dibahas sepenuhnya pada Bab 7.D.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi spektrum rata-rata massa molekul menuju Bab 7 (pengukuran MMD); merujuk pada Young &amp; Lovell, <em>Introduction to Polymers</em>, ed. ke-3 (2011), ISBN 978-0-8493-3929-5 dan Fried, <em>Polymer Science and Technology</em>, ed. ke-3 (2014), ISBN 978-0-13-703955-5.</p>
+<p>Menjadi landasan statistik sebelum masuk ke metode pengukuran massa molekul di Bab 7; merujuk pada Young &amp; Lovell, <em>Introduction to Polymers</em>, ed. ke-3 (2011), ISBN 978-0-8493-3929-5 dan Fried, <em>Polymer Science and Technology</em>, ed. ke-3 (2014), ISBN 978-0-13-703955-5.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan $M_v$ dengan $M_n$ atau menggunakan konstanta $K$ dan $a$ untuk pelarut serta suhu yang berbeda.</p>
+<p>Mengira seluruh rata-rata ($M_n$, $M_v$, $M_w$, $M_z$) bernilai berdekatan pada polimer industri yang berdistribusi lebar ($Đ > 2$).</p>
 </details>
 
 </details>
@@ -844,7 +843,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan [$\eta$] melalui ekstrapolasi $\eta_{sp}/c$ ke $c=0$, lalu hitung $M_v = ([\eta]/K)^{1/a}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk polistirena dalam toluena pada $25^\circ\mathrm{C}$ ($K = 1{,}7\times 10^{-2}\ \mathrm{mL/g}$, $a = 0{,}69$), bila $[\eta] = 50\ \mathrm{mL/g}$ maka $M_v \approx 109.700\ \mathrm{g/mol}$. Latihan: Jika nilai [$\eta$] naik menjadi $80\ \mathrm{mL/g}$ pada pasangan polimer–pelarut yang sama ($a=0{,}69$, $K=0{,}017\ \mathrm{mL/g}$), hitung $M_v$ barunya.</p>
+<p>Contoh: Untuk polistirena dalam toluena pada $25^\circ\mathrm{C}$ ($K = 1{,}7\times 10^{-2}\ \mathrm{mL/g}$, $a = 0{,}69$), bila $[\eta] = 50\ \mathrm{mL/g}$ maka $M_v \approx 106.376\ \mathrm{g/mol}$ (dibulatkan $106.400\ \mathrm{g/mol}$). Latihan: Jika nilai [$\eta$] naik menjadi $80\ \mathrm{mL/g}$ pada pasangan polimer–pelarut yang sama ($a=0{,}69$, $K=0{,}017\ \mathrm{mL/g}$), hitung $M_v$ barunya.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak memberikan lebar distribusi ($Đ$); selalu periksa kesesuaian suhu dan pelarut.</p>
 <h4>Keterkaitan</h4>
@@ -1098,7 +1097,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Poin bahasan</h4>
 <p>PS (murah, bening, getas), PMMA (kejernihan optik dan tahan cuaca terbaik), PC (sangat tangguh impak, sensitif gores).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kerapatan ($ho$), transmitansi cahaya, dan perbandingan kelas ketangguhan.</p>
+<p>Kerapatan ($\rho$), transmitansi cahaya, dan perbandingan kelas ketangguhan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Susun tabel perbandingan singkat untuk memilih kandidat plastik bening sesuai beban impak dan paparan sinar UV.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1214,9 +1213,9 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Tujuan</h4>
 <p>Menjelaskan dampak peningkatan kristalinitas terhadap permeabilitas gas, ketahanan pelarut, dan kekakuan.</p>
 <h4>Poin bahasan</h4>
-<p>Kristal bertindak sebagai penghalang rapat difusi; keburaman akibat hamburan cahaya pada batas amorf–kristal; penyusutan cetak lebih besar.</p>
+<p>Kristal bertindak sebagai penghalang rapat difusi gas dan uap; keburaman optik timbul akibat perbedaan indeks bias dan hamburan cahaya pada batas sferulit–amorf.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Penyusutan volumetrik kristalisasi dan permeabilitas gas.</p>
+<p>Permeabilitas gas relatif dan derajat hamburan cahaya (<em>haze</em>) sferulit.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan kecenderungan kompromi: naiknya kristalinitas memperkuat kekakuan dan ketahanan kimia namun menurunkan kejernihan dan regangan putus.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1246,7 +1245,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Poin bahasan</h4>
 <p>Percabangan LDPE/LLDPE vs linear HDPE; ketahanan lelah lentur (<em>living hinge</em>) pada polipropilena.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kerapatan poliolefin ($ho$), titik leleh ($T_m$), dan engsel hidup.</p>
+<p>Kerapatan poliolefin ($\rho$), titik leleh ($T_m$), dan engsel hidup.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih poliolefin sesuai kekakuan dan suhu kerja: LDPE untuk film lentur, HDPE untuk botol kaku/pipa, PP untuk komponen tahan suhu mendidih.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1348,25 +1347,25 @@ u_e$), dan titik gel jaringan.</p>
 </details>
 
 <details>
-<summary><h3>F. Fluoroplastik dan termoplastik kinerja tinggi (PTFE, PEEK, PPS)</h3></summary>
-<p><strong>Catatan:</strong> Memperkenalkan golongan termoplastik khusus untuk lingkungan suhu tinggi, korosif, atau gesekan sangat rendah.</p>
+<summary><h3>F. Termoplastik kinerja tinggi aromatik lainnya: PI, PEI, dan PPS</h3></summary>
+<p><strong>Catatan:</strong> Memperluas spektrum polimer suhu tinggi di luar PTFE dan PEEK dengan menekankan polimida, polieterimida, dan polifenilena sulfida.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membandingkan struktur rantai terfluorinasi dan aromatik kaku pada PTFE, PEEK, dan PPS terhadap polimer komoditas serta rekayasa.</p>
+<p>Membedakan struktur cincin imida, eter-imida, dan sulfida aromatik pada PI, PEI, dan PPS beserta aplikasi spesifiknya.</p>
 <h4>Poin bahasan</h4>
-<p>Kekuatan ikatan C–F pada PTFE (koefisien gesek sangat rendah dan ketahanan kimia ekstrem); cincin aromatik dan ikatan eter/keton pada PEEK serta sulfida pada PPS untuk stabilitas termal di atas $250\ ^\circ\mathrm{C}$.</p>
+<p>Kekakuan cincin imida pada PI (tahan suhu sangat tinggi dan isolasi listrik stabil), sifat amorf transparan serta ketahanan nyala inheren pada PEI, dan kristalinitas serta ketahanan kimia pelarut pada PPS.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Suhu layanan kontinu (<em>continuous use temperature</em>, CUT) dalam $^\circ\mathrm{C}$, energi ikatan C–F ($\approx 485\ \mathrm{kJ/mol}$), dan kategori piramida polimer.</p>
+<p>Suhu layanan kontinu (<em>continuous use temperature</em>, CUT) dalam $^\circ\mathrm{C}$ dan posisi PI, PEI, serta PPS pada puncak piramida termoplastik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Lakukan penyaringan awal berdasarkan suhu kerja, paparan zat kimia agresif, dan kendala biaya sebelum masuk ke analisis sifat mekanik rinci.</p>
+<p>Pilih PI untuk film fleksibel suhu ekstrem atau isolasi listrik, PEI untuk komponen transparan tahan api yang dapat dicetak injeksi, dan PPS untuk rumah pompa atau konektor otomotif tahan pelarut panas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Bantalan luncur bebas pelumas dan segel pompa asam pekat kerap memakai PTFE, sedangkan komponen struktural dirgantara dan implan medis khusus memilih PEEK. Latihan: Jelaskan alasan kimia mengapa PTFE bersifat sangat tahan bahan kimia sekaligus sulit direkatkan atau dicetak dengan injeksi konvensional.</p>
+<p>Contoh: Sirkuit cetak fleksibel (<em>flexible PCB</em>) memanfaatkan film polimida (Kapton) yang stabil pada suhu penyolderan di atas $260\ ^\circ\mathrm{C}$, sementara konektor ruang mesin kendaraan memanfaatkan komposit PPS berpengisi serat kaca. Latihan: Bandingkan keunggulan utama PEI dibanding PPS untuk aplikasi lensa sensor medis yang membutuhkan sterilisasi uap berulang dan ketembusan cahaya.</p>
 <h4>Batas Cakupan</h4>
-<p>Peta kelas material tingkat pengantar; data creep, kelelahan, dan pemrosesan sinter dibahas di Buku 73 dan Buku 81.</p>
+<p>Peta pengenalan material tingkat dasar; pemrosesan cetak injeksi suhu tinggi dan data creep dirinci pada Buku 73 dan Buku 81.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup spektrum termoplastik sebelum masuk ke jaringan termoset di Bab 12; merujuk pada Callister &amp; Rethwisch, <em>Materials Science and Engineering: An Introduction</em>, ed. ke-10 (2018), ISBN 978-1-119-40549-8 dan Fried, <em>Polymer Science and Technology</em>, ed. ke-3 (2014), ISBN 978-0-13-703955-5.</p>
+<p>Melengkapi peta termoplastik kinerja tinggi di Bab 11.D sebelum masuk ke jaringan termoset di Bab 12; merujuk pada Callister &amp; Rethwisch, <em>Materials Science and Engineering: An Introduction</em>, ed. ke-10 (2018), ISBN 978-1-119-40549-8 dan Fried, <em>Polymer Science and Technology</em>, ed. ke-3 (2014), ISBN 978-0-13-703955-5.</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih PTFE untuk komponen penahan beban tekan tinggi tanpa pengisi meski ketahanan rangkak (<em>creep</em>) PTFE murni relatif rendah.</p>
+<p>Mengira seluruh termoplastik kinerja tinggi bersifat semikristalin padahal polieterimida (PEI) bersifat amorf dan transparan.</p>
 </details>
 
 </details>
@@ -1620,9 +1619,9 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Tujuan</h4>
 <p>Menjelaskan tren perubahan sifat saat kristalinitas diatur melalui pilihan struktur atau laju pendinginan.</p>
 <h4>Poin bahasan</h4>
-<p>Dampak terhadap densitas, modulus tarik, penyerapan air, penyusutan cetak, dan ketahanan kimia.</p>
+<p>Kendali kristalinitas melalui laju pendinginan cetakan, perlakuan panas pascacetak (<em>annealing</em>), dan konsekuensinya pada penyusutan dimensi (<em>mold shrinkage</em>) serta tegangan sisa.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Fraksi kristal ($X_c$) dan kompromi kekakuan vs ketangguhan impak.</p>
+<p>Laju pendinginan ($\mathrm{d}T/\mathrm{d}t$), suhu <em>annealing</em>, dan persentase penyusutan cetak linier.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan peta arah perubahan sifat: menaikkan $X_c$ meningkatkan kekakuan dan ketahanan kimia, tetapi menurunkan kejernihan optik dan ketangguhan jatuh bebas.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1692,7 +1691,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Ubah persen massa menjadi desimal ($w_m, w_f$), bagi tiap komponen dengan kerapatannya, lalu ambil kebalikannya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk PP ($\rho_m = 0{,}90\ \mathrm{g/cm^3}$, $w_m = 0{,}70$) dengan $\mathrm{CaCO_3}$ ($\rho_f = 2{,}70\ \mathrm{g/cm^3}$, $w_f = 0{,}30$), diperoleh $\rho_c = 1 / (0{,}7778 + 0{,}1111) = 1{,}125\ \mathrm{g/cm^3}$. Latihan: Hitung kerapatan teoritis PA66 ($ho_m = 1{,}14\ \mathrm{g/cm^3}$) yang mengandung $20\%$ massa serat kaca ($ho_f = 2{,}54\ \mathrm{g/cm^3}$).</p>
+<p>Contoh: Untuk PP ($\rho_m = 0{,}90\ \mathrm{g/cm^3}$, $w_m = 0{,}70$) dengan $\mathrm{CaCO_3}$ ($\rho_f = 2{,}70\ \mathrm{g/cm^3}$, $w_f = 0{,}30$), diperoleh $\rho_c = 1 / (0{,}7778 + 0{,}1111) = 1{,}125\ \mathrm{g/cm^3}$. Latihan: Hitung kerapatan teoritis PA66 ($\rho_m = 1{,}14\ \mathrm{g/cm^3}$) yang mengandung $20\%$ massa serat kaca ($\rho_f = 2{,}54\ \mathrm{g/cm^3}$).</p>
 <h4>Batas Cakupan</h4>
 <p>Valid bila rongga udara dapat diabaikan; kekuatan tarik tidak mengikuti persamaan ini.</p>
 <h4>Keterkaitan</h4>
@@ -1766,7 +1765,7 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan energi foton UV panjang gelombang pendek terhadap energi ikatan kovalen tulang punggung untuk memahami pemicu reaksi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Radiasi UV dengan $\lambda = 320\ \mathrm{nm}$ membawa energi sekitar $374\ \mathrm{kJ/mol}$, melampaui kekuatan ikatan tunggal $\mathrm{C-C}$ ($pprox 347\ \mathrm{kJ/mol}$). Latihan: Hitung energi per mol foton UV pada $\lambda = 300\ \mathrm{nm}$ ($hc N_A = 0{,}1196\ \mathrm{J\cdot m/mol}$) lalu bandingkan dengan energi ikatan $\mathrm{C-C}$ ($347\ \mathrm{kJ/mol}$).</p>
+<p>Contoh: Radiasi UV dengan $\lambda = 320\ \mathrm{nm}$ membawa energi sekitar $374\ \mathrm{kJ/mol}$, melampaui kekuatan ikatan tunggal $\mathrm{C-C}$ ($\approx 347\ \mathrm{kJ/mol}$). Latihan: Hitung energi per mol foton UV pada $\lambda = 300\ \mathrm{nm}$ ($hc N_A = 0{,}1196\ \mathrm{J\cdot m/mol}$) lalu bandingkan dengan energi ikatan $\mathrm{C-C}$ ($347\ \mathrm{kJ/mol}$).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rancangan ruang uji cuaca dipercepat (QUV).</p>
 <h4>Keterkaitan</h4>
@@ -1974,13 +1973,13 @@ u_e$), dan titik gel jaringan.</p>
 <h4>Tujuan</h4>
 <p>Menggunakan larutan uji kerapatan (air, larutan garam) untuk memisahkan kelas polimer umum.</p>
 <h4>Poin bahasan</h4>
-<p>PE dan PP mengapung di air ($ho < 1{,}0\ \mathrm{g/cm^3}$), sedangkan PVC, PET, PC, dan PA tenggelam ($ho > 1{,}0\ \mathrm{g/cm^3}$).</p>
+<p>PE dan PP mengapung di air ($\rho < 1{,}0\ \mathrm{g/cm^3}$), sedangkan PVC, PET, PC, dan PA tenggelam ($\rho > 1{,}0\ \mathrm{g/cm^3}$).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kerapatan ambang air ($ho = 1{,}00\ \mathrm{g/cm^3}$ pada suhu ruang).</p>
+<p>Kerapatan ambang air ($\rho = 1{,}00\ \mathrm{g/cm^3}$ pada suhu ruang).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Lakukan uji pada sampel bebas gelembung udara dan tanpa pengisi padat agar tidak terjadi salah klasifikasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Serpihan daur ulang HDPE ($ho pprox 0{,}95\ \mathrm{g/cm^3}$) mengapung bersih di tangki air sehingga terpisah otomatis dari serpihan PET ($ho pprox 1{,}38\ \mathrm{g/cm^3}$). Latihan: Kelompokkan PP, LDPE, PS, PET, dan PTFE ke dalam kelompok yang mengapung atau tenggelam dalam air murni.</p>
+<p>Contoh: Serpihan daur ulang HDPE ($\rho \approx 0{,}95\ \mathrm{g/cm^3}$) mengapung bersih di tangki air sehingga terpisah otomatis dari serpihan PET ($\rho \approx 1{,}38\ \mathrm{g/cm^3}$). Latihan: Kelompokkan PP, LDPE, PS, PET, dan PTFE ke dalam kelompok yang mengapung atau tenggelam dalam air murni.</p>
 <h4>Batas Cakupan</h4>
 <p>Skrining awal; tidak dapat membedakan dua polimer berdensitas serupa.</p>
 <h4>Keterkaitan</h4>
