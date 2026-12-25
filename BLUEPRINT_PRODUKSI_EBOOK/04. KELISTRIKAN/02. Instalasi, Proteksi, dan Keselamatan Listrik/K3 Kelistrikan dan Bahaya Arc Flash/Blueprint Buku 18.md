@@ -2513,7 +2513,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Penyusunan matriks: (1) kumpulkan hasil studi arc flash terbaru (Buku 17); (2) cocokkan tiap panel ke kelas sarung tangan ASTM D120 dan pakaian arc-rated NFPA 70E; (3) tempelkan salinan ringkas di ruang kendali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah pabrik memiliki 3 level panel: MCC 400 V (5,4 cal/cm² → Cat 2, 8 cal/cm², Class 00), Panel Distribusi Utama 400 V (18,2 cal/cm² → Cat 3, 25 cal/cm², Class 0), dan Switchgear 20 kV (34,0 cal/cm² → Cat 4, 40 cal/cm², Class 2). Latihan 18.1: Jika sebuah panel 6,6 kV naik energi insidennya dari 11,0 menjadi 28,5 cal/cm² setelah penambahan trafo baru, pembaruan apa saja yang wajib dilakukan pada matriks APD dan label panel?</p>
+  <p>Contoh: Sebuah pabrik memiliki 3 level panel: MCC 400 V (5,4 cal/cm² → AR ≥ 8 cal/cm², Class 00), Panel Distribusi Utama 400 V (18,2 cal/cm² → AR ≥ 25 cal/cm², Class 0), dan Switchgear 20 kV (34,0 cal/cm² → AR ≥ 40 cal/cm², Class 3). Latihan 18.1: Jika sebuah panel 6,6 kV naik energi insidennya dari 11,0 menjadi 28,5 cal/cm² setelah penambahan trafo baru, pembaruan apa saja yang wajib dilakukan pada matriks APD dan label panel?</p>
   <h4>Batas Cakupan</h4>
   <p>Pekerjaan bertegangan tanpa entri matriks APD yang sah wajib ditolak hingga evaluasi risiko selesai.</p>
   <h4>Keterkaitan</h4>
