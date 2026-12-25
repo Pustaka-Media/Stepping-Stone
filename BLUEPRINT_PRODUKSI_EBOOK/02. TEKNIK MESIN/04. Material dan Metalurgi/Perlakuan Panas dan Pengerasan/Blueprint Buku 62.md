@@ -43,7 +43,7 @@
 </details>
 <details>
 <summary><h3>B. Kompromi Kekerasan, Kekuatan Luluh, dan Ketangguhan Impak</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Memetakan arah perubahan sifat mekanik baja seiring kenaikan suhu <em>tempering</em>. Batas: Data kurva <em>secondary hardening</em> baja <em>high-speed</em> diringkas secara konseptual di Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Memetakan arah perubahan sifat mekanik baja seiring kenaikan suhu <em>tempering</em>. Batas: Data kurva <em>secondary hardening</em> baja <em>high-speed</em> diringkas secara konseptual di Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memetakan arah perubahan sifat mekanik baja seiring kenaikan suhu <em>tempering</em>.</p>
@@ -61,7 +61,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika baja <code>AISI 4340</code> ditargetkan pada kuat tarik tinggi <code>1.200 MPa</code>, ia di-temper di kisaran menengah-tinggi; jika butuh ketangguhan impak maksimum pada suhu rendah, suhu temper dinaikkan mendekati <code>600 °C</code>. Latihan: Sifat mekanik mana yang <em>menurun</em> ketika suhu temper dinaikkan dari <code>200 °C</code> ke <code>600 °C</code> pada baja karbon polos? Jawaban: Kekerasan (<code>HRC</code>) dan kekuatan tarik (<code>UTS</code>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Data kurva <em>secondary hardening</em> baja <em>high-speed</em> diringkas secara konseptual di Bab 12.</p>
+  <p>Data kurva <em>secondary hardening</em> baja <em>high-speed</em> diringkas secara konseptual di Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 1.A dan menjadi landasan menuju Subbab 1.C. Merujuk Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -95,7 +95,7 @@
 </details>
 <details>
 <summary><h3>D. Peran Waktu Tahan dan Suhu dalam Menentukan Hasil Akhir</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Menjelaskan mengapa suhu jauh lebih berpengaruh daripada waktu tahan dalam proses <em>tempering</em>. Batas: Perhitungan numerik parameter <em>Hollomon-Jaffe</em> diulas lengkap di Bab 7 dan Bab 16.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Menjelaskan mengapa suhu jauh lebih berpengaruh daripada waktu tahan dalam proses <em>tempering</em>. Batas: Perhitungan numerik parameter <em>Hollomon-Jaffe</em> diulas lengkap di Bab 7 dan Bab 14.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa suhu jauh lebih berpengaruh daripada waktu tahan dalam proses <em>tempering</em>.</p>
@@ -113,7 +113,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Menahan pisau pada <code>200 °C</code> selama <code>2 jam</code> menghasilkan kekerasan mendekati <code>62 HRC</code>; menahannya selama <code>4 jam</code> pada suhu yang sama hanya menurunkannya tipis (~<code>0,5-1 HRC</code>). Sebaliknya, menaikkan suhu ke <code>300 °C</code> selama <code>1 jam</code> menjatuhkan kekerasan jauh lebih tajam. Latihan: Variabel mana yang lebih sensitif menggeser kekerasan temper: suhu atau durasi? Jawaban: Suhu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan numerik parameter <em>Hollomon-Jaffe</em> diulas lengkap di Bab 7 dan Bab 16.</p>
+  <p>Perhitungan numerik parameter <em>Hollomon-Jaffe</em> diulas lengkap di Bab 7 dan Bab 14.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 1.C dan menjadi landasan menuju Subbab 1.E. Merujuk Krauss (2015) Bab 17 mengenai efek suhu dan waktu <em>tempering</em>.</p>
   <h4>Kesalahan umum</h4>
@@ -129,15 +129,15 @@
   <ul>
     <li>Bab 2-4: mekanisme dekomposisi martensit dan detail tiga rentang suhu (rendah, sedang, tinggi).</li>
     <li>Bab 5-7: tegangan sisa, penggetasan temper (<code>350-550 °C</code>), dan parameter <em>Hollomon-Jaffe</em>.</li>
-    <li>Bab 8-12: warna temper, <em>double tempering</em>, baja karbon vs paduan, dan <em>secondary hardening</em>.</li>
-    <li>Bab 13-18: aplikasi pegas/perkakas/baut/bantalan, inspeksi mutu, latihan hitung, studi kasus, dan glosarium.</li>
+    <li>Bab 8-10: warna temper, <em>double/triple tempering</em>, baja karbon vs paduan, dan <em>secondary hardening</em>.</li>
+    <li>Bab 11-18: aplikasi komponen (11), inspeksi mutu (12), keselamatan &amp; pemeliharaan tungku (13), latihan hitung (14), studi kasus (15), pengerasan permukaan &amp; las (16), optimasi energi (17), dan glosarium (18).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Peta seri lanjutan: setelah menguasai Buku 62, lanjutkan ke <code>Buku 67</code> untuk <em>austempering/martempering</em> atau <code>Buku 68</code> untuk <em>age hardening</em> aluminium.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Praktisi bengkel dapat langsung melompat ke Bab 4 (pilih rentang suhu), Bab 8 (warna temper), Bab 13 (contoh komponen), dan Bab 16 (hitungan praktis).</p>
+  <p>Praktisi bengkel dapat langsung melompat ke Bab 4 (pilih rentang suhu), Bab 8 (warna temper), Bab 11 (contoh komponen), Bab 14 (hitungan praktis), dan Bab 15 (studi kasus).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika seorang insinyur ingin mengevaluasi mengapa baut mutu tinggi <code>ASTM A490</code> tiba-tiba rapuh setelah <em>temper</em>, ia langsung memeriksa Bab 6 (<em>temper embrittlement</em>) dan Bab 13. Latihan: Buku mana yang membahas <em>age hardening</em> paduan aluminium? Jawaban: Buku 68.</p>
+  <p>Jika seorang insinyur ingin mengevaluasi mengapa baut mutu tinggi <code>ASTM A490</code> tiba-tiba rapuh setelah <em>temper</em>, ia langsung memeriksa Bab 6 (<em>temper embrittlement</em>), Bab 11 (11.C), dan Bab 15 (15.C). Latihan: Buku mana yang membahas <em>age hardening</em> paduan aluminium? Jawaban: Buku 68.</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan navigasi internal Buku 62.</p>
   <h4>Keterkaitan</h4>
@@ -256,7 +256,7 @@
 </details>
 <details>
 <summary><h3>D. Tahap IV Tempering (~400–700 °C): Pengkasaran Sementit dan Karbida Paduan</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menjelaskan proses <em>Ostwald ripening</em> sementit dan pelunakan lanjut hingga mencapai <em>tempered martensite</em> sangat tangguh. Batas: Kinetika <em>secondary hardening</em> khusus baja perkakas diulas di Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menjelaskan proses <em>Ostwald ripening</em> sementit dan pelunakan lanjut hingga mencapai <em>tempered martensite</em> sangat tangguh. Batas: Kinetika <em>secondary hardening</em> khusus baja perkakas diulas di Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menjelaskan proses <em>Ostwald ripening</em> sementit dan pelunakan lanjut hingga mencapai <em>tempered martensite</em> sangat tangguh.</p>
@@ -274,7 +274,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada baja <code>AISI 4140</code>, <em>tempering</em> di <code>600 °C</code> menghasilkan kekerasan <code>~28-30 HRC</code> dengan struktur <em>tempered martensite</em> bulat halus yang memiliki ketangguhan impak tinggi dan ketahanan lelah prima. Latihan: Mengapa kekuatan turun ketika partikel karbida semakin besar dan jarang? Jawaban: Hambatan terhadap gerak dislokasi berkurang karena jarak bebas antar karbida melebar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kinetika <em>secondary hardening</em> khusus baja perkakas diulas di Bab 12.</p>
+  <p>Kinetika <em>secondary hardening</em> khusus baja perkakas diulas di Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 2.C dan menjadi landasan menuju Subbab 2.E. Merujuk Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -365,7 +365,7 @@
 </details>
 <details>
 <summary><h3>C. Aplikasi Utama: Pisau Potong, Bantalan, dan Cetakan Dingin</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menghubungkan tuntutan kerja tiga kelompok komponen keras dengan jendela temper <code>150-250 °C</code>. Batas: Studi kasus mendetail masing-masing komponen tersedia pada Bab 13.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menghubungkan tuntutan kerja tiga kelompok komponen keras dengan jendela temper <code>150-250 °C</code>. Batas: Studi kasus mendetail masing-masing komponen tersedia pada Bab 11 dan Bab 15.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghubungkan tuntutan kerja tiga kelompok komponen keras dengan jendela temper <code>150-250 °C</code>.</p>
@@ -383,7 +383,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Mata pisau guillotine pemotong pelat yang sumbing saat di-temper <code>160 °C</code> (<code>62 HRC</code>) menjadi jauh lebih awet ketika dinaikkan ke <code>220 °C</code> (<code>58 HRC</code>) karena ketangguhan tepinya naik. Latihan: Berapa kekerasan tipikal kulit komponen karburisasi pasca-temper <code>170 °C</code>? Jawaban: Sekitar <code>58-62 HRC</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Studi kasus mendetail masing-masing komponen tersedia pada Bab 13.</p>
+  <p>Studi kasus mendetail masing-masing komponen tersedia pada Bab 11 dan Bab 15.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 3.B dan menjadi landasan menuju Subbab 3.D. Merujuk Krauss (2015) Bab 17 & Bab 24.</p>
   <h4>Kesalahan umum</h4>
@@ -552,7 +552,7 @@
 </details>
 <details>
 <summary><h3>E. Tabel Cepat Pemilihan Tiga Rentang Suhu Tempering</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Merangkum profil tiga rentang suhu untuk mempermudah penentuan titik kerja awal. Batas: Pengecualian berlaku untuk baja <em>secondary hardening</em> yang dibahas di Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Merangkum profil tiga rentang suhu untuk mempermudah penentuan titik kerja awal. Batas: Pengecualian berlaku untuk baja <em>secondary hardening</em> yang dibahas di Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merangkum profil tiga rentang suhu untuk mempermudah penentuan titik kerja awal.</p>
@@ -570,7 +570,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk baut struktural mutu tinggi <code>ASTM A490</code> yang membutuhkan kekuatan dan ketangguhan imbang, rentang yang digunakan berada di <em>temper tinggi</em> (<code>~500-560 °C</code>). Latihan: Rentang temper mana untuk cetakan <em>cold stamping</em> yang wajib di atas <code>58 HRC</code>? Jawaban: Temper rendah (<code>150-250 °C</code>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengecualian berlaku untuk baja <em>secondary hardening</em> yang dibahas di Bab 12.</p>
+  <p>Pengecualian berlaku untuk baja <em>secondary hardening</em> yang dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 4.D dan menjadi landasan menuju Subbab 5.A. Merujuk Callister & Rethwisch (2018) Bab 10 dan Krauss (2015) Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -957,7 +957,7 @@
 </details>
 <details>
 <summary><h3>E. Keterbatasan Rumus Hollomon-Jaffe di Industri</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Mengingatkan pembaca tentang syarat batas agar parameter <code>P</code> tidak diterapkan secara buta. Batas: Detail <em>secondary hardening</em> diulas pada Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Mengingatkan pembaca tentang syarat batas agar parameter <code>P</code> tidak diterapkan secara buta. Batas: Detail <em>secondary hardening</em> diulas pada Bab 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengingatkan pembaca tentang syarat batas agar parameter <code>P</code> tidak diterapkan secara buta.</p>
@@ -975,7 +975,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Menerapkan rumus <code>C = 20</code> secara kaku pada baja <em>high-speed</em> <code>M2</code> yang mengalami <em>secondary hardening</em> di <code>550 °C</code> akan salah memprediksi bahwa <code>550 °C</code> selalu lebih lunak daripada <code>400 °C</code>. Latihan: Mengapa kurva temper pabrikan tetap wajib diverifikasi pada sampel batch pertama? Jawaban: Karena variasi kimia antar <em>heat</em> dan keseragaman tungku memengaruhi hasil nyata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail <em>secondary hardening</em> diulas pada Bab 12.</p>
+  <p>Detail <em>secondary hardening</em> diulas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 7.D dan menjadi landasan menuju Subbab 8.A. Merujuk Totten (2006) dan Krauss (2015) Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -1839,7 +1839,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) hitung $P_1$ dari siklus acuan, (2) hitung penyebut baru $(C + \log_{10} t_2)$, (3) bagi $P_1$ dengan penyebut baru, dan (4) kurangi <code>273</code> untuk mendapat °C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Jadwal acuan baja karbon menggunakan <code>550 °C</code> (<code>823 K</code>) selama <code>4 jam</code> ($C=20$). Jika waktu ingin dipangkas menjadi <code>1 jam</code>, berapa suhu temper ekivalennya? <strong>Jawaban:</strong> $P_1 = 823 \times (20 + \log_{10} 4) = 823 \times 20{,}602 \approx 16.955$; $T_2 = 16.955 / (20 + 0) \approx 847{,}8\text{ K} \approx 575\,^\circ\text{C}$. Latihan mandiri: Jika waktu acuan <code>10 jam</code> pada <code>500 °C</code> (<code>773 K</code>) diubah menjadi <code>1 jam</code>, berapa suhu barunya? Jawaban: $P_1 = 773 \times 21 = 16.233$; $T_2 = 16.233/20 \approx 812\text{ K} = 539\,^\circ\text{C}$.</p>
+  <p>Hitung: Jadwal acuan baja karbon menggunakan <code>550 °C</code> (<code>823 K</code>) selama <code>4 jam</code> ($C=20$). Jika waktu ingin dipangkas menjadi <code>1 jam</code>, berapa suhu temper ekivalennya? <strong>Jawaban:</strong> $P_1 = 823 \times (20 + \log_{10} 4) = 823 \times 20{,}602 \approx 16.955$; $T_2 = 16.955 / (20 + 0) \approx 847{,}8\text{ K} \approx 575\,^\circ\text{C}$. Latihan mandiri: Jika waktu acuan <code>8 jam</code> pada <code>500 °C</code> (<code>773 K</code>) diubah menjadi <code>2 jam</code>, berapa suhu barunya? Jawaban: $P_1 = 773 \times (20 + \log_{10} 8) \approx 773 \times 20{,}903 = 16.158$; $T_2 = 16.158/(20 + \log_{10} 2) = 16.158/20{,}301 \approx 796\text{ K} = 523\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pastikan penampang tidak terlalu tebal sehingga <code>1 jam</code> tetap cukup untuk menyamakan suhu inti.</p>
   <h4>Keterkaitan</h4>
@@ -1911,7 +1911,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) hitung selisih kekerasan berlebih, (2) bagi dengan kemiringan kurva baja setempat, (3) tambahkan ke suhu temper awal, dan (4) uji 1 sampel dulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Batch poros hasil temper <code>530 °C</code> terukur <code>37 HRC</code>, padahal target tengah spesifikasi adalah <code>33 HRC</code>. Jika kemiringan kurva baja di sekitar <code>530-590 °C</code> adalah <code>0,08 HRC/°C</code>, perkirakan suhu <em>re-temper</em> baru! <strong>Jawaban:</strong> Selisih $= 37 - 33 = 4\text{ HRC}$; $\Delta T = 4 / 0{,}08 = 50\,^\circ\text{C}$; suhu baru $\approx 530 + 50 = 580\,^\circ\text{C}$. Latihan mandiri: Jika selisihnya <code>2 HRC</code> dengan kemiringan <code>0,10 HRC/°C</code>, berapa kenaikan suhunya? Jawaban: <code>20 °C</code>.</p>
+  <p>Hitung: Batch poros hasil temper <code>510 °C</code> terukur <code>39 HRC</code>, padahal target tengah spesifikasi adalah <code>34 HRC</code>. Jika kemiringan kurva baja di sekitar <code>510-570 °C</code> adalah <code>0,10 HRC/°C</code>, perkirakan suhu <em>re-temper</em> baru! <strong>Jawaban:</strong> Selisih $= 39 - 34 = 5\text{ HRC}$; $\Delta T = 5 / 0{,}10 = 50\,^\circ\text{C}$; suhu baru $\approx 510 + 50 = 560\,^\circ\text{C}$. Latihan mandiri: Jika selisihnya <code>2 HRC</code> dengan kemiringan <code>0,10 HRC/°C</code>, berapa kenaikan suhunya? Jawaban: <code>20 °C</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Perkiraan linier hanya akurat dalam rentang sempit (<code>±50 °C</code>).</p>
   <h4>Keterkaitan</h4>
