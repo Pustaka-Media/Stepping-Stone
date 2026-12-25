@@ -156,7 +156,7 @@
   <p>Kepatuhan rekayasa profesional selalu menggabungkan praktik terbaik internasional dengan mandat hukum lokal yang berlaku di lokasi proyek. Notasi hierarki hukum: P_batas = min(P_standar_internasional, P_regulasi_nasional); bila standar nasional (SNI/permen) menetapkan batas lebih ketat maka nilai terkecil wajib digunakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pilih: nilai_teraman = max(ketentuan_lokal, standar_internasional).</p>
+  <p>Aturan pilih: nilai_teraman = max(ketentuan_lokal, standar_internasional) untuk batas minimum, atau min(ketentuan_lokal, standar_internasional) untuk batas maksimum. Pilih nilai paling ketat: min(...) untuk batas emisi/muatan maksimum, atau max(...) untuk persyaratan ventilasi/jarak aman minimum.</p>
   <ol>
     <li>Identifikasi seluruh regulasi lokal dan peraturan K3 yang berlaku.</li>
     <li>Bandingkan persyaratan lokal terhadap ASHRAE 15 / ISO 5149.</li>
@@ -720,7 +720,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan pangkat akar luas lantai menangkap sifat uap berat yang menyebar tipis di atas lantai ruangan sebelum sempat bercampur penuh ke langit-langit. Rumus dasar ISO 5149-1 untuk muatan A2L/A3: m_max = 2,5 x LFL^(5/4) x h_0 x A^(1/2), dengan h_0 (m) faktor ketinggian pemasangan (0,6 lantai; 1,0 dinding; 1,8 jendela; 2,2 plafon) dan A (m2) luas lantai.</p>
+  <p>Persamaan pangkat akar luas lantai menangkap sifat uap berat yang menyebar tipis di atas lantai ruangan sebelum sempat bercampur penuh ke langit-langit. Rumus dasar ISO 5149-1 untuk muatan A2L/A3: m_max = 2,5 x LFL^(5/4) x h_0 x A^(1/2), dengan h_0 (m) faktor ketinggian pemasangan (0,6 lantai; 1,0 jendela; 1,8 dinding; 2,2 plafon) dan A (m2) luas lantai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>m_max = 2,5 * (LFL)^(5/4) * h_0 * sqrt(A) [kg].</p>
@@ -1623,7 +1623,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus ASHRAE 15 (IP): C [lb udara/min] = f * D [ft] * L [ft].</li>
-    <li>Faktor f bergantung pada jenis refrigeran (misal f = 0,5 untuk amonia R-717; f = 1,0 untuk R-22/R-134a; f = 1,6 untuk R-410A; f = 2,5 untuk R-744/CO2).</li>
+    <li>Faktor f bergantung pada jenis refrigeran (misal f = 0,5 untuk amonia R-717; f = 1,0 untuk R-123/R-11; f = 1,6 untuk R-134a/R-410A; f = 2,5 untuk R-744/CO2).</li>
     <li>D adalah diameter luar bejana [ft], L adalah panjang bejana [ft].</li>
     <li>Pada satuan SI: C [kg udara/s] = f_SI * D [m] * L [m] (pastikan konversi faktor f benar).</li>
     <li>Kapasitas terpasang PRV harus sama dengan atau lebih besar dari nilai C minimum tersebut.</li>
@@ -1641,7 +1641,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bejana tekan R-134a (f = 1,6) berdiameter D = 2 ft dan panjang L = 6 ft membutuhkan kapasitas PRV minimum C = 1,6 x 2 x 6 = 19,2 lb/menit udara. Latihan: Sebuah receiver refrigeran R-134a (f = 1,0) memiliki diameter luar D = 2 ft dan panjang L = 6 ft. Hitung kapasitas pembuangan minimum udara C menurut ASHRAE 15. Kunci jawaban: C = 1,0 * 2 * 6 = 12 lb/min udara.</p>
+  <p>Contoh: Bejana tekan R-134a (f = 1,6) berdiameter D = 2 ft dan panjang L = 6 ft membutuhkan kapasitas PRV minimum C = 1,6 x 2 x 6 = 19,2 lb/menit udara. Latihan: Sebuah receiver refrigeran R-134a (f = 1,6) berdiameter luar D = 2,5 ft dan panjang L = 8 ft. Hitung kapasitas pembuangan minimum udara C menurut ASHRAE 15. Kunci jawaban: C = 1,6 x 2,5 x 8 = 32,0 lb/menit udara.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai faktor f spesifik harus selalu diverifikasi pada edisi terbaru tabel ASHRAE 15.</p>
@@ -2099,7 +2099,7 @@
   <p>G dalam persamaan empiris ASHRAE 15 menyatakan massa muatan refrigeran terbesar dalam satu sistem tunggal (lb pada satuan IP atau kg pada konversi SI).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dalam satuan SI, konversi praktis laju ventilasi darurat adalah Q_SI = 0,070 x sqrt(G_kg) dalam m3/s (atau minimal 12 sampai 15 pergantian udara per jam, pilih nilai yang lebih besar).</p>
+  <p>Dalam satuan SI, konversi praktis laju ventilasi darurat mengacu pada rumus dasar di Bab 6.B, yaitu Q_SI = 0,070 x sqrt(G_kg) dalam m3/s (atau minimal 12 sampai 15 pergantian udara per jam, pilih nilai yang lebih besar).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Suatu fasilitas cold storage memiliki muatan amonia terbesar G_kg = 900 kg. Hitung laju ventilasi darurat Q_SI minimum. Kunci jawaban: Q_SI = 0,070 x sqrt(900) = 0,070 x 30 = 2,10 m3/s (setara 7.560 m3/jam). Latihan: Bandingkan dengan laju 12 ACH untuk volume ruang mesin 500 m3. Kunci jawaban: Q_12ACH = (12 x 500) / 3.600 = 1,67 m3/s, sehingga nilai yang dipilih adalah 2,10 m3/s.</p>
