@@ -39,7 +39,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Poin bahasan</h4><p>Pembedaan oksida kemurnian tinggi (AD-995, AD-998), zirkonia stabilisasi parsial/tetragonal (3Y-TZP, Mg-PSZ), serta non-oksida tersinter (SSiC, RB-SiC, LPS-SiC, CVD-SiC) sesuai standar industri. [S-4] [S-6] [S-8]</p>
   <h4>Definisi &amp; notasi</h4><p>SSiC (Solid-State Sintered SiC); RB-SiC (Reaction-Bonded SiC); LPS-SiC (Liquid-Phase Sintered SiC); 3Y-TZP (3 mol% Yttria-stabilized Tetragonal Zirconia Polycrystal).</p>
   <h4>Rumus &amp; prosedur</h4><p>Petakan matriks perbandingan 4 grade SiC CoorsTek: CeraSiC-B (direct sintered, 450 MPa), SC-RB (462 MPa), UltraSiC LP (620 MPa), dan PureSiC CVD (kemurnian >99,9995%, 468–517 MPa). [S-8]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: tentukan kandidat awal (oksida vs. non-oksida) untuk komponen chamber plasma semikonduktor suhu 1.400 °C dengan syarat kontaminasi logam &lt;1 ppm dan rujuk tabel CoorsTek. [S-8]</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: tentukan kandidat awal (oksida vs. non-oksida) untuk komponen chamber plasma semikonduktor suhu 1.400 °C dengan syarat kontaminasi logam kurang dari 1 ppm dan rujuk tabel CoorsTek. [S-8]</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup keramik matriks komposit serat kontinu (CMC) yang berada di luar ruang lingkup standar monolitik seperti ASTM C1161. [S-1]</p>
   <h4>Keterkaitan</h4><p>Mengaitkan klasifikasi material ini dengan pemilihan jalur pemrosesan serbuk pada Bab 7 dan studi kasus komponen Bab 17–19.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan sifat mekanik semua grade SiC padahal RB-SiC mengandung silikon bebas sekitar 10% yang membatasi suhu operasi hingga 1.000 °C. [S-8]</p>
@@ -192,7 +192,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Poin bahasan</h4><p>Penyiapan penampang melintang, etsa termal 1.300–1.400 °C selama 30–60 menit, penarikan minimal 12 garis (horizontal, +60°, -60°) per mikrograf SEM, dan batas ISO 13356 jarak intersep ≤ 0,4 µm. [S-4]</p>
   <h4>Definisi &amp; notasi</h4><p>L_bar (jarak intersep linear rata-rata, µm); D_grain ≈ 1,56 × L_bar (faktor stereologi Mendelson untuk butir ekuiaxial).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada mikrograf SEM dengan total panjang garis 40 µm dan 112 perpotongan batas butir, hitung L_bar = 40/112 = 0,357 µm (memenuhi batas ISO 13356 ≤ 0,4 µm). [S-4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: hitung ukuran butir rata-rata ekuivalen dan deviasi standar dari lima sampel uji untuk mengecek kriteria SD &lt; 0,18 µm pada ISO 13356. [S-4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: hitung ukuran butir rata-rata ekuivalen dan deviasi standar dari lima sampel uji untuk mengecek kriteria SD kurang dari 0,18 µm pada ISO 13356. [S-4]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas EBSD (Electron Backscatter Diffraction) untuk pemetaan orientasi kristalografi penuh.</p>
   <h4>Keterkaitan</h4><p>Dipakai kembali saat mengendalikan pertumbuhan butir alumina/zirkonia pada Bab 8–9.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan foto perbesaran terlalu rendah sehingga batas butir nano/submikron pada Y-TZP tidak teresolusi.</p>
@@ -202,7 +202,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Memodelkan degradasi kekakuan dan kekuatan menggunakan hubungan eksponensial dan semi-empiris.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkirakan penurunan modulus Young dan kuat lentur sebagai fungsi fraksi porositas P.</p>
-  <h4>Poin bahasan</h4><p>Model Gibson-Ashby/Spriggs E = E_0 exp(-b·P) dan hukum kekuatan Ryshkewitch-Duckworth σ = σ_0 exp(-n·P) untuk porositas residu rendah (&lt;10%). [S-6] [S-7]</p>
+  <h4>Poin bahasan</h4><p>Model Gibson-Ashby/Spriggs E = E_0 exp(-b·P) dan hukum kekuatan Ryshkewitch-Duckworth σ = σ_0 exp(-n·P) untuk porositas residu rendah (kurang dari 10%). [S-6] [S-7]</p>
   <h4>Definisi &amp; notasi</h4><p>E_0 (modulus pada porositas nol, GPa); σ_0 (kekuatan teoritis padat, MPa); b ≈ 2–4; n ≈ 4–7 (konstanta empiris geometri pori).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika E_0 = 400 GPa dan b = 3, penurunan modulus pada porositas 2% adalah E = 400·exp(-0,06) ≈ 376,7 GPa (mendekati AD-995 370 GPa). [S-6]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: dengan n = 6, hitung persentase kehilangan kekuatan lentur saat porositas naik dari 1% menjadi 5% (rasio exp(-0,30)/exp(-0,06) ≈ 0,787, turun ~21,3%).</p>
@@ -230,9 +230,9 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Tujuan</h4><p>Menilai kompromi ukuran butir terhadap kekuatan lentur, kekerasan, ketangguhan retak, dan laju creep.</p>
   <h4>Poin bahasan</h4><p>Persamaan tipe Hall-Petch σ_f = σ_0 + k_y·d^-0,5; mekanisme retak transgranular vs. intergranular; batasan ukuran butir kritis untuk menghindari retak spontan akibat anisotropi termal. [S-4] [S-6]</p>
   <h4>Definisi &amp; notasi</h4><p>d (µm) ukuran butir rata-rata; σ_f (MPa) kekuatan patah; d_c (ukuran butir kritis).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan AD-995 (ukuran kristal rata-rata ~6 µm, 379 MPa) dengan Y-TZP submikron (&lt;0,4 µm, ≥800 MPa lentur 4-titik ISO 13356). [S-4] [S-6]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan AD-995 (ukuran kristal rata-rata ~6 µm, 379 MPa) dengan Y-TZP submikron (kurang dari 0,4 µm, ≥800 MPa lentur 4-titik ISO 13356). [S-4] [S-6]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: jelaskan mengapa butir terlalu halus justru dapat mempercepat laju creep difusi Coble pada suhu >1.300 °C pada alumina meskipun menaikkan kekuatan suhu ruang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas fenomena Hall-Petch terbalik pada domain nanokristalin (&lt;20 nm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fenomena Hall-Petch terbalik pada domain nanokristalin (kurang dari 20 nm).</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan antara kontrol mikrostruktur Bab 3 dan optimasi ketangguhan serta keandalan suhu tinggi Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengira ukuran butir paling kecil selalu menghasilkan ketangguhan retak paling tinggi pada semua keramik non-transformasi.</p>
   </details>
@@ -593,7 +593,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Tujuan</h4><p>Membandingkan laju korosi alumina 99% terhadap SiC dalam media industri kimia.</p>
   <h4>Poin bahasan</h4><p>Ketahanan baik dalam larutan netral/lemah namun mengalami serangan terukur dalam asam/basa pekat panas (98% H2SO4 100 °C: 65,0 mg/cm^2·yr; 50% NaOH 100 °C: 75,0 mg/cm^2·yr); stabilitas plasma fluorin membentuk lapisan pasivasi AlF3. [S-6] [S-7]</p>
   <h4>Definisi &amp; notasi</h4><p>R_corr (mg/cm^2·yr) laju kehilangan berat korosi terendam.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan data Saint-Gobain untuk 85% H3PO4 pada 100 °C: alumina 99% hancur (>1.000 mg/cm^2·yr) sementara Hexoloy SA &lt;0,2 mg/cm^2·yr. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan data Saint-Gobain untuk 85% H3PO4 pada 100 °C: alumina 99% hancur (>1.000 mg/cm^2·yr) sementara Hexoloy SA kurang dari 0,2 mg/cm^2·yr. [S-7]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: pilih material antara alumina 99,5% dan Hexoloy SA untuk liner reaktor asam fosfat panas dan sebutkan batasan suhu operasi masing-masing. [S-6] [S-7]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kinetika reaksi kimia permukaan pada skala atomik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perbandingan pemilihan material kimia bersama SiC pada Bab 10 dan Bab 18.</p>
@@ -648,7 +648,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Merangkum parameter kimia, fisik, mikrostruktur, dan mekanik resmi implan bedah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kepatuhan data uji lot produksi Y-TZP terhadap ambang ISO 13356:2015 (dan edisi 2008).</p>
-  <h4>Poin bahasan</h4><p>Komposisi ZrO2+HfO2+Y2O3 ≥ 99,0%, Y2O3 > 4,5–6,0% massa, HfO2 ≤ 5%, ukuran butir intersep linear ≤ 0,4 µm (SD &lt; 0,18), monoklinik ≤ 20% (dan pasca-penuaan ≤ 25%), aktivitas radioaktif ≤ 200 Bq/kg. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Komposisi ZrO2+HfO2+Y2O3 ≥ 99,0%, Y2O3 > 4,5–6,0% massa, HfO2 ≤ 5%, ukuran butir intersep linear ≤ 0,4 µm (SD kurang dari 0,18), monoklinik ≤ 20% (dan pasca-penuaan ≤ 25%), aktivitas radioaktif ≤ 200 Bq/kg. [S-4]</p>
   <h4>Definisi &amp; notasi</h4><p>Bq/kg (aktivitas gamma 238U + 226Ra + 232Th); Δσ_aging (% penurunan kuat lentur pasca-penuaan ≤ 20%). [S-4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi laporan uji hipotetis lot 3Y-TZP: Y2O3 = 5,2% massa, intersep 0,38 µm, σ_4pt = 920 MPa, radioaktivitas 140 Bq/kg → dinyatakan memenuhi semua kriteria ISO 13356. [S-4]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: identifikasi parameter yang gagal jika suatu sampel memiliki σ_4pt awal 880 MPa namun turun menjadi 660 MPa setelah uji penuaan hidrotermal (penurunan 25% > batas 20%). [S-4]</p>
@@ -705,7 +705,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Menguraikan tantangan sinter ikatan kovalen murni dan peran krusial dopan B-C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme reduksi energi batas butir dan pembersihan lapisan SiO2 alami saat sintering ~2.100 °C.</p>
-  <h4>Poin bahasan</h4><p>Karakteristik Hexoloy SA (tanpa silikon bebas, butir &lt;10 µm, densitas >98% ρ_th atau ≥3,10 g/cm^3, E = 430 GPa, MOR 4-pt 380 MPa, Enhanced 428 MPa). [S-7]</p>
+  <h4>Poin bahasan</h4><p>Karakteristik Hexoloy SA (tanpa silikon bebas, butir kurang dari 10 µm, densitas >98% ρ_th atau ≥3,10 g/cm^3, E = 430 GPa, MOR 4-pt 380 MPa, Enhanced 428 MPa). [S-7]</p>
   <h4>Definisi &amp; notasi</h4><p>SSiC (Direct/Solid-State Sintered SiC); ρ_th = 3,21 g/cm^3; γ_gb/γ_sv (rasio energi batas butir terhadap permukaan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan Hexoloy SA (Saint-Gobain) dan CoorsTek CeraSiC-B: k = 125,6–170 W/m·K @ RT, MOR = 380–450 MPa, T_max = 1.500–1.900 °C di udara (bergantung beban dan durasi). [S-7] [S-8]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: hitung persentase massa maksimum pori jika komponen SSiC terukur 3,16 g/cm^3 dan jelaskan mengapa tidak adanya silikon bebas membuat SSiC unggul dalam asam kuat dan basa panas. [S-7]</p>
@@ -1037,10 +1037,10 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Menganalisis ketahanan korosi kuantitatif ketiga keramik dalam reagen industri kimia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan laju kehilangan berat (mg/cm^2·yr) untuk merekomendasikan kelayakan layanan jangka panjang.</p>
-  <h4>Poin bahasan</h4><p>Panduan Saint-Gobain (uji 125–300 jam): &lt;2 mg/cm^2·yr (sangat aman), 0,3–9,9 (jangka panjang), 10–49 (hati-hati), 50–100 (tidak disarankan >1 thn), >1.000 (hancur dalam hari). [S-7]</p>
+  <h4>Poin bahasan</h4><p>Panduan Saint-Gobain (uji 125–300 jam): kurang dari 2 mg/cm^2·yr (sangat aman), 0,3–9,9 (jangka panjang), 10–49 (hati-hati), 50–100 (tidak disarankan >1 thn), >1.000 (hancur dalam hari). [S-7]</p>
   <h4>Definisi &amp; notasi</h4><p>R_corr (mg/cm^2·yr) laju korosi; C (% massa konsentrasi reagen).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi data 10% HF + 57% HNO3 (25 °C): Hexoloy SA (&lt;0,2), RB-SiC (>1.000), WC-6%Co (>1.000), Al2O3 99% (16,0). Hexoloy SA unggul mutlak dalam asam campuran agresif! [S-7]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: susun rekomendasi material segel pompa untuk larutan HCl 25% pada suhu 70 °C berdasarkan data korosi Saint-Gobain (Hexoloy SA &lt;0,2 vs. Al2O3 72,0 mg/cm^2·yr). [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi data 10% HF + 57% HNO3 (25 °C): Hexoloy SA (kurang dari 0,2), RB-SiC (>1.000), WC-6%Co (>1.000), Al2O3 99% (16,0). Hexoloy SA unggul mutlak dalam asam campuran agresif! [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: susun rekomendasi material segel pompa untuk larutan HCl 25% pada suhu 70 °C berdasarkan data korosi Saint-Gobain (Hexoloy SA kurang dari 0,2 vs. Al2O3 72,0 mg/cm^2·yr). [S-7]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas korosi logam cair (aluminium/baja cair) atau terak silikat tungku kaca.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan struktur mikro batas butir Bab 2 ke aplikasi industri kimia Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mengira alumina 99% aman dipakai dalam asam fluorida (HF) atau asam fosfat panas tanpa memeriksa data korosi terukur. [S-7]</p>
@@ -1135,7 +1135,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Tujuan</h4><p>Mengevaluasi mengapa total kehilangan massa sinergis dapat jauh melampaui penjumlahan erosi + korosi murni.</p>
   <h4>Poin bahasan</h4><p>Pengelupasan lapisan pasivasi oleh partikel membuat permukaan logam segar terus terkorosi cepat; keramik inert seperti SSiC menghilangkan komponen korosi elektrokimia sehingga hanya menyisakan erosi mekanik minimal. [S-7]</p>
   <h4>Definisi &amp; notasi</h4><p>ΔW_total = ΔW_erosi + ΔW_korosi + ΔW_sinergi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan baja tahan karat (mengalami sinergi erosi-korosi parah dalam slurry asam klorida) terhadap komponen Hexoloy SA yang laju korosinya &lt;0,2 mg/cm^2·yr. [S-7]</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan baja tahan karat (mengalami sinergi erosi-korosi parah dalam slurry asam klorida) terhadap komponen Hexoloy SA yang laju korosinya kurang dari 0,2 mg/cm^2·yr. [S-7]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: jelaskan mengapa peningkatan ketahanan aus secara mekanik saja pada paduan logam sering gagal di lingkungan slurry asam tanpa menggantinya ke keramik non-oksida.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas dinamika runtuhnya gelembung kavitasi secara fluida-numerik.</p>
   <h4>Keterkaitan</h4><p>Langsung mendasari studi kasus katup dan impeller pompa industri kimia di Bab 18.</p>
@@ -1273,10 +1273,10 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Membedakan kewenangan insinyur material dari keputusan klinis tenaga medis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan desain mekanik komponen biomedis memperhitungkan skenario beban puncak tidak terduga.</p>
-  <h4>Poin bahasan</h4><p>Analisis risiko kontak tepi (edge loading), squeaking/bunyi pada bearing keramik-keramik, dan keharusan inspeksi permukaan cermin Ra &lt;0,02 µm pada bola sendi untuk menekan aus dan retak mikro. [S-4]</p>
+  <h4>Poin bahasan</h4><p>Analisis risiko kontak tepi (edge loading), squeaking/bunyi pada bearing keramik-keramik, dan keharusan inspeksi permukaan cermin Ra kurang dari 0,02 µm pada bola sendi untuk menekan aus dan retak mikro. [S-4]</p>
   <h4>Definisi &amp; notasi</h4><p>Ra (µm); S_f (faktor keamanan kelelahan terhadap beban tubuh puncak).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat fisik yang relevan untuk batas beban desain: bola sendi berdiameter 28 mm vs. 36 mm (mengurangi dislokasi namun mengubah ketebalan dinding soket/liner).</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan: susun tiga persyaratan teknis (kekerasan, Ra, K_Ic) pada desain antarmuka keramik-keramik agar risiko patah akibat impak mikro minimal.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bola sendi alumina/ZTA 36 mm dengan kekasaran permukaan cermin Ra kurang dari 0,02 µm dievaluasi terhadap risiko kontak tepi (edge loading) dan faktor keamanan kelelahan S_f sebelum persetujuan desain mekanik. [S-4] <strong>Latihan:</strong> Susun tiga persyaratan teknis (kekerasan, Ra, K_Ic) pada desain antarmuka keramik-keramik agar risiko patah akibat impak mikro minimal.</p>
   <h4>Batas Cakupan</h4><p>Tidak memberikan saran medis personal, diagnosis, atau pemilihan prosedur operasi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas cakupan etis rekayasa biomedis dengan aplikasi industri di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim produk keramik medis "tidak mungkin patah" dalam seluruh rentang aktivitas pasien tanpa mengomunikasikan batas beban impak.</p>
@@ -1320,7 +1320,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <h4>Poin bahasan</h4><p>Aplikasi Saint-Gobain dan CoorsTek: cincin segel mekanik, bushing/bearing terlumasi fluida proses, nozel desulfurisasi gas buang (FGD), serta dudukan katup tekanan tinggi. [S-6] [S-7] [S-8]</p>
   <h4>Definisi &amp; notasi</h4><p>ΔP (bar tekanan diferensial); v_fluid (m/s kecepatan jet nozel).</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh: pada nozel semprot FGD yang menangani slurry kapur+asam ringan, SSiC mencegah pelebaran lubang akibat erosi sehingga mempertahankan pola semprotan selama bertahun-tahun. [S-7]</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada perendaman 125–300 jam larutan campuran 10% HF + 57% HNO3 (25 °C), Hexoloy SA mencatat kehilangan berat &lt;0,2 mg/cm^2·yr (layak jangka panjang), sedangkan RB-SiC (12% Si bebas) dan WC-6% Co melampaui &gt;1.000 mg/cm^2·yr (hancur dalam hitungan hari) serta Al2O3 99% sebesar 16,0 mg/cm^2·yr. [S-7] <strong>Latihan:</strong> Tentukan kelayakan pakai Hexoloy SA vs. Al2O3 99% untuk katup pompa asam campur HF/HNO3 (kunci: Hexoloy SA direkomendasikan jangka panjang karena &lt;2 mg/cm^2·yr, sedangkan Al2O3 99% berada di kategori kehati-hatian 10–49 mg/cm^2·yr). [S-7]</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada perendaman 125–300 jam larutan campuran 10% HF + 57% HNO3 (25 °C), Hexoloy SA mencatat kehilangan berat kurang dari 0,2 mg/cm^2·yr (layak jangka panjang), sedangkan RB-SiC (12% Si bebas) dan WC-6% Co melampaui lebih dari 1.000 mg/cm^2·yr (hancur dalam hitungan hari) serta Al2O3 99% sebesar 16,0 mg/cm^2·yr. [S-7] <strong>Latihan:</strong> Tentukan kelayakan pakai Hexoloy SA vs. Al2O3 99% untuk katup pompa asam campur HF/HNO3 (kunci: Hexoloy SA direkomendasikan jangka panjang karena kurang dari 2 mg/cm^2·yr, sedangkan Al2O3 99% berada di kategori kehati-hatian 10–49 mg/cm^2·yr). [S-7]</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pemilihan pompa sentrifugal maupun kurva NPSH.</p>
   <h4>Keterkaitan</h4><p>Menerapkan prinsip tribologi dan erosi Bab 15 dalam peralatan putar.</p>
   <h4>Kesalahan umum</h4><p>Memilih bola katup keramik berpresisi tinggi namun memasangnya di dudukan baja yang terkorosi sehingga segel bocor.</p>
@@ -1330,7 +1330,7 @@ Mahasiswa teknik mesin, teknik material, metalurgi, serta insinyur perancangan/p
   <p><strong>Catatan:</strong> Memenuhi persyaratan ultra-bersih, plasma-tahan, dan kontrol resistivitas ruang proses wafer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan peran AD-995/998, Al2O3 PlasmaPure, dan PureSiC CVD dalam etsa, RTP, dan CVD.</p>
-  <h4>Poin bahasan</h4><p>Kemurnian PureSiC >99,9995% (unsur jejak &lt;1 ppm), ketahanan terhadap pembersihan basah HF/HNO3 pekat dan gas HCl suhu tinggi, serta kontrol resistivitas HR (>10^6 Ω·cm) vs. LR (≤0,1 Ω·cm). [S-6] [S-8]</p>
+  <h4>Poin bahasan</h4><p>Kemurnian PureSiC >99,9995% (unsur jejak kurang dari 1 ppm), ketahanan terhadap pembersihan basah HF/HNO3 pekat dan gas HCl suhu tinggi, serta kontrol resistivitas HR (>10^6 Ω·cm) vs. LR (≤0,1 Ω·cm). [S-6] [S-8]</p>
   <h4>Definisi &amp; notasi</h4><p>ppb/ppm (kontaminasi unsur logam jejak); ρ_v (Ω·cm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jelaskan mengapa ring fokus dan susceptor di ruang etsa plasma fluorin menggunakan CVD-SiC atau alumina PlasmaPure agar tidak melepaskan partikel logam yang merusak sirkuit wafer 3 nm. [S-6] [S-8]</p>
   <h4>Contoh &amp; latihan</h4><p>Latihan: bandingkan keunggulan PureSiC CVD (tanpa porositas) dibandingkan SSiC sinter biasa untuk proses pembersihan kimia basah wafer semikonduktor. [S-8]</p>
