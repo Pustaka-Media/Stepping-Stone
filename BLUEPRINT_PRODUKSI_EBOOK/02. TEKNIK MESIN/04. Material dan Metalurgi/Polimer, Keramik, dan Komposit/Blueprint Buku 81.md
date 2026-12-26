@@ -447,7 +447,7 @@
   <h4>Tujuan</h4><p>Menghitung $C_p$ dan $C_{pk}$ dimensi kritis setelah uji IQ, OQ, dan PQ selesai.</p>
   <h4>Poin bahasan</h4><ul><li>Rangkaian kualifikasi: IQ (Installation), OQ (Operational: batas parameter ekstrem), PQ (Performance: kestabilan jangka panjang) (Osswald dkk., 2008)</li><li>Ambang umum industri otomotif/medis: $C_{pk} \ge 1,33$ (stabil) atau $\ge 1,67$ (kritis) (ISO 22514-2)</li><li>Penggunaan 30–100 sampel terukur untuk estimasi awal standar deviasi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$C_{pk} = \min\left(\frac{USL - \bar{x}}{3s},\, \frac{\bar{x} - LSL}{3s}\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur dimensi kritis pada minimal 30 produk dari run kontinu; (2) hitung rata-rata $\bar{x}$ dan standar deviasi sampel $s$; (3) evaluasi jarak ke USL dan LSL; (4) terapkan koreksi cetakan atau parameter bila $C_{pk} di bawah 1,33$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur dimensi kritis pada minimal 30 produk dari run kontinu; (2) hitung rata-rata $\bar{x}$ dan standar deviasi sampel $s$; (3) evaluasi jarak ke USL dan LSL; (4) terapkan koreksi cetakan atau parameter bila $C_{pk}$ di bawah $1,33$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diameter bos target $10,00 \pm 0,10\text{ mm}$ ($LSL=9,90$, $USL=10,10$) dengan $\bar{x}=10,02\text{ mm}$ dan $s=0,020\text{ mm}$ memberi $C_{pk} = \min((10,10-10,02)/0,06,\, (10,02-9,90)/0,06) = \min(1,33,\, 2,00) = 1,33$. Latihan: Hitung $C_{pk}$ baru jika proses digeser sehingga $\bar{x}=10,00\text{ mm}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup dasar statistik validasi proses injeksi; metode SPC penuh dibahas terpisah.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan dari pengaturan injeksi menuju analisis cacat Bab 8 dan Bab 9.</p>
@@ -1304,7 +1304,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengaturan ulang troli alat, quick-coupler air berwarna, dan pra-pemanasan cetakan memangkas waktu ganti cetakan mesin 250 ton dari $75\text{ menit}$ menjadi $24\text{ menit}$, menambah sekitar 1,7 jam kapasitas per hari bila terjadi 2 changeover. Latihan: Sebutkan dua tindakan keselamatan wajib saat mengangkat cetakan dengan derek jembatan.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada aplikasi lantai produksi injeksi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi target Availability pada OEE (Bab 1D).</p>
-  <h4>Kesalahan umum</h4><p>Mulai mengeringkan resin Higroskopis baru sesudah cetakan lama diturunkan sehingga mesin menganggur berjam-jam.</p>
+  <h4>Kesalahan umum</h4><p>Mulai mengeringkan resin higroskopis baru sesudah cetakan lama diturunkan sehingga mesin menganggur berjam-jam.</p>
   </details>
 </details>
 
@@ -1318,7 +1318,7 @@
   <h4>Tujuan</h4><p>Menyusun rencana proses terintegrasi dan batas alarm untuk pencetakan rumah konektor PA6-GF30.</p>
   <h4>Poin bahasan</h4><ul><li>Validasi kadar air pra-cetak di bawah $0,15\%$ (dry-air loader tertutup) (Strong, 2006)</li><li>Verifikasi gaya jepit, volume tembakan, waktu tinggal, dan profil suhu barrel ($250$–$280\text{°C}$)</li><li>Strategi mengatasi warpage akibat orientasi serat kaca dan pencegahan keausan check ring</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Data kasus: $A_{\text{proj}} = 0,030\text{ m}^2$, $P_{\text{cav}} = 40\text{ MPa}$, $SF = 1,15$; shot size $185\text{ cm}^3$; target kadar air $\le 0,15\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan mesin $\ge 160\text{ ton}$ dengan sekrup bimetal; (2) keringkan PA6-GF30 $4\text{ jam}$ pada $80\text{°C}$ ($T_{dp} di bawah -30\text{°C}$); (3) jalankan uji viskositas &amp; gate seal; (4) validasi dimensi setelah kondisioning standar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan mesin $\ge 160\text{ ton}$ dengan sekrup bimetal; (2) keringkan PA6-GF30 $4\text{ jam}$ pada $80\text{°C}$ ($T_{dp}$ di bawah $-30\text{°C}$); (3) jalankan uji viskositas &amp; gate seal; (4) validasi dimensi setelah kondisioning standar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Evaluasi lengkap menunjukkan gaya jepit minimum $140,7\text{ ton-force}$, stroke sekrup $D = 45\text{ mm}$ sebesar $116,3\text{ mm}$, dan $t_{\text{res}} = 80\text{ s}$. Penyamaan suhu cetakan sisi core–cavity pada $85\text{°C}$ mengunci flatness di bawah $0,25\text{ mm}$. Latihan: Analisis dampak jika hopper dryer dimatikan 1 jam sebelum shift berakhir.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus sintetis berbasis praktik industri; toleransi akhir mengikuti gambar teknik pelanggan.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 4, 5, 6, 8, dan 10.</p>
@@ -1342,7 +1342,7 @@
   <p><strong>Catatan:</strong> Menghubungkan pengeringan PET, pencetakan preform injeksi, hingga peniupan ulang ISBM bebas kabut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga titik kegagalan kritis sepanjang rantai proses PET dan mekanisme pencegahannya.</p>
-  <h4>Poin bahasan</h4><ul><li>Kadar air preform wajib di bawah $50\text{ ppm}$ ($0,005\%$) menggunakan desiccant dryer $165\text{°C}$ ($T_{dp} di bawah -40\text{°C}$)</li><li>Pencegahan degradasi asetaldehida (AA) lewat kontrol waktu tinggal dan suhu lelehan serendah mungkin</li><li>Pemanasan ulang preform terkontrol agar orientasi biaxial jernih (Osswald, 2015)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Kadar air preform wajib di bawah $50\text{ ppm}$ ($0,005\%$) menggunakan desiccant dryer $165\text{°C}$ ($T_{dp}$ di bawah $-40\text{°C}$)</li><li>Pencegahan degradasi asetaldehida (AA) lewat kontrol waktu tinggal dan suhu lelehan serendah mungkin</li><li>Pemanasan ulang preform terkontrol agar orientasi biaxial jernih (Osswald, 2015)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Data kasus: Throughput $120\text{ kg/jam}$, hopper PET $565\text{ L}$, batas air $\le 50\text{ ppm}$, suhu preform tiup $95$–$110\text{°C}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur kadar air Karl Fischer di keluaran hopper; (2) pantau nilai IV preform pasca-cetak; (3) petakan suhu zona lampu IR mesin ISBM; (4) uji beban tekan atas (top-load) dan retak dasar botol jadi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Botol PET mengalami retak dasar saat pengujian stress-crack minuman bersoda; investigasi mengungkap titik embun dryer sempat naik ke $-18\text{°C}$ yang menjatuhkan IV dari $0,80$ menjadi $0,69\text{ dL/g}$. Perbaikan desiccant dan isolasi hopper mengembalikan mutu. Latihan: Mengapa menaikkan suhu barrel secara berlebihan pada preform PET memperburuk rasa minuman?</p>
