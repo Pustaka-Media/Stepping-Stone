@@ -27,15 +27,15 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengklasifikasikan armada berdasarkan basis penggunaan (km vs jam mesin) dan memetakan regulasi inspeksi yang berlaku.</p>
   <h4>Poin bahasan</h4>
-  <p>Karakteristik armada angkutan barang (truk kelas sedang/berat), bus penumpang, dan kendaraan niaga ringan (LCV); perbedaan rezim PM berbasis kilometer vs *hour-meter*; kerangka regulasi FMCSA 49 CFR Part 396 untuk angkutan jalan raya komersial dan uji berkala (KIR) sesuai UU No. 22/2009.</p>
+  <p>Karakteristik armada angkutan barang (truk kelas sedang/berat), bus penumpang, dan kendaraan niaga ringan (LCV); perbedaan rezim PM berbasis kilometer vs <em>hour-meter</em>; kerangka regulasi FMCSA 49 CFR Part 396 untuk angkutan jalan raya komersial dan uji berkala (KIR) sesuai UU No. 22/2009.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kendaraan bermotor komersial (CMV); *preventive maintenance* (PM) berbasis jarak $d$ (km) vs berbasis jam operasi $t_{\text{hm}}$ (jam); *gross vehicle weight rating* (GVWR, kg).</p>
+  <p>Kendaraan bermotor komersial (CMV); <em>preventive maintenance</em> (PM) berbasis jarak $d$ (km) vs berbasis jam operasi $t_{\text{hm}}$ (jam); <em>gross vehicle weight rating</em> (GVWR, kg).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah klasifikasi: (1) identifikasi jenis layanan (jalan raya vs *off-highway*); (2) tentukan pemicu interval utama (km tempuh atau rasio idle tinggi); (3) cocokkan dengan kewajiban inspeksi berkala; (4) tetapkan batas pemisahan CMMS.</p>
+  <p>Langkah klasifikasi: (1) identifikasi jenis layanan (jalan raya vs <em>off-highway</em>); (2) tentukan pemicu interval utama (km tempuh atau rasio idle tinggi); (3) cocokkan dengan kewajiban inspeksi berkala; (4) tetapkan batas pemisahan CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada distribusi berisi 40 truk boks dengan jarak rata-rata 90.000 km/tahun dan 8% jam idle memakai PM berbasis km (tiap 15.000 km = 6 kali/tahun). Jika truk beton (*mixer*) bekerja dengan 45% jam idle di proyek, pemicu wajib digeser ke *hour-meter*. Latihan: Hitung jumlah siklus PM/tahun untuk truk rute jarak jauh 144.000 km/tahun pada interval 18.000 km. Jawaban: $144.000 / 18.000 = 8$ siklus/tahun.</p>
+  <p>Armada distribusi berisi 40 truk boks dengan jarak rata-rata 90.000 km/tahun dan 8% jam idle memakai PM berbasis km (tiap 15.000 km = 6 kali/tahun). Jika truk beton (<em>mixer</em>) bekerja dengan 45% jam idle di proyek, pemicu wajib digeser ke <em>hour-meter</em>. Latihan: Hitung jumlah siklus PM/tahun untuk truk rute jarak jauh 144.000 km/tahun pada interval 18.000 km. Jawaban: $144.000 / 18.000 = 8$ siklus/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konstruksi mesin atau pemeliharaan alat berat pekerjaan tanah (milik Buku 79 dan Buku 80), serta tidak mengulas rincian kontrak sewa atau *leasing* armada.</p>
+  <p>Tidak membahas konstruksi mesin atau pemeliharaan alat berat pekerjaan tanah (milik Buku 79 dan Buku 80), serta tidak mengulas rincian kontrak sewa atau <em>leasing</em> armada.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi fondasi klasifikasi aset bagi Bab 2 (strategi PM) dan Bab 4 (dispatch).</p>
   <h4>Kesalahan umum</h4>
@@ -49,9 +49,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memetakan lima simpul rantai nilai perawatan armada dan mengukur titik kebocoran ketersediaan.</p>
   <h4>Poin bahasan</h4>
-  <p>Lima simpul utama: perencanaan PM → penerbitan *work order* (WO) → eksekusi & suku cadang → inspeksi pelepasan (*release-to-service*) → pencatatan umpan balik *odometer* dan KPI *availability*.</p>
+  <p>Lima simpul utama: perencanaan PM → penerbitan <em>work order</em> (WO) → eksekusi & suku cadang → inspeksi pelepasan (<em>release-to-service</em>) → pencatatan umpan balik <em>odometer</em> dan KPI <em>availability</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketersediaan operasional $A_o$ (%); *planned downtime* $T_p$ (jam); *unplanned downtime* $T_u$ (jam); *work order* (WO); *mean time to repair* (MTTR, jam).</p>
+  <p>Ketersediaan operasional $A_o$ (%); <em>planned downtime</em> $T_p$ (jam); <em>unplanned downtime</em> $T_u$ (jam); <em>work order</em> (WO); <em>mean time to repair</em> (MTTR, jam).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Rantai verifikasi ketersediaan: $A_o = \frac{T_{\text{req}} - (T_p + T_u)}{T_{\text{req}}} \times 100\%$, dengan $T_{\text{req}}$ adalah total jam wajib operasi armada. Identifikasi simpul penyumbang terbesar $T_u$ melalui stratifikasi log WO.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -59,9 +59,9 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemrograman perangkat lunak ERP/CMMS maupun desain alur bengkel otomotif berskala pabrik perakitan.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung ke Bab 13 (KPI ketersediaan) dan Bab 14 (perhitungan *downtime*).</p>
+  <p>Terhubung langsung ke Bab 13 (KPI ketersediaan) dan Bab 14 (perhitungan <em>downtime</em>).</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya mengukur *uptime* dari laporan pengemudi tanpa memasukkan waktu tunggu suku cadang dan waktu administrasi pelepasan unit.</p>
+  <p>Hanya mengukur <em>uptime</em> dari laporan pengemudi tanpa memasukkan waktu tunggu suku cadang dan waktu administrasi pelepasan unit.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
   <details>
@@ -71,19 +71,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun pembagian kewenangan yang mencegah pelepasan kendaraan cacat keselamatan ke jalan raya.</p>
   <h4>Poin bahasan</h4>
-  <p>Peran *fleet manager*, *dispatcher*, *lead mechanic*, pengemudi (*pre-trip/post-trip inspection*), dan pengawas suku cadang; mekanisme *stop-work authority* untuk cacat rem, kemudi, dan ban kritis.</p>
+  <p>Peran <em>fleet manager</em>, <em>dispatcher</em>, <em>lead mechanic</em>, pengemudi (<em>pre-trip/post-trip inspection</em>), dan pengawas suku cadang; mekanisme <em>stop-work authority</em> untuk cacat rem, kemudi, dan ban kritis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>RACI (*Responsible, Accountable, Consulted, Informed*); *Driver Vehicle Inspection Report* (DVIR) sesuai FMCSA 49 CFR §396.11.</p>
+  <p>RACI (<em>Responsible, Accountable, Consulted, Informed</em>); <em>Driver Vehicle Inspection Report</em> (DVIR) sesuai FMCSA 49 CFR §396.11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur eskalasi cacat: (1) pengemudi mencatat temuan DVIR saat *post-trip*; (2) *dispatcher* mengunci status unit menjadi *Out-of-Service* (OOS) bila menyangkut keselamatan kritis; (3) mekanik memperbaiki dan menandatangani sertifikasi; (4) *lead mechanic* memverifikasi sebelum status kembali *Ready*.</p>
+  <p>Prosedur eskalasi cacat: (1) pengemudi mencatat temuan DVIR saat <em>post-trip</em>; (2) <em>dispatcher</em> mengunci status unit menjadi <em>Out-of-Service</em> (OOS) bila menyangkut keselamatan kritis; (3) mekanik memperbaiki dan menandatangani sertifikasi; (4) <em>lead mechanic</em> memverifikasi sebelum status kembali <em>Ready</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada armada 30 bus antarkota, 1 unit dilaporkan tekanan udara rem lambat pulih saat *post-trip*. Sesuai 49 CFR §396.7, unit wajib ditahan sebelum keberangkatan pagi. Latihan: Jika 2 dari 30 unit ditahan OOS pada hari yang sama, berapa persen armada terdampak? Jawaban: $(2/30) \times 100\% = 6{,}67\%$.</p>
+  <p>Pada armada 30 bus antarkota, 1 unit dilaporkan tekanan udara rem lambat pulih saat <em>post-trip</em>. Sesuai 49 CFR §396.7, unit wajib ditahan sebelum keberangkatan pagi. Latihan: Jika 2 dari 30 unit ditahan OOS pada hari yang sama, berapa persen armada terdampak? Jawaban: $(2/30) \times 100\% = 6{,}67\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas struktur penggajian, hubungan industrial, maupun teknik negosiasi serikat pekerja pengemudi.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung Bab 4 (koordinasi *dispatch*) dan Bab 10 (DVIR dan inspeksi keselamatan).</p>
+  <p>Mendukung Bab 4 (koordinasi <em>dispatch</em>) dan Bab 10 (DVIR dan inspeksi keselamatan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Memberi kewenangan tunggal kepada *dispatcher* untuk menimpa larangan jalan mekanik demi mengejar ketepatan jadwal pengiriman.</p>
+  <p>Memberi kewenangan tunggal kepada <em>dispatcher</em> untuk menimpa larangan jalan mekanik demi mengejar ketepatan jadwal pengiriman.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
   <details>
@@ -93,11 +93,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan hierarki pengodean komponen armada untuk melacak biaya dan kerusakan berulang secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <p>Struktur taksonomi berbasis sistem kendaraan (mesin, kelistrikan, rem, suspensi, ban, bodi/kabin, *drivetrain*); penggunaan *Vehicle Maintenance Reporting Standards* (VMRS) kode 9-digit (system-assembly-component); pemetaan nomor VIN, nomor lambung, dan ukuran ban sesuai 49 CFR §396.3(b).</p>
+  <p>Struktur taksonomi berbasis sistem kendaraan (mesin, kelistrikan, rem, suspensi, ban, bodi/kabin, <em>drivetrain</em>); penggunaan <em>Vehicle Maintenance Reporting Standards</em> (VMRS) kode 9-digit (system-assembly-component); pemetaan nomor VIN, nomor lambung, dan ukuran ban sesuai 49 CFR §396.3(b).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>VMRS (*Vehicle Maintenance Reporting Standards*); VIN (*Vehicle Identification Number*, 17 karakter); kode kategori kerusakan (*reason for repair*).</p>
+  <p>VMRS (<em>Vehicle Maintenance Reporting Standards</em>); VIN (<em>Vehicle Identification Number</em>, 17 karakter); kode kategori kerusakan (<em>reason for repair</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur standardisasi katalog: (1) kunci nomor lambung unik untuk setiap unit; (2) petakan tiap WO minimal ke 3 digit kode sistem VMRS; (3) wajibkan kode *cause* (keausan normal, kecelakaan, kelalaian PM) pada setiap penutupan WO.</p>
+  <p>Prosedur standardisasi katalog: (1) kunci nomor lambung unik untuk setiap unit; (2) petakan tiap WO minimal ke 3 digit kode sistem VMRS; (3) wajibkan kode <em>cause</em> (keausan normal, kecelakaan, kelalaian PM) pada setiap penutupan WO.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Armada mencatat 120 WO dalam satu kuartal, di mana 36 WO berkode sistem `013` (rem). Proporsi gangguan sistem rem adalah $36/120 = 30{,}0\%$. Latihan: Jika biaya total 36 WO tersebut Rp 54.000.000, berapa biaya rata-rata per WO rem? Jawaban: Rp 54.000.000 / 36 = Rp 1.500.000.</p>
   <h4>Batas Cakupan</h4>
@@ -121,7 +121,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Audit kepatuhan 4 langkah: (1) periksa kelengkapan berkas unit (§396.3(b)); (2) cocokkan masa berlaku inspeksi tahunan dan uji KIR; (3) verifikasi sertifikasi perbaikan temuan DVIR; (4) simpan arsip fisik/digital minimal 14 bulan untuk inspeksi berkala.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada 25 truk wajib menjalani uji KIR 2 kali per tahun di Indonesia, sehingga total jadwal uji berkala adalah $25 \times 2 = 50$ pengujian/tahun. Latihan: Jika 1 pengujian rata-rata menghabiskan 4 jam waktu tidak beroperasi, berapa total jam *planned downtime* uji KIR setahun? Jawaban: $50 \times 4 = 200$ jam/tahun.</p>
+  <p>Armada 25 truk wajib menjalani uji KIR 2 kali per tahun di Indonesia, sehingga total jadwal uji berkala adalah $25 \times 2 = 50$ pengujian/tahun. Latihan: Jika 1 pengujian rata-rata menghabiskan 4 jam waktu tidak beroperasi, berapa total jam <em>planned downtime</em> uji KIR setahun? Jawaban: $50 \times 4 = 200$ jam/tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas interpretasi hukum sengketa kecelakaan lalu lintas atau sertifikasi manufaktur komponen OEM.</p>
   <h4>Keterkaitan</h4>
@@ -142,7 +142,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun paket PM-A hingga PM-D dengan interval bersarang yang tidak tumpang tindih.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembagian lingkup: PM-A (keselamatan, pelumasan sasis, cairan, tekanan ban); PM-B (ganti oli mesin, filter oli/bahan bakar, setel rem); PM-C (filter udara, oli transmisi/gardan, inspeksi suspensi mendalam); PM-D (*overhaul* minor, pendingin, *drivetrain* utama).</p>
+  <p>Pembagian lingkup: PM-A (keselamatan, pelumasan sasis, cairan, tekanan ban); PM-B (ganti oli mesin, filter oli/bahan bakar, setel rem); PM-C (filter udara, oli transmisi/gardan, inspeksi suspensi mendalam); PM-D (<em>overhaul</em> minor, pendingin, <em>drivetrain</em> utama).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Interval dasar $I_A$ (km); kelipatan paket $k_B, k_C, k_D$; rasio cakupan PM.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -150,23 +150,23 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Truk berjarak tempuh 120.000 km/tahun dengan skema $I_A=10.000$, $I_B=20.000$, $I_C=40.000$, $I_D=120.000$ km menjalani: 1 PM-D (120k), 2 PM-C (40k, 80k), 3 PM-B (20k, 60k, 100k), dan 6 PM-A (10k, 30k, 50k, 70k, 90k, 110k). Total kunjungan servis = $1+2+3+6 = 12$ kali/tahun. Latihan: Hitung jumlah kunjungan PM-A murni bila interval $I_A=15.000$ km dan $I_B=30.000$ km dalam 120.000 km/tahun. Jawaban: 4 kali PM-A (15k, 45k, 75k, 105k).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan torsi pengencangan komponen internal transmisi/gardan (milik Buku 77) atau prosedur *overhaul* mesin alat berat (Buku 79).</p>
+  <p>Tidak menguraikan torsi pengencangan komponen internal transmisi/gardan (milik Buku 77) atau prosedur <em>overhaul</em> mesin alat berat (Buku 79).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi acuan langsung bagi Bab 3 (penjadwalan CMMS) dan Bab 12 (anggaran biaya PM).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjalankan PM-A terpisah di minggu yang sama dengan PM-B sehingga menimbulkan kunjungan bengkel ganda dan *downtime* ekstra.</p>
+  <p>Menjalankan PM-A terpisah di minggu yang sama dengan PM-B sehingga menimbulkan kunjungan bengkel ganda dan <em>downtime</em> ekstra.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
   <details>
   <summary><h3>B. Penentuan interval PM berbasis kilometer vs jam mesin (idle factor)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi penyesuaian interval oli dan servis ketika kendaraan mengalami kemacetan perkotaan atau beban *idle* tinggi.</p>
+  <p><strong>Catatan:</strong> Mengkuantifikasi penyesuaian interval oli dan servis ketika kendaraan mengalami kemacetan perkotaan atau beban <em>idle</em> tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengonversi jam mesin menjadi jarak ekuivalen untuk menentukan pemicu servis yang konservatif dan akurat.</p>
   <h4>Poin bahasan</h4>
-  <p>Fenomena keausan termal dan kontaminasi bahan bakar saat *idle*; aturan praktis konversi 1 jam *idle* setara beban jarak jalan raya; metode *whichever comes first* (km atau hari kalender atau jam mesin).</p>
+  <p>Fenomena keausan termal dan kontaminasi bahan bakar saat <em>idle</em>; aturan praktis konversi 1 jam <em>idle</em> setara beban jarak jalan raya; metode <em>whichever comes first</em> (km atau hari kalender atau jam mesin).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tempuh aktual $d$ (km); jam *idle* $t_{\text{idle}}$ (jam); faktor ekuivalensi $k_{\text{idle}}$ (km/jam, tipikal 25–40 km/jam untuk truk diesel jalan raya); jarak ekuivalen $d_{\text{eq}}$ (km).</p>
+  <p>Jarak tempuh aktual $d$ (km); jam <em>idle</em> $t_{\text{idle}}$ (jam); faktor ekuivalensi $k_{\text{idle}}$ (km/jam, tipikal 25–40 km/jam untuk truk diesel jalan raya); jarak ekuivalen $d_{\text{eq}}$ (km).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung jarak ekuivalen: $d_{\text{eq}} = d + k_{\text{idle}} \cdot t_{\text{idle}}$. Bandingkan $d_{\text{eq}}$ terhadap batas interval PM-B pabrikan; picu servis saat nilai pertama (km, jam, atau bulan) tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -174,9 +174,9 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kimia aditif pelumas atau uji laboratorium tribologi rinci (ranah perawatan prediktif di Buku 32–41).</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan Bab 6 (pemanfaatan *odometer* dan jam mesin dari telematika).</p>
+  <p>Terkait dengan Bab 6 (pemanfaatan <em>odometer</em> dan jam mesin dari telematika).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menunda penggantian oli hanya karena angka *odometer* rendah meski mesin beroperasi berjam-jam saat antre bongkar muat.</p>
+  <p>Menunda penggantian oli hanya karena angka <em>odometer</em> rendah meski mesin beroperasi berjam-jam saat antre bongkar muat.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
   <details>
@@ -184,9 +184,9 @@
   <p><strong>Catatan:</strong> Menyesuaikan jadwal perawatan berdasarkan kondisi geografis, beban angkut, debu, dan kemiringan rute.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan faktor koreksi (*severity factor*) yang terukur untuk sub-armada di rute ekstrem.</p>
+  <p>Pembaca mampu menetapkan faktor koreksi (<em>severity factor</em>) yang terukur untuk sub-armada di rute ekstrem.</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga kelas siklus tugas (*duty cycle*): ringan/jalan tol datar, sedang/campuran antar-kota, berat/tanjakan, muatan penuh konstan, debu tinggi, atau suhu ambien ekstrem (>35 °C); dampaknya terhadap filter udara, oli mesin, dan kampas rem.</p>
+  <p>Tiga kelas siklus tugas (<em>duty cycle</em>): ringan/jalan tol datar, sedang/campuran antar-kota, berat/tanjakan, muatan penuh konstan, debu tinggi, atau suhu ambien ekstrem (>35 °C); dampaknya terhadap filter udara, oli mesin, dan kampas rem.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Interval nominal $I_{\text{nom}}$ (km); faktor keparahan $f_s \in (0{,}5; 1{,}0]$; interval terkoreksi $I_{\text{adj}}$ (km).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -196,7 +196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain struktur rangka jalan raya atau perhitungan traksi tanjakan kendaraan (milik Buku 74–77).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi masukan langsung untuk Bab 3 (penjadwalan *staggered*) dan Bab 11 (variasi biaya per km antar-rute).</p>
+  <p>Menjadi masukan langsung untuk Bab 3 (penjadwalan <em>staggered</em>) dan Bab 11 (variasi biaya per km antar-rute).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan satu interval seragam untuk armada jalan tol dan armada rute tambang berdebu tanpa koreksi keparahan.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
@@ -208,11 +208,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengidentifikasi komponen kritis yang wajib dijadwalkan berdasarkan kalender meskipun target kilometer belum tercapai.</p>
   <h4>Poin bahasan</h4>
-  <p>Degradasi elastomer ban dan selang rem akibat ozon/UV; penyerapan uap air oleh minyak rem DOT-3/DOT-4; penurunan kapasitas baterai 12V/24V saat kendaraan jarang beroperasi; penggantian pengering udara (*air dryer*) sistem rem angin.</p>
+  <p>Degradasi elastomer ban dan selang rem akibat ozon/UV; penyerapan uap air oleh minyak rem DOT-3/DOT-4; penurunan kapasitas baterai 12V/24V saat kendaraan jarang beroperasi; penggantian pengering udara (<em>air dryer</em>) sistem rem angin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas kalender $t_{\text{cal}}$ (bulan); *minimum mileage threshold*; usia simpan maksimum ban komersial.</p>
+  <p>Batas kalender $t_{\text{cal}}$ (bulan); <em>minimum mileage threshold</em>; usia simpan maksimum ban komersial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan aturan logika `OR`: picu servis bila `(km_since_last >= I_adj) OR (months_since_last >= t_cal)`. Audit daftar kendaraan *low-mileage* (<2.000 km/bulan) tiap akhir triwulan.</p>
+  <p>Gunakan aturan logika `OR`: picu servis bila `(km_since_last >= I_adj) OR (months_since_last >= t_cal)`. Audit daftar kendaraan <em>low-mileage</em> (<2.000 km/bulan) tiap akhir triwulan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah truk tangki cadangan hanya menempuh 4.800 km/tahun. Bila batas oli mesin adalah 15.000 km atau 6 bulan, maka dalam 1 tahun wajib dilakukan 2 kali penggantian oli berdasarkan waktu, bukan menunggu 3 tahun untuk mencapai 15.000 km. Latihan: Berapa kali penggantian minyak rem dilakukan dalam 6 tahun jika batas kalendernya 24 bulan? Jawaban: $6 \times 12 / 24 = 3$ kali.</p>
   <h4>Batas Cakupan</h4>
@@ -228,21 +228,21 @@
   <p><strong>Catatan:</strong> Menetapkan toleransi batas awal dan akhir pelaksanaan PM agar penjadwalan fleksibel tanpa meningkatkan risiko kegagalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung persentase *PM Compliance* secara ketat menggunakan jendela toleransi $\pm 10\%$.</p>
+  <p>Pembaca mampu menghitung persentase <em>PM Compliance</em> secara ketat menggunakan jendela toleransi $\pm 10\%$.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *PM window* (biasanya $\pm 10\%$ dari interval atau $\pm 7$ hari kalender); pemisahan *on-time*, *early*, dan *overdue*; efek *overdue PM* terhadap validitas garansi pabrikan dan tingkat kerusakan jalan raya.</p>
+  <p>Definisi <em>PM window</em> (biasanya $\pm 10\%$ dari interval atau $\pm 7$ hari kalender); pemisahan <em>on-time</em>, <em>early</em>, dan <em>overdue</em>; efek <em>overdue PM</em> terhadap validitas garansi pabrikan dan tingkat kerusakan jalan raya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Interval servis $I$; toleransi bawah $0{,}9 I$; toleransi atas $1{,}1 I$; *PM Compliance* ($C_{\text{PM}}$, %).</p>
+  <p>Interval servis $I$; toleransi bawah $0{,}9 I$; toleransi atas $1{,}1 I$; <em>PM Compliance</em> ($C_{\text{PM}}$, %).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $C_{\text{PM}} = \frac{N_{\text{on-time}}}{N_{\text{total PM}}} \times 100\%$. Setiap unit yang melebihi $1{,}1 I$ otomatis dikategorikan *overdue* dan diberi prioritas masuk bengkel pada rotasi berikutnya.</p>
+  <p>Hitung $C_{\text{PM}} = \frac{N_{\text{on-time}}}{N_{\text{total PM}}} \times 100\%$. Setiap unit yang melebihi $1{,}1 I$ otomatis dikategorikan <em>overdue</em> dan diberi prioritas masuk bengkel pada rotasi berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk interval PM-B 20.000 km, jendela toleransi $\pm 10\%$ adalah 18.000–22.000 km. Dari 50 WO PM-B bulan ini, 44 diselesaikan di rentang 18.000–22.000 km, 3 dilakukan di bawah 18.000 km, dan 3 melewati 22.000 km. Maka $C_{\text{PM}} = (44/50) \times 100\% = 88{,}0\%$. Latihan: Jika 2 WO yang *overdue* berhasil ditarik masuk ke jendela tepat waktu, berapa $C_{\text{PM}}$ baru? Jawaban: $(46/50) \times 100\% = 92{,}0\%$.</p>
+  <p>Untuk interval PM-B 20.000 km, jendela toleransi $\pm 10\%$ adalah 18.000–22.000 km. Dari 50 WO PM-B bulan ini, 44 diselesaikan di rentang 18.000–22.000 km, 3 dilakukan di bawah 18.000 km, dan 3 melewati 22.000 km. Maka $C_{\text{PM}} = (44/50) \times 100\% = 88{,}0\%$. Latihan: Jika 2 WO yang <em>overdue</em> berhasil ditarik masuk ke jendela tepat waktu, berapa $C_{\text{PM}}$ baru? Jawaban: $(46/50) \times 100\% = 92{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas negosiasi klaim garansi OEM secara hukum.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi KPI utama pada dasbor eksekutif Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan servis yang terlambat 5.000 km sebagai "selesai" dalam laporan bulanan sehingga *PM Compliance* tampak palsu mendekati 100%.</p>
+  <p>Memasukkan servis yang terlambat 5.000 km sebagai "selesai" dalam laporan bulanan sehingga <em>PM Compliance</em> tampak palsu mendekati 100%.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
   <details>
@@ -252,9 +252,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi apakah suatu interval PM perlu diperpanjang, dipertahankan, atau diperpendek berbasis bukti kegagalan.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan PM (*time/mileage-based*) dan *condition-based maintenance* (CBM) tingkat operasional armada; penggunaan sampel oli berkala sebagai validasi perpanjangan interval oli; ambang keputusan perubahan interval berbasis data minimal 12 bulan.</p>
+  <p>Perbedaan PM (<em>time/mileage-based</em>) dan <em>condition-based maintenance</em> (CBM) tingkat operasional armada; penggunaan sampel oli berkala sebagai validasi perpanjangan interval oli; ambang keputusan perubahan interval berbasis data minimal 12 bulan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkat kegagalan antara PM $\lambda_{\text{PM}}$ (kejadian per 100.000 km); *PM yield* (jumlah cacat ditemukan saat PM vs saat mogok di jalan).</p>
+  <p>Tingkat kegagalan antara PM $\lambda_{\text{PM}}$ (kejadian per 100.000 km); <em>PM yield</em> (jumlah cacat ditemukan saat PM vs saat mogok di jalan).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika lebih dari 20% kerusakan mendadak terjadi pada rentang 75–95% interval PM, perpendek interval sebesar 10–15%. Jika kondisi komponen secara konsisten masih memiliki sisa umur $>40\%$ dengan $\lambda_{\text{PM}} \approx 0$, uji coba perpanjangan 10% pada sampel 10% armada.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -271,15 +271,15 @@
 
 <details>
 <summary><h2>Bab 3: Perencanaan Kapasitas Bengkel, Penjadwalan Staggered, dan Backlog</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengonversi rencana PM menjadi jadwal kerja mingguan bengkel yang seimbang terhadap kapasitas mekanik, jumlah *bay*, dan suku cadang.</p>
+<p><strong>Catatan:</strong> Bab ini mengonversi rencana PM menjadi jadwal kerja mingguan bengkel yang seimbang terhadap kapasitas mekanik, jumlah <em>bay</em>, dan suku cadang.</p>
   <details>
   <summary><h3>A. Perhitungan beban kerja PM tahunan dan kebutuhan jam teknisi (FTE)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung total *wrench hours* tahunan yang diperlukan untuk seluruh armada dan jumlah mekanik efektif.</p>
+  <p><strong>Catatan:</strong> Menghitung total <em>wrench hours</em> tahunan yang diperlukan untuk seluruh armada dan jumlah mekanik efektif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kebutuhan jumlah teknisi *full-time equivalent* (FTE) berdasarkan jarak tempuh tahunan armada dan jam produktif.</p>
+  <p>Pembaca mampu menghitung kebutuhan jumlah teknisi <em>full-time equivalent</em> (FTE) berdasarkan jarak tempuh tahunan armada dan jam produktif.</p>
   <h4>Poin bahasan</h4>
-  <p>Estimasi *Standard Repair Time* (SRT) per paket PM-A/B/C/D; alokasi jam kerja korektif (*unscheduled work*); perhitungan rasio pemanfaatan mekanik (*wrench time* efektif, umumnya 70–80% dari jam bayar).</p>
+  <p>Estimasi <em>Standard Repair Time</em> (SRT) per paket PM-A/B/C/D; alokasi jam kerja korektif (<em>unscheduled work</em>); perhitungan rasio pemanfaatan mekanik (<em>wrench time</em> efektif, umumnya 70–80% dari jam bayar).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total jam PM tahunan $H_{\text{PM}}$; porsi jam korektif $p_c$; jam kerja tersedia per FTE/tahun $H_{\text{FTE}}$ (misal 1.600–1.750 jam produktif).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -287,9 +287,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Armada 50 truk menghasilkan kebutuhan $H_{\text{PM}} = 2.400$ jam/tahun. Dengan porsi kerja korektif $p_c = 0{,}40$ (40% dari total jam), maka $H_{\text{tot}} = 2.400 / 0{,}60 = 4.000$ jam/tahun. Jika $H_{\text{FTE}} = 1.600$ jam produktif/teknisi/tahun, dibutuhkan $\text{FTE} = 4.000 / 1.600 = 2{,}5 \rightarrow 3$ teknisi. Latihan: Bila $p_c$ berhasil ditekan ke 25%, berapa $H_{\text{tot}}$ baru? Jawaban: $2.400 / 0{,}75 = 3.200$ jam/tahun (2 teknisi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas ergonomi ruang bengkel atau desain konstruksi gedung *workshop*.</p>
+  <p>Tidak membahas ergonomi ruang bengkel atau desain konstruksi gedung <em>workshop</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari perencanaan kapasitas *bay* di Bab 3.B dan penganggaran tenaga kerja di Bab 12.</p>
+  <p>Mendasari perencanaan kapasitas <em>bay</em> di Bab 3.B dan penganggaran tenaga kerja di Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi total jam kerja dengan 2.080 jam bayar kotor per tahun tanpa mengurangi waktu cuti, pelatihan, dan jeda administrasi.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
@@ -299,19 +299,19 @@
   <p><strong>Catatan:</strong> Mendistribusikan jatuh tempo PM armada agar tidak menumpuk pada akhir bulan atau awal kuartal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat merancang jadwal *staggered* mingguan yang menjaga okupansi *bay* bengkel stabil sepanjang tahun.</p>
+  <p>Pembaca dapat merancang jadwal <em>staggered</em> mingguan yang menjaga okupansi <em>bay</em> bengkel stabil sepanjang tahun.</p>
   <h4>Poin bahasan</h4>
-  <p>Masalah *clumping* akibat pembelian armada serentak (*batch acquisition*); teknik pergeseran fase (*phase shifting*) dengan menarik maju 5–10% jadwal PM pertama; penentuan kapasitas maksimum *bay* harian.</p>
+  <p>Masalah <em>clumping</em> akibat pembelian armada serentak (<em>batch acquisition</em>); teknik pergeseran fase (<em>phase shifting</em>) dengan menarik maju 5–10% jadwal PM pertama; penentuan kapasitas maksimum <em>bay</em> harian.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah kendaraan $N$; frekuensi PM/tahun $f$; beban rata-rata mingguan $L_w = (N \cdot f) / 52$ (kunjungan/minggu).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung beban rata-rata mingguan dan tetapkan batas atas mingguan $L_{\text{max}} = \lceil 1{,}2 L_w \rceil$. Bagi armada ke dalam kohort mingguan berdasarkan digit terakhir nomor lambung atau tanggal jatuh tempo digeser maju bertahap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebanyak 52 truk masing-masing memerlukan 6 kali PM/tahun ($N \cdot f = 312$ kunjungan/tahun). Beban rata-rata merata adalah $L_w = 312 / 52 = 6$ kunjungan/minggu. Dengan penjadwalan *staggered*, bengkel cukup menyiapkan kapasitas 1 unit per hari kerja (6 hari/minggu). Latihan: Jika 24 unit dibeli bersamaan pada Januari dengan interval 2 bulan, berapa puncak kunjungan bila tidak digeser? Jawaban: 24 unit serentak setiap 2 bulan.</p>
+  <p>Sebanyak 52 truk masing-masing memerlukan 6 kali PM/tahun ($N \cdot f = 312$ kunjungan/tahun). Beban rata-rata merata adalah $L_w = 312 / 52 = 6$ kunjungan/minggu. Dengan penjadwalan <em>staggered</em>, bengkel cukup menyiapkan kapasitas 1 unit per hari kerja (6 hari/minggu). Latihan: Jika 24 unit dibeli bersamaan pada Januari dengan interval 2 bulan, berapa puncak kunjungan bila tidak digeser? Jawaban: 24 unit serentak setiap 2 bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma optimasi *job-shop scheduling* berbasis kecerdasan buatan tingkat lanjut.</p>
+  <p>Tidak membahas algoritma optimasi <em>job-shop scheduling</em> berbasis kecerdasan buatan tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Berdampak langsung pada stabilitas kesiapan armada untuk *dispatch* di Bab 4.</p>
+  <p>Berdampak langsung pada stabilitas kesiapan armada untuk <em>dispatch</em> di Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda servis unit untuk mengurai antrean alih-alih menarik maju jadwal unit yang siap lebih awal.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
@@ -321,43 +321,43 @@
   <p><strong>Catatan:</strong> Memisahkan tunggakan kerja terencana yang sehat dari penumpukan WO kritis yang mengancam keselamatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung *ready-to-schedule backlog* dalam satuan minggu-teknisi dan menetapkan prioritas eksekusi.</p>
+  <p>Pembaca mampu menghitung <em>ready-to-schedule backlog</em> dalam satuan minggu-teknisi dan menetapkan prioritas eksekusi.</p>
   <h4>Poin bahasan</h4>
-  <p>Klasifikasi prioritas WO (P1: keselamatan/mogok darurat; P2: risiko *downtime* <7 hari; P3: korektif terencana <30 hari; P4: kosmetik/peningkatan); perbedaan *total backlog* dan *ready backlog* (suku cadang tersedia).</p>
+  <p>Klasifikasi prioritas WO (P1: keselamatan/mogok darurat; P2: risiko <em>downtime</em> <7 hari; P3: korektif terencana <30 hari; P4: kosmetik/peningkatan); perbedaan <em>total backlog</em> dan <em>ready backlog</em> (suku cadang tersedia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Total jam *ready backlog* $H_{\text{bl}}$ (jam); kapasitas bersih mingguan tim $C_w$ (jam/minggu); *backlog weeks* $B_w = H_{\text{bl}} / C_w$.</p>
+  <p>Total jam <em>ready backlog</em> $H_{\text{bl}}$ (jam); kapasitas bersih mingguan tim $C_w$ (jam/minggu); <em>backlog weeks</em> $B_w = H_{\text{bl}} / C_w$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $B_w = H_{\text{bl}} / C_w$. Rentang sehat manajemen pemeliharaan umumnya 2–4 minggu kerja *ready backlog*; bila $<1{,}5$ minggu risiko *idle* mekanik meningkat, bila $>6$ minggu kapasitas kurang atau perencanaan macet.</p>
+  <p>Hitung $B_w = H_{\text{bl}} / C_w$. Rentang sehat manajemen pemeliharaan umumnya 2–4 minggu kerja <em>ready backlog</em>; bila $<1{,}5$ minggu risiko <em>idle</em> mekanik meningkat, bila $>6$ minggu kapasitas kurang atau perencanaan macet.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim 4 teknisi menyediakan $C_w = 4 \times 32 = 128$ jam produktif/minggu. Total *ready backlog* P2–P4 saat ini adalah $H_{\text{bl}} = 384$ jam. Maka $B_w = 384 / 128 = 3{,}0$ minggu (sehat). Latihan: Jika 128 jam dari backlog tersebut ternyata belum tersedia suku cadangnya, berapa *ready backlog* yang sebenarnya? Jawaban: $(384 - 128) / 128 = 2{,}0$ minggu.</p>
+  <p>Tim 4 teknisi menyediakan $C_w = 4 \times 32 = 128$ jam produktif/minggu. Total <em>ready backlog</em> P2–P4 saat ini adalah $H_{\text{bl}} = 384$ jam. Maka $B_w = 384 / 128 = 3{,}0$ minggu (sehat). Latihan: Jika 128 jam dari backlog tersebut ternyata belum tersedia suku cadangnya, berapa <em>ready backlog</em> yang sebenarnya? Jawaban: $(384 - 128) / 128 = 2{,}0$ minggu.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manajemen stok gudang rinci atau rumus EOQ.</p>
   <h4>Keterkaitan</h4>
-  <p>Berhubungan dengan Bab 4 (*dispatch* unit dengan *backlog* P3/P4 yang aman).</p>
+  <p>Berhubungan dengan Bab 4 (<em>dispatch</em> unit dengan <em>backlog</em> P3/P4 yang aman).</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan pekerjaan yang masih menunggu suku cadang impor ke dalam jadwal harian mekanik.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
   <summary><h3>D. Kesiapan suku cadang (kitting) untuk meminimalkan waktu servis di bay</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan penyiapan paket suku cadang sebelum unit masuk bengkel guna memangkas waktu tunggu di dalam *bay*.</p>
+  <p><strong>Catatan:</strong> Menerapkan penyiapan paket suku cadang sebelum unit masuk bengkel guna memangkas waktu tunggu di dalam <em>bay</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mengkuantifikasi penghematan waktu *downtime* armada akibat penerapan *PM kitting*.</p>
+  <p>Pembaca dapat mengkuantifikasi penghematan waktu <em>downtime</em> armada akibat penerapan <em>PM kitting</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *kitting* filter/oli/seal 48 jam sebelum jadwal PM; pemisahan *fast-moving parts* dari suku cadang lambat; pengukuran *parts wait time* sebagai komponen MTTR.</p>
+  <p>Konsep <em>kitting</em> filter/oli/seal 48 jam sebelum jadwal PM; pemisahan <em>fast-moving parts</em> dari suku cadang lambat; pengukuran <em>parts wait time</em> sebagai komponen MTTR.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu servis tanpa *kitting* $t_{\text{no-kit}}$ (jam); waktu tunggu gudang $t_{\text{wait}}$ (jam); waktu servis dengan *kitting* $t_{\text{kit}}$ (jam).</p>
+  <p>Waktu servis tanpa <em>kitting</em> $t_{\text{no-kit}}$ (jam); waktu tunggu gudang $t_{\text{wait}}$ (jam); waktu servis dengan <em>kitting</em> $t_{\text{kit}}$ (jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung penghematan jam *bay* per siklus: $\Delta t = t_{\text{wait}}$. Kalikan dengan jumlah kunjungan PM tahunan untuk memperoleh jam operasional armada yang dipulihkan.</p>
+  <p>Hitung penghematan jam <em>bay</em> per siklus: $\Delta t = t_{\text{wait}}$. Kalikan dengan jumlah kunjungan PM tahunan untuk memperoleh jam operasional armada yang dipulihkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rata-rata teknisi kehilangan $t_{\text{wait}} = 0{,}75$ jam/WO berjalan bolak-balik ke gudang saat PM. Pada 300 kunjungan PM/tahun, kehilangan mencapai $300 \times 0{,}75 = 225$ jam/tahun. Dengan tarif biaya peluang armada Rp 250.000/jam, nilai pemulihan *kitting* mencapai Rp 56.250.000/tahun. Latihan: Jika waktu tunggu turun 80% berkat *kitting*, berapa jam yang masih terpakai untuk urusan gudang? Jawaban: $225 \times 0{,}20 = 45$ jam/tahun.</p>
+  <p>Rata-rata teknisi kehilangan $t_{\text{wait}} = 0{,}75$ jam/WO berjalan bolak-balik ke gudang saat PM. Pada 300 kunjungan PM/tahun, kehilangan mencapai $300 \times 0{,}75 = 225$ jam/tahun. Dengan tarif biaya peluang armada Rp 250.000/jam, nilai pemulihan <em>kitting</em> mencapai Rp 56.250.000/tahun. Latihan: Jika waktu tunggu turun 80% berkat <em>kitting</em>, berapa jam yang masih terpakai untuk urusan gudang? Jawaban: $225 \times 0{,}20 = 45$ jam/tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas tata letak rak gudang atau sistem pemindaian RFID tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
   <p>Menopang penurunan MTTR pada Bab 13 dan efisiensi biaya tenaga kerja di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menempatkan kendaraan di *bay* hidrolik terlebih dahulu baru memeriksa ketersediaan filter dan seal di gudang.</p>
+  <p>Menempatkan kendaraan di <em>bay</em> hidrolik terlebih dahulu baru memeriksa ketersediaan filter dan seal di gudang.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
@@ -365,48 +365,48 @@
   <p><strong>Catatan:</strong> Menyusun kriteria keputusan teknis dan finansial untuk menentukan pekerjaan yang dikerjakan sendiri atau dialihdayakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan biaya *in-house* dan *outsourced* per pekerjaan menggunakan titik impas jam tahunan.</p>
+  <p>Pembaca mampu membandingkan biaya <em>in-house</em> dan <em>outsourced</em> per pekerjaan menggunakan titik impas jam tahunan.</p>
   <h4>Poin bahasan</h4>
-  <p>Faktor penentu: frekuensi pekerjaan, investasi alat khusus (kalibrasi injektor, *wheel alignment* berat), jarak tempuh *deadhead* ke bengkel luar, dan SLA waktu selesai; risiko kontrol mutu pihak ketiga.</p>
+  <p>Faktor penentu: frekuensi pekerjaan, investasi alat khusus (kalibrasi injektor, <em>wheel alignment</em> berat), jarak tempuh <em>deadhead</em> ke bengkel luar, dan SLA waktu selesai; risiko kontrol mutu pihak ketiga.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya tetap peralatan tahunan $C_f$ (Rp/tahun); biaya variabel internal per pekerjaan $c_{\text{in}}$; tarif bengkel luar per pekerjaan $c_{\text{out}}$; volume impas $Q_{\text{BE}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung titik impas volume pekerjaan: $Q_{\text{BE}} = \frac{C_f}{c_{\text{out}} - c_{\text{in}}}$ dengan syarat $c_{\text{out}} > c_{\text{in}}$. Pekerjaan dengan volume tahunan $< Q_{\text{BE}}$ lebih ekonomis dialihdayakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Investasi mesin *spooring/alignment* truk menimbulkan biaya tetap $C_f = \text{Rp } 120.000.000$/tahun. Biaya internal per unit $c_{\text{in}} = \text{Rp } 150.000$ sedangkan tarif bengkel luar $c_{\text{out}} = \text{Rp } 450.000$. Titik impas: $Q_{\text{BE}} = \frac{120.000.000}{450.000 - 150.000} = 400$ pekerjaan/tahun. Latihan: Jika armada hanya memerlukan 220 pekerjaan/tahun, opsi mana yang lebih murah dan berapa selisihnya? Jawaban: *Outsource* lebih murah. Total *outsource* Rp 99.000.000 vs *in-house* Rp 153.000.000 (selisih Rp 54.000.000/tahun).</p>
+  <p>Investasi mesin <em>spooring/alignment</em> truk menimbulkan biaya tetap $C_f = \text{Rp } 120.000.000$/tahun. Biaya internal per unit $c_{\text{in}} = \text{Rp } 150.000$ sedangkan tarif bengkel luar $c_{\text{out}} = \text{Rp } 450.000$. Titik impas: $Q_{\text{BE}} = \frac{120.000.000}{450.000 - 150.000} = 400$ pekerjaan/tahun. Latihan: Jika armada hanya memerlukan 220 pekerjaan/tahun, opsi mana yang lebih murah dan berapa selisihnya? Jawaban: <em>Outsource</em> lebih murah. Total <em>outsource</em> Rp 99.000.000 vs <em>in-house</em> Rp 153.000.000 (selisih Rp 54.000.000/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyusunan klausul hukum kontrak SLA vendor secara rinci.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi analisis struktur biaya bengkel pada Bab 11 dan Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan biaya bahan bakar dan jam kerja pengemudi (*deadhead cost*) saat mengantar truk ke bengkel eksternal.</p>
+  <p>Mengabaikan biaya bahan bakar dan jam kerja pengemudi (<em>deadhead cost</em>) saat mengantar truk ke bengkel eksternal.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Dispatch dan Koordinasi Operasi dengan Jadwal Perawatan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan penugasan rute kendaraan (*dispatch*) dengan jendela perawatan sehingga target pengiriman dan kelaikan jalan tidak saling berbenturan.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan penugasan rute kendaraan (<em>dispatch</em>) dengan jendela perawatan sehingga target pengiriman dan kelaikan jalan tidak saling berbenturan.</p>
   <details>
   <summary><h3>A. Sinkronisasi window PM dengan siklus dispatch dan jadwal rute</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan sistem penugasan harian *dispatcher* dengan jadwal jatuh tempo PM dari tim pemeliharaan.</p>
+  <p><strong>Catatan:</strong> Menghubungkan sistem penugasan harian <em>dispatcher</em> dengan jadwal jatuh tempo PM dari tim pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang alur *handoff* 72 jam antara bengkel dan *dispatch* agar unit tiba di depot sesuai jadwal servis.</p>
+  <p>Pembaca mampu merancang alur <em>handoff</em> 72 jam antara bengkel dan <em>dispatch</em> agar unit tiba di depot sesuai jadwal servis.</p>
   <h4>Poin bahasan</h4>
-  <p>Protokol pemberitahuan H-7 (proyeksi jarak), H-3 (kunci rute pendek), dan H-0 (penyerahan kunci ke bengkel); penempatan unit *return-to-base* sebelum melewati batas atas *PM window*.</p>
+  <p>Protokol pemberitahuan H-7 (proyeksi jarak), H-3 (kunci rute pendek), dan H-0 (penyerahan kunci ke bengkel); penempatan unit <em>return-to-base</em> sebelum melewati batas atas <em>PM window</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak tersisa menuju PM $d_{\text{rem}}$ (km); panjang rute penugasan $d_{\text{trip}}$ (km); batas atas toleransi $d_{\text{max}} = 1{,}1 I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan persetujuan *dispatch*: izinkan penugasan bila $d_{\text{odo}} + d_{\text{trip}} \le d_{\text{max}}$. Jika terlampaui, alihkan ke rute pendek pulang-pergi depot atau tukar unit cadangan.</p>
+  <p>Aturan persetujuan <em>dispatch</em>: izinkan penugasan bila $d_{\text{odo}} + d_{\text{trip}} \le d_{\text{max}}$. Jika terlampaui, alihkan ke rute pendek pulang-pergi depot atau tukar unit cadangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk berjarak *odometer* 19.600 km dengan jadwal PM-B di 20.000 km ($d_{\text{max}} = 22.000$ km). Rute A sepanjang 1.800 km menghasilkan $21.400 \le 22.000$ km (diizinkan), sedangkan Rute B sepanjang 2.800 km menghasilkan $22.400 > 22.000$ km (ditolak). Latihan: Berapa sisa margin jarak menuju $d_{\text{max}}$ setelah Rute A selesai? Jawaban: $22.000 - 21.400 = 600$ km.</p>
+  <p>Truk berjarak <em>odometer</em> 19.600 km dengan jadwal PM-B di 20.000 km ($d_{\text{max}} = 22.000$ km). Rute A sepanjang 1.800 km menghasilkan $21.400 \le 22.000$ km (diizinkan), sedangkan Rute B sepanjang 2.800 km menghasilkan $22.400 > 22.000$ km (ditolak). Latihan: Berapa sisa margin jarak menuju $d_{\text{max}}$ setelah Rute A selesai? Jawaban: $22.000 - 21.400 = 600$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma *Vehicle Routing Problem* (VRP) matematis atau optimasi muatan kontainer.</p>
+  <p>Tidak membahas algoritma <em>Vehicle Routing Problem</em> (VRP) matematis atau optimasi muatan kontainer.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan aturan jendela servis Bab 2.E ke operasi harian Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan *dispatcher* mengirim unit dengan sisa jarak PM hanya 200 km pada rute lintas pulau 2.500 km.</p>
+  <p>Membiarkan <em>dispatcher</em> mengirim unit dengan sisa jarak PM hanya 200 km pada rute lintas pulau 2.500 km.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
   <details>
@@ -414,11 +414,11 @@
   <p><strong>Catatan:</strong> Menghitung ukuran armada cadangan optimal agar perawatan terjadwal dan kerusakan mendadak tidak membatalkan pengiriman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan rasio armada cadangan yang dibutuhkan untuk mempertahankan tingkat pemenuhan pesanan (*fill rate*).</p>
+  <p>Pembaca dapat menentukan rasio armada cadangan yang dibutuhkan untuk mempertahankan tingkat pemenuhan pesanan (<em>fill rate</em>).</p>
   <h4>Poin bahasan</h4>
   <p>Komponen kebutuhan armada total: unit aktif operasi, unit dalam PM terjadwal, dan unit penyangga gangguan mendadak; kurva biaya unit menganggur vs penalti keterlambatan pengiriman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kebutuhan unit aktif harian $N_{\text{act}}$; ketersediaan operasional target $A_o$; jumlah total armada $N_{\text{tot}}$; *spare ratio* $r_s$.</p>
+  <p>Kebutuhan unit aktif harian $N_{\text{act}}$; ketersediaan operasional target $A_o$; jumlah total armada $N_{\text{tot}}$; <em>spare ratio</em> $r_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung armada minimum untuk menjamin $N_{\text{act}}$ unit siap jalan: $N_{\text{tot}} = \lceil N_{\text{act}} / A_o \rceil$, dengan $r_s = \frac{N_{\text{tot}} - N_{\text{act}}}{N_{\text{act}}} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -426,29 +426,29 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan simulasi antrean stokastik Monte Carlo multi-depot.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan dampak finansial langsung dari peningkatan KPI *availability* pada Bab 13.</p>
+  <p>Menunjukkan dampak finansial langsung dari peningkatan KPI <em>availability</em> pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menetapkan rasio cadangan 0% (*lean* semu) sehingga satu gangguan mendadak langsung menggagalkan kontrak pengiriman.</p>
+  <p>Menetapkan rasio cadangan 0% (<em>lean</em> semu) sehingga satu gangguan mendadak langsung menggagalkan kontrak pengiriman.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
   <details>
   <summary><h3>C. Protokol respons gangguan di jalan raya (breakdown triage dan towing)</h3></summary>
-  <p><strong>Catatan:</strong> Mengatur alur keputusan cepat saat armada mogok di jalan antara perbaikan di lokasi, *service car*, atau derek (*towing*).</p>
+  <p><strong>Catatan:</strong> Mengatur alur keputusan cepat saat armada mogok di jalan antara perbaikan di lokasi, <em>service car</em>, atau derek (<em>towing</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih opsi pemulihan jalan raya dengan meminimalkan total biaya henti dan risiko keselamatan.</p>
   <h4>Poin bahasan</h4>
-  <p>Triase keselamatan lokasi (segitiga pengaman, jalur bahu tol); klasifikasi perbaikan ringan (<2 jam di lokasi) vs berat (wajib *towing*); koordinasi penggantian unit muatan (*transloading*) untuk kargo sensitif waktu/suhu.</p>
+  <p>Triase keselamatan lokasi (segitiga pengaman, jalur bahu tol); klasifikasi perbaikan ringan (<2 jam di lokasi) vs berat (wajib <em>towing</em>); koordinasi penggantian unit muatan (<em>transloading</em>) untuk kargo sensitif waktu/suhu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Biaya *service car* $C_{\text{sc}}$; biaya *towing* $C_{\text{tow}}$; biaya keterlambatan per jam $c_{\text{delay}}$; waktu tempuh pemulihan $t_{\text{rec}}$.</p>
+  <p>Biaya <em>service car</em> $C_{\text{sc}}$; biaya <em>towing</em> $C_{\text{tow}}$; biaya keterlambatan per jam $c_{\text{delay}}$; waktu tempuh pemulihan $t_{\text{rec}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih opsi dengan total ekspektasi biaya terendah $C_{\text{tot}} = C_{\text{rec}} + c_{\text{delay}} \cdot t_{\text{rec}}$ selama memenuhi syarat keselamatan kerja di bahu jalan (bukan di tikungan buta atau malam tanpa rambu memadai).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk mengalami kebocoran selang radiator 40 km dari depot. Opsi 1 (*service car*): $C_{\text{sc}} = \text{Rp } 800.000$, $t_{\text{rec}} = 3$ jam; Opsi 2 (*towing*): $C_{\text{tow}} = \text{Rp } 2.200.000$, $t_{\text{rec}} = 2$ jam. Dengan $c_{\text{delay}} = \text{Rp } 400.000$/jam, Opsi 1 bernilai $\text{Rp } 2.000.000$ sedangkan Opsi 2 bernilai $\text{Rp } 3.000.000$ → pilih Opsi 1 bila aman. Latihan: Pada $c_{\text{delay}}$ berapa kedua opsi menjadi impas? Jawaban: $800.000 + 3c = 2.200.000 + 2c \Rightarrow c = \text{Rp } 1.400.000$/jam.</p>
+  <p>Truk mengalami kebocoran selang radiator 40 km dari depot. Opsi 1 (<em>service car</em>): $C_{\text{sc}} = \text{Rp } 800.000$, $t_{\text{rec}} = 3$ jam; Opsi 2 (<em>towing</em>): $C_{\text{tow}} = \text{Rp } 2.200.000$, $t_{\text{rec}} = 2$ jam. Dengan $c_{\text{delay}} = \text{Rp } 400.000$/jam, Opsi 1 bernilai $\text{Rp } 2.000.000$ sedangkan Opsi 2 bernilai $\text{Rp } 3.000.000$ → pilih Opsi 1 bila aman. Latihan: Pada $c_{\text{delay}}$ berapa kedua opsi menjadi impas? Jawaban: $800.000 + 3c = 2.200.000 + 2c \Rightarrow c = \text{Rp } 1.400.000$/jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik pengikatan beban derek atau prosedur mekanis bongkar pasang di jalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan Bab 14 (klasifikasi *roadside breakdown* dalam KPI *downtime*).</p>
+  <p>Terkait dengan Bab 14 (klasifikasi <em>roadside breakdown</em> dalam KPI <em>downtime</em>).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa mekanik memperbaiki kopling atau transmisi di bahu jalan tol aktif tanpa perlindungan kendaraan pengawal.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
@@ -468,33 +468,33 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Lima truk baru mulai beroperasi bersamaan. Setelah 6 bulan, Unit A menempuh 60.000 km sementara Unit E baru 24.000 km (rata-rata 42.000 km; rentang ekstrem 36.000 km). Jika keduanya bertukar rute selama 6 bulan ke depan, masing-masing akan berakhir di $60.000 + 24.000 = 84.000$ km/tahun secara seimbang. Latihan: Berapa persen penyimpangan awal Unit A terhadap rata-rata 42.000 km? Jawaban: $(60.000 - 42.000)/42.000 \times 100\% = +42{,}9\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengaturan kontrak pengemudi tetap (*dedicated driver*) yang terikat alasan psikologis.</p>
+  <p>Tidak membahas pengaturan kontrak pengemudi tetap (<em>dedicated driver</em>) yang terikat alasan psikologis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjang Bab 16 (keseragaman umur pakai saat *replacement analysis*).</p>
+  <p>Menunjang Bab 16 (keseragaman umur pakai saat <em>replacement analysis</em>).</p>
   <h4>Kesalahan umum</h4>
-  <p>Selalu menugaskan truk terbaru hanya pada rute terjauh sehingga habis garansi dan *overhaul* dalam 2 tahun pertama.</p>
+  <p>Selalu menugaskan truk terbaru hanya pada rute terjauh sehingga habis garansi dan <em>overhaul</em> dalam 2 tahun pertama.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
   <details>
   <summary><h3>E. Komunikasi perubahan status armada waktu nyata (ready/hold/in-shop)</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan kode status kendaraan tunggal yang menjadi sumber kebenaran bersama (*single source of truth*) antara bengkel dan *dispatch*.</p>
+  <p><strong>Catatan:</strong> Menetapkan kode status kendaraan tunggal yang menjadi sumber kebenaran bersama (<em>single source of truth</em>) antara bengkel dan <em>dispatch</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun definisi status armada yang menghilangkan miskomunikasi saat jam sibuk pelepasan unit.</p>
   <h4>Poin bahasan</h4>
   <p>Lima status baku: `RDY` (siap jalan), `DIS` (sedang beroperasi), `PM` (perawatan terjadwal), `CM` (perbaikan korektif), `OOS` (ditahan karena cacat keselamatan/tunggu suku cadang); aturan SLA pembaruan status <15 menit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu henti status `OOS` ($T_{\text{OOS}}$); *status mismatch rate* (persentase unit berstatus `RDY` di sistem tetapi masih di bengkel).</p>
+  <p>Waktu henti status `OOS` ($T_{\text{OOS}}$); <em>status mismatch rate</em> (persentase unit berstatus `RDY` di sistem tetapi masih di bengkel).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan aturan gerbang digital: unit hanya boleh berubah dari `PM`/`CM`/`OOS` ke `RDY` melalui tanda tangan elektronik *lead mechanic* setelah uji jalan singkat bila relevan.</p>
+  <p>Terapkan aturan gerbang digital: unit hanya boleh berubah dari `PM`/`CM`/`OOS` ke `RDY` melalui tanda tangan elektronik <em>lead mechanic</em> setelah uji jalan singkat bila relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 120 kali pelepasan unit bulan lalu, 6 kali *dispatcher* mengira unit sudah `RDY` padahal masih menunggu uji rem. *Status mismatch rate* adalah $6/120 = 5{,}0\%$. Latihan: Jika tiap kejadian menunda keberangkatan 45 menit, berapa total jam keterlambatan bulanan? Jawaban: $6 \times 0{,}75 = 4{,}5$ jam.</p>
+  <p>Dari 120 kali pelepasan unit bulan lalu, 6 kali <em>dispatcher</em> mengira unit sudah `RDY` padahal masih menunggu uji rem. <em>Status mismatch rate</em> adalah $6/120 = 5{,}0\%$. Latihan: Jika tiap kejadian menunda keberangkatan 45 menit, berapa total jam keterlambatan bulanan? Jawaban: $6 \times 0{,}75 = 4{,}5$ jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengembangan antarmuka perangkat lunak aplikasi seluler.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan akurasi pencatatan jam pada Bab 13 dan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan bengkel menyimpan daftar status di papan tulis manual terpisah dari sistem *dispatch* utama.</p>
+  <p>Membiarkan bengkel menyimpan daftar status di papan tulis manual terpisah dari sistem <em>dispatch</em> utama.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
 </details>
@@ -509,7 +509,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membedakan penurunan efisiensi akibat faktor teknis (filter kotor, tekanan ban kurang) dari perilaku mengemudi.</p>
   <h4>Poin bahasan</h4>
-  <p>Metode *full-to-full refueling*; pengaruh *idle* berlebihan, tekanan ban kurang, filter udara tersumbat, dan kelebihan muatan terhadap konsumsi solar; grafik kontrol tren km/L per kelompok tipe kendaraan.</p>
+  <p>Metode <em>full-to-full refueling</em>; pengaruh <em>idle</em> berlebihan, tekanan ban kurang, filter udara tersumbat, dan kelebihan muatan terhadap konsumsi solar; grafik kontrol tren km/L per kelompok tipe kendaraan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Konsumsi bahan bakar $V_f$ (L); jarak tempuh $d$ (km); rasio efisiensi $E_f = d / V_f$ (km/L); biaya bahan bakar per km $c_f = p_f / E_f$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -517,11 +517,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Truk menempuh 1.200 km dan mengisi penuh $V_f = 300$ L solar dengan harga Rp 13.000/L. Maka $E_f = 1.200/300 = 4{,}0$ km/L dan $c_f = 13.000/4{,}0 = \text{Rp } 3.250$/km. Bila terjadi penurunan efisiensi 10% menjadi 3,6 km/L, biaya naik menjadi Rp 3.611/km. Latihan: Berapa penghematan tahunan (100.000 km) jika $E_f$ naik dari 4,0 menjadi 4,2 km/L pada harga solar Rp 13.000/L? Jawaban: $(100.000/4{,}0 - 100.000/4{,}2) \times 13.000 = 1.190{,}48 \times 13.000 \approx \text{Rp } 15.476.190$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kimia pembakaran diesel atau desain injektor *common rail*.</p>
+  <p>Tidak membahas kimia pembakaran diesel atau desain injektor <em>common rail</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Memberikan komponen biaya terbesar bagi struktur biaya per km di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung efisiensi dari perkiraan jarak tempuh tanpa mengonfirmasi catatan pengisian *full-to-full*.</p>
+  <p>Menghitung efisiensi dari perkiraan jarak tempuh tanpa mengonfirmasi catatan pengisian <em>full-to-full</em>.</p>
   <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
@@ -529,17 +529,17 @@
   <p><strong>Catatan:</strong> Mengendalikan keausan ban armada melalui jadwal pengecekan tekanan dingin, rotasi sumbu, dan batas kedalaman alur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung biaya ban per km (*CPK ban*) dan dampak tekanan ban kurang terhadap umur tapak serta konsumsi bahan bakar.</p>
+  <p>Pembaca mampu menghitung biaya ban per km (<em>CPK ban</em>) dan dampak tekanan ban kurang terhadap umur tapak serta konsumsi bahan bakar.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran tekanan ban saat dingin; pola keausan abnormal (*feathering*, keausan bahu akibat kurang angin, keausan tengah akibat berlebih angin); rotasi ban kemudi (*steer*) ke penggerak (*drive*) dan *trailer*; kebijakan vulkanisir (*retreading*) untuk karkas sehat.</p>
+  <p>Pengukuran tekanan ban saat dingin; pola keausan abnormal (<em>feathering</em>, keausan bahu akibat kurang angin, keausan tengah akibat berlebih angin); rotasi ban kemudi (<em>steer</em>) ke penggerak (<em>drive</em>) dan <em>trailer</em>; kebijakan vulkanisir (<em>retreading</em>) untuk karkas sehat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Harga ban baru $P_{\text{tire}}$; umur pakai $L_{\text{tire}}$ (km); biaya vulkanisir $P_{\text{ret}}$; *cost per km* ban $\text{CPK}_t$ (Rp/km).</p>
+  <p>Harga ban baru $P_{\text{tire}}$; umur pakai $L_{\text{tire}}$ (km); biaya vulkanisir $P_{\text{ret}}$; <em>cost per km</em> ban $\text{CPK}_t$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $\text{CPK}_t = \frac{P_{\text{tire}} + n_r P_{\text{ret}}}{L_{\text{tire}} + n_r L_{\text{ret}}}$, dengan $n_r$ adalah jumlah siklus vulkanisir. Periksa kedalaman alur minimum (umumnya 1,6–3,0 mm untuk truk berat tergantung posisi sumbu).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Ban truk berharga Rp 4.500.000 dengan umur karkas pertama 80.000 km. Jika divulkanisir 1 kali seharga Rp 1.500.000 untuk tambahan 60.000 km, maka $\text{CPK}_t = \frac{4.500.000 + 1.500.000}{80.000 + 60.000} = \frac{6.000.000}{140.000} = \text{Rp } 42{,}86$/km (dibandingkan tanpa vulkanisir Rp 56,25/km, hemat 23,8%). Latihan: Jika tekanan kurang mengurangi umur ban pertama sebesar 20% (menjadi 64.000 km) tanpa vulkanisir, berapa $\text{CPK}_t$? Jawaban: $4.500.000 / 64.000 = \text{Rp } 70{,}31$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kimia kompon karet atau desain struktur *radial steel belt* pabrikan.</p>
+  <p>Tidak membahas kimia kompon karet atau desain struktur <em>radial steel belt</em> pabrikan.</p>
   <h4>Keterkaitan</h4>
   <p>Terkait dengan Bab 10 (inspeksi kelaikan ban) dan Bab 11 (biaya variabel CPK).</p>
   <h4>Kesalahan umum</h4>
@@ -548,24 +548,24 @@
   </details>
   <details>
   <summary><h3>C. Konsolidasi jenis pelumas dan kontrol kebocoran cairan armada</h3></summary>
-  <p><strong>Catatan:</strong> Menyederhanakan variasi spesifikasi oli (*SKU rationalization*) dan memantau tingkat penambahan oli (*top-up rate*).</p>
+  <p><strong>Catatan:</strong> Menyederhanakan variasi spesifikasi oli (<em>SKU rationalization</em>) dan memantau tingkat penambahan oli (<em>top-up rate</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung rasio konsumsi oli terhadap bahan bakar untuk mendeteksi kebocoran atau keausan mesin dini.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsolidasi spesifikasi API/ACEA/viskositas SAE untuk menekan risiko salah tuang; pencatatan seluruh volume *top-up* di luar jadwal ganti oli; pemantauan oli mesin, cairan pendingin, dan minyak transmisi.</p>
+  <p>Konsolidasi spesifikasi API/ACEA/viskositas SAE untuk menekan risiko salah tuang; pencatatan seluruh volume <em>top-up</em> di luar jadwal ganti oli; pemantauan oli mesin, cairan pendingin, dan minyak transmisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Volume *top-up* $V_{\text{top}}$ (L); volume bahan bakar $V_f$ (L); rasio konsumsi oli $R_{\text{oil}} = (V_{\text{top}} / V_f) \times 100\%$.</p>
+  <p>Volume <em>top-up</em> $V_{\text{top}}$ (L); volume bahan bakar $V_f$ (L); rasio konsumsi oli $R_{\text{oil}} = (V_{\text{top}} / V_f) \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $R_{\text{oil}}$ bulanan per unit. Peringatan investigasi diterbitkan bila $R_{\text{oil}} > 0{,}5\%$ (atau melampaui batas pabrikan mesin).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah truk mengonsumsi $V_f = 3.000$ L solar dalam satu bulan dan memerlukan $V_{\text{top}} = 18$ L penambahan oli mesin di luar PM. Rasio konsumsi: $R_{\text{oil}} = (18 / 3.000) \times 100\% = 0{,}60\%$ → melewati ambang investigasi kebocoran/ring piston. Latihan: Berapa batas maksimum *top-up* aman pada 3.000 L solar jika ambangnya 0,3%? Jawaban: $3.000 \times 0{,}003 = 9$ L.</p>
+  <p>Sebuah truk mengonsumsi $V_f = 3.000$ L solar dalam satu bulan dan memerlukan $V_{\text{top}} = 18$ L penambahan oli mesin di luar PM. Rasio konsumsi: $R_{\text{oil}} = (18 / 3.000) \times 100\% = 0{,}60\%$ → melewati ambang investigasi kebocoran/ring piston. Latihan: Berapa batas maksimum <em>top-up</em> aman pada 3.000 L solar jika ambangnya 0,3%? Jawaban: $3.000 \times 0{,}003 = 9$ L.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses penyulingan oli bekas atau perancangan laboratorium kimia pelumas.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung Bab 2.B dan Bab 15 (diagnosis dini kebocoran sebelum mogok).</p>
   <h4>Kesalahan umum</h4>
-  <p>Tidak mencatat oli *top-up* harian pengemudi dalam WO sehingga pemborosan pelumas dan kerusakan mesin tersembunyi.</p>
+  <p>Tidak mencatat oli <em>top-up</em> harian pengemudi dalam WO sehingga pemborosan pelumas dan kerusakan mesin tersembunyi.</p>
   <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
@@ -575,19 +575,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menyusun prosedur pencatatan neraca limbah B3 bengkel yang siap diaudit.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemisahan penampungan oli bekas (*secondary containment* 110% kapasitas tangki), aki bekas asam-timbal, filter oli bekas (*crushed/drained*), dan ban afkir; pelacakan manifes pengangkut berizin resmi.</p>
+  <p>Pemisahan penampungan oli bekas (<em>secondary containment</em> 110% kapasitas tangki), aki bekas asam-timbal, filter oli bekas (<em>crushed/drained</em>), dan ban afkir; pelacakan manifes pengangkut berizin resmi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Volume oli keluar PM $V_{\text{out}}$ (L); faktor pemulihan *drain* (tipikal 85–90% dari kapasitas *sump*); kapasitas tanggul penampung 110%.</p>
+  <p>Volume oli keluar PM $V_{\text{out}}$ (L); faktor pemulihan <em>drain</em> (tipikal 85–90% dari kapasitas <em>sump</em>); kapasitas tanggul penampung 110%.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Neraca massa bulanan: bandingkan volume oli bekas terkumpul dengan $0{,}85 \times V_{\text{oli baru PM}}$. Selisih >15% mengindikasikan kebocoran lapangan, salah catat, atau kehilangan tak tercatat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bengkel melakukan 20 kali PM-B dengan kapasitas *sump* 25 L/unit ($V_{\text{baru}} = 500$ L). Volume oli bekas yang seharusnya terkumpul minimal $0{,}85 \times 500 = 425$ L. Jika drum penyimpanan berkapasitas 1.000 L, tanggul *secondary containment* minimal menampung $1{,}10 \times 1.000 = 1.100$ L. Latihan: Jika terkumpul hanya 360 L dari 500 L oli baru, berapa persen rasio pemulihannya? Jawaban: $(360/500) \times 100\% = 72\%$.</p>
+  <p>Bengkel melakukan 20 kali PM-B dengan kapasitas <em>sump</em> 25 L/unit ($V_{\text{baru}} = 500$ L). Volume oli bekas yang seharusnya terkumpul minimal $0{,}85 \times 500 = 425$ L. Jika drum penyimpanan berkapasitas 1.000 L, tanggul <em>secondary containment</em> minimal menampung $1{,}10 \times 1.000 = 1.100$ L. Latihan: Jika terkumpul hanya 360 L dari 500 L oli baru, berapa persen rasio pemulihannya? Jawaban: $(360/500) \times 100\% = 72\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur daur ulang industri atau pengolahan limbah cair terpadu (milik Bidang 09 Ilmu Lingkungan).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi kepatuhan regulasi lingkungan pada Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur cairan pendingin (*coolant*/glikol) ke dalam drum oli bekas sehingga ditolak pengolah limbah berizin.</p>
+  <p>Mencampur cairan pendingin (<em>coolant</em>/glikol) ke dalam drum oli bekas sehingga ditolak pengolah limbah berizin.</p>
   <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
@@ -597,7 +597,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun protokol uji beban baterai dan inspeksi sabuk/selang pendingin berkala.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji tegangan istirahat dan *Cold Cranking Amps* (CCA) baterai 12V/24V; pembersihan kisi radiator dan inspeksi *viscous fan*, *thermostat*, dan tutup radiator bertekanan; penggantian selang sebelum mengeras/retak.</p>
+  <p>Uji tegangan istirahat dan <em>Cold Cranking Amps</em> (CCA) baterai 12V/24V; pembersihan kisi radiator dan inspeksi <em>viscous fan</em>, <em>thermostat</em>, dan tutup radiator bertekanan; penggantian selang sebelum mengeras/retak.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tegangan istirahat aki 12V sehat ($\ge 12{,}6$ V); ambang wajib ganti aki saat CCA terukur $<75\%$ dari rating nominal; suhu kerja normal mesin diesel jalan raya (82–95 °C).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -607,7 +607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain alternator atau regulasi tegangan pengisian secara teoretis (milik Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan pencegahan *breakdown* di Bab 4.C.</p>
+  <p>Terkait langsung dengan pencegahan <em>breakdown</em> di Bab 4.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menunggu aki benar-benar mati total saat mengantar muatan sebelum melakukan penggantian.</p>
   <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
@@ -616,49 +616,49 @@
 
 <details>
 <summary><h2>Bab 6: Telematika Armada Tingkat Operasional (Sekilas)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan cara memanfaatkan data telematika dasar (*odometer*, *engine hours*, GPS dasar, dan peringatan dini) untuk menggerakkan penjadwalan perawatan secara otomatis.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara memanfaatkan data telematika dasar (<em>odometer</em>, <em>engine hours</em>, GPS dasar, dan peringatan dini) untuk menggerakkan penjadwalan perawatan secara otomatis.</p>
   <details>
   <summary><h3>A. Arsitektur ringkas aliran data kendaraan ke sistem manajemen perawatan</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan bagaimana data *odometer*, jam mesin, dan kode kerusakan berpindah dari bus kendaraan ke CMMS.</p>
+  <p><strong>Catatan:</strong> Memetakan bagaimana data <em>odometer</em>, jam mesin, dan kode kerusakan berpindah dari bus kendaraan ke CMMS.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan komponen utama rantai data telematika untuk kebutuhan penjadwalan PM.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengambilan sinyal dasar dari *vehicle bus* (misal J1939/CAN pada truk berat atau OBD-II pada LCV); pengiriman paket ringkas ke server *fleet*; integrasi ke pemicu WO otomatis di CMMS.</p>
+  <p>Pengambilan sinyal dasar dari <em>vehicle bus</em> (misal J1939/CAN pada truk berat atau OBD-II pada LCV); pengiriman paket ringkas ke server <em>fleet</em>; integrasi ke pemicu WO otomatis di CMMS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Frekuensi pengiriman (*polling interval*); latensi pembaruan *odometer*; akurasi selisih jarak GPS vs *odometer* ECU ($\pm 2\%$).</p>
+  <p>Frekuensi pengiriman (<em>polling interval</em>); latensi pembaruan <em>odometer</em>; akurasi selisih jarak GPS vs <em>odometer</em> ECU ($\pm 2\%$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Validasi integrasi: (1) bandingkan pembacaan *odometer* telematika vs foto dasbor saat PM tiap bulan; (2) kalibrasi bila selisih $>2\%$; (3) konfigurasikan *rule engine* CMMS untuk membuat peringatan otomatis saat sisa jarak PM $\le 1.500$ km.</p>
+  <p>Validasi integrasi: (1) bandingkan pembacaan <em>odometer</em> telematika vs foto dasbor saat PM tiap bulan; (2) kalibrasi bila selisih $>2\%$; (3) konfigurasikan <em>rule engine</em> CMMS untuk membuat peringatan otomatis saat sisa jarak PM $\le 1.500$ km.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah armada 40 unit membutuhkan rata-rata 5 menit/minggu per unit untuk pencatatan *odometer* manual ($40 \times 5 / 60 = 3{,}33$ jam/minggu atau 173,3 jam/tahun). Integrasi otomatis menghilangkan waktu ini dan memangkas kesalahan ketik angka. Latihan: Jika ada 5% unit yang *odometer* telematikanya menyimpang dari foto dasbor, berapa unit yang perlu dikalibrasi pada armada 60 unit? Jawaban: $0{,}05 \times 60 = 3$ unit.</p>
+  <p>Sebuah armada 40 unit membutuhkan rata-rata 5 menit/minggu per unit untuk pencatatan <em>odometer</em> manual ($40 \times 5 / 60 = 3{,}33$ jam/minggu atau 173,3 jam/tahun). Integrasi otomatis menghilangkan waktu ini dan memangkas kesalahan ketik angka. Latihan: Jika ada 5% unit yang <em>odometer</em> telematikanya menyimpang dari foto dasbor, berapa unit yang perlu dikalibrasi pada armada 60 unit? Jawaban: $0{,}05 \times 60 = 3$ unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas protokol jaringan seluler, desain perangkat keras GPS, enkripsi keamanan siber telematika, atau *geofencing* detail (di luar cakupan seri ini).</p>
+  <p>Tidak membahas protokol jaringan seluler, desain perangkat keras GPS, enkripsi keamanan siber telematika, atau <em>geofencing</em> detail (di luar cakupan seri ini).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi sumber data otomatis bagi Bab 2.B (PM berbasis km/jam) dan Bab 13 (KPI).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap data jarak GPS selalu identik dengan *odometer* kendaraan padahal terowongan dan *multipath* dapat menggeser perhitungan.</p>
+  <p>Menganggap data jarak GPS selalu identik dengan <em>odometer</em> kendaraan padahal terowongan dan <em>multipath</em> dapat menggeser perhitungan.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
   <summary><h3>B. Pemanfaatan data jam idle dan perilaku mengemudi untuk perawatan</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan metrik *idle ratio*, pengereman keras, dan akselerasi berlebih untuk memprediksi beban perawatan rem dan mesin.</p>
+  <p><strong>Catatan:</strong> Menggunakan metrik <em>idle ratio</em>, pengereman keras, dan akselerasi berlebih untuk memprediksi beban perawatan rem dan mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengidentifikasi unit berisiko keausan rem dan kopling lebih cepat dari ringkasan data telematika.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *idle ratio* (jam *idle* / total jam mesin); hubungan *harsh braking* per 100 km terhadap umur kampas rem; korelasi *overspeed* dan pengereman mendadak dengan konsumsi bahan bakar.</p>
+  <p>Definisi <em>idle ratio</em> (jam <em>idle</em> / total jam mesin); hubungan <em>harsh braking</em> per 100 km terhadap umur kampas rem; korelasi <em>overspeed</em> dan pengereman mendadak dengan konsumsi bahan bakar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio *idle* $R_{\text{idle}} = (t_{\text{idle}} / t_{\text{tot}}) \times 100\%$; indeks pengereman keras $I_{\text{hb}}$ (kejadian per 100 km).</p>
+  <p>Rasio <em>idle</em> $R_{\text{idle}} = (t_{\text{idle}} / t_{\text{tot}}) \times 100\%$; indeks pengereman keras $I_{\text{hb}}$ (kejadian per 100 km).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai setiap unit terhadap kuartil atas (persentil ke-75) sub-armada. Prioritaskan inspeksi kampas rem pada unit dengan $I_{\text{hb}} > 2 \times$ median armada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk beroperasi $t_{\text{tot}} = 250$ jam/bulan dengan $t_{\text{idle}} = 65$ jam. Maka $R_{\text{idle}} = (65/250) \times 100\% = 26\%$. Jika konsumsi solar saat *idle* adalah 2,5 L/jam pada harga Rp 13.000/L, biaya *idle* bulanan mencapai $65 \times 2{,}5 \times 13.000 = \text{Rp } 2.112.500$/unit. Latihan: Bila $R_{\text{idle}}$ ditekan menjadi 10% (25 jam), berapa penghematan per unit per bulan? Jawaban: $(65 - 25) \times 2{,}5 \times 13.000 = \text{Rp } 1.300.000$/unit/bulan.</p>
+  <p>Truk beroperasi $t_{\text{tot}} = 250$ jam/bulan dengan $t_{\text{idle}} = 65$ jam. Maka $R_{\text{idle}} = (65/250) \times 100\% = 26\%$. Jika konsumsi solar saat <em>idle</em> adalah 2,5 L/jam pada harga Rp 13.000/L, biaya <em>idle</em> bulanan mencapai $65 \times 2{,}5 \times 13.000 = \text{Rp } 2.112.500$/unit. Latihan: Bila $R_{\text{idle}}$ ditekan menjadi 10% (25 jam), berapa penghematan per unit per bulan? Jawaban: $(65 - 25) \times 2{,}5 \times 13.000 = \text{Rp } 1.300.000$/unit/bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem penilaian bonus pengemudi atau psikologi perilaku berkendara (ranah SDM/Psikologi).</p>
   <h4>Keterkaitan</h4>
   <p>Menunjang koreksi interval servis di Bab 2.B dan efisiensi BBM di Bab 5.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menindak pengemudi berdasarkan satu kejadian *harsh braking* akibat menghindari bahaya tanpa melihat pola tren bulanan.</p>
+  <p>Menindak pengemudi berdasarkan satu kejadian <em>harsh braking</em> akibat menghindari bahaya tanpa melihat pola tren bulanan.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
@@ -666,59 +666,59 @@
   <p><strong>Catatan:</strong> Menyusun aturan otomasi yang mengubah peringatan jarak dan kode lampu indikator menjadi draf WO siap dijadwalkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang ambang peringatan berjenjang (H-1.500 km, H-500 km, *overdue*) tanpa memicu *alert fatigue*.</p>
+  <p>Pembaca mampu merancang ambang peringatan berjenjang (H-1.500 km, H-500 km, <em>overdue</em>) tanpa memicu <em>alert fatigue</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Ambang peringatan 3 tingkat: kuning (rencana & *kitting*), oranye (kunci slot bengkel), merah (*overdue*/prioritas tinggi); mekanisme *deduplication* agar satu kendaraan tidak mengirim puluhan notifikasi identik.</p>
+  <p>Ambang peringatan 3 tingkat: kuning (rencana & <em>kitting</em>), oranye (kunci slot bengkel), merah (<em>overdue</em>/prioritas tinggi); mekanisme <em>deduplication</em> agar satu kendaraan tidak mengirim puluhan notifikasi identik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tersisa $d_{\text{rem}}$; batas *deduplication* $t_{\text{dedup}}$ (misal 24 jam per kode peringatan yang sama).</p>
+  <p>Jarak tersisa $d_{\text{rem}}$; batas <em>deduplication</em> $t_{\text{dedup}}$ (misal 24 jam per kode peringatan yang sama).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan saringan *alert*: kirim peringatan kuning sekali ke perencana (*planner*), oranye ke *planner* + *dispatcher*, dan merah ke *fleet manager*. Wajib tutup peringatan hanya setelah WO PM ditandatangani.</p>
+  <p>Terapkan saringan <em>alert</em>: kirim peringatan kuning sekali ke perencana (<em>planner</em>), oranye ke <em>planner</em> + <em>dispatcher</em>, dan merah ke <em>fleet manager</em>. Wajib tutup peringatan hanya setelah WO PM ditandatangani.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Armada 80 unit menghasilkan 15 peringatan harian rata-rata tanpa penyaringan (450/bulan). Setelah penerapan pengelompokan 24 jam dan batas tingkat urgensi, peringatan yang benar-benar memerlukan tindakan harian turun menjadi 4/hari (turun 73,3%). Latihan: Berapa penghematan waktu peninjauan notifikasi per bulan bila 1 notifikasi memerlukan 3 menit? Jawaban: $(450 - 120) \times 3 / 60 = 16{,}5$ jam/bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemrograman API *webhook* atau arsitektur *cloud messaging*.</p>
+  <p>Tidak membahas pemrograman API <em>webhook</em> atau arsitektur <em>cloud messaging</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan data operasional dengan siklus eksekusi Bab 3 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengirim semua peringatan non-kritis ke ponsel *fleet manager* secara waktu nyata sehingga pesan kritis ikut terabaikan.</p>
+  <p>Mengirim semua peringatan non-kritis ke ponsel <em>fleet manager</em> secara waktu nyata sehingga pesan kritis ikut terabaikan.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
   <summary><h3>D. Validitas data telematika dan penanganan celah sinyal (data gap)</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi hilangnya sinyal GPS/seluler, pergantian modul, dan *reset odometer* agar tren jarak tetap akurat.</p>
+  <p><strong>Catatan:</strong> Mengatasi hilangnya sinyal GPS/seluler, pergantian modul, dan <em>reset odometer</em> agar tren jarak tetap akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan rekonsiliasi *odometer* sederhana ketika data telematika terputus.</p>
+  <p>Pembaca mampu menerapkan rekonsiliasi <em>odometer</em> sederhana ketika data telematika terputus.</p>
   <h4>Poin bahasan</h4>
-  <p>Penyebab celah data: unit berada di area tanpa sinyal, baterai utama dilepas saat perbaikan, atau modul rusak; pencatatan *manual odometer override* saat pemeriksaan bengkel.</p>
+  <p>Penyebab celah data: unit berada di area tanpa sinyal, baterai utama dilepas saat perbaikan, atau modul rusak; pencatatan <em>manual odometer override</em> saat pemeriksaan bengkel.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Durasi celah sinyal $\Delta t_{\text{gap}}$ (hari); rata-rata jarak harian historis $\bar{d}_d$ (km/hari).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika sinyal terputus $>48$ jam, tandai unit `DATA-OFF` dan gunakan estimasi konservatif $d_{\text{est}} = d_{\text{last}} + \bar{d}_d \cdot \Delta t_{\text{gap}}$ sementara, lalu rekonsiliasi segera saat unit masuk depot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk dengan rata-rata jarak harian $\bar{d}_d = 350$ km/hari terputus sinyalnya selama 3 hari dari *odometer* terakhir 14.200 km. Estimasi sementara: $d_{\text{est}} = 14.200 + (350 \times 3) = 15.250$ km. Saat sinyal pulih terbaca 15.400 km, selisihnya hanya $+150$ km ($0{,}97\%$ deviasi). Latihan: Berapa selisih absolut jika pembacaan aktual ternyata 14.900 km? Jawaban: $15.250 - 14.900 = 350$ km.</p>
+  <p>Truk dengan rata-rata jarak harian $\bar{d}_d = 350$ km/hari terputus sinyalnya selama 3 hari dari <em>odometer</em> terakhir 14.200 km. Estimasi sementara: $d_{\text{est}} = 14.200 + (350 \times 3) = 15.250$ km. Saat sinyal pulih terbaca 15.400 km, selisihnya hanya $+150$ km ($0{,}97\%$ deviasi). Latihan: Berapa selisih absolut jika pembacaan aktual ternyata 14.900 km? Jawaban: $15.250 - 14.900 = 350$ km.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbaikan perangkat keras modem seluler atau antena kendaraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga keandalan perhitungan *PM Compliance* di Bab 2.E.</p>
+  <p>Menjaga keandalan perhitungan <em>PM Compliance</em> di Bab 2.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kendaraan berhenti beroperasi selama sinyal hilang sehingga jadwal PM tidak terhitung.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi nilai tambah (ROI) telematika untuk manajemen perawatan</h3></summary>
-  <p><strong>Catatan:</strong> Menilai kelayakan biaya langganan telematika berdasarkan penurunan biaya pemeliharaan, *idle*, dan keterlambatan.</p>
+  <p><strong>Catatan:</strong> Menilai kelayakan biaya langganan telematika berdasarkan penurunan biaya pemeliharaan, <em>idle</em>, dan keterlambatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung waktu balik modal (*payback period*) langganan telematika tingkat operasional armada.</p>
+  <p>Pembaca dapat menghitung waktu balik modal (<em>payback period</em>) langganan telematika tingkat operasional armada.</p>
   <h4>Poin bahasan</h4>
-  <p>Biaya langganan per unit/bulan dan biaya perangkat/instalasi awal; manfaat langsung pada perawatan (penurunan *roadside breakdown*, penghematan BBM dari kontrol *idle*, pengurangan kerja administrasi *odometer*).</p>
+  <p>Biaya langganan per unit/bulan dan biaya perangkat/instalasi awal; manfaat langsung pada perawatan (penurunan <em>roadside breakdown</em>, penghematan BBM dari kontrol <em>idle</em>, pengurangan kerja administrasi <em>odometer</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Biaya perangkat awal $C_{\text{hw}}$; biaya langganan bulanan $c_{\text{sub}}$; penghematan bulanan $s_m$; *payback period* $T_{\text{pb}}$ (bulan).</p>
+  <p>Biaya perangkat awal $C_{\text{hw}}$; biaya langganan bulanan $c_{\text{sub}}$; penghematan bulanan $s_m$; <em>payback period</em> $T_{\text{pb}}$ (bulan).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung arus kas bersih bulanan $s_{\text{net}} = s_m - c_{\text{sub}}$, lalu $T_{\text{pb}} = C_{\text{hw}} / s_{\text{net}}$ (dengan syarat $s_{\text{net}} > 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemasangan modul dasar berbiaya $C_{\text{hw}} = \text{Rp } 3.600.000$/unit dengan langganan $c_{\text{sub}} = \text{Rp } 250.000$/bulan. Penghematan *idle* dan *breakdown* terukur konservatif sebesar $s_m = \text{Rp } 650.000$/bulan. Arus bersih: $s_{\text{net}} = \text{Rp } 400.000$/bulan, sehingga $T_{\text{pb}} = 3.600.000 / 400.000 = 9{,}0$ bulan. Latihan: Jika $s_m$ hanya Rp 550.000/bulan, berapa $T_{\text{pb}}$? Jawaban: $3.600.000 / (550.000 - 250.000) = 12{,}0$ bulan.</p>
+  <p>Pemasangan modul dasar berbiaya $C_{\text{hw}} = \text{Rp } 3.600.000$/unit dengan langganan $c_{\text{sub}} = \text{Rp } 250.000$/bulan. Penghematan <em>idle</em> dan <em>breakdown</em> terukur konservatif sebesar $s_m = \text{Rp } 650.000$/bulan. Arus bersih: $s_{\text{net}} = \text{Rp } 400.000$/bulan, sehingga $T_{\text{pb}} = 3.600.000 / 400.000 = 9{,}0$ bulan. Latihan: Jika $s_m$ hanya Rp 550.000/bulan, berapa $T_{\text{pb}}$? Jawaban: $3.600.000 / (550.000 - 250.000) = 12{,}0$ bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skema pembiayaan leasing perangkat atau negosiasi lisensi perangkat lunak skala korporat.</p>
   <h4>Keterkaitan</h4>
@@ -731,27 +731,27 @@
 
 <details>
 <summary><h2>Bab 7: Diagnostik DTC/OBD Tingkat Triase Armada (Rujukan Ringkas)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membatasi pembahasan diagnostik kode kerusakan (*Diagnostic Trouble Codes*/DTC) hanya pada triase keputusan operasional armada (lanjut jalan, jadwalkan ke bengkel, atau berhenti darurat), tanpa menggantikan buku diagnostik mesin.</p>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan diagnostik kode kerusakan (<em>Diagnostic Trouble Codes</em>/DTC) hanya pada triase keputusan operasional armada (lanjut jalan, jadwalkan ke bengkel, atau berhenti darurat), tanpa menggantikan buku diagnostik mesin.</p>
   <details>
   <summary><h3>A. Pengertian triase DTC/OBD dalam keputusan dispatch harian</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan batas peran kode lampu indikator (*MIL/Check Engine*) untuk menentukan apakah kendaraan masih aman diberangkatkan.</p>
+  <p><strong>Catatan:</strong> Menetapkan batas peran kode lampu indikator (<em>MIL/Check Engine</em>) untuk menentukan apakah kendaraan masih aman diberangkatkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan respons operasional antara lampu kuning (*amber/warning*) dan lampu merah (*red/stop engine*).</p>
+  <p>Pembaca mampu membedakan respons operasional antara lampu kuning (<em>amber/warning</em>) dan lampu merah (<em>red/stop engine</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep ringkas DTC sebagai penunjuk awal subsistem bermasalah; tiga tingkat triase armada: informasi (*log only*), peringatan (*kembali ke bengkel dalam 1–3 hari*), dan kritis (*stop immediately*).</p>
+  <p>Konsep ringkas DTC sebagai penunjuk awal subsistem bermasalah; tiga tingkat triase armada: informasi (<em>log only</em>), peringatan (<em>kembali ke bengkel dalam 1–3 hari</em>), dan kritis (<em>stop immediately</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>MIL (*Malfunction Indicator Lamp*); kode *active* (sedang terjadi) vs *inactive/historic* (tercatat sebelumnya).</p>
+  <p>MIL (<em>Malfunction Indicator Lamp</em>); kode <em>active</em> (sedang terjadi) vs <em>inactive/historic</em> (tercatat sebelumnya).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pohon keputusan triase: (1) periksa warna lampu & pesan *derate*; (2) lampu merah / suara ketukan abnormal / tekanan oli rendah = `OOS` seketika; (3) lampu kuning tanpa gejala = konfirmasi *scanner* ringan dan jadwalkan WO P2; (4) catat riwayat kode *inactive* untuk pantauan tren.</p>
+  <p>Pohon keputusan triase: (1) periksa warna lampu & pesan <em>derate</em>; (2) lampu merah / suara ketukan abnormal / tekanan oli rendah = `OOS` seketika; (3) lampu kuning tanpa gejala = konfirmasi <em>scanner</em> ringan dan jadwalkan WO P2; (4) catat riwayat kode <em>inactive</em> untuk pantauan tren.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 20 peringatan lampu indikator dalam satu bulan, 14 adalah *amber* tanpa *derate* (diizinkan menyelesaikan rute pendek menuju bengkel) dan 6 adalah *red stop* (wajib berhenti aman). Latihan: Berapa persen kejadian yang memerlukan penghentian darurat langsung? Jawaban: $(6/20) \times 100\% = 30\%$.</p>
+  <p>Dari 20 peringatan lampu indikator dalam satu bulan, 14 adalah <em>amber</em> tanpa <em>derate</em> (diizinkan menyelesaikan rute pendek menuju bengkel) dan 6 adalah <em>red stop</em> (wajib berhenti aman). Latihan: Berapa persen kejadian yang memerlukan penghentian darurat langsung? Jawaban: $(6/20) \times 100\% = 30\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tabel pengodean heksadesimal internal ECU, pemrograman *firmware*, *remapping*, atau prosedur *troubleshooting* mendalam (milik Buku 22 Konversi Energi dan Termofluida).</p>
+  <p>Tidak membahas tabel pengodean heksadesimal internal ECU, pemrograman <em>firmware</em>, <em>remapping</em>, atau prosedur <em>troubleshooting</em> mendalam (milik Buku 22 Konversi Energi dan Termofluida).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan informasi telematika Bab 6 dengan keputusan *dispatch* Bab 4.</p>
+  <p>Menghubungkan informasi telematika Bab 6 dengan keputusan <em>dispatch</em> Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghapus (*clear*) kode kerusakan agar lampu mati di dasbor tanpa memperbaiki akar penyebab masalah.</p>
+  <p>Menghapus (<em>clear</em>) kode kerusakan agar lampu mati di dasbor tanpa memperbaiki akar penyebab masalah.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
   <details>
@@ -761,7 +761,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memprioritaskan antrean inspeksi bengkel berdasarkan tingkat risiko kegagalan sistem kendaraan.</p>
   <h4>Poin bahasan</h4>
-  <p>Kategori risiko tinggi (ABS/rem, tekanan oli, suhu *coolant* tinggi, tegangan pengisian rendah); kategori risiko sedang (sensor emisi/DPF/*check engine* ringan); kategori rendah (lampu kabin, sensor pintu).</p>
+  <p>Kategori risiko tinggi (ABS/rem, tekanan oli, suhu <em>coolant</em> tinggi, tegangan pengisian rendah); kategori risiko sedang (sensor emisi/DPF/<em>check engine</em> ringan); kategori rendah (lampu kabin, sensor pintu).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Skor prioritas $S_p = \text{Dampak Keselamatan} \times \text{Urgensi Waktu}$; klasifikasi WO P1–P4.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -769,33 +769,33 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Indikasi gangguan tekanan oli memiliki skor dampak keselamatan 2 dan kerusakan mesin 3 ($S_p = 6$, P1). Gangguan sensor suhu udara luar memiliki skor $1 \times 1 = 1$ (P4, ditangani saat PM berikutnya). Latihan: Jika ada 3 antrean unit masuk bengkel dengan skor $S_p = 2, 9, 4$, urutkan prioritas pengerjaannya. Jawaban: 9 (P1), lalu 4, lalu 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas prosedur perbaikan internal modul ABS atau sistem *aftertreatment* SCR/DPF (milik Buku 22).</p>
+  <p>Tidak mengulas prosedur perbaikan internal modul ABS atau sistem <em>aftertreatment</em> SCR/DPF (milik Buku 22).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyelaraskan triase gangguan dengan prioritas *backlog* Bab 3.C.</p>
+  <p>Menyelaraskan triase gangguan dengan prioritas <em>backlog</em> Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjadwalkan perbaikan berdasarkan urutan kedatangan unit (*FIFO*) sehingga unit P1 keselamatan menunggu di belakang perbaikan kosmetik.</p>
+  <p>Menjadwalkan perbaikan berdasarkan urutan kedatangan unit (<em>FIFO</em>) sehingga unit P1 keselamatan menunggu di belakang perbaikan kosmetik.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
   <details>
-  <summary><h3>C. Pencatatan kode berulang (*repeat codes*) sebagai indikator perbaikan tidak tuntas</h3></summary>
+  <summary><h3>C. Pencatatan kode berulang (<em>repeat codes</em>) sebagai indikator perbaikan tidak tuntas</h3></summary>
   <p><strong>Catatan:</strong> Melacak kemunculan ulang kode peringatan yang sama pada unit yang sama dalam waktu singkat setelah WO ditutup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung *repeat repair rate* armada untuk mengevaluasi mutu pengerjaan bengkel.</p>
+  <p>Pembaca mampu menghitung <em>repeat repair rate</em> armada untuk mengevaluasi mutu pengerjaan bengkel.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi perbaikan ulang (*comeback*): kerusakan atau kode peringatan identik muncul kembali dalam 30 hari atau 5.000 km setelah servis; pemisahan *comeback* akibat kesalahan diagnosis dari cacat suku cadang baru.</p>
+  <p>Definisi perbaikan ulang (<em>comeback</em>): kerusakan atau kode peringatan identik muncul kembali dalam 30 hari atau 5.000 km setelah servis; pemisahan <em>comeback</em> akibat kesalahan diagnosis dari cacat suku cadang baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah *comeback* $N_{\text{cb}}$; total WO perbaikan selesai $N_{\text{WO}}$; *repeat repair rate* $R_{\text{cb}}$ (%).</p>
+  <p>Jumlah <em>comeback</em> $N_{\text{cb}}$; total WO perbaikan selesai $N_{\text{WO}}$; <em>repeat repair rate</em> $R_{\text{cb}}$ (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $R_{\text{cb}} = \frac{N_{\text{cb}}}{N_{\text{WO}}} \times 100\%$. Target praktik baik armada berada di bawah $3\%$; angka $>5\%$ mewajibkan tinjauan proses diagnosis bersama *lead mechanic*.</p>
+  <p>Hitung $R_{\text{cb}} = \frac{N_{\text{cb}}}{N_{\text{WO}}} \times 100\%$. Target praktik baik armada berada di bawah $3\%$; angka $>5\%$ mewajibkan tinjauan proses diagnosis bersama <em>lead mechanic</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bengkel menutup $N_{\text{WO}} = 150$ WO korektif dalam satu bulan, dan 6 unit kembali dengan keluhan serta kode sistem yang sama dalam waktu <30 hari. Maka $R_{\text{cb}} = (6/150) \times 100\% = 4{,}0\%$. Latihan: Berapa batas maksimum *comeback* yang masih diperbolehkan bila targetnya $R_{\text{cb}} \le 2{,}0\%$ pada 150 WO? Jawaban: $0{,}02 \times 150 = 3$ kejadian.</p>
+  <p>Bengkel menutup $N_{\text{WO}} = 150$ WO korektif dalam satu bulan, dan 6 unit kembali dengan keluhan serta kode sistem yang sama dalam waktu <30 hari. Maka $R_{\text{cb}} = (6/150) \times 100\% = 4{,}0\%$. Latihan: Berapa batas maksimum <em>comeback</em> yang masih diperbolehkan bila targetnya $R_{\text{cb}} \le 2{,}0\%$ pada 150 WO? Jawaban: $0{,}02 \times 150 = 3$ kejadian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik *oscilloscope* untuk menguji kebisingan sinyal sensor.</p>
+  <p>Tidak membahas teknik <em>oscilloscope</em> untuk menguji kebisingan sinyal sensor.</p>
   <h4>Keterkaitan</h4>
   <p>Berhubungan erat dengan mutu bengkel dan analisis akar masalah pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuka WO baru untuk keluhan berulang tanpa menautkannya ke WO sebelumnya sehingga tingkat *comeback* tampak nol.</p>
+  <p>Membuka WO baru untuk keluhan berulang tanpa menautkannya ke WO sebelumnya sehingga tingkat <em>comeback</em> tampak nol.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
   <details>
@@ -805,19 +805,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membuat aturan eskalasi objektif agar mekanik internal tidak membuang waktu berhari-hari pada kasus elektronik rumit.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan batas jam diagnosis internal (misal maksimal 2–4 jam); jenis pekerjaan wajib eskalasi (kalibrasi ECU, pembaruan perangkat lunak resmi OEM, garansi mesin); dokumentasi kode *snapshot* sebelum unit dikirim keluar.</p>
+  <p>Aturan batas jam diagnosis internal (misal maksimal 2–4 jam); jenis pekerjaan wajib eskalasi (kalibrasi ECU, pembaruan perangkat lunak resmi OEM, garansi mesin); dokumentasi kode <em>snapshot</em> sebelum unit dikirim keluar.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas jam diagnosis $t_{\text{diag,max}}$; biaya jam mekanik internal vs tarif paket diagnosis spesialis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika akar masalah belum teridentifikasi setelah $t_{\text{diag,max}}$ jam atau memerlukan alat *proprietary* OEM, terbitkan rujukan eskalasi ke spesialis/APM beserta cetakan daftar kode aktif dan riwayat perbaikan terakhir.</p>
+  <p>Jika akar masalah belum teridentifikasi setelah $t_{\text{diag,max}}$ jam atau memerlukan alat <em>proprietary</em> OEM, terbitkan rujukan eskalasi ke spesialis/APM beserta cetakan daftar kode aktif dan riwayat perbaikan terakhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah truk modern mengalami *derate* daya akibat gangguan komunikasi antar-modul. Setelah 3 jam diagnosis awal tanpa hasil konklusif, unit dieskalasi ke bengkel APM (biaya *scan* Rp 1.500.000) dan selesai dalam 1 hari, dibandingkan menahan unit 4 hari di bengkel sendiri. Latihan: Jika tarif internal Rp 250.000/jam dan biaya berhenti Rp 1.000.000/hari, berapa nilai kerugian total bila menunda eskalasi selama 2 hari (8 jam kerja)? Jawaban: $(8 \times 250.000) + (2 \times 1.000.000) = \text{Rp } 4.000.000$.</p>
+  <p>Sebuah truk modern mengalami <em>derate</em> daya akibat gangguan komunikasi antar-modul. Setelah 3 jam diagnosis awal tanpa hasil konklusif, unit dieskalasi ke bengkel APM (biaya <em>scan</em> Rp 1.500.000) dan selesai dalam 1 hari, dibandingkan menahan unit 4 hari di bengkel sendiri. Latihan: Jika tarif internal Rp 250.000/jam dan biaya berhenti Rp 1.000.000/hari, berapa nilai kerugian total bila menunda eskalasi selama 2 hari (8 jam kerja)? Jawaban: $(8 \times 250.000) + (2 \times 1.000.000) = \text{Rp } 4.000.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik *reverse engineering* protokol jaringan kendaraan.</p>
+  <p>Tidak membahas teknik <em>reverse engineering</em> protokol jaringan kendaraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan keputusan *in-house* vs *outsource* di Bab 3.E.</p>
+  <p>Selaras dengan keputusan <em>in-house</em> vs <em>outsource</em> di Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghabiskan waktu berminggu-minggu mengganti sensor satu per satu (*parts cannon*) tanpa alat diagnosis resmi.</p>
+  <p>Menghabiskan waktu berminggu-minggu mengganti sensor satu per satu (<em>parts cannon</em>) tanpa alat diagnosis resmi.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
   <details>
@@ -827,7 +827,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan tingkat keandalan subsistem elektronik antar-kelompok model armada secara adil.</p>
   <h4>Poin bahasan</h4>
-  <p>Normalisasi frekuensi peringatan per 100.000 km; pengelompokan per model/tahun produksi; integrasi temuan dengan keputusan *replacement* dan *vendor selection*.</p>
+  <p>Normalisasi frekuensi peringatan per 100.000 km; pengelompokan per model/tahun produksi; integrasi temuan dengan keputusan <em>replacement</em> dan <em>vendor selection</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Indeks kejadian kode per 100.000 km $I_k = \frac{N_k}{D_{\text{tot}} / 100.000}$, dengan $D_{\text{tot}}$ total jarak tempuh kelompok model (km).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -848,13 +848,13 @@
 <summary><h2>Bab 8: Sistem Rem, Kemudi, Suspensi, dan Kelaikan Jalan (Aspek Perawatan)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memfokuskan program inspeksi dan perawatan berkala pada subsistem keselamatan kritis kendaraan jalan raya sesuai kaidah inspeksi tahunan dan regulasi jalan raya.</p>
   <details>
-  <summary><h3>A. Inspeksi dan perawatan berkala sistem rem angin (*air brake*) dan hidrolik</h3></summary>
+  <summary><h3>A. Inspeksi dan perawatan berkala sistem rem angin (<em>air brake</em>) dan hidrolik</h3></summary>
   <p><strong>Catatan:</strong> Menjaga jarak henti dan stabilitas pengereman melalui uji kebocoran udara, pengukuran tebal kampas, dan penyetelan celah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan checklist kuantitatif uji sistem rem angin dan mengidentifikasi kondisi wajib tahan operasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji laju penurunan tekanan udara (*applied air loss rate*), pengurasan uap air tangki udara harian, pemeriksaan *slack adjuster* otomatis, dan batas keausan ketebalan kampas rem serta piringan/tromol.</p>
+  <p>Uji laju penurunan tekanan udara (<em>applied air loss rate</em>), pengurasan uap air tangki udara harian, pemeriksaan <em>slack adjuster</em> otomatis, dan batas keausan ketebalan kampas rem serta piringan/tromol.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Penurunan tekanan udara maksimum (uji 1 menit setelah tekanan stabil pada sistem rem angin kendaraan tunggal/gandeng); tebal minimum kampas rem $t_{\text{min}}$ (tipikal 6,4 mm / 1/4 inci untuk sepatu rem drum berat atau sesuai OEM).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -864,31 +864,31 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalkulasi desain termodinamika perpindahan panas tromol rem atau perancangan katup ABS.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 10 (inspeksi tahunan) dan Bab 1 (kewenangan *stop-work*).</p>
+  <p>Terhubung dengan Bab 10 (inspeksi tahunan) dan Bab 1 (kewenangan <em>stop-work</em>).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyetel manual *automatic slack adjuster* yang sudah aus alih-alih menggantinya sehingga celah rem kembali melebar di jalan.</p>
+  <p>Menyetel manual <em>automatic slack adjuster</em> yang sudah aus alih-alih menggantinya sehingga celah rem kembali melebar di jalan.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
-  <summary><h3>B. Pemeriksaan sistem kemudi, kelonggaran sendi (*play*), dan kesejajaran roda</h3></summary>
+  <summary><h3>B. Pemeriksaan sistem kemudi, kelonggaran sendi (<em>play</em>), dan kesejajaran roda</h3></summary>
   <p><strong>Catatan:</strong> Mencegah getaran kemudi, keausan ban tidak merata, dan risiko kehilangan kendali di kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan toleransi gerak bebas kemudi (*steering lash*) dan jadwal inspeksi *wheel alignment*.</p>
+  <p>Pembaca mampu menerapkan toleransi gerak bebas kemudi (<em>steering lash</em>) dan jadwal inspeksi <em>wheel alignment</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengukuran gerak bebas lingkar kemudi sesuai diameter roda kemudi; pemeriksaan *tie-rod end*, *kingpin*, *ball joint*, dan selang *power steering*; jadwal *alignment* pasca-penggantian suspensi atau setiap muncul keausan bahu ban.</p>
+  <p>Pengukuran gerak bebas lingkar kemudi sesuai diameter roda kemudi; pemeriksaan <em>tie-rod end</em>, <em>kingpin</em>, <em>ball joint</em>, dan selang <em>power steering</em>; jadwal <em>alignment</em> pasca-penggantian suspensi atau setiap muncul keausan bahu ban.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gerak bebas kemudi $\Delta L$ (mm); sudut *toe*, *camber*, dan *caster* (dalam derajat atau mm).</p>
+  <p>Gerak bebas kemudi $\Delta L$ (mm); sudut <em>toe</em>, <em>camber</em>, dan <em>caster</em> (dalam derajat atau mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kelonggaran visual dan torsi pada sambungan kemudi setiap PM-B; lakukan *alignment* bila terjadi deviasi keausan tapak $>1{,}5$ mm antara sisi dalam dan luar ban.</p>
+  <p>Periksa kelonggaran visual dan torsi pada sambungan kemudi setiap PM-B; lakukan <em>alignment</em> bila terjadi deviasi keausan tapak $>1{,}5$ mm antara sisi dalam dan luar ban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah truk memiliki keausan ban kemudi 3 mm lebih cepat di sisi dalam dibanding sisi luar pada jarak 25.000 km. Inspeksi menunjukkan *toe-out* berlebih; koreksi *alignment* (Rp 450.000) menyelamatkan dua ban kemudi senilai Rp 9.000.000 dari penggantian dini. Latihan: Jika koreksi memperpanjang umur ban depan dari 50.000 km menjadi 80.000 km, berapa persen kenaikan umur pakai? Jawaban: $(80.000 - 50.000)/50.000 \times 100\% = 60\%$.</p>
+  <p>Sebuah truk memiliki keausan ban kemudi 3 mm lebih cepat di sisi dalam dibanding sisi luar pada jarak 25.000 km. Inspeksi menunjukkan <em>toe-out</em> berlebih; koreksi <em>alignment</em> (Rp 450.000) menyelamatkan dua ban kemudi senilai Rp 9.000.000 dari penggantian dini. Latihan: Jika koreksi memperpanjang umur ban depan dari 50.000 km menjadi 80.000 km, berapa persen kenaikan umur pakai? Jawaban: $(80.000 - 50.000)/50.000 \times 100\% = 60\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika stabilitas lateral kendaraan (milik Buku 74–76).</p>
   <h4>Keterkaitan</h4>
   <p>Berinteraksi langsung dengan manajemen ban pada Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melakukan *alignment* roda tanpa terlebih dahulu mengganti *tie-rod end* atau *kingpin* yang sudah kocak.</p>
+  <p>Melakukan <em>alignment</em> roda tanpa terlebih dahulu mengganti <em>tie-rod end</em> atau <em>kingpin</em> yang sudah kocak.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
@@ -898,13 +898,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengenali tanda kelelahan suspensi dan menetapkan kriteria penggantian berpasangan.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemeriksaan retak daun pegas (*leaf spring*), kekencangan baut-U (*U-bolt*), kebocoran kantung udara (*air bag*) dan *height leveling valve*, serta kebocoran oli pada *shock absorber*.</p>
+  <p>Pemeriksaan retak daun pegas (<em>leaf spring</em>), kekencangan baut-U (<em>U-bolt</em>), kebocoran kantung udara (<em>air bag</em>) dan <em>height leveling valve</em>, serta kebocoran oli pada <em>shock absorber</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Torsi pengencangan *U-bolt*; perbedaan ketinggian bodi kiri-kanan $\Delta h$ (mm).</p>
+  <p>Torsi pengencangan <em>U-bolt</em>; perbedaan ketinggian bodi kiri-kanan $\Delta h$ (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa visual pegas dan baut-U tiap PM-A/B; lakukan *retorque U-bolt* pada 1.500–3.000 km pertama setelah pemasangan baru; ganti peredam kejut selalu secara berpasangan kiri-kanan pada satu sumbu.</p>
+  <p>Periksa visual pegas dan baut-U tiap PM-A/B; lakukan <em>retorque U-bolt</em> pada 1.500–3.000 km pertama setelah pemasangan baru; ganti peredam kejut selalu secara berpasangan kiri-kanan pada satu sumbu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada inspeksi sumbu depan kanan ditemukan *shock absorber* bocor basah dengan oli. Penggantian berpasangan kiri-kanan membutuhkan Rp 1.800.000 (2 unit), mencegah ketidakseimbangan redaman yang dapat memicu ban mengalami *cupping* dini. Latihan: Bila tinggi rangka kiri 1.020 mm dan kanan 995 mm, berapa $\Delta h$? Jawaban: $25$ mm.</p>
+  <p>Pada inspeksi sumbu depan kanan ditemukan <em>shock absorber</em> bocor basah dengan oli. Penggantian berpasangan kiri-kanan membutuhkan Rp 1.800.000 (2 unit), mencegah ketidakseimbangan redaman yang dapat memicu ban mengalami <em>cupping</em> dini. Latihan: Bila tinggi rangka kiri 1.020 mm dan kanan 995 mm, berapa $\Delta h$? Jawaban: $25$ mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan kekakuan pegas dan frekuensi pribadi kendaraan.</p>
   <h4>Keterkaitan</h4>
@@ -914,43 +914,43 @@
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
-  <summary><h3>D. Inspeksi struktur rangka, baut roda, dan perangkat gandeng (*fifth wheel*)</h3></summary>
+  <summary><h3>D. Inspeksi struktur rangka, baut roda, dan perangkat gandeng (<em>fifth wheel</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mencegah kecelakaan katastropik akibat roda lepas atau terputusnya trailer pada truk gandeng/semitrailer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi prosedur *retorque* baut roda dan celah penguncian *fifth wheel*.</p>
+  <p>Pembaca mampu memverifikasi prosedur <em>retorque</em> baut roda dan celah penguncian <em>fifth wheel</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan indikator penunjuk putaran baut roda (*wheel nut indicators*); prosedur *retorque* setelah pelepasan roda; inspeksi keausan *kingpin trailer*, *locking jaw*, dan pelumasan pelat *fifth wheel*; pemeriksaan retak lelah pada las rangka.</p>
+  <p>Penggunaan indikator penunjuk putaran baut roda (<em>wheel nut indicators</em>); prosedur <em>retorque</em> setelah pelepasan roda; inspeksi keausan <em>kingpin trailer</em>, <em>locking jaw</em>, dan pelumasan pelat <em>fifth wheel</em>; pemeriksaan retak lelah pada las rangka.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jarak *retorque* baut roda (umumnya 100–200 km pasca-ganti ban); pola pengencangan silang (*star pattern*).</p>
+  <p>Jarak <em>retorque</em> baut roda (umumnya 100–200 km pasca-ganti ban); pola pengencangan silang (<em>star pattern</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan aturan wajib: (1) kencangkan baut roda dengan kunci torsi terkalibrasi pola silang; (2) pasang indikator posisi mur; (3) wajibkan pemeriksaan ulang torsi setelah 100–200 km jalan pertama; (4) uji tarik (*tug test*) setelah pengaitan trailer.</p>
+  <p>Terapkan aturan wajib: (1) kencangkan baut roda dengan kunci torsi terkalibrasi pola silang; (2) pasang indikator posisi mur; (3) wajibkan pemeriksaan ulang torsi setelah 100–200 km jalan pertama; (4) uji tarik (<em>tug test</em>) setelah pengaitan trailer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada mencatat 120 kali bongkar pasang ban setiap bulan. Dengan waktu *retorque* terstandar 5 menit per unit setelah 150 km pertama, beban kerja tambahannya hanya $120 \times 5 / 60 = 10$ jam/bulan. Latihan: Jika kunci torsi memiliki toleransi kalibrasi $\pm 4\%$ pada target 600 Nm, berapa rentang torsi yang diterima? Jawaban: $576$–$624$ Nm.</p>
+  <p>Armada mencatat 120 kali bongkar pasang ban setiap bulan. Dengan waktu <em>retorque</em> terstandar 5 menit per unit setelah 150 km pertama, beban kerja tambahannya hanya $120 \times 5 / 60 = 10$ jam/bulan. Latihan: Jika kunci torsi memiliki toleransi kalibrasi $\pm 4\%$ pada target 600 Nm, berapa rentang torsi yang diterima? Jawaban: $576$–$624$ Nm.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis elemen hingga (FEA) tegangan rangka sasis.</p>
   <h4>Keterkaitan</h4>
   <p>Terkait langsung dengan protokol keselamatan pelepasan unit Bab 1.C dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengencangkan baut roda menggunakan *impact wrench* penuh tanpa verifikasi akhir kunci torsi sehingga baut meregang atau patah.</p>
+  <p>Mengencangkan baut roda menggunakan <em>impact wrench</em> penuh tanpa verifikasi akhir kunci torsi sehingga baut meregang atau patah.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
   <summary><h3>E. Penerangan, visibilitas, dan kelengkapan keselamatan wajib jalan raya</h3></summary>
-  <p><strong>Catatan:</strong> Menjamin fungsi lampu sinyal, *wiper*, kaca spion, dan perangkat darurat sebelum kendaraan beroperasi malam atau hujan.</p>
+  <p><strong>Catatan:</strong> Menjamin fungsi lampu sinyal, <em>wiper</em>, kaca spion, dan perangkat darurat sebelum kendaraan beroperasi malam atau hujan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun pemeriksaan cepat (*walk-around*) kelengkapan keselamatan yang terukur.</p>
+  <p>Pembaca dapat menyusun pemeriksaan cepat (<em>walk-around</em>) kelengkapan keselamatan yang terukur.</p>
   <h4>Poin bahasan</h4>
-  <p>Lampu utama, rem, sein, lampu dimensi samping, klakson, *wiper*/cairan pembersih, reflektor, segitiga pengaman, dan APAR; integrasi dengan *check-list* pre-trip DVIR.</p>
+  <p>Lampu utama, rem, sein, lampu dimensi samping, klakson, <em>wiper</em>/cairan pembersih, reflektor, segitiga pengaman, dan APAR; integrasi dengan <em>check-list</em> pre-trip DVIR.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persyaratan APAR sesuai kelas muatan; daftar item *walk-around* 10 menit.</p>
+  <p>Persyaratan APAR sesuai kelas muatan; daftar item <em>walk-around</em> 10 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Laksanakan uji keliling 360° searah jarum jam sebelum setiap keberangkatan; lampu rem/utama mati pada jam operasi malam otomatis menahan keberangkatan hingga diganti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada armada 25 truk boks, inspeksi bulanan menemukan 5 lampu rem mati dan 2 APAR melewati masa kedaluwarsa. Seluruh item diselesaikan dalam waktu rata-rata 20 menit per unit (total 2,33 jam). Latihan: Berapa persen unit armada yang memiliki temuan keselamatan minor pada bulan tersebut bila setiap temuan berasal dari unit berbeda? Jawaban: $(7/25) \times 100\% = 28\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan optik lampu LED atau sistem kabel *harness*.</p>
+  <p>Tidak membahas perancangan optik lampu LED atau sistem kabel <em>harness</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi daftar periksa DVIR Bab 10.A.</p>
   <h4>Kesalahan umum</h4>
@@ -962,21 +962,21 @@
   <p><strong>Catatan:</strong> Menjaga kepatuhan baku mutu emisi uji berkala (KIR) serta mencegah penumpukan jelaga yang menurunkan tenaga mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjadwalkan pemeriksaan filter udara, *fuel-water separator*, dan uji opasitas asap menjelang uji KIR.</p>
+  <p>Pembaca mampu menjadwalkan pemeriksaan filter udara, <em>fuel-water separator</em>, dan uji opasitas asap menjelang uji KIR.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengurasan rutin *water separator*; penggantian filter bahan bakar sesuai interval; uji opasitas asap (*smoke meter*) internal pra-KIR untuk mencegah gagal uji resmi.</p>
+  <p>Pengurasan rutin <em>water separator</em>; penggantian filter bahan bakar sesuai interval; uji opasitas asap (<em>smoke meter</em>) internal pra-KIR untuk mencegah gagal uji resmi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkat opasitas asap (%); rasio kegagalan uji emisi pertama (*first-pass yield*, %).</p>
+  <p>Tingkat opasitas asap (%); rasio kegagalan uji emisi pertama (<em>first-pass yield</em>, %).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan uji opasitas internal 14 hari sebelum tanggal jatuh tempo uji KIR resmi; jika mendekati ambang batas regulasi, bersihkan filter udara dan periksa kebocoran selang *intercooler*/*intake* sebelum dikirim ke penguji.</p>
+  <p>Lakukan uji opasitas internal 14 hari sebelum tanggal jatuh tempo uji KIR resmi; jika mendekati ambang batas regulasi, bersihkan filter udara dan periksa kebocoran selang <em>intercooler</em>/<em>intake</em> sebelum dikirim ke penguji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada 30 truk diesel menjalani uji KIR. Sebelum ada pra-uji internal, 6 unit gagal emisi pertama (*first-pass yield* 80%) sehingga memerlukan pengujian ulang dan 2 hari *downtime* ekstra per unit (12 hari-truk hilang). Latihan: Jika pra-uji menaikkan *first-pass yield* menjadi 96,7% (hanya 1 gagal), berapa hari-truk *downtime* yang dihemat? Jawaban: $(6 - 1) \times 2 = 10$ hari-truk.</p>
+  <p>Armada 30 truk diesel menjalani uji KIR. Sebelum ada pra-uji internal, 6 unit gagal emisi pertama (<em>first-pass yield</em> 80%) sehingga memerlukan pengujian ulang dan 2 hari <em>downtime</em> ekstra per unit (12 hari-truk hilang). Latihan: Jika pra-uji menaikkan <em>first-pass yield</em> menjadi 96,7% (hanya 1 gagal), berapa hari-truk <em>downtime</em> yang dihemat? Jawaban: $(6 - 1) \times 2 = 10$ hari-truk.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reaksi kimia katalis SCR atau regenerasi paksa DPF tingkat ECU (milik Buku 22).</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung kepatuhan uji berkala Bab 1.E dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan air menumpuk di *fuel-water separator* hingga merusak pompa dan injektor bahan bakar bertekanan tinggi.</p>
+  <p>Membiarkan air menumpuk di <em>fuel-water separator</em> hingga merusak pompa dan injektor bahan bakar bertekanan tinggi.</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
 </details>
@@ -986,60 +986,60 @@
 <p><strong>Catatan:</strong> Bab ini mengulas perawatan preventif kelistrikan dasar (baterai, pengisian, starter) dan AC kabin guna menjaga keandalan start pagi serta keselamatan/kebugaran pengemudi.</p>
   <details>
   <summary><h3>A. Pemeliharaan preventif sistem pengisian dan starter kendaraan</h3></summary>
-  <p><strong>Catatan:</strong> Memantau tegangan alternator, kekencangan sabuk (*belt*), dan kondisi terminal untuk mencegah kegagalan start.</p>
+  <p><strong>Catatan:</strong> Memantau tegangan alternator, kekencangan sabuk (<em>belt</em>), dan kondisi terminal untuk mencegah kegagalan start.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan gejala kerusakan baterai, alternator lemah, dan kebocoran arus (*parasitic draw*).</p>
+  <p>Pembaca dapat membedakan gejala kerusakan baterai, alternator lemah, dan kebocoran arus (<em>parasitic draw</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Uji tegangan beban pengisian pada putaran kerja (tipikal 13,8–14,5 V untuk sistem 12V atau 27,6–29,0 V untuk 24V); pemeriksaan keausan sabuk *serpentine* dan *tensioner*; pembersihan korosi terminal aki.</p>
+  <p>Uji tegangan beban pengisian pada putaran kerja (tipikal 13,8–14,5 V untuk sistem 12V atau 27,6–29,0 V untuk 24V); pemeriksaan keausan sabuk <em>serpentine</em> dan <em>tensioner</em>; pembersihan korosi terminal aki.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tegangan pengisian nominal $V_{\text{chg}}$; arus bocor diam (*parasitic draw*) maksimum $I_{\text{par}}$ (umumnya $\le 50$ mA untuk kendaraan niaga ringan tanpa perangkat *aftermarket* aktif).</p>
+  <p>Tegangan pengisian nominal $V_{\text{chg}}$; arus bocor diam (<em>parasitic draw</em>) maksimum $I_{\text{par}}$ (umumnya $\le 50$ mA untuk kendaraan niaga ringan tanpa perangkat <em>aftermarket</em> aktif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji pada setiap PM-B: (1) tegangan istirahat; (2) tegangan jatuh saat *cranking*; (3) tegangan pengisian dengan lampu dan AC menyala; (4) bersihkan dan lapisi terminal dengan pelindung korosi.</p>
+  <p>Uji pada setiap PM-B: (1) tegangan istirahat; (2) tegangan jatuh saat <em>cranking</em>; (3) tegangan pengisian dengan lampu dan AC menyala; (4) bersihkan dan lapisi terminal dengan pelindung korosi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah sistem 24V terbaca 25,8 V saat mesin menyala dengan beban lampu dan AC aktif. Nilai ini di bawah batas sehat 27,6 V, menandakan alternator gagal mengisi optimal sehingga baterai akan habis di tengah rute malam. Latihan: Jika arus bocor diam terukur 0,25 A (250 mA) pada baterai 100 Ah, berapa lama teoritis hingga kapasitas baterai turun 50% (50 Ah)? Jawaban: $50 / 0{,}25 = 200$ jam ($\approx 8{,}3$ hari).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perbaikan internal gulungan stator/dioda alternator atau teori rangkaian listrik (milik Bidang 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 5.E dalam menekan gangguan *no-start* pagi hari.</p>
+  <p>Melengkapi Bab 5.E dalam menekan gangguan <em>no-start</em> pagi hari.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti baterai baru berulang kali pada unit yang bermasalah tanpa menguji tegangan pengisian alternator dan arus bocor diam.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
   <details>
-  <summary><h3>B. Perawatan sabuk penggerak (*belt*), puli, dan tensioner</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah putusnya sabuk di jalan raya yang melumpuhkan pengisian baterai, pompa air, dan *power steering* sekaligus.</p>
+  <summary><h3>B. Perawatan sabuk penggerak (<em>belt</em>), puli, dan tensioner</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah putusnya sabuk di jalan raya yang melumpuhkan pengisian baterai, pompa air, dan <em>power steering</em> sekaligus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan kriteria inspeksi retak dan penggantian preventif sabuk sebelum putus.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan sabuk V dan *serpentine/multi-rib*; indikasi keausan (*glazing*, retak alur, tepi berserabut); pemeriksaan kelurusan puli (*alignment*) dan keausan *bearing tensioner*.</p>
+  <p>Perbedaan sabuk V dan <em>serpentine/multi-rib</em>; indikasi keausan (<em>glazing</em>, retak alur, tepi berserabut); pemeriksaan kelurusan puli (<em>alignment</em>) dan keausan <em>bearing tensioner</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas jumlah retak melintang per satuan panjang; batas usia/jarak penggantian preventif (misal 80.000–120.000 km sesuai spesifikasi OEM).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Inspeksi visual tiap PM-B menggunakan senter; dengarkan bunyi *chirp/squeal* saat start dingin; simpan sabuk baru cadangan hanya untuk pemulihan darurat jangka pendek.</p>
+  <p>Inspeksi visual tiap PM-B menggunakan senter; dengarkan bunyi <em>chirp/squeal</em> saat start dingin; simpan sabuk baru cadangan hanya untuk pemulihan darurat jangka pendek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk mengalami putus sabuk *serpentine* di jarak 95.000 km yang memicu *overheating* dan biaya derek + perbaikan Rp 6.500.000. Penggantian preventif pada PM-C 80.000 km hanya menelan biaya Rp 650.000. Latihan: Berapa rasio biaya korektif terhadap preventif pada kasus ini? Jawaban: $6.500.000 / 650.000 = 10\times$.</p>
+  <p>Truk mengalami putus sabuk <em>serpentine</em> di jarak 95.000 km yang memicu <em>overheating</em> dan biaya derek + perbaikan Rp 6.500.000. Penggantian preventif pada PM-C 80.000 km hanya menelan biaya Rp 650.000. Latihan: Berapa rasio biaya korektif terhadap preventif pada kasus ini? Jawaban: $6.500.000 / 650.000 = 10\times$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan mekanika gesek sabuk atau desain puli industri.</p>
   <h4>Keterkaitan</h4>
   <p>Terhubung dengan perawatan sistem pendingin di Bab 5.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan sabuk baru terpasang di atas puli *tensioner* yang sudah miring atau *bearing*-nya macet.</p>
+  <p>Membiarkan sabuk baru terpasang di atas puli <em>tensioner</em> yang sudah miring atau <em>bearing</em>-nya macet.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
   <details>
   <summary><h3>C. Pemeliharaan AC kabin dan sistem ventilasi untuk keselamatan pengemudi</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga suhu kabin dan kejelasan *defogger* kaca agar fokus pengemudi tidak menurun di iklim tropis/lembap.</p>
+  <p><strong>Catatan:</strong> Menjaga suhu kabin dan kejelasan <em>defogger</em> kaca agar fokus pengemudi tidak menurun di iklim tropis/lembap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun perawatan berkala kondensor, filter kabin, dan verifikasi tekanan refrigeran AC.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembersihan debu kisi kondensor depan; penggantian filter kabin (*cabin air filter*); pemeriksaan kebocoran selang refrigeran dan pengering (*receiver-drier*); hubungan kualitas kabin terhadap kelelahan pengemudi.</p>
+  <p>Pembersihan debu kisi kondensor depan; penggantian filter kabin (<em>cabin air filter</em>); pemeriksaan kebocoran selang refrigeran dan pengering (<em>receiver-drier</em>); hubungan kualitas kabin terhadap kelelahan pengemudi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suhu hembusan keluar ventilasi (*vent temperature*) sehat saat beban normal (umumnya 6–10 °C pada kabin sudah stabil); tekanan sisi rendah dan tinggi sesuai grafik suhu ambien.</p>
+  <p>Suhu hembusan keluar ventilasi (<em>vent temperature</em>) sehat saat beban normal (umumnya 6–10 °C pada kabin sudah stabil); tekanan sisi rendah dan tinggi sesuai grafik suhu ambien.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bersihkan kondensor dengan semprotan air bertekanan rendah saat PM-B; ganti filter kabin tiap 20.000–30.000 km (lebih cepat di rute berdebu); lakukan *leak test* sebelum isi ulang refrigeran.</p>
+  <p>Bersihkan kondensor dengan semprotan air bertekanan rendah saat PM-B; ganti filter kabin tiap 20.000–30.000 km (lebih cepat di rute berdebu); lakukan <em>leak test</em> sebelum isi ulang refrigeran.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari 40 pengemudi armada pengiriman tropis, keluhan AC kurang dingin mencapai 12 kejadian di kuartal panas. Inspeksi menunjukkan 9 unit hanya tersumbat debu pada kondensor dan filter kabin (biaya bersih Rp 150.000/unit) bukan kekurangan freon. Latihan: Berapa total biaya pembersihan dibanding pengisian ulang refrigeran penuh Rp 850.000/unit pada 9 unit tersebut? Jawaban: Rp 1.350.000 vs Rp 7.650.000 (hemat Rp 6.300.000).</p>
   <h4>Batas Cakupan</h4>
@@ -1047,7 +1047,7 @@
   <h4>Keterkaitan</h4>
   <p>Mendukung aspek ergonomi dan keselamatan pengemudi pada Bab 8.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menambah refrigeran terus-menerus pada sistem yang bocor tanpa mencari titik kebocoran dan mengganti *O-ring*.</p>
+  <p>Menambah refrigeran terus-menerus pada sistem yang bocor tanpa mencari titik kebocoran dan mengganti <em>O-ring</em>.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
   <details>
@@ -1055,39 +1055,39 @@
   <p><strong>Catatan:</strong> Menekan gangguan kelistrikan intermiten akibat kelembapan, pencucian bertekanan tinggi, dan gesekan kabel sasis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi titik rawan abrasi *wiring harness* dan menerapkan standar penyegelan konektor sesuai rujukan SAE J1455.</p>
+  <p>Pembaca mampu mengidentifikasi titik rawan abrasi <em>wiring harness</em> dan menerapkan standar penyegelan konektor sesuai rujukan SAE J1455.</p>
   <h4>Poin bahasan</h4>
-  <p>Dampak getaran jalan, suhu ekstrem, lumpur, dan pencucian uap/bertekanan tinggi pada konektor (*environmental factors* SAE J1455); pemasangan *loom*/pelindung kabel dan *grommet* pada lintasan tajam; penggunaan sambungan kedap air (*heat-shrink butt connector*).</p>
+  <p>Dampak getaran jalan, suhu ekstrem, lumpur, dan pencucian uap/bertekanan tinggi pada konektor (<em>environmental factors</em> SAE J1455); pemasangan <em>loom</em>/pelindung kabel dan <em>grommet</em> pada lintasan tajam; penggunaan sambungan kedap air (<em>heat-shrink butt connector</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Peringkat proteksi debu/air (IP67/IP69K pada konektor eksterior); titik pengikatan kabel maksimum per jarak bentang sasis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Audit jalur kabel area sasis/trailer setiap PM-C: (1) pastikan tidak ada kabel menggantung atau bergesekan dengan baut/rangka; (2) hindari mengarahkan *pressure washer* langsung ke konektor sensor dan kotak sekring; (3) ganti selotip hitam biasa dengan *heat-shrink* berlem.</p>
+  <p>Audit jalur kabel area sasis/trailer setiap PM-C: (1) pastikan tidak ada kabel menggantung atau bergesekan dengan baut/rangka; (2) hindari mengarahkan <em>pressure washer</em> langsung ke konektor sensor dan kotak sekring; (3) ganti selotip hitam biasa dengan <em>heat-shrink</em> berlem.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebanyak 8 kasus lampu trailer mati mendadak disebabkan sambungan kabel yang hanya dililit selotip listrik dan kemasukan air hujan. Perbaikan ulang dengan konektor kedap air membutuhkan Rp 180.000/trailer namun menghentikan keluhan berulang sepanjang tahun. Latihan: Bila rata-rata gangguan lama menyita 1,5 jam perbaikan per kejadian, berapa jam kerja mekanik yang dihemat dari 8 kejadian tersebut? Jawaban: $8 \times 1{,}5 = 12$ jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian laboratorium lingkungan SAE J1455 untuk perancang komponen elektronik OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan pengurangan *repeat codes* kelistrikan di Bab 7.C.</p>
+  <p>Terkait dengan pengurangan <em>repeat codes</em> kelistrikan di Bab 7.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyemprot langsung bagian alternator, modul ECU, dan kotak relai dengan air bertekanan tinggi saat mencuci ruang mesin.</p>
   <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
   <details>
-  <summary><h3>E. Manajemen sistem kelistrikan aksesoris (*aftermarket load*)</h3></summary>
+  <summary><h3>E. Manajemen sistem kelistrikan aksesoris (<em>aftermarket load</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mengendalikan penambahan beban listrik tambahan seperti lampu kerja, pendingin makanan, GPS, atau kamera kabin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat memverifikasi kecukupan margin kapasitas alternator terhadap total beban aksesoris tambahan.</p>
   <h4>Poin bahasan</h4>
-  <p>Risiko pembebanan berlebih akibat pemasangan aksesoris tanpa sekring khusus atau *relay*; perhitungan neraca arus dasar; aturan integrasi kabel tanpa mengupas *harness* pabrik utama.</p>
+  <p>Risiko pembebanan berlebih akibat pemasangan aksesoris tanpa sekring khusus atau <em>relay</em>; perhitungan neraca arus dasar; aturan integrasi kabel tanpa mengupas <em>harness</em> pabrik utama.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitas alternator $I_{\text{alt}}$ (A); beban standar kendaraan $I_{\text{std}}$ (A); beban aksesoris $I_{\text{acc}}$ (A); margin cadangan minimum $\ge 15\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung total beban $I_{\text{tot}} = I_{\text{std}} + I_{\text{acc}}$. Pastikan $I_{\text{tot}} \le 0{,}85 \cdot I_{\text{alt}}$. Wajibkan pemasangan sekring terpisah sedekat mungkin dengan sumber daya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk memakai alternator $I_{\text{alt}} = 100$ A dengan beban operasi malam standar $I_{\text{std}} = 65$ A. Batas aman beban total adalah $0{,}85 \times 100 = 85$ A, sehingga sisa kapasitas aksesoris maksimal $85 - 65 = 20$ A. Penambahan lampu sorot dan *inverter* sebesar 28 A akan menyebabkan defisit pengisian. Latihan: Jika tegangan sistem 12 V, berapa daya maksimum (Watt) untuk sisa kapasitas 20 A? Jawaban: $12 \times 20 = 240$ W.</p>
+  <p>Truk memakai alternator $I_{\text{alt}} = 100$ A dengan beban operasi malam standar $I_{\text{std}} = 65$ A. Batas aman beban total adalah $0{,}85 \times 100 = 85$ A, sehingga sisa kapasitas aksesoris maksimal $85 - 65 = 20$ A. Penambahan lampu sorot dan <em>inverter</em> sebesar 28 A akan menyebabkan defisit pengisian. Latihan: Jika tegangan sistem 12 V, berapa daya maksimum (Watt) untuk sisa kapasitas 20 A? Jawaban: $12 \times 20 = 240$ W.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain *power electronics* atau konverter DC-DC kendaraan listrik.</p>
+  <p>Tidak membahas desain <em>power electronics</em> atau konverter DC-DC kendaraan listrik.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga kesehatan pengisian pada Bab 9.A dan mencegah korsleting kebakaran armada.</p>
   <h4>Kesalahan umum</h4>
@@ -1098,7 +1098,7 @@
 
 <details>
 <summary><h2>Bab 10: Inspeksi Keselamatan, DVIR, dan Kepatuhan Regulasi Jalan Raya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengoperasionalkan sistem inspeksi berlapis dari pengemudi (*pre-trip/post-trip*) hingga inspeksi tahunan resmi serta retensi bukti hukum.</p>
+<p><strong>Catatan:</strong> Bab ini mengoperasionalkan sistem inspeksi berlapis dari pengemudi (<em>pre-trip/post-trip</em>) hingga inspeksi tahunan resmi serta retensi bukti hukum.</p>
   <details>
   <summary><h3>A. Pelaksanaan Driver Vehicle Inspection Report (DVIR) pre-trip dan post-trip</h3></summary>
   <p><strong>Catatan:</strong> Menjadikan pengemudi sebagai lini deteksi pertama cacat keselamatan sebelum dan sesudah operasi harian.</p>
@@ -1106,19 +1106,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan siklus DVIR tertutup (catat → nilai → perbaiki → verifikasi) sesuai praktik 49 CFR §396.11.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan pemeriksaan *pre-trip* (memastikan siap jalan) dan *post-trip* (melaporkan cacat untuk perbaikan malam hari); daftar komponen wajib periksa (rem servis/parkir, kemudi, lampu, ban, *coupling*, wiper, perlengkapan darurat); tanda tangan mekanik dan pengemudi berikutnya.</p>
+  <p>Perbedaan pemeriksaan <em>pre-trip</em> (memastikan siap jalan) dan <em>post-trip</em> (melaporkan cacat untuk perbaikan malam hari); daftar komponen wajib periksa (rem servis/parkir, kemudi, lampu, ban, <em>coupling</em>, wiper, perlengkapan darurat); tanda tangan mekanik dan pengemudi berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>DVIR (*Driver Vehicle Inspection Report*); cacat *safety-sensitive* (wajib diperbaiki sebelum berangkat) vs non-kritis.</p>
+  <p>DVIR (<em>Driver Vehicle Inspection Report</em>); cacat <em>safety-sensitive</em> (wajib diperbaiki sebelum berangkat) vs non-kritis.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Siklus 4 langkah: (1) pengemudi mengisi DVIR akhir trip; (2) temuan kritis mengunci status `OOS`; (3) mekanik memperbaiki & menandatangani sertifikasi selesai; (4) pengemudi shift berikutnya membaca & memverifikasi perbaikan sebelum jalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam satu minggu (240 trip), armada mengumpulkan 240 DVIR: 210 bersih (*no defect*), 22 temuan ringan, dan 8 temuan keselamatan kritis (tingkat temuan kritis $8/240 = 3{,}33\%$). Latihan: Berapa persen kepatuhan pengisian jika hanya 228 dari 240 trip yang menyetor DVIR? Jawaban: $(228/240) \times 100\% = 95{,}0\%$.</p>
+  <p>Dalam satu minggu (240 trip), armada mengumpulkan 240 DVIR: 210 bersih (<em>no defect</em>), 22 temuan ringan, dan 8 temuan keselamatan kritis (tingkat temuan kritis $8/240 = 3{,}33\%$). Latihan: Berapa persen kepatuhan pengisian jika hanya 228 dari 240 trip yang menyetor DVIR? Jawaban: $(228/240) \times 100\% = 95{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aplikasi perangkat lunak DVIR komersial tertentu.</p>
   <h4>Keterkaitan</h4>
   <p>Terkait langsung dengan peran RACI Bab 1.C dan status unit Bab 4.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan pengemudi mencentang seluruh item "Baik" dalam 15 detik tanpa benar-benar turun mengelilingi kendaraan (*pencil whipping*).</p>
+  <p>Membiarkan pengemudi mencentang seluruh item "Baik" dalam 15 detik tanpa benar-benar turun mengelilingi kendaraan (<em>pencil whipping</em>).</p>
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
@@ -1144,19 +1144,19 @@
   <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
-  <summary><h3>C. Manajemen inspeksi pinggir jalan (*roadside inspection*) dan koreksi temuan</h3></summary>
+  <summary><h3>C. Manajemen inspeksi pinggir jalan (<em>roadside inspection</em>) dan koreksi temuan</h3></summary>
   <p><strong>Catatan:</strong> Menangani laporan pemeriksaan otoritas di jalan raya dan menutup sertifikasi perbaikan tepat waktu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memproses dokumen *roadside inspection* dan memastikan tenggat sertifikasi 15 hari serta retensi 12 bulan dipenuhi.</p>
+  <p>Pembaca mampu memproses dokumen <em>roadside inspection</em> dan memastikan tenggat sertifikasi 15 hari serta retensi 12 bulan dipenuhi.</p>
   <h4>Poin bahasan</h4>
-  <p>Klasifikasi pelanggaran *driver* vs *vehicle maintenance*; batas waktu penandatanganan sertifikasi perbaikan dan pengembalian salinan ke instansi (15 hari sesuai 49 CFR §396.9); kewajiban penyimpanan salinan di depot selama 12 bulan.</p>
+  <p>Klasifikasi pelanggaran <em>driver</em> vs <em>vehicle maintenance</em>; batas waktu penandatanganan sertifikasi perbaikan dan pengembalian salinan ke instansi (15 hari sesuai 49 CFR §396.9); kewajiban penyimpanan salinan di depot selama 12 bulan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tenggat sertifikasi perbaikan $t_{\text{cert}} = 15$ hari; retensi arsip $t_{\text{ret,rs}} = 12$ bulan; *out-of-service rate* kendaraan (%).</p>
+  <p>Tenggat sertifikasi perbaikan $t_{\text{cert}} = 15$ hari; retensi arsip $t_{\text{ret,rs}} = 12$ bulan; <em>out-of-service rate</em> kendaraan (%).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur tanggap cepat: (1) terima foto laporan dari pengemudi pada hari pemeriksaan; (2) jika berstatus `OOS`, perbaiki di tempat sebelum unit bergerak; (3) selesaikan perbaikan non-OOS dalam $<7$ hari; (4) kirim bukti sertifikasi sebelum hari ke-15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 20 inspeksi pinggir jalan dalam setahun, 2 unit mendapat status `OOS` karena masalah lampu dan kebocoran rem. *Vehicle OOS rate* adalah $(2/20) \times 100\% = 10\%$. Latihan: Bila 10 unit lain lulus tanpa catatan sama sekali, berapa rasio inspeksi bersih (*clean inspection rate*)? Jawaban: $(10/20) \times 100\% = 50\%$.</p>
+  <p>Dari 20 inspeksi pinggir jalan dalam setahun, 2 unit mendapat status `OOS` karena masalah lampu dan kebocoran rem. <em>Vehicle OOS rate</em> adalah $(2/20) \times 100\% = 10\%$. Latihan: Bila 10 unit lain lulus tanpa catatan sama sekali, berapa rasio inspeksi bersih (<em>clean inspection rate</em>)? Jawaban: $(10/20) \times 100\% = 50\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembelaan hukum sengketa tilang di pengadilan.</p>
   <h4>Keterkaitan</h4>
@@ -1170,15 +1170,15 @@
   <p><strong>Catatan:</strong> Melindungi mekanik dari cedera serius saat bekerja di bawah kendaraan berat dan sistem bertekanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan protokol penopang mekanis (*jack stands*) dan penguncian energi sebelum masuk ke kolong kendaraan.</p>
+  <p>Pembaca dapat menerapkan protokol penopang mekanis (<em>jack stands</em>) dan penguncian energi sebelum masuk ke kolong kendaraan.</p>
   <h4>Poin bahasan</h4>
-  <p>Larangan keras bekerja di bawah kendaraan yang hanya ditopang dongkrak hidrolik; penggunaan *wheel chock* (ganjal ban); prosedur *Lockout-Tagout* (LOTO) saat bekerja di area kipas radiator, sabuk, atau suspensi udara; pembuangan tekanan tangki udara sebelum membuka saluran rem.</p>
+  <p>Larangan keras bekerja di bawah kendaraan yang hanya ditopang dongkrak hidrolik; penggunaan <em>wheel chock</em> (ganjal ban); prosedur <em>Lockout-Tagout</em> (LOTO) saat bekerja di area kipas radiator, sabuk, atau suspensi udara; pembuangan tekanan tangki udara sebelum membuka saluran rem.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kapasitas aman kerja (*Working Load Limit*/WLL) dongkrak dan *jack stand*; faktor keamanan penopang $\ge 2$.</p>
+  <p>Kapasitas aman kerja (<em>Working Load Limit</em>/WLL) dongkrak dan <em>jack stand</em>; faktor keamanan penopang $\ge 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lima aturan wajib kolong: (1) parkir di lantai datar & rem parkir aktif; (2) ganjal roda depan/belakang; (3) lepaskan kunci kontak/LOTO; (4) angkat di titik resmi rangka dan pasang *jack stand* berkekuatan memadai; (5) goyangkan ringan unit untuk uji stabilitas sebelum masuk kolong.</p>
+  <p>Lima aturan wajib kolong: (1) parkir di lantai datar & rem parkir aktif; (2) ganjal roda depan/belakang; (3) lepaskan kunci kontak/LOTO; (4) angkat di titik resmi rangka dan pasang <em>jack stand</em> berkekuatan memadai; (5) goyangkan ringan unit untuk uji stabilitas sebelum masuk kolong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah truk bermuatan kosong memiliki berat sumbu depan 4.500 kg (4,5 ton). Dua buah *jack stand* masing-masing berkapasitas 6 ton dipasang di bawah sumbu depan (kapasitas gabungan 12 ton), memberikan rasio keamanan $12 / 4{,}5 = 2{,}67$. Latihan: Apakah aman menggunakan 2 buah *jack stand* masing-masing 2 ton untuk sumbu seberat 4,5 ton? Jawaban: Tidak aman, karena kapasitas gabungan 4 ton < 4,5 ton.</p>
+  <p>Sebuah truk bermuatan kosong memiliki berat sumbu depan 4.500 kg (4,5 ton). Dua buah <em>jack stand</em> masing-masing berkapasitas 6 ton dipasang di bawah sumbu depan (kapasitas gabungan 12 ton), memberikan rasio keamanan $12 / 4{,}5 = 2{,}67$. Latihan: Apakah aman menggunakan 2 buah <em>jack stand</em> masing-masing 2 ton untuk sumbu seberat 4,5 ton? Jawaban: Tidak aman, karena kapasitas gabungan 4 ton < 4,5 ton.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem K3 manufaktur pabrik besar (dibahas pada rumpun K3 dan Ergonomi Industri Buku 66–72).</p>
   <h4>Keterkaitan</h4>
@@ -1194,7 +1194,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu melakukan audit sampel acak kelengkapan berkas pemeliharaan armada.</p>
   <h4>Poin bahasan</h4>
-  <p>Isi berkas induk tiap unit: identitas teknis (§396.3(b)), jadwal PM jatuh tempo, riwayat WO perbaikan/PM, laporan inspeksi tahunan & uji KIR, serta catatan recall/kampanye pabrikan; manfaat kelengkapan arsip terhadap nilai jual kembali (*resale value*).</p>
+  <p>Isi berkas induk tiap unit: identitas teknis (§396.3(b)), jadwal PM jatuh tempo, riwayat WO perbaikan/PM, laporan inspeksi tahunan & uji KIR, serta catatan recall/kampanye pabrikan; manfaat kelengkapan arsip terhadap nilai jual kembali (<em>resale value</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Skor kelengkapan arsip $C_{\text{doc}} = \frac{\text{Dokumen lengkap}}{\text{Total dokumen wajib}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1202,7 +1202,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Audit kuartal memeriksa 10 unit masing-masing 5 dokumen wajib (total 50 dokumen). Ditemukan 3 dokumen WO belum dilampirkan tanda tangan pengesahan dan 1 laporan inspeksi tahunan belum dipindai. Maka $C_{\text{doc}} = (46/50) \times 100\% = 92{,}0\%$. Latihan: Berapa banyak dokumen yang wajib dipenuhi agar mencapai target minimum $96\%$ pada sampel 50 dokumen? Jawaban: $0{,}96 \times 50 = 48$ dokumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem penyimpanan arsip berbasis *blockchain*.</p>
+  <p>Tidak membahas sistem penyimpanan arsip berbasis <em>blockchain</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Berhubungan dengan penilaian nilai jual kembali di Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1213,7 +1213,7 @@
 
 <details>
 <summary><h2>Bab 11: Pembentukan Biaya per Kilometer (Cost/km) dan Struktur TCO Armada</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan komponen biaya tetap dan variabel kendaraan jalan raya serta metode penghitungan biaya per kilometer (*cost/km*) sebagai dasar penetapan tarif dan efisiensi operasi.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan komponen biaya tetap dan variabel kendaraan jalan raya serta metode penghitungan biaya per kilometer (<em>cost/km</em>) sebagai dasar penetapan tarif dan efisiensi operasi.</p>
   <details>
   <summary><h3>A. Pemisahan biaya tetap (fixed) vs biaya variabel (variable) armada</h3></summary>
   <p><strong>Catatan:</strong> Mengelompokkan seluruh pos pengeluaran armada agar analisis utilisasi dan penetapan harga angkut tidak bias.</p>
@@ -1243,13 +1243,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memisahkan CPK pemeliharaan dari bahan bakar dan ban agar kinerja bengkel mudah dibandingkan antar-unit.</p>
   <h4>Poin bahasan</h4>
-  <p>Cakupan M&R (*Maintenance & Repair*): suku cadang PM/CM, oli/cairan, jam kerja mekanik internal, dan faktur bengkel eksternal; normalisasi lintas kelas kendaraan (LCV vs truk sedang vs truk berat).</p>
+  <p>Cakupan M&R (<em>Maintenance & Repair</em>): suku cadang PM/CM, oli/cairan, jam kerja mekanik internal, dan faktur bengkel eksternal; normalisasi lintas kelas kendaraan (LCV vs truk sedang vs truk berat).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total biaya M&R tahunan $C_{\text{MR}}$ (Rp/tahun); jarak tempuh $D$ (km/tahun); $\text{CPK}_{\text{MR}} = C_{\text{MR}} / D$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $\text{CPK}_{\text{MR}}$ bulanan dan *rolling 12-month* untuk meredam lonjakan sesaat akibat penggantian komponen besar (seperti kopling atau ban).</p>
+  <p>Hitung $\text{CPK}_{\text{MR}}$ bulanan dan <em>rolling 12-month</em> untuk meredam lonjakan sesaat akibat penggantian komponen besar (seperti kopling atau ban).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada 10 truk berat menempuh total $D = 1.000.000$ km/tahun dengan pengeluaran M&R total $C_{\text{MR}} = \text{Rp } 950.000.000$. Maka $\text{CPK}_{\text{MR}} = \text{Rp } 950$/km. Jika dibandingkan model truk serupa pada *benchmark* Rp 800/km, terdapat potensi efisiensi Rp 150/km ($\text{Rp } 150.000.000$/tahun). Latihan: Bila satu unit menempuh 90.000 km dengan biaya M&R Rp 108.000.000, berapa $\text{CPK}_{\text{MR}}$ unit tersebut? Jawaban: $\text{Rp } 1.200$/km.</p>
+  <p>Armada 10 truk berat menempuh total $D = 1.000.000$ km/tahun dengan pengeluaran M&R total $C_{\text{MR}} = \text{Rp } 950.000.000$. Maka $\text{CPK}_{\text{MR}} = \text{Rp } 950$/km. Jika dibandingkan model truk serupa pada <em>benchmark</em> Rp 800/km, terdapat potensi efisiensi Rp 150/km ($\text{Rp } 150.000.000$/tahun). Latihan: Bila satu unit menempuh 90.000 km dengan biaya M&R Rp 108.000.000, berapa $\text{CPK}_{\text{MR}}$ unit tersebut? Jawaban: $\text{Rp } 1.200$/km.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penetapan tarif angkutan logistik pasar atau margin keuntungan perusahaan.</p>
   <h4>Keterkaitan</h4>
@@ -1263,9 +1263,9 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa kendaraan jarang dipakai tetap menjadi beban finansial tinggi pada neraca armada.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi unit *underutilized* yang sebaiknya direlokasi atau dilepas (*right-sizing*).</p>
+  <p>Pembaca mampu mengidentifikasi unit <em>underutilized</em> yang sebaiknya direlokasi atau dilepas (<em>right-sizing</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Kurva hiperbolik $C_F / D$; definisi ambang utilisasi minimum per kelas kendaraan; opsi *pooling* atau sewa jangka pendek untuk kebutuhan musiman.</p>
+  <p>Kurva hiperbolik $C_F / D$; definisi ambang utilisasi minimum per kelas kendaraan; opsi <em>pooling</em> atau sewa jangka pendek untuk kebutuhan musiman.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio utilisasi aktual terhadap target $U = D_{\text{act}} / D_{\text{target}}$; biaya tetap per km pada kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1275,31 +1275,31 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi kontrak sewa harian/bulanan pihak ketiga secara hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi keputusan *spare fleet ratio* pada Bab 4.B.</p>
+  <p>Melengkapi keputusan <em>spare fleet ratio</em> pada Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Mempertahankan kendaraan cadangan tua berbiaya pajak dan asuransi tinggi hanya karena "suatu saat mungkin dibutuhkan".</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
-  <summary><h3>D. Alokasi biaya tidak langsung (*overhead*) bengkel armada</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung tarif jam kerja mekanik *fully loaded* agar perbandingan biaya internal dan bengkel luar berlangsung adil.</p>
+  <summary><h3>D. Alokasi biaya tidak langsung (<em>overhead</em>) bengkel armada</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tarif jam kerja mekanik <em>fully loaded</em> agar perbandingan biaya internal dan bengkel luar berlangsung adil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun tarif per jam bengkel internal (*shop labor rate*) yang mencakup *overhead* operasional.</p>
+  <p>Pembaca mampu menyusun tarif per jam bengkel internal (<em>shop labor rate</em>) yang mencakup <em>overhead</em> operasional.</p>
   <h4>Poin bahasan</h4>
-  <p>Komponen tarif mekanik: upah dasar + tunjangan/lembur + *overhead* fasilitas (listrik, sewa, kalibrasi alat, perangkat lunak CMMS) dibagi total jam *billable* produktif.</p>
+  <p>Komponen tarif mekanik: upah dasar + tunjangan/lembur + <em>overhead</em> fasilitas (listrik, sewa, kalibrasi alat, perangkat lunak CMMS) dibagi total jam <em>billable</em> produktif.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total biaya bengkel tahunan $C_{\text{shop}}$ (tanpa suku cadang); total jam produktif terjual ke WO $H_{\text{bill}}$; tarif jam kerja $r_{\text{lab}} = C_{\text{shop}} / H_{\text{bill}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan penyebut memakai jam produktif yang benar-benar dibebankan ke WO (umumnya 70–80% dari jam hadir), bukan jam kerja kotor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah bengkel internal memiliki gaji + tunjangan 4 mekanik Rp 480.000.000/tahun serta *overhead* gedung/alat Rp 240.000.000/tahun ($C_{\text{shop}} = \text{Rp } 720.000.000$). Total jam produktif tercatat $H_{\text{bill}} = 6.000$ jam/tahun. Maka $r_{\text{lab}} = 720.000.000 / 6.000 = \text{Rp } 120.000$/jam. Latihan: Bila satu WO PM-B memakan 3,5 jam mekanik, berapa biaya tenaga kerja yang wajib dibebankan? Jawaban: $3{,}5 \times 120.000 = \text{Rp } 420.000$.</p>
+  <p>Sebuah bengkel internal memiliki gaji + tunjangan 4 mekanik Rp 480.000.000/tahun serta <em>overhead</em> gedung/alat Rp 240.000.000/tahun ($C_{\text{shop}} = \text{Rp } 720.000.000$). Total jam produktif tercatat $H_{\text{bill}} = 6.000$ jam/tahun. Maka $r_{\text{lab}} = 720.000.000 / 6.000 = \text{Rp } 120.000$/jam. Latihan: Bila satu WO PM-B memakan 3,5 jam mekanik, berapa biaya tenaga kerja yang wajib dibebankan? Jawaban: $3{,}5 \times 120.000 = \text{Rp } 420.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas akuntansi biaya pabrik manufaktur (*activity-based costing* lintas departemen).</p>
+  <p>Tidak membahas akuntansi biaya pabrik manufaktur (<em>activity-based costing</em> lintas departemen).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyempurnakan akurasi perbandingan *in-house* vs *outsource* pada Bab 3.E.</p>
+  <p>Menyempurnakan akurasi perbandingan <em>in-house</em> vs <em>outsource</em> pada Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membandingkan tarif bengkel luar (yang sudah mencakup *overhead* dan laba) hanya dengan gaji pokok mekanik internal.</p>
+  <p>Membandingkan tarif bengkel luar (yang sudah mencakup <em>overhead</em> dan laba) hanya dengan gaji pokok mekanik internal.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
   <details>
@@ -1309,9 +1309,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjalankan rekonsiliasi bulanan untuk menemukan biaya perawatan yang luput tercatat pada WO.</p>
   <h4>Poin bahasan</h4>
-  <p>Sumber selisih umum: pembelian darurat tunai di jalan (*petty cash*), faktur bengkel luar yang belum dimasukkan ke CMMS, selisih stok gudang (*shrinkage*), dan beda waktu pencatatan (*accrual*).</p>
+  <p>Sumber selisih umum: pembelian darurat tunai di jalan (<em>petty cash</em>), faktur bengkel luar yang belum dimasukkan ke CMMS, selisih stok gudang (<em>shrinkage</em>), dan beda waktu pencatatan (<em>accrual</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Total biaya CMMS $C_{\text{CMMS}}$; total biaya *General Ledger* $C_{\text{GL}}$; varians rekonsiliasi $V_r = \frac{|C_{\text{GL}} - C_{\text{CMMS}}|}{C_{\text{GL}}} \times 100\%$.</p>
+  <p>Total biaya CMMS $C_{\text{CMMS}}$; total biaya <em>General Ledger</em> $C_{\text{GL}}$; varians rekonsiliasi $V_r = \frac{|C_{\text{GL}} - C_{\text{CMMS}}|}{C_{\text{GL}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Targetkan varians $V_r < 3\%$ setiap tutup buku bulanan; telusuri setiap transaksi GL $> \text{Rp } 1.000.000$ yang belum memiliki nomor WO padanan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1334,15 +1334,15 @@
   <p><strong>Catatan:</strong> Menghitung anggaran tahunan berdasarkan proyeksi kilometer dan umur armada, bukan sekadar menaikkan angka tahun lalu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun anggaran M&R tahunan yang memisahkan PM terjadwal, korektif terduga, ban, dan *major overhaul*.</p>
+  <p>Pembaca mampu membangun anggaran M&R tahunan yang memisahkan PM terjadwal, korektif terduga, ban, dan <em>major overhaul</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Pendekatan *zero-based/driver-based* (jumlah unit × proyeksi km × biaya standar per km + daftar komponen besar jatuh tempo); cadangan kontingensi untuk kerusakan tak terduga (umumnya 5–10% dari pos korektif).</p>
+  <p>Pendekatan <em>zero-based/driver-based</em> (jumlah unit × proyeksi km × biaya standar per km + daftar komponen besar jatuh tempo); cadangan kontingensi untuk kerusakan tak terduga (umumnya 5–10% dari pos korektif).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Anggaran PM $B_{\text{PM}}$; anggaran korektif $B_{\text{CM}}$; anggaran ban $B_T$; cadangan *overhaul* $B_O$; total anggaran $B_{\text{tot}}$.</p>
+  <p>Anggaran PM $B_{\text{PM}}$; anggaran korektif $B_{\text{CM}}$; anggaran ban $B_T$; cadangan <em>overhaul</em> $B_O$; total anggaran $B_{\text{tot}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung tiap pos berdasarkan volume kilometer masing-masing kelompok umur unit (armada baru di bawah garansi vs armada >5 tahun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada 20 truk menempuh 100.000 km/unit/tahun (total 2.000.000 km). Biaya standar: PM Rp 250/km, korektif Rp 350/km, ban Rp 200/km, plus 2 unit dijadwalkan *overhaul* kopling/suspensi masing-masing Rp 25.000.000. Maka $B_{\text{PM}} = \text{Rp } 500\text{ jt}$, $B_{\text{CM}} = \text{Rp } 700\text{ jt}$, $B_T = \text{Rp } 400\text{ jt}$, $B_O = \text{Rp } 50\text{ jt}$; total $B_{\text{tot}} = \text{Rp } 1.650.000.000$. Latihan: Bila rata-rata jarak tempuh tahun depan naik 10%, berapa anggaran PM baru? Jawaban: $\text{Rp } 550.000.000$.</p>
+  <p>Armada 20 truk menempuh 100.000 km/unit/tahun (total 2.000.000 km). Biaya standar: PM Rp 250/km, korektif Rp 350/km, ban Rp 200/km, plus 2 unit dijadwalkan <em>overhaul</em> kopling/suspensi masing-masing Rp 25.000.000. Maka $B_{\text{PM}} = \text{Rp } 500\text{ jt}$, $B_{\text{CM}} = \text{Rp } 700\text{ jt}$, $B_T = \text{Rp } 400\text{ jt}$, $B_O = \text{Rp } 50\text{ jt}$; total $B_{\text{tot}} = \text{Rp } 1.650.000.000$. Latihan: Bila rata-rata jarak tempuh tahun depan naik 10%, berapa anggaran PM baru? Jawaban: $\text{Rp } 550.000.000$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penganggaran belanja modal (CapEx) pembelian unit baru secara korporat.</p>
   <h4>Keterkaitan</h4>
@@ -1358,7 +1358,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memisahkan varians volume (kilometer) dari varians tarif/efisiensi (Rp/km) serta menghitung rasio PM:CM.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemisahan varians volume vs efisiensi; rasio sehat pengeluaran biaya PM terhadap total M&R (umumnya makin tinggi porsi PM terencana, makin terkendali biaya darurat); pelacakan *unplanned repair spend*.</p>
+  <p>Pemisahan varians volume vs efisiensi; rasio sehat pengeluaran biaya PM terhadap total M&R (umumnya makin tinggi porsi PM terencana, makin terkendali biaya darurat); pelacakan <em>unplanned repair spend</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio pengeluaran terencana $R_{\text{plan}} = \frac{C_{\text{PM}}}{C_{\text{PM}} + C_{\text{CM}}} \times 100\%$; varians total $V = C_{\text{act}} - B$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1375,22 +1375,22 @@
   </details>
   <details>
   <summary><h3>C. Pengendalian stok suku cadang kritis dan klasifikasi ABC-VED</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan suku cadang apa yang wajib tersedia di gudang depot guna mencegah *downtime* panjang tanpa menumpuk modal mati.</p>
+  <p><strong>Catatan:</strong> Menentukan suku cadang apa yang wajib tersedia di gudang depot guna mencegah <em>downtime</em> panjang tanpa menumpuk modal mati.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggabungkan nilai konsumsi (ABC) dengan tingkat kekritisan keselamatan/operasi (VED) dalam penentuan stok.</p>
   <h4>Poin bahasan</h4>
-  <p>Klasifikasi ABC (nilai penggunaan tahunan) dan VED (*Vital, Essential, Desirable*); penetapan *reorder point* (ROP) sederhana berdasarkan waktu tunggu pemasok (*lead time*) dan stok pengaman (*safety stock*).</p>
+  <p>Klasifikasi ABC (nilai penggunaan tahunan) dan VED (<em>Vital, Essential, Desirable</em>); penetapan <em>reorder point</em> (ROP) sederhana berdasarkan waktu tunggu pemasok (<em>lead time</em>) dan stok pengaman (<em>safety stock</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemakaian harian rata-rata $d_u$ (unit/hari); *lead time* $L$ (hari); *safety stock* $SS$; titik pesan ulang $\text{ROP} = d_u \cdot L + SS$.</p>
+  <p>Pemakaian harian rata-rata $d_u$ (unit/hari); <em>lead time</em> $L$ (hari); <em>safety stock</em> $SS$; titik pesan ulang $\text{ROP} = d_u \cdot L + SS$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Simpan stok pengaman lebih ketat untuk suku cadang kelas `V` (*Vital* bagi keselamatan/operasi, misal kampas rem, filter solar, relay utama); terapkan pemesanan *on-demand* untuk suku cadang kelas `CD` (*low value, desirable*).</p>
+  <p>Simpan stok pengaman lebih ketat untuk suku cadang kelas `V` (<em>Vital</em> bagi keselamatan/operasi, misal kampas rem, filter solar, relay utama); terapkan pemesanan <em>on-demand</em> untuk suku cadang kelas `CD` (<em>low value, desirable</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bengkel menggunakan filter oli rata-rata $d_u = 2$ buah/hari, *lead time* pemasok $L = 5$ hari, dan stok pengaman $SS = 6$ buah. Maka titik pesan ulang $\text{ROP} = (2 \times 5) + 6 = 16$ buah. Latihan: Jika pemasok terlambat sehingga $L$ naik menjadi 8 hari, berapa nilai ROP baru yang aman? Jawaban: $(2 \times 8) + 6 = 22$ buah.</p>
+  <p>Bengkel menggunakan filter oli rata-rata $d_u = 2$ buah/hari, <em>lead time</em> pemasok $L = 5$ hari, dan stok pengaman $SS = 6$ buah. Maka titik pesan ulang $\text{ROP} = (2 \times 5) + 6 = 16$ buah. Latihan: Jika pemasok terlambat sehingga $L$ naik menjadi 8 hari, berapa nilai ROP baru yang aman? Jawaban: $(2 \times 8) + 6 = 22$ buah.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan perangkat lunak WMS atau optimasi multi-echelon tingkat rantai pasok nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung kesiapan *kitting* pada Bab 3.D dan penurunan MTTR pada Bab 13.</p>
+  <p>Mendukung kesiapan <em>kitting</em> pada Bab 3.D dan penurunan MTTR pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghabiskan anggaran gudang untuk suku cadang mahal yang jarang rusak sementara filter PM harian sering kehabisan stok.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
@@ -1400,9 +1400,9 @@
   <p><strong>Catatan:</strong> Mengukur kepatuhan waktu kirim, ketepatan harga, dan mutu garansi pengerjaan bengkel pihak ketiga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat kartu skor (*scorecard*) vendor suku cadang dan bengkel eksternal berbasis data objektif.</p>
+  <p>Pembaca mampu membuat kartu skor (<em>scorecard</em>) vendor suku cadang dan bengkel eksternal berbasis data objektif.</p>
   <h4>Poin bahasan</h4>
-  <p>Metrik SLA: *On-Time In-Full* (OTIF) pemasok suku cadang; *turnaround time* (TAT) bengkel luar; rasio klaim garansi/*rework*; perbandingan harga pasar tahunan.</p>
+  <p>Metrik SLA: <em>On-Time In-Full</em> (OTIF) pemasok suku cadang; <em>turnaround time</em> (TAT) bengkel luar; rasio klaim garansi/<em>rework</em>; perbandingan harga pasar tahunan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{OTIF} = \frac{\text{Pesanan tepat waktu \& lengkap}}{\text{Total pesanan}} \times 100\%$; rata-rata waktu selesai bengkel luar (hari).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1412,25 +1412,25 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses tender hukum pengadaan publik.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung keputusan *outsource* di Bab 3.E.</p>
+  <p>Mendukung keputusan <em>outsource</em> di Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih vendor suku cadang termurah semata tanpa menghitung kerugian *downtime* akibat keterlambatan kirim atau komponen palsu.</p>
+  <p>Memilih vendor suku cadang termurah semata tanpa menghitung kerugian <em>downtime</em> akibat keterlambatan kirim atau komponen palsu.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
   <details>
   <summary><h3>E. Kebijakan suku cadang OEM vs aftermarket berkualitas setara</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun aturan teknis pemilihan suku cadang asli pabrikan versus alternatif *aftermarket* berdasarkan tingkat risiko sistem.</p>
+  <p><strong>Catatan:</strong> Menyusun aturan teknis pemilihan suku cadang asli pabrikan versus alternatif <em>aftermarket</em> berdasarkan tingkat risiko sistem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan sistem kendaraan yang wajib memakai OEM dari komponen yang aman memakai *aftermarket* terverifikasi.</p>
+  <p>Pembaca dapat membedakan sistem kendaraan yang wajib memakai OEM dari komponen yang aman memakai <em>aftermarket</em> terverifikasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Zona wajib OEM/Tier-1 (komponen keselamatan rem/kemudi, sensor manajemen mesin kritis, *seal* internal transmisi); zona *aftermarket* teruji (filter udara kabin, bohlam, wiper, bodi minor); uji coba terukur (*pilot test*) sebelum adopsi massal.</p>
+  <p>Zona wajib OEM/Tier-1 (komponen keselamatan rem/kemudi, sensor manajemen mesin kritis, <em>seal</em> internal transmisi); zona <em>aftermarket</em> teruji (filter udara kabin, bohlam, wiper, bodi minor); uji coba terukur (<em>pilot test</em>) sebelum adopsi massal.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya per kilometer komponen $c_{\text{part}} = P / L$ (Rp/km), dengan $P$ harga beli dan $L$ umur pakai aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu bandingkan $c_{\text{part}}$, bukan harga beli satuan $P$. Sebuah suku cadang lebih murah 30% tetapi berumur 50% lebih pendek sebenarnya jauh lebih mahal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Filter bahan bakar OEM berharga Rp 300.000 dengan umur aman 20.000 km ($c_{\text{part}} = \text{Rp } 15$/km). Filter murah tanpa merek berharga Rp 180.000 tetapi harus diganti tiap 10.000 km ($c_{\text{part}} = \text{Rp } 18$/km), belum termasuk tambahan jam kerja mekanik dan risiko injektor rusak. Latihan: Berapa biaya per km jika *aftermarket* Tier-1 berharga Rp 240.000 dan terbukti tahan 20.000 km? Jawaban: $\text{Rp } 12$/km (hemat 20% dibanding OEM).</p>
+  <p>Filter bahan bakar OEM berharga Rp 300.000 dengan umur aman 20.000 km ($c_{\text{part}} = \text{Rp } 15$/km). Filter murah tanpa merek berharga Rp 180.000 tetapi harus diganti tiap 10.000 km ($c_{\text{part}} = \text{Rp } 18$/km), belum termasuk tambahan jam kerja mekanik dan risiko injektor rusak. Latihan: Berapa biaya per km jika <em>aftermarket</em> Tier-1 berharga Rp 240.000 dan terbukti tahan 20.000 km? Jawaban: $\text{Rp } 12$/km (hemat 20% dibanding OEM).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji metalurgi keaslian suku cadang di laboratorium.</p>
   <h4>Keterkaitan</h4>
@@ -1453,31 +1453,31 @@
   <h4>Poin bahasan</h4>
   <p>Perbedaan mendasar: $A_i$ hanya menghitung perbaikan aktif korektif (mengabaikan PM dan waktu tunggu suku cadang); $A_o$ mencakup seluruh kehilangan waktu (PM, korektif, tunggu suku cadang, administrasi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$\text{MTBF}$ (jam); $\text{MTTR}$ (jam perbaikan aktif); $\text{MDT}$ (*mean downtime* total per kejadian termasuk tunggu); $T_{\text{req}}$ (jam wajib operasi).</p>
+  <p>$\text{MTBF}$ (jam); $\text{MTTR}$ (jam perbaikan aktif); $\text{MDT}$ (<em>mean downtime</em> total per kejadian termasuk tunggu); $T_{\text{req}}$ (jam wajib operasi).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $A_i = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}} \times 100\%$ dan $A_o = \frac{T_{\text{req}} - T_{\text{down,tot}}}{T_{\text{req}}} \times 100\%$. Laporkan keduanya berdampingan agar terlihat jelas apakah masalah ada di keandalan unit atau di kelambatan logistik bengkel.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Truk dijadwalkan beroperasi $T_{\text{req}} = 600$ jam/bulan, mengalami 2 kali kerusakan mendadak dengan waktu perbaikan aktif masing-masing 3 jam (total 6 jam) serta waktu tunggu suku cadang 12 jam (total korektif 18 jam), ditambah PM terjadwal 6 jam. Waktu operasi nyata: $600 - 24 = 576$ jam. Maka $\text{MTBF} = 576/2 = 288$ jam, $\text{MTTR} = 6/2 = 3$ jam. Diperoleh $A_i = \frac{288}{288 + 3} = 98{,}97\%$, sedangkan $A_o = \frac{576}{600} = 96{,}00\%$. Latihan: Jika waktu tunggu suku cadang dipangkas dari 12 jam menjadi 0 jam, berapa $A_o$ baru? Jawaban: $(600 - 12)/600 = 98{,}00\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas model ketersediaan *achieved* ($A_a$) untuk sistem militer/penerbangan.</p>
+  <p>Tidak membahas model ketersediaan <em>achieved</em> ($A_a$) untuk sistem militer/penerbangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung target armada Bab 1.B dengan ukuran *spare fleet* Bab 4.B.</p>
+  <p>Menghubungkan langsung target armada Bab 1.B dengan ukuran <em>spare fleet</em> Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan angka $A_i$ kepada manajemen operasi sebagai bukti bahwa armada hampir 99% siap jalan padahal truk sering tertahan menunggu suku cadang.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
   <details>
   <summary><h3>B. Perhitungan MTBF berbasis jam operasi dan jarak antar-kegagalan (MDBF)</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur keandalan armada jalan raya baik dalam basis jam operasi maupun kilometer tempuh (*Mean Distance Between Failures*).</p>
+  <p><strong>Catatan:</strong> Mengukur keandalan armada jalan raya baik dalam basis jam operasi maupun kilometer tempuh (<em>Mean Distance Between Failures</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung MTBF dan MDBF serta memahami aturan pengecualian kejadian kegagalan yang sah.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi kegagalan yang dihitung (*qualifying failure*): penghentian tidak terencana yang mengharuskan perbaikan sebelum unit dapat melanjutkan tugas; perbandingan MTBF (jam) vs MDBF (km) untuk truk jarak jauh.</p>
+  <p>Definisi kegagalan yang dihitung (<em>qualifying failure</em>): penghentian tidak terencana yang mengharuskan perbaikan sebelum unit dapat melanjutkan tugas; perbandingan MTBF (jam) vs MDBF (km) untuk truk jarak jauh.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total jam operasi aktual $T_{\text{op}}$; total jarak operasi $D_{\text{op}}$ (km); jumlah kegagalan $N_f$; $\text{MTBF} = T_{\text{op}}/N_f$; $\text{MDBF} = D_{\text{op}}/N_f$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan definisi tunggal *qualifying failure* sebelum membandingkan antar-bulan; apabila $N_f = 0$, laporkan jam eksposur beserta jumlah kegagalan nol (jangan membagi dengan nol).</p>
+  <p>Tetapkan definisi tunggal <em>qualifying failure</em> sebelum membandingkan antar-bulan; apabila $N_f = 0$, laporkan jam eksposur beserta jumlah kegagalan nol (jangan membagi dengan nol).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sub-armada 10 truk menempuh total $D_{\text{op}} = 100.000$ km ($T_{\text{op}} = 2.000$ jam) dalam satu bulan dan mengalami $N_f = 4$ kerusakan mendadak. Maka $\text{MTBF} = 2.000/4 = 500$ jam dan $\text{MDBF} = 100.000/4 = 25.000$ km. Latihan: Jika jumlah kerusakan turun menjadi 2 pada jarak tempuh sama, berapa MDBF baru? Jawaban: $100.000 / 2 = 50.000$ km.</p>
   <h4>Batas Cakupan</h4>
@@ -1495,24 +1495,24 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengidentifikasi komponen waktu perbaikan mana yang menyumbang porsi terbesar terhadap keterlambatan rilis unit.</p>
   <h4>Poin bahasan</h4>
-  <p>Empat fase pemulihan: *diagnostic time*, *parts/approval wait*, *active wrench time*, dan *inspection/release time*; selisih antara MTTR (aktif) dan MDT (total).</p>
+  <p>Empat fase pemulihan: <em>diagnostic time</em>, <em>parts/approval wait</em>, <em>active wrench time</em>, dan <em>inspection/release time</em>; selisih antara MTTR (aktif) dan MDT (total).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total waktu henti perbaikan $T_{\text{mdt}}$ (jam); waktu perbaikan aktif $T_{\text{act}}$ (jam); jumlah perbaikan selesai $N_r$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $\text{MTTR} = T_{\text{act}} / N_r$ dan $\text{MDT} = T_{\text{mdt}} / N_r$. Bila $\text{MDT} / \text{MTTR} > 2{,}0$, masalah utama ada pada logistik suku cadang atau birokrasi persetujuan, bukan kecepatan tangan mekanik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu truk mogok membutuhkan 1 jam diagnosis, 8 jam tunggu persetujuan PO dan kirim suku cadang, 2,5 jam bongkar-pasang, dan 0,5 jam uji jalan. Maka waktu aktif = $3{,}5$ jam (diagnosis+kerja+uji), sedangkan total *downtime* = $12{,}0$ jam (rasio $12/3{,}5 = 3{,}4\times$). Latihan: Jika persetujuan PO dipercepat sehingga tunggu turun jadi 2 jam, berapa persen penurunan total *downtime*? Jawaban: $6 / 12 \times 100\% = 50\%$.</p>
+  <p>Satu truk mogok membutuhkan 1 jam diagnosis, 8 jam tunggu persetujuan PO dan kirim suku cadang, 2,5 jam bongkar-pasang, dan 0,5 jam uji jalan. Maka waktu aktif = $4{,}0$ jam (diagnosis+kerja+uji), sedangkan total <em>downtime</em> = $12{,}0$ jam (rasio $12/4{,}0 = 3{,}0\times$). Latihan: Jika persetujuan PO dipercepat sehingga tunggu turun jadi 2 jam, berapa persen penurunan total <em>downtime</em>? Jawaban: $6 / 12 \times 100\% = 50\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas studi waktu-dan-gerak (*time-and-motion study*) pergerakan mekanik di bengkel.</p>
+  <p>Tidak membahas studi waktu-dan-gerak (<em>time-and-motion study</em>) pergerakan mekanik di bengkel.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan manfaat *kitting* di Bab 3.D.</p>
+  <p>Terkait langsung dengan manfaat <em>kitting</em> di Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menekan mekanik agar bekerja lebih cepat (mengorbankan mutu) saat 70% waktu henti justru habis menunggu tanda tangan pembelian suku cadang.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
   <details>
-  <summary><h3>D. Tingkat pemanfaatan (*utilization*) vs ketersediaan (*availability*)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perbedaan antara unit siap pakai (*available*) dan unit yang benar-benar digunakan oleh operasi (*utilized*).</p>
+  <summary><h3>D. Tingkat pemanfaatan (<em>utilization</em>) vs ketersediaan (<em>availability</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan antara unit siap pakai (<em>available</em>) dan unit yang benar-benar digunakan oleh operasi (<em>utilized</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mendeteksi apakah kekurangan armada disebabkan kinerja bengkel buruk atau penjadwalan rute yang tidak efisien.</p>
@@ -1525,7 +1525,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dalam sebulan ($T_{\text{req}} = 500$ jam), truk siap pakai selama $T_{\text{avail}} = 460$ jam ($A_o = 92\%$), tetapi hanya ditugaskan beroperasi $T_{\text{used}} = 345$ jam. Maka $U = (345/460) \times 100\% = 75{,}0\%$. Latihan: Jika operasi berhasil menaikkan $T_{\text{used}}$ menjadi 414 jam tanpa mengubah waktu henti bengkel, berapa $U$ baru? Jawaban: $(414/460) \times 100\% = 90{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas strategi pemasaran komersial untuk mencari muatan balik (*backhaul*).</p>
+  <p>Tidak membahas strategi pemasaran komersial untuk mencari muatan balik (<em>backhaul</em>).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi analisis utilisasi rendah pada Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
@@ -1534,24 +1534,24 @@
   </details>
   <details>
   <summary><h3>E. Hierarki papan skor KPI (Leading vs Lagging Indicators)</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan indikator prediktif harian (*leading*) dari indikator hasil bulanan (*lagging*) dalam laporan manajemen.</p>
+  <p><strong>Catatan:</strong> Memisahkan indikator prediktif harian (<em>leading</em>) dari indikator hasil bulanan (<em>lagging</em>) dalam laporan manajemen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun dasbor KPI armada berisi kombinasi seimbang antara indikator pemicu dan hasil.</p>
   <h4>Poin bahasan</h4>
-  <p>Indikator *leading*: *PM Compliance* (%), *DVIR submission rate* (%), *ready backlog* (minggu), *kitting rate* (%); indikator *lagging*: *Availability* ($A_o$), *Cost/km*, *roadside breakdowns*, *vehicle OOS rate*.</p>
+  <p>Indikator <em>leading</em>: <em>PM Compliance</em> (%), <em>DVIR submission rate</em> (%), <em>ready backlog</em> (minggu), <em>kitting rate</em> (%); indikator <em>lagging</em>: <em>Availability</em> ($A_o$), <em>Cost/km</em>, <em>roadside breakdowns</em>, <em>vehicle OOS rate</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target *benchmark* indikatif (*leading*): $C_{\text{PM}} \ge 95\%$, *kitting* $\ge 90\%$; (*lagging*): $A_o \ge 92\%$, *comeback* $<3\%$.</p>
+  <p>Target <em>benchmark</em> indikatif (<em>leading</em>): $C_{\text{PM}} \ge 95\%$, <em>kitting</em> $\ge 90\%$; (<em>lagging</em>): $A_o \ge 92\%$, <em>comeback</em> $<3\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tinjau indikator *leading* dalam rapat operasional mingguan untuk koreksi cepat; tinjau indikator *lagging* dalam evaluasi bulanan bersama direksi.</p>
+  <p>Tinjau indikator <em>leading</em> dalam rapat operasional mingguan untuk koreksi cepat; tinjau indikator <em>lagging</em> dalam evaluasi bulanan bersama direksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat *PM Compliance* turun dari 95% ke 82% di bulan Januari (*leading*), *roadside breakdown* baru melonjak di bulan Maret (*lagging*). Menindak penurunan indikator *leading* lebih awal mencegah krisis dua bulan kemudian. Latihan: Kelompokkan metrik berikut ke *leading* atau *lagging*: (a) *Cost/km*, (b) *Kepatuhan DVIR*, (c) *MTTR*. Jawaban: (a) *lagging*, (b) *leading*, (c) *lagging*.</p>
+  <p>Saat <em>PM Compliance</em> turun dari 95% ke 82% di bulan Januari (<em>leading</em>), <em>roadside breakdown</em> baru melonjak di bulan Maret (<em>lagging</em>). Menindak penurunan indikator <em>leading</em> lebih awal mencegah krisis dua bulan kemudian. Latihan: Kelompokkan metrik berikut ke <em>leading</em> atau <em>lagging</em>: (a) <em>Cost/km</em>, (b) <em>Kepatuhan DVIR</em>, (c) <em>MTTR</em>. Jawaban: (a) <em>lagging</em>, (b) <em>leading</em>, (c) <em>lagging</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan visualisasi *Business Intelligence* (BI) tingkat pemrograman SQL/DAX.</p>
+  <p>Tidak membahas perancangan visualisasi <em>Business Intelligence</em> (BI) tingkat pemrograman SQL/DAX.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan KPI dari Bab 2, 3, 7, 10, dan 11 dalam satu kerangka tata kelola.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya memantau *availability* dan biaya akhir bulan tanpa pernah melacak apakah jadwal PM benar-benar ditepati.</p>
+  <p>Hanya memantau <em>availability</em> dan biaya akhir bulan tanpa pernah melacak apakah jadwal PM benar-benar ditepati.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
   <details>
@@ -1559,19 +1559,19 @@
   <p><strong>Catatan:</strong> Menghindari perbandingan tidak adil antara armada baru rute tol dengan armada tua rute ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat membuat perbandingan *apples-to-apples* menggunakan pengelompokan kohort umur dan siklus tugas.</p>
+  <p>Pembaca dapat membuat perbandingan <em>apples-to-apples</em> menggunakan pengelompokan kohort umur dan siklus tugas.</p>
   <h4>Poin bahasan</h4>
-  <p>Segmentasi berdasarkan kelas GVWR, umur kendaraan (0–2, 3–5, >5 tahun), dan keparahan rute; bahaya *Goodhart's Law* ketika bonus mekanik dikaitkan langsung pada satu angka KPI tanpa penyeimbang mutu.</p>
+  <p>Segmentasi berdasarkan kelas GVWR, umur kendaraan (0–2, 3–5, >5 tahun), dan keparahan rute; bahaya <em>Goodhart's Law</em> ketika bonus mekanik dikaitkan langsung pada satu angka KPI tanpa penyeimbang mutu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>KPI dinormalisasi per kelompok kohort; pasangan KPI penyeimbang (misal *PM Compliance* vs *Repeat Repair Rate*).</p>
+  <p>KPI dinormalisasi per kelompok kohort; pasangan KPI penyeimbang (misal <em>PM Compliance</em> vs <em>Repeat Repair Rate</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Sajikan setiap tabel KPI dengan minimal dua dimensi (kohort umur dan kelas kendaraan) serta pasangkan indikator kecepatan dengan indikator kualitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cabang A mengoperasikan truk baru (rata-rata 1,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 550$/km, sedangkan Cabang B mengoperasikan truk tua (rata-rata 6,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 1.050$/km. Menyimpulkan Cabang B buruk tanpa mempertimbangkan umur adalah keliru. Latihan: Sebutkan 1 indikator penyeimbang yang wajib dipasangkan jika teknisi diberi target mempercepat waktu servis PM. Jawaban: *Repeat repair rate* atau *roadside breakdown* dalam 30 hari pasca-PM.</p>
+  <p>Cabang A mengoperasikan truk baru (rata-rata 1,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 550$/km, sedangkan Cabang B mengoperasikan truk tua (rata-rata 6,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 1.050$/km. Menyimpulkan Cabang B buruk tanpa mempertimbangkan umur adalah keliru. Latihan: Sebutkan 1 indikator penyeimbang yang wajib dipasangkan jika teknisi diberi target mempercepat waktu servis PM. Jawaban: <em>Repeat repair rate</em> atau <em>roadside breakdown</em> dalam 30 hari pasca-PM.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain skema bonus SDM berbasis kompensasi eksekutif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup kerangka KPI Bab 13 sebelum masuk ke analisis mendalam *downtime* di Bab 14.</p>
+  <p>Menutup kerangka KPI Bab 13 sebelum masuk ke analisis mendalam <em>downtime</em> di Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghukum manajer bengkel atas kenaikan biaya per km pada unit yang sudah melewati umur ekonomisnya.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
@@ -1580,27 +1580,27 @@
 
 <details>
 <summary><h2>Bab 14: Analisis Downtime dan Kerugian Ekonomi Armada</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkuantifikasi jenis-jenis *downtime*, metode penghitungan biaya peluang kehilangan pendapatan, dan strategi pemangkasan waktu henti tak terencana.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi jenis-jenis <em>downtime</em>, metode penghitungan biaya peluang kehilangan pendapatan, dan strategi pemangkasan waktu henti tak terencana.</p>
   <details>
   <summary><h3>A. Taksonomi downtime: terjadwal, tidak terjadwal, tunggu suku cadang, dan kecelakaan</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan penyebab *downtime* agar tindakan perbaikan tepat sasaran ke unit penanggung jawab.</p>
+  <p><strong>Catatan:</strong> Memisahkan penyebab <em>downtime</em> agar tindakan perbaikan tepat sasaran ke unit penanggung jawab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengklasifikasikan setiap jam henti kendaraan ke dalam kategori kode penyebab yang saling lepas (*mutually exclusive*).</p>
+  <p>Pembaca mampu mengklasifikasikan setiap jam henti kendaraan ke dalam kategori kode penyebab yang saling lepas (<em>mutually exclusive</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Empat kelompok utama: *planned PM/KIR*, *unplanned mechanical breakdown*, *parts/approval/bay wait*, dan *accident/external*; aturan tidak menghitung ganda saat PM dikerjakan bersamaan dengan perbaikan korektif.</p>
+  <p>Empat kelompok utama: <em>planned PM/KIR</em>, <em>unplanned mechanical breakdown</em>, <em>parts/approval/bay wait</em>, dan <em>accident/external</em>; aturan tidak menghitung ganda saat PM dikerjakan bersamaan dengan perbaikan korektif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Total *downtime* $T_d = T_{\text{plan}} + T_{\text{mech}} + T_{\text{wait}} + T_{\text{ext}}$ (jam).</p>
+  <p>Total <em>downtime</em> $T_d = T_{\text{plan}} + T_{\text{mech}} + T_{\text{wait}} + T_{\text{ext}}$ (jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat waktu mulai (*check-in*) hingga waktu selesai (*ready-to-dispatch*) dengan pemisah status tiap kali unit berpindah dari tunggu suku cadang ke pengerjaan aktif.</p>
+  <p>Catat waktu mulai (<em>check-in</em>) hingga waktu selesai (<em>ready-to-dispatch</em>) dengan pemisah status tiap kali unit berpindah dari tunggu suku cadang ke pengerjaan aktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu armada mencatat total 400 jam henti dalam sebulan: 120 jam PM terjadwal, 100 jam perbaikan mekanis aktif, 140 jam tunggu suku cadang, dan 40 jam perbaikan kecelakaan. Porsi terbesar justru waktu tunggu ($140/400 = 35\%$). Latihan: Jika waktu tunggu dipangkas separuhnya, berapa persen total *downtime* armada berkurang? Jawaban: $70 / 400 \times 100\% = 17{,}5\%$.</p>
+  <p>Satu armada mencatat total 400 jam henti dalam sebulan: 120 jam PM terjadwal, 100 jam perbaikan mekanis aktif, 140 jam tunggu suku cadang, dan 40 jam perbaikan kecelakaan. Porsi terbesar justru waktu tunggu ($140/400 = 35\%$). Latihan: Jika waktu tunggu dipangkas separuhnya, berapa persen total <em>downtime</em> armada berkurang? Jawaban: $70 / 400 \times 100\% = 17{,}5\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur klaim asuransi tabrakan lalu lintas.</p>
   <h4>Keterkaitan</h4>
   <p>Meneruskan struktur status armada Bab 4.E dan KPI Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyatukan semua jam kendaraan di bengkel ke dalam satu angka "*downtime*" tanpa memisahkan PM terjadwal dari kerusakan mendadak.</p>
+  <p>Menyatukan semua jam kendaraan di bengkel ke dalam satu angka "<em>downtime</em>" tanpa memisahkan PM terjadwal dari kerusakan mendadak.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
@@ -1616,53 +1616,53 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $L_d = c_{F,d} + \min(c_{\text{rent}}, m_d + \text{penalti})$ (pilih biaya sewa pengganti bila truk benar-benar disewa untuk menutup pengiriman, agar tidak menghitung ganda).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk memiliki biaya tetap $C_F = \text{Rp } 219.000.000$/tahun ($c_{F,d} = \text{Rp } 600.000$/hari). Untuk mengganti truk yang mogok selama 3 hari, perusahaan menyewa truk luar seharga Rp 1.800.000/hari. Kerugian total *downtime* 3 hari (di luar biaya bengkel) adalah $3 \times (600.000 + 1.800.000) = \text{Rp } 7.200.000$. Latihan: Jika sewa pengganti Rp 1.500.000/hari dan *downtime* berlangsung 4 hari, berapa total biaya tetap + sewa? Jawaban: $4 \times (600.000 + 1.500.000) = \text{Rp } 8.400.000$.</p>
+  <p>Truk memiliki biaya tetap $C_F = \text{Rp } 219.000.000$/tahun ($c_{F,d} = \text{Rp } 600.000$/hari). Untuk mengganti truk yang mogok selama 3 hari, perusahaan menyewa truk luar seharga Rp 1.800.000/hari. Kerugian total <em>downtime</em> 3 hari (di luar biaya bengkel) adalah $3 \times (600.000 + 1.800.000) = \text{Rp } 7.200.000$. Latihan: Jika sewa pengganti Rp 1.500.000/hari dan <em>downtime</em> berlangsung 4 hari, berapa total biaya tetap + sewa? Jawaban: $4 \times (600.000 + 1.500.000) = \text{Rp } 8.400.000$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas valuasi kerugian reputasi merek jangka panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjustifikasi investasi suku cadang kritis Bab 12.C dan *kitting* Bab 3.D.</p>
+  <p>Menjustifikasi investasi suku cadang kritis Bab 12.C dan <em>kitting</em> Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap biaya menganggurnya satu truk hanya sebatas nilai faktur suku cadang yang diganti.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
-  <summary><h3>C. Analisis beban kerja bengkel malam (*shift 2*) untuk menekan downtime siang</h3></summary>
+  <summary><h3>C. Analisis beban kerja bengkel malam (<em>shift 2</em>) untuk menekan downtime siang</h3></summary>
   <p><strong>Catatan:</strong> Memindahkan jadwal PM dan perbaikan ringan ke luar jam puncak pengiriman guna meningkatkan ketersediaan operasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kelayakan finansial pembukaan *shift* malam atau akhir pekan dibandingkan kerugian *downtime* siang.</p>
+  <p>Pembaca mampu mengevaluasi kelayakan finansial pembukaan <em>shift</em> malam atau akhir pekan dibandingkan kerugian <em>downtime</em> siang.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan premi lembur/*shift* malam terhadap jam operasi siang yang berhasil diselamatkan; jenis pekerjaan cocok untuk *shift* malam (PM-A/B, penggantian lampu, ban, inspeksi DVIR).</p>
+  <p>Perbandingan premi lembur/<em>shift</em> malam terhadap jam operasi siang yang berhasil diselamatkan; jenis pekerjaan cocok untuk <em>shift</em> malam (PM-A/B, penggantian lampu, ban, inspeksi DVIR).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Biaya tambahan *shift* malam per bulan $\Delta C_{\text{shift}}$; nilai jam operasi siang yang dipulihkan $S_{\text{day}}$; rasio manfaat-biaya $\text{BCR} = S_{\text{day}} / \Delta C_{\text{shift}}$.</p>
+  <p>Biaya tambahan <em>shift</em> malam per bulan $\Delta C_{\text{shift}}$; nilai jam operasi siang yang dipulihkan $S_{\text{day}}$; rasio manfaat-biaya $\text{BCR} = S_{\text{day}} / \Delta C_{\text{shift}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan uji coba *shift* malam bila lebih dari 30% kendaraan kembali ke depot pada pukul 18.00–05.00 dan kerugian *downtime* siang melampaui biaya premi tenaga kerja malam.</p>
+  <p>Lakukan uji coba <em>shift</em> malam bila lebih dari 30% kendaraan kembali ke depot pada pukul 18.00–05.00 dan kerugian <em>downtime</em> siang melampaui biaya premi tenaga kerja malam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Membuka 1 tim kecil (2 mekanik) *shift* malam menambah biaya Rp 12.000.000/bulan. Kebijakan ini memindahkan 20 PM-B per bulan ke malam hari, memulihkan 20 hari-truk produktif (margin Rp 1.500.000/hari = Rp 30.000.000/bulan). Maka $\text{BCR} = 30.000.000 / 12.000.000 = 2{,}5\times$. Latihan: Pada berapa hari-truk yang dipulihkan *shift* malam tersebut mencapai titik impas? Jawaban: $12.000.000 / 1.500.000 = 8$ hari-truk/bulan.</p>
+  <p>Membuka 1 tim kecil (2 mekanik) <em>shift</em> malam menambah biaya Rp 12.000.000/bulan. Kebijakan ini memindahkan 20 PM-B per bulan ke malam hari, memulihkan 20 hari-truk produktif (margin Rp 1.500.000/hari = Rp 30.000.000/bulan). Maka $\text{BCR} = 30.000.000 / 12.000.000 = 2{,}5\times$. Latihan: Pada berapa hari-truk yang dipulihkan <em>shift</em> malam tersebut mencapai titik impas? Jawaban: $12.000.000 / 1.500.000 = 8$ hari-truk/bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hukum ketenagakerjaan mengenai batas jam lembur.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan optimalisasi kapasitas Bab 3 untuk meningkatkan $A_o$ Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjalankan *shift* malam penuh tanpa menyiapkan dukungan *kitting* suku cadang dan otoritas pengambilan barang gudang.</p>
+  <p>Menjalankan <em>shift</em> malam penuh tanpa menyiapkan dukungan <em>kitting</em> suku cadang dan otoritas pengambilan barang gudang.</p>
   <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
   <details>
-  <summary><h3>D. Prioritas pemulihan saat antrean multi-unit (*triage bay allocation*)</h3></summary>
+  <summary><h3>D. Prioritas pemulihan saat antrean multi-unit (<em>triage bay allocation</em>)</h3></summary>
   <p><strong>Catatan:</strong> Menetapkan aturan objektif urutan pengerjaan ketika beberapa truk mengalami gangguan di hari yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat meminimalkan total jam *downtime* armada menggunakan aturan *Shortest Processing Time* (SPT) yang dikombinasikan dengan urgensi muatan.</p>
+  <p>Pembaca dapat meminimalkan total jam <em>downtime</em> armada menggunakan aturan <em>Shortest Processing Time</em> (SPT) yang dikombinasikan dengan urgensi muatan.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan *quick-win* (kerjakan perbaikan <1 jam terlebih dahulu untuk segera melepaskan unit ke jalan); prioritas kargo sensitif waktu/dingin (*reefer*); eskalasi ke bengkel luar bila seluruh *bay* terisi penuh.</p>
+  <p>Aturan <em>quick-win</em> (kerjakan perbaikan <1 jam terlebih dahulu untuk segera melepaskan unit ke jalan); prioritas kargo sensitif waktu/dingin (<em>reefer</em>); eskalasi ke bengkel luar bila seluruh <em>bay</em> terisi penuh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu pengerjaan $t_i$ (jam); bobot penalti per jam $w_i$; rasio prioritas $r_i = w_i / t_i$ (WSPT — *Weighted Shortest Processing Time*).</p>
+  <p>Waktu pengerjaan $t_i$ (jam); bobot penalti per jam $w_i$; rasio prioritas $r_i = w_i / t_i$ (WSPT — <em>Weighted Shortest Processing Time</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan pekerjaan dengan nilai $w_i / t_i$ tertinggi terlebih dahulu (setelah seluruh cacat keselamatan darurat P1 ditangani).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga truk menunggu di satu *bay* tersedia: Truk A ($t=1$ jam, $w=\text{Rp } 500\text{ rb/jam}$, $r=500$), Truk B ($t=4$ jam, $w=\text{Rp } 800\text{ rb/jam}$, $r=200$), Truk C ($t=2$ jam, $w=\text{Rp } 600\text{ rb/jam}$, $r=300$). Urutan optimal adalah **A → C → B** karena melepaskan 2 unit dalam 3 jam pertama. Latihan: Berapa total jam tunggu akumulatif (*flow time*) untuk urutan A→C→B dibanding B→C→A? Jawaban: A→C→B: $1 + (1+2) + (1+2+4) = 11$ jam vs B→C→A: $4 + 6 + 7 = 17$ jam.</p>
+  <p>Tiga truk menunggu di satu <em>bay</em> tersedia: Truk A ($t=1$ jam, $w=\text{Rp } 500\text{ rb/jam}$, $r=500$), Truk B ($t=4$ jam, $w=\text{Rp } 800\text{ rb/jam}$, $r=200$), Truk C ($t=2$ jam, $w=\text{Rp } 600\text{ rb/jam}$, $r=300$). Urutan optimal adalah **A → C → B** karena melepaskan 2 unit dalam 3 jam pertama. Latihan: Berapa total jam tunggu akumulatif (<em>flow time</em>) untuk urutan A→C→B dibanding B→C→A? Jawaban: A→C→B: $1 + (1+2) + (1+2+4) = 11$ jam vs B→C→A: $4 + 6 + 7 = 17$ jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teori penjadwalan operasional *operations research* multi-mesin.</p>
+  <p>Tidak membahas teori penjadwalan operasional <em>operations research</em> multi-mesin.</p>
   <h4>Keterkaitan</h4>
   <p>Memperkuat keputusan alokasi kapasitas Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
@@ -1671,12 +1671,12 @@
   </details>
   <details>
   <summary><h3>E. Pemanfaatan catatan downtime dalam negosiasi perpanjangan garansi dan SLA</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan bukti log *downtime* terverifikasi untuk menuntut kompensasi unit pengganti atau percepatan suku cadang dari APM.</p>
+  <p><strong>Catatan:</strong> Menggunakan bukti log <em>downtime</em> terverifikasi untuk menuntut kompensasi unit pengganti atau percepatan suku cadang dari APM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun laporan kronologi *downtime* yang kuat saat berhadapan dengan keterlambatan suku cadang pemasok.</p>
+  <p>Pembaca mampu menyusun laporan kronologi <em>downtime</em> yang kuat saat berhadapan dengan keterlambatan suku cadang pemasok.</p>
   <h4>Poin bahasan</h4>
-  <p>Bukti timestamp *order* suku cadang vs tanggal tiba; pemisahan *downtime* akibat cacat pabrik dari kesalahan operasi; syarat kontrak *uptime guarantee* pada pengadaan armada baru.</p>
+  <p>Bukti timestamp <em>order</em> suku cadang vs tanggal tiba; pemisahan <em>downtime</em> akibat cacat pabrik dari kesalahan operasi; syarat kontrak <em>uptime guarantee</em> pada pengadaan armada baru.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total jam tunggu suku cadang OEM $T_{\text{oem}}$; batas SLA waktu tiba kontrak $t_{\text{sla}}$; keterlambatan bersih $\Delta t = T_{\text{oem}} - t_{\text{sla}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1695,7 +1695,7 @@
 
 <details>
 <summary><h2>Bab 15: Analisis Pareto Kerusakan, Bad Actors, dan Akar Masalah (RCA)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengubah tumpukan riwayat WO menjadi prioritas perbaikan terfokus pada 20% sistem dan unit penyumbang terbesar biaya serta *downtime*.</p>
+<p><strong>Catatan:</strong> Bab ini mengubah tumpukan riwayat WO menjadi prioritas perbaikan terfokus pada 20% sistem dan unit penyumbang terbesar biaya serta <em>downtime</em>.</p>
   <details>
   <summary><h3>A. Analisis Pareto 80/20 berdasarkan biaya dan frekuensi downtime</h3></summary>
   <p><strong>Catatan:</strong> Mengurutkan kode sistem VMRS untuk menemukan sedikit jenis gangguan yang menyebabkan mayoritas kerugian armada.</p>
@@ -1703,7 +1703,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun tabel Pareto sederhana dan memilih 2–3 sistem prioritas perbaikan triwulan berikutnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembangunan tabel Pareto ganda (frekuensi kejadian vs total jam *downtime* vs total biaya); contoh klasik armada jalan raya (ban, rem, sistem pendingin/selang, kelistrikan/aki).</p>
+  <p>Pembangunan tabel Pareto ganda (frekuensi kejadian vs total jam <em>downtime</em> vs total biaya); contoh klasik armada jalan raya (ban, rem, sistem pendingin/selang, kelistrikan/aki).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kontribusi relatif $p_i = (x_i / \sum x) \times 100\%$; persentase kumulatif $P_k = \sum_{i=1}^k p_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1723,17 +1723,17 @@
   <p><strong>Catatan:</strong> Menemukan unit-unit spesifik yang menguras biaya dan waktu bengkel jauh di atas rata-rata rekan sekelasnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi unit *bad actor* menggunakan ambang deviasi biaya per km dan frekuensi kunjungan bengkel.</p>
+  <p>Pembaca mampu mengidentifikasi unit <em>bad actor</em> menggunakan ambang deviasi biaya per km dan frekuensi kunjungan bengkel.</p>
   <h4>Poin bahasan</h4>
-  <p>Kriteria *bad actor*: unit dengan $\text{CPK}_{\text{MR}} > 2 \times$ median kohort atau $>3$ kali mogok dalam 90 hari; membedakan unit cacat kronis dari unit yang kebetulan beroperasi di rute sangat berat.</p>
+  <p>Kriteria <em>bad actor</em>: unit dengan $\text{CPK}_{\text{MR}} > 2 \times$ median kohort atau $>3$ kali mogok dalam 90 hari; membedakan unit cacat kronis dari unit yang kebetulan beroperasi di rute sangat berat.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Median biaya M&R kohort $M_c$ (Rp/km); rasio penyimpangan unit $R_i = c_i / M_c$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Saring seluruh unit tiap akhir kuartal; setiap unit dengan $R_i \ge 1{,}8$ wajib melalui tinjauan riwayat WO lengkap (apakah layak diperbaiki tuntas, dipindah ke rute ringan, atau dijual lebih awal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kohort 15 truk seumur, median biaya M&R adalah $M_c = \text{Rp } 800$/km. Truk #14 mencatat biaya Rp 1.760/km ($R_{14} = 1.760/800 = 2{,}2\times$) dengan 5 kali kunjungan korektif dalam 3 bulan. Truk #14 resmi masuk daftar *bad actor*. Latihan: Berapa batas rupiah/km pemicu peninjauan bila $M_c = \text{Rp } 900$/km dan ambang $R_i = 1{,}8$? Jawaban: $1{,}8 \times 900 = \text{Rp } 1.620$/km.</p>
+  <p>Pada kohort 15 truk seumur, median biaya M&R adalah $M_c = \text{Rp } 800$/km. Truk #14 mencatat biaya Rp 1.760/km ($R_{14} = 1.760/800 = 2{,}2\times$) dengan 5 kali kunjungan korektif dalam 3 bulan. Truk #14 resmi masuk daftar <em>bad actor</em>. Latihan: Berapa batas rupiah/km pemicu peninjauan bila $M_c = \text{Rp } 900$/km dan ambang $R_i = 1{,}8$? Jawaban: $1{,}8 \times 900 = \text{Rp } 1.620$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas hukum perlindungan konsumen terkait pengembalian kendaraan baru (*lemon laws*).</p>
+  <p>Tidak membahas hukum perlindungan konsumen terkait pengembalian kendaraan baru (<em>lemon laws</em>).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi pemicu analisis penggantian dini pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1742,34 +1742,34 @@
   </details>
   <details>
   <summary><h3>C. Penerapan 5-Why dan Fishbone untuk kegagalan berulang di bengkel armada</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri penyebab dasar (*root cause*) gangguan mekanis atau operasional agar tidak terulang dengan pola yang sama.</p>
+  <p><strong>Catatan:</strong> Menelusuri penyebab dasar (<em>root cause</em>) gangguan mekanis atau operasional agar tidak terulang dengan pola yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan analisis *5-Why* sederhana pada kasus kerusakan jalan raya armada.</p>
+  <p>Pembaca mampu menerapkan analisis <em>5-Why</em> sederhana pada kasus kerusakan jalan raya armada.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan penelusuran berbasis bukti fisik/data WO (bukan menyalahkan manusia); pemisahan faktor manusia, metode, suku cadang, mesin, dan rute (*5M*); kewajiban tindakan korektif terukur beserta penanggung jawab dan tenggat.</p>
+  <p>Aturan penelusuran berbasis bukti fisik/data WO (bukan menyalahkan manusia); pemisahan faktor manusia, metode, suku cadang, mesin, dan rute (<em>5M</em>); kewajiban tindakan korektif terukur beserta penanggung jawab dan tenggat.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tiga lapis penyebab: gejala langsung, penyebab mekanis/fisik, dan penyebab sistemik/manajemen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan sesi *5-Why* maksimal 45 menit untuk setiap kejadian `OOS` jalan raya atau setiap *comeback* berulang dalam 30 hari; wajib mutakhirkan *checklist* PM bila akar masalahnya adalah titik inspeksi yang terlewat.</p>
+  <p>Lakukan sesi <em>5-Why</em> maksimal 45 menit untuk setiap kejadian `OOS` jalan raya atau setiap <em>comeback</em> berulang dalam 30 hari; wajib mutakhirkan <em>checklist</em> PM bila akar masalahnya adalah titik inspeksi yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus: Truk berhenti akibat *overheat*. Why 1: *Coolant* habis → Why 2: Selang *bypass* robek → Why 3: Selang bergesekan dengan braket kabel → Why 4: Klem pengikat selang tidak dipasang kembali saat servis sebelumnya → Why 5: Tidak ada poin verifikasi penataan klem dalam *checklist* pelepasan servis besar. Tindakan: Tambah item verifikasi jalur selang pada formulir PM-C. Latihan: Mengapa "pengemudi kurang hati-hati" bukan jawaban akar masalah yang baik? Jawaban: Karena tidak mengidentifikasi celah sistemik, prosedur, atau komponen yang bisa diperbaiki agar kesalahan serupa tak terulang.</p>
+  <p>Kasus: Truk berhenti akibat <em>overheat</em>. Why 1: <em>Coolant</em> habis → Why 2: Selang <em>bypass</em> robek → Why 3: Selang bergesekan dengan braket kabel → Why 4: Klem pengikat selang tidak dipasang kembali saat servis sebelumnya → Why 5: Tidak ada poin verifikasi penataan klem dalam <em>checklist</em> pelepasan servis besar. Tindakan: Tambah item verifikasi jalur selang pada formulir PM-C. Latihan: Mengapa "pengemudi kurang hati-hati" bukan jawaban akar masalah yang baik? Jawaban: Karena tidak mengidentifikasi celah sistemik, prosedur, atau komponen yang bisa diperbaiki agar kesalahan serupa tak terulang.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metodologi investigasi kecelakaan penerbangan atau proses industri kimia (HAZOP/FMEA pabrik).</p>
   <h4>Keterkaitan</h4>
-  <p>Menurunkan angka *repeat repair rate* di Bab 7.C dan *breakdown* di Bab 14.</p>
+  <p>Menurunkan angka <em>repeat repair rate</em> di Bab 7.C dan <em>breakdown</em> di Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada kesimpulan "suku cadang rusak" lalu langsung mengganti komponen baru tanpa mencari penyebab rusaknya.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
   <details>
   <summary><h3>D. Umpan balik RCA ke pembaruan checklist PM dan pelatihan mekanik</h3></summary>
-  <p><strong>Catatan:</strong> Menutup siklus perbaikan berkelanjutan (*closed-loop*) agar pelajaran dari kegagalan benar-benar mengubah praktik harian.</p>
+  <p><strong>Catatan:</strong> Menutup siklus perbaikan berkelanjutan (<em>closed-loop</em>) agar pelajaran dari kegagalan benar-benar mengubah praktik harian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat melacak efektivitas perubahan prosedur PM terhadap penurunan kejadian berulang dalam 90 hari.</p>
   <h4>Poin bahasan</h4>
-  <p>Versi dokumen *checklist* PM terkendali; sesi *toolbox meeting* 15 menit untuk berbagi temuan kasus nyata ke seluruh mekanik; verifikasi penurunan frekuensi kejadian setelah 3 bulan implementasi.</p>
+  <p>Versi dokumen <em>checklist</em> PM terkendali; sesi <em>toolbox meeting</em> 15 menit untuk berbagi temuan kasus nyata ke seluruh mekanik; verifikasi penurunan frekuensi kejadian setelah 3 bulan implementasi.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tingkat keberulangan pra-tindakan $f_{\text{pre}}$ vs pasca-tindakan $f_{\text{post}}$ (kejadian per 100.000 km).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1781,7 +1781,7 @@
   <h4>Keterkaitan</h4>
   <p>Menutup lingkaran umpan balik ke matriks PM Bab 2.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis laporan investigasi yang rapi namun tidak pernah memperbarui lembar *checklist* yang dipegang mekanik di lapangan.</p>
+  <p>Menulis laporan investigasi yang rapi namun tidak pernah memperbarui lembar <em>checklist</em> yang dipegang mekanik di lapangan.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
   <details>
@@ -1789,7 +1789,7 @@
   <p><strong>Catatan:</strong> Mengenali pola lonjakan kerusakan berdasarkan musim hujan atau musim puncak pengiriman untuk persiapan preventif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjadwalkan kampanye pra-musim (*seasonal prep*) sebelum puncak permintaan terjadi.</p>
+  <p>Pembaca mampu menjadwalkan kampanye pra-musim (<em>seasonal prep</em>) sebelum puncak permintaan terjadi.</p>
   <h4>Poin bahasan</h4>
   <p>Pola musiman tropis: musim hujan (wiper, lampu, kebocoran rem angin/listrik, alur ban) vs puncak kemarau/panas (AC kabin, radiator, kipas pendingin, aki); kampanye pra-puncak logistik.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1803,34 +1803,34 @@
   <h4>Keterkaitan</h4>
   <p>Menunjang penyusunan stok musiman pada Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Baru memesan karet wiper dan *coolant* dalam jumlah besar setelah puncak musim hujan atau gelombang panas dimulai.</p>
+  <p>Baru memesan karet wiper dan <em>coolant</em> dalam jumlah besar setelah puncak musim hujan atau gelombang panas dimulai.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Pengantar Replacement Analysis dan Umur Ekonomis Armada (Rujukan LCC)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pengambilan keputusan kapan sebuah kendaraan jalan raya sebaiknya dipertahankan atau diganti, dengan merujuk pemodelan *Life-Cycle Cost* (LCC) teoretis mendalam ke Buku 43.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengambilan keputusan kapan sebuah kendaraan jalan raya sebaiknya dipertahankan atau diganti, dengan merujuk pemodelan <em>Life-Cycle Cost</em> (LCC) teoretis mendalam ke Buku 43.</p>
   <details>
   <summary><h3>A. Konsep sweet spot umur ekonomis: depresiasi vs biaya perbaikan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kurva *U-shaped total cost per km* yang muncul akibat pertemuan depresiasi yang melandai dan biaya M&R yang menanjak.</p>
+  <p><strong>Catatan:</strong> Menjelaskan kurva <em>U-shaped total cost per km</em> yang muncul akibat pertemuan depresiasi yang melandai dan biaya M&R yang menanjak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan secara kualitatif dan kuantitatif kapan sebuah unit mendekati titik penggantian optimal.</p>
   <h4>Poin bahasan</h4>
-  <p>Perilaku biaya kepemilikan sepanjang umur: tahun awal (depresiasi tinggi, M&R rendah terlindungi garansi); tahun pertengahan (titik terendah biaya gabungan); tahun tua (depresiasi rendah tetapi M&R serta *downtime* melonjak tajam).</p>
+  <p>Perilaku biaya kepemilikan sepanjang umur: tahun awal (depresiasi tinggi, M&R rendah terlindungi garansi); tahun pertengahan (titik terendah biaya gabungan); tahun tua (depresiasi rendah tetapi M&R serta <em>downtime</em> melonjak tajam).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Depresiasi tahunan $D_t$; biaya M&R + *downtime* tahunan $M_t$; *Equivalent Annual Cost* (EAC) secara ringkas.</p>
+  <p>Depresiasi tahunan $D_t$; biaya M&R + <em>downtime</em> tahunan $M_t$; <em>Equivalent Annual Cost</em> (EAC) secara ringkas.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan total biaya tahunan $(D_t + M_t)$ unit lama per km terhadap proyeksi biaya tahunan unit baru. Penggantian dipertimbangkan saat kurva biaya gabungan mulai naik menanjak dua tahun berturut-turut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu truk menunjukkan rata-rata biaya kepemilikan + M&R per tahun: Tahun 3 = Rp 115 jt, Tahun 4 = Rp 108 jt, Tahun 5 = Rp 110 jt, Tahun 6 = Rp 132 jt, Tahun 7 = Rp 165 jt. Titik *sweet spot* ekonomis tercapai di sekitar Tahun 4–5. Latihan: Berapa kenaikan persen biaya tahunan dari Tahun 5 ke Tahun 7? Jawaban: $(165 - 110)/110 \times 100\% = +50\%$.</p>
+  <p>Satu truk menunjukkan rata-rata biaya kepemilikan + M&R per tahun: Tahun 3 = Rp 115 jt, Tahun 4 = Rp 108 jt, Tahun 5 = Rp 110 jt, Tahun 6 = Rp 132 jt, Tahun 7 = Rp 165 jt. Titik <em>sweet spot</em> ekonomis tercapai di sekitar Tahun 4–5. Latihan: Berapa kenaikan persen biaya tahunan dari Tahun 5 ke Tahun 7? Jawaban: $(165 - 110)/110 \times 100\% = +50\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus kalkulus optimasi NPV/EAC multi-periode atau analisis pajak depresiasi mendalam (merupakan cakupan Buku 43 Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan biaya M&R Bab 11 dan daftar *bad actors* Bab 15.B.</p>
+  <p>Mengintegrasikan biaya M&R Bab 11 dan daftar <em>bad actors</em> Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengambil keputusan mempertahankan truk tua hanya karena "sudah lunas cicilan" tanpa memperhitungkan lonjakan biaya perbaikan dan *downtime*.</p>
+  <p>Mengambil keputusan mempertahankan truk tua hanya karena "sudah lunas cicilan" tanpa memperhitungkan lonjakan biaya perbaikan dan <em>downtime</em>.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
   <details>
@@ -1838,25 +1838,25 @@
   <p><strong>Catatan:</strong> Menetapkan batas ambang nilai perbaikan agar manajemen tidak mengeluarkan biaya melebihi nilai pasar kendaraan bekas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan aturan persentase terhadap nilai pasar (*repair-to-value ratio*) untuk menyetujui atau menolak perbaikan besar.</p>
+  <p>Pembaca dapat menerapkan aturan persentase terhadap nilai pasar (<em>repair-to-value ratio</em>) untuk menyetujui atau menolak perbaikan besar.</p>
   <h4>Poin bahasan</h4>
-  <p>Evaluasi kondisi sasis, kabin, dan umur sisa komponen besar lainnya sebelum menyetujui *overhaul* mesin; batas praktis *rule of thumb* 50% (bila biaya perbaikan $>50\%$ nilai pasar unit bekas dan kerusakan lain mengintai, pertimbangkan pensiun).</p>
+  <p>Evaluasi kondisi sasis, kabin, dan umur sisa komponen besar lainnya sebelum menyetujui <em>overhaul</em> mesin; batas praktis <em>rule of thumb</em> 50% (bila biaya perbaikan $>50\%$ nilai pasar unit bekas dan kerusakan lain mengintai, pertimbangkan pensiun).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Estimasi biaya perbaikan $C_{\text{rep}}$; nilai pasar wajar unit saat ini (*fair market value*, $V_{\text{mv}}$); rasio $r_{\text{rv}} = C_{\text{rep}} / V_{\text{mv}}$.</p>
+  <p>Estimasi biaya perbaikan $C_{\text{rep}}$; nilai pasar wajar unit saat ini (<em>fair market value</em>, $V_{\text{mv}}$); rasio $r_{\text{rv}} = C_{\text{rep}} / V_{\text{mv}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $r_{\text{rv}} = (C_{\text{rep}} / V_{\text{mv}}) \times 100\%$. Wajibkan tinjauan *replacement* apabila $r_{\text{rv}} > 50\%$.</p>
+  <p>Hitung $r_{\text{rv}} = (C_{\text{rep}} / V_{\text{mv}}) \times 100\%$. Wajibkan tinjauan <em>replacement</em> apabila $r_{\text{rv}} > 50\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Truk berumur 7 tahun memiliki nilai pasar bekas $V_{\text{mv}} = \text{Rp } 180.000.000$ dan mengalami kerusakan mesin yang membutuhkan biaya *overhaul* $C_{\text{rep}} = \text{Rp } 110.000.000$. Rasio $r_{\text{rv}} = (110/180) \times 100\% = 61{,}1\%$ (>50%), ditambah transmisi dan kabin sudah mulai aus → rekomendasi jual kondisi apa adanya (*as-is*) dan ganti unit. Latihan: Berapa batas biaya perbaikan maksimum agar $r_{\text{rv}} \le 50\%$ pada unit bernilai pasar Rp 240.000.000? Jawaban: $\text{Rp } 120.000.000$.</p>
+  <p>Truk berumur 7 tahun memiliki nilai pasar bekas $V_{\text{mv}} = \text{Rp } 180.000.000$ dan mengalami kerusakan mesin yang membutuhkan biaya <em>overhaul</em> $C_{\text{rep}} = \text{Rp } 110.000.000$. Rasio $r_{\text{rv}} = (110/180) \times 100\% = 61{,}1\%$ (>50%), ditambah transmisi dan kabin sudah mulai aus → rekomendasi jual kondisi apa adanya (<em>as-is</em>) dan ganti unit. Latihan: Berapa batas biaya perbaikan maksimum agar $r_{\text{rv}} \le 50\%$ pada unit bernilai pasar Rp 240.000.000? Jawaban: $\text{Rp } 120.000.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis akuntansi penghapusan buku (*write-off* aset).</p>
+  <p>Tidak membahas analisis akuntansi penghapusan buku (<em>write-off</em> aset).</p>
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan kriteria evaluasi *bad actor* Bab 15.B.</p>
+  <p>Selaras dengan kriteria evaluasi <em>bad actor</em> Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyetujui perbaikan besar bertahap ("tanggung sudah terlanjur keluar uang di tahap awal") sehingga total pengeluaran melampaui nilai kendaraan (*sunk cost fallacy*).</p>
+  <p>Menyetujui perbaikan besar bertahap ("tanggung sudah terlanjur keluar uang di tahap awal") sehingga total pengeluaran melampaui nilai kendaraan (<em>sunk cost fallacy</em>).</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
   <details>
-  <summary><h3>C. Dampak riwayat perawatan lengkap terhadap nilai jual kembali (*resale value*)</h3></summary>
+  <summary><h3>C. Dampak riwayat perawatan lengkap terhadap nilai jual kembali (<em>resale value</em>)</h3></summary>
   <p><strong>Catatan:</strong> Membuktikan nilai ekonomi dari kerapian dokumentasi PM terhadap harga jual kendaraan bekas di pasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1879,22 +1879,22 @@
   </details>
   <details>
   <summary><h3>D. Penyusunan rencana peremajaan bertahap (staggered fleet replacement)</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari lonjakan arus kas belanja modal (*CapEx spike*) dan penumpukan masa habis garansi secara serentak.</p>
+  <p><strong>Catatan:</strong> Menghindari lonjakan arus kas belanja modal (<em>CapEx spike</em>) dan penumpukan masa habis garansi secara serentak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat merancang kuota penggantian tahunan rata untuk menjaga umur rata-rata armada stabil.</p>
   <h4>Poin bahasan</h4>
-  <p>Prinsip penggantian merata (misal 15–20% populasi per tahun untuk umur pakai 5–6 tahun); menjaga umur rata-rata armada konstan; menghindari risiko *batch failure* di tahun ke-5.</p>
+  <p>Prinsip penggantian merata (misal 15–20% populasi per tahun untuk umur pakai 5–6 tahun); menjaga umur rata-rata armada konstan; menghindari risiko <em>batch failure</em> di tahun ke-5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran total armada $N$; target umur pakai $L_u$ (tahun); target kuota peremajaan tahunan $n_r = N / L_u$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $n_r = \text{round}(N / L_u)$ dan prioritaskan unit dengan skor kesehatan terburuk (*bad actors*, jarak tempuh tertinggi, atau biaya M&R tertinggi).</p>
+  <p>Hitung $n_r = \text{round}(N / L_u)$ dan prioritaskan unit dengan skor kesehatan terburuk (<em>bad actors</em>, jarak tempuh tertinggi, atau biaya M&R tertinggi).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Armada terdiri dari $N = 60$ truk dengan target umur pakai ekonomis $L_u = 6$ tahun. Kuota peremajaan ideal adalah $n_r = 60 / 6 = 10$ unit/tahun sehingga umur rata-rata armada stabil di sekitar 3 tahun. Latihan: Jika target umur pakai diperpendek menjadi 5 tahun, berapa unit per tahun yang harus diremajakan? Jawaban: $60 / 5 = 12$ unit/tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas struktur pendanaan kredit bank atau emisi obligasi perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Cerminan langsung dari prinsip *staggered scheduling* PM pada Bab 3.B.</p>
+  <p>Cerminan langsung dari prinsip <em>staggered scheduling</em> PM pada Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda pembelian baru selama 4 tahun lalu terpaksa mengganti setengah armada sekaligus dalam satu tahun anggaran.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
@@ -1906,7 +1906,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan pos perawatan yang hilang, berubah, dan baru saat merencanakan uji coba armada listrik ringan.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengurangan pos perawatan mekanis pada EV (tanpa oli mesin, filter solar, kopling, sabuk mesin; umur kampas rem lebih panjang berkat *regenerative braking*); pos baru (manajemen termal baterai, pemeriksaan isolasi tegangan tinggi, ban beban lebih berat); rujukan studi Argonne National Laboratory (2021) mengenai biaya M&R per mil lintas *powertrain*.</p>
+  <p>Pengurangan pos perawatan mekanis pada EV (tanpa oli mesin, filter solar, kopling, sabuk mesin; umur kampas rem lebih panjang berkat <em>regenerative braking</em>); pos baru (manajemen termal baterai, pemeriksaan isolasi tegangan tinggi, ban beban lebih berat); rujukan studi Argonne National Laboratory (2021) mengenai biaya M&R per mil lintas <em>powertrain</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Perbandingan $\text{CPK}_{\text{MR}}$ diesel vs BEV; batas aman tegangan tinggi dan prosedur pelatihan teknisi tersertifikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1914,7 +1914,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Studi biaya M&R armada ringan menunjukkan kendaraan listrik (BEV) tidak lagi melakukan 6 kali ganti oli mesin dalam 90.000 km. Jika 1 kali ganti oli + filter bernilai Rp 850.000, penghematan langsung item tersebut saja mencapai $6 \times 850.000 = \text{Rp } 5.100.000$ per unit (di luar potensi keausan ban yang sedikit lebih cepat karena bobot baterai). Latihan: Bila 10 unit EV masing-masing menghemat Rp 5.100.000/periode dari penghapusan servis oli, berapa total penghematan armada? Jawaban: Rp 51.000.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain paket baterai lithium-ion, *BMS*, atau infrastruktur pengisi daya listrik (milik Bidang 04 Kelistrikan).</p>
+  <p>Tidak membahas desain paket baterai lithium-ion, <em>BMS</em>, atau infrastruktur pengisi daya listrik (milik Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup perspektif masa depan penggantian armada pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1925,43 +1925,43 @@
 
 <details>
 <summary><h2>Bab 17: Implementasi CMMS dan Digitalisasi Alur Kerja Bengkel Armada</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan langkah praktis memilih, menyiapkan data induk, dan mengadopsi *Computerized Maintenance Management System* (CMMS) tanpa terjebak proyek gagal.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan langkah praktis memilih, menyiapkan data induk, dan mengadopsi <em>Computerized Maintenance Management System</em> (CMMS) tanpa terjebak proyek gagal.</p>
   <details>
   <summary><h3>A. Persiapan data induk aset sebelum implementasi CMMS</h3></summary>
-  <p><strong>Catatan:</strong> Menjamin kualitas data awal (*master data*) sehingga sistem baru tidak menghasilkan laporan sampah.</p>
+  <p><strong>Catatan:</strong> Menjamin kualitas data awal (<em>master data</em>) sehingga sistem baru tidak menghasilkan laporan sampah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun daftar isian data induk wajib per kendaraan sebelum migrasi ke CMMS.</p>
   <h4>Poin bahasan</h4>
-  <p>Struktur tabel induk: nomor lambung, VIN, merek/model/tahun, kapasitas GVWR, ukuran ban, tanggal mulai operasi, tanggal kedaluwarsa KIR/inspeksi tahunan, *odometer* awal, dan template jadwal PM; pembersihan duplikasi kode suku cadang.</p>
+  <p>Struktur tabel induk: nomor lambung, VIN, merek/model/tahun, kapasitas GVWR, ukuran ban, tanggal mulai operasi, tanggal kedaluwarsa KIR/inspeksi tahunan, <em>odometer</em> awal, dan template jadwal PM; pembersihan duplikasi kode suku cadang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkat kelengkapan data induk ($\ge 98\%$ sebelum *go-live*); kode unik aset.</p>
+  <p>Tingkat kelengkapan data induk ($\ge 98\%$ sebelum <em>go-live</em>); kode unik aset.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan aturan gerbang migrasi: bersihkan data di *spreadsheet* standar terlebih dahulu, verifikasi fisik 100% *odometer* dan nomor lambung di lapangan, baru unggah ke CMMS.</p>
+  <p>Terapkan aturan gerbang migrasi: bersihkan data di <em>spreadsheet</em> standar terlebih dahulu, verifikasi fisik 100% <em>odometer</em> dan nomor lambung di lapangan, baru unggah ke CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 50 unit yang akan dimigrasi, 4 unit memiliki nomor lambung ganda dan 6 unit belum mencatat ukuran ban standar. Sebelum pembersihan, tingkat kesiapan hanya $40/50 = 80\%$ (ditunda *go-live*). Latihan: Berapa unit yang wajib diselesaikan agar mencapai ambang $\ge 98\%$? Jawaban: minimal 49 dari 50 unit lengkap.</p>
+  <p>Dari 50 unit yang akan dimigrasi, 4 unit memiliki nomor lambung ganda dan 6 unit belum mencatat ukuran ban standar. Sebelum pembersihan, tingkat kesiapan hanya $40/50 = 80\%$ (ditunda <em>go-live</em>). Latihan: Berapa unit yang wajib diselesaikan agar mencapai ambang $\ge 98\%$? Jawaban: minimal 49 dari 50 unit lengkap.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas arsitektur basis data relasional SQL atau kode pemrograman backend CMMS.</p>
   <h4>Keterkaitan</h4>
   <p>Memanfaatkan pengodean VMRS Bab 1.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memindahkan data *spreadsheet* lama yang berantakan langsung ke sistem baru dengan harapan perangkat lunak otomatis merapikannya.</p>
+  <p>Memindahkan data <em>spreadsheet</em> lama yang berantakan langsung ke sistem baru dengan harapan perangkat lunak otomatis merapikannya.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
   <details>
   <summary><h3>B. Standarisasi alur Work Order (WO) digital dari pembukaan hingga penutupan</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan status alur WO baku agar waktu kerja mekanik, suku cadang, dan *downtime* terekam akurat.</p>
+  <p><strong>Catatan:</strong> Menetapkan status alur WO baku agar waktu kerja mekanik, suku cadang, dan <em>downtime</em> terekam akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat merancang status siklus hidup WO dan daftar kolom wajib sebelum status `CLOSED` diizinkan.</p>
   <h4>Poin bahasan</h4>
-  <p>Siklus WO: `OPEN` (permintaan/jadwal) → `PLANNED` (suku cadang siap) → `IN PROGRESS` (dikerjakan mekanik) → `COMPLETED` (menunggu verifikasi *lead mechanic*) → `CLOSED` (biaya & kode VMRS lengkap).</p>
+  <p>Siklus WO: `OPEN` (permintaan/jadwal) → `PLANNED` (suku cadang siap) → `IN PROGRESS` (dikerjakan mekanik) → `COMPLETED` (menunggu verifikasi <em>lead mechanic</em>) → `CLOSED` (biaya & kode VMRS lengkap).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom wajib penutupan WO: kode VMRS, *reason for repair*, jam kerja mekanik, daftar suku cadang terpakai, pembacaan *odometer* aktual, tanda tangan pelepasan.</p>
+  <p>Kolom wajib penutupan WO: kode VMRS, <em>reason for repair</em>, jam kerja mekanik, daftar suku cadang terpakai, pembacaan <em>odometer</em> aktual, tanda tangan pelepasan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kunci tombol `CLOSED` pada CMMS agar tidak dapat diklik bila salah satu kolom wajib masih kosong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebelumnya, 30% dari 200 WO bulanan ditutup tanpa angka *odometer* dan jam kerja mekanik (60 WO cacat data). Setelah validasi kolom wajib diaktifkan, WO lengkap naik menjadi 100%. Latihan: Berapa banyak WO lengkap pada 200 WO bila tingkat kepatuhan naik dari 70% ke 98%? Jawaban: naik dari 140 menjadi 196 WO (+56 WO).</p>
+  <p>Sebelumnya, 30% dari 200 WO bulanan ditutup tanpa angka <em>odometer</em> dan jam kerja mekanik (60 WO cacat data). Setelah validasi kolom wajib diaktifkan, WO lengkap naik menjadi 100%. Latihan: Berapa banyak WO lengkap pada 200 WO bila tingkat kepatuhan naik dari 70% ke 98%? Jawaban: naik dari 140 menjadi 196 WO (+56 WO).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konfigurasi UI/UX aplikasi seluler vendor tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -1977,29 +1977,29 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang program adopsi bertahap yang meminimalkan beban ketik mekanik.</p>
   <h4>Poin bahasan</h4>
-  <p>Pendekatan *drop-down* dan pemindaian *barcode* alih-alih ketik bebas; penunjukan *super-user* (mekanik percontohan); evaluasi waktu pengisian WO agar tetap singkat (<3 menit per WO).</p>
+  <p>Pendekatan <em>drop-down</em> dan pemindaian <em>barcode</em> alih-alih ketik bebas; penunjukan <em>super-user</em> (mekanik percontohan); evaluasi waktu pengisian WO agar tetap singkat (<3 menit per WO).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Waktu input rata-rata per WO $t_{\text{in}}$ (menit); tingkat adopsi penggunaan harian oleh teknisi (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan percontohan (*pilot*) pada 1 tim selama 30 hari untuk menyederhanakan tampilan formulir sebelum digulirkan ke seluruh bengkel.</p>
+  <p>Jalankan percontohan (<em>pilot</em>) pada 1 tim selama 30 hari untuk menyederhanakan tampilan formulir sebelum digulirkan ke seluruh bengkel.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Satu tim berisi 5 mekanik mengerjakan rata-rata 20 WO/hari. Bila desain formulir yang ringkas memangkas waktu input dari 8 menit menjadi 2,5 menit per WO, waktu produktif bengkel yang kembali adalah $20 \times (8 - 2{,}5) / 60 = 1{,}83$ jam/hari ($\approx 44$ jam/bulan). Latihan: Jika ada 3 tim serupa, berapa total jam produktif kembali per bulan? Jawaban: $3 \times 44 = 132$ jam/bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori psikologi organisasi atau kurikulum vokasi otomotif.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung peningkatan *wrench time* produktif pada Bab 3.A.</p>
+  <p>Mendukung peningkatan <em>wrench time</em> produktif pada Bab 3.A.</p>
   <h4>Kesalahan umum</h4>
   <p>Meluncurkan sistem digital secara mendadak di seluruh cabang dengan pelatihan hanya 1 jam tanpa pendampingan lantai bengkel.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
   <details>
   <summary><h3>D. Pelaporan otomatis harian dan mingguan untuk ritme manajemen armada</h3></summary>
-  <p><strong>Catatan:</strong> Menghasilkan ringkasan eksekutif otomatis tanpa menghabiskan waktu staf untuk menyalin ulang data ke *spreadsheet*.</p>
+  <p><strong>Catatan:</strong> Menghasilkan ringkasan eksekutif otomatis tanpa menghabiskan waktu staf untuk menyalin ulang data ke <em>spreadsheet</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan tiga laporan inti yang benar-benar mendorong keputusan operasional harian dan mingguan.</p>
   <h4>Poin bahasan</h4>
-  <p>Laporan harian *dispatcher* (unit `OOS`, jatuh tempo PM H-3, DVIR kritis); laporan mingguan bengkel (*PM Compliance*, *backlog*, tunggu suku cadang); laporan bulanan manajemen (*Availability*, CPK, Pareto kerusakan).</p>
+  <p>Laporan harian <em>dispatcher</em> (unit `OOS`, jatuh tempo PM H-3, DVIR kritis); laporan mingguan bengkel (<em>PM Compliance</em>, <em>backlog</em>, tunggu suku cadang); laporan bulanan manajemen (<em>Availability</em>, CPK, Pareto kerusakan).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio waktu persiapan laporan terhadap waktu analisis tindakan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2007,21 +2007,21 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Staf administrasi sebelumnya menghabiskan 6 jam setiap Jumat untuk menyusun laporan mingguan manual dari 3 file berbeda. Otomasi dasbor CMMS memangkasnya menjadi 15 menit pemeriksaan akurasi (hemat 5,75 jam/minggu atau ~299 jam/tahun). Latihan: Berapa nilai penghematan tahunan bila biaya staf Rp 50.000/jam? Jawaban: $299 \times 50.000 = \text{Rp } 14.950.000$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembuatan skrip otomasi ETL atau arsitektur *data warehouse*.</p>
+  <p>Tidak membahas pembuatan skrip otomasi ETL atau arsitektur <em>data warehouse</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung tinjauan KPI *leading* dan *lagging* pada Bab 13.E.</p>
+  <p>Mendukung tinjauan KPI <em>leading</em> dan <em>lagging</em> pada Bab 13.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Menumpuk 20 grafik rumit dalam satu halaman laporan sehingga masalah kritis armada justru tenggelam.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi kelayakan biaya perangkat lunak CMMS (SaaS vs spreadsheet)</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan titik skala armada di mana penggunaan *spreadsheet* tidak lagi memadai dan investasi SaaS CMMS terbayar.</p>
+  <p><strong>Catatan:</strong> Menetapkan titik skala armada di mana penggunaan <em>spreadsheet</em> tidak lagi memadai dan investasi SaaS CMMS terbayar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat menilai rasio biaya langganan CMMS terhadap potensi penghematan biaya M&R armada.</p>
   <h4>Poin bahasan</h4>
-  <p>Batas aman *spreadsheet* (umumnya <10 unit); keterbatasan *spreadsheet* (tidak ada jejak audit, rawan salah rumus, sulit diakses bersamaan dari ponsel/gudang); perhitungan *breakeven* biaya SaaS per unit per bulan.</p>
+  <p>Batas aman <em>spreadsheet</em> (umumnya <10 unit); keterbatasan <em>spreadsheet</em> (tidak ada jejak audit, rawan salah rumus, sulit diakses bersamaan dari ponsel/gudang); perhitungan <em>breakeven</em> biaya SaaS per unit per bulan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya langganan CMMS per unit/bulan $c_{\text{cmms}}$; anggaran M&R rata-rata per unit/bulan $C_{\text{mr,u}}$; target efisiensi minimum $e_{\text{min}}$ (%).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2043,16 +2043,16 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan seluruh perangkat analisis dari Bab 1–17 dalam satu studi kasus numerik terpadu armada angkutan barang menengah.</p>
   <details>
   <summary><h3>A. Profil awal armada reaktif dan pemetaan kesenjangan kinerja</h3></summary>
-  <p><strong>Catatan:</strong> Mendokumentasikan kondisi dasar (*baseline*) sebuah armada 30 truk distribusi sebelum program perbaikan dimulai.</p>
+  <p><strong>Catatan:</strong> Mendokumentasikan kondisi dasar (<em>baseline</em>) sebuah armada 30 truk distribusi sebelum program perbaikan dimulai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun tabel *baseline* komprehensif untuk mengukur keberhasilan transformasi perawatan.</p>
+  <p>Pembaca mampu menyusun tabel <em>baseline</em> komprehensif untuk mengukur keberhasilan transformasi perawatan.</p>
   <h4>Poin bahasan</h4>
-  <p>Data *baseline* 30 truk (umur rata-rata 4,5 tahun, 96.000 km/unit/tahun): *PM Compliance* 68%, *Availability* ($A_o$) 86,5%, rasio *comeback* 7,5%, *roadside breakdown* 6 kali/bulan, $\text{CPK}_{\text{MR}}$ Rp 1.150/km.</p>
+  <p>Data <em>baseline</em> 30 truk (umur rata-rata 4,5 tahun, 96.000 km/unit/tahun): <em>PM Compliance</em> 68%, <em>Availability</em> ($A_o$) 86,5%, rasio <em>comeback</em> 7,5%, <em>roadside breakdown</em> 6 kali/bulan, $\text{CPK}_{\text{MR}}$ Rp 1.150/km.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total jarak armada $D_{\text{tot}} = 30 \times 96.000 = 2.880.000$ km/tahun; total biaya M&R awal $C_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung total pengeluaran awal: $C_0 = D_{\text{tot}} \times \text{CPK}_0$ dan identifikasi 3 akar penghambat utama (jadwal tidak *staggered*, tidak ada *kitting*, DVIR formalitas).</p>
+  <p>Hitung total pengeluaran awal: $C_0 = D_{\text{tot}} \times \text{CPK}_0$ dan identifikasi 3 akar penghambat utama (jadwal tidak <em>staggered</em>, tidak ada <em>kitting</em>, DVIR formalitas).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $D_{\text{tot}} = 2.880.000$ km/tahun dan $\text{CPK}_0 = \text{Rp } 1.150$/km, pengeluaran M&R tahunan awal mencapai $C_0 = \text{Rp } 3.312.000.000$. Pada $A_o = 86{,}5\%$, rata-rata hanya $30 \times 0{,}865 \approx 26$ truk siap beroperasi setiap hari (4 truk tertahan di bengkel). Latihan: Bila biaya peluang armada Rp 1.200.000/truk/hari, berapa kerugian kapasitas 4 truk tidak siap selama 300 hari kerja? Jawaban: $4 \times 300 \times 1.200.000 = \text{Rp } 1.440.000.000$/tahun.</p>
   <h4>Batas Cakupan</h4>
@@ -2060,7 +2060,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar pengukuran hasil fase 90 hari hingga 12 bulan pada subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memulai proyek perbaikan tanpa mencatat angka *baseline* sehingga keberhasilan program tidak dapat dibuktikan secara objektif.</p>
+  <p>Memulai proyek perbaikan tanpa mencatat angka <em>baseline</em> sehingga keberhasilan program tidak dapat dibuktikan secara objektif.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
   <details>
@@ -2070,13 +2070,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memprioritaskan inisiatif 90 hari pertama yang menghasilkan perbaikan terukur tanpa belanja modal besar.</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga tindakan utama: aktifkan siklus tertutup DVIR + kewenangan `OOS` mekanik; lakukan *staggered phase-shifting* untuk meratakan 180 kunjungan PM-B/tahun (3–4 unit/minggu); terapkan *kitting* filter/oli 48 jam sebelum PM.</p>
+  <p>Tiga tindakan utama: aktifkan siklus tertutup DVIR + kewenangan `OOS` mekanik; lakukan <em>staggered phase-shifting</em> untuk meratakan 180 kunjungan PM-B/tahun (3–4 unit/minggu); terapkan <em>kitting</em> filter/oli 48 jam sebelum PM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target fase 90 hari: $C_{\text{PM}} \ge 85\%$, *DVIR submission* $\ge 95\%$, waktu tunggu gudang turun $\ge 50\%$.</p>
+  <p>Target fase 90 hari: $C_{\text{PM}} \ge 85\%$, <em>DVIR submission</em> $\ge 95\%$, waktu tunggu gudang turun $\ge 50\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Laksanakan rapat koordinasi 15 menit setiap pagi antara *lead mechanic*, *dispatcher*, dan petugas gudang untuk menyinkronkan slot `PM` hari itu.</p>
+  <p>Laksanakan rapat koordinasi 15 menit setiap pagi antara <em>lead mechanic</em>, <em>dispatcher</em>, dan petugas gudang untuk menyinkronkan slot `PM` hari itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah 90 hari, *PM Compliance* naik dari 68% ke 88%, dan waktu rata-rata PM di *bay* turun dari 5,5 jam menjadi 3,8 jam berkat *kitting* ($-1{,}7$ jam/kunjungan). Latihan: Pada 45 kunjungan PM dalam satu kuartal, berapa total jam *bay* yang dihemat? Jawaban: $45 \times 1{,}7 = 76{,}5$ jam.</p>
+  <p>Setelah 90 hari, <em>PM Compliance</em> naik dari 68% ke 88%, dan waktu rata-rata PM di <em>bay</em> turun dari 5,5 jam menjadi 3,8 jam berkat <em>kitting</em> ($-1{,}7$ jam/kunjungan). Latihan: Pada 45 kunjungan PM dalam satu kuartal, berapa total jam <em>bay</em> yang dihemat? Jawaban: $45 \times 1{,}7 = 76{,}5$ jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembelian truk baru pada fase stabilisasi awal.</p>
   <h4>Keterkaitan</h4>
@@ -2092,11 +2092,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengkuantifikasi penghematan biaya variabel setelah analisis Pareto dan manajemen ban/oli diterapkan.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengodean VMRS wajib pada WO; identifikasi 3 sistem penyumbang 75% gangguan (rem, selang pendingin, ban); penerapan cek tekanan ban dingin mingguan dan vulkanisir terjadwal; penertiban *idle ratio* via data telematika dasar.</p>
+  <p>Pengodean VMRS wajib pada WO; identifikasi 3 sistem penyumbang 75% gangguan (rem, selang pendingin, ban); penerapan cek tekanan ban dingin mingguan dan vulkanisir terjadwal; penertiban <em>idle ratio</em> via data telematika dasar.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Penurunan $\text{CPK}_{\text{MR}}$ dari Rp 1.150 ke Rp 980/km; kenaikan efisiensi bahan bakar rata-rata dari 3,8 ke 4,0 km/L.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan audit RCA untuk setiap unit *comeback* dan terapkan rotasi ban konsisten di setiap PM-B.</p>
+  <p>Lakukan audit RCA untuk setiap unit <em>comeback</em> dan terapkan rotasi ban konsisten di setiap PM-B.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Penghematan M&R pada jarak tahunan 2.880.000 km: $(1.150 - 980) \times 2.880.000 = \text{Rp } 489.600.000$/tahun. Tambahan penghematan BBM (harga Rp 13.000/L): $(\frac{2.880.000}{3{,}8} - \frac{2.880.000}{4{,}0}) \times 13.000 = 37.894{,}74 \times 13.000 \approx \text{Rp } 492.631.579$/tahun. Latihan: Berapa total penghematan gabungan M&R dan BBM tersebut? Jawaban: $\approx \text{Rp } 982.231.579$/tahun.</p>
   <h4>Batas Cakupan</h4>
@@ -2109,16 +2109,16 @@
   </details>
   <details>
   <summary><h3>D. Fase 3 (Bulan 10–12): evaluasi KPI akhir tahun dan pengajuan peremajaan unit</h3></summary>
-  <p><strong>Catatan:</strong> Menilai pencapaian akhir tahun terhadap *baseline* serta menggunakan data bersih untuk keputusan penggantian unit.</p>
+  <p><strong>Catatan:</strong> Menilai pencapaian akhir tahun terhadap <em>baseline</em> serta menggunakan data bersih untuk keputusan penggantian unit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung peningkatan ketersediaan operasional dan menyusun proposal pensiun 2 unit *bad actor*.</p>
+  <p>Pembaca mampu menghitung peningkatan ketersediaan operasional dan menyusun proposal pensiun 2 unit <em>bad actor</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Hasil akhir bulan ke-12: $A_o$ naik dari 86,5% ke 93,5% (+7,0 poin persentase, setara $\approx 2{,}1$ truk ekstra siap jalan tiap hari); *roadside breakdown* turun dari 6 ke 1,8 kali/bulan; identifikasi 2 unit *bad actor* berumur 7 tahun dengan rasio biaya perbaikan >1,9× median.</p>
+  <p>Hasil akhir bulan ke-12: $A_o$ naik dari 86,5% ke 93,5% (+7,0 poin persentase, setara $\approx 2{,}1$ truk ekstra siap jalan tiap hari); <em>roadside breakdown</em> turun dari 6 ke 1,8 kali/bulan; identifikasi 2 unit <em>bad actor</em> berumur 7 tahun dengan rasio biaya perbaikan >1,9× median.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tambahan kapasitas siap jalan $\Delta N_{\text{rdy}} = N \cdot (A_{o,1} - A_{o,0})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan biaya perbaikan proyeksi tahun ke-8 dari 2 unit *bad actor* terhadap biaya kepemilikan unit baru sebelum menetapkan jadwal pelepasan.</p>
+  <p>Bandingkan biaya perbaikan proyeksi tahun ke-8 dari 2 unit <em>bad actor</em> terhadap biaya kepemilikan unit baru sebelum menetapkan jadwal pelepasan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada armada 30 unit, kenaikan $A_o$ dari 86,5% ke 93,5% menghasilkan $\Delta N_{\text{rdy}} = 30 \times 0{,}07 = 2{,}1$ truk ekstra siap pakai setiap hari tanpa membeli satu truk pun! Latihan: Jika sebelumnya armada membutuhkan 30 truk untuk menutup kebutuhan 26 truk aktif harian, berapa jumlah unit minimum setelah $A_o$ mencapai 93,5%? Jawaban: $\lceil 26 / 0{,}935 \rceil = 28$ unit.</p>
   <h4>Batas Cakupan</h4>
@@ -2126,23 +2126,23 @@
   <h4>Keterkaitan</h4>
   <p>Menunjukkan dampak nyata Bab 13 dan Bab 16 dalam satu angka bisnis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Berhenti melakukan tinjauan *baseline* setelah 3 bulan pertama karena merasa kinerja awal sudah membaik.</p>
+  <p>Berhenti melakukan tinjauan <em>baseline</em> setelah 3 bulan pertama karena merasa kinerja awal sudah membaik.</p>
   <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
   <details>
-  <summary><h3>E. Pelajaran penting dan risiko kemunduran (*sustaining the gains*)</h3></summary>
+  <summary><h3>E. Pelajaran penting dan risiko kemunduran (<em>sustaining the gains</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mengidentifikasi faktor-faktor yang sering membuat armada kembali ke pola reaktif setelah proyek perbaikan selesai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membangun mekanisme penguncian standar agar pencapaian ketersediaan tidak merosot di tahun kedua.</p>
   <h4>Poin bahasan</h4>
-  <p>Risiko umum: pergantian *fleet manager*/mekanik kunci tanpa SOP tertulis; pemotongan anggaran PM saat pendapatan turun; hilangnya disiplin rapat pagi bengkel-*dispatch*; mekanisme audit internal semesteran.</p>
+  <p>Risiko umum: pergantian <em>fleet manager</em>/mekanik kunci tanpa SOP tertulis; pemotongan anggaran PM saat pendapatan turun; hilangnya disiplin rapat pagi bengkel-<em>dispatch</em>; mekanisme audit internal semesteran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Indikator peringatan dini kemunduran (*drift alerts*): *PM Compliance* turun $<90\%$ selama 2 minggu berturut-turut atau *ready backlog* melampaui 5 minggu.</p>
+  <p>Indikator peringatan dini kemunduran (<em>drift alerts</em>): <em>PM Compliance</em> turun $<90\%$ selama 2 minggu berturut-turut atau <em>ready backlog</em> melampaui 5 minggu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kunci setiap perubahan alur kerja ke dalam SOP ringkas 1 halaman dan jadwalkan audit silang antar-cabang setiap 6 bulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika *PM Compliance* kembali turun ke 75% akibat pengabaian selama 2 kuartal, pengalaman studi kasus menunjukkan probabilitas *roadside breakdown* kembali naik mendekati angka awal dalam waktu 6–9 bulan. Latihan: Sebutkan 2 pemicu tindakan cepat bila *backlog* melonjak $>5$ minggu. Jawaban: (1) periksa apakah ada keterlambatan suku cadang/PO, (2) alihkan sementara pekerjaan PM/korektif non-kritis ke bengkel mitra.</p>
+  <p>Jika <em>PM Compliance</em> kembali turun ke 75% akibat pengabaian selama 2 kuartal, pengalaman studi kasus menunjukkan probabilitas <em>roadside breakdown</em> kembali naik mendekati angka awal dalam waktu 6–9 bulan. Latihan: Sebutkan 2 pemicu tindakan cepat bila <em>backlog</em> melonjak $>5$ minggu. Jawaban: (1) periksa apakah ada keterlambatan suku cadang/PO, (2) alihkan sementara pekerjaan PM/korektif non-kritis ke bengkel mitra.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas program sertifikasi ISO eksternal multi-tahun.</p>
   <h4>Keterkaitan</h4>
@@ -2185,9 +2185,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjalankan inspeksi mandiri 10 poin pra-audit regulator untuk mencegah sanksi penghentian armada.</p>
   <h4>Poin bahasan</h4>
-  <p>Verifikasi retensi arsip 14 bulan inspeksi tahunan (§396.17) dan 12 bulan *roadside* (§396.9); validitas uji KIR 6 bulan; sampel fisik *jack stand* WLL, LOTO, APAR, dan tanggul *secondary containment* oli bekas.</p>
+  <p>Verifikasi retensi arsip 14 bulan inspeksi tahunan (§396.17) dan 12 bulan <em>roadside</em> (§396.9); validitas uji KIR 6 bulan; sampel fisik <em>jack stand</em> WLL, LOTO, APAR, dan tanggul <em>secondary containment</em> oli bekas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skor kepatuhan $K = (n_{\text{lulus}} / n_{\text{total}}) \times 100\%$; kategori temuan kritis (*wajib tutup 24 jam*) vs minor (*30 hari*).</p>
+  <p>Skor kepatuhan $K = (n_{\text{lulus}} / n_{\text{total}}) \times 100\%$; kategori temuan kritis (<em>wajib tutup 24 jam</em>) vs minor (<em>30 hari</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalankan inspeksi mandiri setiap semester menggunakan tim gabungan operasi, K3, dan pemeliharaan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2202,24 +2202,24 @@
   </details>
   <details>
   <summary><h3>C. Uji validitas data CMMS dan integritas pelaporan KPI</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa apakah angka *availability*, *PM Compliance*, dan *cost/km* pada presentasi direksi sesuai dengan kenyataan lapangan.</p>
+  <p><strong>Catatan:</strong> Memeriksa apakah angka <em>availability</em>, <em>PM Compliance</em>, dan <em>cost/km</em> pada presentasi direksi sesuai dengan kenyataan lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mendeteksi anomali pencatatan data seperti *pencil whipping*, WO menggantung, atau *odometer* melompat.</p>
+  <p>Pembaca dapat mendeteksi anomali pencatatan data seperti <em>pencil whipping</em>, WO menggantung, atau <em>odometer</em> melompat.</p>
   <h4>Poin bahasan</h4>
-  <p>Sampling acak 10 unit untuk dicocokkan: *odometer* fisik vs CMMS; daftar status `RDY` di layar vs posisi parkir fisik; waktu penutupan WO vs riwayat pembelian suku cadang; rekonsiliasi GL bulanan.</p>
+  <p>Sampling acak 10 unit untuk dicocokkan: <em>odometer</em> fisik vs CMMS; daftar status `RDY` di layar vs posisi parkir fisik; waktu penutupan WO vs riwayat pembelian suku cadang; rekonsiliasi GL bulanan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tingkat akurasi data lapangan $A_{\text{data}} = \frac{\text{Catatan cocok}}{\text{Total sampel}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tolak penggunaan KPI untuk dasar bonus/keputusan besar bila $A_{\text{data}} < 95\%$. Perbaiki proses pencatatan terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji silang 20 unit menemukan 1 unit tercatat `RDY` padahal masih dibongkar remnya dan 1 unit berselisih *odometer* 3.500 km. Maka $A_{\text{data}} = (18/20) \times 100\% = 90\%$ (perlu tindakan koreksi disiplin input). Latihan: Berapa sampel cocok minimum pada 20 unit untuk mencapai $A_{\text{data}} \ge 95\%$? Jawaban: 19 unit.</p>
+  <p>Uji silang 20 unit menemukan 1 unit tercatat `RDY` padahal masih dibongkar remnya dan 1 unit berselisih <em>odometer</em> 3.500 km. Maka $A_{\text{data}} = (18/20) \times 100\% = 90\%$ (perlu tindakan koreksi disiplin input). Latihan: Berapa sampel cocok minimum pada 20 unit untuk mencapai $A_{\text{data}} \ge 95\%$? Jawaban: 19 unit.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik audit keamanan siber pada basis data CMMS.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga keandalan seluruh perhitungan Bab 11, Bab 13, dan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima laporan *availability* 98% begitu saja tanpa pernah berjalan ke lapangan mencocokkan status fisik truk di area parkir.</p>
+  <p>Menerima laporan <em>availability</em> 98% begitu saja tanpa pernah berjalan ke lapangan mencocokkan status fisik truk di area parkir.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
@@ -2227,21 +2227,21 @@
   <p><strong>Catatan:</strong> Membandingkan kinerja armada terhadap standar industri sejenis tanpa menetapkan target mustahil atau terlalu longgar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun target perbaikan bertahap 12 bulan berbasis kesenjangan (*gap*) aktual terhadap *benchmark*.</p>
+  <p>Pembaca mampu menyusun target perbaikan bertahap 12 bulan berbasis kesenjangan (<em>gap</em>) aktual terhadap <em>benchmark</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Sumber *benchmark* wajar (asosiasi angkutan barang, studi TCO DOE/ANL, data antar-cabang internal); penyesuaian perbedaan geografis, keparahan rute, dan umur armada; target realistis perbaikan bertahap (misal 2–5 poin persentase *availability*/tahun).</p>
+  <p>Sumber <em>benchmark</em> wajar (asosiasi angkutan barang, studi TCO DOE/ANL, data antar-cabang internal); penyesuaian perbedaan geografis, keparahan rute, dan umur armada; target realistis perbaikan bertahap (misal 2–5 poin persentase <em>availability</em>/tahun).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih kesenjangan $\text{Gap} = T_{\text{bench}} - T_{\text{act}}$; target peningkatan bertahap $\Delta T = 0{,}5 \cdot \text{Gap}$ per tahun pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prioritaskan target pada tiga angka utama (*Availability*, *PM Compliance*, *Cost/km M&R*) agar tim tetap fokus.</p>
+  <p>Prioritaskan target pada tiga angka utama (<em>Availability</em>, <em>PM Compliance</em>, <em>Cost/km M&R</em>) agar tim tetap fokus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Armada mencatat $A_o = 88\%$ sementara *benchmark* kohort sekelasnya berada di $94\%$ ($\text{Gap} = 6$ poin). Menetapkan target tahun pertama sebesar $91\%$ (menutup setengah kesenjangan) realistis untuk dicapai sebelum menuju $94\%$ di tahun kedua. Latihan: Jika $\text{CPK}_{\text{MR}}$ saat ini Rp 1.000/km dan target *benchmark* Rp 850/km, berapa target realistis tahun pertama menggunakan aturan 50% kesenjangan? Jawaban: $1.000 - (0{,}5 \times 150) = \text{Rp } 925$/km.</p>
+  <p>Armada mencatat $A_o = 88\%$ sementara <em>benchmark</em> kohort sekelasnya berada di $94\%$ ($\text{Gap} = 6$ poin). Menetapkan target tahun pertama sebesar $91\%$ (menutup setengah kesenjangan) realistis untuk dicapai sebelum menuju $94\%$ di tahun kedua. Latihan: Jika $\text{CPK}_{\text{MR}}$ saat ini Rp 1.000/km dan target <em>benchmark</em> Rp 850/km, berapa target realistis tahun pertama menggunakan aturan 50% kesenjangan? Jawaban: $1.000 - (0{,}5 \times 150) = \text{Rp } 925$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas publikasi survei *benchmark* komersial berbayar tertentu.</p>
+  <p>Tidak membahas publikasi survei <em>benchmark</em> komersial berbayar tertentu.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaitkan hasil evaluasi dengan penganggaran tahun berikutnya pada Bab 12.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyalin target *benchmark* armada jalan tol negara maju berumur 2 tahun untuk armada lokal berumur 8 tahun di rute pegunungan.</p>
+  <p>Menyalin target <em>benchmark</em> armada jalan tol negara maju berumur 2 tahun untuk armada lokal berumur 8 tahun di rute pegunungan.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
   <details>
@@ -2251,19 +2251,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memetakan langkah lanjutan yang menghubungkan buku ini dengan disiplin keandalan, prediktif, dan LCC.</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga horizon evolusi: penguasaan operasional harian (PM+DVIR+KPI); penguatan analitik dan perawatan prediktif (tribologi, getaran, kode elektronik lanjutan — rujuk Buku 32–41); optimasi strategis aset dan *replacement LCC* (rujuk Buku 43) serta transisi elektrifikasi armada.</p>
+  <p>Tiga horizon evolusi: penguasaan operasional harian (PM+DVIR+KPI); penguatan analitik dan perawatan prediktif (tribologi, getaran, kode elektronik lanjutan — rujuk Buku 32–41); optimasi strategis aset dan <em>replacement LCC</em> (rujuk Buku 43) serta transisi elektrifikasi armada.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rencana kerja 3 tahun (Horizon 1, 2, 3); indikator tinjauan manajemen tahunan (*management review*).</p>
+  <p>Rencana kerja 3 tahun (Horizon 1, 2, 3); indikator tinjauan manajemen tahunan (<em>management review</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinjau peta jalan ini setiap akhir tahun dalam rapat pimpinan bersamaan dengan penyusunan anggaran operasional dan rencana peremajaan armada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada tahun ke-1 armada mengunci $C_{\text{PM}} \ge 92\%$ dan $A_o \ge 92\%$; pada tahun ke-2 mengadopsi uji oli berkala (*oil sampling*) untuk mengoptimalkan interval PM-B truk rute jauh; pada tahun ke-3 menjalankan *pilot* armada listrik untuk rute dalam kota. Latihan: Sebutkan buku rujukan lanjutan di seri ini bila pembaca ingin mendalami pemodelan *replacement analysis* LCC secara matematis penuh. Jawaban: Buku 43 (Rekayasa Terapan dan Keandalan).</p>
+  <p>Pada tahun ke-1 armada mengunci $C_{\text{PM}} \ge 92\%$ dan $A_o \ge 92\%$; pada tahun ke-2 mengadopsi uji oli berkala (<em>oil sampling</em>) untuk mengoptimalkan interval PM-B truk rute jauh; pada tahun ke-3 menjalankan <em>pilot</em> armada listrik untuk rute dalam kota. Latihan: Sebutkan buku rujukan lanjutan di seri ini bila pembaca ingin mendalami pemodelan <em>replacement analysis</em> LCC secara matematis penuh. Jawaban: Buku 43 (Rekayasa Terapan dan Keandalan).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas materi teknis mendalam dari rumpun Perawatan Prediktif (Buku 32–41), Mesin Alat Berat (Buku 79–80), atau Diagnostik ECU (Buku 22).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup seluruh rangkaian Blueprint Buku 78 dan mengarahkan pembaca ke buku tetangga sesuai kebutuhan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung melompat ke program *predictive analytics* berbasis AI sebelum disiplin dasar pencatatan WO dan PM terpenuhi.</p>
+  <p>Langsung melompat ke program <em>predictive analytics</em> berbasis AI sebelum disiplin dasar pencatatan WO dan PM terpenuhi.</p>
   <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
 </details>
