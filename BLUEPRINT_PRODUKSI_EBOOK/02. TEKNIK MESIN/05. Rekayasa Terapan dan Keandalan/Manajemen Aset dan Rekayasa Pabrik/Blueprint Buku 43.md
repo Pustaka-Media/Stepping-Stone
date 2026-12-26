@@ -567,7 +567,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung $NPV$ dan $PI$ tiap proyek. (2) Urutkan dari $PI$ tertinggi. (3) Pilih kombinasi proyek yang memaksimalkan total NPV dalam pagu anggaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pagu <code>Rp300 juta</code>: Proyek 1 (<code>I=100, NPV=50, PI=1,50</code>), Proyek 2 (<code>I=150, NPV=60, PI=1,40</code>), Proyek 3 (<code>I=200, NPV=70, PI=1,35</code>). Kombinasi optimal: Proyek 1 + Proyek 2 (<code>I=250 juta</code>, total <code>NPV = Rp110 juta</code>, melampaui Proyek 1 + Proyek 3 <code>NPV = Rp120 juta</code>? Tunggu: <code>1+3</code> membutuhkan <code>100+200 = 300 juta</code> dan memberi <code>NPV = 50+70 = Rp120 juta</code>!). Latihan: Mengapa kombinasi <code>1+3</code> lebih baik dari <code>1+2</code>? Jawaban: Total <code>NPV = Rp120 juta &gt; Rp110 juta</code> dan tetap pas dalam pagu <code>Rp300 juta</code>.</p>
+  <p>Pagu <code>Rp300 juta</code>: Proyek 1 (<code>I=100, NPV=50, PI=1,50</code>), Proyek 2 (<code>I=150, NPV=60, PI=1,40</code>), Proyek 3 (<code>I=200, NPV=70, PI=1,35</code>). Kombinasi <code>Proyek 1 + Proyek 2</code> membutuhkan <code>I = Rp250 juta</code> dengan total <code>NPV = Rp110 juta</code>, sedangkan kombinasi <code>Proyek 1 + Proyek 3</code> membutuhkan <code>I = Rp300 juta</code> (pas dengan pagu) dan menghasilkan total <code>NPV = 50 + 70 = Rp120 juta</code> sehingga kombinasi <code>1+3</code> menjadi pilihan optimal. Latihan: Mengapa kombinasi <code>1+3</code> lebih baik dari <code>1+2</code>? Jawaban: Total <code>NPV = Rp120 juta &gt; Rp110 juta</code> dan tetap pas dalam pagu <code>Rp300 juta</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeringkatan investasi di bawah kendala anggaran modal.</p>
   <h4>Keterkaitan</h4>
