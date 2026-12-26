@@ -147,7 +147,7 @@
   <h4>Poin bahasan</h4><p>Bahaya terhadap lingkungan perairan (akut dan kronis) serta bahaya terhadap lapisan ozon; relevansi langsung pada penutupan saluran drainase saat terjadi tumpahan di halaman pabrik.</p>
   <h4>Definisi &amp; notasi</h4><p>Bahaya akuatik akut/kronis; pelindung drainase (drain cover).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah piktogram lingkungan muncul pada label atau Bagian 2/12 SDS, lalu pastikan prosedur pencegahan masuk saluran air tercantum di area pemakaian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cairan coolant atau oli hidrolik yang tumpah dan mengalir ke selokan hujan dapat mencemari air permukaan; dlatego bund wall dan drain cover disiapkan sebelum pembongkaran drum. Latihan: sebutkan tindakan pencegahan fisik pertama di area gudang jika drum bahan berlabel bahaya lingkungan bocor dekat saluran air.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cairan coolant atau oli hidrolik yang tumpah dan mengalir ke selokan hujan dapat mencemari air permukaan; oleh karena itu bund wall dan drain cover disiapkan sebelum pembongkaran drum. Latihan: sebutkan tindakan pencegahan fisik pertama di area gudang jika drum bahan berlabel bahaya lingkungan bocor dekat saluran air.</p>
   <h4>Batas Cakupan</h4><p>Pengolahan air limbah dan reklamasi limbah B3 merupakan milik Bidang 09 (Ilmu Lingkungan).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan label GHS ke tanggap darurat tumpahan di Bab 14. Sumber: UN GHS Rev. 10 (2023); ChemSafetyPro (2016).</p>
   <h4>Kesalahan umum</h4><p>Menganggap peringatan bahaya lingkungan hanya relevan untuk pabrik petrokimia besar dekat laut.</p>
@@ -1231,7 +1231,7 @@
   <p><strong>Catatan:</strong> Fokus pada perlindungan tubuh dan kaki saat menangani penuangan drum, pencucian komponen, atau tumpahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kebutuhan apron/baju pelindung dan sepatu keselamatan tahan cairan kimia.</p>
-  <h4>Poin bahasan</h4><p>Apron PVC/neoprena melindungi dada dan paha dari cipratan saat penuangan; lengan sepatu tertutup (sepatu boot tahan kimia saat bekerja di area basah asam/tumpahan); lepas pakaian kerja yang terkena tumpahan berat sesegera mungkin agar kulit tidak terendam.</p>
+  <h4>Poin bahasan</h4><p>Apron PVC/neoprena melindungi dada dan paha dari cipratan saat penuangan; pelindung kaki tertutup (sepatu boot tahan kimia saat bekerja di area basah asam/tumpahan); lepas pakaian kerja yang terkena tumpahan berat sesegera mungkin agar kulit tidak terendam.</p>
   <h4>Definisi &amp; notasi</h4><p>Apron tahan kimia; boot karet/PVC; penggantian pakaian terkontaminasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan ujung bawah apron menutupi bagian atas sepatu boot agar cipratan cairan mengalir ke luar sepatu, bukan masuk ke dalam sepatu!</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pekerja yang mencuci cetakan memakai apron tahan bahan kimia di luar celana kerja dan sepatu boot tertutup sehingga cipratan cairan tidak menempel langsung pada kulit kaki. Latihan: mengapa ujung celana panjang kerja tidak boleh dimasukkan ke dalam mulut sepatu boot saat bekerja dengan asam cair?</p>
