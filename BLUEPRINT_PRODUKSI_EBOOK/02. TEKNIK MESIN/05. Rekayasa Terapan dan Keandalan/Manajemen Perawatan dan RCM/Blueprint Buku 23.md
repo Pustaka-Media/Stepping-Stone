@@ -118,9 +118,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun satu template tugas PM yang memuat kata kerja aksi, standar terima, estimasi jam, perkakas, dan keselamatan.</p>
   <h4>Poin bahasan</h4><p>Judul tugas, kode unik, asset class, trade/keahlian, status mesin (online/offline), estimasi durasi, perkakas khusus, LOTO/izin kerja, kriteria lulus/gagal, dan catatan temuan.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Task template</em>: spesifikasi kerja baku berkode `PM-[KELAS]-[DISIPLIN]-[FREK]-[URUT]`; <em>trade</em>: kualifikasi keahlian (MEC/ELE/INS); kriteria terima: nilai kuantitatif batas lulus/gagal (misal torsi dalam $\text{N}\cdot\text{m}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Format kode tugas: `PM-[KELAS]-[DISIPLIN]-[FREK]-[URUT]`, misal `PM-PMP-MEC-03M-004`. Setiap langkah memakai kata kerja terukur (ukur, kencangkan ke torsi $X\text{ N}\cdot\text{m}$, bukan periksa seperlunya).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: job plan `PM-PMP-MEC-03M-004` mencantumkan langkah terukur 'kencangkan 8 baut flensa pompa ke torsi $65\text{ N}\cdot\text{m}$ secara menyilang dan ukur getaran aksial $<2{,}8\text{ mm/s}$'. Prosedur penulisan: mulai dari mode kegagalan sasaran, pisahkan langkah persiapan/LOTO, langkah inti terurut, titik ukur kuantitatif, hingga restorasi dan uji fungsi. Latihan: revisi checklist 'cek kopling' menjadi 6 langkah terukur.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Task template</em>: spesifikasi kerja baku berkode <code>PM-[KELAS]-[DISIPLIN]-[FREK]-[URUT]</code>; <em>trade</em>: kualifikasi keahlian (MEC/ELE/INS); kriteria terima: nilai kuantitatif batas lulus/gagal (misal torsi dalam $\text{N}\cdot\text{m}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format kode tugas: <code>PM-[KELAS]-[DISIPLIN]-[FREK]-[URUT]</code>, misal <code>PM-PMP-MEC-03M-004</code>. Setiap langkah memakai kata kerja terukur (ukur, kencangkan ke torsi $X\text{ N}\cdot\text{m}$, bukan periksa seperlunya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: job plan <code>PM-PMP-MEC-03M-004</code> mencantumkan langkah terukur 'kencangkan 8 baut flensa pompa ke torsi $65\text{ N}\cdot\text{m}$ secara menyilang dan ukur getaran aksial $<2{,}8\text{ mm/s}$'. Prosedur penulisan: mulai dari mode kegagalan sasaran, pisahkan langkah persiapan/LOTO, langkah inti terurut, titik ukur kuantitatif, hingga restorasi dan uji fungsi. Latihan: revisi checklist 'cek kopling' menjadi 6 langkah terukur.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas integrasi data induk atau workflow work order di CMMS (Buku 24).</p>
   <h4>Keterkaitan</h4><p>Dasar penyusunan standar prosedur pada Bab 3 dan paket tugas pada Bab 4. Sumber: [S6] Fluke (2026); [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Memakai instruksi kabur seperti 'periksa baut dan bersihkan bila kotor' tanpa nilai torsi atau batas terima.</p>
@@ -161,7 +161,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu melakukan audit keterlacakan satu-ke-satu atau banyak-ke-satu antara tugas PM dan mode kegagalan spesifik.</p>
   <h4>Poin bahasan</h4><p>Traceability matrix (kode tugas → mode kegagalan → mekanisme degradasi → efek operasional); identifikasi tugas tanpa dasar teknis (ghost PM); eliminasi redundansi antar-disiplin.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Traceability matrix</em>: tabel pemetaan relasional ID tugas terhadap komponen, mode kegagalan, dan mekanisme degradasi; <em>ghost PM</em>: tugas aktif yang tidak mencegah mode kegagalan nyata.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kolom matriks minimum: `ID Tugas | Komponen | Mode Kegagalan | Mekanisme | Interval Saat Ini | Status Validasi`. Tugas tanpa mode kegagalan teridentifikasi ditandai untuk evaluasi penghapusan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kolom matriks minimum: <code>ID Tugas | Komponen | Mode Kegagalan | Mekanisme | Interval Saat Ini | Status Validasi</code>. Tugas tanpa mode kegagalan teridentifikasi ditandai untuk evaluasi penghapusan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kode tugas <code>PM-CMP-MEC-01M-002</code> (bersihkan sirip pendingin kompresor) ditautkan ke mode kegagalan 'overheat tahap 2' akibat mekanisme penumpukan debu. Latihan: audit 5 tugas rutin di bengkel dan identifikasi tugas mana yang tidak punya mekanisme jelas.</p>
   <h4>Batas Cakupan</h4><p>Analisis FMEA/RPN lengkap dibahas pada rumpun Analisis Kegagalan Mesin dan FMEA (Buku 12–14).</p>
   <h4>Keterkaitan</h4><p>Menjadi input utama sesi PMO pada Bab 15 dan pengkajian interval Bab 5. Sumber: [S8] Jurnal Rekayasa Industri UWM (2021); [S2] FreeMaint Academy (2026).</p>
@@ -194,7 +194,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu memilah rekomendasi OEM menjadi tugas wajib garansi, tugas perawatan dasar, dan saran konservatif yang perlu diverifikasi.</p>
   <h4>Poin bahasan</h4><p>Tabel jadwal servis OEM; batasan garansi pabrikan; daftar pelumas dan torsi resmi; peringatan keselamatan dan prosedur penghentian darurat sebelum servis.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Manual OEM</em>: dokumen pabrikan resmi memuat jadwal servis, spesifikasi pelumas, torsi standar, dan klausul masa garansi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Klasifikasi ekstraksi: `Wajib Garansi` (dieksekusi sesuai interval OEM selama masa garansi), `Standar Teknis` (basis awal), `Opsional/Konservatif` (kandidat optimasi pasca-garansi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Klasifikasi ekstraksi: <code>Wajib Garansi</code> (dieksekusi sesuai interval OEM selama masa garansi), <code>Standar Teknis</code> (basis awal), <code>Opsional/Konservatif</code> (kandidat optimasi pasca-garansi).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dari manual kompresor sekrup, penggantian oli 4.000 jam dan filter udara 2.000 jam diklasifikasikan sebagai <code>Wajib Garansi</code> selama 24 bulan pertama, sedangkan pembersihan bodi mingguan sebagai <code>Opsional/Konservatif</code>. Latihan: ekstrak 6 item wajib dari jadwal kompresor udara.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen klaim hukum atau kontrak pengadaan OEM.</p>
   <h4>Keterkaitan</h4><p>Menjadi titik awal penentuan interval awal pada Bab 5 sebelum data keandalan terkumpul. Sumber: [S6] Fluke (2026).</p>
@@ -208,7 +208,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi tugas OEM yang terlalu sering dan menyusun hipotesis pengujian untuk memperpanjang interval dengan aman.</p>
   <h4>Poin bahasan</h4><p>Faktor risiko litigasi dan penjualan suku cadang OEM; perbedaan antara keandalan komponen tunggal dan konteks lini produksi; kriteria keamanan sebelum perpanjangan bertahap.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Step-out</em> (%): kenaikan interval bertahap terkendali (umumnya $+15\%$ hingga $+25\%$ per siklus) pada evaluasi pasca-garansi tanpa indikasi cacat atau risiko K3.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenaikan bertahap (*step-out*) aman umumnya $+15\%$ hingga $+25\%$ per siklus hanya bila tidak ada indikasi degradasi berlebih pada pembongkaran sebelumnya dan bukan item K3 kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenaikan bertahap (<em>step-out</em>) aman umumnya $+15\%$ hingga $+25\%$ per siklus hanya bila tidak ada indikasi degradasi berlebih pada pembongkaran sebelumnya dan bukan item K3 kritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: OEM menyarankan penggantian filter udara setiap 500 jam untuk lingkungan tambang berdebu; di ruang kompresor ber-AC bersih, interval dinaikkan bertahap ke 750 lalu 1.000 jam berbasis inspeksi beda tekan. Latihan: susun rencana uji 3 tahap.</p>
   <h4>Batas Cakupan</h4><p>Pengujian akselerasi umur laboratorium berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Berhubungan erat dengan optimasi berbasis data Bab 6–8 dan sesi PMO Bab 15. Sumber: [S7] IAEA TECDOC-1383; [S6] Fluke (2026).</p>
@@ -344,7 +344,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun estimasi interval awal yang dapat dipertanggungjawabkan untuk fasilitas baru atau aset berdata minim.</p>
   <h4>Poin bahasan</h4><p>Triangulasi tiga sumber (manual OEM, konsensus tim perawatan/operasi, database industri seperti referensi umum proses); dokumentasi tingkat ketidakpastian estimasi awal.</p>
   <h4>Definisi &amp; notasi</h4><p>$T_0$: interval awal sementara (<em>provisional</em>) saat data kegagalan lokal belum mencukupi, diturunkan dari triangulasi manual OEM, pengalaman lapangan, dan aset sejenis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema estimasi awal konservatif: tetapkan interval awal $T_0$ beserta tanda `PROVISIONAL` dan jadwal tinjauan ulang eksplisit setelah 3 siklus eksekusi atau 12 bulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema estimasi awal konservatif: tetapkan interval awal $T_0$ beserta tanda <code>PROVISIONAL</code> dan jadwal tinjauan ulang eksplisit setelah 3 siklus eksekusi atau 12 bulan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: katup putar pabrik baru belum punya histori; dari manual OEM 12 bulan dan pengalaman unit sejenis 8 bulan berdebu, ditetapkan $T_0=9$ bulan status sementara. Latihan: isi lembar justifikasi $T_0$ untuk 3 mesin.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengasumsikan nilai database eksternal sebagai angka pasti tanpa validasi lokal.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan antara Bab 3 dan optimasi statistik Bab 6–8 setelah data terkumpul. Sumber: [S7] IAEA TECDOC-1383.</p>
@@ -418,9 +418,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memisahkan kegagalan lengkap (failure) dan data tersensor kanan (suspension/censored) dari riwayat penggantian.</p>
   <h4>Poin bahasan</h4><p>Time to Failure (TTF); right-censored data (komponen masih berjalan baik atau diganti preventif sebelum rusak); pemisahan downtime perbaikan dari waktu tunggu suku cadang.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>TTF</em>: <em>Time to Failure</em> (jam operasi hingga rusak fungsional); <em>right-censored</em> (`C`): pengamatan dihentikan saat unit masih baik atau diganti preventif; $n_f$: jumlah kejadian gagal penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>TTF</em>: <em>Time to Failure</em> (jam operasi hingga rusak fungsional); <em>right-censored</em> (<code>C</code>): pengamatan dihentikan saat unit masih baik atau diganti preventif; $n_f$: jumlah kejadian gagal penuh.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk perhitungan reliabilitas dasar: $\text{MTTF}=\text{total jam operasi sebelum gagal}/n_f$ (komponen tak diperbaiki); $\text{MTBF}=\text{total jam operasi}/n_f$ (komponen diperbaiki). Pastikan hanya kerusakan fungsional yang dihitung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 10 bantalan, 6 rusak di jam tertentu dan 4 diganti saat PM (masih baik); keempat data terakhir wajib dicatat sebagai *censored* (`C`), bukan *failure* (`F`). Latihan: beri kode `F`/`C` pada 8 catatan bengkel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 10 bantalan, 6 rusak di jam tertentu dan 4 diganti saat PM (masih baik); keempat data terakhir wajib dicatat sebagai <em>censored</em> (<code>C</code>), bukan <em>failure</em> (<code>F</code>). Latihan: beri kode <code>F</code>/<code>C</code> pada 8 catatan bengkel.</p>
   <h4>Batas Cakupan</h4><p>Tata kelola pencatatan work order dan kode kegagalan di CMMS dibahas di Buku 24.</p>
   <h4>Keterkaitan</h4><p>Prasyarat mutlak bagi fitting Weibull Bab 6B serta model optimasi Bab 7 dan Bab 8. Sumber: [S4] Aptisi ATT (2022); [S3] MetricGate (2026).</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan penggantian preventif sebagai kegagalan sehingga umur komponen tampak lebih pendek dari kenyataan.</p>
@@ -433,7 +433,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menafsirkan parameter bentuk ($\beta$) dan umur karakteristik ($\eta$) serta memverifikasi kecocokan model.</p>
   <h4>Poin bahasan</h4><p>Fungsi distribusi kumulatif Weibull $F(t)=1-e^{-(t/\eta)^\beta}$; fungsi reliabilitas $R(t)=e^{-(t/\eta)^\beta}$; interpretasi $\beta<1$ (infant mortality), $\beta=1$ (acak), $\beta>1$ (wear-out); uji kecocokan (Anderson-Darling atau Mann).</p>
   <h4>Definisi &amp; notasi</h4><p>$F(t)$: probabilitas gagal kumulatif; $R(t)=1-F(t)$: reliabilitas; $\beta$: parameter bentuk; $\eta$: umur karakteristik; statistik Anderson-Darling (AD): ukuran kecocokan distribusi (semakin kecil semakin cocok).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk ukuran sampel kecil, gunakan estimasi *median rank* dan regresi plot probabilitas (atau perangkat lunak statistik) serta periksa nilai $p$ / statistik Anderson-Darling terkecil terhadap distribusi pesaing (normal/lognormal/eksponensial).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk ukuran sampel kecil, gunakan estimasi <em>median rank</em> dan regresi plot probabilitas (atau perangkat lunak statistik) serta periksa nilai $p$ / statistik Anderson-Darling terkecil terhadap distribusi pesaing (normal/lognormal/eksponensial).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data kerusakan selang pasokan udara kompresor CNG menunjukkan distribusi Weibull dengan statistik Anderson-Darling terendah sebesar 1,153 (dibanding normal/eksponensial). Latihan: simulasikan interpretasi $\beta=1{,}8, \eta=120$ jam.</p>
   <h4>Batas Cakupan</h4><p>Derivasi estimasi maksimum likelihood (MLE) lanjutan berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Input langsung bagi rumus interval optimal block replacement Bab 7 dan age replacement Bab 8. Sumber: [S4] Aptisi ATT (2022); [S3] MetricGate (2026).</p>
@@ -445,12 +445,12 @@
   <p><strong>Catatan:</strong> Mencegah bias parameter ketika satu komponen gagal akibat beberapa mekanisme berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memisahkan data kegagalan berdasarkan mode spesifik sebelum melakukan analisis umur.</p>
-  <h4>Poin bahasan</h4><p>Konsep competing failure modes; indikasi visual patahan atau belokan tajam pada plot Weibull (*dog-leg*); risiko mencampur kegagalan salah pasang dengan kelelahan normal.</p>
+  <h4>Poin bahasan</h4><p>Konsep competing failure modes; indikasi visual patahan atau belokan tajam pada plot Weibull (<em>dog-leg</em>); risiko mencampur kegagalan salah pasang dengan kelelahan normal.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Competing risks</em>: keberadaan dua atau lebih mode kegagalan independen pada satu unit; <em>dog-leg</em>: patahan kemiringan pada plot probabilitas Weibull akibat data mode bercampur.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemisahan: ketika menganalisis mode $i$, seluruh kegagalan akibat mode $j \ne i$ diperlakukan sebagai data tersensor kanan pada saat kegagalan terjadi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bantalan rusak akibat kurang pelumas di 400 jam dicampur dengan kelelahan normal di 4.200 jam membuat $\beta$ turun semu mendekati 1. Latihan: pisahkan 10 data menjadi dua kelompok mode dan amati perubahannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan competing risks multivariat stokastik kompleks.</p>
-  <h4>Keterkaitan</h4><p>Menjaga keabsahan optimasi biaya pada Bab 7 dan Bab 8. Sumber: [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Menjaga keabsahan optimasi biaya pada Bab 7 dan Bab 8. Sumber: [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan semua kejadian rusak pada satu pompa ke satu kolom TTF tanpa membaca kode penyebab.</p>
   </details>
 
@@ -497,7 +497,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Syarat kelayakan: komponen murah atau setup mahal/butuh shutdown bersama, populasi homogen, dan laju keausan meningkat ($\beta > 1$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti 40 seal penukar panas sekaligus saat pembersihan tahunan jauh lebih hemat daripada membongkar satu per satu sepanjang tahun. Latihan: bandingkan 4 skenario aset apakah cocok block atau age replacement.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan biaya penuh terhadap age replacement dilakukan pada Bab 8D.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan data Weibull Bab 6 pada formulasi tertutup Bab 7B. Sumber: [S3] MetricGate (2026); [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan data Weibull Bab 6 pada formulasi tertutup Bab 7B. Sumber: [S3] MetricGate (2026); [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan block replacement pada unit mahal yang baru saja diganti darurat kemarin tanpa mempertimbangkan pemborosan umur.</p>
   </details>
 
@@ -534,12 +534,12 @@
   <p><strong>Catatan:</strong> Membedakan konsekuensi penggantian komponen saat terjadi kerusakan sebelum jatuh tempo blok.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah komponen yang gagal di tengah blok harus diperbaiki minimal atau diganti baru dengan catatan umur.</p>
-  <h4>Poin bahasan</h4><p>Definisi minimal repair (*as bad as old*) vs full replacement (*as good as new*); dampak terhadap jumlah ekspektasi kegagalan $M(T)$ dibandingkan $H(T)$ pada blok.</p>
+  <h4>Poin bahasan</h4><p>Definisi minimal repair (<em>as bad as old</em>) vs full replacement (<em>as good as new</em>); dampak terhadap jumlah ekspektasi kegagalan $M(T)$ dibandingkan $H(T)$ pada blok.</p>
   <h4>Definisi &amp; notasi</h4><p><em>As bad as old</em>: asumsi perbaikan minimal (laju kegagalan tak berubah); <em>as good as new</em>: penggantian penuh (umur tereset ke nol); $M(T)$: fungsi pembaruan ekspektasi kegagalan numerik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk penggantian penuh di tengah blok, $M(T)$ harus dihitung secara numerik menggunakan fungsi pembaruan (renewal function), sedangkan perbaikan minimal cukup memakai $H(T)=(T/\eta)^\beta$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: seal pompa yang bocor sebelum shutdown tahunan diganti penuh, tetapi bila masih tersisa 5 hari menuju jadwal blok, tim menimbang apakah langsung dimajukan. Latihan: susun aturan keputusan untuk 3 kasus kerusakan dini.</p>
   <h4>Batas Cakupan</h4><p>Penurunan analitik persamaan integral renewal di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7B dengan pencatatan histori CMMS dan penjadwalan ulang di Bab 12. Sumber: [S4] SigmaXL (2026); [S3] MetricGate (2026).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7B dengan pencatatan histori CMMS dan penjadwalan ulang di Bab 12. Sumber: [S9] SigmaXL (2026); [S3] MetricGate (2026).</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua kerusakan di tengah blok mengikuti rumus $H(T)$ meski komponen yang diganti adalah unit baru utuh.</p>
   </details>
 
@@ -553,7 +553,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Total kebutuhan stok per siklus: $Q_{\text{siklus}} = N + \lceil N \cdot (T/\eta)^\beta + z\sqrt{N\cdot(T/\eta)^\beta}\rceil$ sebagai estimasi awal Poisson.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 20 unit dengan $H(T)=0{,}25$ memerlukan 20 unit pasti + sekitar 5 unit ekspektasi gagal + buffer 4 unit ($z=1{,}65$) agar aman dari stockout. Latihan: hitung kebutuhan untuk $N=12, H(T)=0{,}15$.</p>
   <h4>Batas Cakupan</h4><p>Optimasi multi-eselon gudang penuh berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Diperdalam secara praktis pada Bab 13 tentang kitting dan suku cadang PM. Sumber: [S3] MetricGate (2026); [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Diperdalam secara praktis pada Bab 13 tentang kitting dan suku cadang PM. Sumber: [S3] MetricGate (2026); [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Hanya memesan $N$ buah komponen tanpa cadangan untuk kerusakan yang terjadi di antara jadwal blok.</p>
   </details>
 
@@ -572,7 +572,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Dua jenis siklus yang mungkin terjadi: siklus pencegahan sepanjang $t_p + T_p$ (peluang $R(t_p)$) dan siklus kegagalan sepanjang $E[T|T<t_p] + T_f$ (peluang $1-R(t_p)$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: selang udara kompresor diganti setelah berumur 30 hari kerja sejak pemasangan terakhir, baik pemasangan itu berasal dari PM maupun penggantian darurat. Latihan: gambar garis waktu 3 siklus berturut-turut.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma pelacakan barcode/RFID gudang secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan perbandingan langsung terhadap block replacement pada Bab 7. Sumber: [S4] Aptisi ATT (2022); [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pasangan perbandingan langsung terhadap block replacement pada Bab 7. Sumber: [S4] Aptisi ATT (2022); [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Tidak mereset tanggal jatuh tempo setelah terjadi penggantian darurat sehingga komponen baru langsung diganti lagi sebulan kemudian.</p>
   </details>
 
@@ -584,9 +584,9 @@
   <h4>Poin bahasan</h4><p>Fungsi biaya per satuan waktu: $C(t_p) = \dfrac{C_p R(t_p) + C_f(1 - R(t_p))}{\int_0^{t_p} R(t)\,dt + T_p R(t_p) + T_f(1 - R(t_p))}$; peran waktu ganti preventif $T_p$ dan waktu henti gagal $T_f$.</p>
   <h4>Definisi &amp; notasi</h4><p>$C(t_p)$: laju biaya per satuan waktu siklus umur; $R(t_p)$: reliabilitas pada umur $t_p$; $\int_0^{t_p} R(t)\,dt$: ekspektasi umur operasi tercapai sebelum $t_p$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah numerik (spreadsheet): tabulasi $t_p$ dalam kelipatan tetap; hitung $R(t_p)=e^{-(t_p/\eta)^\beta}$, integral kumulatif trapesium $\int_0^{t_p} R(t)\,dt$, pembilang biaya, penyebut panjang siklus, lalu pilih $t_p^*$ dengan $C(t_p)$ minimum.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh (Aptisi ATT 2022): komponen *Double Nipple Stage 4* kompresor CNG menghasilkan interval penggantian optimal 24 hari (16 kali per tahun) dengan penurunan biaya hingga 29,1%. Latihan: buat tabel evaluasi 5 nilai $t_p$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh spreadsheet: evaluasi <em>mechanical seal</em> pompa sentrifugal P-204 dengan parameter Weibull ($\beta=2{,}0$, $\eta=4.000$ jam), biaya PM terencana $C_p=\text{Rp}2{,}5$ juta, biaya korektif darurat $C_f=\text{Rp}12{,}0$ juta, durasi PM $T_p=4$ jam, dan durasi perbaikan darurat $T_f=14$ jam (dengan $E[\text{siklus}]=\int_0^{t_p} R(t)\,dt + T_p R(t_p) + T_f[1-R(t_p)]$). Evaluasi <em>grid</em> kandidat: $t_p=1.200$ jam ($R=0{,}9139$; $E[\text{siklus}]=1.169{,}8$ jam; $C(t_p)=\text{Rp}2.836/\text{jam}$); $t_p=1.600$ jam ($R=0{,}8521$; $E[\text{siklus}]=1.524{,}1$ jam; $C(t_p)=\text{Rp}2.562/\text{jam}$); $t_p=2.000$ jam ($R=0{,}7788$; $E[\text{siklus}]=1.851{,}3$ jam; $C(t_p)=\text{Rp}2.485/\text{jam}$); $t_p=2.400$ jam ($R=0{,}6977$; $E[\text{siklus}]=2.147{,}6$ jam; $C(t_p)=\text{Rp}2.501/\text{jam}$); dan $t_p=3.000$ jam ($R=0{,}5698$; $E[\text{siklus}]=2.529{,}3$ jam; $C(t_p)=\text{Rp}2.604/\text{jam}$). Titik minimum numerik berada pada $t_p^*\approx 2.100$ jam ($\text{Rp}2.483/\text{jam}$). Latihan: naikkan $C_f$ menjadi $\text{Rp}18{,}0$ juta pada lembar kerja dan verifikasi bahwa optimum bergeser turun ke $t_p^*\approx 1.650$ jam ($\text{Rp}3.144/\text{jam}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan integral Gamma tak lengkap secara analitik tertutup.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan parameter Weibull dan rasio biaya $C_p/C_f$ dari Bab 6. Sumber: [S4] Aptisi ATT (2022); [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan parameter Weibull dan rasio biaya $C_p/C_f$ dari Bab 6. Sumber: [S4] Aptisi ATT (2022); [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Melupakan waktu henti $T_p$ dan $T_f$ di penyebut pada aset produksi kontinyu dengan siklus umur sangat pendek.</p>
   </details>
 
@@ -600,7 +600,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi paralel: plot $C(t_p)$ dan $1-A(t_p)$ pada sumbu $t_p$ yang sama; pilih kompromi jika mesin adalah bottleneck berprofit tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada lini pengemasan utama, memperpendek interval dari 90 ke 75 hari menaikkan biaya suku cadang sedikit namun menurunkan downtime tak terduga sehingga ketersediaan naik. Latihan: bandingkan dua skenario rasio $T_f/T_p$.</p>
   <h4>Batas Cakupan</h4><p>Pengukuran ketersediaan sistem seri-paralel penuh dibahas di Buku 07.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pengambilan keputusan pada tinjauan aset kritis Bab 15. Sumber: [S4] Aptisi ATT (2022); [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pengambilan keputusan pada tinjauan aset kritis Bab 15. Sumber: [S4] Aptisi ATT (2022); [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus biaya minimum untuk lini bottleneck tanpa memperhitungkan nilai marjinal output per jam.</p>
   </details>
 
@@ -611,10 +611,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu memilih kebijakan blok atau umur berdasarkan biaya administrasi, keseragaman unit, dan biaya downtime.</p>
   <h4>Poin bahasan</h4><p>Perbandingan 5 dimensi: pemborosan sisa umur (blok lebih tinggi), kompleksitas administrasi CMMS (umur lebih tinggi), koordinasi shutdown (blok unggul), biaya setup (blok unggul), dan risiko infant mortality.</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks pemilihan kebijakan: perbandingan <em>age replacement</em> vs <em>block replacement</em> pada lima dimensi (sisa umur terbuang, administrasi CMMS, koordinasi shutdown, biaya setup, risiko <em>infant mortality</em>).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan ringkas: pilih **age replacement** untuk aset mahal/kritis tunggal berdata baik; pilih **block replacement** untuk komponen murah dalam jumlah banyak yang mudah diganti serentak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan ringkas: pilih <strong>age replacement</strong> untuk aset mahal/kritis tunggal berdata baik; pilih <strong>block replacement</strong> untuk komponen murah dalam jumlah banyak yang mudah diganti serentak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: gearbox utama turbin menggunakan age replacement berbasis jam jalan, sedangkan 50 filter panel HVAC menggunakan block replacement kuartalan. Latihan: petakan 6 jenis komponen pabrik ke kebijakan terbaik.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas inspeksi berbasis kondisi (Buku 27).</p>
-  <h4>Keterkaitan</h4><p>Menutup pembahasan model matematis Bab 6–8 sebelum masuk konsolidasi eksekusi Bab 9–12. Sumber: [S4] SigmaXL (2026); [S3] MetricGate (2026).</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan model matematis Bab 6–8 sebelum masuk konsolidasi eksekusi Bab 9–12. Sumber: [S9] SigmaXL (2026); [S3] MetricGate (2026).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan age replacement pada ratusan komponen kecil sehingga beban administrasi pelacakan melebihi penghematan suku cadang.</p>
   </details>
 
@@ -622,13 +622,13 @@
   <summary><h3>E. Penanganan Multi-Mode Kegagalan dalam Kebijakan Umur</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan cara menetapkan interval saat satu unit memiliki beberapa mode aus independen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi mode penggerak dominan (*governing mode*) saat satu komponen tunduk pada lebih dari satu mekanisme aus.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi mode penggerak dominan (<em>governing mode</em>) saat satu komponen tunduk pada lebih dari satu mekanisme aus.</p>
   <h4>Poin bahasan</h4><p>Konsep sistem seri multi-mode; peluang bertahan total $R_{\text{tot}}(t)=\prod R_i(t)$; peluang gagal akibat mode $i$ sebelum $t$ ($G_i(t)$).</p>
   <h4>Definisi &amp; notasi</h4><p>$R_{\text{tot}}(t)=\prod R_i(t)$: reliabilitas sistem seri multi-mode independen; $G_i(t)$: peluang gagal akibat mode $i$ sebelum waktu $t$; $C_{fi}$: biaya kegagalan khusus mode $i$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila tiap mode $i$ punya biaya gagal berbeda $C_{fi}$, laju biaya diperluas menjadi $[C_p R_{\text{tot}}(t)+\sum C_{fi} G_i(t)]/\int_0^t R_{\text{tot}}(u)\,du$. Mode dengan laju bahaya tertinggi mendominasi keputusan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bantalan memiliki mode aus kelelahan (6.000 jam) dan pengerasan seal (4.000 jam); bila tidak terpisah, interval penggantian perakitan mengikuti mode paling kritis. Latihan: hitung $R_{\text{tot}}(t)$ untuk dua mode Weibull independen.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan ketergantungan antar-mode dengan kopula di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan kembali temuan competing risks Bab 6C ke keputusan penggantian nyata. Sumber: [S4] SigmaXL (2026).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali temuan competing risks Bab 6C ke keputusan penggantian nyata. Sumber: [S9] SigmaXL (2026).</p>
   <h4>Kesalahan umum</h4><p>Memilih interval dari mode paling lambat padahal mode lain sudah memicu kegagalan jauh sebelumnya.</p>
   </details>
 
@@ -673,7 +673,7 @@
   <h4>Poin bahasan</h4><p>Kriteria keselamatan inspeksi online (tanpa membuka pelindung berputar atau paparan tegangan); penggunaan jendela inspeksi, termografi luar panel, inspeksi visual cepat; pemisahan tugas yang benar-benar butuh stop.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Online inspection</em>: pemeriksaan kondisi dari luar batas aman tanpa menghentikan mesin; <em>offline inspection</em>: pemeriksaan yang menuntut penghentian dan isolasi energi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah konversi: daftar tugas offline → periksa apakah cacat terdeteksi dari luar dengan aman → modifikasi titik ukur/alat bantu → pindahkan ke rute mingguan online.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memeriksa suhu rumah bantalan dengan termometer inframerah dan level oli lewat *sight glass* dilakukan saat operasi normal sehingga waktu henti turun. Latihan: pilih 5 item checklist offline untuk dikonversi ke online.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memeriksa suhu rumah bantalan dengan termometer inframerah dan level oli lewat <em>sight glass</em> dilakukan saat operasi normal sehingga waktu henti turun. Latihan: pilih 5 item checklist offline untuk dikonversi ke online.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prosedur keselamatan kerja bertegangan tinggi (Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4><p>Mengurangi beban waktu henti yang harus dijadwalkan saat outage Bab 10. Sumber: [S6] Fluke (2026).</p>
   <h4>Kesalahan umum</h4><p>Memaksa operator membuka pengaman mesin yang berputar hanya demi menghindari penghentian produksi.</p>
@@ -700,7 +700,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menetapkan matriks prioritas tindak lanjut (P1 darurat, P2 mendesak, P3 terjadwal, P4 minor) untuk temuan inspeksi.</p>
   <h4>Poin bahasan</h4><p>Pemisahan tugas inspeksi dari perbaikan besar; pencatatan kondisi aktual (bukan sekadar centang OK); pengaitan tiket lanjutan ke aset induk; umpan balik untuk penyesuaian interval.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Follow-up WO</em>: tiket perbaikan korektif terencana yang lahir dari temuan di luar batas terima saat inspeksi rute, diprioritaskan P1–P4.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur tindak lanjut: temuan di luar batas terima → buat *corrective work request* dengan kode prioritas → planner siapkan suku cadang & estimasi jam → masukkan ke jadwal mingguan (kecuali bahaya K3 langsung).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur tindak lanjut: temuan di luar batas terima → buat <em>corrective work request</em> dengan kode prioritas → planner siapkan suku cadang & estimasi jam → masukkan ke jadwal mingguan (kecuali bahaya K3 langsung).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: rembesan oli ringan pada gasket pompa diberi prioritas P3 untuk diperbaiki pada jendela PM kuartalan, bukan ditambal seadanya di tengah rute. Latihan: beri kode prioritas pada 6 contoh temuan lapangan.</p>
   <h4>Batas Cakupan</h4><p>Alur kerja detail sistem work order CMMS dibahas pada Buku 24.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan rute PM dengan stabilitas jadwal mingguan Bab 12. Sumber: [S1] EN 13306; [S6] Fluke (2026).</p>
@@ -731,9 +731,9 @@
   <p><strong>Catatan:</strong> Menyesuaikan interval beberapa tugas agar jatuh pada tanggal penghentian yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih basis kelipatan harmonik (misal 1–3–6–12 bulan) supaya paket tugas berulang rapi sepanjang tahun.</p>
-  <h4>Poin bahasan</h4><p>Harmonik interval (mingguan → 4 mingguan → 12 mingguan → 24 mingguan → 52 mingguan); *nested PM hierarchy* (paket B mencakup A, paket C mencakup A dan B); toleransi penarikan/pengunduran jadwal.</p>
+  <h4>Poin bahasan</h4><p>Harmonik interval (mingguan → 4 mingguan → 12 mingguan → 24 mingguan → 52 mingguan); <em>nested PM hierarchy</em> (paket B mencakup A, paket C mencakup A dan B); toleransi penarikan/pengunduran jadwal.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Nested PM hierarchy</em>: struktur paket interval harmonik (1–3–6–12 bulan) di mana paket periode panjang mencakup seluruh isi paket periode pendek tanpa duplikasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan *nesting*: setiap paket periode panjang menampung seluruh langkah periode pendek tanpa menduplikasi pekerjaan (misal tugas kuartalan mencakup bulanan ditambah item khusus kuartalan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan <em>nesting</em>: setiap paket periode panjang menampung seluruh langkah periode pendek tanpa menduplikasi pekerjaan (misal tugas kuartalan mencakup bulanan ditambah item khusus kuartalan).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: penggantian saringan 10 minggu dan pengencangan baut 12 minggu diselaraskan ke 12 minggu (atau 8/12) agar selalu jatuh pada shutdown kuartalan. Latihan: susun kalender nesting 52 minggu untuk 4 interval berbeda.</p>
   <h4>Batas Cakupan</h4><p>Pembulatan sensitivitas biaya tetap mengacu pada Bab 7C.</p>
   <h4>Keterkaitan</h4><p>Mencegah tabrakan beban kerja berulang yang merusak jadwal tahunan Bab 11. Sumber: [S1] Optruss EN 13306 Glossary (2026).</p>
@@ -747,7 +747,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun urutan kerja sederhana berbasis ketergantungan (predecessor/successor) pada satu mesin yang sedang berhenti.</p>
   <h4>Poin bahasan</h4><p>Titik temu isolasi energi tunggal; pembagian zona kerja aman; urutan kritikal (isolasi → bongkar → inspeksi → rakit → uji tanpa beban → serah terima operasi); pengurangan waktu tunggu antar-regu.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Critical path</em>: rangkaian aktivitas berurutan dengan durasi terpanjang yang menentukan batas minimum penghentian produksi pada koordinasi lintas disiplin.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan paket outage: (1) tetapkan *critical path* durasi terpanjang; (2) tempatkan tugas disiplin lain secara paralel di jendela aman; (3) tentukan titik koordinasi uji bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan paket outage: (1) tetapkan <em>critical path</em> durasi terpanjang; (2) tempatkan tugas disiplin lain secara paralel di jendela aman; (3) tentukan titik koordinasi uji bersama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: saat mekanik mengganti bantalan pompa (4 jam), teknisi listrik memeriksa tahanan isolasi motor (1,5 jam) dan instrumentasi mengkalibrasi transmitter tekanan (1 jam) secara paralel. Latihan: hitung penghematan jam stop dari diagram batang sederhana.</p>
   <h4>Batas Cakupan</h4><p>Rincian keselamatan kerja ketenagalistrikan di luar cakupan (Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4><p>Menunjang eksekusi kerja terencana yang diukur pada Bab 12. Sumber: [S6] Fluke (2026); [S7] IAEA TECDOC-1383.</p>
@@ -758,8 +758,8 @@
   <summary><h3>D. Menyusun Paket Outage Berbasis Window Produksi</h3></summary>
   <p><strong>Catatan:</strong> Menyesuaikan ruang lingkup paket PM dengan durasi penghentian yang diizinkan operasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas muat pekerjaan (*scope freeze*) berdasarkan ketersediaan jam kerja dan panjang jendela henti.</p>
-  <h4>Poin bahasan</h4><p>Aturan kapasitas (alokasi 80–85% jam tersedia untuk pekerjaan pasti, sisakan 15–20% cadangan temuan tak terduga); daftar tugas cadangan (*fill-in work*); tenggat kunci lingkup sebelum eksekusi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas muat pekerjaan (<em>scope freeze</em>) berdasarkan ketersediaan jam kerja dan panjang jendela henti.</p>
+  <h4>Poin bahasan</h4><p>Aturan kapasitas (alokasi 80–85% jam tersedia untuk pekerjaan pasti, sisakan 15–20% cadangan temuan tak terduga); daftar tugas cadangan (<em>fill-in work</em>); tenggat kunci lingkup sebelum eksekusi.</p>
   <h4>Definisi &amp; notasi</h4><p>$H_{\text{maks}}$: kapasitas jam orang efektif dalam satu jendela outage; $n_{\text{teknisi}}$: jumlah personel; $D_{\text{window}}$: panjang jendela (jam); $\eta_{\text{efektif}}$: faktor efisiensi lapangan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kapasitas paket: $H_{\text{maks}} = n_{\text{teknisi}} \times D_{\text{window}} \times \eta_{\text{efektif}}$, dengan faktor efisiensi lapangan realistis (memperhitungkan persiapan, LOTO, dan pembersihan).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jendela stop 8 jam dengan 3 teknisi mekanik dan efisiensi 0,75 menghasilkan kapasitas efektif 18 jam orang; lingkup dibatasi maksimal 15 jam orang agar 3 jam siap menyerap temuan. Latihan: hitung paket untuk jendela 6 jam.</p>
@@ -805,7 +805,7 @@
   <summary><h3>B. Teknik Resource Leveling dan Pergeseran Tanggal Awal</h3></summary>
   <p><strong>Catatan:</strong> Meratakan puncak beban mingguan dengan menyebar tanggal mulai siklus tanpa mengubah interval.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memindahkan tanggal mulai (*offset*) tugas-tugas yang fleksibel agar kurva jam orang mendatar sepanjang tahun.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memindahkan tanggal mulai (<em>offset</em>) tugas-tugas yang fleksibel agar kurva jam orang mendatar sepanjang tahun.</p>
   <h4>Poin bahasan</h4><p>Staggering beban antar-lini atau antar-unit serupa (misal pompa A minggu 1, pompa B minggu 2); prioritas penguncian tugas statutori dan shutdown tetap; penggunaan jendela toleransi $\pm 10\%$ untuk pergeseran kecil.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Resource leveling / staggering</em>: perataan kurva beban tahunan dengan menggeser tanggal mulai (<em>offset</em>) tugas fleksibel tanpa mengubah interval teknisnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur leveling: (1) kunci tugas fixed/statutori; (2) urutkan beban dari minggu terpadat; (3) geser tugas floating/non-kritis ke minggu dengan beban terendah hingga selisih puncak–lembah $<20\%$.</p>
@@ -820,7 +820,7 @@
   <p><strong>Catatan:</strong> Menghitung jam kerja realistis yang tersedia untuk PM setelah dikurangi aktivitas non-tugas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung kapasitas bersih mingguan tiap disiplin dengan memperhitungkan cuti, pelatihan, rapat, dan cadangan reaktif.</p>
-  <h4>Poin bahasan</h4><p>Jam kotor dibayar (*gross paid hours*); pengurang tetap (istirahat, briefing K3, pelatihan, cuti); cadangan pekerjaan darurat/reaktif (target $<15\%$–$20\%$ pada program matang).</p>
+  <h4>Poin bahasan</h4><p>Jam kotor dibayar (<em>gross paid hours</em>); pengurang tetap (istirahat, briefing K3, pelatihan, cuti); cadangan pekerjaan darurat/reaktif (target $<15\%$–$20\%$ pada program matang).</p>
   <h4>Definisi &amp; notasi</h4><p>$K_{\text{bersih}}$: jam kerja bersih mingguan tersedia; $N_{\text{tek}}$: jumlah teknisi; $H_{\text{shift/mgg}}$: jam kotor per teknisi; $f_{\text{absen}}, f_{\text{non-WO}}, f_{\text{reaktif}}$: fraksi pengurang jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>$K_{\text{bersih}} = N_{\text{tek}} \times H_{\text{shift/mgg}} \times (1 - f_{\text{absen}} - f_{\text{non-WO}})$, lalu alokasi PM & terjadwal $= K_{\text{bersih}} \times (1 - f_{\text{reaktif}})$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 5 mekanik × 40 jam = 200 jam kotor; dikurangi 15% cuti/briefing/pelatihan menjadi 170 jam bersih; dikurangi 20% cadangan darurat menjadi 136 jam efektif untuk jadwal terencana. Latihan: hitung untuk regu 4 teknisi listrik.</p>
@@ -848,10 +848,10 @@
   <p><strong>Catatan:</strong> Menyelaraskan perawatan besar saat permintaan pasar rendah atau pergantian musim.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengintegrasikan kalender libur pabrik dan proyeksi volume produksi tahunan ke jadwal PM utama.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi musim sepi (*low season*) untuk overhaul besar; larangan penghentian besar saat puncak penjualan (*blackout dates*); tinjauan ulang kalender setiap kuartal bersama manajer produksi.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi musim sepi (<em>low season</em>) untuk overhaul besar; larangan penghentian besar saat puncak penjualan (<em>blackout dates</em>); tinjauan ulang kalender setiap kuartal bersama manajer produksi.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Blackout dates</em>: periode puncak permintaan produksi yang dilarang untuk penghentian overhaul besar; <em>low season</em>: jendela utama pemeliharaan tahunan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Checklist sinkronisasi: (1) petakan bulan puncak dan landai produksi; (2) kunci jendela *overhaul* di bulan landai; (3) siapkan tugas online pengganti selama bulan puncak; (4) tanda tangani kesepakatan jadwal bersama operasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik minuman memadatkan overhaul lini pengisian di bulan pasca-libur panjang ketika stok gudang cukup untuk menopang penghentian 3 hari. Latihan: tandai *blackout dates* pada template 12 bulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Checklist sinkronisasi: (1) petakan bulan puncak dan landai produksi; (2) kunci jendela <em>overhaul</em> di bulan landai; (3) siapkan tugas online pengganti selama bulan puncak; (4) tanda tangani kesepakatan jadwal bersama operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik minuman memadatkan overhaul lini pengisian di bulan pasca-libur panjang ketika stok gudang cukup untuk menopang penghentian 3 hari. Latihan: tandai <em>blackout dates</em> pada template 12 bulan.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen kapasitas produksi atau perencanaan penjualan (S&OP).</p>
   <h4>Keterkaitan</h4><p>Menutup fase perencanaan tahunan dan masuk ke eksekusi mingguan Bab 12. Sumber: [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan shutdown overhaul pada kuartal tertinggi permintaan sehingga ditolak sepihak oleh departemen produksi.</p>
@@ -867,7 +867,7 @@
   <p><strong>Catatan:</strong> Menjaga stabilitas pelaksanaan dengan mengunci daftar PM sebelum minggu kerja dimulai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menetapkan alur penerbitan, koordinasi operasi, dan penguncian jadwal mingguan pada batas waktu yang disepakati.</p>
-  <h4>Poin bahasan</h4><p>Pertemuan koordinasi jadwal (planner, supervisor perawatan, supervisor operasi); konfirmasi kesiapan izin akses mesin dan suku cadang; aturan perubahan pasca-penguncian (*break-in approval*).</p>
+  <h4>Poin bahasan</h4><p>Pertemuan koordinasi jadwal (planner, supervisor perawatan, supervisor operasi); konfirmasi kesiapan izin akses mesin dan suku cadang; aturan perubahan pasca-penguncian (<em>break-in approval</em>).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Weekly schedule freeze</em>: penguncian resmi daftar pekerjaan terjadwal pada H-2 sebelum minggu eksekusi; <em>break-in work</em>: pekerjaan mendesak yang menyela jadwal terkunci.</p>
   <h4>Rumus &amp; prosedur</h4><p>Timeline mingguan: H-3 verifikasi suku cadang dan izin; H-2 rapat penguncian jadwal bersama operasi; H0 eksekusi sesuai hari; H+1 rekap kepatuhan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: perubahan jadwal setelah Jumat pukul 14.00 hanya diizinkan oleh manajer perawatan untuk kerusakan darurat keselamatan atau penghentian lini utama. Latihan: susun SOP penguncian jadwal 5 langkah.</p>
@@ -911,7 +911,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu memilah tumpukan PM terlambat ke dalam kategori eksekusi segera, gabung siklus berikutnya, atau hapus sementara berbasis risiko.</p>
   <h4>Poin bahasan</h4><p>Triase tunggakan: (1) aset K3/statutori & kelas A (eksekusi prioritas); (2) tugas yang intervalnya sudah lewat lebih dari 1 periode (jangan kerjakan dua kali bertumpuk, cukup satu kali penuh + reset); (3) tinjau ulang tugas berbeban tinggi yang ternyata tidak bernilai.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Skip-double rule</em>: aturan pemulihan tunggakan di mana tugas periodik yang terlewat beberapa siklus cukup dikerjakan satu kali penuh lalu direset (bukan dieksekusi bertumpuk ganda).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan *skip-double*: jika PM ganti oli bulanan terlewat 2 bulan, lakukan 1 kali penggantian menyeluruh sekarang (bukan 2 kali berurutan) dan catat deviasi kepatuhannya secara jujur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan <em>skip-double</em>: jika PM ganti oli bulanan terlewat 2 bulan, lakukan 1 kali penggantian menyeluruh sekarang (bukan 2 kali berurutan) dan catat deviasi kepatuhannya secara jujur.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik memiliki 45 PM overdue; setelah triase, 12 item K3/A diselesaikan minggu ini, 20 item rutin digabung ke jadwal berikut, dan 13 item duplikat diusulkan untuk dievaluasi di PMO. Latihan: buat rencana pemulihan 4 minggu.</p>
   <h4>Batas Cakupan</h4><p>Pemangkasan permanen pustaka PM dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan disiplin eksekusi dengan umpan balik kesehatan jadwal Bab 16. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026).</p>
@@ -923,10 +923,10 @@
   <p><strong>Catatan:</strong> Menjamin setiap pelaksanaan PM menghasilkan catatan teknis berharga untuk optimasi masa depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kelengkapan data wajib saat penutupan tiket PM (nilai ukur, kondisi temuan, jam aktual, suku cadang terpakai).</p>
-  <h4>Poin bahasan</h4><p>Perbedaan status *completed* vs *technically closed*; pencatatan kondisi awal (*as-found*) dan akhir (*as-left*); verifikasi jam kerja aktual vs estimasi; foto atau nilai numerik batas terima.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan status <em>completed</em> vs <em>technically closed</em>; pencatatan kondisi awal (<em>as-found</em>) dan akhir (<em>as-left</em>); verifikasi jam kerja aktual vs estimasi; foto atau nilai numerik batas terima.</p>
   <h4>Definisi &amp; notasi</h4><p><em>As-found</em>: kondisi terukur komponen sebelum disentuh/diperbaiki; <em>as-left</em>: kondisi akhir setelah servis; <em>technically closed</em>: status tutup lengkap beserta data ukur dan temuan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Checklist tutup PM: (1) seluruh baris pengukuran terisi angka nyata; (2) status *as-found* dicatat (baik/ada gejala/rusak ringan); (3) jam aktual dicatat; (4) suku cadang terpakai sesuai; (5) catatan saran perubahan instruksi bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: teknisi mencatat *as-found* ketebalan kampas rem 3,2 mm (batas ganti 2,0 mm) sehingga insinyur dapat memprediksi sisa umur tanpa membongkar ulang terlalu cepat. Latihan: evaluasi 5 contoh catatan tutup PM yang buruk dan perbaiki.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Checklist tutup PM: (1) seluruh baris pengukuran terisi angka nyata; (2) status <em>as-found</em> dicatat (baik/ada gejala/rusak ringan); (3) jam aktual dicatat; (4) suku cadang terpakai sesuai; (5) catatan saran perubahan instruksi bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: teknisi mencatat <em>as-found</em> ketebalan kampas rem 3,2 mm (batas ganti 2,0 mm) sehingga insinyur dapat memprediksi sisa umur tanpa membongkar ulang terlalu cepat. Latihan: evaluasi 5 contoh catatan tutup PM yang buruk dan perbaiki.</p>
   <h4>Batas Cakupan</h4><p>Konfigurasi field wajib di layar sistem CMMS dibahas pada Buku 24.</p>
   <h4>Keterkaitan</h4><p>Menjadi pemasok data utama bagi analisis optimasi Bab 6 dan audit efektivitas Bab 17. Sumber: [S1] Optruss EN 13306 Glossary (2026); [S6] Fluke (2026).</p>
   <h4>Kesalahan umum</h4><p>Menutup 20 tiket PM sekaligus dengan tulisan seragam 'OK' tanpa angka pengukuran atau catatan kondisi aktual.</p>
@@ -944,7 +944,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar material PM (PM kit list) mencakup nomor katalog, spesifikasi, kuantitas standar, dan status stok.</p>
   <h4>Poin bahasan</h4><p>Perbedaan komponen pasti ganti (seal, filter, O-ring, pelumas) vs komponen kontinjensi (cek bila aus); kode part unik; verifikasi ukuran sebelum pemesanan.</p>
   <h4>Definisi &amp; notasi</h4><p><em>PM kit list</em>: daftar suku cadang spesifik untuk satu tugas PM; item <em>Pasti</em> (selalu diganti tiap siklus) vs item <em>Kontinjensi</em> (hanya dipasang bila hasil inspeksi aus).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Format kit list: `Kode Tugas | Part No. | Deskripsi | Qty | Kategori (Pasti/Kontinjensi) | Lead Time`. Hanya item pasti ganti yang otomatis dipesan tiap siklus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format kit list: <code>Kode Tugas | Part No. | Deskripsi | Qty | Kategori (Pasti/Kontinjensi) | Lead Time</code>. Hanya item pasti ganti yang otomatis dipesan tiap siklus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: PM servis kompresor 4.000 jam selalu mengikat 1 filter oli, 1 separator udara-oli, 2 filter udara, dan 20 L oli sintetis sebagai paket tetap. Latihan: buat kit list untuk PM pompa sentrifugal kuartalan.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas struktur master gudang MRO dan ERP penuh (di luar cakupan seri ini).</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pengadaan tepat waktu pada Bab 13B dan kitting Bab 13C. Sumber: [S6] Fluke (2026); [S7] IAEA TECDOC-1383.</p>
@@ -955,8 +955,8 @@
   <summary><h3>B. Sinkronisasi Lead Time Pengadaan dengan Tanggal Jatuh Tempo PM</h3></summary>
   <p><strong>Catatan:</strong> Memastikan material khusus tiba sebelum jadwal penguncian mingguan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung tanggal pemicu pemesanan (*order release date*) dari tanggal jatuh tempo PM dan lead time pemasok.</p>
-  <h4>Poin bahasan</h4><p>Lead time pembelian + pengiriman + inspeksi masuk + buffer pengaman; pembedaan barang stok rutin vs barang pesan khusus (*non-stock direct buy*).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung tanggal pemicu pemesanan (<em>order release date</em>) dari tanggal jatuh tempo PM dan lead time pemasok.</p>
+  <h4>Poin bahasan</h4><p>Lead time pembelian + pengiriman + inspeksi masuk + buffer pengaman; pembedaan barang stok rutin vs barang pesan khusus (<em>non-stock direct buy</em>).</p>
   <h4>Definisi &amp; notasi</h4><p>$t_{\text{order}}$: tanggal pemicu pemesanan; $t_{\text{due}}$: jatuh tempo PM; $L_{\text{pemasok}}, L_{\text{buffer}}, L_{\text{kitting}}$: durasi pengadaan, penyangga risiko, dan persiapan paket (hari).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus tanggal pesan: $t_{\text{order}} = t_{\text{due}} - (L_{\text{pemasok}} + L_{\text{buffer}} + L_{\text{kitting}})$. Untuk proyeksi meter, gunakan $\hat{t}_{\text{due}}$ dari Bab 4B.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: gasket khusus ber-lead time 28 hari dengan buffer 7 hari dan kitting 3 hari wajib dipesan 38 hari sebelum jadwal shutdown. Latihan: tentukan tanggal pemesanan untuk 4 paket PM berbeda.</p>
@@ -984,9 +984,9 @@
   <p><strong>Catatan:</strong> Mencegah pembengkakan stok semu akibat pencatatan pemakaian yang asal-asalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan pengembalian barang tak terpakai dan pembaruan kuantitas standar kit list.</p>
-  <h4>Poin bahasan</h4><p>Rekonsiliasi antara kuantitas yang diambil dan kuantitas yang benar-benar dipasang; pencatatan *unused return* ke gudang dengan referensi WO; revisi kit list bila berulang kali ada sisa.</p>
+  <h4>Poin bahasan</h4><p>Rekonsiliasi antara kuantitas yang diambil dan kuantitas yang benar-benar dipasang; pencatatan <em>unused return</em> ke gudang dengan referensi WO; revisi kit list bila berulang kali ada sisa.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Unused return</em>: pengembalian suku cadang tersegel yang tidak jadi dipasang dari lapangan kembali ke stok gudang dengan referensi nomor WO asal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika selama 3 siklus berturut-turut suatu item dalam kit list selalu dikembalikan utuh, pindahkan statusnya dari `Pasti` ke `Kontinjensi`.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika selama 3 siklus berturut-turut suatu item dalam kit list selalu dikembalikan utuh, pindahkan statusnya dari <code>Pasti</code> ke <code>Kontinjensi</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: paket PM sebelumnya selalu menyiapkan 4 gasket padahal desain terbaru hanya membutuhkan 2; setelah rekonsiliasi 3 siklus, kit list dikoreksi menjadi 2 unit. Latihan: evaluasi 5 baris transaksi material PM.</p>
   <h4>Batas Cakupan</h4><p>Audit akuntansi nilai persediaan (FIFO/average cost) berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Mendukung keakuratan data biaya $C_p$ pada model optimasi Bab 6D. Sumber: [S6] Fluke (2026).</p>
@@ -997,8 +997,8 @@
   <summary><h3>E. Mengurangi Risiko Stockout Suku Cadang Kritis PM</h3></summary>
   <p><strong>Catatan:</strong> Mencegah pembatalan PM aset kelas A akibat keterlambatan suku cadang khusus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menetapkan daftar *PM-critical spares* yang memerlukan pengamanan stok minimum sederhana.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi item *single-source*, *long-lead*, dan berdampak langsung pada jadwal PM aset A; titik pemesanan ulang sederhana (*reorder point*) berbasis konsumsi PM tahunan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan daftar <em>PM-critical spares</em> yang memerlukan pengamanan stok minimum sederhana.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi item <em>single-source</em>, <em>long-lead</em>, dan berdampak langsung pada jadwal PM aset A; titik pemesanan ulang sederhana (<em>reorder point</em>) berbasis konsumsi PM tahunan.</p>
   <h4>Definisi &amp; notasi</h4><p>$\text{ROP}_{\text{PM}}$: titik pemesanan ulang khusus kebutuhan PM; $D_{\text{PM,tahunan}}$: pemakaian PM setahun; $L$: lead time (hari); $\text{SS}$: cadangan pengaman (<em>safety stock</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Estimasi sederhana kebutuhan PM: $\text{ROP}_{\text{PM}} = (D_{\text{PM,tahunan}}/365) \times L + \text{SS}$, dengan $\text{SS}$ cadangan pengaman untuk lonjakan kerusakan antara.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: elemen filter khusus kompresor dipakai 4 kali/tahun ($L=45$ hari) dengan permintaan rata-rata 0,5 unit selama lead time; titik pesan ulang ditetapkan minimal 2 unit agar 1 siklus PM dan 1 darurat terlindungi. Latihan: hitung ROP untuk 3 komponen.</p>
@@ -1017,11 +1017,11 @@
   <p><strong>Catatan:</strong> Menetapkan standar waktu kerja per tugas berdasarkan langkah kerja nyata, bukan tebakan kasar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun estimasi jam orang yang mencakup persiapan, eksekusi inti, pengujian, dan pembersihan.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan *wrench time* aktual dari waktu perjalanan/LOTO/persiapan; penggunaan waktu historis rata-rata (*median*) dari 5+ tiket tertutup; pengelompokan menurut jumlah kru ($n \times d$).</p>
+  <h4>Poin bahasan</h4><p>Pemisahan <em>wrench time</em> aktual dari waktu perjalanan/LOTO/persiapan; penggunaan waktu historis rata-rata (<em>median</em>) dari 5+ tiket tertutup; pengelompokan menurut jumlah kru ($n \times d$).</p>
   <h4>Definisi &amp; notasi</h4><p>$H_{\text{est}}$: total jam orang estimasi terdiri atas persiapan ($H_{\text{prep}}$), eksekusi inti ($H_{\text{inti}}$), pengujian ($H_{\text{uji}}$), dan pembersihan ($H_{\text{rapih}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Total jam kerja rencana: $H_{\text{est}} = H_{\text{prep}} + H_{\text{inti}} + H_{\text{uji}} + H_{\text{rapih}}$. Tinjau ulang estimasi apabila akurasi rencana meleset di luar rentang $90\%$–$110\%$ secara konsisten.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: penggantian bantalan pompa butuh 1 jam persiapan/LOTO, 3 jam bongkar-pasang, 0,5 jam alignment & uji, 0,5 jam rapih (total 5 jam × 2 teknisi = 10 jam orang). Latihan: rinci estimasi untuk 1 tugas overhaul kecil.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metodologi *time-motion study* MTM industri secara rinci.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metodologi <em>time-motion study</em> MTM industri secara rinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi input utama kapasitas jadwal mingguan Bab 11C. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026).</p>
   <h4>Kesalahan umum</h4><p>Hanya menghitung waktu bongkar-pasang inti tanpa waktu izin kerja, pelepasan pengaman, dan uji fungsi.</p>
   </details>
@@ -1030,13 +1030,13 @@
   <summary><h3>B. Pemetaan Kualifikasi dan Sertifikasi Teknisi per Tugas</h3></summary>
   <p><strong>Catatan:</strong> Menempatkan teknisi berkualifikasi tepat pada setiap tugas PM berisiko atau presisi tinggi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan matriks keterampilan (*skill matrix*) minimum terhadap kode tugas PM.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan matriks keterampilan (<em>skill matrix</em>) minimum terhadap kode tugas PM.</p>
   <h4>Poin bahasan</h4><p>Kualifikasi mekanik dasar vs spesialis alignment/hydraulic; sertifikasi wajib (kerja panas, ruang terbatas, ketinggian, operator angkat); pasangan teknisi senior-junior untuk transfer keterampilan.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Skill matrix</em>: pemetaan level kompetensi teknis dan sertifikasi keselamatan minimum wajib (misal `MEC-L2` + LOTO) terhadap tiap kode tugas PM.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan penugasan: setiap tugas di pustaka memuat tag `Keahlian Minimum` (misal `MEC-L2` + sertifikat LOTO). Supervisor tidak boleh menugaskan kru di bawah batas minimum tanpa pendamping resmi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: alignment poros motor berkecepatan 3.000 rpm wajib dikerjakan teknisi level `MEC-L3` tersertifikasi laser alignment. Latihan: susun matriks kecocokan 5 tugas terhadap 4 profil teknisi.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Skill matrix</em>: pemetaan level kompetensi teknis dan sertifikasi keselamatan minimum wajib (misal <code>MEC-L2</code> + LOTO) terhadap tiap kode tugas PM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan penugasan: setiap tugas di pustaka memuat tag <code>Keahlian Minimum</code> (misal <code>MEC-L2</code> + sertifikat LOTO). Supervisor tidak boleh menugaskan kru di bawah batas minimum tanpa pendamping resmi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: alignment poros motor berkecepatan 3.000 rpm wajib dikerjakan teknisi level <code>MEC-L3</code> tersertifikasi laser alignment. Latihan: susun matriks kecocokan 5 tugas terhadap 4 profil teknisi.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kurikulum pelatihan HRD perusahaan secara luas.</p>
-  <h4>Keterkaitan</h4><p>Menunjang ketepatan kualitas eksekusi dan pencegahan *infant mortality* pada Bab 16. Sumber: [S7] IAEA TECDOC-1383.</p>
+  <h4>Keterkaitan</h4><p>Menunjang ketepatan kualitas eksekusi dan pencegahan <em>infant mortality</em> pada Bab 16. Sumber: [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menugaskan teknisi magang seorang diri pada PM aset kelas A demi mengejar angka kepatuhan jadwal.</p>
   </details>
 
@@ -1044,13 +1044,13 @@
   <summary><h3>C. Kesiapan Perkakas Khusus, Alat Ukur, dan Kalibrasi</h3></summary>
   <p><strong>Catatan:</strong> Memastikan perkakas presisi tersedia dan terkalibrasi sebelum hari pelaksanaan PM.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mencantumkan daftar perkakas khusus (*special tools*) dan status kalibrasi alat ukur pada setiap job plan PM.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mencantumkan daftar perkakas khusus (<em>special tools</em>) dan status kalibrasi alat ukur pada setiap job plan PM.</p>
   <h4>Poin bahasan</h4><p>Alat tarik bantalan, kunci torsi terkalibrasi, alat laser alignment, jangka sorong/mikrometer; pencegahan salah ukur akibat alat tidak terkalibrasi; aturan pemesanan alat sewa untuk tugas tahunan.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Special tools</em>: perkakas presisi atau alat angkat non-standar; status kalibrasi: bukti stiker tanggal kedaluwarsa alat ukur aktif pada header job plan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah kontrol alat: cantumkan kode alat, rentang ukur, dan tenggat kalibrasi di bagian header job plan; verifikasi fisik dilakukan bersamaan dengan kitting H-3.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: PM pengencangan baut flensa uap mencantumkan kunci torsi rentang 50–300 N·m dengan stiker kalibrasi aktif. Latihan: audit 3 instruksi PM untuk menambahkan spesifikasi alat ukur yang hilang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen laboratorium metrologi ISO/IEC 17025 penuh.</p>
-  <h4>Keterkaitan</h4><p>Menjamin keandalan nilai ukur *as-found/as-left* pada penutupan Bab 12E. Sumber: [S6] Fluke (2026).</p>
+  <h4>Keterkaitan</h4><p>Menjamin keandalan nilai ukur <em>as-found/as-left</em> pada penutupan Bab 12E. Sumber: [S6] Fluke (2026).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kunci pas biasa dengan sambungan pipa untuk mengencangkan baut kritis karena kunci torsi sedang dipinjam tim lain.</p>
   </details>
 
@@ -1061,7 +1061,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun lingkup kerja tertulis (SOW) dan daftar periksa penerimaan pekerjaan kontraktor PM.</p>
   <h4>Poin bahasan</h4><p>Tugas spesialis (kalibrasi timbangan statutori, overhaul kompresor besar, riksa uji bejana tekan); jadwal kedatangan selaras dengan kalender Bab 11; pendampingan keselamatan dan serah terima laporan teknis.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Scope of Work</em> (SOW): dokumen lingkup tertulis untuk kontraktor PM mencakup target hasil ukur, syarat keselamatan, dan berita acara serah terima.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat serah terima kontraktor: (1) laporan temuan dan foto *as-found/as-left*; (2) sertifikat uji/kalibrasi bila relevan; (3) daftar rekomendasi suku cadang siklus berikutnya; (4) tanda tangan supervisor area.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat serah terima kontraktor: (1) laporan temuan dan foto <em>as-found/as-left</em>; (2) sertifikat uji/kalibrasi bila relevan; (3) daftar rekomendasi suku cadang siklus berikutnya; (4) tanda tangan supervisor area.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: servis 8.000 jam kompresor sekrup dikerjakan teknisi resmi OEM; pabrik menyiapkan isolasi energi dan menerima berita acara hasil ukur sebelum pembayaran disetujui. Latihan: buat checklist penerimaan kontraktor 8 butir.</p>
   <h4>Batas Cakupan</h4><p>Aspek hukum kontrak pengadaan dan tender vendor di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjaga keutuhan riwayat aset saat sebagian PM dieksekusi pihak luar. Sumber: [S7] IAEA TECDOC-1383.</p>
@@ -1072,11 +1072,11 @@
   <summary><h3>E. Keselamatan Kerja, LOTO, dan Akses Mesin dalam Job Plan PM</h3></summary>
   <p><strong>Catatan:</strong> Menanamkan kontrol bahaya langsung pada langkah kerja PM, bukan di lembar terpisah yang dilupakan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyisipkan titik henti keselamatan (*hold point*) isolasi energi pada setiap job plan PM offline.</p>
-  <h4>Poin bahasan</h4><p>Daftar titik isolasi (listrik, hidrolik, pneumatik, fluida panas/kimia, energi gravitasi); verifikasi energi nol (*try-out*); kebutuhan APD spesifik; rujukan izin kerja khusus bila ada pekerjaan panas/ruang terbatas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyisipkan titik henti keselamatan (<em>hold point</em>) isolasi energi pada setiap job plan PM offline.</p>
+  <h4>Poin bahasan</h4><p>Daftar titik isolasi (listrik, hidrolik, pneumatik, fluida panas/kimia, energi gravitasi); verifikasi energi nol (<em>try-out</em>); kebutuhan APD spesifik; rujukan izin kerja khusus bila ada pekerjaan panas/ruang terbatas.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Hold point</em>: titik berhenti wajib dalam job plan untuk memverifikasi isolasi energi (LOTO) dan uji energi nol (<em>try-out</em>) sebelum pembongkaran dimulai.</p>
   <h4>Rumus &amp; prosedur</h4><p>Struktur blok keselamatan awal: (1) sumber energi berbahaya; (2) lokasi katup/sakelar isolasi; (3) metode pelepasan tekanan sisa; (4) verifikasi nol sebelum pembongkaran dimulai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebelum membuka pelindung sabuk konveyor, job plan mewajibkan isolasi MCC, kunci gembok pribadi, dan uji tekan tombol start (*zero energy check*). Latihan: lengkapi blok isolasi untuk 1 tugas pompa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebelum membuka pelindung sabuk konveyor, job plan mewajibkan isolasi MCC, kunci gembok pribadi, dan uji tekan tombol start (<em>zero energy check</em>). Latihan: lengkapi blok isolasi untuk 1 tugas pompa.</p>
   <h4>Batas Cakupan</h4><p>Rincian sistem izin kerja PTW dan rescue plan ruang terbatas dibahas khusus di Buku 70.</p>
   <h4>Keterkaitan</h4><p>Memastikan seluruh paket outage Bab 10 aman sebelum eksekusi. Sumber: [S6] Fluke (2026).</p>
   <h4>Kesalahan umum</h4><p>Menulis instruksi keselamatan klise 'bekerja dengan hati-hati' tanpa menyebut lokasi titik isolasi spesifik.</p>
@@ -1091,13 +1091,13 @@
   <summary><h3>A. Kapan Program PM Membutuhkan Proyek PMO?</h3></summary>
   <p><strong>Catatan:</strong> Mengenali gejala program PM yang membengkak, mahal, namun gagal menurunkan kerusakan mendadak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendiagnosis tanda-tanda *PM bloat* dan memilih sistem percontohan (*pilot*) dengan potensi penghematan terbesar.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendiagnosis tanda-tanda <em>PM bloat</em> dan memilih sistem percontohan (<em>pilot</em>) dengan potensi penghematan terbesar.</p>
   <h4>Poin bahasan</h4><p>Gejala PMO diperlukan: jam PM tinggi namun breakdown tidak turun, kepatuhan rendah akibat beban berlebih, banyak tugas duplikat/tanpa temuan, atau perubahan proses pabrik.</p>
   <h4>Definisi &amp; notasi</h4><p><em>PM bloat</em>: penumpukan tugas PM yang mahal dan menyita jam kerja tetapi tidak menurunkan angka kegagalan; <em>pilot area</em>: satu lini prioritas Pareto untuk uji coba PMO.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria seleksi pilot: pilih 1 lini produksi dengan downtime tertinggi atau serapan jam PM terbesar (top 20% Pareto) selama 12 bulan terakhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik menemukan 38% tugas PM mekanik hanya menghasilkan catatan 'OK' selama 24 bulan berturut-turut tanpa satu pun tindakan korektif. Latihan: identifikasi 3 gejala *PM bloat* dari data rekap bengkel fiktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik menemukan 38% tugas PM mekanik hanya menghasilkan catatan 'OK' selama 24 bulan berturut-turut tanpa satu pun tindakan korektif. Latihan: identifikasi 3 gejala <em>PM bloat</em> dari data rekap bengkel fiktif.</p>
   <h4>Batas Cakupan</h4><p>PMO berbeda dari RCM penuh dari nol (Buku 22); PMO bertumpu pada perbaikan tugas yang sudah ada.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan data *as-found* dari Bab 12E dan matriks keterlacakan Bab 2D. Sumber: [S7] IAEA TECDOC-1383; [S2] FreeMaint Academy (2026).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan data <em>as-found</em> dari Bab 12E dan matriks keterlacakan Bab 2D. Sumber: [S7] IAEA TECDOC-1383; [S2] FreeMaint Academy (2026).</p>
   <h4>Kesalahan umum</h4><p>Memulai proyek PMO di seluruh pabrik sekaligus sehingga tim kelelahan dan tidak pernah tuntas.</p>
   </details>
 
@@ -1106,10 +1106,10 @@
   <p><strong>Catatan:</strong> Menilai setiap tugas PM eksisting secara objektif dengan lima keputusan baku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi satu daftar tugas PM dan memutuskan apakah dipertahankan, diubah intervalnya, digabung, dialihkan ke kondisi/RTF, atau dihapus.</p>
-  <h4>Poin bahasan</h4><p>Definisi 5 opsi: `Keep` (terbukti efektif & optimal), `Modify` (ubah interval/isi langkah), `Merge` (satukan tugas berulang pada aset sama), `Switch` (alihkan ke PdM atau RTF resmi), `Delete` (tidak bernilai/duplikat).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lima keputusan PMO: `Keep` (pertahankan), `Modify` (ubah interval/isi), `Merge` (gabungkan), `Switch` (alihkan ke PdM/RTF), dan `Delete` (hapus karena duplikat/tak bernilai).</p>
+  <h4>Poin bahasan</h4><p>Definisi 5 opsi: <code>Keep</code> (terbukti efektif & optimal), <code>Modify</code> (ubah interval/isi langkah), <code>Merge</code> (satukan tugas berulang pada aset sama), <code>Switch</code> (alihkan ke PdM atau RTF resmi), <code>Delete</code> (tidak bernilai/duplikat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima keputusan PMO: <code>Keep</code> (pertahankan), <code>Modify</code> (ubah interval/isi), <code>Merge</code> (gabungkan), <code>Switch</code> (alihkan ke PdM/RTF), dan <code>Delete</code> (hapus karena duplikat/tak bernilai).</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur pertanyaan cepat: (1) mode kegagalan apa yang dicegah; (2) apakah tugas ini benar-benar mendeteksi/mencegahnya; (3) apakah intervalnya selaras dengan data aus; (4) dapatkah digabung atau dipantau online.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 4 tugas inspeksi visual berbeda pada satu motor digabung (*Merge*) menjadi 1 rute, sedangkan ganti bantalan tetap tiap 12 bulan pada kipas bergetar halus diubah (*Switch*) ke pemantauan getaran. Latihan: tentukan keputusan untuk 6 tugas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 4 tugas inspeksi visual berbeda pada satu motor digabung (<em>Merge</em>) menjadi 1 rute, sedangkan ganti bantalan tetap tiap 12 bulan pada kipas bergetar halus diubah (<em>Switch</em>) ke pemantauan getaran. Latihan: tentukan keputusan untuk 6 tugas.</p>
   <h4>Batas Cakupan</h4><p>Persetujuan penghapusan tugas K3/statutori tetap wajib melalui tinjauan regulasi Bab 3E.</p>
   <h4>Keterkaitan</h4><p>Merapikan langsung pustaka tugas Bab 2 dan menurunkan puncak beban Bab 11. Sumber: [S2] FreeMaint Academy (2026); [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menghapus tugas PM semata-mata karena alasan penghematan anggaran tanpa menilai konsekuensi kegagalan.</p>
@@ -1119,13 +1119,13 @@
   <summary><h3>C. Mengurangi Over-Maintenance dan Risiko Kegagalan Akibat Intervensi</h3></summary>
   <p><strong>Catatan:</strong> Memahami paradoks bahwa terlalu sering membongkar mesin justru memicu kerusakan baru.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali indikator *maintenance-induced failure* (kegagalan akibat salah rakit/kontaminasi saat PM).</p>
-  <h4>Poin bahasan</h4><p>Kasus kegagalan segera setelah PM (grafik *infant mortality* pasca-servis); risiko masuknya kotoran saat membuka penutup oli/bearing; kesalahan torsi baut atau misalignment ulang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali indikator <em>maintenance-induced failure</em> (kegagalan akibat salah rakit/kontaminasi saat PM).</p>
+  <h4>Poin bahasan</h4><p>Kasus kegagalan segera setelah PM (grafik <em>infant mortality</em> pasca-servis); risiko masuknya kotoran saat membuka penutup oli/bearing; kesalahan torsi baut atau misalignment ulang.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Maintenance-induced failure</em>: kerusakan baru yang dipicu langsung oleh aktivitas pembongkaran atau salah rakit selama pelaksanaan PM.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan kehati-hatian: jika tingkat kegagalan 7 hari pasca-PM lebih tinggi dari rata-rata minggu biasa, hentikan pembongkaran invasif dan evaluasi ulang instruksi serta interval tugas tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 3 dari 5 kerusakan pompa dalam setahun terjadi dalam 48 jam setelah bongkar-pasang PM rutin akibat salah pasang seal; tugas diubah ke inspeksi kebocoran non-invasif. Latihan: hitung rasio gagal pasca-PM dari log 12 bulan.</p>
   <h4>Batas Cakupan</h4><p>Analisis akar masalah teknis kegagalan mesin dibahas di rumpun FMEA/RCA.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat keputusan peralihan dari *invasive PM* ke inspeksi online Bab 9C. Sumber: [S2] FreeMaint Academy (2026); [S7] IAEA TECDOC-1383.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat keputusan peralihan dari <em>invasive PM</em> ke inspeksi online Bab 9C. Sumber: [S2] FreeMaint Academy (2026); [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semakin sering sebuah mesin dibongkar semakin tinggi keandalannya.</p>
   </details>
 
@@ -1150,8 +1150,8 @@
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan jam PM, kepatuhan jadwal, temuan cacat, dan kegagalan tak terduga selama 6 bulan sebelum vs sesudah PMO.</p>
   <h4>Poin bahasan</h4><p>Indikator evaluasi: penurunan jam PM non-nilai tambah, kenaikan PM compliance, stabilitas atau kenaikan MTBF, penurunan rasio korektif darurat, dan penghematan suku cadang langsung.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Before-after baseline</em>: perbandingan terukur jam PM, kepatuhan jadwal, MTBF, dan rasio darurat selama 6–12 bulan sebelum dan sesudah implementasi PMO.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan verifikasi: simpan *baseline* 6–12 bulan sebelum PMO; tinjau hasil setiap 30, 90, dan 180 hari pasca-implementasi; siap mengembalikan interval lama jika muncul lonjakan kegagalan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah PMO pada lini pengemasan, jam PM turun 22%, kepatuhan naik dari 74% ke 93%, dan unplanned downtime tetap turun 15%. Latihan: buat tabel perbandingan *before-after* 4 indikator utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan verifikasi: simpan <em>baseline</em> 6–12 bulan sebelum PMO; tinjau hasil setiap 30, 90, dan 180 hari pasca-implementasi; siap mengembalikan interval lama jika muncul lonjakan kegagalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah PMO pada lini pengemasan, jam PM turun 22%, kepatuhan naik dari 74% ke 93%, dan unplanned downtime tetap turun 15%. Latihan: buat tabel perbandingan <em>before-after</em> 4 indikator utama.</p>
   <h4>Batas Cakupan</h4><p>Dashboard eksekutif dan pelaporan manajemen lengkap diulas pada Buku 25.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi bukti audit perbaikan berkelanjutan Bab 18. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026); [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim proyek PMO sukses hanya dari pengurangan jam kerja tanpa memantau tren kegagalan dalam 6 bulan berikutnya.</p>
@@ -1167,7 +1167,7 @@
   <p><strong>Catatan:</strong> Memisahkan pengukuran ketepatan waktu dari ketepatan teknis pengerjaan di lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjalankan inspeksi kualitas acak pada minimal 5–10% tiket PM yang sudah selesai setiap bulan.</p>
-  <h4>Poin bahasan</h4><p>Kepatuhan waktu (kuantitatif) vs kualitas pengerjaan (checklist terisi angka nyata, torsi sesuai, kebersihan area, kondisi *as-found* lengkap); bahaya praktik *pencil-whipping* (centang tanpa kerja).</p>
+  <h4>Poin bahasan</h4><p>Kepatuhan waktu (kuantitatif) vs kualitas pengerjaan (checklist terisi angka nyata, torsi sesuai, kebersihan area, kondisi <em>as-found</em> lengkap); bahaya praktik <em>pencil-whipping</em> (centang tanpa kerja).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Pencil-whipping</em>: praktik mencentang 'OK' pada daftar periksa tanpa melakukan pekerjaan atau pengukuran fisik sebenarnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Skor audit kualitas sederhana (0–100): bobot 25% ketepatan waktu, 30% kelengkapan angka ukur, 25% verifikasi fisik lapangan, 20% ketepatan pencatatan suku cadang/temuan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tim mencatat kepatuhan PM 96%, namun audit lapangan menemukan 3 dari 10 checklist tercentang 'OK' padahal penutup baut masih berdebu tebal dan tak pernah dibuka. Latihan: rancang formulir audit 10 butir.</p>
@@ -1180,11 +1180,11 @@
   <summary><h3>B. Mendeteksi Pola Kegagalan Berulang Meskipun PM Patuh</h3></summary>
   <p><strong>Catatan:</strong> Menangkap indikasi bahwa tugas PM saat ini salah sasaran atau intervalnya masih terlalu panjang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi aset *bad actor* yang sering rusak meski seluruh jadwal PM-nya selesai tepat waktu.</p>
-  <h4>Poin bahasan</h4><p>Analisis silang *PM compliance tinggi + breakdown tinggi*; kemungkinan penyebab (interval terlalu panjang, mode kegagalan tidak tercakup PM, kualitas suku cadang buruk, atau salah prosedur kerja).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi aset <em>bad actor</em> yang sering rusak meski seluruh jadwal PM-nya selesai tepat waktu.</p>
+  <h4>Poin bahasan</h4><p>Analisis silang <em>PM compliance tinggi + breakdown tinggi</em>; kemungkinan penyebab (interval terlalu panjang, mode kegagalan tidak tercakup PM, kualitas suku cadang buruk, atau salah prosedur kerja).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Bad actor</em>: aset dengan frekuensi kegagalan berulang tinggi meskipun tingkat kepatuhan jadwal PM-nya tercatat $\ge 90\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pohon diagnosis cepat: jika PM patuh $\ge 90\%$ tetapi terjadi $>2$ kegagalan dalam 6 bulan pada mode sama → periksa kualitas pengerjaan → jika benar, evaluasi apakah interval terlalu panjang atau perlu pindah strategi ke Buku 22/27.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: konveyor memiliki kepatuhan PM 100% tetapi bantalan tetap rusak tiap 4 bulan; investigasi menemukan pemasangan kurang pelumas akibat spesifikasi grease di job plan salah. Latihan: diagnosis 3 kasus *bad actor*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: konveyor memiliki kepatuhan PM 100% tetapi bantalan tetap rusak tiap 4 bulan; investigasi menemukan pemasangan kurang pelumas akibat spesifikasi grease di job plan salah. Latihan: diagnosis 3 kasus <em>bad actor</em>.</p>
   <h4>Batas Cakupan</h4><p>Investigasi akar masalah (RCA) mendalam berada di rumpun FMEA.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pemantauan kualitas dengan proyek PMO Bab 15. Sumber: [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menanggapi kegagalan berulang dengan memendekkan interval setengahnya tanpa mencari tahu apakah langkah kerjanya sendiri keliru.</p>
@@ -1194,10 +1194,10 @@
   <summary><h3>C. Mengukur Rasio Temuan PM (PM Yield / Work Order Generated)</h3></summary>
   <p><strong>Catatan:</strong> Menilai seberapa efektif tugas inspeksi PM dalam menemukan cacat sebelum menjadi kerusakan parah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung persentase tiket PM inspeksi yang menghasilkan temuan tindak lanjut (*follow-up corrective WO*).</p>
-  <h4>Poin bahasan</h4><p>Definisi *PM Yield* $= (\text{jumlah PM menghasilkan temuan/WO lanjutan} / \text{total PM inspeksi})\times 100\%$; interpretasi nilai terlalu rendah ($<2\%$, kemungkinan over-inspected atau pencil-whipping) vs terlalu tinggi ($>30\%$, interval terlalu panjang).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung persentase tiket PM inspeksi yang menghasilkan temuan tindak lanjut (<em>follow-up corrective WO</em>).</p>
+  <h4>Poin bahasan</h4><p>Definisi <em>PM Yield</em> $= (\text{jumlah PM menghasilkan temuan/WO lanjutan} / \text{total PM inspeksi})\times 100\%$; interpretasi nilai terlalu rendah ($<2\%$, kemungkinan over-inspected atau pencil-whipping) vs terlalu tinggi ($>30\%$, interval terlalu panjang).</p>
   <h4>Definisi &amp; notasi</h4><p><em>PM Yield</em> (%): persentase tugas PM inspeksi yang menghasilkan temuan cacat atau tiket korektif lanjutan (indikator efektivitas deteksi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pantau tren *PM Yield* per kelas aset setiap kuartal; gunakan sebagai alarm awal untuk rapat PMO tanpa menunggu mesin mogok.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau tren <em>PM Yield</em> per kelas aset setiap kuartal; gunakan sebagai alarm awal untuk rapat PMO tanpa menunggu mesin mogok.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: rute inspeksi sabuk mingguan tidak menghasilkan satu pun temuan selama 52 minggu berturut-turut (0%), memicu evaluasi untuk memperpanjang interval menjadi 2 mingguan. Latihan: tafsirkan tren yield 0%, 10%, dan 45%.</p>
   <h4>Batas Cakupan</h4><p>Tidak menetapkan satu angka universal baku karena sangat bergantung pada kelas aset.</p>
   <h4>Keterkaitan</h4><p>Melengkapi indikator kepatuhan Bab 1E dan umpan balik Bab 15. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026).</p>
@@ -1223,10 +1223,10 @@
   <p><strong>Catatan:</strong> Mengatasi penyebab sistemik yang terus menggagalkan pelaksanaan PM setiap bulan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengelompokkan alasan keterlambatan PM menggunakan kode penyebab baku untuk diperbaiki secara permanen.</p>
-  <h4>Poin bahasan</h4><p>Kode alasan gagal PM: `MAT` (kurang suku cadang), `ACC` (mesin tidak dilepas operasi), `LAB` (kurang tenaga kerja), `DOC` (instruksi salah), `EMG` (tersedot darurat), `TOOL` (perkakas tidak ada).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kode alasan gagal PM: klasifikasi akar penghambat eksekusi (`MAT` material, `ACC` akses mesin, `LAB` tenaga kerja, `DOC` instruksi, `EMG` darurat, `TOOL` perkakas).</p>
+  <h4>Poin bahasan</h4><p>Kode alasan gagal PM: <code>MAT</code> (kurang suku cadang), <code>ACC</code> (mesin tidak dilepas operasi), <code>LAB</code> (kurang tenaga kerja), <code>DOC</code> (instruksi salah), <code>EMG</code> (tersedot darurat), <code>TOOL</code> (perkakas tidak ada).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kode alasan gagal PM: klasifikasi akar penghambat eksekusi (<code>MAT</code> material, <code>ACC</code> akses mesin, <code>LAB</code> tenaga kerja, <code>DOC</code> instruksi, <code>EMG</code> darurat, <code>TOOL</code> perkakas).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutkan kode penyebab dengan diagram Pareto setiap kuartal; selesaikan 2 penyebab terbesar secara struktural bersama departemen terkait (produksi, gudang, atau pengadaan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 60% kegagalan PM kuartal ini disebabkan kode `ACC` karena tidak adanya kesepakatan jendela stop mingguan dengan produksi. Latihan: susun rencana aksi untuk mengatasi kode dominan `MAT` dan `ACC`.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 60% kegagalan PM kuartal ini disebabkan kode <code>ACC</code> karena tidak adanya kesepakatan jendela stop mingguan dengan produksi. Latihan: susun rencana aksi untuk mengatasi kode dominan <code>MAT</code> dan <code>ACC</code>.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyelesaian konflik hubungan kerja antar-departemen secara psikologis.</p>
   <h4>Keterkaitan</h4><p>Menutup lingkaran evaluasi Bab 16 sebelum masuk studi kasus Bab 17. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026); [S7] IAEA TECDOC-1383.</p>
   <h4>Kesalahan umum</h4><p>Menyalahkan disiplin teknisi ketika akar masalah sebenarnya adalah ketiadaan suku cadang atau akses mesin.</p>
@@ -1242,10 +1242,10 @@
   <p><strong>Catatan:</strong> Menerapkan analisis Weibull dan age replacement pada unit kompresor bertekanan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menelusuri langkah penuh mulai dari Pareto kerusakan, uji kecocokan Weibull, hingga penghematan biaya interval optimal.</p>
-  <h4>Poin bahasan</h4><p>Data breakdown 40 kejadian pada stasiun CNG (kompresor gas 26 kejadian / 65%); komponen selang udara dan *Double Nipple Stage 4*; uji Anderson-Darling dan Mann; jadwal tahunan optimal.</p>
+  <h4>Poin bahasan</h4><p>Data breakdown 40 kejadian pada stasiun CNG (kompresor gas 26 kejadian / 65%); komponen selang udara dan <em>Double Nipple Stage 4</em>; uji Anderson-Darling dan Mann; jadwal tahunan optimal.</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter studi CNG (Aptisi ATT 2022): total 40 kejadian gagal, 26 kejadian (65%) pada kompresor gas; evaluasi distribusi Weibull memakai uji Anderson-Darling dan uji Mann.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur kasus (Aptisi ATT 2022): Pareto → distribusi TTF Weibull → hitung $C_p, C_f, T_p, T_f$ → optimasi $C(t_p)$ → penjadwalan tahunan dan proyeksi penghematan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil terpublikasi: interval penggantian preventif optimal komponen *Double Nipple Stage 4* adalah 24 hari (16 penggantian/tahun) dengan estimasi penurunan biaya hingga 29,1%. Latihan: diskusikan apakah 24 hari praktis dibulatkan menjadi 3 minggu atau tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil terpublikasi: interval penggantian preventif optimal komponen <em>Double Nipple Stage 4</em> adalah 24 hari (16 penggantian/tahun) dengan estimasi penurunan biaya hingga 29,1%. Latihan: diskusikan apakah 24 hari praktis dibulatkan menjadi 3 minggu atau tetap.</p>
   <h4>Batas Cakupan</h4><p>Data spesifik mengacu pada hasil publikasi studi kasus Aptisi ATT (2022), bukan angka wajib seluruh pabrik gas.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan konsep Bab 6, Bab 7C, dan Bab 8 dalam satu alur lengkap. Sumber: [S4] Aptisi ATT (2022).</p>
   <h4>Kesalahan umum</h4><p>Menyalin mentah angka 24 hari ke kompresor merek atau tekanan berbeda tanpa menghitung ulang data lokal.</p>
@@ -1255,7 +1255,7 @@
   <summary><h3>B. Studi Kasus 2: Optimasi PM Berkelompok pada Penukar Panas Pabrik</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan cara menggabungkan jadwal pembersihan, penggantian seal, dan inspeksi dalam satu paket outage.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang jadwal *nesting* dan perhitungan kebutuhan paket suku cadang untuk 6 unit penukar panas paralel.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu merancang jadwal <em>nesting</em> dan perhitungan kebutuhan paket suku cadang untuk 6 unit penukar panas paralel.</p>
   <h4>Poin bahasan</h4><p>Situasi awal (jadwal terpisah menyebabkan 12 kali stop lini/tahun); pengelompokan kuartalan–tahunan; pembagian beban bergilir (staggering) 2 unit per kuartal; daftar kitting standar.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Staggered outage</em>: penjadwalan bergilir paket pemeliharaan unit paralel (misal 2 dari 6 penukar panas per kuartal) guna menjaga kapasitas minimum pabrik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: petakan seluruh tugas → pilih kelipatan harmonik 3/6/12 bulan → hitung kapasitas jam kru untuk 2 unit/jendela → siapkan paket seal + cadangan kegagalan antara.</p>
@@ -1270,7 +1270,7 @@
   <p><strong>Catatan:</strong> Mengubah jadwal PM bulanan seragam berbasis kalender menjadi kombinasi jam jalan, inspeksi online, dan blok.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan PMO ringan untuk menurunkan beban jam PM yang tidak produktif pada peralatan utilitas gedung.</p>
-  <h4>Poin bahasan</h4><p>Daftar 30 unit kipas, pompa sirkulasi, dan chiller; pemisahan unit *duty* vs *standby*; peralihan ke pemicu hibrida (jam/bulan); penggabungan rute inspeksi harian per lantai.</p>
+  <h4>Poin bahasan</h4><p>Daftar 30 unit kipas, pompa sirkulasi, dan chiller; pemisahan unit <em>duty</em> vs <em>standby</em>; peralihan ke pemicu hibrida (jam/bulan); penggabungan rute inspeksi harian per lantai.</p>
   <h4>Definisi &amp; notasi</h4><p>Peralatan <em>duty vs standby</em>: pemisahan perlakuan unit operasi utama dan unit cadangan bergilir menggunakan pemicu jam jalan atau hibrida.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: klasifikasikan aset A/B/C → tetapkan pemicu sesuai profil jalan → gabungkan 30 titik inspeksi menjadi 2 rute geografis → pangkas ganti filter berdasarkan beda tekan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh hasil: waktu kerja rutin HVAC turun 28% sementara keluhan suhu ruangan dan kegagalan mendadak ikut menurun. Latihan: usulkan perubahan pemicu untuk 4 pompa standby bergilir.</p>
@@ -1286,7 +1286,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyusun urutan prioritas perbaikan bertahap tanpa membebani tim yang sedang kewalahan.</p>
   <h4>Poin bahasan</h4><p>Bulan 1–2: bersihkan data aset kritis A dan aturan triase tunggakan; Bulan 3–4: terapkan penguncian jadwal mingguan dan kitting H-3; Bulan 5–6: jalankan PMO pada aset paling menyita jam.</p>
   <h4>Definisi &amp; notasi</h4><p>Tahapan pemulihan kepatuhan: penstabilan indikator <em>leading</em> (PM compliance dan PMP) sebelum mengevaluasi perbaikan indikator <em>lagging</em> (MTBF dan OEE).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Indikator antara: pantau dulu *PM compliance* dan *PMP* sebelum mengharapkan kenaikan MTBF dan OEE yang baru terlihat stabil setelah 90–180 hari.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Indikator antara: pantau dulu <em>PM compliance</em> dan <em>PMP</em> sebelum mengharapkan kenaikan MTBF dan OEE yang baru terlihat stabil setelah 90–180 hari.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh hasil: setelah penguncian jadwal dan triase selesai, kepatuhan aset A naik melewati 92% dan rasio kerja darurat turun di bawah 15%. Latihan: identifikasi langkah minggu ke-1 hingga ke-4 untuk pabrik Anda.</p>
   <h4>Batas Cakupan</h4><p>Integrasi perangkat lunak CMMS baru tidak wajib di bulan pertama (dapat berjalan dengan lembar kerja terstruktur).</p>
   <h4>Keterkaitan</h4><p>Mengikuti panduan urutan penerapan bertahap SMRP pada Bab 1E dan Bab 12. Sumber: [S5] SMRP Best Practices via eWorkOrders (2026).</p>
@@ -1295,7 +1295,7 @@
 
   <details>
   <summary><h3>E. Studi Kasus 5: Transisi Tugas Waktu ke Pemantauan Kondisi</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan cara memigrasi tugas PM invasif berisiko *infant mortality* ke kolaborasi dengan tim prediktif.</p>
+  <p><strong>Catatan:</strong> Menunjukkan cara memigrasi tugas PM invasif berisiko <em>infant mortality</em> ke kolaborasi dengan tim prediktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menilai kapan sebuah tugas penggantian tetap harus diserahkan ke rumpun pemantauan kondisi.</p>
   <h4>Poin bahasan</h4><p>Motor dan bantalan pompa besar; biaya bongkar tinggi; histori menunjukkan sering rusak akibat salah pasang pasca-PM; syarat kesiapan titik ukur vibrasi dan oli.</p>
@@ -1317,7 +1317,7 @@
   <p><strong>Catatan:</strong> Menyusun kerangka kerja minimum yang langsung memberi perlindungan pada aset terpenting.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menetapkan daftar tugas PM bersih untuk aset kelas A dan aturan pemicu dasar dalam 90 hari pertama.</p>
-  <h4>Poin bahasan</h4><p>Inventarisasi dan pemeringkatan A/B/C; penyusunan task list standar 20% aset penyumbang risiko terbesar; penandaan jadwal statutori fixed; mulai pencatatan *as-found* di penutupan WO.</p>
+  <h4>Poin bahasan</h4><p>Inventarisasi dan pemeringkatan A/B/C; penyusunan task list standar 20% aset penyumbang risiko terbesar; penandaan jadwal statutori fixed; mulai pencatatan <em>as-found</em> di penutupan WO.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Foundation phase</em> (Hari 1–90): pemeringkatan aset A/B/C, pustaka dasar aset kelas A, dan penandaan jadwal statutori tetap.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus Hari 90: seluruh aset kelas A memiliki kode tugas standar, titik isolasi keselamatan jelas, dan tanggal jatuh tempo tercatat tanpa duplikasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tim pabrik kecil fokus merapikan 15 mesin utama terlebih dahulu daripada mencoba mendokumentasikan 400 aset sekaligus. Latihan: susun daftar periksa target 30, 60, dan 90 hari.</p>
@@ -1331,7 +1331,7 @@
   <p><strong>Catatan:</strong> Menegakkan disiplin penguncian jadwal mingguan, perataan beban, dan kesiapan material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengoperasikan kalender 52 minggu yang seimbang dengan kepatuhan PM menuju 90%.</p>
-  <h4>Poin bahasan</h4><p>Aktivasi rapat penguncian jadwal mingguan bersama operasi; penerapan kitting H-3; pelacakan kode penyebab keterlambatan (`MAT`, `ACC`, `LAB`); mulai hitung *PM compliance* dengan jendela $\pm 10\%$.</p>
+  <h4>Poin bahasan</h4><p>Aktivasi rapat penguncian jadwal mingguan bersama operasi; penerapan kitting H-3; pelacakan kode penyebab keterlambatan (<code>MAT</code>, <code>ACC</code>, <code>LAB</code>); mulai hitung <em>PM compliance</em> dengan jendela $\pm 10\%$.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Stabilization phase</em> (Bulan 4–6): aktivasi penguncian jadwal mingguan, kitting H-3, dan pelaporan kepatuhan jendela $\pm 10\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus Bulan 6: akurasi jadwal konsisten naik, beban puncak mingguan telah diratakan, dan pembatalan akibat suku cadang turun drastis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: setiap Jumat jadwal minggu depan telah terkunci, seluruh kotak suku cadang berlabel tersedia di area staging. Latihan: evaluasi kesiapan 5 kebiasaan mingguan stabilisasi.</p>
@@ -1347,7 +1347,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjalankan siklus PMO pertama serta optimasi interval Weibull pada 10 komponen paling boros.</p>
   <h4>Poin bahasan</h4><p>Ekstraksi data TTF bersih dari WO tertutup; pemilahan data gagal vs tersensor; penerapan model blok/umur (Bab 7–8); lokakarya PMO 5 keputusan pada satu lini pilot.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Optimization phase</em> (Bulan 7–12): pengolahan data TTF/tersensor, pemodelan Weibull blok/umur, serta lokakarya PMO pilot pertama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus Bulan 12: tersedia bukti tertulis sebelum-sesudah (*before-after*) penurunan jam PM non-nilai tambah atau biaya downtime pada lini pilot.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus Bulan 12: tersedia bukti tertulis sebelum-sesudah (<em>before-after</em>) penurunan jam PM non-nilai tambah atau biaya downtime pada lini pilot.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 10 komponen berbiaya tertinggi dievaluasi ulang intervalnya berbasis data aktual setahun terakhir. Latihan: pilih 3 komponen kandidat optimasi Weibull di fasilitas Anda.</p>
   <h4>Batas Cakupan</h4><p>Lanjutan pemodelan keandalan sistem kompleks dibahas di Buku 07 dan rumpun Teknik Keandalan.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 6, Bab 7, Bab 8, dan Bab 15. Sumber: [S3] MetricGate (2026); [S4] Aptisi ATT (2022).</p>
@@ -1375,7 +1375,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu memetakan kebutuhan lanjutan tim ke buku pasangan dalam cabang Rekayasa Terapan dan Keandalan.</p>
   <h4>Poin bahasan</h4><p>Jalur lanjutan: penentuan strategi tugas berbasis risiko (Buku 22), manajemen data induk dan alur WO di CMMS (Buku 24), indikator kinerja perawatan MTBF/MTTR/OEE (Buku 25), perencanaan-penjadwalan operasional dan backlog (Buku 26), serta pemantauan berbasis kondisi (Buku 27).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta keterhubungan rumpun: pembagian batas tugas antara Buku 22 (RCM), Buku 23 (PM tugas & interval), Buku 24 (CMMS), Buku 25 (KPI), Buku 26 (penjadwalan & backlog), dan Buku 27 (PdM).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tabel rujukan cepat: masalah *apa tugasnya* → Buku 22; *kapan dan berapa intervalnya* → Buku 23 (buku ini); *di mana datanya disimpan* → Buku 24; *seberapa efektif hasilnya* → Buku 25; *bagaimana mengeksekusi backlog* → Buku 26; *bagaimana memprediksi kondisi* → Buku 27.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tabel rujukan cepat: masalah <em>apa tugasnya</em> → Buku 22; <em>kapan dan berapa intervalnya</em> → Buku 23 (buku ini); <em>di mana datanya disimpan</em> → Buku 24; <em>seberapa efektif hasilnya</em> → Buku 25; <em>bagaimana mengeksekusi backlog</em> → Buku 26; <em>bagaimana memprediksi kondisi</em> → Buku 27.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bila pabrik mengalami keterlambatan penyelesaian jadwal akibat tumpukan backlog maka rujuk Buku 26; bila bantalan pompa gagal berulang karena strategi tugas belum tepat maka rujuk Buku 22 atau Buku 27. Latihan: petakan 5 masalah utama perawatan pabrik saat ini ke buku lanjutan yang paling relevan.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas ulang isi detail buku-buku tetangga tersebut.</p>
   <h4>Keterkaitan</h4><p>Menutup peta besar rumpun Manajemen Perawatan dan RCM. Sumber: [S1] EN 13306; [S5] SMRP Best Practices via eWorkOrders (2026).</p>
@@ -1387,7 +1387,7 @@
   <p><strong>Catatan:</strong> Menetapkan ritme tinjauan tahunan agar program PM terus relevan seiring perubahan usia aset dan teknologi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjalankan tinjauan tahunan komprehensif meliputi validitas interval, perubahan aset, dan kesehatan data.</p>
-  <h4>Poin bahasan</h4><p>Siklus *living program*: pemutakhiran pustaka setelah modifikasi mesin; penghapusan tugas untuk aset yang sudah dipensiunkan; peninjauan ulang tolok ukur kepatuhan dan akurasi estimasi jam kerja.</p>
+  <h4>Poin bahasan</h4><p>Siklus <em>living program</em>: pemutakhiran pustaka setelah modifikasi mesin; penghapusan tugas untuk aset yang sudah dipensiunkan; peninjauan ulang tolok ukur kepatuhan dan akurasi estimasi jam kerja.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Living program audit</em>: peninjauan tahunan menyeluruh untuk membersihkan jadwal aset pensiun, memverifikasi tugas statutori, dan menjadwalkan siklus PMO ulang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Daftar periksa tinjauan tahunan: (1) pastikan 0 aset pensiun masih punya jadwal PM aktif; (2) periksa seluruh jadwal statutori tahun depan; (3) pilih 10% aset untuk PMO ulang; (4) arsipkan ringkasan pembelajaran tahunan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: audit tahunan menemukan 14 jadwal PM masih aktif untuk 3 motor yang sudah dibongkar 2 tahun lalu sehingga membebani statistik kepatuhan secara semu. Latihan: buat kalender tinjauan tahunan 1 halaman.</p>
@@ -1403,9 +1403,10 @@
 <li><strong>[S1]</strong> CEN — <em>EN 13306:2017 Maintenance — Maintenance Terminology</em> (ringkasan istilah dirujuk melalui <a href="https://optruss.com/en-sa/resources/glossary/preventive-maintenance/">Optruss Preventive Maintenance Glossary</a>, diakses Desember 2026).</li>
 <li><strong>[S2]</strong> FreeMaint Academy (2026) — <em>Types of Maintenance Under EN 13306</em> (<a href="https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance">https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance</a>, diakses Desember 2026).</li>
 <li><strong>[S3]</strong> MetricGate (2026) — <em>Block Replacement Policy Optimization Calculator &amp; Weibull Renewal Model</em> (<a href="https://metricgate.com/docs/block-replacement-renewal/">https://metricgate.com/docs/block-replacement-renewal/</a>, diakses Desember 2026).</li>
-<li><strong>[S4]</strong> Aptisi Transactions on Technopreneurship (ATT), Vol. 4 No. 2 (2022) — <em>Preventive Maintenance Scheduling with Age Replacement Method at CNG Station</em> (<a href="https://att.aptisi.or.id/index.php/att/article/download/260/173">PDF</a>); serta SigmaXL Reliability Templates — <em>Optimal Preventive Replacement Interval</em>, merujuk Abernethy (2006) <em>The New Weibull Handbook</em> dan Rausand, Barros &amp; Høyland (2021) (<a href="https://www.sigmaxl.com/reliability-optimal-preventive-replacement-interval.html">https://www.sigmaxl.com/reliability-optimal-preventive-replacement-interval.html</a>).</li>
+<li><strong>[S4]</strong> Aptisi Transactions on Technopreneurship (ATT), Vol. 4 No. 2 (2022) — <em>Preventive Maintenance Scheduling with Age Replacement Method at CNG Station</em> (<a href="https://att.aptisi.or.id/index.php/att/article/download/260/173">PDF</a>, diakses Desember 2026).</li>
 <li><strong>[S5]</strong> Society for Maintenance &amp; Reliability Professionals (SMRP) Best Practices (6th Edition), diringkas pada eWorkOrders (2026) — <em>Preventive Maintenance KPIs: The 7 Metrics That Prove Your PM Program Is Working</em> (<a href="https://eworkorders.com/preventive-maintenance/preventive-maintenance-kpis/">https://eworkorders.com/preventive-maintenance/preventive-maintenance-kpis/</a>, diakses Desember 2026).</li>
 <li><strong>[S6]</strong> Fluke Reliability — <em>What Is Preventive Maintenance? Definition, Examples &amp; Best Practices</em> (<a href="https://www.fluke.com/en-us/learn/blog/maintenance-monitoring/what-is-preventive-maintenance-definition-examples-best-practices">https://www.fluke.com/en-us/learn/blog/maintenance-monitoring/what-is-preventive-maintenance-definition-examples-best-practices</a>, diakses Desember 2026).</li>
 <li><strong>[S7]</strong> International Atomic Energy Agency (IAEA) — <em>IAEA-TECDOC-1383: Guidance for Optimizing Nuclear Power Plant Maintenance Programmes</em> (<a href="https://www-pub.iaea.org/MTCD/Publications/PDF/te_1383_web.pdf">PDF</a>).</li>
 <li><strong>[S8]</strong> Jurnal Rekayasa Industri Universitas Widya Mataram (2021) — <em>Analisa Perawatan pada Mesin Bubut dengan Pendekatan RCM</em> (<a href="https://ejournal.widyamataram.ac.id/index.php/JRI/article/download/485/269">PDF</a>).</li>
+<li><strong>[S9]</strong> SigmaXL Reliability Templates — <em>Optimal Preventive Replacement Interval</em>, merujuk Abernethy (2006) <em>The New Weibull Handbook</em> dan Rausand, Barros &amp; Høyland (2021) (<a href="https://www.sigmaxl.com/reliability-optimal-preventive-replacement-interval.html">https://www.sigmaxl.com/reliability-optimal-preventive-replacement-interval.html</a>, diakses Desember 2026).</li>
 </ol>
