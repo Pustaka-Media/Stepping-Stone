@@ -12,8 +12,8 @@
   <li><strong>Osswald, T. A. (2015).</strong> <em>Understanding Polymer Processing: Processes and Governing Equations</em> (2nd ed.). Hanser Publications. ISBN 978-1-56990-472-5. (Rujukan Bab 1, 12, 13, 15, 16, 19)</li>
   <li><strong>Rosato, D. V., Rosato, D. V., &amp; Rosato, M. G. (2000).</strong> <em>Injection Molding Handbook</em> (3rd ed.). Springer/Kluwer. ISBN 978-0-7923-8619-3. (Rujukan Bab 2, 3, 4, 5, 6, 7, 8, 9, 15, 18, 19)</li>
   <li><strong>Strong, A. B. (2006).</strong> <em>Plastics: Materials and Processing</em> (3rd ed.). Pearson Prentice Hall. ISBN 978-0-13-114558-0. (Rujukan Bab 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)</li>
-  <li><strong>ISO 20430:2020.</strong> <em>Plastics and rubber machines — Injection moulding machines — Safety requirements</em>. (Rujukan Bab 1E, 17D, 19D, 19F)</li>
-  <li><strong>ISO 1133-1:2022.</strong> <em>Plastics — Determination of the melt mass-flow rate (MFR) and melt volume-flow rate (MVR) of thermoplastics</em>. (Rujukan Bab 17A, 17E)</li>
+  <li><strong>ISO 20430:2020.</strong> <em>Plastics and rubber machines: Injection moulding machines: Safety requirements</em>. (Rujukan Bab 1E, 17D, 19D, 19F)</li>
+  <li><strong>ISO 1133-1:2022.</strong> <em>Plastics: Determination of the melt mass-flow rate (MFR) and melt volume-flow rate (MVR) of thermoplastics</em>. (Rujukan Bab 17A, 17E)</li>
   <li><strong>ISO 4427 / ISO 4437 / ISO 1167 / ISO 2505.</strong> Seri standar internasional pipa polietilena (air dan gas), uji tekanan hidrostatik, dan <em>longitudinal reversion</em>. (Rujukan Bab 14B, 14D, 19B)</li>
   <li><strong>ASTM D6869-17 &amp; ASTM D6980-17.</strong> Standar uji kadar air plastik (Karl Fischer &amp; <em>loss-on-drying</em>). (Rujukan Bab 10D, 17E)</li>
   <li><strong>ISO 22400-2:2014 &amp; ISO 22514-2 &amp; ISO 2859-1.</strong> Standar KPI manufaktur (OEE), kapabilitas proses ($C_{pk}$), dan rencana sampling penerimaan (AQL). (Rujukan Bab 1D, 6E, 18A)</li>
@@ -83,7 +83,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi tiga bahaya mekanis, termal, dan kimia utama beserta standar pengendaliannya.</p>
   <h4>Poin bahasan</h4><ul><li>Persyaratan interlock hidrolik/elektrik dan jarak aman sesuai ISO 20430:2020 (menggantikan EN 201) (ISO 20430:2020)</li><li>Pengendalian suhu permukaan barrel, purging uap panas, dan ventilasi lokal pada resin PVC/POM</li><li>Prosedur LOTO sebelum perawatan screw, heater band, atau pembersihan die</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>ISO 20430:2020 (Plastics and rubber machines — Injection moulding machines — Safety requirements); batas paparan uap dekomposisi termal.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 20430:2020 (Plastics and rubber machines: Injection moulding machines: Safety requirements); batas paparan uap dekomposisi termal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur keselamatan: (1) verifikasi dual-channel interlock pintu saat setiap pergantian shift; (2) pakai sarung tangan tahan panas dan pelindung wajah saat purging; (3) aktifkan exhaust lokal untuk POM/PVC; (4) terapkan LOTO energi listrik, hidrolik, dan pneumatik sebelum membuka guard (ISO 20430:2020).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Purging POM pada suhu di atas $230\text{°C}$ yang tertahan lama melepaskan gas formaldehida tajam sehingga operator wajib menyalakan exhaust dan menurunkan suhu ke $190\text{°C}$ sebelum flushing dengan PE. Latihan: Susun daftar periksa 5 poin keselamatan sebelum mengganti heater band zona nozzle.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada keselamatan operasi proses harian; audit K3 pabrik penuh berada di cabang K3 dan Ergonomi Industri.</p>
@@ -445,7 +445,7 @@
   <p><strong>Catatan:</strong> Menentukan batas atas–bawah parameter yang menghasilkan produk bebas cacat visual serta menghitung indeks kapabilitas dimensi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $C_p$ dan $C_{pk}$ dimensi kritis setelah uji IQ, OQ, dan PQ selesai.</p>
-  <h4>Poin bahasan</h4><ul><li>Rangkaian kualifikasi: IQ (Installation), OQ (Operational — batas parameter ekstrem), PQ (Performance — kestabilan jangka panjang) (Osswald dkk., 2008)</li><li>Ambang umum industri otomotif/medis: $C_{pk} \ge 1,33$ (stabil) atau $\ge 1,67$ (kritis) (ISO 22514-2)</li><li>Penggunaan 30–100 sampel terukur untuk estimasi awal standar deviasi</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Rangkaian kualifikasi: IQ (Installation), OQ (Operational: batas parameter ekstrem), PQ (Performance: kestabilan jangka panjang) (Osswald dkk., 2008)</li><li>Ambang umum industri otomotif/medis: $C_{pk} \ge 1,33$ (stabil) atau $\ge 1,67$ (kritis) (ISO 22514-2)</li><li>Penggunaan 30–100 sampel terukur untuk estimasi awal standar deviasi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$C_{pk} = \min\left(\frac{USL - \bar{x}}{3s},\, \frac{\bar{x} - LSL}{3s}\right)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur dimensi kritis pada minimal 30 produk dari run kontinu; (2) hitung rata-rata $\bar{x}$ dan standar deviasi sampel $s$; (3) evaluasi jarak ke USL dan LSL; (4) terapkan koreksi cetakan atau parameter bila $C_{pk} di bawah 1,33$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diameter bos target $10,00 \pm 0,10\text{ mm}$ ($LSL=9,90$, $USL=10,10$) dengan $\bar{x}=10,02\text{ mm}$ dan $s=0,020\text{ mm}$ memberi $C_{pk} = \min((10,10-10,02)/0,06,\, (10,02-9,90)/0,06) = \min(1,33,\, 2,00) = 1,33$. Latihan: Hitung $C_{pk}$ baru jika proses digeser sehingga $\bar{x}=10,00\text{ mm}$.</p>
@@ -605,7 +605,7 @@
   <h4>Tujuan</h4><p>Mendiagnosis sumber splay dari posisi goresan pada produk.</p>
   <h4>Poin bahasan</h4><ul><li>Splay kelembapan: tersebar acak sepanjang produk dengan pola huruf V mengarah ke aliran (Strong, 2006)</li><li>Splay udara terjebak/dekompresi: terkonsentrasi di dekat gate atau perubahan tebal mendadak</li><li>Splay degradasi termal: disertai perubahan warna kekuningan/cokelat dan bau menyengat</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Titik embun dryer (<em>dew point</em>, target di bawah $-30\text{°C}$ untuk PET/PA/PC); kadar air ($\text{ppm}$ atau $\text{\%}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) lakukan purge lambat ke udara — bila lelehan berbunyi mendesis atau berbuih, sumbernya kelembapan; (2) jika lelehan halus namun splay muncul dekat gate, periksa dekompresi dan kecepatan isi; (3) jika kekuningan, turunkan suhu dan cek waktu tinggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) lakukan purge lambat ke udara: bila lelehan berbunyi mendesis atau berbuih, sumbernya kelembapan; (2) jika lelehan halus namun splay muncul dekat gate, periksa dekompresi dan kecepatan isi; (3) jika kekuningan, turunkan suhu dan cek waktu tinggal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Komponen PC memperlihatkan splay di seluruh permukaan; uji purge menghasilkan bunyi letupan dan gelembung halus. Pemeriksaan dryer menemukan filter desiccant jenuh sehingga dew point naik ke $-5\text{°C}$. Latihan: Tentukan uji pembeda paling cepat antara splay lembap dan splay degradasi pada PA66.</p>
   <h4>Batas Cakupan</h4><p>Pengoperasian detail mesin pengering dibahas khusus pada Bab 10.</p>
   <h4>Keterkaitan</h4><p>Melengkapi diagnosis dekompresi di Bab 5E.</p>
@@ -618,7 +618,7 @@
   <h4>Tujuan</h4><p>Menentukan tindakan korektif tepat untuk burn mark di ujung rusuk dibanding black speck acak.</p>
   <h4>Poin bahasan</h4><ul><li>Burn mark di ujung aliran: udara terkompresi terlalu cepat dan gagal keluar lewat vent (Rosato dkk., 2000)</li><li>Black speck tersebar acak: serpihan resin gosong dari zona mati barrel, tip hot runner, atau regrind kotor</li><li>Protokol purging mekanis/kimia untuk membersihkan kerak karbon di sekrup</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Suhu pembakaran adiabatik udara terjebak; frekuensi kemunculan bintik hitam per 100 tembakan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cek lokasi noda — selalu di titik sama di akhir aliran berarti vent tersumbat atau kecepatan akhir terlalu tinggi; (2) acak di seluruh permukaan berarti kontaminasi atau degradasi barrel; (3) bersihkan vent atau jalankan purging sesuai jenis resin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cek lokasi noda: selalu di titik sama di akhir aliran berarti vent tersumbat atau kecepatan akhir terlalu tinggi; (2) acak di seluruh permukaan berarti kontaminasi atau degradasi barrel; (3) bersihkan vent atau jalankan purging sesuai jenis resin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Noda cokelat selalu muncul di ujung sirip tipis bodi sakelar PBT; menurunkan kecepatan tahap akhir dari $65\text{ mm/s}$ ke $20\text{ mm/s}$ dan membersihkan vent $0,015\text{ mm}$ melenyapkan gosong tersebut. Latihan: Sebutkan dua cara mencegah black speck saat mesin idle selama istirahat makan siang.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pembongkaran dan pembersihan sekrup dengan tungku pirolisis.</p>
   <h4>Keterkaitan</h4><p>Terkait langsung dengan ventilasi (Bab 7C) dan waktu tinggal (Bab 3D).</p>
@@ -898,7 +898,7 @@
   <h4>Tujuan</h4><p>Menjelaskan peran mandrel spiral dalam menghilangkan garis las dan fungsi air ring ganda dalam menstabilkan gelembung.</p>
   <h4>Poin bahasan</h4><ul><li>Spiral mandrel die menyebarkan lelehan secara merata mengelilingi lingkaran untuk mencegah weld line melingkar (Rauwendaal, 2014)</li><li>Air ring tunggal vs dual-lip untuk pendinginan lebih cepat dan peningkatan kestabilan gelembung</li><li>Frost line height (FLH): titik peralihan lelehan transparan ke film keruh (kristalisasi)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Tinggi garis beku FLH ($\text{mm}$); suhu udara pendingin ($\text{°C}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) amati kestabilan FLH secara visual — naik-turun menandakan fluktuasi aliran udara atau suhu; (2) pastikan celah udara air ring konsisten keliling; (3) jaga penyeimbang gusset dan collapsing frame bebas gesekan tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) amati kestabilan FLH secara visual: naik-turun menandakan fluktuasi aliran udara atau suhu; (2) pastikan celah udara air ring konsisten keliling; (3) jaga penyeimbang gusset dan collapsing frame bebas gesekan tajam.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat FLH naik terlalu tinggi akibat udara pendingin hangat di siang hari, gelembung film HDPE mulai bergetar dan menempel tidak rata (blocking) di nip roll; menurunkan suhu udara pendingin mengembalikan kestabilan dan kecepatan produksi. Latihan: Sebutkan dua cacat optik jika bibir die spiral kotor di satu sisi.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain termodinamika pendingin udara IBC (Internal Bubble Cooling) tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Mendasari perhitungan BUR dan DDR di Subbab 13B.</p>
@@ -909,7 +909,7 @@
   <p><strong>Catatan:</strong> Menghitung rasio ekspansi melintang (BUR) dan penipisan memanjang (DDR) untuk menyeimbangkan sifat mekanis film.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung BUR, DDR, dan ketebalan film target dari diameter die serta lebar layflat.</p>
-  <h4>Poin bahasan</h4><ul><li>BUR mengendalikan orientasi arah melintang (TD — Transverse Direction) (Strong, 2006)</li><li>DDR mengendalikan orientasi arah mesin (MD — Machine Direction)</li><li>Rentang tipikal: BUR $1,8$–$3,0$ untuk LDPE/LLDPE, hingga $3,5$–$4,5$ untuk HDPE (high-stalk)</li></ul>
+  <h4>Poin bahasan</h4><ul><li>BUR mengendalikan orientasi arah melintang (TD: Transverse Direction) (Strong, 2006)</li><li>DDR mengendalikan orientasi arah mesin (MD: Machine Direction)</li><li>Rentang tipikal: BUR $1,8$–$3,0$ untuk LDPE/LLDPE, hingga $3,5$–$4,5$ untuk HDPE (high-stalk)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$D_{\text{bubble}} = 2W_{\text{layflat}} / \pi$; $\text{BUR} = D_{\text{bubble}} / D_{\text{die}}$; $\text{DDR} = t_{\text{die}} / (\text{BUR} \times t_{\text{film}})$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) ukur lebar layflat ($W$) terlipat rata; (2) hitung $D_{\text{bubble}}$ lalu bagi dengan $D_{\text{die}}$ untuk BUR; (3) hitung DDR dari celah die ($t_{\text{die}}$) dan tebal film target ($t_{\text{film}}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk die $D_{\text{die}} = 200\text{ mm}$, layflat $W = 628\text{ mm}$, celah die $t_{\text{die}} = 1,5\text{ mm}$, dan tebal film $t_{\text{film}} = 0,030\text{ mm}$ ($30\,\mu\text{m}$), maka $D_{\text{bubble}} = 400\text{ mm}$, $\text{BUR} = 2,00$, dan $\text{DDR} = 1,5 / (2,00 \times 0,030) = 25,0$. Latihan: Hitung BUR baru jika layflat diperlebar menjadi $785\text{ mm}$.</p>
@@ -1108,7 +1108,7 @@
   <h4>Tujuan</h4><p>Mengidentifikasi penyebab surging di zona umpan, pelelehan, atau pengumpan.</p>
   <h4>Poin bahasan</h4><ul><li>Pelelehan tidak stabil, bridging di hopper, atau fluktuasi kecepatan tarik puller (Rauwendaal, 2014)</li><li>Suhu zona feed terlalu tinggi menyebabkan pelet menempel di sekrup sehingga aliran tersendat</li><li>Pemasangan gear pump atau kontrol close-loop tekanan kepala meredam surging mekanis</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rentang fluktuasi tekanan kepala ($\Delta P_{\text{head}} / P_{\text{avg}}$; target stabil di bawah $\pm 2\%$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat periode fluktuasi — bila tepat sama dengan satu putaran sekrup, curigai keausan flight atau temperatur tak rata; (2) periksa suhu feed throat dan kelancaran pelet jatuh; (3) stabilkan laju alir air pendingin hopper.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat periode fluktuasi: bila tepat sama dengan satu putaran sekrup, curigai keausan flight atau temperatur tak rata; (2) periksa suhu feed throat dan kelancaran pelet jatuh; (3) stabilkan laju alir air pendingin hopper.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tekanan kepala ekstruder LDPE berayun dari $140$ ke $175\text{ bar}$ setiap 45 detik akibat leher hopper memanas hingga $85\text{°C}$ yang menggumpalkan pelet; membuka katup pendingin leher hopper mengembalikan kestabilan di $156 \pm 2\text{ bar}$. Latihan: Bedakan surging akibat slip umpan dari surging akibat motor puller tersendat.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada diagnosis lini ekstrusi.</p>
   <h4>Keterkaitan</h4><p>Menggunakan pemahaman aliran zona metering dari Bab 11B dan gear pump di Bab 11D.</p>
@@ -1121,7 +1121,7 @@
   <h4>Tujuan</h4><p>Membedakan die line akibat goresan baja dari streak akibat kotoran atau degradasi resin.</p>
   <h4>Poin bahasan</h4><ul><li>Die line lurus posisi tetap: goresan mikro atau serpihan kotoran keras tersangkut di bibir die (Strong, 2006)</li><li>Die drool (beard/buildup): endapan polimer berberat molekul rendah atau aditif di luar tepi bibir die</li><li>Pembersihan bibir die hanya boleh memakai pengikis kuningan/tembaga lunak atau kayu keras (bukan baja)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Posisi angular/melintang garis cacat (tetap vs berpindah).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cek apakah garis berpindah lokasi atau tetap — tetap berarti di bibir die; (2) bersihkan dengan alat lunak tanpa menggores baja; (3) untuk die drool, cek suhu bibir die, kadar air, atau keausan sudut keluar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cek apakah garis berpindah lokasi atau tetap: tetap berarti di bibir die; (2) bersihkan dengan alat lunak tanpa menggores baja; (3) untuk die drool, cek suhu bibir die, kadar air, atau keausan sudut keluar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Muncul garis tipis transparan lurus di sepanjang pipa PE; pembersihan bibir die menggunakan spatula kuningan mengangkat serpihan kertas label yang terbawa regrind dan menghilangkan garis. Latihan: Mengapa memakai pisau baja tajam untuk membersihkan bibir die sangat dilarang?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pemolesan ulang krom die di bengkel presisi.</p>
   <h4>Keterkaitan</h4><p>Berkaitan erat dengan filtrasi screen pack di Bab 11A.</p>
