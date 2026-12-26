@@ -10,7 +10,9 @@
   <li><strong>[S1]</strong> Pemerintah Republik Indonesia. (1970). <em>Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja</em>. Jakarta: Lembaran Negara Republik Indonesia.</li>
   <li><strong>[S2]</strong> Pemerintah Republik Indonesia. (2012). <em>Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3)</em> (termasuk Lampiran II: 64, 122, dan 166 kriteria penilaian).</li>
   <li><strong>[S3]</strong> ISO. (2018). <em>ISO 45001:2018: Occupational health and safety management systems &mdash; Requirements with guidance for use</em>. Geneva: International Organization for Standardization.</li>
-  <li><strong>[S4]</strong> Kementerian Ketenagakerjaan RI. <em>Permenaker No. 26 Tahun 2014 tentang Penyelenggaraan Penilaian Penerapan SMK3</em> (Pasal 30 ayat (1): pita 0&ndash;59%, 60&ndash;84%, 85&ndash;100%); serta <em>Permenaker No. 13 Tahun 2025 tentang Panitia Pembina Keselamatan dan Kesehatan Kerja (P2K3)</em> (mencabut PER.04/MEN/1987, <code>peraturan.bpk.go.id/Details/342991/permenaker-no-13-tahun-2025</code>).</li>
+  <li><strong>[S4]</strong> Kementerian Ketenagakerjaan RI. (2014). <em>Permenaker No. 26 Tahun 2014 tentang Penyelenggaraan Penilaian Penerapan SMK3</em> (Pasal 30 ayat (1): pita 0&ndash;59%, 60&ndash;84%, 85&ndash;100%).</li>
+  <li><strong>[S5]</strong> Kementerian Ketenagakerjaan RI. (2025). <em>Permenaker No. 13 Tahun 2025 tentang Panitia Pembina Keselamatan dan Kesehatan Kerja (P2K3)</em> (mencabut PER.04/MEN/1987, <code>peraturan.bpk.go.id/Details/342991/permenaker-no-13-tahun-2025</code>).</li>
+  <li><strong>[S6]</strong> Kementerian Ketenagakerjaan RI. (2018). <em>Permenaker No. 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja</em> (acuan sektoral faktor fisika, kimia, dan pencahayaan).</li>
 </ul>
 
 <details>
@@ -44,7 +46,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengurutkan kedudukan hukum UU No. 1/1970, PP No. 50/2012, dan Permenaker terkait P2K3 serta penilaian SMK3 [S1, S2, S4].</p>
   <h4>Poin bahasan</h4>
-  <p>Di Indonesia, kewajiban hukum K3 tersusun hierarkis: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja sebagai payung utama [S1]; <strong>PP No. 50 Tahun 2012</strong> yang menjabarkan penerapan dan penilaian SMK3 [S2]; serta peraturan teknis menteri seperti <strong>Permenaker No. 26 Tahun 2014</strong> (penyelenggaraan penilaian penerapan SMK3) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 yang mencabut PER.04/MEN/1987 [S4].</p>
+  <p>Di Indonesia, kewajiban hukum K3 tersusun hierarkis: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja sebagai payung utama [S1]; <strong>PP No. 50 Tahun 2012</strong> yang menjabarkan penerapan dan penilaian SMK3 [S2]; serta peraturan teknis menteri seperti <strong>Permenaker No. 26 Tahun 2014</strong> (penyelenggaraan penilaian penerapan SMK3) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 yang mencabut PER.04/MEN/1987 [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Regulasi wajib (<em>mandatory</em>): aturan hukum pemerintah yang wajib dipatuhi dan memiliki sanksi hukum; Standar sukarela (<em>voluntary</em>): standar internasional seperti ISO 45001:2018 yang diadopsi secara bisnis.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -54,7 +56,7 @@
   <h4>Batas Cakupan</h4>
   <p>Gambaran umum regulasi nasional K3 Indonesia (status per pembaruan 2025/2026); tidak membahas hukum pidana atau litigasi kasus spesifik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan hukum utama untuk Bab 2–4 dan Bab 12 (P2K3).</p>
+  <p>Menjadi acuan hukum utama untuk Bab 2–4 dan Bab 10 (P2K3).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengutip peraturan lama yang sudah dicabut tanpa memeriksa status berlaku terkini di JDIH/BPK.</p>
   </details>
@@ -126,9 +128,9 @@
   <p><strong>Catatan:</strong> Memetakan posisi tegas Buku 62 sebagai fondasi sistem manajemen K3 Indonesia dan ISO 45001:2018.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengarahkan kebutuhan ergonomi detail, SMK3 konstruksi, dan ISO 14001 penuh ke bidang/buku yang tepat.</p>
+  <p>Pembaca mampu mengarahkan kebutuhan ergonomi detail, SMK3 konstruksi, dan ISO 14001 penuh ke bidang/buku yang tepat di luar cakupan [S1–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Buku 62 fokus pada <strong>fondasi sistem manajemen K3</strong>: UU No. 1/1970, PP No. 50/2012 (termasuk tingkatan kriteria 64/122/166), integrasi ISO 45001:2018, siklus PDCA, P2K3, audit SMK3, komitmen manajemen, dan partisipasi pekerja [S1–S4]. Buku ini <strong>tidak</strong> membahas ergonomi/beban kerja detail (<strong>Buku 66–68</strong>), SMK3 konstruksi (<strong>Bidang 10 Teknik Sipil</strong>), maupun ISO 14001 penuh (<strong>Bidang 09 Ilmu Lingkungan</strong>).</p>
+  <p>Buku 62 fokus pada <strong>fondasi sistem manajemen K3</strong>: UU No. 1/1970, PP No. 50/2012 (termasuk tingkatan kriteria 64/122/166), integrasi ISO 45001:2018, siklus PDCA, P2K3, audit SMK3, komitmen manajemen, dan partisipasi pekerja [S1–S5]. Buku ini <strong>tidak</strong> membahas ergonomi/beban kerja detail (<strong>Buku 66–68</strong>), SMK3 konstruksi (<strong>Bidang 10 Teknik Sipil</strong>), maupun ISO 14001 penuh (<strong>Bidang 09 Ilmu Lingkungan</strong>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas cakupan: pemisahan disiplin untuk menjaga kedalaman dan mencegah tumpang tindih lintas buku/bidang.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -242,7 +244,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Regulasi turunan: PP dan Permenaker yang menjabarkan detail teknis terkini atas prinsip umum undang-undang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pola baca hukum praktis: gunakan UU No. 1/1970 sebagai payung prinsip → perbarui detail pelaksanaan melalui PP/Permenaker aktif (termasuk Permenaker 13/2025 untuk P2K3) [S1, S4].</p>
+  <p>Pola baca hukum praktis: gunakan UU No. 1/1970 sebagai payung prinsip → perbarui detail pelaksanaan melalui PP/Permenaker aktif (termasuk Permenaker 13/2025 untuk P2K3) [S1, S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sanksi kurungan/denda nominal dalam teks asli tahun 1970 kerap diperdebatkan terlalu kecil di masa kini, tetapi kewajiban sistem manajemen dan reputasi bisnis tetap menuntut kepatuhan penuh [S1]. Latihan: sebutkan satu risiko bahaya tempat kerja modern yang belum tercantum rinci pada teks UU tahun 1970 (misal stres psikososial atau cobot/otomasi).</p>
   <h4>Batas Cakupan</h4>
@@ -333,7 +335,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jadwal pemantauan dasar: Harian/Mingguan (inspeksi area &amp; APAR) → Bulanan (rapat P2K3 &amp; statistik insiden) → Semesteran/Tahunan (uji lingkungan kerja, MCU, audit internal) [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil uji kebisingan yang menunjukkan angka 92 dBA di area kompresor wajib segera ditindaklanjuti pengendalian teknis/APD — bukan sekadar diarsipkan ke map laporan tahunan [S2]. Latihan: sebutkan mengapa auditor internal tidak boleh mengaudit area kerjanya sendiri.</p>
+  <p>Hasil uji kadar debu kayu di area pengamplasan yang melampaui Nilai Ambang Batas (NAB) wajib segera ditindaklanjuti pemasangan penyedot debu lokal — bukan sekadar diarsipkan ke map laporan tahunan [S2, S6]. Latihan: sebutkan mengapa auditor internal tidak boleh mengaudit area kerjanya sendiri.</p>
   <h4>Batas Cakupan</h4>
   <p>Prinsip pemantauan PP No. 50/2012.</p>
   <h4>Keterkaitan</h4>
@@ -646,7 +648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Implementasi Klausul 5.4 ISO 45001:2018.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan fungsi P2K3 di Bab 12.</p>
+  <p>Terhubung langsung dengan fungsi P2K3 di Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat prosedur kerja aman di ruang rapat ber-AC hanya oleh staf kantor tanpa pernah melibatkan operator yang melakukannya setiap hari.</p>
   </details>
@@ -686,7 +688,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Ketika rapat P2K3 dihadiri langsung ketua (pimpinan puncak) dan perwakilan operator dengan daftar aksi terpantau, P2K3 berhenti menjadi rapat formalitas dan berubah menjadi mesin penggerak K3 [S3, S4]. Latihan: sebutkan satu tanda bahwa rapat P2K3 di suatu pabrik masih berjalan pasif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ringkasan pengantar P2K3; tata cara pembentukan &amp; pelaporan lengkap dibahas pada Bab 12.</p>
+  <p>Ringkasan pengantar P2K3; tata cara pembentukan &amp; pelaporan lengkap dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 6 dan membuka Bab 7 (Perencanaan, Dukungan, dan Operasi: Klausul 6–8).</p>
   <h4>Kesalahan umum</h4>
@@ -860,7 +862,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Triangulasi bukti audit: membandingkan apa yang tertulis (dokumen), apa yang dikatakan (wawancara), dan apa yang nyata terjadi (observasi lapangan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan objektif: bila dokumen rapi tapi kondisi lapangan tidak sesuai (pekerja tidak memakai pelindung telinga di zona 92 dBA), fakta lapangan yang menentukan temuan [S3].</p>
+  <p>Aturan objektif: bila dokumen rapi tapi kondisi lapangan tidak sesuai (lampu di meja inspeksi mutu jauh lebih redup daripada standar pencahayaan minimum [S6]), fakta lapangan yang menentukan temuan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Audit internal yang jujur justru menguntungkan perusahaan karena menemukan 5 celah besar lebih dini untuk diperbaiki sebelum tim auditor sertifikasi eksternal datang [S3]. Latihan: sebutkan mengapa manajer produksi tidak boleh menjadi auditor internal untuk departemen produksinya sendiri.</p>
   <h4>Batas Cakupan</h4>
@@ -1018,7 +1020,7 @@
   <h4>Batas Cakupan</h4>
   <p>Catatan praktis kepemimpinan IMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan membuka Bab 10 (Audit SMK3, Sertifikasi, dan Persiapan Lapangan).</p>
+  <p>Menutup Bab 9 dan membuka Bab 10 (P2K3) serta Bab 11 (Audit SMK3 Eksternal dan Sertifikasi).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyewa konsultan membuatkan manual IMS generik tanpa melibatkan para pemilik proses di pabrik.</p>
   </details>
@@ -1034,7 +1036,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan kedudukan hukum P2K3 dan status terbaru PER.04/MEN/1987 yang dicabut oleh Permenaker No. 13/2025 [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <p>Pembentukan <strong>P2K3</strong> berakar pada Pasal 10 UU No. 1/1970 [S1]. Di tingkat peraturan menteri, <strong>Permenaker No. 13 Tahun 2025</strong> resmi menggantikan (mencabut) <strong>Permenaker No. PER.04/MEN/1987</strong> dalam mengatur pembentukan, susunan, dan keanggotaan P2K3 [S4].</p>
+  <p>Pembentukan <strong>P2K3</strong> berakar pada Pasal 10 UU No. 1/1970 [S1]. Di tingkat peraturan menteri, <strong>Permenaker No. 13 Tahun 2025</strong> resmi menggantikan (mencabut) <strong>Permenaker No. PER.04/MEN/1987</strong> dalam mengatur pembentukan, susunan, dan keanggotaan P2K3 [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>P2K3: wadah kerja sama pengusaha/pengurus dan pekerja/buruh untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif dalam bidang K3 [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1998,7 +2000,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menelusuri kembali setiap angka kriteria, pita skor, klausul PDCA, dan status pencabutan regulasi ke sumber resminya [S1–S4].</p>
   <h4>Poin bahasan</h4>
-  <p>Seluruh isi cetak biru ini mengacu pada empat sumber resmi terverifikasi: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja [S1], <strong>PP No. 50 Tahun 2012</strong> tentang Penerapan SMK3 (termasuk 64/122/166 kriteria) [S2], <strong>ISO 45001:2018</strong> (<em>Occupational health and safety management systems — Requirements with guidance for use</em>) [S3], serta regulasi pelaksana aktif <strong>Permenaker No. 26 Tahun 2014</strong> (pita skor 0–59%, 60–84%, 85–100% dan penghargaan) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 (mencabut PER.04/MEN/1987) [S4].</p>
+  <p>Seluruh isi cetak biru ini mengacu pada empat sumber resmi terverifikasi: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja [S1], <strong>PP No. 50 Tahun 2012</strong> tentang Penerapan SMK3 (termasuk 64/122/166 kriteria) [S2], <strong>ISO 45001:2018</strong> (<em>Occupational health and safety management systems — Requirements with guidance for use</em>) [S3], serta regulasi pelaksana aktif <strong>Permenaker No. 26 Tahun 2014</strong> (pita skor 0–59%, 60–84%, 85–100% dan penghargaan) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 (mencabut PER.04/MEN/1987) [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rujukan resmi terverifikasi: dokumen hukum negara Republik Indonesia dan standar internasional ISO.</p>
   <h4>Rumus &amp; prosedur</h4>
