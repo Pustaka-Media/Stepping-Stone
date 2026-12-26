@@ -68,7 +68,7 @@
   <p>Prosedur: (1) susun inventaris peralatan utama, (2) petakan mode kegagalan dominan tiap aset, (3) cocokkan mode kegagalan dengan gejala terukur yang paling cepat muncul, (4) jalankan pengukuran dan tinjau hasil tiap kuartal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebelum membeli sensor mahal, audit menunjukkan 70% downtime berasal dari 8 pompa proses sehingga fokus CM awal diarahkan ke 8 unit tersebut. Latihan: sebutkan urutan logis 3 tahap awal sebelum memasang alat CM. Kunci jawaban: inventaris/kekritisan aset, pemetaan mode kegagalan, lalu pemilihan teknik ukur.</p>
+  <p>Contoh: sebelum membeli sensor mahal, audit menunjukkan 70% downtime berasal dari 8 pompa proses sehingga fokus CM awal diarahkan ke 8 unit tersebut. Latihan: sebutkan urutan logis 3 tahap awal sebelum memasang alat CM. Kunci jawaban: inventaris/kekritisan aset, pemetaan mode kegagalan, lalu pemilihan teknik ukur. Perhitungan: jika 8 dari 80 pompa di pabrik adalah aset kritis Kelas A, porsinya = 8/80 × 100% = 10%. Latihan: bila 12 dari 60 aset adalah Kelas A, berapa persen porsinya? Kunci jawaban: 20%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemrograman perangkat lunak analitik atau desain sensor internal.</p>
@@ -362,7 +362,7 @@
   <p>Prosedur: (1) cek apakah aset memiliki cadangan panas/siaga yang langsung mengambil alih, (2) uji kesiapan unit cadangan secara berkala agar tidak macet saat dibutuhkan, (3) fokuskan pemantauan paling rapat pada SPOF, (4) gunakan pemantauan lebih hemat pada pasangan cadangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik punya 1 kompresor utama tunggal (SPOF &rarr; wajib CM getaran + oli + suhu) dan 2 pompa transfer bergantian (CM rute bulanan standar). Latihan: mengapa unit cadangan tetap wajib dicek berkala walau jarang berjalan? Kunci jawaban: mencegah macet karat/isolasi lembap atau gagal <em>start</em> saat unit utama rusak.</p>
+  <p>Contoh: pabrik punya 1 kompresor utama tunggal (SPOF &rarr; wajib CM getaran + oli + suhu) dan 2 pompa transfer bergantian (CM rute bulanan standar). Latihan: mengapa unit cadangan tetap wajib dicek berkala walau jarang berjalan? Kunci jawaban: mencegah macet karat/isolasi lembap atau gagal <em>start</em> saat unit utama rusak. Perhitungan: biaya pantau 1 SPOF Rp 12 juta/tahun vs 2 unit <em>duty-standby</em> (risiko turun) Rp 6 juta/tahun menghemat Rp 6 juta pada jalur bercadangan. Latihan: bila 4 unit bercadangan masing-masing hemat Rp 4 juta/tahun, berapa total penghematan? Kunci jawaban: Rp 16 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kajian diagram blok keandalan seri-paralel penuh dibahas pada rumpun Teknik Keandalan.</p>
@@ -390,7 +390,7 @@
   <p>Prosedur: (1) tarik catatan gangguan 12 bulan terakhir, (2) hitung persentase kegagalan mekanis vs elektrikal vs pelumasan, (3) pilih teknologi inti yang menutup &ge; 70% penyebab tersebut, (4) tunda teknologi tambahan sampai fondasi stabil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika 65% gangguan pabrik adalah panel listrik longgar dan sambungan kabel panas, pembelian kamera termografi lebih mendesak daripada alat ultrasonik canggih. Latihan: jika 80% gangguan motor berasal dari bantalan dan ketidakselarasan poros, teknologi apa yang paling tepat diprioritaskan? Kunci jawaban: analisis getaran (dilengkapi ultrasonik/pelumasan).</p>
+  <p>Contoh: jika 65% gangguan pabrik adalah panel listrik longgar dan sambungan kabel panas, pembelian kamera termografi lebih mendesak daripada alat ultrasonik canggih. Latihan: jika 80% gangguan motor berasal dari bantalan dan ketidakselarasan poros, teknologi apa yang paling tepat diprioritaskan? Kunci jawaban: analisis getaran (dilengkapi ultrasonik/pelumasan). Perhitungan: jika termografi menutup 65% gangguan listrik dan analisis getaran menutup 15% gangguan mekanis terpisah, total cakupan = 65% + 15% = 80%. Latihan: 55% + 25% mode gagal terpisah tertutup; berapa totalnya? Kunci jawaban: 80%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan FMEA desain produk baru.</p>
@@ -446,7 +446,7 @@
   <p>Prosedur: (1) gunakan nomor tag aset yang sama dengan CMMS, (2) cantumkan teknologi primer dan sekunder, (3) tetapkan interval hari/minggu/bulan, (4) perbarui daftar setiap ada aset baru atau pensiun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari 50 aset Kelas A &amp; B, seluruh 50 unit sudah memiliki ID, teknologi, dan interval pada daftar induk (100%). Latihan: sebutkan 3 kolom wajib minimal dalam <em>CM Master List</em>. Kunci jawaban: ID/nama aset, kelas kekritisan, dan teknologi + interval ukur.</p>
+  <p>Contoh: dari 50 aset Kelas A &amp; B, seluruh 50 unit sudah memiliki ID, teknologi, dan interval pada daftar induk (100%). Latihan: sebutkan 3 kolom wajib minimal dalam <em>CM Master List</em>. Kunci jawaban: ID/nama aset, kelas kekritisan, dan teknologi + interval ukur. Perhitungan: bila 45 dari 50 aset di <em>CM Master List</em> telah memiliki ID, teknologi, dan interval lengkap, kelengkapan = 45/50 × 100% = 90%. Latihan: jika 48 dari 50 lengkap, berapa persen? Kunci jawaban: 96%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjadi jembatan langsung ke desain rute Bab 14.</p>
@@ -481,7 +481,7 @@
   <p>Prosedur: (1) prioritaskan analisis getaran pada mesin berputar berkecepatan menengah-tinggi (umumnya &ge; 600 rpm), (2) ukur pada tiga sumbu (horizontal, vertikal, aksial) di rumah bantalan, (3) bandingkan tren nilai keseluruhan dan spektrum, (4) tindak lanjuti sesuai rekomendasi analis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pompa sentrifugal 1.500 rpm, ketidakseimbangan massa dan ketidaksejajaran poros cepat terbaca melalui kenaikan getaran pada 1× dan 2× putaran sebelum suhu meningkat. Latihan: sebutkan 3 cacat klasik mesin berputar yang paling cocok dideteksi getaran. Kunci jawaban: ketidakseimbangan, ketidaksejajaran, dan kelonggaran/kerusakan bantalan.</p>
+  <p>Contoh: pada pompa sentrifugal 1.500 rpm, ketidakseimbangan massa dan ketidaksejajaran poros cepat terbaca melalui kenaikan getaran pada 1× dan 2× putaran sebelum suhu meningkat. Latihan: sebutkan 3 cacat klasik mesin berputar yang paling cocok dideteksi getaran. Kunci jawaban: ketidakseimbangan, ketidaksejajaran, dan kelonggaran/kerusakan bantalan. Perhitungan: pada pompa 1.500 rpm, frekuensi putar dasar 1× rpm = 1.500/60 = 25 Hz dan 2× rpm = 50 Hz. Latihan: berapa Hz nilai 1× rpm dan 2× rpm untuk motor 3.000 rpm? Kunci jawaban: 50 Hz dan 100 Hz.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail spektrum FFT, perhitungan, dan pemilihan zona ISO 20816 berada penuh di Buku 33.</p>
@@ -509,7 +509,7 @@
   <p>Prosedur: (1) cek rentang kecepatan operasi mesin, (2) untuk poros sangat lambat, pertimbangkan sensor khusus frekuensi rendah atau kombinasikan dengan analisis oli &amp; ultrasonik, (3) pastikan waktu rekam sinyal cukup panjang, (4) jangan mengandalkan nilai RMS kasar saja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bantalan <em>pulley</em> konveyor 45 rpm lebih efektif dipantau lewat analisis oli/gemuk dan deteksi gesekan ultrasonik dibandingkan akselerometer standar. Latihan: mengapa sinyal getaran standar melemah pada poros lambat? Kunci jawaban: gaya dinamis dan energi tumbukan cacat per satuan waktu jauh lebih kecil.</p>
+  <p>Contoh: bantalan <em>pulley</em> konveyor 45 rpm lebih efektif dipantau lewat analisis oli/gemuk dan deteksi gesekan ultrasonik dibandingkan akselerometer standar. Latihan: mengapa sinyal getaran standar melemah pada poros lambat? Kunci jawaban: gaya dinamis dan energi tumbukan cacat per satuan waktu jauh lebih kecil. Perhitungan: untuk merekam 10 putaran penuh, poros 1.500 rpm butuh 10/(1.500/60) = 0,4 detik, sedangkan poros lambat 45 rpm butuh 10/(45/60) = 13,3 detik. Latihan: berapa detik untuk 5 putaran penuh pada poros 30 rpm? Kunci jawaban: 10,0 detik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik <em>low-frequency demodulation</em> khusus dibahas pada Buku 33.</p>
@@ -537,7 +537,7 @@
   <p>Prosedur: (1) kombinasikan getaran dengan uji oli untuk mengetahui kesehatan pelumas, (2) gunakan termografi untuk panel listrik dan isolasi panas, (3) gunakan MCSA untuk batang rotor motor patah di beban penuh, (4) hindari menganggap nilai getaran rendah = bebas risiko total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor dengan sambungan kabel kendor di kotak terminal bisa memiliki getaran rendah 1,0 mm/s tetapi memanas hingga 110 °C dan berisiko terbakar. Latihan: teknologi apa yang lebih tepat daripada getaran untuk mendeteksi kadar air dalam oli <em>gearbox</em>? Kunci jawaban: analisis oli (uji laboratorium).</p>
+  <p>Contoh: motor dengan sambungan kabel kendor di kotak terminal bisa memiliki getaran rendah 1,0 mm/s tetapi memanas hingga 110 °C dan berisiko terbakar. Latihan: teknologi apa yang lebih tepat daripada getaran untuk mendeteksi kadar air dalam oli <em>gearbox</em>? Kunci jawaban: analisis oli (uji laboratorium). Perhitungan: bila 2 dari 10 mode kegagalan motor adalah panas sambungan listrik (tak terbaca getaran), cakupan getaran tunggal = 8/10 × 100% = 80%. Latihan: jika 3 dari 10 tidak terbaca getaran, berapa persen cakupan getaran? Kunci jawaban: 70%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagnosis cacat listrik tegangan tinggi.</p>
@@ -565,10 +565,10 @@
   <p>Prosedur: (1) gunakan <em>meter</em> sederhana untuk inspeksi rutin cepat bila belum ada analis internal, (2) siapkan analis tersertifikasi atau jasa luar menggunakan <em>FFT analyzer</em> untuk aset Kelas A, (3) tandai titik ukur dengan cat/pelat tetap agar posisi ulang konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik menengah memakai operator untuk cek RMS mingguan pada 30 pompa, lalu memanggil analis spektrum hanya saat angka melewati ambang waspada. Latihan: apa kelemahan utama alat <em>vibration pen</em> sederhana? Kunci jawaban: hanya membaca angka total (RMS) tanpa memisahkan sumber frekuensi cacat.</p>
+  <p>Contoh: pabrik menengah memakai operator untuk cek RMS mingguan pada 30 pompa, lalu memanggil analis spektrum hanya saat angka melewati ambang waspada. Latihan: apa kelemahan utama alat <em>vibration pen</em> sederhana? Kunci jawaban: hanya membaca angka total (RMS) tanpa memisahkan sumber frekuensi cacat. Perhitungan: jika <em>vibration pen</em> seharga Rp 10 juta dipakai untuk 30 pompa vs <em>FFT analyzer</em> Rp 150 juta, rasio investasi alat = 1:15. Latihan: berapa persen biaya <em>vibration pen</em> Rp 15 juta dibanding <em>FFT analyzer</em> Rp 150 juta? Kunci jawaban: 10%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Persyaratan sertifikasi analis getaran rinci mengacu standar ISO 18436-2.</p>
+  <p>Persyaratan sertifikasi analis getaran rinci mengacu standar ISO 18436-2 [S6].</p>
 
   <h4>Keterkaitan</h4>
   <p>Terhubung dengan Bab 16 (model internal vs jasa luar).</p>
@@ -656,10 +656,10 @@
   <p>Prosedur: (1) prioritaskan sistem hidrolik presisi, <em>gearbox</em> kritis, dan turbin bervolume besar, (2) pertimbangkan analisis gemuk hanya pada bantalan besar kritis yang sulit diganti, (3) lewati uji oli rutin untuk mesin kecil bervolume oli sangat sedikit (&lt; 2 L) kecuali untuk audit berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>gearbox</em> utama bervolume 400 L diuji tiap triwulan untuk mencegah penggantian oli prematur sekaligus mendeteksi keausan gigi dini. Latihan: mengapa sistem hidrolik tekanan tinggi sangat cocok dipantau dengan analisis oli? Kunci jawaban: celah katup sangat sempit sehingga sangat peka terhadap partikel halus dan perubahan viskositas.</p>
+  <p>Contoh: <em>gearbox</em> utama bervolume 400 L diuji tiap triwulan untuk mencegah penggantian oli prematur sekaligus mendeteksi keausan gigi dini. Latihan: mengapa sistem hidrolik tekanan tinggi sangat cocok dipantau dengan analisis oli? Kunci jawaban: celah katup sangat sempit sehingga sangat peka terhadap partikel halus dan perubahan viskositas. Perhitungan: tangki 400 L dengan oli Rp 100.000/L bernilai Rp 40 juta; uji lab 4×/tahun @ Rp 1 juta = Rp 4 juta/tahun (10% nilai isi oli). Latihan: bila nilai oli Rp 50 juta dan biaya uji Rp 4 juta/tahun, berapa persen rasionya? Kunci jawaban: 8%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Detail standar pengambilan sampel dan target kebersihan ISO 4406 dibahas juga pada Buku 29.</p>
+  <p>Detail standar pengambilan sampel dan target kebersihan ISO 4406 [S7] dibahas juga pada Buku 29.</p>
 
   <h4>Keterkaitan</h4>
   <p>Diterapkan pada pemilihan aset Bab 10–12.</p>
@@ -740,7 +740,7 @@
   <p>Prosedur: (1) tetapkan paket uji standar per jenis mesin (tidak semua butuh uji mahal yang sama), (2) negosiasikan waktu lapor lab maksimal 3–5 hari kerja, (3) siapkan alur eskalasi telepon langsung untuk hasil tingkat kritis, (4) arsipkan semua laporan secara digital.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji rutin bulanan 20 unit dikirim ke lab luar, sementara tes retak air sederhana (<em>crackle test</em>) dipakai di bengkel untuk cek cepat tangki basah. Latihan: sebutkan 1 keunggulan lab terakreditasi dibanding alat uji cepat lapangan. Kunci jawaban: mampu membaca jenis elemen logam aus (Fe, Cu, Cr) dan oksidasi secara kuantitatif dan presisi.</p>
+  <p>Contoh: uji rutin bulanan 20 unit dikirim ke lab luar, sementara tes retak air sederhana (<em>crackle test</em>) dipakai di bengkel untuk cek cepat tangki basah. Latihan: sebutkan 1 keunggulan lab terakreditasi dibanding alat uji cepat lapangan. Kunci jawaban: mampu membaca jenis elemen logam aus (Fe, Cu, Cr) dan oksidasi secara kuantitatif dan presisi. Perhitungan: untuk 20 unit × 4 uji/tahun = 80 sampel, waktu lapor lab 4 hari kerja dibanding hasil cepat lapangan langsung (0 hari) memberi jeda evaluasi 4 hari. Latihan: jika biaya lab Rp 750.000/sampel untuk 40 sampel/tahun, berapa anggaran tahunannya? Kunci jawaban: Rp 30 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar kompetensi analis pelumas lapangan mengacu pada ISO 18436-4 [S4].</p>
@@ -803,7 +803,7 @@
   <p>Prosedur: (1) gunakan selotip listrik hitam buram (<em>ε</em> ≈ 0,95) sebagai titik acuan pada logam mengilap bila aman dijangkau, (2) atur nilai <em>ε</em> kamera sesuai material, (3) hindari sudut pandang terlalu miring, (4) periksa apakah titik panas adalah pantulan lampu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pipa tembaga mengilap (<em>ε</em> ≈ 0,07) dapat terlihat dingin padahal panas; menempelkan pita hitam acuan (saat aman/mati) mengembalikan pembacaan akurat. Latihan: mengapa kamera termal tidak bisa langsung mengukur suhu melalui jendela kaca biasa? Kunci jawaban: kaca memblokir radiasi inframerah dan memantulkan panas ruangan.</p>
+  <p>Contoh: pipa tembaga mengilap (<em>ε</em> ≈ 0,07) dapat terlihat dingin padahal panas; menempelkan pita hitam acuan (saat aman/mati) mengembalikan pembacaan akurat. Latihan: mengapa kamera termal tidak bisa langsung mengukur suhu melalui jendela kaca biasa? Kunci jawaban: kaca memblokir radiasi inframerah dan memantulkan panas ruangan. Perhitungan: pipa tembaga terbaca 38 °C pada <em>ε</em> salah vs suhu sebenarnya 74 °C setelah ditempel pita hitam (<em>ε</em> = 0,95) menimbulkan selisih kesalahan 74 − 38 = 36 °C. Latihan: terbaca 45 °C vs aktual 70 °C; berapa °C kesalahannya? Kunci jawaban: 25 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prosedur kalibrasi optik laboratorium mengikuti pedoman rinci [S3].</p>
@@ -831,7 +831,7 @@
   <p>Prosedur: (1) buka pintu panel hanya dengan izin kerja listrik dan APD busur api (<em>arc flash</em>) bila belum ada <em>IR window</em>, (2) pindai seluruh pemutus arus, kontaktor, dan sambungan busbar, (3) catat arus beban saat pengambilan gambar, (4) jadwalkan perbaikan saat pemadaman terencana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: survei termografi tahunan pada 40 panel menemukan 3 sambungan longgar yang berpotensi memicu kebakaran sebelum terjadi gangguan listrik. Latihan: sebutkan 1 keuntungan memasang <em>IR window</em> pada panel tegangan menengah. Kunci jawaban: inspeksi dapat dilakukan cepat tanpa membuka pintu sehingga menurunkan risiko paparan busur api.</p>
+  <p>Contoh: survei termografi tahunan pada 40 panel menemukan 3 sambungan longgar yang berpotensi memicu kebakaran sebelum terjadi gangguan listrik. Latihan: sebutkan 1 keuntungan memasang <em>IR window</em> pada panel tegangan menengah. Kunci jawaban: inspeksi dapat dilakukan cepat tanpa membuka pintu sehingga menurunkan risiko paparan busur api. Perhitungan: inspeksi 40 panel melalui <em>IR window</em> @ 2 menit = 80 menit vs membuka pintu ber-APD penuh @ 12 menit = 480 menit, menghemat 400 menit (83,3%). Latihan: 20 panel × (10 − 2) menit = berapa menit dihemat? Kunci jawaban: 160 menit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar keselamatan kerja listrik bertegangan mengikuti regulasi K3 kelistrikan.</p>
@@ -887,7 +887,7 @@
   <p>Prosedur: (1) tentukan objek terkecil dan jarak aman inspeksi terjauh, (2) pilih kamera beresolusi memadai (umumnya minimal 160×120 untuk dasar, 320×240+ untuk industri rutin), (3) pastikan kamera memiliki fokus yang baik dan fitur gabung foto visual, (4) jadwalkan kalibrasi berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kamera termal saku murah memadai untuk cek pipa jarak 1 m, tetapi kurang akurat untuk terminal kecil di langit-langit setinggi 6 m. Latihan: sebutkan 2 spesifikasi utama saat memilih kamera termografi industri. Kunci jawaban: resolusi detektor (piksel) dan rentang suhu/sensitivitas termal.</p>
+  <p>Contoh: kamera termal saku murah memadai untuk cek pipa jarak 1 m, tetapi kurang akurat untuk terminal kecil di langit-langit setinggi 6 m. Latihan: sebutkan 2 spesifikasi utama saat memilih kamera termografi industri. Kunci jawaban: resolusi detektor (piksel) dan rentang suhu/sensitivitas termal. Perhitungan: kamera dengan rasio jarak-ke-titik 120:1 pada jarak 6 m memiliki diameter titik ukur 6.000/120 = 50 mm. Latihan: pada jarak 3 m dengan rasio yang sama, berapa mm diameter titik ukurnya? Kunci jawaban: 25 mm.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak merekomendasikan merek dagang spesifik.</p>
@@ -922,7 +922,7 @@
   <p>Prosedur: (1) gunakan mode udara (<em>airborne</em>) untuk kebocoran gas/udara dan listrik, (2) gunakan probe kontak (<em>structure-borne</em>) untuk bantalan dan <em>steam trap</em>, (3) simpan nilai dasar dB tiap aset, (4) bandingkan perubahan terhadap titik referensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suara desis kecil kebocoran udara tekan yang tenggelam oleh suara mesin 90 dBA tetap tertangkap jernih lewat pemindai ultrasonik. Latihan: mengapa sinyal ultrasonik mudah digunakan untuk melacak lokasi tepat sumber bocor? Kunci jawaban: gelombangnya sangat terarah dan cepat melemah menjauhi sumber.</p>
+  <p>Contoh: suara desis kecil kebocoran udara tekan yang tenggelam oleh suara mesin 90 dBA tetap tertangkap jernih lewat pemindai ultrasonik. Latihan: mengapa sinyal ultrasonik mudah digunakan untuk melacak lokasi tepat sumber bocor? Kunci jawaban: gelombangnya sangat terarah dan cepat melemah menjauhi sumber. Perhitungan: frekuensi ultrasonik standar 40 kHz berada 40 − 20 = 20 kHz di atas batas atas pendengaran manusia (20 kHz). Latihan: berapa kHz di atas ambang dengar untuk sinyal 38 kHz? Kunci jawaban: 18 kHz.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian las ultrasonik ketebalan pelat (NDT UT).</p>
@@ -1069,7 +1069,7 @@
   <p>Prosedur: (1) pasang tang arus di kabel fasa dalam panel MCC dengan izin kerja listrik, (2) pastikan motor bekerja pada beban stabil (&ge; 60%–70% disarankan agar sinyal cacat jelas), (3) rekam sinyal arus cukup lama untuk resolusi frekuensi, (4) evaluasi tren antarwaktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor pompa selam di kedalaman sumur 40 m tidak bisa dipasang alat getaran genggam sehingga MCSA menjadi satu-satunya cara praktis memantau batang rotornya. Latihan: sebutkan 1 keunggulan lokasi pengukuran MCSA dibanding getaran. Kunci jawaban: pengukuran dilakukan dari panel MCC tanpa mendekati lokasi mesin yang berbahaya/terendam.</p>
+  <p>Contoh: motor kipas cerobong panas bersuhu sekitar 80 °C tidak aman disentuh alat getaran genggam saat operasi sehingga MCSA dari panel MCC menjadi cara praktis memantau batang rotornya. Latihan: sebutkan 1 keunggulan lokasi pengukuran MCSA dibanding getaran. Kunci jawaban: pengukuran dilakukan dari panel MCC tanpa mendekati lokasi mesin yang berbahaya/terendam. Perhitungan: motor berating 120 A yang bekerja pada arus 85 A saat uji MCSA berada pada beban 85/120 × 100% = 70,8% (lulus syarat &ge; 60%–70%). Latihan: bila arus aktual 90 A dari rating 120 A, berapa persen bebannya? Kunci jawaban: 75%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemrosesan matematika transformasi spektrum arus mendalam tidak dibahas di buku ini.</p>
@@ -1097,7 +1097,7 @@
   <p>Prosedur: (1) terapkan MCSA rutin pada motor daya besar (&ge; 75 kW atau motor kritis tegangan menengah), (2) bandingkan hasil dengan kondisi awal motor sehat, (3) jadwalkan pengujian listrik statis lanjutan bila ditemukan indikasi serius, (4) evaluasi jadwal perbaikan saat <em>turnaround</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deteksi dini 1 batang rotor retak pada motor kompresor besar memungkinkan pemesanan rotor pengganti sebelum motor terbakar saat <em>start-up</em> berikutnya. Latihan: cacat motor internal apa yang lebih spesifik dideteksi MCSA dibandingkan termografi luar? Kunci jawaban: batang rotor patah/retak atau eksentrisitas celah udara.</p>
+  <p>Contoh: deteksi dini 1 batang rotor retak pada motor kompresor besar memungkinkan pemesanan rotor pengganti sebelum motor terbakar saat <em>start-up</em> berikutnya. Latihan: cacat motor internal apa yang lebih spesifik dideteksi MCSA dibandingkan termografi luar? Kunci jawaban: batang rotor patah/retak atau eksentrisitas celah udara. Perhitungan: jika 1 motor MV (risiko mati mendadak Rp 500 juta) dipantau MCSA Rp 15 juta/tahun, rasio biaya terhadap risiko = 15/500 × 100% = 3%. Latihan: biaya Rp 20 juta dan risiko Rp 400 juta; berapa persen rasionya? Kunci jawaban: 5%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Masalah isolasi belitan tahap awal tetap memerlukan uji statis/ESA lengkap.</p>
@@ -1300,7 +1300,7 @@
   <p>Prosedur: (1) periksa secara berkala apakah angka sensor berubah wajar saat mesin hidup/mati, (2) cocokkan nilai sensor panel dengan alat ukur genggam terkalibrasi saat anomali muncul, (3) bersihkan pipa impuls pengukur tekanan dari endapan, (4) masukkan instrumen kritis ke jadwal kalibrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: alarm suhu bantalan tinggi di ruang kontrol ternyata berasal dari kabel RTD kendor setelah dicek ulang memakai termometer inframerah terkalibrasi. Latihan: apa langkah pertama sebelum membongkar pompa karena angka debit panel mendadak turun 30%? Kunci jawaban: verifikasi validitas sensor aliran dan posisi katup.</p>
+  <p>Contoh: alarm suhu bantalan tinggi di ruang kontrol ternyata berasal dari kabel RTD kendor setelah dicek ulang memakai termometer inframerah terkalibrasi. Latihan: apa langkah pertama sebelum membongkar pompa karena angka debit panel mendadak turun 30%? Kunci jawaban: verifikasi validitas sensor aliran dan posisi katup. Perhitungan: RTD panel terbaca 85 °C sedangkan termometer terkalibrasi membaca 68 °C menunjukkan galat <em>drift</em> +17 °C (25% relatif terhadap 68 °C). Latihan: panel 50 °C vs acuan 40 °C; berapa °C dan berapa persen galatnya? Kunci jawaban: +10 °C (25%).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur kalibrasi metrologi laboratorium.</p>
@@ -1391,7 +1391,7 @@
   <p>Prosedur: (1) pastikan titik ukur getaran di rumah bantalan pompa dan motor tetap bertanda jelas, (2) pantau tekanan isap-buang untuk gejala kavitasi, (3) gunakan analisis oli pada pompa pelumas bak besar, (4) pantau kebocoran segel secara visual harian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pompa proses 75 kW yang mengalami 2 kali kavitasi setahun terbantu dengan menggabungkan pemantauan tekanan isap harian (mendeteksi <em>strainer</em> tersumbat) dan getaran bulanan. Latihan: sebutkan teknologi utama untuk mendeteksi penurunan efisiensi akibat impeler pompa aus. Kunci jawaban: <em>performance monitoring</em> (head vs debit/arus).</p>
+  <p>Contoh: pompa proses 75 kW yang mengalami 2 kali kavitasi setahun terbantu dengan menggabungkan pemantauan tekanan isap harian (mendeteksi <em>strainer</em> tersumbat) dan getaran bulanan. Latihan: sebutkan teknologi utama untuk mendeteksi penurunan efisiensi akibat impeler pompa aus. Kunci jawaban: <em>performance monitoring</em> (head vs debit/arus). Perhitungan: bila erosi impeler menurunkan <em>head</em> pompa dari 50 m menjadi 44 m, penurunan = (50−44)/50 × 100% = 12%. Latihan: jika arus naik dari 60 A ke 69 A untuk debit sama, berapa persen kenaikan arusnya? Kunci jawaban: 15%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail perbaikan akar masalah pompa dibahas penuh pada Buku 29.</p>
@@ -1419,7 +1419,7 @@
   <p>Prosedur: (1) pindahkan titik pantau ke panel listrik MCC (arus, tegangan, MCSA), (2) pantau laju pemompaan terhadap tinggi muka air sumur, (3) jadwalkan uji tahanan isolasi kabel/motor saat pemeliharaan berhenti, (4) evaluasi sensor permanen bila pompa sangat kritis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor pompa air limbah bawah tanah dipantau lewat MCSA tiap 3 bulan dan arus operasi harian sehingga teknisi tidak perlu sering masuk ruang terbatas berisiko gas. Latihan: mengapa <em>vibration pen</em> genggam tidak dapat dipakai pada pompa selam yang sedang bekerja? Kunci jawaban: bodi pompa terendam di dalam sumur sehingga tidak bisa disentuh langsung.</p>
+  <p>Contoh: motor pompa air limbah bawah tanah dipantau lewat MCSA tiap 3 bulan dan arus operasi harian sehingga teknisi tidak perlu sering masuk ruang terbatas berisiko gas. Latihan: mengapa <em>vibration pen</em> genggam tidak dapat dipakai pada pompa selam yang sedang bekerja? Kunci jawaban: bodi pompa terendam di dalam sumur sehingga tidak bisa disentuh langsung. Perhitungan: jasa MCSA 4×/tahun @ Rp 4 juta = Rp 16 juta/tahun dibanding sensor getaran terendam permanen Rp 80 juta (umur 5 tahun &rarr; Rp 16 juta/tahun + kabel); titik impasnya sekitar 5 tahun. Latihan: bila MCSA 2×/tahun @ Rp 4 juta, berapa biaya tahunannya? Kunci jawaban: Rp 8 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prosedur masuk ruang terbatas (<em>confined space</em>) mengikuti standar K3.</p>
@@ -1447,7 +1447,7 @@
   <p>Prosedur: (1) kelompokkan motor menurut daya, tegangan, dan kekritisan produksi, (2) pasang paket getaran + termografi untuk motor produksi umum, (3) tambahkan MCSA dan pemantauan suhu belitan untuk motor MV, (4) gunakan RTF atau cek operator untuk motor kecil murah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor MV 500 kW tanpa cadangan memakai getaran + MCSA + termografi terminal + oli bantalan luncur, sedangkan motor konveyor kecil 3 kW cukup dicek visual/suara. Latihan: sebutkan 2 teknologi utama untuk motor listrik standar di luar analisis getaran. Kunci jawaban: termografi inframerah (panel/terminal) dan MCSA (atau uji isolasi saat mati).</p>
+  <p>Contoh: motor MV 500 kW tanpa cadangan memakai getaran + MCSA + termografi terminal + oli bantalan luncur, sedangkan motor konveyor kecil 3 kW cukup dicek visual/suara. Latihan: sebutkan 2 teknologi utama untuk motor listrik standar di luar analisis getaran. Kunci jawaban: termografi inframerah (panel/terminal) dan MCSA (atau uji isolasi saat mati). Perhitungan: dari 40 motor pabrik, 6 unit berdaya &ge; 100 kW (6/40 × 100% = 15%) diprioritaskan mendapat paket multi-teknologi penuh. Latihan: jika 8 dari 40 motor berdaya &ge; 100 kW, berapa persen porsinya? Kunci jawaban: 20%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup desain ulang belitan motor.</p>
@@ -1475,7 +1475,7 @@
   <p>Prosedur: (1) gabungkan motor dan pompa sebagai satu pasangan peralatan pada daftar rute CMMS, (2) rekam data getaran dan suhu pada sesi operasi stabil yang sama, (3) laporkan satu status kesehatan gabungan (Normal/Waspada/Bahaya), (4) kirim satu rekomendasi perbaikan terpadu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penggabungan rute memangkas waktu jalan kaki teknisi hingga 30% dibanding rute motor terpisah dari rute pompa. Latihan: mengapa pengambilan data motor dan pompa sebaiknya dilakukan saat kondisi beban yang sama? Kunci jawaban: agar pembacaan getaran dan interaksi kopling mencerminkan kondisi operasi yang konsisten.</p>
+  <p>Contoh: penggabungan rute memangkas waktu jalan kaki teknisi hingga 30% dibanding rute motor terpisah dari rute pompa. Latihan: mengapa pengambilan data motor dan pompa sebaiknya dilakukan saat kondisi beban yang sama? Kunci jawaban: agar pembacaan getaran dan interaksi kopling mencerminkan kondisi operasi yang konsisten. Perhitungan: menyatukan rute motor dan pompa memangkas durasi kunjungan dari 100 menit menjadi 70 menit, menghemat 30 menit (30%). Latihan: dari 80 menit menjadi 60 menit, berapa persen penghematannya? Kunci jawaban: 25%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mendukung efisiensi rute Bab 14.</p>
@@ -1503,7 +1503,7 @@
   <p>Prosedur: (1) cek kelas kekritisan (Bab 3), (2) cek akses langsung saat operasi, (3) identifikasi jenis bantalan (oli vs gemuk) dan apakah berdaya MV, (4) kunci pilihan di <em>CM Master List</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pompa proses Kelas A, akses mudah, bantalan oli, motor 110 kW &rarr; paket: getaran bulanan + oli triwulanan + termografi panel + pantau tekanan harian. Latihan: motor 15 kW, Kelas C, cadangan tersedia; paket apa yang paling ekonomis? Kunci jawaban: inspeksi visual operator/skrining dasar (tidak perlu paket lengkap mahal).</p>
+  <p>Contoh: pompa proses Kelas A, akses mudah, bantalan oli, motor 110 kW &rarr; paket: getaran bulanan + oli triwulanan + termografi panel + pantau tekanan harian. Latihan: motor 15 kW, Kelas C, cadangan tersedia; paket apa yang paling ekonomis? Kunci jawaban: inspeksi visual operator/skrining dasar (tidak perlu paket lengkap mahal). Perhitungan: paket CM pompa Kelas A (Rp 12 juta/tahun) vs Kelas C visual operator (Rp 1 juta/tahun) berbeda Rp 11 juta/unit/tahun. Latihan: untuk 10 pompa Kelas C, berapa total penghematan dibanding memaksakan paket Kelas A? Kunci jawaban: Rp 110 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup pembahasan pompa &amp; motor sebelum beralih ke <em>gearbox</em> dan kompresor.</p>
@@ -1563,10 +1563,10 @@
   <p>Semakin rendah rpm poros keluaran, semakin besar ketergantungan pada analisis oli dan pemeriksaan visual gigi (borescope) saat berhenti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) ukur getaran pada poros masukan yang masih berputar cepat (mis. 1.500 rpm), (2) gunakan probe ultrasonik pada rumah bantalan keluaran yang lambat, (3) jaga rutin uji oli bersih ISO 4406, (4) lakukan inspeksi visual gigi melalui tutup inspeksi tiap tahun.</p>
+  <p>Prosedur: (1) ukur getaran pada poros masukan yang masih berputar cepat (mis. 1.500 rpm), (2) gunakan probe ultrasonik pada rumah bantalan keluaran yang lambat, (3) jaga rutin uji oli bersih ISO 4406 [S7], (4) lakukan inspeksi visual gigi melalui tutup inspeksi tiap tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>gearbox</em> pengaduk dengan poros keluaran 30 rpm dipantau utama lewat oli triwulanan + ultrasonik bulanan + borescope tahunan. Latihan: poros mana pada <em>gearbox</em> penurun kecepatan yang paling mudah dibaca alat getaran standar? Kunci jawaban: poros masukan (input shaft) karena berputar lebih cepat.</p>
+  <p>Contoh: <em>gearbox</em> pengaduk dengan poros keluaran 30 rpm dipantau utama lewat oli triwulanan + ultrasonik bulanan + borescope tahunan. Latihan: poros mana pada <em>gearbox</em> penurun kecepatan yang paling mudah dibaca alat getaran standar? Kunci jawaban: poros masukan (input shaft) karena berputar lebih cepat. Perhitungan: <em>gearbox</em> dengan poros masukan 1.500 rpm dan poros keluaran 30 rpm memiliki rasio reduksi 1.500/30 = 50:1. Latihan: jika input 1.500 rpm dan output 50 rpm, berapa rasio reduksinya? Kunci jawaban: 30:1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penggunaan borescope memerlukan penghentian dan isolasi mesin.</p>
@@ -1594,7 +1594,7 @@
   <p>Prosedur: (1) jadwalkan uji oli berkala guna memantau viskositas, TAN, dan kontaminasi air, (2) pantau suhu udara keluar dan beda tekanan separator (<em>performance</em>), (3) lakukan getaran rutin pada bantalan penggerak, (4) adakan survei ultrasonik kebocoran jaringan pipa udara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kenaikan suhu buang kompresor dari 85 °C ke 98 °C mendorong pengecekan <em>oil cooler</em> sebelum unit mengalami <em>trip</em> otomatis saat jam sibuk. Latihan: sebutkan 2 teknologi paling berdampak bagi keandalan sekaligus penghematan energi kompresor sekrup. Kunci jawaban: analisis oli + <em>performance monitoring</em> (dan ultrasonik untuk kebocoran pipa).</p>
+  <p>Contoh: kenaikan suhu buang kompresor dari 85 °C ke 98 °C mendorong pengecekan <em>oil cooler</em> sebelum unit mengalami <em>trip</em> otomatis saat jam sibuk. Latihan: sebutkan 2 teknologi paling berdampak bagi keandalan sekaligus penghematan energi kompresor sekrup. Kunci jawaban: analisis oli + <em>performance monitoring</em> (dan ultrasonik untuk kebocoran pipa). Perhitungan: kenaikan suhu buang kompresor dari 85 °C ke 98 °C berarti naik (98−85)/85 × 100% = 15,3% (+13 °C). Latihan: jika naik dari 80 °C ke 92 °C, berapa °C dan berapa persen kenaikannya? Kunci jawaban: +12 °C (15%).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Desain sistem pengering udara (<em>air dryer</em>) tidak dibahas rinci.</p>
@@ -1650,7 +1650,7 @@
   <p>Prosedur: (1) periksa volume oli dan kemudahan akses titik sampling, (2) verifikasi kecepatan poros untuk menyesuaikan metode getaran, (3) tentukan frekuensi rute (oli triwulanan, getaran bulanan, termografi/suhu bulanan-triwulanan), (4) simpan ke <em>CM Master List</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>gearbox</em> 250 L Kelas A dipilih memakai oli triwulanan, getaran poros input bulanan, dan termografi bantal blok tiap bulan. Latihan: jika kompresor torak menunjukkan lonjakan suhu di salah satu katup, teknologi konfirmasi cepat apa yang disarankan? Kunci jawaban: ultrasonik kontak (cek aliran balik gas).</p>
+  <p>Contoh: <em>gearbox</em> 250 L Kelas A dipilih memakai oli triwulanan, getaran poros input bulanan, dan termografi bantal blok tiap bulan. Latihan: jika kompresor torak menunjukkan lonjakan suhu di salah satu katup, teknologi konfirmasi cepat apa yang disarankan? Kunci jawaban: ultrasonik kontak (cek aliran balik gas). Perhitungan: jika uji oli 4×/tahun @ Rp 1 juta (Rp 4 juta) ditambah getaran 12×/tahun @ Rp 0,5 juta (Rp 6 juta), total biaya CM <em>gearbox</em> = Rp 10 juta/tahun. Latihan: 2 uji oli @ Rp 1,2 juta + 6 getaran @ Rp 0,5 juta = berapa per tahun? Kunci jawaban: Rp 5,4 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 11 sebelum beralih ke kipas (<em>fan</em>) dan <em>belt conveyor</em>.</p>
@@ -1685,7 +1685,7 @@
   <p>Prosedur: (1) ukur getaran di rumah bantalan sisi penggerak dan sisi beban, (2) periksa suhu sabuk dan kelurusan puli memakai termografi/laser, (3) jadwalkan pembersihan impeler berbasis tren getaran (bukan menunggu rusak), (4) gunakan sensor tetap bila kipas di posisi panas/tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tren getaran kipas exhaust naik perlahan tiap bulan akibat kerak debu; pembersihan impeler terencana mengembalikan getaran dari 5,5 mm/s ke 1,6 mm/s. Latihan: masalah utama apa yang paling sering muncul pada kipas di jalur udara berdebu? Kunci jawaban: ketidakseimbangan (<em>unbalance</em>) akibat penumpukan debu tidak merata di bilah.</p>
+  <p>Contoh: tren getaran kipas exhaust naik perlahan tiap bulan akibat kerak debu; pembersihan impeler terencana mengembalikan getaran dari 5,5 mm/s ke 1,6 mm/s. Latihan: masalah utama apa yang paling sering muncul pada kipas di jalur udara berdebu? Kunci jawaban: ketidakseimbangan (<em>unbalance</em>) akibat penumpukan debu tidak merata di bilah. Perhitungan: pembersihan impeler menurunkan getaran kipas dari 5,5 mm/s menjadi 1,6 mm/s, reduksi (5,5−1,6)/5,5 × 100% = 70,9%. Latihan: dari 4,0 mm/s ke 1,2 mm/s, berapa persen penurunannya? Kunci jawaban: 70%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prosedur penyeimbangan lapangan merujuk Buku 38.</p>
@@ -1713,7 +1713,7 @@
   <p>Prosedur: (1) fokuskan CM lengkap (getaran + oli) pada motor, <em>gearbox</em>, dan bantalan <em>head/tail pulley</em>, (2) lakukan jalan inspeksi cepat dengan kamera termal atau ultrasonik untuk menemukan rol macet yang memanas (risiko kebakaran sabuk), (3) laporkan lokasi nomor rangka rol untuk penggantian saat berhenti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu survei termografi sepanjang konveyor 200 m menemukan 2 rol pengembalian bersuhu 95 °C (rol lain 35 °C) yang macet sebelum memotong sabuk karet. Latihan: mengapa rol konveyor yang macet berbahaya selain mempercepat keausan? Kunci jawaban: gesekan panas pada sabuk karet berpotensi memicu kebakaran.</p>
+  <p>Contoh: satu survei termografi sepanjang konveyor 200 m menemukan 2 rol pengembalian bersuhu 95 °C (rol lain 35 °C) yang macet sebelum memotong sabuk karet. Latihan: mengapa rol konveyor yang macet berbahaya selain mempercepat keausan? Kunci jawaban: gesekan panas pada sabuk karet berpotensi memicu kebakaran. Perhitungan: inspeksi termografi 200 m menemukan 2 rol panas dari 200 rol (1% rol bermasalah) dengan biaya survei jauh di bawah bongkar manual. Latihan: bila 3 rol panas dari 150 rol, berapa persen rol terdeteksi bermasalah? Kunci jawaban: 2%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perbaikan fisik tumpahan material dan penyelarasan sabuk dibahas pada Buku 29.</p>
@@ -1769,7 +1769,7 @@
   <p>Prosedur: (1) pindai sabuk yang sedang berjalan dengan kamera termal dari luar pelindung jala, (2) periksa serbuk karet hitam di lantai (tanda awal aus/tidak sejajar), (3) jadwalkan pengecekan tegangan saat berhenti, (4) evaluasi lampu stroboskop untuk inspeksi rantai/kopling saat hidup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu sabuk terluar 68 °C dibanding dua sabuk lainnya 48 °C menandakan ketegangan tidak seimbang yang segera diperbaiki sebelum putus. Latihan: tanda visual murah apa di lantai bawah konveyor yang menandakan masalah penyelarasan V-belt? Kunci jawaban: tumpukan serbuk karet hitam halus hasil kikisan sabuk.</p>
+  <p>Contoh: suhu sabuk terluar 68 °C dibanding dua sabuk lainnya 48 °C menandakan ketegangan tidak seimbang yang segera diperbaiki sebelum putus. Latihan: tanda visual murah apa di lantai bawah konveyor yang menandakan masalah penyelarasan V-belt? Kunci jawaban: tumpukan serbuk karet hitam halus hasil kikisan sabuk. Perhitungan: suhu sabuk terluar 68 °C dibanding sabuk lain 48 °C menghasilkan Δ<em>T</em> = 20 °C (melewati ambang praktis 10 °C). Latihan: jika 62 °C vs 47 °C, berapa Δ<em>T</em> dan statusnya? Kunci jawaban: 15 °C (melewati ambang 10 °C).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail perbaikan alignment puli berada di Buku 38.</p>
@@ -1797,7 +1797,7 @@
   <p>Prosedur: (1) pompa = getaran + <em>performance</em>, (2) motor = getaran + termografi (+ MCSA untuk MV), (3) <em>gearbox</em> = oli + getaran (+ ultrasonik bila lambat), (4) kompresor = oli + <em>performance</em>/termografi, (5) <em>fan</em> = getaran + termografi/ultrasonik, (6) konveyor = getaran/oli penggerak + termografi jalur rol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik baru dengan 10 pompa, 2 <em>gearbox</em>, dan 1 konveyor langsung dapat menyusun kebutuhan alat/jasa awal tanpa menebak-nebak. Latihan: sebutkan pasangan teknologi primer dan sekunder paling tepat untuk <em>gearbox</em> kritis. Kunci jawaban: analisis oli dan analisis getaran.</p>
+  <p>Contoh: pabrik baru dengan 10 pompa, 2 <em>gearbox</em>, dan 1 konveyor langsung dapat menyusun kebutuhan alat/jasa awal tanpa menebak-nebak. Latihan: sebutkan pasangan teknologi primer dan sekunder paling tepat untuk <em>gearbox</em> kritis. Kunci jawaban: analisis oli dan analisis getaran. Perhitungan: 10 pompa + 2 <em>gearbox</em> + 1 konveyor = 13 aset utama yang membutuhkan minimal 13 × 2 = 26 pasangan teknologi primer-sekunder pada daftar induk. Latihan: untuk 8 aset dengan masing-masing 2 teknologi, berapa total penugasan teknologi? Kunci jawaban: 16 penugasan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Matriks adalah panduan awal; tetap sesuaikan dengan histori kegagalan spesifik lokasi (Bab 3/C).</p>
@@ -1832,7 +1832,7 @@
   <p>Prosedur: (1) tetapkan teknologi pemicu skrining cepat, (2) tentukan teknologi konfirmasi bila ambang waspada dilewati, (3) jangan membongkar aset mahal hanya berdasarkan satu angka sensor tunggal yang belum dicek ulang, (4) catat semua bukti pada satu tiket rekomendasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu bantalan naik 15 °C dikonfirmasi ulang dengan getaran (normal) dan cek termometer kontak ternyata hanya akibat sensor panel bergeser; pembongkaran sia-sia berhasil dihindari. Latihan: mengapa konfirmasi silang dengan teknologi kedua sangat penting sebelum menghentikan lini produksi utama? Kunci jawaban: menurunkan risiko alarm palsu dan biaya berhenti produksi yang tidak perlu.</p>
+  <p>Contoh: suhu bantalan naik 15 °C dikonfirmasi ulang dengan getaran (normal) dan cek termometer kontak ternyata hanya akibat sensor panel bergeser; pembongkaran sia-sia berhasil dihindari. Latihan: mengapa konfirmasi silang dengan teknologi kedua sangat penting sebelum menghentikan lini produksi utama? Kunci jawaban: menurunkan risiko alarm palsu dan biaya berhenti produksi yang tidak perlu. Perhitungan: verifikasi teknologi kedua seharga Rp 1 juta yang mencegah 1 pembongkaran salah senilai Rp 35 juta menghasilkan rasio manfaat-biaya 35:1. Latihan: biaya cek Rp 2 juta mencegah bongkar sia-sia Rp 40 juta; berapa rasio manfaat-biayanya? Kunci jawaban: 20:1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak semua aset perlu 3–4 teknologi sekaligus; batasi pada aset Kelas A.</p>
@@ -1860,7 +1860,7 @@
   <p>Prosedur: (1) lacak perubahan dB ultrasonik untuk memandu pelumasan, (2) gunakan uji oli pada sistem bak untuk memantau air/debu, (3) aktifkan analisis getaran lebih rapat saat gejala mulai naik, (4) jadwalkan penggantian saat lonjakan getaran mengonfirmasi cacat nyata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bantalan menunjukkan kenaikan +9 dB ultrasonik dan diperiksa getaran; terbukti belum rusak parah sehingga cukup pelumasan ulang dan pemantauan diperketat dari bulanan ke mingguan. Latihan: jika oli menunjukkan kenaikan partikel besi dan getaran juga mengonfirmasi cacat lintasan, apa langkah logis selanjutnya? Kunci jawaban: rencanakan penggantian bantalan secara terjadwal sebelum macet.</p>
+  <p>Contoh: bantalan menunjukkan kenaikan +9 dB ultrasonik dan diperiksa getaran; terbukti belum rusak parah sehingga cukup pelumasan ulang dan pemantauan diperketat dari bulanan ke mingguan. Latihan: jika oli menunjukkan kenaikan partikel besi dan getaran juga mengonfirmasi cacat lintasan, apa langkah logis selanjutnya? Kunci jawaban: rencanakan penggantian bantalan secara terjadwal sebelum macet. Perhitungan: kenaikan ultrasonik +9 dB dari dasar 30 dB (menjadi 39 dB) melewati batas peringatan praktis +8 dB (kelebihan 1 dB di atas ambang). Latihan: jika <em>baseline</em> 28 dB naik ke 38 dB, berapa dB kenaikannya? Kunci jawaban: +10 dB.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kebutuhan pemeliharaan proaktif pelumasan tetap mengikuti Buku 29.</p>
@@ -2035,7 +2035,7 @@
   <p>Prosedur: (1) cat tanda titik ukur dengan warna terang atau pasang kancing logam permanen, (2) catat persen beban, tekanan, atau arus aktual setiap kali mengambil data, (3) pastikan mesin sudah mencapai suhu operasi normal, (4) catat bila ada perubahan perawatan baru saja dilakukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbandingan foto termal panel listrik pada beban 20% pagi hari vs 85% siang hari tidak sebanding karena panas sebanding kuadrat arus (<em>I</em><sup>2</sup>·<em>R</em>). Latihan: mengapa perbandingan suhu sambungan kabel wajib mencatat arus beban saat foto diambil? Kunci jawaban: panas sambungan naik kuadratik mengikuti arus sehingga arus berbeda menghasilkan suhu berbeda meski kondisi sambungan sama.</p>
+  <p>Contoh: perbandingan foto termal panel listrik pada beban 20% pagi hari vs 85% siang hari tidak sebanding karena panas sebanding kuadrat arus (<em>I</em><sup>2</sup>·<em>R</em>). Latihan: mengapa perbandingan suhu sambungan kabel wajib mencatat arus beban saat foto diambil? Kunci jawaban: panas sambungan naik kuadratik mengikuti arus sehingga arus berbeda menghasilkan suhu berbeda meski kondisi sambungan sama. Perhitungan: karena rugi panas sambungan sebanding kuadrat arus (<em>I</em><sup>2</sup>·<em>R</em>), beban 85 A menghasilkan panas (85/20)<sup>2</sup> ≈ 18,1× lipat dibanding beban 20 A. Latihan: beban 60 A vs 30 A menghasilkan berapa kali lipat panas sambungan? Kunci jawaban: 4× lipat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjaga keutuhan data tren Bab 15.</p>
@@ -2063,7 +2063,7 @@
   <p>Prosedur: (1) tetapkan daftar kontak pengawas operasi dan pemeliharaan tiap shift, (2) hubungi langsung lewat telepon/radio saat menemukan kondisi kritis, (3) susul dengan ringkasan tertulis berisi bukti dan saran tindakan segera, (4) pantau hingga aset diamankan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: inspektur termografi menemukan terminal trafo 140 °C langsung menelepon manajer listrik dalam 15 menit alih-alih menunggu rapat laporan hari Jumat. Latihan: berapa batas waktu ideal untuk melaporkan temuan Merah berisiko kebakaran panel? Kunci jawaban: segera (dalam hitungan menit hingga maksimal 1–2 jam).</p>
+  <p>Contoh: inspektur termografi menemukan terminal trafo 140 °C langsung menelepon manajer listrik dalam 15 menit alih-alih menunggu rapat laporan hari Jumat. Latihan: berapa batas waktu ideal untuk melaporkan temuan Merah berisiko kebakaran panel? Kunci jawaban: segera (dalam hitungan menit hingga maksimal 1–2 jam). Perhitungan: eskalasi langsung dalam 15 menit (0,25 jam) dibanding menunggu rapat mingguan 5 hari (120 jam) memberi waktu reaksi 119,75 jam lebih cepat. Latihan: bila terdeteksi Senin pagi dan dilaporkan dalam 1 jam vs menunggu Jumat (96 jam), berapa jam lebih cepat? Kunci jawaban: 95 jam.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Selaras dengan prinsip eskalasi darurat K3 lokasi.</p>
@@ -2119,7 +2119,7 @@
   <p>Prosedur: (1) koordinasikan jadwal rotasi pompa/kompresor cadangan dengan operator sebelum hari rute, (2) ukur segera setelah unit mencapai suhu/beban stabil, (3) untuk unit yang lama berhenti, lakukan uji putar ringan atau cek tahanan isolasi motor sebelum dinyalakan penuh, (4) pastikan unit benar-benar siap pakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2 pompa cadangan dijadwalkan bertukar giliran tiap awal minggu tepat satu hari sebelum jadwal rute CM bulanan sehingga semua unit terukur merata. Latihan: mengapa berbahaya bila pompa cadangan tidak pernah diuji jalan saat rute CM? Kunci jawaban: bantalan/segel dapat macet dan kerusakan baru ketahuan tepat ketika unit utama gagal.</p>
+  <p>Contoh: 2 pompa cadangan dijadwalkan bertukar giliran tiap awal minggu tepat satu hari sebelum jadwal rute CM bulanan sehingga semua unit terukur merata. Latihan: mengapa berbahaya bila pompa cadangan tidak pernah diuji jalan saat rute CM? Kunci jawaban: bantalan/segel dapat macet dan kerusakan baru ketahuan tepat ketika unit utama gagal. Perhitungan: jika 4 dari 40 pompa berstatus <em>standby</em> dirotasi tiap minggu, seluruh 4 pompa selesai diukur dalam 1 siklus rute bulanan (cakupan 100%). Latihan: jika 3 dari 5 unit <em>standby</em> berhasil diuji bulan ini, berapa persen cakupannya? Kunci jawaban: 60%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup blok manajemen rute sebelum masuk ke Bab 15 (pengolahan data).</p>
@@ -2154,7 +2154,7 @@
   <p>Prosedur: (1) pastikan data dikumpulkan dengan ID aset baku (akuisisi), (2) bersihkan anomali sensor salah (manipulasi), (3) bandingkan dengan batas normal/waspada (deteksi), (4) simpulkan tingkat keparahan dan sisa waktu aman, (5) kirim saran tindakan ke perencana kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: grafik getaran naik dari 1,5 mm/s ke 5,2 mm/s diterjemahkan menjadi rekomendasi jelas: “Jadwalkan ganti bantalan sisi beban pompa P-102 dalam 3 minggu ke depan.” Latihan: apa keluaran akhir yang paling penting dari keenam blok [S5] bagi tim pemeliharaan? Kunci jawaban: saran tindakan/keputusan perbaikan yang jelas dan terjadwal.</p>
+  <p>Contoh: grafik getaran naik dari 1,5 mm/s ke 5,2 mm/s diterjemahkan menjadi rekomendasi jelas: “Jadwalkan ganti bantalan sisi beban pompa P-102 dalam 3 minggu ke depan.” Latihan: apa keluaran akhir yang paling penting dari keenam blok [S5] bagi tim pemeliharaan? Kunci jawaban: saran tindakan/keputusan perbaikan yang jelas dan terjadwal. Perhitungan: kenaikan getaran dari 1,5 mm/s ke 5,2 mm/s berarti naik (5,2−1,5)/1,5 × 100% = 246,7% (+3,7 mm/s). Latihan: dari 2,0 mm/s ke 5,0 mm/s, berapa persen kenaikannya? Kunci jawaban: 150%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar protokol jaringan komunikasi perangkat lunak tidak dibahas teknis.</p>
@@ -2238,7 +2238,7 @@
   <p>Prosedur: (1) gunakan format nama baku (<em>ID_Aset_Teknologi_YYYY-MM-DD</em>), (2) simpan berkas di server bersama perusahaan (bukan hanya di laptop pribadi analis), (3) jadwalkan pencadangan otomatis mingguan, (4) pastikan data dari jasa luar diserahkan dalam format terbuka (CSV/PDF).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat vendor jasa getaran berganti, perusahaan tidak kehilangan 3 tahun riwayat grafik karena semua laporan dan data mentah telah diarsipkan di server internal. Latihan: mengapa berbahaya bila kontrak jasa luar tidak mewajibkan penyerahan data mentah/historis? Kunci jawaban: perusahaan terkunci pada satu vendor dan kehilangan jejak tren saat berganti penyedia.</p>
+  <p>Contoh: saat vendor jasa getaran berganti, perusahaan tidak kehilangan 3 tahun riwayat grafik karena semua laporan dan data mentah telah diarsipkan di server internal. Latihan: mengapa berbahaya bila kontrak jasa luar tidak mewajibkan penyerahan data mentah/historis? Kunci jawaban: perusahaan terkunci pada satu vendor dan kehilangan jejak tren saat berganti penyedia. Perhitungan: retensi data 5 tahun × 12 laporan bulanan = 60 berkas tren per aset (atau 3.000 berkas untuk 50 aset). Latihan: 3 tahun × 4 laporan triwulanan × 20 aset = berapa berkas? Kunci jawaban: 240 berkas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menunjang keberlanjutan Bab 16.</p>
@@ -2266,7 +2266,7 @@
   <p>Prosedur: (1) hindari jargon teknis berlebih pada halaman pertama laporan, (2) soroti 3–5 temuan paling berdampak finansial atau keselamatan, (3) sajikan estimasi kerugian yang berhasil dihindari, (4) sertakan grafik tren penurunan downtime.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dibanding menulis “lonjakan BPFO pada harmonisa ke-3”, tulis “bantalan pompa umpan utama retak ringan; ganti terjadwal Sabtu ini biaya Rp 15 juta vs risiko mati mendadak Rp 180 juta.” Latihan: ubah laporan teknis “terminal fasa S 95 °C” menjadi kalimat keputusan bagi manajer produksi. Kunci jawaban: “Sambungan kabel panel X sangat panas berisiko kebakaran; perlu pemadaman terencana 1 jam akhir pekan untuk pengencangan.”</p>
+  <p>Contoh: dibanding menulis “lonjakan BPFO pada harmonisa ke-3”, tulis “bantalan pompa umpan utama retak ringan; ganti terjadwal Sabtu ini biaya Rp 15 juta vs risiko mati mendadak Rp 180 juta.” Latihan: ubah laporan teknis “terminal fasa S 95 °C” menjadi kalimat keputusan bagi manajer produksi. Kunci jawaban: “Sambungan kabel panel X sangat panas berisiko kebakaran; perlu pemadaman terencana 1 jam akhir pekan untuk pengencangan.” Perhitungan: penggantian terencana Rp 15 juta dibanding berhenti mendadak Rp 180 juta menghemat selisih Rp 165 juta (91,7%). Latihan: terencana Rp 25 juta vs darurat Rp 125 juta; berapa persen penghematannya? Kunci jawaban: 80%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjadi senjata komunikasi pada Bab 16 (justifikasi anggaran).</p>
@@ -2301,7 +2301,7 @@
   <p>Prosedur: (1) hitung jumlah aset Kelas A dan B serta volume uji per tahun, (2) evaluasi ketersediaan personel internal yang bisa dilatih, (3) bandingkan biaya total tahunan ketiga opsi, (4) pertimbangkan risiko kehilangan waktu respons bila hanya mengandalkan vendor jauh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik dengan 25 aset kritis melatih 1 teknisi mengambil data getaran/oli rutin dan mengontrak analis spektrum luar untuk kunjungan triwulanan. Latihan: sebutkan 1 keuntungan utama model jasa luar dibanding membangun tim internal sejak hari pertama. Kunci jawaban: tidak perlu investasi awal alat mahal dan langsung mendapat tenaga analis berpengalaman.</p>
+  <p>Contoh: pabrik dengan 25 aset kritis melatih 1 teknisi mengambil data getaran/oli rutin dan mengontrak analis spektrum luar untuk kunjungan triwulanan. Latihan: sebutkan 1 keuntungan utama model jasa luar dibanding membangun tim internal sejak hari pertama. Kunci jawaban: tidak perlu investasi awal alat mahal dan langsung mendapat tenaga analis berpengalaman. Perhitungan: untuk 25 aset kritis, estimasi biaya tahunan <em>outsourcing</em> penuh Rp 180 juta, internal penuh Rp 240 juta, dan <em>hybrid</em> Rp 150 juta — model <em>hybrid</em> menghemat Rp 30 juta dibanding <em>outsourcing</em>. Latihan: bila internal Rp 200 juta dan <em>hybrid</em> Rp 140 juta, berapa persen penghematannya? Kunci jawaban: 30%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup negosiasi hukum kontrak jasa.</p>
@@ -2413,7 +2413,7 @@
   <p>Prosedur: (1) cocokan urutan dengan daftar mode gagal dominan Bab 3/C, (2) beli satu alat dulu dan buktikan penghematannya dalam 6 bulan, (3) gunakan penghematan nyata untuk membiayai alat tahap berikutnya, (4) latih pengguna sebelum alat tiba.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik berbiaya listrik kompresor tinggi membeli pemindai ultrasonik lebih dulu dan menghemat Rp 120 juta/tahun dari penutupan kebocoran udara untuk mendanai kontrak getaran. Latihan: mengapa berbahaya membeli 4 alat teknologi sekaligus pada kuartal pertama? Kunci jawaban: tim belum sempat terlatih dan berisiko alat tidak terpakai/data tidak ditindaklanjuti.</p>
+  <p>Contoh: pabrik berbiaya listrik kompresor tinggi membeli pemindai ultrasonik lebih dulu dan menghemat Rp 120 juta/tahun dari penutupan kebocoran udara untuk mendanai kontrak getaran. Latihan: mengapa berbahaya membeli 4 alat teknologi sekaligus pada kuartal pertama? Kunci jawaban: tim belum sempat terlatih dan berisiko alat tidak terpakai/data tidak ditindaklanjuti. Perhitungan: investasi pemindai ultrasonik Rp 60 juta yang menghemat kebocoran udara Rp 120 juta/tahun mencapai <em>payback</em> = (60/120) × 12 = 6,0 bulan. Latihan: investasi Rp 45 juta, hemat Rp 90 juta/tahun; berapa bulan <em>payback</em>? Kunci jawaban: 6,0 bulan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjadi dasar penyusunan fase implementasi Bab 17.</p>
@@ -2448,7 +2448,7 @@
   <p>Prosedur: (1) selesaikan matriks kekritisan Bab 3, (2) pilih 10–20 aset paling berdampak sebagai proyek percontohan, (3) sepakati alur kerja dari laporan CM ke WO CMMS, (4) berikan pengenalan singkat kepada operator dan pengawas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memulai dengan 15 unit teratas (pompa utama, <em>gearbox</em> inti, kompresor) memungkinkan penyempurnaan proses dalam 90 hari tanpa kewalahan. Latihan: sebutkan 2 hasil utama yang harus selesai di akhir Fase 1. Kunci jawaban: <em>CM Master List</em> aset kritis dan penetapan alur pelaporan/eskalasi ke CMMS.</p>
+  <p>Contoh: memulai dengan 15 unit teratas (pompa utama, <em>gearbox</em> inti, kompresor) memungkinkan penyempurnaan proses dalam 90 hari tanpa kewalahan. Latihan: sebutkan 2 hasil utama yang harus selesai di akhir Fase 1. Kunci jawaban: <em>CM Master List</em> aset kritis dan penetapan alur pelaporan/eskalasi ke CMMS. Perhitungan: memilih 15 aset pilot dari total 50 aset Kelas A menghasilkan cakupan awal 15/50 × 100% = 30%. Latihan: jika 12 dari 40 aset Kelas A masuk tahap pilot, berapa persen cakupannya? Kunci jawaban: 30%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak disarankan langsung memantau 100% aset pabrik pada bulan pertama.</p>
@@ -2476,7 +2476,7 @@
   <p>Prosedur: (1) jalankan rute secara disiplin sesuai interval, (2) perbaiki hambatan akses atau titik sampling yang kotor, (3) rayakan dan laporkan setiap gangguan yang berhasil dicegah ke manajemen, (4) latih teknisi membaca laporan sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penemuan 1 sambungan panel panas dan 1 bantalan kipas aus pada bulan ke-5 langsung membangun kepercayaan manajemen terhadap program CM. Latihan: mengapa publikasi kemenangan awal (<em>quick win</em>) penting pada bulan ke-4 hingga ke-6? Kunci jawaban: menjaga dukungan manajemen dan semangat tim lapangan untuk fase perluasan.</p>
+  <p>Contoh: penemuan 1 sambungan panel panas dan 1 bantalan kipas aus pada bulan ke-5 langsung membangun kepercayaan manajemen terhadap program CM. Latihan: mengapa publikasi kemenangan awal (<em>quick win</em>) penting pada bulan ke-4 hingga ke-6? Kunci jawaban: menjaga dukungan manajemen dan semangat tim lapangan untuk fase perluasan. Perhitungan: bila 18 dari 20 titik ukur pilot selesai pada jadwal pertama, kepatuhan rute pilot = 18/20 × 100% = 90%. Latihan: jika 19 dari 20 selesai, berapa persen? Kunci jawaban: 95%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pastikan seluruh temuan pilot terkonfirmasi baik saat pembongkaran.</p>
@@ -2707,7 +2707,7 @@
   <p>Prosedur: (1) periksa apakah aset sudah masuk kelas kekritisan yang layak, (2) cocokkan mode gagal dengan teknologi primer &amp; sekunder, (3) pastikan interval lebih pendek dari P-F/2, (4) verifikasi kepemilikan data dan jalur eskalasi cepat, (5) tinjau ulang nilai ekonomi tiap tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebelum membeli teknologi baru bernilai ratusan juta, uji terlebih dahulu 5 pertanyaan utama (aset mana, mode gagal apa, berapa P-F-nya, siapa penindak lanjutnya, dan berapa estimasi ROI). Latihan: tuliskan 4 unsur formula keberhasilan CM. Kunci jawaban: teknologi tepat, interval tepat, data valid, dan tindak lanjut tepat waktu.</p>
+  <p>Contoh: sebelum membeli teknologi baru bernilai ratusan juta, uji terlebih dahulu 5 pertanyaan utama (aset mana, mode gagal apa, berapa P-F-nya, siapa penindak lanjutnya, dan berapa estimasi ROI). Latihan: tuliskan 4 unsur formula keberhasilan CM. Kunci jawaban: teknologi tepat, interval tepat, data valid, dan tindak lanjut tepat waktu. Perhitungan: bila 4 dari 5 pertanyaan kesiapan (kekritisan, teknologi, P-F, tindak lanjut, ROI) telah terjawab lengkap sebelum beli alat, kesiapan = 4/5 × 100% = 80%. Latihan: bila 5 dari 5 terjawab lengkap, berapa persen kesiapannya? Kunci jawaban: 100%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjadi penutup komprehensif Buku 32 sebagai peta strategis sebelum mendalami teknik spesifik pada Buku 33–41.</p>
