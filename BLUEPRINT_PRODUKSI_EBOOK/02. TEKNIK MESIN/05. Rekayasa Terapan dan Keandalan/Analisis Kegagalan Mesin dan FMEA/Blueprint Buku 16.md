@@ -122,7 +122,7 @@
 </details>
 <details>
 <summary><h3>E. Enam Kategori Besar Kegagalan Bantalan Menurut ISO 15243</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Merangkum peta klasifikasi resmi kerusakan bantalan untuk memandu identifikasi cepat. Batas: Rincian tiap mode dibahas bertahap pada Bab 7 hingga Bab 12.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Merangkum peta klasifikasi resmi kerusakan bantalan untuk memandu identifikasi cepat. Batas: Rincian tiap mode dibahas bertahap pada Bab 5 hingga Bab 8.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merangkum peta klasifikasi resmi kerusakan bantalan untuk memandu identifikasi cepat.</p>
@@ -142,7 +142,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bekas alur bergelombang paralel seperti papan cuci di <em>raceway</em> bantalan motor VFD langsung mengarah ke kategori <code>4 (Electrical erosion - fluting)</code>. Latihan: Termasuk kategori mana <em>spalling</em> akibat lelah kontak bawah permukaan? Jawaban: Kategori <code>1 (Rolling contact fatigue)</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rincian tiap mode dibahas bertahap pada Bab 7 hingga Bab 12.</p>
+  <p>Rincian tiap mode dibahas bertahap pada Bab 5 hingga Bab 8.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 1.D dan menjadi landasan menuju Subbab 1.F. Merujuk ISO 15243 (2017) Bab 5.</p>
   <h4>Kesalahan umum</h4>
@@ -598,7 +598,7 @@
     <li>Merupakan batas akhir umur alami bantalan (<em>L10 life</em>) jika pelumasan dan pemasangan sudah benar.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Umur nominal dasar bantalan menurut <code>ISO 281</code>: $L_{10} = (C/P)^p$, dengan $C$ kapasitas beban dinamis, $P$ beban ekivalen, dan $p = 3$ (bantalan bola) atau $p = 10/3$ (bantalan rol).</p>
+  <p>Umur nominal dasar bantalan menurut <code>ISO 281</code>: $L_{10} = (C/P)^p$ (dalam juta putaran, dengan $P > 0$), dengan $C$ kapasitas beban dinamis, $P$ beban ekivalen, dan $p = 3$ (bantalan bola) atau $p = 10/3$ (bantalan rol).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah <em>spalling</em> muncul pada beban normal sesuai <em>load zone</em> dan apakah jam operasi sudah mendekati umur rencana $L_{10}$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -816,7 +816,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bila mesin baru saja tiba dari pengiriman jauh dan bantalan langsung berdengung teratur disertai bubuk cokelat di <em>raceway</em>, diagnosis cepat mengarah kuat ke <em>false brinelling</em>. Latihan: Kondisi mana yang menyisakan tanda gerinda pabrik utuh di dasar lekukan? Jawaban: <em>True brinelling</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ringkasan operasional Bab 7.</p>
+  <p>Ringkasan operasional Bab 6.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 6.C dan menjadi landasan menuju Subbab 6.E. Merujuk ISO 15243 (2017).</p>
   <h4>Kesalahan umum</h4>
@@ -977,7 +977,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dari <code>10</code> kasus bantalan motor <em>VFD</em> yang gagal dini, menerapkan 4 cek ini membantu memisahkan masalah listrik dari masalah pelumasan/getaran mekanis secara cepat. Latihan: Tanda gemuk apa yang khas pada <em>fluting</em> parah? Jawaban: Gemuk menghitam, encer/terbakar, dan mengandung serpih logam sangat halus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ringkasan operasional Bab 8.</p>
+  <p>Ringkasan operasional Bab 7.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan dari Subbab 7.D dan menjadi landasan menuju Subbab 8.A. Merujuk ISO 15243 (2017) Bab 5.4.</p>
   <h4>Kesalahan umum</h4>
@@ -1302,7 +1302,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) identifikasi jenis bantalan ($p=3$ atau $10/3$), (2) hitung rasio beban lama terhadap baru ($P_1/P_2$), (3) pangkatkan $p$, dan (4) kalikan umur awal untuk memperoleh prediksi umur baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Sebuah bantalan bola memiliki umur rencana <code>32.000 jam</code> pada beban <code>P_1 = 10 kN</code>. Jika <em>misalignment</em> menaikkan beban ekivalen menjadi <code>P_2 = 20 kN</code>, berapa umur barunya? <strong>Jawaban:</strong> $L_2 = 32.000 \times (10/20)^3 = 32.000 \times 0{,}125 = 4.000\text{ jam}$ (turun <code>87,5%</code>!). Latihan mandiri: Jika beban <code>P</code> naik <code>25%</code> (<code>1,25×</code>) pada bantalan bola dari umur <code>25.000 jam</code>, berapa perkiraan umur barunya? Jawaban: $25.000 / 1{,}25^3 \approx 12.800\text{ jam}$.</p>
+  <p>Hitung: Sebuah bantalan bola memiliki umur rencana <code>32.000 jam</code> pada beban <code>P_1 = 10 kN</code>. Jika <em>misalignment</em> menaikkan beban ekivalen menjadi <code>P_2 = 20 kN</code>, berapa umur barunya? <strong>Jawaban:</strong> $L_2 = 32.000 \times (10/20)^3 = 32.000 \times 0{,}125 = 4.000\text{ jam}$ (turun <code>87,5%</code>!). Latihan mandiri: Jika beban <code>P</code> naik <code>50%</code> (<code>1,50×</code>) pada bantalan bola dari umur <code>27.000 jam</code>, berapa perkiraan umur barunya? Jawaban: $27.000 / 1{,}50^3 = 8.000\text{ jam}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus ini mengasumsikan pelumasan, kebersihan, dan pemasangan tetap baik.</p>
   <h4>Keterkaitan</h4>
@@ -1326,7 +1326,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) ukur lebar total gigi ($b_{\text{penuh}}$), (2) ukur panjang pita kontak mengilap/pitting aktual ($b_{\text{aktif}}$), (3) bagi keduanya untuk memperoleh faktor $k_w$, dan (4) evaluasi kenaikan persennya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Roda gigi selebar <code>120 mm</code> hanya menunjukkan jejak kontak aktif selebar <code>48 mm</code> di ujung kiri akibat poros miring. Hitung faktor konsentrasi beban dan persentase kenaikannya! <strong>Jawaban:</strong> $k_w = 120 / 48 = 2{,}5\times$ (naik <code>150%</code> di atas beban rata-rata normal). Latihan mandiri: Jika perbaikan <em>alignment</em> melebarkan kontak menjadi <code>96 mm</code>, berapa faktor $k_w$ barunya? Jawaban: <code>120 / 96 = 1,25×</code>.</p>
+  <p>Hitung: Roda gigi selebar <code>120 mm</code> hanya menunjukkan jejak kontak aktif selebar <code>30 mm</code> di ujung kiri akibat poros miring. Hitung faktor konsentrasi beban dan persentase kenaikannya! <strong>Jawaban:</strong> $k_w = 120 / 48 = 4{,}0\times$ (naik <code>300%</code> di atas beban rata-rata normal). Latihan mandiri: Jika perbaikan <em>alignment</em> melebarkan kontak menjadi <code>96 mm</code>, berapa faktor $k_w$ barunya? Jawaban: <code>120 / 96 = 1,25×</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti analisis penuh <code>ISO 6336</code> faktor $K_{H\beta}$.</p>
   <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) jumlahkan biaya per kejadian ganti bantalan, (2) kalikan frekuensi kegagalan per tahun, dan (3) bagi biaya proteksi dengan biaya bulanan kegagalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Motor <em>VFD</em> mengganti bantalan <code>2</code> kali setahun dengan total biaya <code>Rp15 juta</code> per kejadian (<code>Rp30 juta/tahun</code>). Biaya pemasangan <em>shaft grounding ring</em> dan <em>insulated bearing</em> adalah <code>Rp10 juta</code>. Hitung waktu balik modalnya! <strong>Jawaban:</strong> Biaya gagal/bulan $= 30/12 = \text{Rp}2{,}5\text{ juta}$; $\text{Payback} = 10 / 2{,}5 = 4\text{ bulan}$. Latihan mandiri: Berapa penghematan bersih pada tahun pertama? Jawaban: <code>30 - 10 = Rp20 juta</code>.</p>
+  <p>Hitung: Motor <em>VFD</em> mengganti bantalan <code>2</code> kali setahun dengan total biaya <code>Rp15 juta</code> per kejadian (<code>Rp30 juta/tahun</code>). Biaya pemasangan <em>shaft grounding ring</em> dan <em>insulated bearing</em> adalah <code>Rp10 juta</code>. Hitung waktu balik modalnya! <strong>Jawaban:</strong> Biaya gagal/bulan $= 30/12 = \text{Rp}4{,}0\text{ juta}$; $\text{Payback} = 10 / 4{,}0 = 4\text{ bulan}$. Latihan mandiri: Berapa penghematan bersih pada tahun pertama? Jawaban: <code>30 - 10 = Rp20 juta</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka rupiah adalah contoh evaluasi tekno-ekonomi lapangan.</p>
   <h4>Keterkaitan</h4>
@@ -1536,7 +1536,7 @@
     <li>Tentukan kontrol pencegahan dan deteksi yang sesuai (<em>oil analysis, cek arus poros, laser alignment</em>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Spesifisitas mode kegagalan <code>FMEA</code> menentukan ketepatan pemilihan tindakan pencegahan dan jadwal inspeksi.</p>
+  <p><code>RPN = S × O × D</code> (<em>Severity</em>, <em>Occurrence</em>, <em>Detection</em>) mengikuti metode klasik Carlson (2012), sedangkan pendekatan AIAG &amp; VDA (2019) menggunakan matriks <em>Action Priority</em> (<code>AP</code>). Spesifisitas mode kegagalan <code>FMEA</code> menentukan ketepatan pemilihan tindakan pencegahan dan jadwal inspeksi.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pecah baris <em>FMEA</em> <em>gearbox</em> menjadi minimal 2 sub-sistem terpisah: pasangan roda gigi dan set bantalan penumpu.</p>
   <h4>Contoh &amp; latihan</h4>
