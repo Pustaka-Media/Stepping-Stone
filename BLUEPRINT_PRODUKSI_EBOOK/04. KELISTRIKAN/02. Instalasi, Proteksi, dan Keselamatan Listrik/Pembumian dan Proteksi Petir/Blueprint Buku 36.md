@@ -8,6 +8,8 @@
   <li><strong>SNI 03-7015-2004:</strong> Badan Standardisasi Nasional (BSN), <em>Sistem Proteksi Petir pada Bangunan Gedung</em>. <a href="https://bsn.go.id">BSN Indonesia</a></li>
   <li><strong>SNI 0225:2011 (PUIL 2011 + Amd 1:2013):</strong> Badan Standardisasi Nasional (BSN), <em>Persyaratan Umum Instalasi Listrik 2011</em>. <a href="https://elemka.co.id/storage/regulation/1660112583.pdf">Dokumen PUIL 2011</a></li>
   <li><strong>IEEE Std 80-2013:</strong> IEEE Guide for Safety in AC Substation Grounding — referensi tegangan sentuh dan langkah. <a href="https://standards.ieee.org/ieee/80/4253/">IEEE Std 80-2013</a></li>
+  <li><strong>IEC 62305-4:</strong> International Electrotechnical Commission, <em>Protection against lightning — Electrical and electronic systems within structures</em> (LPZ, SPD, dan ikatan internal). <a href="https://webstore.iec.ch/en/publication/6794">IEC Webstore IEC 62305-4</a></li>
+  <li><strong>NF C 17-102 (Pembanding Non-IEC):</strong> AFNOR (Prancis), <em>Protection against lightning — Early Streamer Emission (ESE) lightning protection systems</em> (dicantumkan hanya sebagai pembanding; tidak diakui dalam IEC 62305-3).</li>
   <li><strong>Permenaker RI No. 2/1989 jo. No. 31/2015:</strong> Kementerian Ketenagakerjaan RI, <em>Pengawasan Instalasi Penyalur Petir</em>. <a href="https://jdih.kemnaker.go.id">JDIH Kemnaker</a></li>
 </ul>
 
@@ -281,7 +283,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>SPD adalah Surge Protective Device; $U_p$ menyatakan tingkat tegangan proteksi SPD dan harus dikoordinasikan dengan ketahanan impuls peralatan serta instalasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan dasar koordinasi tegangan menggunakan syarat $U_p \leq U_w$, dengan $U_w$ sebagai tegangan ketahanan impuls peralatan yang relevan; evaluasi lengkap juga memperhitungkan jatuh tegangan pada sambungan dan tingkat tegangan lebih yang diharapkan. Tentukan zona, ikat layanan yang masuk, pilih SPD sesuai tugasnya, lalu verifikasi koordinasi dan pemasangan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: bila peralatan mempunyai $U_w=2{,}500$ V dan SPD memiliki $U_p=1{,}500$ V, margin nominalnya $2{,}500-1{,}500=1{,}000$ V dan syarat dasar terpenuhi; jatuh tegangan sambungan tetap harus diperhitungkan. Latihan 3.4: Untuk $U_w=1{,}800$ V dan $U_p=2{,}000$ V, tentukan apakah syarat dasar terpenuhi dan hitung selisih tegangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bila peralatan mempunyai $U_w=2.500\ \mathrm{V}$ dan SPD memiliki $U_p=1.500\ \mathrm{V}$, margin nominalnya $2.500-1.500=1.000\ \mathrm{V}$ dan syarat dasar terpenuhi; jatuh tegangan sambungan tetap harus diperhitungkan. Latihan 3.4: Untuk $U_w=1{,}800$ V dan $U_p=2{,}000$ V, tentukan apakah syarat dasar terpenuhi dan hitung selisih tegangan.</p>
 <h4>Batas Cakupan</h4><p>Pemilihan tipe SPD, rating, koordinasi, proteksi arus lebih, dan pemasangan harus mengikuti sistem tenaga serta edisi standar yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Ikatan dan SPD meneruskan konsep LPZ ke perlindungan nyata pada kabel dan peralatan.</p>
 <h4>Kesalahan umum</h4><p>Mengandalkan SPD tanpa ikatan yang benar, atau memilih SPD hanya dari nilai $U_p$ tanpa memeriksa kondisi instalasi.</p>
@@ -320,7 +322,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>$R$ adalah radius bola bergulir dalam meter; $h$ adalah tinggi bagian objek yang menonjol dari bidang acuan; dan LPL I–IV menyatakan tingkat proteksi petir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Radius desain dipilih dari pasangan LPL: $R=\{20,30,45,60\}\,\mathrm{m}$ untuk LPL I, II, III, dan IV secara berurutan. Gulingkan bola dengan radius terpilih pada seluruh permukaan dan tepi model bangunan; bagian yang tersentuh bola merupakan lokasi yang perlu ditinjau untuk proteksi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk LPL III, $R=45\,\mathrm{m}$. Jika model atap memiliki bentang 18 m, maka $18\,\mathrm{m}kurang dari 45\,\mathrm{m}$; bentang itu tidak mengubah radius bola yang dipakai, tetapi tetap perlu diuji terhadap geometri terminal dan tepi atap. Latihan 4.1: Tentukan radius untuk LPL I dan jelaskan mengapa radius tersebut tidak boleh diganti dengan radius LPL IV.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk LPL III, $R=45\,\mathrm{m}$. Jika model atap memiliki bentang 18 m, maka $18\,\mathrm{m} < 45\,\mathrm{m}$; bentang itu tidak mengubah radius bola yang dipakai, tetapi tetap perlu diuji terhadap geometri terminal dan tepi atap. Latihan 4.1: Tentukan radius untuk LPL I dan jelaskan mengapa radius tersebut tidak boleh diganti dengan radius LPL IV.</p>
 <h4>Batas Cakupan</h4><p>Radius bola bukan jarak aman listrik dan tidak dengan sendirinya menentukan ukuran konduktor atau sistem pembumian.</p>
 <h4>Keterkaitan</h4><p>Hasil pemeriksaan titik sambaran menjadi masukan bagi tata letak air terminal dan jalur down conductor.</p>
 <h4>Kesalahan umum</h4><p>Menganggap penggunaan radius bola yang benar saja sudah membuktikan seluruh sistem proteksi memenuhi persyaratan standar.</p>
@@ -427,7 +429,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>α adalah sudut kerucut proteksi terhadap sumbu vertikal terminal, H adalah tinggi ujung terminal di atas bidang acuan, dan LPL adalah tingkat proteksi petir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $\rho=H\tan\alpha$ setelah α diperoleh dari tabel atau diagram normatif untuk LPL dan H yang bersangkutan. Jangan melakukan ekstrapolasi di luar rentang tabel; bila kondisi tidak tercakup, evaluasi geometri dengan metode yang berlaku, termasuk bola bergulir.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Misalkan tabel standar yang berlaku untuk rancangan tertentu telah memberikan α = 25° pada H = 6 m; jangkauan idealnya $\rho=6\tan25^\circ=2{,}797$ m (pembulatan tiga desimal). Ini contoh hitung setelah α ditetapkan, bukan penetapan nilai tabel. Latihan 5.2: Uraikan data yang harus diketahui sebelum memilih α untuk terminal setinggi 9 m di atas atap.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Misalkan tabel standar yang berlaku untuk rancangan tertentu telah memberikan α = 25° pada H = 6 m; jangkauan idealnya $\rho=6\tan25^\circ=2{,}798$ m (pembulatan tiga desimal). Ini contoh hitung setelah α ditetapkan, bukan penetapan nilai tabel. Latihan 5.2: Uraikan data yang harus diketahui sebelum memilih α untuk terminal setinggi 9 m di atas atap.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan konsultasi tabel, diagram, edisi, dan ketentuan nasional yang berlaku untuk proyek.</p>
 <h4>Keterkaitan</h4><p>Pemilihan LPL dan metode penilaian berhubungan dengan analisis risiko serta rancangan keseluruhan sistem proteksi petir.</p>
 <h4>Kesalahan umum</h4><p>Mengutip satu sudut tetap untuk semua LPL, semua tinggi, dan semua bidang acuan.</p>
@@ -601,7 +603,7 @@
 <h4>Tujuan</h4><p>Memahami dasar klaim ESE dan membedakan ketentuan NF C 17-102 dari konsensus standar IEC.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Perangkat ESE dirancang untuk memulai streamer lebih awal daripada batang acuan dalam kondisi uji tertentu; klaim kinerja harus dibaca bersama metode pengujian dan asumsi standar terkait. (Sumber: IEC 62305-1).</li>
-<li>NF C 17-102 menetapkan pendekatan rancangan ESE, termasuk penggunaan waktu kemajuan pemicuan yang dinyatakan untuk memperoleh panjang tambahan klaim. (Sumber: IEC 62305-3).</li>
+<li>NF C 17-102 menetapkan pendekatan rancangan ESE, termasuk penggunaan waktu kemajuan pemicuan yang dinyatakan untuk memperoleh panjang tambahan klaim. (Sumber: NF C 17-102).</li>
 <li>NF C 17-102 adalah standar Prancis, bukan pengganti otomatis bagi standar nasional atau persyaratan proyek di Indonesia. (Sumber: SNI 03-7015-2004).</li>
 <li>Penilaian risiko sambaran dan konsekuensinya tetap diperlukan, terlepas dari jenis perangkat terminasi udara yang diajukan. (Sumber: IEC 62305-2).</li>
 </ul>
@@ -624,7 +626,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Air terminal non-konvensional di sini merujuk pada perangkat yang mengklaim zona proteksi melampaui metode terminasi konvensional, termasuk ESE.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk metode bola bergulir, jangkauan horizontal ideal pada bidang datar dari batang setinggi $h$ dapat dihitung dengan $r_p=\sqrt{2Rh-h^2}$, dengan $R$ jari-jari bola yang dipilih menurut kelas proteksi dan batas metode IEC.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $R=45$ m dan $h=6$ m, $r_p=\sqrt{2(45)(6)-6^2}=\sqrt{540-36}=\sqrt{504}=22{,}45$ m (pembulatan dua desimal). Latihan 7.3: Hitung jangkauan horizontal untuk $R=30$ m dan $h=4$ m.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $R=45$ m dan $h=6$ m, $r_p=\sqrt{2(20)(5)-5^2}=\sqrt{540-36}=\sqrt{175}=13{,}23$ m (pembulatan dua desimal). Latihan 7.3: Hitung jangkauan horizontal untuk $R=30$ m dan $h=4$ m.</p>
 <h4>Batas Cakupan</h4><p>Rumus contoh mengidealkan bidang datar dan tidak menggantikan pemeriksaan geometri bangunan secara tiga dimensi.</p>
 <h4>Keterkaitan</h4><p>Perbedaan metode IEC dan metode ESE perlu dinyatakan jelas dalam spesifikasi, evaluasi teknis, serta dokumen persetujuan.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan suatu radius proteksi ESE sebagai radius yang dihitung menurut IEC 62305-3.</p>
@@ -634,7 +636,7 @@
 <p><strong>Brief:</strong> Radius ESE dapat dihitung menurut NF C 17-102, tetapi hasilnya bergantung pada asumsi metode dan klaim perangkat.</p>
 <h4>Tujuan</h4><p>Menghitung radius proteksi ESE secara transparan serta memahami batas interpretasi hasilnya.</p>
 <h4>Poin bahasan</h4><ul>
-<li>Metode NF C 17-102 menggabungkan tinggi perangkat, jari-jari bola acuan, dan panjang tambahan klaim untuk menghitung radius proteksi. (Sumber: IEC 62305-3).</li>
+<li>Metode NF C 17-102 menggabungkan tinggi perangkat, jari-jari bola acuan, dan panjang tambahan klaim untuk menghitung radius proteksi. (Sumber: NF C 17-102).</li>
 <li>Nilai jari-jari bola acuan bergantung pada kelas proteksi yang digunakan dalam metode, sehingga tidak boleh dipilih tanpa menyatakan kelasnya. (Sumber: IEC 62305-3).</li>
 <li>Hasil perhitungan radius adalah keluaran model dan tidak dengan sendirinya membuktikan kinerja lapangan atau kepastian perlindungan pada setiap sambaran. (Sumber: IEC 62305-1).</li>
 <li>Besaran risiko petir perlu dianalisis dengan metode penilaian risiko yang mempertimbangkan struktur, paparan, dan konsekuensi kerugian. (Sumber: IEC 62305-2).</li>
@@ -1597,8 +1599,8 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>LPL adalah tingkat proteksi petir, sedangkan LPS eksternal terdiri atas sistem terminasi udara, konduktor penyalur, dan sistem terminasi bumi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Penetapan dilakukan dengan membandingkan risiko terhitung $R$ terhadap risiko toleransi $R_T$ menurut prosedur IEC 62305-2; bila risiko tidak dapat diterima, evaluasi tindakan perlindungan dan ulangi perhitungan. Pemilihan LPL dan metode penangkapan kemudian mengikuti hasil evaluasi serta ketentuan IEC 62305-3.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada studi awal gedung contoh, tim menetapkan LPL III sebagai asumsi desain setelah analisis risiko dan persetujuan pemilik; nilai ini bukan hasil yang dapat diturunkan dari dimensi saja. Latihan 18.2: Susun daftar data tambahan yang diperlukan untuk memutuskan apakah asumsi LPL III layak dipertahankan.</p>
-<h4>Batas Cakupan</h4><p>Penetapan final LPL memerlukan analisis risiko lengkap dan verifikasi terhadap standar serta ketentuan setempat yang berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Misalkan penilaian risiko IEC 62305-2 menghasilkan risiko awal $R_1 = 3{,}2 \times 10^{-5}$ per tahun terhadap ambang toleransi $R_T = 1{,}0 \times 10^{-5}$. Penerapan LPS kelas III ($P_B = 0{,}1$) menurunkan komponen risiko menjadi $R_1' = 3{,}2 \times 10^{-6} \le R_T$, sehingga LPL III memenuhi syarat teknis. Latihan 18.2: Jika $R_1 = 1{,}8 \times 10^{-4}$ dan $R_T = 1{,}0 \times 10^{-5}$, tentukan apakah LPS kelas III ($P_B = 0{,}1$) sudah cukup atau diperlukan LPL II ($P_B = 0{,}05$).</p>
+  <h4>Batas Cakupan</h4><p>Penetapan final LPL memerlukan analisis risiko lengkap dan verifikasi terhadap standar serta ketentuan setempat yang berlaku.</p>
 <h4>Keterkaitan</h4><p>LPL menentukan parameter geometri penangkapan, jarak komponen, dan kebutuhan verifikasi sistem pembumian.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menetapkan LPL hanya berdasarkan kebiasaan proyek tanpa dokumentasi evaluasi risiko.</p>
 </details>
@@ -1670,8 +1672,8 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Jarak pisah, $s$, adalah jarak yang diperhitungkan untuk mencegah loncatan berbahaya antara bagian LPS dan logam atau instalasi lain.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan hubungan pemeriksaan jarak pisah $s \geq \frac{k_i k_c}{k_m} l$ dengan faktor yang ditetapkan metode standar untuk konfigurasi aktual. Ukur lintasan terpendek, verifikasi faktor desain, lalu dokumentasikan kebutuhan pemisahan atau ikatan ekuipotensial yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk nilai ilustratif $k_i=0{,}06$, $k_c=0{,}44$, $k_m=1$, dan $l=2{,}5\ \mathrm{m}$, diperoleh $s \geq (0{,}06 \times 0{,}44 \div 1)\times2{,}5=0{,}066\ \mathrm{m}$. Nilai ini hanya contoh hitung, bukan penetapan faktor untuk proyek; faktor wajib dipilih dari standar dan kondisi sebenarnya. Latihan 19.1: hitung kebutuhan jarak pisah jika faktor dan panjang lintasan yang tervalidasi masing-masing $0{,}08$, $0{,}35$, $1{,}2$, dan $3{,}0\ \mathrm{m}$.</p>
-<h4>Batas Cakupan</h4><p>Penilaian ini bukan pengganti kajian bahaya gas, desain instalasi listrik, ataupun persetujuan pihak berwenang.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jarak pemisah desain pada atap gedung adalah $s_{\text{desain}} = 0{,}48\text{ m}$, sedangkan hasil inspeksi menemukan jalur kabel CCTV hanya berjarak $s_{\text{aktual}} = 0{,}22\text{ m}$ dari down conductor. Terjadi defisit jarak sebesar $\Delta s = 0{,}48 - 0{,}22 = 0{,}26\text{ m}$, sehingga jalur wajib digeser atau disambungkan ke ikatan ekuipotensial melalui SPD. Latihan 19.1: Jika batas desain $0{,}60\text{ m}$ dan jarak pipa logam terpasang $0{,}35\text{ m}$, hitung defisit jarak dan usulkan dua solusi korektif.</p>
+  <h4>Batas Cakupan</h4><p>Penilaian ini bukan pengganti kajian bahaya gas, desain instalasi listrik, ataupun persetujuan pihak berwenang.</p>
 <h4>Keterkaitan</h4><p>Temuan jarak pisah berkaitan dengan ikatan ekuipotensial dan koordinasi SPD pada sistem masuk.</p>
 <h4>Kesalahan umum</h4><p>Menganggap jarak yang tampak cukup dari luar pasti memenuhi perhitungan jarak pisah.</p>
 </details>
