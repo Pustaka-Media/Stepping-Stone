@@ -2,6553 +2,3576 @@
 
 <h2>Daftar Bab Buku 82</h2>
 
-<p><strong>Batas Cakupan:</strong> Studi kasus terintegrasi: jaringan servis ATPM (after sales); armada tambang Batubara (availability); alat berat konstruksi proyek infrastruktur; karoseri dan modifikasi legal; pemain Indonesia di pasar regional; lessons learned; di sini sudut pandang pasar, bisnis, dan kebijakan industri — analisis kegagalan teknisnya ada di rumpun Analisis Kegagalan Mesin dan FMEA di cabang ini. TIDAK membahas strategi bisnis otomotif dan pemasaran (di luar 12 bidang: manajemen dan pemasaran), tidak membahas regulasi homologasi penuh (di luar 12 bidang: regulasi dan sertifikasi kendaraan), dan tidak membahas ekonomi pasar otomotif global (di luar 12 bidang: ekonomi industri)</p>
+<p><strong>Batas Cakupan:</strong> Studi kasus terintegrasi mengenai jaringan servis ATPM (<em>after-sales</em> dan rantai pasok suku cadang), ketersediaan armada tambang batubara (<em>availability</em>, MTBF/MTTR, dan <em>match factor</em>), alat berat konstruksi proyek infrastruktur (produktivitas, traksi, dan biaya O&amp;O), karoseri dan modifikasi legal (aspek rekayasa struktur, distribusi beban gandar, dan batas dimensi PP No. 55 Tahun 2012), fenomena ODOL, rantai pasok komponen/TKDN, posisi pemain Indonesia di pasar regional ASEAN, serta <em>lessons learned</em> operasional dan kebijakan industri. Analisis kegagalan teknis komponen mesin secara mikro dibahas terpisah di rumpun Analisis Kegagalan Mesin dan FMEA pada cabang ini. Buku ini TIDAK membahas strategi pemasaran otomotif penuh, tidak membahas prosedur homologasi administratif hukum secara lengkap, dan tidak membahas ekonomi makro pasar otomotif global.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</h2></summary>
+<summary><h2>Bab 1: Lanskap Industri Otomotif dan Alat Berat di Indonesia</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memetakan posisi strategis ekosistem kendaraan bermotor dan alat berat nasional dari perspektif rekayasa operasi, purnajual, dan kebijakan rantai pasok. Rujukan utama bab ini: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+<details>
+<summary><h3>A. Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Catatan:</strong> Fokus 1A: Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat — transisi dari prasyarat mekanika teknik, statistika dasar, dan pengantar sistem otomotif ke Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi).</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengklasifikasikan segmen armada di Indonesia berdasarkan fungsi teknis, kapasitas muat, dan siklus tugas.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: pembedaan segmen niaga ringan, truk tambang <em>off-highway</em>, dan alat berat hidrolik.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Karakteristik beban kerja kendaraan ringan, truk niaga ringan hingga berat, serta alat berat konstruksi dan pertambangan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan kelas GVW (kg) terhadap jam operasi tahunan (jam/tahun) dan intensitas pemeliharaan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Truk niaga dengan JBB 8.000–16.000 kg beroperasi 2.500–3.500 jam/tahun dibanding kendaraan penumpang 400–700 jam/tahun, sehingga menuntut arsitektur purnajual berbeda.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</em> (Bab 1A); prasyarat di prasyarat mekanika teknik, statistika dasar, dan pengantar sistem otomotif, lanjutan di Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi).</p>
 
-  </details>
+<h4>Keterkaitan</h4>
+<p>prasyarat mekanika teknik, statistika dasar, dan pengantar sistem otomotif → Bab 1A → Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: studi Kasus: Otomotif dan Alat Berat di Indonesia untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari mencampuradukkan metrik penjualan ritel kendaraan penumpang dengan utilisasi jam kerja alat berat.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</h2></summary>
+<summary><h3>B. Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini; Mekanisme karoseri dan modifikasi legal langkah demi langkah; Bukti, data, dan contoh pendukung karoseri dan modifikasi legal; Sejarah singkat pemahaman tentang karoseri dan modifikasi legal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 1B: Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi — transisi dari Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat) ke Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara).</p>
 
-  <details>
-  <summary><h3>A. Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan batas tanggung jawab rekayasa antara prinsipal, ATPM, diler, dan kontraktor pemilik armada.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: kontrak purnajual berbasis kinerja dan insentif ketersediaan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian karoseri dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Struktur aliran unit, suku cadang, garansi, dan kontrak pemeliharaan (FMC/MARC).</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (karoseri; modifikasi legal) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan matriks RACI lintas prinsipal–ATPM–diler–operator untuk keandalan armada.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada kontrak Full Maintenance Contract (FMC) alat berat tambang, ATPM menjamin target ketersediaan fisik (PA) sementara kontraktor menjaga disiplin pengoperasian.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi</em> (Bab 1B); prasyarat di Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat), lanjutan di Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme karoseri dan modifikasi legal langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat) → Bab 1B → Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karoseri dan modifikasi legal meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Ke depan, hasilnya diteruskan ke "Mekanisme karoseri dan modifikasi legal langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme karoseri dan modifikasi legal langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme karoseri dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (karoseri; modifikasi legal) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karoseri dan modifikasi legal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung karoseri pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Mekanisme karoseri dan modifikasi legal langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme karoseri dan modifikasi legal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang karoseri dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (karoseri; modifikasi legal) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung karoseri dan modifikasi legal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karoseri dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (karoseri; modifikasi legal) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang karoseri dan modifikasi legal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karoseri dan modifikasi legal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiator kotor memicu overheat dan konsumsi boros); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam karoseri dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada karoseri dan modifikasi legal untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar lessons learned". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menganggap seluruh tanggung jawab kerusakan akibat beban berlebih selalu menjadi tanggungan pabrikan.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertanyaan terbuka seputar lessons learned</h2></summary>
+<summary><h3>C. Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara</h3></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui mekanisme lessons learned langkah demi langkah; Bukti, data, dan contoh pendukung lessons learned; Salah tafsir yang lazim mengenai lessons learned; Sejarah singkat pemahaman tentang lessons learned. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar lessons learned sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 1C: Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara — transisi dari Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi) ke Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia).</p>
 
-  <details>
-  <summary><h3>A. Mekanisme lessons learned langkah demi langkah</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengidentifikasi dampak iklim tropis basah, korosi pesisir, dan kondisi jalan lintas pulau terhadap operasi armada.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar lessons learned.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: penyesuaian jadwal perawatan preventif terhadap musim hujan dan kemarau.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme lessons learned langkah demi langkah dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kelembapan tinggi, curah hujan musiman, debu tambang, serta keterbatasan infrastruktur logistik suku cadang antar-pulau.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi faktor koreksi lingkungan terhadap interval servis dan umur komponen habis pakai.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Curah hujan tinggi di Kalimantan memicu penurunan traksi jalan angkut dan memperpanjang waktu siklus truk angkut sebesar 15–25% jika tata kelola drainase jalan lemah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara</em> (Bab 1C); prasyarat di Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi), lanjutan di Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi) → Bab 1C → Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lessons learned meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar lessons learned. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lessons learned tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lessons learned pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme lessons learned langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme lessons learned langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lessons learned dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai lessons learned dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lessons learned") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lessons learned ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lessons learned dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar lessons learned. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai lessons learned") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lessons learned tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan lessons learned dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar lessons learned. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang lessons learned") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian pertanyaan terbuka seputar lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam lessons learned dalam pertanyaan terbuka seputar lessons learned</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar lessons learned. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar lessons learned untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pemain Indonesia di pasar regional". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar lessons learned dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menerapkan interval perawatan katalog negara subtropis secara mentah tanpa penyesuaian lingkungan tropis.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Batas keabsahan uraian tentang pemain Indonesia di pasar regional</h2></summary>
+<summary><h3>D. Standar Teknis dan Kerangka Regulasi Kunci di Indonesia</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian pemain Indonesia di pasar regional dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional; Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional; Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang pemain Indonesia di pasar regional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 1D: Standar Teknis dan Kerangka Regulasi Kunci di Indonesia — transisi dari Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara) ke Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan).</p>
 
-  <details>
-  <summary><h3>A. Pengertian pemain Indonesia di pasar regional dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu merangkum payung hukum teknis yang membatasi operasi kendaraan jalan raya dan peralatan tambang nasional.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemain Indonesia di pasar regional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: ruang lingkup regulasi teknis yang relevan bagi insinyur operasi.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemain Indonesia di pasar regional dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Keterkaitan UU No. 22/2009, PP No. 55/2012, dan Kepmen ESDM No. 1827 K/30/MEM/2018 sebagai batas operasi.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemain Indonesia di pasar regional sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — pemain Indonesia di pasar regional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan kewajiban keselamatan operasi (KO) sarana jalan raya versus sarana tambang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemain Indonesia di pasar regional diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemain Indonesia di pasar regional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Armada jalan raya tunduk pada batas dimensi dan JBB PP No. 55/2012, sedangkan alat berat di dalam IUP tambang diatur melalui SMKP Minerba pada Lampiran IV Kepmen ESDM 1827/2018.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemain Indonesia di pasar regional dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada pemain Indonesia di pasar regional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemain Indonesia di pasar regional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemain Indonesia di pasar regional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Standar Teknis dan Kerangka Regulasi Kunci di Indonesia</em> (Bab 1D); prasyarat di Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara), lanjutan di Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pemain Indonesia di pasar regional dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara) → Bab 1D → Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemain Indonesia di pasar regional meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemain Indonesia di pasar regional sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Pada akhir subbab, pembaca sanggup membedakan pemain Indonesia di pasar regional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Pokok hubungan dasar pemain Indonesia di pasar regional pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — pemain Indonesia di pasar regional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemain Indonesia di pasar regional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Pengertian pemain Indonesia di pasar regional dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemain Indonesia di pasar regional dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemain Indonesia di pasar regional dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemain Indonesia di pasar regional, kekeliruan khas pembaca adalah tertukar antara pemain Indonesia di pasar regional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemain Indonesia di pasar regional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemain Indonesia di pasar regional pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemain Indonesia di pasar regional, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — pemain Indonesia di pasar regional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemain Indonesia di pasar regional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemain Indonesia di pasar regional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemain Indonesia di pasar regional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pemain Indonesia di pasar regional yang memuat pemain Indonesia di pasar regional: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada pemain Indonesia di pasar regional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemain Indonesia di pasar regional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemain Indonesia di pasar regional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemain Indonesia di pasar regional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Pokok kegagalan model pemain Indonesia di pasar regional pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (pemain Indonesia di pasar regional) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemain Indonesia di pasar regional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemain Indonesia di pasar regional dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Pada akhir subbab, pembaca sanggup membedakan pemain Indonesia di pasar regional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemain Indonesia di pasar regional dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemain Indonesia di pasar regional sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — pemain Indonesia di pasar regional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemain Indonesia di pasar regional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemain Indonesia di pasar regional diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemain Indonesia di pasar regional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemain Indonesia di pasar regional dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada pemain Indonesia di pasar regional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemain Indonesia di pasar regional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemain Indonesia di pasar regional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemain Indonesia di pasar regional sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemain Indonesia di pasar regional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian batas keabsahan uraian tentang pemain Indonesia di pasar regional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemain Indonesia di pasar regional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — pemain Indonesia di pasar regional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemain Indonesia di pasar regional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pemain Indonesia di pasar regional untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemain Indonesia di pasar regional dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemain Indonesia di pasar regional, kekeliruan khas pembaca adalah tertukar antara pemain Indonesia di pasar regional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyetarakan aturan kelayakan jalan umum dengan aturan keselamatan operasi tambang tertutup.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</h2></summary>
+<summary><h3>E. Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur; Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata; Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur; Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 1E: Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan — transisi dari Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia) ke Bab 2.</p>
 
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan keterhubungan buku studi kasus ini dengan bidang keandalan, manajemen perawatan, dan batas disiplin luar.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat berat konstruksi proyek infrastruktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: navigasi studi kasus dari hulu purnajual hingga kebijakan industri.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alat berat konstruksi proyek infrastruktur pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perbedaan antara analisis kasus sistemik armada dan diagnosis kegagalan komponen mekanis spesifik.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (alat berat konstruksi proyek infrastruktur) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Panduan pembacaan lintas bab untuk insinyur ATPM, manajer armada tambang, dan perencana konstruksi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Studi kasus ketersediaan truk tambang di Bab 4–6 memanfaatkan indikator MTBF dan PA tanpa mengulang metode FMEA mikro yang dibahas di rumpun Analisis Kegagalan Mesin.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</em> (Bab 1E); prasyarat di Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia), lanjutan di Bab 2.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Ruang subbab berikutnya ("Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia) → Bab 1E → Bab 2. Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alat berat konstruksi proyek infrastruktur meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Ke depan, hasilnya diteruskan ke "Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari mencari prosedur perancangan mekanisme mesin rinci di dalam buku studi kasus operasi dan industri.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alat berat konstruksi proyek infrastruktur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alat berat konstruksi proyek infrastruktur, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (alat berat konstruksi proyek infrastruktur) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alat berat konstruksi proyek infrastruktur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alat berat konstruksi proyek infrastruktur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur yang memuat alat berat konstruksi proyek infrastruktur: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada alat berat konstruksi proyek infrastruktur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alat berat konstruksi proyek infrastruktur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alat berat konstruksi proyek infrastruktur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alat berat konstruksi proyek infrastruktur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mesin diesel adalah jantung semua alat berat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alat berat konstruksi proyek infrastruktur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Pokok kegagalan model alat berat konstruksi proyek infrastruktur pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan alat berat konstruksi proyek infrastruktur pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat berat konstruksi proyek infrastruktur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — alat berat konstruksi proyek infrastruktur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada alat berat konstruksi proyek infrastruktur, kekeliruan khas pembaca adalah tertukar antara alat berat konstruksi proyek infrastruktur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat berat konstruksi proyek infrastruktur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada alat berat konstruksi proyek infrastruktur, kekeliruan khas pembaca adalah tertukar antara alat berat konstruksi proyek infrastruktur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Pada akhir subbab, pembaca sanggup membedakan alat berat konstruksi proyek infrastruktur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Sintesis sementara mengenai alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat berat konstruksi proyek infrastruktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai alat berat konstruksi proyek infrastruktur dalam salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (alat berat konstruksi proyek infrastruktur) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem radiator kotor memicu overheat dan konsumsi boros pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang alat berat konstruksi proyek infrastruktur untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
-
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h2></summary>
+<summary><h2>Bab 2: Arsitektur Jaringan Servis ATPM dan Operasi Bengkel</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah; Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menganalisis desain kapasitas jaringan purnajual Agen Tunggal Pemegang Merek (ATPM) di Indonesia mulai dari bengkel resmi hingga bengkel satelit. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <details>
-  <summary><h3>A. Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini</h3></summary>
+<details>
+<summary><h3>A. Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Catatan:</strong> Fokus 2A: Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit — transisi dari Bab 1 ke Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik).</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pada akhir subbab, pembaca sanggup membedakan di sini sudut pandang pasar dari bisnis dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini sudut pandang pasar dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi arsitektur fasilitas purnajual 3S, 2S, dan unit servis bergerak untuk jangkauan geografis luas.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: struktur hierarki layanan purnajual ATPM dan diler resmi.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio stall servis terhadap populasi unit terdaftar (<em>units in operation</em>) dan waktu tempuh pelanggan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur penentuan kelas bengkel berdasarkan kepadatan populasi armada dan radius layanan (km).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk wilayah operasional pertambangan terpencil dengan radius di atas 120 km dari kota provinsi, unit servis bergerak (service truck) menurunkan waktu tunggu respons dibanding membangun bengkel 3S penuh.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini sudut pandang pasar, bisnis, dan kebijakan industri — meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</em> (Bab 2A); prasyarat di Bab 1, lanjutan di Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik).</p>
 
-  </details>
+<h4>Keterkaitan</h4>
+<p>Bab 1 → Bab 2A → Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok hubungan dasar di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, kekeliruan khas pembaca adalah tertukar antara di sini sudut pandang pasar dan bisnis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pada akhir subbab, pembaca sanggup membedakan di sini sudut pandang pasar dari bisnis dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme di sini sudut pandang pasar dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok kegagalan model di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini sudut pandang pasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait di sini sudut pandang pasar dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem radiator kotor memicu overheat dan konsumsi boros pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — untuk dipakai pada bab berikutnya, "Bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari membangun kapasitas stall seragam di semua cabang tanpa mempertimbangkan populasi unit aktif.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h2></summary>
+<summary><h3>B. Perhitungan Kapasitas Stall dan Utilisasi Mekanik</h3></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui bukti, data, dan contoh pendukung studi kasus terintegrasi: jaringan servis ATPM (after sales); Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata; Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales); Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 2B: Perhitungan Kapasitas Stall dan Utilisasi Mekanik — transisi dari Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit) ke Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)).</p>
 
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung kapasitas harian bengkel ATPM berdasarkan jumlah stall, jam kerja, efisiensi, dan durasi pekerjaan rata-rata.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: penyeimbangan beban kerja mekanik dan penjadwalan janji servis.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung studi kasus terintegrasi: jaringan servis ATPM (after sales) pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jam tersedia (<em>available hours</em>), jam produktif (<em>clocked hours</em>), dan jam terjual (<em>sold/billed hours</em>).</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Rumus $K = (n_{\text{stall}} \times T_{\text{kerja}} \times \eta) / t_{\text{pekerjaan}}$.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan 8 stall, jam kerja 8 jam/hari, efisiensi 85%, dan durasi servis rata-rata 2.0 jam/unit, kapasitas bengkel mencapai 27.2 unit/hari (dibulatkan 27 unit/hari).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Perhitungan Kapasitas Stall dan Utilisasi Mekanik</em> (Bab 2B); prasyarat di Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit), lanjutan di Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab berikutnya ("Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit) → Bab 2B → Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi kasus terintegrasi: jaringan servis ATPM (after sales) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Ke depan, hasilnya diteruskan ke "Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Pada akhir subbab, pembaca sanggup membedakan studi kasus terintegrasi: jaringan servis ATPM (after sales) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan studi kasus terintegrasi: jaringan servis ATPM (after sales) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada karoseri dan modifikasi legal". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari mengasumsikan efisiensi stall 100% tanpa memperhitungkan waktu persiapan alat dan tunggu suku cadang.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada karoseri dan modifikasi legal</h2></summary>
+<summary><h3>C. Alur Kerja Servis (Service Reception hingga Final Inspection)</h3></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar karoseri dan modifikasi legal; Penerapan karoseri dan modifikasi legal pada kasus nyata; Batas keabsahan dan kegagalan model karoseri dan modifikasi legal; Salah tafsir yang lazim mengenai karoseri dan modifikasi legal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada karoseri dan modifikasi legal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 2C: Alur Kerja Servis (Service Reception hingga Final Inspection) — transisi dari Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik) ke Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time).</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar karoseri dan modifikasi legal</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan rantai proses bengkel dari penerimaan kendaraan, estimasi waktu, pengerjaan, hingga uji akhir kualitas.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: tata letak stall, penugasan teknisi, dan pengendalian mutu bengkel.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok hubungan dasar karoseri pada subbab ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Waktu siklus servis (<em>service lead time</em>), titik hambatan (<em>bottleneck</em>) di area tunggu komponen, dan <em>quality gate</em>.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis pemetaan aliran nilai (<em>value stream</em>) untuk memangkas jeda administratif sebelum perbaikan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Pemisahan jalur servis cepat (<em>quick service</em> maksimal 60 menit) dari perbaikan berat mencegah antrean kendaraan perawatan berkala terhambat oleh pekerjaan turun mesin.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karoseri dan modifikasi legal diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Alur Kerja Servis (Service Reception hingga Final Inspection)</em> (Bab 2C); prasyarat di Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik), lanjutan di Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Ruang subbab berikutnya ("Penerapan karoseri dan modifikasi legal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik) → Bab 2C → Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karoseri dan modifikasi legal meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Ke depan, hasilnya diteruskan ke "Penerapan karoseri dan modifikasi legal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karoseri dan modifikasi legal dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karoseri dan modifikasi legal, kekeliruan khas pembaca adalah tertukar antara karoseri dan modifikasi legal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan karoseri dan modifikasi legal pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan karoseri dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karoseri dan modifikasi legal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karoseri dan modifikasi legal diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar karoseri dan modifikasi legal") dan subbab berikutnya ("Batas keabsahan dan kegagalan model karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karoseri dan modifikasi legal dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karoseri dan modifikasi legal, kekeliruan khas pembaca adalah tertukar antara karoseri dan modifikasi legal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karoseri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok kegagalan model karoseri pada subbab ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karoseri dan modifikasi legal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan karoseri dan modifikasi legal pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan karoseri dan modifikasi legal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai karoseri dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karoseri dan modifikasi legal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem mesin diesel adalah jantung semua alat berat pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model karoseri dan modifikasi legal") dan subbab berikutnya ("Pertanyaan terbuka terkait karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karoseri dan modifikasi legal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait karoseri dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai karoseri dan modifikasi legal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karoseri dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada karoseri dan modifikasi legal yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait karoseri dan modifikasi legal") dan subbab berikutnya ("Sintesis sementara mengenai karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karoseri dan modifikasi legal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian besaran dan hubungan kunci pada karoseri dan modifikasi legal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai karoseri dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada karoseri dan modifikasi legal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karoseri dan modifikasi legal diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karoseri dan modifikasi legal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada karoseri dan modifikasi legal untuk dipakai pada bab berikutnya, "Model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karoseri dan modifikasi legal dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari mengukur produktivitas hanya dari kecepatan penyelesaian tanpa mengaudit tingkat perbaikan ulang (<em>comeback</em>).</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</h2></summary>
+<summary><h3>D. Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales); Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales); Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 2D: Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time — transisi dari Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)) ke Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis).</p>
 
-  <details>
-  <summary><h3>A. Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu merumuskan indikator teknis dan pengalaman pelanggan untuk memantau efektivitas jaringan servis ATPM.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Pada akhir subbab, pembaca sanggup membedakan studi kasus terintegrasi: jaringan servis ATPM (after sales) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: evaluasi kinerja teknisi dan umpan balik ke rekayasa kualitas ATPM.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fix-It-Right-First-Time (FIRFT), <em>turnaround time</em> (TAT), <em>customer retention</em>, dan rasio <em>comeback</em>.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Perhitungan $\text{FIRFT} = (1 - N_{\text{comeback}} / N_{\text{total}}) \times 100\%$.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika dari 400 perintah kerja bulanan terdapat 12 kasus perbaikan ulang untuk keluhan yang sama, maka skor FIRFT tercatat sebesar 97,0% dan menjadi pemicu audit prosedur diagnosis.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time</em> (Bab 2D); prasyarat di Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)), lanjutan di Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)) → Bab 2D → Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi kasus terintegrasi: jaringan servis ATPM (after sales) meletakkan bekal bagi seluruh rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales) pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi kasus terintegrasi: jaringan servis ATPM (after sales) diringkas oleh pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi kasus terintegrasi: jaringan servis ATPM (after sales) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi kasus terintegrasi: jaringan servis ATPM (after sales) dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada studi kasus terintegrasi: jaringan servis ATPM (after sales), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi kasus terintegrasi: jaringan servis ATPM (after sales) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi kasus terintegrasi: jaringan servis ATPM (after sales) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem undercarriage menyerap porsi biaya perawatan terbesar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Pada akhir subbab, pembaca sanggup membedakan studi kasus terintegrasi: jaringan servis ATPM (after sales) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada lessons learned". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari mengejar penurunan TAT secara agresif dengan memotong tahapan inspeksi keselamatan akhir.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Besaran dan hubungan kunci pada lessons learned</h2></summary>
+<summary><h3>E. Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian lessons learned dan kedudukannya dalam bab ini; Mekanisme lessons learned langkah demi langkah; Penerapan lessons learned pada kasus nyata; Batas keabsahan dan kegagalan model lessons learned. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada lessons learned sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 2E: Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis — transisi dari Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time) ke Bab 3.</p>
 
-  <details>
-  <summary><h3>A. Pengertian lessons learned dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu merancang program sertifikasi teknisi berjenjang untuk menjaga konsistensi mutu layanan di seluruh diler.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada lessons learned.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: kesiapan sumber daya manusia purnajual menghadapi kompleksitas kendaraan modern.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian lessons learned dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jenjang teknisi dasar, spesialis sistem, hingga <em>master technician</em> serta kalibrasi alat ukur bengkel.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Penyelarasan kurikulum pelatihan dengan profil gangguan paling sering (<em>top failure modes</em>) armada lokal.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Ketersediaan satu <em>master technician</em> per 6–8 stall umum memastikan kasus gangguan elektronik dan hidrolik kompleks tidak tertahan melebihi target 24 jam.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis</em> (Bab 2E); prasyarat di Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time), lanjutan di Bab 3.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme lessons learned langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time) → Bab 2E → Bab 3. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lessons learned meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada lessons learned. Ke depan, hasilnya diteruskan ke "Mekanisme lessons learned langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada lessons learned dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari membeli perangkat pemindai diagnostik canggih tanpa program pembaruan kompetensi teknisi berkala.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme lessons learned langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lessons learned tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme lessons learned langkah demi langkah dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem radiator kotor memicu overheat dan konsumsi boros pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada lessons learned. Ruang subbab sebelumnya ("Pengertian lessons learned dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan lessons learned pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian lessons learned dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lessons learned pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan lessons learned pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lessons learned pada kasus nyata dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme lessons learned langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme lessons learned langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lessons learned dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Pokok kegagalan model lessons learned pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada lessons learned. Ruang subbab sebelumnya ("Penerapan lessons learned pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lessons learned pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada lessons learned dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lessons learned dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai lessons learned dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada lessons learned. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model lessons learned") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada lessons learned dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lessons learned, kekeliruan khas pembaca adalah tertukar antara lessons learned dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan lessons learned dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai lessons learned") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian besaran dan hubungan kunci pada lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam lessons learned dalam besaran dan hubungan kunci pada lessons learned</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada lessons learned untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h2></summary>
+<summary><h2>Bab 3: Manajemen Rantai Pasok Suku Cadang dan Layanan Purnajual</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah; Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas rekayasa logistik suku cadang ATPM di Indonesia untuk menekan downtime armada dan menjaga biaya inventori tetap terkendali. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
+<details>
+<summary><h3>A. Klasifikasi ABC-VED untuk Inventori Suku Cadang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Catatan:</strong> Fokus 3A: Klasifikasi ABC-VED untuk Inventori Suku Cadang — transisi dari Bab 2 ke Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder).</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini sudut pandang pasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok hubungan dasar di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengelompokkan suku cadang berdasarkan nilai pemakaian (ABC) dan kekritisan terhadap operasi armada (VED).</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: kebijakan pengisian ulang inventori nasional dan diler cabang.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Item <em>fast moving</em>, <em>slow moving</em>, <em>vital</em> (menghentikan unit), <em>essential</em>, dan <em>desirable</em>.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Penyusunan matriks prioritas stok 3×3 untuk menetapkan tingkat layanan (<em>service level</em>) berbeda per kelas.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab berikutnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Filter bahan bakar dan sensor tekanan oli bernilai rendah tetapi berstatus <em>Vital</em> wajib disimpan di stok pengaman diler agar tidak memicu <em>unit down</em> berhari-hari.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini sudut pandang pasar, bisnis, dan kebijakan industri — meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ke depan, hasilnya diteruskan ke "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Klasifikasi ABC-VED untuk Inventori Suku Cadang</em> (Bab 3A); prasyarat di Bab 2, lanjutan di Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder).</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 2 → Bab 3A → Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini sudut pandang pasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme di sini sudut pandang pasar dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini sudut pandang pasar pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") dan subbab berikutnya ("Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini sudut pandang pasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan di sini sudut pandang pasar dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, kekeliruan khas pembaca adalah tertukar antara di sini sudut pandang pasar dan bisnis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok kegagalan model di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai di sini sudut pandang pasar dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang di sini sudut pandang pasar dalam sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — untuk dipakai pada bab berikutnya, "Keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menetapkan kebijakan stok pengaman seragam untuk seluruh kode suku cadang tanpa melihat kekritisan operasi.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</h2></summary>
+<summary><h3>B. Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar karoseri dan modifikasi legal; Bukti, data, dan contoh pendukung karoseri dan modifikasi legal; Penerapan karoseri dan modifikasi legal pada kasus nyata; Pertanyaan terbuka terkait karoseri dan modifikasi legal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 3B: Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder — transisi dari Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang) ke Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site).</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar karoseri dan modifikasi legal</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung kinerja pemenuhan suku cadang seketika (<em>first-time pick fill rate</em>) dan beban <em>backorder</em>.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karoseri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengukuran KPI gudang suku cadang regional dan nasional.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar karoseri pada subbab ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio baris pesanan terpenuhi penuh, <em>emergency order</em>, serta waktu tunggu pengiriman darurat.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Formula $\text{Backorder} = N_{\text{baris}} \times (1 - \text{Fill Rate})$.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan target fill rate 94% pada 2500 baris pesanan per bulan, tetap timbul 150 baris <em>backorder</em> yang harus dikelola lewat jaringan pengiriman antar-gudang.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder</em> (Bab 3B); prasyarat di Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang), lanjutan di Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang) → Bab 3B → Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karoseri dan modifikasi legal meletakkan bekal bagi seluruh rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karoseri dan modifikasi legal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karoseri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung karoseri pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (karoseri; modifikasi legal) diurai lebih dulu, sebab kekeliruan pada keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar karoseri dan modifikasi legal") dan subbab berikutnya ("Penerapan karoseri dan modifikasi legal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan karoseri dan modifikasi legal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan karoseri dan modifikasi legal pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan karoseri dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</li>
-    <li>Pokok modifikasi legal pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung karoseri dan modifikasi legal") dan subbab berikutnya ("Pertanyaan terbuka terkait karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karoseri dan modifikasi legal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karoseri dari modifikasi legal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait karoseri dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karoseri dan modifikasi legal, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karoseri dan modifikasi legal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karoseri dan modifikasi legal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini yang memuat karoseri: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada karoseri dan modifikasi legal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karoseri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karoseri dan modifikasi legal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan karoseri dan modifikasi legal pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan karoseri dan modifikasi legal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karoseri dari modifikasi legal dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karoseri dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Alat berat konstruksi proyek infrastruktur". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karoseri dan modifikasi legal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan karoseri dan modifikasi legal dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menganggap fill rate 94% sudah bebas risiko padahal 6% kekosongan bisa didominasi komponen kritis.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Alat berat konstruksi proyek infrastruktur</h2></summary>
+<summary><h3>C. Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian alat berat konstruksi proyek infrastruktur dan kedudukannya dalam bab ini; Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah; Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur; Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan alat berat konstruksi proyek infrastruktur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 3C: Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site — transisi dari Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder) ke Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman).</p>
 
-  <details>
-  <summary><h3>A. Pengertian alat berat konstruksi proyek infrastruktur dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan konfigurasi penyimpanan suku cadang terpusat dan terdistribusi di kepulauan Indonesia.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat berat konstruksi proyek infrastruktur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: koordinasi logistik laut, udara, dan darat lintas pulau.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alat berat konstruksi proyek infrastruktur dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Gudang nasional (<em>parts distribution center</em>), depo pulau, serta stok konsinyasi di lokasi tambang.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (alat berat konstruksi proyek infrastruktur) diurai lebih dulu, sebab kekeliruan pada alat berat konstruksi proyek infrastruktur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi <em>trade-off</em> biaya modal inventori terhadap biaya <em>downtime</em> per jam armada pelanggan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Menempatkan komponen <em>undercarriage</em> dan selang hidrolik di stok konsinyasi dekat lokasi tambang di Kalimantan memangkas waktu tunggu dari 3–5 hari menjadi kurang dari 2 jam.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site</em> (Bab 3C); prasyarat di Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder), lanjutan di Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini alat berat konstruksi proyek infrastruktur dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder) → Bab 3C → Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alat berat konstruksi proyek infrastruktur meletakkan bekal bagi seluruh rangkaian alat berat konstruksi proyek infrastruktur. Ke depan, hasilnya diteruskan ke "Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan alat berat konstruksi proyek infrastruktur dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat berat konstruksi proyek infrastruktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Pengertian alat berat konstruksi proyek infrastruktur dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alat berat konstruksi proyek infrastruktur dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan alat berat konstruksi proyek infrastruktur dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada alat berat konstruksi proyek infrastruktur, kekeliruan khas pembaca adalah tertukar antara alat berat konstruksi proyek infrastruktur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Pada akhir subbab, pembaca sanggup membedakan alat berat konstruksi proyek infrastruktur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam alat berat konstruksi proyek infrastruktur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alat berat konstruksi proyek infrastruktur pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — alat berat konstruksi proyek infrastruktur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alat berat konstruksi proyek infrastruktur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem radiator kotor memicu overheat dan konsumsi boros pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme alat berat konstruksi proyek infrastruktur langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat berat konstruksi proyek infrastruktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat berat konstruksi proyek infrastruktur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat berat konstruksi proyek infrastruktur sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — alat berat konstruksi proyek infrastruktur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam alat berat konstruksi proyek infrastruktur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat berat konstruksi proyek infrastruktur diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat berat konstruksi proyek infrastruktur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat berat konstruksi proyek infrastruktur dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada alat berat konstruksi proyek infrastruktur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat berat konstruksi proyek infrastruktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat berat konstruksi proyek infrastruktur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini alat berat konstruksi proyek infrastruktur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat berat konstruksi proyek infrastruktur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat berat konstruksi proyek infrastruktur secara tepat dalam rangkaian alat berat konstruksi proyek infrastruktur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alat berat konstruksi proyek infrastruktur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam alat berat konstruksi proyek infrastruktur dalam alat berat konstruksi proyek infrastruktur</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat berat konstruksi proyek infrastruktur dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — alat berat konstruksi proyek infrastruktur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alat berat konstruksi proyek infrastruktur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat berat konstruksi proyek infrastruktur bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat berat konstruksi proyek infrastruktur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alat berat konstruksi proyek infrastruktur diambil kasus yang memuat alat berat konstruksi proyek infrastruktur, lalu alat berat konstruksi proyek infrastruktur dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat berat konstruksi proyek infrastruktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat berat konstruksi proyek infrastruktur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam alat berat konstruksi proyek infrastruktur. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang alat berat konstruksi proyek infrastruktur" sebagai bekal masuk; tanpa bekal itu, alat berat konstruksi proyek infrastruktur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal alat berat konstruksi proyek infrastruktur untuk dipakai pada bab berikutnya, "Model teoretis untuk lessons learned". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan alat berat konstruksi proyek infrastruktur dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari memangkas stok regional demi efisiensi neraca gudang tanpa menghitung denda <em>downtime</em> kontrak FMC.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk lessons learned</h2></summary>
+<summary><h3>D. Peramalan Permintaan Komponen Aus dan Musiman</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar lessons learned; Bukti, data, dan contoh pendukung lessons learned; Penerapan lessons learned pada kasus nyata; Teknik pengukuran yang terkait dengan lessons learned. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk lessons learned sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 3D: Peramalan Permintaan Komponen Aus dan Musiman — transisi dari Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site) ke Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian).</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar lessons learned</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan metode peramalan berbasis jam operasi armada (<em>population-based forecasting</em>) untuk suku cadang.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian model teoretis untuk lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: sinkronisasi jadwal pemeliharaan preventif dengan rencana pengadaan.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk lessons learned</li>
-    <li>Pokok hubungan dasar lessons learned pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Konsumsi filter, ban, gigi <em>bucket</em>, dan pelumas yang terkait langsung dengan jadwal servis periodik.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Kalkulasi kebutuhan kuartalan dari perkalian populasi unit aktif, jam kerja/unit, dan laju penggantian.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika 40 unit truk angkut masing-masing menempuh 450 jam/bulan dengan penggantian filter setiap 250 jam, kebutuhan dasar mencapai $(40 \times 450)/250 = 72$ set filter per bulan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Peramalan Permintaan Komponen Aus dan Musiman</em> (Bab 3D); prasyarat di Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site), lanjutan di Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site) → Bab 3D → Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lessons learned meletakkan bekal bagi seluruh rangkaian model teoretis untuk lessons learned. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lessons learned ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian model teoretis untuk lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk lessons learned</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lessons learned pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar lessons learned") dan subbab berikutnya ("Penerapan lessons learned pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lessons learned pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan lessons learned pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian model teoretis untuk lessons learned. Pada akhir subbab, pembaca sanggup membedakan lessons learned dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk lessons learned.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lessons learned pada kasus nyata dalam model teoretis untuk lessons learned</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk lessons learned. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lessons learned") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian model teoretis untuk lessons learned. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lessons learned tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan lessons learned dalam model teoretis untuk lessons learned</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan lessons learned pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lessons learned pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lessons learned rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk lessons learned. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian model teoretis untuk lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam lessons learned dalam model teoretis untuk lessons learned</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk lessons learned. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk lessons learned untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pemain Indonesia di pasar regional". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan rata-rata historis penjualan suku cadang semata tanpa memantau perubahan populasi armada.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan pemain Indonesia di pasar regional</h2></summary>
+<summary><h3>E. Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemain Indonesia di pasar regional; Mekanisme pemain Indonesia di pasar regional langkah demi langkah; Penerapan pemain Indonesia di pasar regional pada kasus nyata; Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pemain Indonesia di pasar regional sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 3E: Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian — transisi dari Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman) ke Bab 4.</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menilai peran komponen rekondisi pabrikan (<em>reman</em>) dalam menekan biaya total kepemilikan tanpa mengorbankan keandalan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Pada akhir subbab, pembaca sanggup membedakan pemain Indonesia di pasar regional dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pemain Indonesia di pasar regional.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: efisiensi biaya operasi armada dan keberlanjutan material.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Pokok hubungan dasar pemain Indonesia di pasar regional pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Siklus pengembalian inti (<em>core return</em>), uji kinerja setara baru, dan pengendalian suku cadang palsu.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Unsur istilah yang menyusunnya (pemain Indonesia di pasar regional) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemain Indonesia di pasar regional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Perbandingan biaya siklus hidup komponen baru versus <em>reman</em> resmi dengan garansi pabrikan.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Penggunaan mesin atau pompa hidrolik <em>reman</em> resmi pabrikan umumnya menurunkan biaya penggantian 30–40% dibanding unit baru dengan waktu <em>turnaround</em> lebih singkat.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</em> (Bab 3E); prasyarat di Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman), lanjutan di Bab 4.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab berikutnya ("Mekanisme pemain Indonesia di pasar regional langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman) → Bab 3E → Bab 4. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemain Indonesia di pasar regional meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Ke depan, hasilnya diteruskan ke "Mekanisme pemain Indonesia di pasar regional langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemain Indonesia di pasar regional dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyamakan komponen <em>reman</em> resmi pabrikan dengan rekondisi bengkel umum tanpa jaminan pengujian.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemain Indonesia di pasar regional, kekeliruan khas pembaca adalah tertukar antara pemain Indonesia di pasar regional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pemain Indonesia di pasar regional langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemain Indonesia di pasar regional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemain Indonesia di pasar regional langkah demi langkah dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemain Indonesia di pasar regional, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (pemain Indonesia di pasar regional) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemain Indonesia di pasar regional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemain Indonesia di pasar regional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemain Indonesia di pasar regional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemain Indonesia di pasar regional yang memuat pemain Indonesia di pasar regional: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada pemain Indonesia di pasar regional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemain Indonesia di pasar regional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemain Indonesia di pasar regional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional") dan subbab berikutnya ("Penerapan pemain Indonesia di pasar regional pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemain Indonesia di pasar regional pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemain Indonesia di pasar regional ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pemain Indonesia di pasar regional pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemain Indonesia di pasar regional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemain Indonesia di pasar regional pada kasus nyata dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemain Indonesia di pasar regional sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — pemain Indonesia di pasar regional — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemain Indonesia di pasar regional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemain Indonesia di pasar regional diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemain Indonesia di pasar regional pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemain Indonesia di pasar regional dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada pemain Indonesia di pasar regional, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemain Indonesia di pasar regional yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemain Indonesia di pasar regional dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Mekanisme pemain Indonesia di pasar regional langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemain Indonesia di pasar regional langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemain Indonesia di pasar regional sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemain Indonesia di pasar regional rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemain Indonesia di pasar regional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemain Indonesia di pasar regional dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (pemain Indonesia di pasar regional) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemain Indonesia di pasar regional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Penerapan pemain Indonesia di pasar regional pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemain Indonesia di pasar regional pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemain Indonesia di pasar regional dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemain Indonesia di pasar regional, kekeliruan khas pembaca adalah tertukar antara pemain Indonesia di pasar regional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemain Indonesia di pasar regional dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemain Indonesia di pasar regional dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (pemain Indonesia di pasar regional) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemain Indonesia di pasar regional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemain Indonesia di pasar regional bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemain Indonesia di pasar regional dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemain Indonesia di pasar regional diambil kasus yang memuat pemain Indonesia di pasar regional, lalu pemain Indonesia di pasar regional dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemain Indonesia di pasar regional dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemain Indonesia di pasar regional harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemain Indonesia di pasar regional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemain Indonesia di pasar regional dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemain Indonesia di pasar regional, kekeliruan khas pembaca adalah tertukar antara pemain Indonesia di pasar regional dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pemain Indonesia di pasar regional</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemain Indonesia di pasar regional secara tepat dalam rangkaian contoh penerapan gagasan pemain Indonesia di pasar regional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemain Indonesia di pasar regional — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemain Indonesia di pasar regional dalam contoh penerapan gagasan pemain Indonesia di pasar regional</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemain Indonesia di pasar regional, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — pemain Indonesia di pasar regional — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemain Indonesia di pasar regional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemain Indonesia di pasar regional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemain Indonesia di pasar regional yang memuat pemain Indonesia di pasar regional: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada pemain Indonesia di pasar regional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemain Indonesia di pasar regional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemain Indonesia di pasar regional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemain Indonesia di pasar regional. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemain Indonesia di pasar regional" sebagai bekal masuk; tanpa bekal itu, pemain Indonesia di pasar regional kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pemain Indonesia di pasar regional untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang lessons learned". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Salah tafsir yang lazim tentang lessons learned</h2></summary>
+<summary><h2>Bab 4: Indikator Ketersediaan Armada Tambang Batubara</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar lessons learned; Bukti, data, dan contoh pendukung lessons learned; Penerapan lessons learned pada kasus nyata; Batas keabsahan dan kegagalan model lessons learned. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang lessons learned sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjabarkan definisi matematis dan praktik pengukuran Physical Availability, Use of Availability, serta Effective Utilization pada tambang terbuka Indonesia. Rujukan utama bab ini: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar lessons learned</h3></summary>
+<details>
+<summary><h3>A. Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Catatan:</strong> Fokus 4A: Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down — transisi dari Bab 3 ke Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)).</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Pokok hubungan dasar lessons learned pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membagi seluruh jam kalender secara saling eksklusif untuk mencegah distorsi pelaporan kinerja armada.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lessons learned, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: disiplin pencatatan <em>time sheet</em> dan sistem manajemen armada (FMS).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lessons learned.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lessons learned, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Schedule Hours ($H$), Breakdown Maintenance ($BM$), Planned Maintenance ($PM$), Standby ($SB$), dan Working Hours ($WH$).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang lessons learned yang memuat lessons learned: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada lessons learned baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lessons learned diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lessons learned, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Neraca waktu $H = WH + SB + PM + BM$ sebagai basis seluruh perhitungan ketersediaan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang lessons learned. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam 1 bulan operasi (720 jam), armada mencatat $BM=48$ jam, $PM=36$ jam, dan $SB=56$ jam sehingga jam kerja produktif $WH=580$ jam.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lessons learned meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang lessons learned. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</em> (Bab 4A); prasyarat di Bab 3, lanjutan di Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)).</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lessons learned ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 3 → Bab 4A → Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lessons learned pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang lessons learned. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar lessons learned") dan subbab berikutnya ("Penerapan lessons learned pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan lessons learned pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang lessons learned dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan lessons learned pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lessons learned dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lessons learned pada kasus nyata dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — lessons learned — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang lessons learned. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lessons learned") dan subbab berikutnya ("Batas keabsahan dan kegagalan model lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang lessons learned dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lessons learned, kekeliruan khas pembaca adalah tertukar antara lessons learned dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Pokok kegagalan model lessons learned pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — lessons learned — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang lessons learned, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang lessons learned dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan lessons learned pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lessons learned pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang lessons learned dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lessons learned dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lessons learned dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lessons learned dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lessons learned bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lessons learned dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang lessons learned diambil kasus yang memuat lessons learned, lalu lessons learned dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lessons learned dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lessons learned harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang lessons learned. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model lessons learned") dan subbab berikutnya ("Sintesis sementara mengenai lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai lessons learned", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang lessons learned dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai lessons learned</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lessons learned secara tepat dalam rangkaian salah tafsir yang lazim tentang lessons learned. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lessons learned — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai lessons learned dalam salah tafsir yang lazim tentang lessons learned</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lessons learned sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (lessons learned) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang lessons learned umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lessons learned diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lessons learned pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lessons learned dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada lessons learned, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lessons learned yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lessons learned dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang lessons learned. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang lessons learned") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang lessons learned" sebagai bekal masuk; tanpa bekal itu, lessons learned kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang lessons learned untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lessons learned sebagai bahan mentahnya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyembunyikan waktu tunggu perbaikan mekanik ke dalam kategori <em>standby</em> untuk mempercantik angka PA.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h2></summary>
+<summary><h3>B. Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</h3></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah; Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 4B: Perhitungan Physical Availability (PA) dan Mechanical Availability (MA) — transisi dari Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down) ke Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)).</p>
 
-  <details>
-  <summary><h3>A. Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan PA berbasis jam terjadwal dari MA berbasis jam operasi dan perbaikan tidak terjadwal.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: pelaporan KPI kontraktor tambang dan evaluasi klausul kontrak.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini sudut pandang pasar dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rumus $PA = (H - (PM+BM))/H \times 100\%$ dan $MA = WH/(WH+BM) \times 100\%$.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis sensitivitas PA terhadap durasi perawatan terjadwal ($PM$) dan gangguan mendadak ($BM$).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk data $H=720$ jam, $PM=36$ jam, $BM=48$ jam, dan $WH=580$ jam: $PA = (720-84)/720 = 88.33\%$, sedangkan $MA = 580/(580+48) = 92.36\%$.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</em> (Bab 4B); prasyarat di Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down), lanjutan di Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down) → Bab 4B → Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini sudut pandang pasar, bisnis, dan kebijakan industri — meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok hubungan dasar di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, kekeliruan khas pembaca adalah tertukar antara di sini sudut pandang pasar dan bisnis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme di sini sudut pandang pasar dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang di sini sudut pandang pasar dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini sudut pandang pasar, bisnis, dan kebijakan industri — langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai di sini sudut pandang pasar dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (di sini sudut pandang pasar; bisnis; dan kebijakan industri —) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan angka PA dan MA secara bergantian tanpa menyebutkan definisi penyebut yang dipakai.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</h2></summary>
+<summary><h3>C. Use of Availability (UA) dan Effective Utilization (EU)</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales); Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales); Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 4C: Use of Availability (UA) dan Effective Utilization (EU) — transisi dari Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)) ke Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)).</p>
 
-  <details>
-  <summary><h3>A. Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengukur seberapa baik tim operasi memanfaatkan unit yang sudah dinyatakan siap pakai oleh tim pemeliharaan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: koordinasi harian antara departemen <em>plant maintenance</em> dan <em>mining operation</em>.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio $UA = WH/(H-PM-BM) \times 100\%$ dan $EU = WH/H \times 100\% = PA \times UA$.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Diagnosis pemisah antara masalah pemeliharaan (PA rendah) dan masalah operasional (UA rendah).</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan jam tersedia $636$ jam dan $WH=580$ jam, diperoleh $UA = 580/636 = 91.19\%$ serta $EU = 580/720 = 80.56\%$ (konsisten: $0.8833\times0.9119=0.8056$).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Use of Availability (UA) dan Effective Utilization (EU)</em> (Bab 4C); prasyarat di Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)), lanjutan di Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)) → Bab 4C → Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi kasus terintegrasi: jaringan servis ATPM (after sales) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales) pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian studi kasus terintegrasi: jaringan servis ATPM (after sales) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Pokok kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales) pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — studi kasus terintegrasi: jaringan servis ATPM (after sales) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (studi kasus terintegrasi: jaringan servis ATPM (after sales)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi kasus terintegrasi: jaringan servis ATPM (after sales) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (studi kasus terintegrasi: jaringan servis ATPM (after sales)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi kasus terintegrasi: jaringan servis ATPM (after sales) diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi kasus terintegrasi: jaringan servis ATPM (after sales) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi kasus terintegrasi: jaringan servis ATPM (after sales) dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada studi kasus terintegrasi: jaringan servis ATPM (after sales), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi kasus terintegrasi: jaringan servis ATPM (after sales) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi kasus terintegrasi: jaringan servis ATPM (after sales) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi kasus terintegrasi: jaringan servis ATPM (after sales) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (studi kasus terintegrasi: jaringan servis ATPM (after sales)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi kasus terintegrasi: jaringan servis ATPM (after sales) bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) diambil kasus yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu studi kasus terintegrasi: jaringan servis ATPM (after sales) dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi kasus terintegrasi: jaringan servis ATPM (after sales) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi kasus terintegrasi: jaringan servis ATPM (after sales) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)") dan subbab berikutnya ("Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi kasus terintegrasi: jaringan servis ATPM (after sales), kekeliruan khas pembaca adalah tertukar antara studi kasus terintegrasi: jaringan servis ATPM (after sales) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi kasus terintegrasi: jaringan servis ATPM (after sales) secara tepat dalam rangkaian salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi kasus terintegrasi: jaringan servis ATPM (after sales) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai studi kasus terintegrasi: jaringan servis ATPM (after sales) dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales)</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi kasus terintegrasi: jaringan servis ATPM (after sales), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (studi kasus terintegrasi: jaringan servis ATPM (after sales)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi kasus terintegrasi: jaringan servis ATPM (after sales).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) yang memuat studi kasus terintegrasi: jaringan servis ATPM (after sales): diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada studi kasus terintegrasi: jaringan servis ATPM (after sales) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi kasus terintegrasi: jaringan servis ATPM (after sales) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi kasus terintegrasi: jaringan servis ATPM (after sales), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan studi kasus terintegrasi: jaringan servis ATPM (after sales)" sebagai bekal masuk; tanpa bekal itu, studi kasus terintegrasi: jaringan servis ATPM (after sales) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang studi kasus terintegrasi: jaringan servis ATPM (after sales) untuk dipakai pada bab berikutnya, "Armada tambang Batubara (availability)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyalahkan departemen perawatan ketika produksi turun padahal PA tinggi dan UA merosot akibat hujan.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Armada tambang Batubara (availability)</h2></summary>
+<summary><h3>D. Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian armada tambang Batubara (availability) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar armada tambang Batubara (availability); Mekanisme armada tambang Batubara (availability) langkah demi langkah; Bukti, data, dan contoh pendukung armada tambang Batubara (availability). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan armada tambang Batubara (availability) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 4D: Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$) — transisi dari Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)) ke Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)).</p>
 
-  <details>
-  <summary><h3>A. Pengertian armada tambang Batubara (availability) dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghubungkan frekuensi kegagalan dan kecepatan perbaikan terhadap ketersediaan inheren armada tambang.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok armada tambang Batubara (availability) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: penetapan prioritas keandalan untuk armada dengan <em>downtime</em> berulang.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian armada tambang Batubara (availability) dalam armada tambang Batubara (availability)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Mean Time Between Failures (MTBF), Mean Time To Repair (MTTR), dan $A_i = \text{MTBF}/(\text{MTBF}+\text{MTTR})$.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti armada tambang Batubara (availability) sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Perhitungan dari jumlah kejadian kerusakan ($n$) selama jam operasi $WH$.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur armada tambang Batubara (availability) diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi armada tambang Batubara (availability) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Dari 12 kejadian kerusakan mendadak selama 580 jam kerja dan total perbaikan 48 jam: $\text48.333333333333336=48.33$ jam, $\text4.0=4.00$ jam, sehingga $A_i=92.36\%$.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus armada tambang Batubara (availability) dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada armada tambang Batubara (availability), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data armada tambang Batubara (availability) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang armada tambang Batubara (availability) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)</em> (Bab 4D); prasyarat di Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)), lanjutan di Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini armada tambang Batubara (availability) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)) → Bab 4D → Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, armada tambang Batubara (availability) meletakkan bekal bagi seluruh rangkaian armada tambang Batubara (availability). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil armada tambang Batubara (availability) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Pada akhir subbab, pembaca sanggup membedakan armada tambang Batubara (availability) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam armada tambang Batubara (availability).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam armada tambang Batubara (availability)</li>
-    <li>Pokok hubungan dasar armada tambang Batubara (availability) pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: armada tambang Batubara (availability) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — armada tambang Batubara (availability) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam armada tambang Batubara (availability). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada armada tambang Batubara (availability) bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal armada tambang Batubara (availability) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi armada tambang Batubara (availability) diambil kasus yang memuat armada tambang Batubara (availability), lalu armada tambang Batubara (availability) dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data armada tambang Batubara (availability) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga armada tambang Batubara (availability) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini armada tambang Batubara (availability) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian armada tambang Batubara (availability) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme armada tambang Batubara (availability) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian armada tambang Batubara (availability) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme armada tambang Batubara (availability) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan armada tambang Batubara (availability) dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada armada tambang Batubara (availability), kekeliruan khas pembaca adalah tertukar antara armada tambang Batubara (availability) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme armada tambang Batubara (availability) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Pada akhir subbab, pembaca sanggup membedakan armada tambang Batubara (availability) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam armada tambang Batubara (availability).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme armada tambang Batubara (availability) langkah demi langkah dalam armada tambang Batubara (availability)</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam armada tambang Batubara (availability). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar armada tambang Batubara (availability)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada armada tambang Batubara (availability) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai armada tambang Batubara (availability) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam armada tambang Batubara (availability)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung armada tambang Batubara (availability) pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — armada tambang Batubara (availability) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di armada tambang Batubara (availability), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam armada tambang Batubara (availability). Ruang subbab sebelumnya ("Mekanisme armada tambang Batubara (availability) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme armada tambang Batubara (availability) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok armada tambang Batubara (availability) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai armada tambang Batubara (availability) dalam armada tambang Batubara (availability)</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: armada tambang Batubara (availability) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — armada tambang Batubara (availability) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di armada tambang Batubara (availability), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada armada tambang Batubara (availability) bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal armada tambang Batubara (availability) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi armada tambang Batubara (availability) diambil kasus yang memuat armada tambang Batubara (availability), lalu armada tambang Batubara (availability) dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data armada tambang Batubara (availability) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga armada tambang Batubara (availability) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam armada tambang Batubara (availability). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung armada tambang Batubara (availability)") dan subbab berikutnya ("Pertanyaan terbuka terkait armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan armada tambang Batubara (availability) dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada armada tambang Batubara (availability), kekeliruan khas pembaca adalah tertukar antara armada tambang Batubara (availability) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok armada tambang Batubara (availability) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait armada tambang Batubara (availability) dalam armada tambang Batubara (availability)</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — armada tambang Batubara (availability) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam armada tambang Batubara (availability). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam armada tambang Batubara (availability). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai armada tambang Batubara (availability)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian armada tambang Batubara (availability). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil armada tambang Batubara (availability) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability) dalam armada tambang Batubara (availability)</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: armada tambang Batubara (availability) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada armada tambang Batubara (availability) bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal armada tambang Batubara (availability) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi armada tambang Batubara (availability) diambil kasus yang memuat armada tambang Batubara (availability), lalu armada tambang Batubara (availability) dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data armada tambang Batubara (availability) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga armada tambang Batubara (availability) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam armada tambang Batubara (availability). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal armada tambang Batubara (availability) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang armada tambang Batubara (availability)". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan armada tambang Batubara (availability) dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari hanya memantau total jam <em>downtime</em> tanpa membedakan antara banyak gangguan pendek versus satu kerusakan besar.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 20: Batas keabsahan uraian tentang armada tambang Batubara (availability)</h2></summary>
+<summary><h3>E. Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)</h3></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar armada tambang Batubara (availability); Bukti, data, dan contoh pendukung armada tambang Batubara (availability); Penerapan armada tambang Batubara (availability) pada kasus nyata; Batas keabsahan dan kegagalan model armada tambang Batubara (availability). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang armada tambang Batubara (availability) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 4E: Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018) — transisi dari Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)) ke Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU).</p>
 
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar armada tambang Batubara (availability)</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengaitkan disiplin ketersediaan armada dengan kewajiban kelayakan teknis sarana pertambangan.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai armada tambang Batubara (availability) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: integrasi metrik produktivitas armada dengan audit SMKP Minerba.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Pokok hubungan dasar armada tambang Batubara (availability) pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Inspeksi kelayakan unit, pengujian rem dan kemudi, serta elemen Keselamatan Operasi (KO) pada SMKP Minerba.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur penghentian operasi wajib (<em>red tag</em>) ketika parameter keselamatan gagal verifikasi pra-shift.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Sesuai Lampiran III Kepmen ESDM 1827 K/30/MEM/2018, unit pengangkut dengan temuan kritis sistem pengereman tidak boleh dirilis hanya demi mengejar target PA harian.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)</em> (Bab 4E); prasyarat di Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)), lanjutan di Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)) → Bab 4E → Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, armada tambang Batubara (availability) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada armada tambang Batubara (availability) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai armada tambang Batubara (availability) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung armada tambang Batubara (availability) pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: armada tambang Batubara (availability) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — armada tambang Batubara (availability) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada armada tambang Batubara (availability) bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal armada tambang Batubara (availability) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang armada tambang Batubara (availability) diambil kasus yang memuat armada tambang Batubara (availability), lalu armada tambang Batubara (availability) dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data armada tambang Batubara (availability) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga armada tambang Batubara (availability) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar armada tambang Batubara (availability)") dan subbab berikutnya ("Penerapan armada tambang Batubara (availability) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan armada tambang Batubara (availability) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang armada tambang Batubara (availability) dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan armada tambang Batubara (availability) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok armada tambang Batubara (availability) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan armada tambang Batubara (availability) pada kasus nyata dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung armada tambang Batubara (availability)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada armada tambang Batubara (availability) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok armada tambang Batubara (availability) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Pokok kegagalan model armada tambang Batubara (availability) pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti armada tambang Batubara (availability) sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur armada tambang Batubara (availability) diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi armada tambang Batubara (availability) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus armada tambang Batubara (availability) dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada armada tambang Batubara (availability), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data armada tambang Batubara (availability) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang armada tambang Batubara (availability) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang armada tambang Batubara (availability) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan armada tambang Batubara (availability) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan armada tambang Batubara (availability) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil armada tambang Batubara (availability) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil armada tambang Batubara (availability) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait armada tambang Batubara (availability) dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: armada tambang Batubara (availability) dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (armada tambang Batubara (availability)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang armada tambang Batubara (availability) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada armada tambang Batubara (availability) bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal armada tambang Batubara (availability) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang armada tambang Batubara (availability) diambil kasus yang memuat armada tambang Batubara (availability), lalu armada tambang Batubara (availability) dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data armada tambang Batubara (availability) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga armada tambang Batubara (availability) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model armada tambang Batubara (availability)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang armada tambang Batubara (availability) dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan armada tambang Batubara (availability) secara tepat dalam rangkaian batas keabsahan uraian tentang armada tambang Batubara (availability). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil armada tambang Batubara (availability) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam armada tambang Batubara (availability) dalam batas keabsahan uraian tentang armada tambang Batubara (availability)</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah armada tambang Batubara (availability), dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — armada tambang Batubara (availability) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks armada tambang Batubara (availability).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada armada tambang Batubara (availability), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang armada tambang Batubara (availability) yang memuat armada tambang Batubara (availability): diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada armada tambang Batubara (availability) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada armada tambang Batubara (availability) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada armada tambang Batubara (availability), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang armada tambang Batubara (availability). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait armada tambang Batubara (availability)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait armada tambang Batubara (availability)" sebagai bekal masuk; tanpa bekal itu, armada tambang Batubara (availability) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang armada tambang Batubara (availability) untuk dipakai pada bab berikutnya, "Studi kasus: karoseri dan modifikasi legal pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari memaksakan unit yang gagal inspeksi pra-shift tetap beroperasi demi mempertahankan angka EU shift.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 21: Studi kasus: karoseri dan modifikasi legal pada sistem nyata</h2></summary>
+<summary><h3>F. Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</h3></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar karoseri dan modifikasi legal; Mekanisme karoseri dan modifikasi legal langkah demi langkah; Batas keabsahan dan kegagalan model karoseri dan modifikasi legal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: karoseri dan modifikasi legal pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fokus 4F: Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU — transisi dari Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)) ke Bab 5.</p>
 
-  <details>
-  <summary><h3>A. Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini</h3></summary>
+<p><strong>Brief:</strong></p>
 
-  <p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memverifikasi kesesuaian catatan jam kerja operator terhadap pembacaan meteran mesin (SMU) pada akhir periode.</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan karoseri dari modifikasi legal dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: akurasi basis data tagihan jasa penambangan dan KPI ketersediaan armada.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian karoseri dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Selisih <em>hour meter</em> kabin, pencatatan <em>time sheet</em> manual, dan toleransi rekonsiliasi bulanan.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — karoseri; modifikasi legal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji silang absolut selisih SMU terhadap total jam kerja log harian unit.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+<h4>Contoh &amp; latihan</h4>
+<p>Truk yang mencatat 590 jam kerja manual namun kenaikan SMU hanya 540 jam mengindikasikan 50 jam selisih <em>idle</em> atau galat pencatatan yang langsung mengoreksi angka ketersediaan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: karoseri dan modifikasi legal pada sistem nyata diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</em> (Bab 4F); prasyarat di Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)), lanjutan di Bab 5.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Keterkaitan</h4>
+<p>Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)) → Bab 4F → Bab 5. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karoseri dan modifikasi legal meletakkan bekal bagi seluruh rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: karoseri dan modifikasi legal pada sistem nyata dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari menyetujui berita acara kinerja bulanan tanpa mencocokkan log shift dengan angka SMU aktual.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karoseri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata</li>
-    <li>Pokok hubungan dasar karoseri pada subbab ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: karoseri dan modifikasi legal pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ruang subbab sebelumnya ("Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme karoseri dan modifikasi legal langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian karoseri dan modifikasi legal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme karoseri dan modifikasi legal langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karoseri dan modifikasi legal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme karoseri dan modifikasi legal langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karoseri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme karoseri dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata</li>
-    <li>Pokok modifikasi legal langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: karoseri dan modifikasi legal pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar karoseri dan modifikasi legal") dan subbab berikutnya ("Batas keabsahan dan kegagalan model karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karoseri dan modifikasi legal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karoseri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata</li>
-    <li>Pokok kegagalan model karoseri pada subbab ini</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karoseri dan modifikasi legal sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: karoseri dan modifikasi legal pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karoseri dan modifikasi legal diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karoseri dan modifikasi legal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karoseri dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada karoseri dan modifikasi legal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karoseri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karoseri dan modifikasi legal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme karoseri dan modifikasi legal langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme karoseri dan modifikasi legal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai karoseri dan modifikasi legal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karoseri dan modifikasi legal sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai karoseri dan modifikasi legal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karoseri dan modifikasi legal secara tepat dalam rangkaian studi kasus: karoseri dan modifikasi legal pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karoseri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai karoseri dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata</li>
-    <li>Pokok modifikasi legal pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karoseri dan modifikasi legal dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — karoseri; modifikasi legal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: karoseri dan modifikasi legal pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karoseri dan modifikasi legal bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karoseri dan modifikasi legal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: karoseri dan modifikasi legal pada sistem nyata diambil kasus yang memuat karoseri, lalu karoseri dan modifikasi legal dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karoseri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karoseri dan modifikasi legal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: karoseri dan modifikasi legal pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model karoseri dan modifikasi legal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model karoseri dan modifikasi legal" sebagai bekal masuk; tanpa bekal itu, karoseri dan modifikasi legal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: karoseri dan modifikasi legal pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: karoseri dan modifikasi legal pada sistem nyata dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 22: Pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h2></summary>
+<summary><h2>Bab 5: Manajemen Perawatan dan Strategi Peningkatan Availability Tambang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —; Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan langkah teknis terstruktur untuk menjaga dan menaikkan Physical Availability armada tambang batubara di lapangan. Rujukan utama bab ini: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <details>
-  <summary><h3>A. Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini</h3></summary>
+<details>
+<summary><h3>A. Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Catatan:</strong> Fokus 5A: Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU) — transisi dari Bab 4 ke Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel).</p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini sudut pandang pasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini sudut pandang pasar dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+<h4>Tujuan</h4>
+<p>Pembaca mampu merancang penjadwalan servis 250, 500, 1.000, dan 2.000 jam secara rata tanpa menumpuk di akhir bulan.</p>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini sudut pandang pasar, bisnis, dan kebijakan industri —, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+<h4>Poin bahasan</h4>
+<p>Cakupan: kepatuhan eksekusi PM (<em>PM compliance</em>) terhadap penurunan <em>unscheduled breakdown</em>.</p>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Service Meter Unit (SMU), jendela toleransi PM, dan <em>leveling</em> beban kerja bengkel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — yang memuat di sini sudut pandang pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini sudut pandang pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+<h4>Rumus &amp; prosedur</h4>
+<p>Penjadwalan mundur (<em>staggering</em>) agar unit dengan SMU berdekatan tidak masuk <em>bay</em> secara bersamaan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada armada 24 truk angkut dengan laju 20 jam/hari, rata-rata 1 unit mencapai kelipatan PM 250 jam hampir setiap 0,5 hari, sehingga slot PM harian wajib dijadwalkan tetap.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini sudut pandang pasar, bisnis, dan kebijakan industri — meletakkan bekal bagi seluruh rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)</em> (Bab 5A); prasyarat di Bab 4, lanjutan di Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel).</p>
 
-  </details>
+<h4>Keterkaitan</h4>
+<p>Bab 4 → Bab 5A → Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok hubungan dasar di sini sudut pandang pasar pada subbab ini</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini sudut pandang pasar, bisnis, dan kebijakan industri — dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini sudut pandang pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini sudut pandang pasar pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini sudut pandang pasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan di sini sudut pandang pasar dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, kekeliruan khas pembaca adalah tertukar antara di sini sudut pandang pasar dan bisnis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pada akhir subbab, pembaca sanggup membedakan di sini sudut pandang pasar dari bisnis dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan di sini sudut pandang pasar dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini sudut pandang pasar, bisnis, dan kebijakan industri — bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — diambil kasus yang memuat di sini sudut pandang pasar, lalu di sini sudut pandang pasar, bisnis, dan kebijakan industri — dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini sudut pandang pasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini sudut pandang pasar, bisnis, dan kebijakan industri — harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, kekeliruan khas pembaca adalah tertukar antara di sini sudut pandang pasar dan bisnis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar, bisnis, dan kebijakan industri —</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini sudut pandang pasar, bisnis, dan kebijakan industri — secara tepat dalam rangkaian pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Pada akhir subbab, pembaca sanggup membedakan di sini sudut pandang pasar dari bisnis dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam di sini sudut pandang pasar dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —</li>
-    <li>Pokok bisnis pada subbab ini</li>
-    <li>Pokok dan kebijakan industri — pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — di sini sudut pandang pasar; bisnis; dan kebijakan industri — — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini sudut pandang pasar, bisnis, dan kebijakan industri — diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini sudut pandang pasar, bisnis, dan kebijakan industri — pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini sudut pandang pasar dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada di sini sudut pandang pasar, bisnis, dan kebijakan industri —, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini sudut pandang pasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini sudut pandang pasar, bisnis, dan kebijakan industri — dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri —. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan di sini sudut pandang pasar, bisnis, dan kebijakan industri —") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan di sini sudut pandang pasar, bisnis, dan kebijakan industri —" sebagai bekal masuk; tanpa bekal itu, di sini sudut pandang pasar, bisnis, dan kebijakan industri — kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: di sini sudut pandang pasar, bisnis, dan kebijakan industri — untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini sudut pandang pasar, bisnis, dan kebijakan industri — sebagai bahan mentahnya.</p>
-
-  </details>
+<h4>Kesalahan umum</h4>
+<p>Hindari menunda PM 500 jam berulang kali untuk mengejar target tonase harian hingga memicu kegagalan mendadak.</p>
 
 </details>
 
 <details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus: Otomotif dan Alat Berat di Indonesia" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem radiator kotor memicu overheat dan konsumsi boros pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus: Otomotif dan Alat Berat di Indonesia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Otomotif dan Mesin Alat Berat. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h3>B. Backlog Management dan Perencanaan Pekerjaan Bengkel</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 5B: Backlog Management dan Perencanaan Pekerjaan Bengkel — transisi dari Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)) ke Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengelola daftar temuan inspeksi yang belum tereksekusi agar tidak berkembang menjadi kerusakan besar.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: integrasi laporan P2H operator ke dalam sistem CMMS tambang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Klasifikasi prioritas <em>backlog</em>, kesiapan suku cadang, dan perencanaan paket kerja (<em>work package</em>).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penghitungan rasio beban <em>backlog</em> dalam satuan minggu kerja (<em>crew-weeks</em>).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Target sehat <em>backlog</em> terencana umumnya dijaga pada rentang 2–4 minggu kerja sehingga teknisi tidak menganggur namun gangguan kritis tidak menumpuk.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Backlog Management dan Perencanaan Pekerjaan Bengkel</em> (Bab 5B); prasyarat di Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)), lanjutan di Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)) → Bab 5B → Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membiarkan laporan temuan kecil operator menumpuk tanpa estimasi jam kerja dan pemesanan komponen.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 5C: Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini — transisi dari Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel) ke Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memanfaatkan pengambilan sampel oli terjadwal untuk mendeteksi keausan abnormal sebelum kegagalan katastropik.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengurangan <em>unscheduled breakdown</em> pada mesin, transmisi, dan <em>final drive</em>.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Tren logam aus (Fe, Cu, Al, Si), kontaminasi bahan bakar/air, dan viskositas pelumas.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Aturan keputusan eskalasi dari status normal, waspada, hingga henti terencana berbasis tren laboratorium.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kenaikan kadar silikon (Si) secara tiba-tiba pada sampel oli mesin mengindikasikan kebocoran jalur saringan udara di lingkungan berdebu dan segera ditindaklanjuti sebelum liner tergores.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</em> (Bab 5C); prasyarat di Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel), lanjutan di Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel) → Bab 5C → Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menilai hasil uji oli hanya dari satu titik sampel tanpa membaca grafik tren historis unit tersebut.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 5D: Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang — transisi dari Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini) ke Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengelola komponen biaya terbesar kedua pada armada tambang melalui tekanan udara, jalan angkut, dan batas TKPH.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: koordinasi antara <em>road maintenance</em> dan departemen ban tambang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ton-Kilometer Per Hour (TKPH), tekanan ban panas/dingin, rotasi, dan perlindungan dinding samping.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perbandingan TKPH aktual operasi harian terhadap <em>rating</em> TKPH ban dari pabrikan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penurunan kerikil tajam di jalan angkut dan pemantauan tekanan udara otomatis menjaga suhu ban di bawah batas kritis sehingga memperpanjang umur ban ratusan jam.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</em> (Bab 5D); prasyarat di Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini), lanjutan di Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini) → Bab 5D → Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengabaikan kondisi <em>spillage</em> batuan di area <em>loading</em> yang merobek ban bertekanan tinggi.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Evaluasi Kontrak Maintenance and Repair Contract (MARC)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 5E: Evaluasi Kontrak Maintenance and Repair Contract (MARC) — transisi dari Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang) ke Bab 6.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memahami mekanisme pembagian risiko teknis dan penalti-bonus pada kontrak pemeliharaan jangka panjang tambang.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kolaborasi transparan antara pemilik tambang, kontraktor, dan ATPM alat berat.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Jaminan PA kontraktual, <em>cost per hour</em> (CPH), daftar pengecualian penyalahgunaan operasi, dan audit bersama.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian skema insentif bulanan saat PA aktual melampaui atau jatuh di bawah target kontrak.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada kontrak MARC dengan target PA 90% dan batas biaya tetap per SMU, selisih 2% PA pada armada 30 unit dapat mengubah jam tersedia operasi hingga ratusan jam per bulan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Evaluasi Kontrak Maintenance and Repair Contract (MARC)</em> (Bab 5E); prasyarat di Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang), lanjutan di Bab 6.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang) → Bab 5E → Bab 6. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menandatangani kontrak MARC tanpa kejelasan definisi kondisi jalan angkut dan tanggung jawab keausan ban.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Pencocokan Armada (Match Factor) dan Siklus Pengangkutan Tambang</h2></summary>
+
+<p><strong>Catatan:</strong> Menganalisis keseimbangan kapasitas antara alat gali-muat (excavator/shovel) dan armada pengangkut (haul truck) untuk meminimalkan waktu tunggu. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<details>
+<summary><h3>A. Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6A: Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator — transisi dari Bab 5 ke Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menguraikan setiap segmen waktu siklus yang menentukan produktivitas sistem pemuatan–pengangkutan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengukuran waktu siklus lapangan dengan <em>stopwatch</em> dan data telematika FMS.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>$t_{\text{load}}$, $t_{\text{haul}}$, $t_{\text{dump}}$, $t_{\text{return}}$, dan $t_{\text{spot}}$.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Formula $T_{\text{siklus}} = t_{\text{load}} + t_{\text{haul}} + t_{\text{dump}} + t_{\text{return}} + t_{\text{spot}}$.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan 3.2 menit muat, 9.5 menit angkut bermuatan, 1.2 menit buang, 7.3 menit kembali kosong, dan 0.8 menit manuver, total siklus truk adalah 22.0 menit.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</em> (Bab 6A); prasyarat di Bab 5, lanjutan di Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 5 → Bab 6A → Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengabaikan waktu antre dan <em>spot</em> saat mengestimasi siklus pengangkutan dari kecepatan teoretis truk.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6B: Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan — transisi dari Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator) ke Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menggunakan rasio Match Factor untuk mendeteksi kondisi <em>under-trucked</em> maupun <em>over-trucked</em>.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penentuan jumlah truk optimal seiring berubahnya jarak angkut tambang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Formula $MF = (n_{\text{truk}} \times t_{\text{load}}) / (n_{\text{loader}} \times T_{\text{siklus}})$.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Kriteria $MF < 1$ (alat muat menunggu truk), $MF = 1$ (seimbang teoretis), dan $MF > 1$ (truk mengantre).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan 5 truk pada 1 <em>excavator</em>, $MF = (5\times3.2)/22.0 = 0.73$ (<em>under-trucked</em>). Menambah menjadi 7 truk menghasilkan $MF = 1.02$ (mendekati seimbang).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan</em> (Bab 6B); prasyarat di Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator), lanjutan di Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator) → Bab 6B → Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mempertahankan jumlah truk tetap meskipun jarak angkut ke <em>waste dump</em> terus bertambah.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6C: Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan — transisi dari Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan) ke Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan mengapa <em>bunching</em> menyebabkan penurunan produktivitas aktual bahkan ketika nilai MF mendekati 1,0.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengaturan lalu lintas jalan angkut dan sistem <em>dispatch</em> dinamis.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Variasi waktu tempuh antar-operator, gangguan persimpangan jalan, dan waktu tunggu acak.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi kehilangan produktivitas sistem (<em>system efficiency loss</em>) akibat ketibaan truk yang tidak seragam.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ketika dua truk tiba bersamaan di satu <em>excavator</em> tanpa metode <em>double-side loading</em>, truk kedua langsung kehilangan 3–4 menit produktif meskipun nilai MF rata-rata harian tampak ideal.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan</em> (Bab 6C); prasyarat di Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan), lanjutan di Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan) → Bab 6C → Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari berasumsi <em>Match Factor</em> 1,00 otomatis menghasilkan utilisasi 100% tanpa antrean di lapangan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6D: Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance — transisi dari Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan) ke Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengaitkan kualitas permukaan jalan angkut terhadap konsumsi bahan bakar, kecepatan truk, dan umur komponen.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: peran <em>motor grader</em>, <em>water truck</em>, dan <em>compactor</em> dalam tim penunjang tambang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Tahanan gelinding (<em>rolling resistance</em>, RR), kemiringan (<em>grade</em>, %), dan standar lebar jalan 3,5× lebar truk.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perhitungan tahanan total $TR = RR + \text{Grade}$ sebagai input tabel kecepatan <em>rimpull</em>.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Memperbaiki permukaan jalan berlumpur sehingga menurunkan RR dari 6% menjadi 3% dapat menghemat ratusan liter bahan bakar per truk per hari sekaligus menstabilkan waktu siklus.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance</em> (Bab 6D); prasyarat di Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan), lanjutan di Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan) → Bab 6D → Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengalokasikan seluruh anggaran operasi untuk unit produksi utama sambil mengabaikan pemeliharaan jalan.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6E: Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut — transisi dari Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance) ke Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan strategi <em>re-allocation</em> armada saat terjadi perubahan elevasi tambang atau permukaan licin.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kesinambungan pasokan <em>overburden</em> dan batubara tanpa mengorbankan keselamatan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Batas kemiringan aman saat jalan basah, jeda pengeringan (<em>slippery time</em>), dan manajemen <em>pit-to-dump</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Simulasi cepat penambahan 1–2 truk atau pengalihan jarak dekat ketika <em>haul distance</em> berubah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada proyek tambang terbuka di Kalimantan dengan potensi hujan harian tinggi, manajemen menyediakan cadangan jalan alternatif berbatu untuk rute kritis menuju <em>crusher</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</em> (Bab 6E); prasyarat di Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance), lanjutan di Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance) → Bab 6E → Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membiarkan truk tetap melaju di tanjakan licin pascahujan demi mengejar target ritase shift.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 6F: Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk — transisi dari Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut) ke Bab 7.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi pengurangan waktu manuver dan peningkatan ritase melalui penempatan dua jalur truk di sekitar alat muat.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: layout front pemuatan lebar untuk <em>shovel</em> dan <em>excavator</em> besar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ruang ayun 90° kiri-kanan, lebar front penggalian minimal, dan disiplin jarak aman truk kedua.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perbandingan waktu siklus sebelum dan sesudah pemangkasan waktu <em>spot</em> truk.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Memangkas sudut ayun rata-rata dari 120° menjadi 75° dan menghilangkan jeda mundur truk kedua di <em>double-side loading</em> mempercepat waktu muat sekitar 10–15% per truk.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</em> (Bab 6F); prasyarat di Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut), lanjutan di Bab 7.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut) → Bab 6F → Bab 7. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memaksakan <em>double-side loading</em> di front galian sempit yang meningkatkan risiko benturan bak.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Alat Berat Konstruksi pada Proyek Infrastruktur Nasional</h2></summary>
+
+<p><strong>Catatan:</strong> Membahas pemilihan, mobilisasi, dan pengelolaan alat berat konstruksi pada proyek jalan tol, bendungan, pelabuhan, dan jembatan di Indonesia. Rujukan utama bab ini: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<details>
+<summary><h3>A. Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 7A: Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap — transisi dari Bab 6 ke Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan tuntutan mobilitas, durasi proyek, dan fleksibilitas armada konstruksi dengan tambang permanen.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: strategi pengadaan armada kontraktor infrastruktur nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Skala <em>fleet</em>, variasi jenis tanah/batuan, dan kendala ruang kerja di kawasan perkotaan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi kriteria sewa versus beli (<em>rent vs. own</em>) berdasarkan durasi proyek (bulan) dan utilisasi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk proyek pematangan lahan jalan tol berdurasi 10 bulan, menyewa armada <em>articulated dump truck</em> dan <em>excavator</em> 20 ton umumnya menekan risiko modal menganggur dibanding pembelian baru.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap</em> (Bab 7A); prasyarat di Bab 6, lanjutan di Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 6 → Bab 7A → Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan asumsi efisiensi tambang jangka panjang untuk memproyeksikan produktivitas proyek kota.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 7B: Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor — transisi dari Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap) ke Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan kesesuaian tipe alat berat terhadap tahapan pekerjaan tanah dari pembersihan hingga pemadatan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: sinkronisasi urutan kerja tim alat berat pada jalur kritis proyek.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ekskavasi, pengupasan tanah atas (<em>stripping</em>), perataan lapis pondasi, dan pemadatan sesuai Proctor.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemilihan ukuran kelas <em>bucket</em> dan tenaga mesin berdasarkan volume kerja dan kondisi tanah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pekerjaan lapis pondasi agregat jalan tol mengombinasikan <em>motor grader</em> untuk akurasi elevasi ±10 mm dan <em>vibratory roller</em> 10–12 ton untuk mencapai kepadatan spesifikasi.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</em> (Bab 7B); prasyarat di Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap), lanjutan di Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap) → Bab 7B → Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memaksa <em>excavator</em> berukuran kecil menggali lapisan batuan keras tanpa <em>breaker</em> atau peledakan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 7C: Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan — transisi dari Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor) ke Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merencanakan transportasi alat berat melalui <em>lowboy trailer</em>, izin jalan, serta perakitan komponen utama.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kesiapan infrastruktur akses dan pengendalian jadwal proyek.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Batas dimensi dan beban jembatan lintas provinsi, pengawalan lalu lintas, dan jadwal <em>commissioning</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penyusunan daftar periksa pra-mobilisasi dari <em>workshop</em> kontraktor hingga uji fungsi di lokasi proyek.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Keterlambatan izin angkut <em>lowboy</em> untuk satu <em>crawler crane</em> 80 ton selama 5 hari dapat menggeser jadwal pemasangan <em>girder</em> jembatan di jalur kritis proyek.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</em> (Bab 7C); prasyarat di Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor), lanjutan di Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor) → Bab 7C → Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memulai perhitungan biaya proyek tanpa memasukkan waktu dan biaya mobilisasi-demobilisasi antar-pulau.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 7D: Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat — transisi dari Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan) ke Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menetapkan pengendalian risiko tabrakan, titik buta (<em>blind spot</em>), dan stabilitas tanah di sekitar galian.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penerapan manajemen keselamatan konstruksi di lokasi padat aktivitas.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Zona eksklusi radius ayun, peran pemandu lapangan (<em>spotter</em>), dan inspeksi kestabilan lereng.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur komunikasi radio searah dan verifikasi rem parkir sebelum pekerja mendekati unit.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penggunaan <em>spotter</em> bersertifikat dengan jarak aman minimal 1,5 kali panjang <em>boom</em> menjadi kontrol wajib pada proyek pelebaran jalan yang tetap dibuka untuk lalu lintas umum.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat</em> (Bab 7D); prasyarat di Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan), lanjutan di Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan) → Bab 7D → Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengizinkan pekerja darat berada di area belakang truk <em>dump</em> saat bermanuver mundur tanpa pemandu.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 7E: Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol — transisi dari Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat) ke Bab 8.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyintesis pola kendala lapangan pada proyek tanah volume besar di Indonesia beserta solusinya.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pembelajaran rekayasa operasional untuk kontrak konstruksi berbasis waktu.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kendala lahan bebas, curah hujan tinggi, fluktuasi kadar air tanah, dan antrean <em>disposal</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi perbandingan rencana awal produktivitas harian terhadap realisasi mingguan (<em>planned vs. actual</em>).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penyesuaian kadar air tanah lempung melalui teknik <em>aeration</em> atau penambahan material granular stabilisasi menjaga ritme pemadatan tanpa menunggu pengeringan alami berhari-hari.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol</em> (Bab 7E); prasyarat di Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat), lanjutan di Bab 8.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat) → Bab 7E → Bab 8. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menetapkan denda keterlambatan subkontraktor tanpa mendiagnosis apakah hambatan bersumber dari pembebasan lahan.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Perhitungan Produktivitas Alat Berat Konstruksi</h2></summary>
+
+<p><strong>Catatan:</strong> Menyajikan formulasi teknis dan contoh terhitung untuk memprediksi kapasitas produksi alat gali, muat, dorong, dan pemadat dalam satuan SI. Rujukan utama bab ini: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<details>
+<summary><h3>A. Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 8A: Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage — transisi dari Bab 7 ke Bab 8B (Estimasi Produktivitas Excavator Hidrolik).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memastikan konversi volume tanah konsisten antara <em>Bank Cubic Meter</em> (BCM), <em>Loose</em> (LCM), dan <em>Compacted</em> (CCM).</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: basis perhitungan kuantitas kontrak pekerjaan tanah (<em>earthwork</em>).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor pengembangan (<em>swell</em>) dan faktor penyusutan (<em>shrinkage</em>) pada berbagai jenis tanah.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Rumus $V_{\text{loose}} = V_{\text{bank}} \times (1 + \%\text{swell})$ dan konversi kepadatan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Tanah lempung dengan rasio <em>swell</em> 25% mengubah volume galian $100\,\text{m}^3$ bank menjadi $125\,\text{m}^3$ lepas di dalam <em>dump truck</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage</em> (Bab 8A); prasyarat di Bab 7, lanjutan di Bab 8B (Estimasi Produktivitas Excavator Hidrolik).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 7 → Bab 8A → Bab 8B (Estimasi Produktivitas Excavator Hidrolik). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membayar volume ritase truk (LCM) menggunakan harga satuan galian tanah asli (BCM) tanpa konversi.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Estimasi Produktivitas Excavator Hidrolik</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 8B: Estimasi Produktivitas Excavator Hidrolik — transisi dari Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage) ke Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung kapasitas produksi jam-an <em>excavator</em> berdasarkan kapasitas <em>bucket</em>, faktor isi, waktu siklus, dan efisiensi kerja.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perencanaan jumlah <em>excavator</em> untuk target volume galian harian.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>$Q_{\text{lepas}} = q_1 \times K \times (3.600/c_m) \times E$ dan konversi ke BCM.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis pengaruh kedalaman galian dan sudut ayun (<em>swing angle</em>) terhadap waktu siklus $c_m$.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan $q_1=1.2\,\text{m}^3$, faktor isi $K=0.90$, waktu siklus $c_m=24\,\text{s}$, dan efisiensi kerja $E=0.75$ (45 menit/jam): $Q_{\text{lepas}}=121.5\,\text{LCM/jam}$ atau $Q_{\text{bank}}=97.2\,\text{BCM/jam}$ (rasio <em>swell</em> 1.25).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Estimasi Produktivitas Excavator Hidrolik</em> (Bab 8B); prasyarat di Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage), lanjutan di Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage) → Bab 8B → Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan efisiensi 100% (60 menit/jam) dan sudut ayun minimum 45° dari brosur untuk pekerjaan lapangan 180°.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Produktivitas Bulldozer dan Faktor Koreksi Lapangan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 8C: Produktivitas Bulldozer dan Faktor Koreksi Lapangan — transisi dari Bab 8B (Estimasi Produktivitas Excavator Hidrolik) ke Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung kapasitas dorong <em>bulldozer</em> dengan memperhitungkan jarak dorong, kemiringan, dan jenis tanah.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: optimasi operasi <em>stripping</em> dan perataan area pembuangan (<em>disposal</em>).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor bilah (<em>blade factor</em>), efisiensi operator, visibilitas, dan faktor kemiringan (<em>grade correction</em>).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi perbandingan teknik dorong <em>slot dozing</em> terhadap dorong terbuka pada tanah urugan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penerapan teknik <em>slot dozing</em> dengan memanfaatkan dinding tanah di sisi bilah dapat menaikkan kapasitas dorong efektif sekitar 15–20% pada jarak dorong menengah.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Produktivitas Bulldozer dan Faktor Koreksi Lapangan</em> (Bab 8C); prasyarat di Bab 8B (Estimasi Produktivitas Excavator Hidrolik), lanjutan di Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 8B (Estimasi Produktivitas Excavator Hidrolik) → Bab 8C → Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mendorong material terlalu jauh (>100 m) memakai <em>dozer</em> alih-alih memindahkannya ke truk angkut.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Produktivitas Compactor dan Perhitungan Jumlah Lintasan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 8D: Produktivitas Compactor dan Perhitungan Jumlah Lintasan — transisi dari Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan) ke Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas dan volume pemadatan per jam berdasarkan lebar drum, kecepatan, tebal lapis, dan jumlah lintasan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengendalian mutu uji kepadatan lapangan (<em>sand cone</em> atau nuclear gauge).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rumus $Q = (W \times v \times t \times E) / N_{\text{pass}}$ dalam satuan $\text{m}^3/\text{jam}$.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penentuan <em>overlap</em> lintasan (0,2–0,3 m) untuk menjamin tidak ada jalur kurang padat.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan lebar efektif drum 2,0 m, kecepatan 4,0 km/jam (4.000 m/jam), tebal lapis padat 0,25 m, efisiensi 0,80, dan 6 lintasan: $Q = (2{,}0\times4.000\times0{,}25\times0{,}80)/6 = 266{,}7\,\text{CCM/jam}$.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Produktivitas Compactor dan Perhitungan Jumlah Lintasan</em> (Bab 8D); prasyarat di Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan), lanjutan di Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan) → Bab 8D → Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menaikkan kecepatan <em>roller</em> melampaui batas spesifikasi sehingga menurunkan energi pemadatan per meter.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Efisiensi Kerja (Job Efficiency) dan Faktor Operator</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 8E: Efisiensi Kerja (Job Efficiency) dan Faktor Operator — transisi dari Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan) ke Bab 9.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerjemahkan waktu produktif aktual per jam ke dalam faktor efisiensi realistis pada estimasi biaya dan jadwal.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penyusunan jadwal induk dan penawaran tender konstruksi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rentang efisiensi kerja 40–50 menit/jam (0,67–0,83) berdasarkan kondisi manajemen dan lokasi.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Validasi asumsi efisiensi dengan pencatatan waktu produktif lapangan selama 3–5 hari uji coba.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Perbedaan efisiensi antara 50 menit/jam (0,83) dan 40 menit/jam (0,67) menurunkan produksi aktual sebesar 19% sehingga menambah durasi proyek secara signifikan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Efisiensi Kerja (Job Efficiency) dan Faktor Operator</em> (Bab 8E); prasyarat di Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan), lanjutan di Bab 9.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan) → Bab 8E → Bab 9. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menyalin angka efisiensi tertinggi brosur pabrikan ke dalam RAB proyek tanpa cadangan cuaca dan hambatan lokal.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Kinerja Traksi, Rimpull, Gradeability, dan Daya Roda Alat Berat</h2></summary>
+
+<p><strong>Catatan:</strong> Menganalisis hubungan fisika gerak alat berat beroda karet pada tanjakan jalan tambang maupun konstruksi menggunakan gaya tahanan dan kurva <em>rimpull</em>. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<details>
+<summary><h3>A. Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 9A: Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance — transisi dari Bab 8 ke Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memisahkan tahanan akibat deformasi ban/permukaan tanah dari komponen gaya berat pada tanjakan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penilaian kemampuan tanjak maksimum truk angkut bermuatan penuh.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rolling Resistance (RR, %), Grade Resistance (GR, %), dan Total Effective Grade ($TR = RR + GR$).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Konversi massa total kendaraan menjadi gaya tahanan dalam kilonewton (kN).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Truk bermuatan total 150 ton (150000 kg) pada tanjakan 8% dengan tahanan gelinding 3% menghadapi tahanan efektif 11%, setara gaya tahanan $F = 150000\times9.81\times0{,}11 = 161865\,\text{N} = 161.87\,\text{kN}$.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</em> (Bab 9A); prasyarat di Bab 8, lanjutan di Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 8 → Bab 9A → Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menghitung tanjakan maksimum hanya dari kemiringan geometri tanpa menjumlahkan nilai RR permukaan.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 9B: Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed — transisi dari Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance) ke Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung daya tarik efektif pada roda dan mencocokkannya terhadap kurva <em>rimpull-speed</em> pabrikan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: estimasi waktu tempuh realistis pada segmen tanjakan jalan tambang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Hubungan $P_{\text{roda}} = F \times v$ dengan kecepatan $v$ dalam $\text{m/s}$.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penentuan kecepatan stabil di tiap gigi transmisi saat mendaki tanjakan panjang.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk mempertahankan kecepatan stabil 12,0 km/jam (3.33 m/s) melawan gaya tahanan 161.87 kN, dibutuhkan daya tarik di roda sebesar $P = 161.87\times3.33 = 539.5\,\text{kW}$ (sebelum rugi efisiensi transmisi).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</em> (Bab 9B); prasyarat di Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance), lanjutan di Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance) → Bab 9B → Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menyamakan daya mesin bruto (kW) langsung dengan daya roda tanpa memperhitungkan efisiensi <em>drivetrain</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Kinerja Retarder dan Pengereman di Turunan Panjang</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 9C: Kinerja Retarder dan Pengereman di Turunan Panjang — transisi dari Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed) ke Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memverifikasi keamanan truk bermuatan saat menuruni lereng panjang menggunakan kurva <em>retarding</em>.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pencegahan <em>brake fade</em> dan kecelakaan lari rem (<em>runaway truck</em>).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Pemilihan gigi turun (<em>downshift</em>), pembuangan energi panas <em>retarder</em>, dan batas kecepatan aman.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Aturan keselamatan tidak mengandalkan rem servis utama untuk pengereman kontinu di turunan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Mengacu pada kurva <em>retarding</em> pabrikan, truk 100 ton pada turunan 8% sepanjang 1,2 km wajib mengunci gigi rendah sehingga panas disalurkan lewat sistem <em>oil-cooled retarder</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kinerja Retarder dan Pengereman di Turunan Panjang</em> (Bab 9C); prasyarat di Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed), lanjutan di Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed) → Bab 9C → Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan kurva <em>rimpull</em> menanjak untuk memperkirakan kecepatan aman saat menuruni lereng curam.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 9D: Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan — transisi dari Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang) ke Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi penurunan daya mesin diesel akibat udara tipis di proyek dataran tinggi dan suhu tropis panas.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perencanaan kapasitas pendinginan radiator di iklim tropis lembap.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kepadatan udara ambien, kinerja <em>turbocharger</em>, dan tabel <em>derating</em> mesin pabrikan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Koreksi estimasi waktu siklus tanjakan untuk proyek jalan trans-pegunungan di atas 1.500 mdpl.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada mesin aspirasi alami atau beban penuh di ketinggian ekstrem, penurunan densitas oksigen mengurangi kemampuan mendaki sehingga kecepatan aktual turun dibanding tabel permukaan laut.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan</em> (Bab 9D); prasyarat di Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang), lanjutan di Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang) → Bab 9D → Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengasumsikan performa puncak mesin pada ketinggian 0 mdpl tetap berlaku sama di pegunungan tinggi.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 9E: Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km — transisi dari Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan) ke Bab 10.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengaitkan desain kemiringan jalan tambang dengan keseimbangan biaya penggalian, kecepatan, dan bahan bakar.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perencanaan tambang jangka pendek dan efisiensi emisi armada.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rentang kemiringan standar jalan angkut tambang 8–10% dan efisiensi energi per ton-km material.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi perbandingan rute pendek curam versus rute panjang landai menggunakan total energi siklus.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Memangkas <em>grade</em> lokal dari 12% menjadi 8% di satu segmen ramp utama dapat meningkatkan kecepatan truk bermuatan dan menurunkan beban termal transmisi secara konsisten.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km</em> (Bab 9E); prasyarat di Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan), lanjutan di Bab 10.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan) → Bab 9E → Bab 10. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mendesain ramp terlalu curam demi mengurangi volume kupasan tanpa menghitung lonjakan biaya bahan bakar dan ban.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Biaya Kepemilikan dan Operasi (Owning & Operating Cost)</h2></summary>
+
+<p><strong>Catatan:</strong> Membahas kerangka perhitungan biaya per jam alat berat untuk mendukung keputusan investasi, penetapan tarif sewa, dan efisiensi armada. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<details>
+<summary><h3>A. Komponen Biaya Kepemilikan (Owning Cost)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 10A: Komponen Biaya Kepemilikan (Owning Cost) — transisi dari Bab 9 ke Bab 10B (Komponen Biaya Operasi (Operating Cost)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merinci elemen biaya tetap yang timbul selama alat dimiliki terlepas dari intensitas operasi harian.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perbandingan skema beli tunai, <em>leasing</em>, dan sewa jangka panjang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Penyusutan garis lurus, bunga modal, asuransi, pajak alat berat, dan nilai sisa (<em>salvage value</em>).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Formula penyusutan per jam $D = (P - S) / N_{\text{jam}}$.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk alat seharga Rp4,500,000,000 dengan nilai sisa Rp900,000,000 dan umur ekonomis 10,000 jam, biaya penyusutan adalah Rp360,000/jam (sebelum bunga dan asuransi).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Komponen Biaya Kepemilikan (Owning Cost)</em> (Bab 10A); prasyarat di Bab 9, lanjutan di Bab 10B (Komponen Biaya Operasi (Operating Cost)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 9 → Bab 10A → Bab 10B (Komponen Biaya Operasi (Operating Cost)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menghitung biaya kepemilikan tanpa memasukkan bunga modal dan nilai jual kembali di akhir masa pakai.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Komponen Biaya Operasi (Operating Cost)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 10B: Komponen Biaya Operasi (Operating Cost) — transisi dari Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)) ke Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung biaya variabel per jam yang berbanding lurus dengan intensitas kerja alat di lapangan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengendalian rasio biaya per meter kubik ($\text{Rp/m}^3$) produksi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Bahan bakar, pelumas/filter, operator, perbaikan/suku cadang, dan komponen aus (<em>ground engaging tools</em>).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Agregasi biaya variabel dari konsumsi aktual lapangan (L/jam) dan tarif pasar lokal.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan konsumsi solar 28 L/jam (Rp14.000/L = Rp392,000), pelumas 10% (Rp39,200), operator (Rp85,000), dan estimasi perbaikan 60% penyusutan (Rp216,000), total O&O dasar mencapai Rp1,092,200/jam.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Komponen Biaya Operasi (Operating Cost)</em> (Bab 10B); prasyarat di Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)), lanjutan di Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)) → Bab 10B → Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan tarif bahan bakar standar nasional tanpa memasukkan biaya angkut logistik ke lokasi terpencil.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 10C: Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$) — transisi dari Bab 10B (Komponen Biaya Operasi (Operating Cost)) ke Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghubungkan total biaya O&O per jam dengan kapasitas produksi aktual untuk evaluasi efisiensi nyata.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pemilihan kombinasi ukuran armada terendah biaya (<em>lowest cost per unit</em>).</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rumus $C_{\text{unit}} = C_{\text{O\&O}} / Q_{\text{aktual}}$.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis perbandingan alat kecil murah versus alat besar mahal pada volume proyek tertentu.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan biaya O&O Rp1,092,200/jam dan produksi <em>excavator</em> 97.2 BCM/jam, biaya unit penggalian adalah Rp11,237/BCM.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</em> (Bab 10C); prasyarat di Bab 10B (Komponen Biaya Operasi (Operating Cost)), lanjutan di Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 10B (Komponen Biaya Operasi (Operating Cost)) → Bab 10C → Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memilih alat semata berdasarkan harga beli termurah atau sewa per jam terendah tanpa melihat produktivitas.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 10D: Analisis Titik Penggantian Ekonomis (Economic Replacement Age) — transisi dari Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)) ke Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan waktu optimal menjual atau merekondisi unit berdasarkan tren kenaikan biaya perawatan terhadap penyusutan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perencanaan peremajaan armada jangka menengah 5–7 tahun.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kurva biaya kumulatif rata-rata per jam (<em>average hourly cost</em>) dan risiko <em>downtime</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi perbandingan biaya <em>overhaul</em> besar dibanding biaya mengganti unit dengan generasi lebih hemat bahan bakar.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ketika biaya perbaikan tak terjadwal dan kehilangan produksi akibat <em>downtime</em> membuat biaya rata-rata/jam mulai menanjak tajam, unit telah melewati titik ekonomisnya.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</em> (Bab 10D); prasyarat di Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)), lanjutan di Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)) → Bab 10D → Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mempertahankan unit tua terlalu lama hanya karena sudah lunas cicilan tanpa menghitung biaya <em>downtime</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 10E: Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar — transisi dari Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)) ke Bab 11.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan faktor eksternal Indonesia yang memengaruhi kelayakan finansial operasi armada konstruksi dan tambang.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: mitigasi risiko kontrak jasa konstruksi dan penambangan multi-tahun.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Skema eskalasi harga bahan bakar (<em>fuel adjustment clause</em>), pajak alat berat daerah, dan biaya mobilisasi.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Uji sensitivitas perubahan harga solar ±20% terhadap total biaya per BCM.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jika bahan bakar menyumbang sekitar 35–45% dari total biaya O&O, kenaikan harga solar 20% dapat mendongkrak biaya unit sekitar 7–9% jika tanpa klausul penyesuaian.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar</em> (Bab 10E); prasyarat di Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)), lanjutan di Bab 11.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)) → Bab 10E → Bab 11. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menandatangani kontrak tarif tetap jangka panjang tanpa klausul eskalasi harga bahan bakar industri.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Karoseri dan Modifikasi Kendaraan: Batas Dimensi dan Beban Gandar</h2></summary>
+
+<p><strong>Catatan:</strong> Membahas prinsip rekayasa struktur, distribusi beban gandar, dan batasan dimensi legal kendaraan karoseri di Indonesia sesuai PP No. 55 Tahun 2012. Rujukan utama bab ini: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<details>
+<summary><h3>A. Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11A: Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri — transisi dari Bab 10 ke Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memahami mekanisme transfer beban dari bak muatan/tangki ke <em>chassis rail</em> kendaraan niaga tanpa memicu retak.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kepatuhan panduan teknis <em>body builder</em> pabrikan truk di Indonesia.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Subframe memanjang, <em>mounting bracket</em> fleksibel di dekat kabin, dan larangan pengelasan langsung pada flens sasis.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemeriksaan tata letak pengencangan (<em>U-bolt</em> atau <em>shear plate</em>) sesuai pedoman <em>body builder</em> ATPM.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pemasangan braket kaku di area belakang kabin menghambat defleksi puntir alami sasis saat melewati jalan tidak rata dan memicu retak lelah pada rel utama.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</em> (Bab 11A); prasyarat di Bab 10, lanjutan di Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 10 → Bab 11A → Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengelas langsung gusset atau braket pada flens atas/bawah sasis truk yang dilarang pabrikan.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Perhitungan Distribusi Beban Gandar (Axle Load Distribution)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11B: Perhitungan Distribusi Beban Gandar (Axle Load Distribution) — transisi dari Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri) ke Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung beban pada sumbu depan dan belakang setelah pemasangan karoseri dan muatan menggunakan keseimbangan momen.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pencegahan kelebihan beban sumbu belakang dan kehilangan traksi kemudi depan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Jarak sumbu roda ($L$), berat kosong sumbu ($W_f, W_r$), dan posisi titik berat muatan ($x$).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Rumus $\Delta W_f = W_p (x/L)$ dan $\Delta W_r = W_p - \Delta W_f$.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dengan jarak sumbu $L=4.20$ m, beban kosong depan 2600 kg dan belakang 2400 kg, serta muatan 8000 kg pada $x=1.26$ m di depan sumbu belakang: tambahan depan 2400 kg (total 5000 kg) dan belakang 5600 kg (total 8000 kg; JBB 13000 kg).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Perhitungan Distribusi Beban Gandar (Axle Load Distribution)</em> (Bab 11B); prasyarat di Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri), lanjutan di Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri) → Bab 11B → Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memperpanjang <em>rear overhang</em> tanpa menghitung pergeseran beban yang dapat mengangkat roda kemudi depan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11C: Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012 — transisi dari Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)) ke Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan batas dimensi legal dan berat kendaraan bermotor jalan raya di Indonesia.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penilaian kepatuhan desain karoseri terhadap aturan kelas jalan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Tinggi maksimum 4.200 mm dan tidak lebih dari 1,7 × lebar kendaraan; hubungan JBB vs JBI/JBKI.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Verifikasi $H_{\max} = \min(4.200,\ 1{,}7 \times \text{lebar})$ dalam satuan milimeter.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk karoseri truk boks selebar 2200 mm, batas tinggi maksimum menurut PP No. 55/2012 Pasal 54 adalah $\min(4.200,\ 1{,}7\times2200) = 3740$ mm (bukan 4.200 mm).</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012</em> (Bab 11C); prasyarat di Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)), lanjutan di Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)) → Bab 11C → Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan angka tunggal 4.200 mm untuk semua truk tanpa memeriksa batasan 1,7 × lebar kendaraan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11D: Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat — transisi dari Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012) ke Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menganalisis pengaruh penambahan tinggi bak atau tangki cairan terhadap risiko terguling saat bermanuver.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keselamatan dinamika kendaraan niaga di jalan lintas provinsi berkelok.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Tinggi pusat gravitasi (<em>center of gravity</em>, CG), lebar jejak roda (<em>track width</em>), dan faktor stabilitas statis.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perbandingan percepatan lateral ambang guling akibat pergeseran CG ke atas.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Meninggikan bak muatan kayu atau tangki CPO tanpa memperlebar jejak roda meningkatkan momen guling saat menikung dan menuntut pembatasan kecepatan operasional.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat</em> (Bab 11D); prasyarat di Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012), lanjutan di Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012) → Bab 11D → Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menambah volume bak ke atas demi kapasitas angkut tanpa mengevaluasi posisi titik berat muatan penuh.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11E: Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif) — transisi dari Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat) ke Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan batas kewajiban teknis modifikasi kendaraan di bawah UU No. 22/2009 dari proses hukum administratif.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keterkaitan rekayasa karoseri dengan kebijakan <em>Zero ODOL</em> nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Pasal 50 dan 52 UU No. 22/2009 (uji tipe modifikasi), Pasal 131 huruf e PP No. 55/2012, dan sanksi Pasal 277.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Daftar periksa kesiapan gambar teknik karoseri sebelum diserahkan ke pihak penguji resmi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Modifikasi dimensi, daya angkut, atau tipe sasis wajib melewati verifikasi rekayasa ulang dan uji tipe sesuai UU No. 22/2009; buku ini membatasi diri pada aspek teknisnya saja.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</em> (Bab 11E); prasyarat di Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat), lanjutan di Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat) → Bab 11E → Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memotong atau memperpanjang sasis di bengkel las umum tanpa perhitungan struktur dan pengujian tipe resmi.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 11F: Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox — transisi dari Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)) ke Bab 12.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan tantangan rekayasa spesifik pada tiga tipe karoseri dominan di jalur logistik Indonesia.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perancangan bak khusus untuk komoditas cair, curah, dan logistik palet.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Efek guncangan cairan (<em>sloshing</em>) dengan sekat <em>baffle</em>, sudut angkat silinder <em>dump</em>, serta kestabilan pintu sayap hidrolik.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Verifikasi kapasitas muat legal terhadap massa jenis cairan (CPO, air, BBM) sesuai surat dirjen perhubungan darat.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Tangki pengangkut cairan tanpa sekat <em>baffle</em> internal rentan mengalami lonjakan gaya lateral saat pengereman mendadak sehingga memperbesar risiko selip dan guling.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</em> (Bab 11F); prasyarat di Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)), lanjutan di Bab 12.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)) → Bab 11F → Bab 12. Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengisi tangki penuh tanpa menyisakan ruang muai termal atau tanpa memperhitungkan berat jenis komoditas.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Fenomena ODOL (Over Dimension Over Loading) dan Dampaknya</h2></summary>
+
+<p><strong>Catatan:</strong> Mengkaji dampak rekayasa operasional, keselamatan jalan, dan ekonomi sistemik dari praktik kendaraan lebih dimensi dan lebih muatan di Indonesia. Rujukan utama bab ini: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<details>
+<summary><h3>A. Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 12A: Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL — transisi dari Bab 11 ke Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memahami insentif biaya logistik jangka pendek yang mendorong operator memodifikasi bak dan menambah muatan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: analisis akar masalah sebelum merancang intervensi kebijakan <em>Zero ODOL</em>.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Biaya angkutan per ton-km, persaingan tarif truk, dan jeda pengawasan timbangan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan biaya privat yang dihemat operator dibanding biaya eksternal yang ditanggung publik.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Operator kerap mengejar penurunan biaya per ton lewat penambahan 40–60% muatan di atas JBI tanpa memasukkan biaya kerusakan prematur rem, ban, dan suspensi armada sendiri.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL</em> (Bab 12A); prasyarat di Bab 11, lanjutan di Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 11 → Bab 12A → Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menganggap ODOL semata masalah kelalaian pengemudi tanpa memperbaiki struktur kontrak tarif pengirim barang.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 12B: Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat) — transisi dari Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL) ke Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan mengapa beban gandar berlebih merusak perkerasan jalan secara eksponensial.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: justifikasi teknis penegakan batas MST dan kebijakan <em>Zero ODOL</em>.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Konsep daya rusak sumbu (<em>Equivalent Single Axle Load</em>, ESAL) proporsional pangkat empat beban sumbu.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perbandingan faktor daya rusak $(W_2/W_1)^4$ akibat kelebihan muatan 50%.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Jika beban satu sumbu meningkat 1,5 kali lipat (kelebihan 50%), maka faktor daya rusak perkerasan melonjak menjadi $1{,}5^4 = 5{,}06$ kali lipat dari kondisi beban legal.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</em> (Bab 12B); prasyarat di Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL), lanjutan di Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL) → Bab 12B → Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengasumsikan kelebihan muatan 50% hanya mempercepat kerusakan jalan sebesar 50%.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 12C: Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban — transisi dari Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)) ke Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menganalisis penurunan margin keselamatan sistem rem, panas tromol, dan kelelahan ban pada truk <em>overloading</em>.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penurunan risiko kecelakaan lalu lintas fatal yang melibatkan kendaraan berat.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Energi kinetik proporsional massa, kapasitas termal rem, dan batas beban kecepatan ban.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi peningkatan kebutuhan jarak henti akibat massa berlebih di jalan menurun.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada turunan panjang seperti jalur lintas Jawa–Sumatra, truk bermuatan berlebih mengalami kenaikan suhu rem jauh di atas ambang desain sehingga memicu fenomena <em>brake fade</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</em> (Bab 12C); prasyarat di Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)), lanjutan di Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)) → Bab 12C → Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menilai kelayakan rem truk hanya dari uji rem kosong di lahan datar.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 12D: Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang — transisi dari Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban) ke Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan efektivitas pengawasan muatan statis terhadap sistem sensor penimbangan bergerak (<em>WIM</em>).</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: dukungan rekayasa instrumentasi terhadap penegakan aturan LLAJ.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Akurasi penimbangan per sumbu, deteksi dimensi otomatis (<em>laser scanner</em>), dan integrasi data.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Alur penapisan kendaraan diduga ODOL secara cepat tanpa menimbulkan antrean panjang di jalan nasional.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penerapan sensor <em>Weigh-in-Motion</em> di pintu masuk jalan tol memungkinkan penyaringan kendaraan berlebih secara otomatis untuk diarahkan ke pemeriksaan statis terarah.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang</em> (Bab 12D); prasyarat di Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban), lanjutan di Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban) → Bab 12D → Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengandalkan inspeksi manual acak dengan kapasitas jauh di bawah volume lalu lintas harian.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Strategi Transisi Armada Menuju Kepatuhan Zero ODOL</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 12E: Strategi Transisi Armada Menuju Kepatuhan Zero ODOL — transisi dari Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang) ke Bab 13.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merumuskan peta jalan teknis pembaruan armada dan karoseri yang layak secara operasional dan finansial.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keselarasan transisi industri logistik dengan target <em>Zero ODOL</em> nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Normalisasi dimensi bak, peningkatan konfigurasi sumbu kendaraan, dan integrasi angkutan multimoda.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi pergeseran dari truk 2 sumbu kelebihan beban menuju truk 3–4 sumbu dengan JBI legal lebih tinggi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Mengganti satu truk 4×2 yang dipaksa membawa muatan berlebih dengan konfigurasi 6×2 atau <em>tractor head</em> legal menjaga tonase per rit sekaligus mengembalikan faktor keamanan rem.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Strategi Transisi Armada Menuju Kepatuhan Zero ODOL</em> (Bab 12E); prasyarat di Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang), lanjutan di Bab 13.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang) → Bab 12E → Bab 13. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengubah ukuran bak secara mendadak tanpa menyesuaikan kontrak kapasitas muatan dan jadwal pengiriman pelanggan.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Rantai Pasok Komponen dan Tingkat Komponen Dalam Negeri (TKDN)</h2></summary>
+
+<p><strong>Catatan:</strong> Menganalisis struktur pemasok Tier 1 hingga Tier 3 serta dinamika lokalisasi komponen industri otomotif dan alat berat di Indonesia. Rujukan utama bab ini: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<details>
+<summary><h3>A. Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 13A: Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3 — transisi dari Bab 12 ke Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan pembagian peran manufaktur komponen dari modul rakitan utuh hingga bahan baku logam.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penguatan daya saing rantai pasok komponen nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>OEM/ATPM, pemasok modul Tier 1, pemasok komponen presisi Tier 2, dan pengecoran/stamping Tier 3.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis ketergantungan impor pada sub-komponen berteknologi tinggi (chip, injektor, baja khusus).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Walaupun perakitan bodi, sasis, dan interior telah kuat di dalam negeri, sejumlah komponen presisi transmisi dan modul elektronik masih bergantung pada impor Tier 1–2 global.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</em> (Bab 13A); prasyarat di Bab 12, lanjutan di Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 12 → Bab 13A → Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengasumsikan tingginya persentase perakitan lokal otomatis berarti seluruh bahan baku telah diproduksi domestik.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 13B: Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif — transisi dari Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3) ke Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan prinsip dasar penilaian Tingkat Komponen Dalam Negeri dari sisi manufaktur dan rantai pasok.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: dukungan kebijakan insentif dan substitusi impor terukur.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Bobot material lokal, proses produksi domestik, tenaga kerja, dan pengembangan rekayasa.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi hambatan pencapaian ambang TKDN tinggi pada model volume penjualan rendah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Data Kemenperin (2026) melaporkan bahwa sejumlah mobil produksi dalam negeri yang diekspor dari Indonesia telah mencapai tingkat TKDN sekitar 60%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif</em> (Bab 13B); prasyarat di Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3), lanjutan di Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3) → Bab 13B → Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menilai keberhasilan lokalisasi semata dari angka persentase tanpa melihat kedalaman penguasaan teknologi.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 13C: Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal — transisi dari Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif) ke Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan tingkat kemudahan lokalisasi komponen struktural alat berat terhadap komponen mesin utama.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: sinergi galangan fabrikasi nasional dengan prinsipal alat berat global.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Fabrikasi <em>boom/arm/bucket</em>, bak <em>dump truck</em>, komponen <em>undercarriage</em> versus <em>hydraulic pump</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi skala ekonomi volume kecil-menengah alat berat terhadap investasi lini pemesinan presisi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pembuatan <em>bucket excavator</em> dan bak <em>dump truck</em> (<em>vessel</em>) telah berhasil dilokalisasi luas di Indonesia karena volume material baja tinggi dan teknologi fabrikasi yang mapan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal</em> (Bab 13C); prasyarat di Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif), lanjutan di Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif) → Bab 13C → Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memaksakan produksi massal komponen hidrolik presisi tinggi di dalam negeri tanpa volume permintaan memadai.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 13D: Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal — transisi dari Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal) ke Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menguraikan persyaratan audit mutu teknis agar pemasok komponen Indonesia lolos kualifikasi OEM global.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: peningkatan kapabilitas manufaktur lokal untuk masuk rantai pasok ekspor.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Sistem manajemen mutu otomotif (IATF 16949), pengendalian proses statistik, dan ketertelusuran <em>batch</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Tahapan kualifikasi dari sampel prototipe (<em>PPAP</em>) menuju produksi massal berkelanjutan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pemasok Tier 2 domestik sering gagal bukan karena harga tidak bersaing, melainkan akibat ketidakstabilan toleransi dimensi dan lemahnya dokumentasi ketertelusuran material.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</em> (Bab 13D); prasyarat di Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal), lanjutan di Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal) → Bab 13D → Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari berasumsi komponen dengan harga terendah siap dipakai di lini perakitan OEM tanpa audit proses statistik.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 13E: Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing — transisi dari Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal) ke Bab 14.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengelola kerentanan impor akibat keterlambatan pelabuhan, fluktuasi nilai tukar, dan gangguan global.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: ketangguhan ekosistem otomotif dan alat berat nasional menghadapi guncangan eksternal.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Pemetaan <em>single point of failure</em>, strategi <em>dual-sourcing</em>, dan stok penyangga komponen kritis.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian <em>lead time</em> pemesanan laut ditambah waktu kepabeanan sebagai dasar titik pemesanan ulang.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kombinasi stok penyangga 4–6 minggu untuk komponen impor kritis dan pemasok cadangan regional mengurangi risiko berhentinya lini perakitan akibat gangguan logistik lintas negara.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</em> (Bab 13E); prasyarat di Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal), lanjutan di Bab 14.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal) → Bab 13E → Bab 14. Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menerapkan konsep <em>just-in-time</em> murni tanpa stok penyangga pada komponen yang melewati rute impor panjang.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Pemain Indonesia di Pasar Regional ASEAN</h2></summary>
+
+<p><strong>Catatan:</strong> Mengevaluasi posisi Indonesia sebagai basis produksi dan ekspor kendaraan serta peralatan pendukung di kawasan Asia Tenggara. Rujukan utama bab ini: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<details>
+<summary><h3>A. Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 14A: Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI — transisi dari Bab 13 ke Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan kekuatan pasar domestik besar serta tantangan efisiensi logistik dan energi dibanding negara ASEAN lain.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: persaingan menarik investasi perakitan otomotif regional ASEAN.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kapasitas terpasang pabrik, biaya listrik industri, waktu tunggu pelabuhan (<em>dwelling time</em>), dan tenaga kerja.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis perbandingan struktur biaya manufaktur dan distribusi ekspor di kawasan regional.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Indonesia telah menjadi basis ekspor penting bagi prinsipal global (seperti Toyota, Daihatsu, Mitsubishi Motors, Hyundai, Suzuki, Honda, Isuzu, Wuling, dan Hino) dengan pertumbuhan ekspor 3,5% pada laporan Kemenperin September 2026.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</em> (Bab 14A); prasyarat di Bab 13, lanjutan di Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 13 → Bab 14A → Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menjadikan besarnya pasar domestik satu-satunya argumen daya saing tanpa membenahi efisiensi pelabuhan dan logistik.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 14B: Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen — transisi dari Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI) ke Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan strategi pengiriman ekspor berdasarkan regulasi tarif dan kesiapan pabrik di negara tujuan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: optimalisasi pemanfaatan kapasitas pabrik domestik saat pasar lokal melambat.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Completely Built Up (CBU), Completely Knocked Down (CKD), serta pengiriman komponen OEM lintas pabrik.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemilihan model CBU versus CKD terhadap biaya pengapalan dan bea masuk negara tujuan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kendaraan niaga ringan dan MPV tertentu diekspor dalam bentuk CBU ke pasar ASEAN dan Timur Tengah, sedangkan model dengan tarif impor tinggi dikirim secara CKD untuk dirakit di negara tujuan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</em> (Bab 14B); prasyarat di Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI), lanjutan di Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI) → Bab 14B → Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memandang ekspor semata sebagai penyalur sisa stok domestik tanpa mengadaptasi spesifikasi pasar tujuan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 14C: Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional — transisi dari Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen) ke Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyesuaikan standar keselamatan, emisi, setir kanan/kiri, dan pendinginan sesuai negara tujuan ekspor.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: efisiensi platform produk bersama untuk pasar domestik dan global.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Homologasi negara tujuan, standar emisi Euro 4/5, dan ketahanan korosi/debu iklim berbeda.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Daftar periksa verifikasi perubahan <em>bill of materials</em> (BOM) antara varian domestik dan ekspor.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pengembangan varian setir kiri (<em>left-hand drive</em>) untuk pasar Filipina atau Amerika Latin menuntut rekayasa ulang sistem kemudi, dasbor, dan tata letak kabel tanpa mengorbankan standar keselamatan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional</em> (Bab 14C); prasyarat di Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen), lanjutan di Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen) → Bab 14C → Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengekspor unit spesifikasi lokal tanpa memverifikasi perbedaan standar emisi dan suhu lingkungan ekstrem negara tujuan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 14D: Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro — transisi dari Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional) ke Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menganalisis peran terminal kendaraan khusus (<em>car terminal</em>) dan kapal <em>roll-on/roll-off</em> (Ro-Ro) bagi daya saing.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keandalan jadwal pengiriman ekspor bagi jaringan diler di luar negeri.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kapasitas parkir pelabuhan, tingkat kerusakan penanganan (<em>handling damage</em>), dan waktu sandar kapal.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi titik tunda logistik dari gerbang pabrik hingga <em>bill of lading</em> pelabuhan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Integrasi jalur tol khusus menuju pelabuhan kendaraan mengurangi risiko goresan transit darat serta menekan variasi waktu tempuh menuju jadwal keberangkatan kapal Ro-Ro.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro</em> (Bab 14D); prasyarat di Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional), lanjutan di Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional) → Bab 14D → Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memfokuskan peningkatan efisiensi hanya di dalam lantai pabrik sambil membiarkan biaya logistik darat-laut membengkak.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 14E: Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat — transisi dari Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro) ke Bab 15.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menilai potensi ekspor tidak hanya pada kendaraan utuh, melainkan juga fabrikasi khusus dan jasa pemeliharaan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: diversifikasi ekspor industri teknik mesin bernilai tambah tinggi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Bak truk tambang khusus, trailer modular, komponen <em>bucket</em>, dan ekspor tenaga ahli mekanik terampil.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Analisis keunggulan biaya tenaga terampil fabrikasi Indonesia untuk pasar pertambangan regional.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Perusahaan fabrikasi lokal berpengalaman menyuplai tambang Kalimantan memiliki kompetensi struktural yang dapat ditawarkan ke proyek tambang di Australia atau Asia Tenggara lainnya.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat</em> (Bab 14E); prasyarat di Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro), lanjutan di Bab 15.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro) → Bab 14E → Bab 15. Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membatasi ambisi industri nasional hanya pada peran perakit komponen desain luar negeri.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Transisi Energi, Elektrifikasi, dan Standar Emisi Kendaraan</h2></summary>
+
+<p><strong>Catatan:</strong> Membahas implikasi teknis transisi menuju standar emisi lebih ketat, kendaraan listrik berbasis baterai (BEV), hibrida, dan alat berat rendah emisi di Indonesia. Rujukan utama bab ini: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<details>
+<summary><h3>A. Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 15A: Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5 — transisi dari Bab 14 ke Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi keterkaitan kualitas sulfur bahan bakar nasional dengan keandalan sistem pengendalian emisi mesin modern.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keselarasan antara aturan emisi kendaraan dan distribusi bahan bakar nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kandungan sulfur (ppm), sistem <em>common rail</em>, <em>Diesel Particulate Filter</em> (DPF), dan <em>SCR/AdBlue</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian risiko penyumbatan injektor dan degradasi katalis jika memakai solar kualitas rendah.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Mesin diesel berstandar Euro 4 ke atas membutuhkan solar rendah sulfur agar sistem <em>after-treatment</em> berfungsi optimal dan tidak memicu <em>downtime</em> akibat kerusakan sensor gas buang.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</em> (Bab 15A); prasyarat di Bab 14, lanjutan di Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 14 → Bab 15A → Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengimpor mesin berstandar emisi ketat ke lokasi tambang terpencil tanpa memastikan pasokan bahan bakar sesuai spesifikasi.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 15B: Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan — transisi dari Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5) ke Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menganalisis kelayakan teknis transisi armada transportasi umum dan logistik jarak pendek ke tenaga listrik.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: desain infrastruktur pengisian daya di depo armada perkotaan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kapasitas baterai (kWh), konsumsi energi (kWh/km), waktu pengisian daya, dan berat baterai terhadap muatan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perhitungan kecukupan jangkauan harian bus kota dengan cadangan daya minimal 20%.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk rute bus perkotaan tetap sepanjang 180 km/hari dengan konsumsi 1,2 kWh/km, dibutuhkan energi bersih 216 kWh sehingga baterai minimal sekitar 270 kWh agar menyisakan margin 20%.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan</em> (Bab 15B); prasyarat di Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5), lanjutan di Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5) → Bab 15B → Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengonversi rute bus secara langsung 1:1 tanpa menyesuaikan jadwal jeda pengisian daya dan dampak berat baterai.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Peluang dan Batasan Elektrifikasi Alat Berat Tambang</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 15C: Peluang dan Batasan Elektrifikasi Alat Berat Tambang — transisi dari Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan) ke Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan karakteristik <em>battery-electric</em>, <em>trolley-assist</em>, dan <em>hybrid</em> pada operasi tambang terbuka.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: dekarbonisasi operasi pertambangan secara bertahap dan realistis.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Beban puncak daya tinggi, infrastruktur gardu listrik tambang, dan mobilitas di lokasi terpencil.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi kecocokan <em>electric excavator</em> statis atau <em>trolley-assist</em> di ramp tetap dibanding truk bebas baterai.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Alat muat stasioner atau truk di jalur tanjakan permanen lebih realistis dielektrifikasi lebih awal ketimbang unit jarak jauh berpindah-pindah tanpa jaringan daya stabil.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Peluang dan Batasan Elektrifikasi Alat Berat Tambang</em> (Bab 15C); prasyarat di Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan), lanjutan di Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan) → Bab 15C → Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengharapkan penggantian penuh seluruh armada truk tambang diesel dengan baterai dalam waktu singkat tanpa kesiapan daya.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 15D: Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi — transisi dari Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang) ke Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merancang protokol keselamatan kerja baru bagi teknisi ATPM saat menangani sistem kelistrikan tegangan tinggi.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kesiapan jaringan purnajual ATPM menghadapi populasi kendaraan elektrifikasi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Isolasi daya <em>lockout/tagout</em> tegangan tinggi, APD berinsulasi, dan deteksi risiko <em>thermal runaway</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penyesuaian desain stall bengkel khusus kendaraan listrik serta ketersediaan alat pemadam sesuai standar.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Teknisi otomotif yang terbiasa dengan sistem 12/24 V wajib mendapatkan pelatihan dan sertifikasi kerja aman pada sistem 400–800 V DC sebelum melakukan servis baterai.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</em> (Bab 15D); prasyarat di Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang), lanjutan di Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang) → Bab 15D → Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memperlakukan prosedur perawatan baterai tegangan tinggi sama seperti aki konvensional tanpa prosedur isolasi.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 15E: Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin — transisi dari Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi) ke Bab 16.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menganalisis penyesuaian perawatan sistem bahan bakar kendaraan niaga dan alat berat pada campuran biodiesel tinggi.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keandalan mesin diesel di lingkungan kerja tropis Indonesia.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Sifat higroskopis FAME, potensi endapan filter, oksidasi jangka panjang, dan stabilitas penyimpanan tangki.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Jadwal pemendekan penggantian filter bahan bakar dan pengurasan air dari <em>water separator</em>.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Penggunaan bahan bakar biodiesel campuran tinggi menuntut disiplin pengurasan air harian pada <em>water separator</em> serta manajemen kebersihan tangki penyimpanan di lokasi proyek.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin</em> (Bab 15E); prasyarat di Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi), lanjutan di Bab 16.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi) → Bab 15E → Bab 16. Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menyimpan cadangan biodiesel di tangki proyek terbuka dalam jangka waktu lama tanpa pengendalian kelembapan.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Digitalisasi Armada: Telematika, FMS, dan Pemeliharaan Berbasis Data</h2></summary>
+
+<p><strong>Catatan:</strong> Membahas pemanfaatan data real-time dari sensor kendaraan dan sistem manajemen armada (FMS) untuk mendongkrak efisiensi dan keselamatan operasi. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<details>
+<summary><h3>A. Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16A: Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data) — transisi dari Bab 15 ke Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menguraikan aliran data dari kontroler elektronik unit menuju dasbor manajemen armada pusat.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: integrasi telematika pabrikan ke dalam sistem pemantauan lintas merek.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Parameter CAN-Bus (RPM, suhu, kode gangguan), GPS, <em>payload sensor</em>, dan konektivitas seluler/satelit.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi keandalan transmisi data <em>store-and-forward</em> di wilayah <em>blank spot</em> tambang atau hutan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada lokasi tambang di pedalaman tanpa sinyal seluler stabil, modul telematika wajib memiliki memori lokal untuk menyimpan log gangguan hingga unit melewati titik <em>hotspot</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</em> (Bab 16A); prasyarat di Bab 15, lanjutan di Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 15 → Bab 16A → Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memasang perangkat telematika mahal tanpa memastikan kompatibilitas konektivitas di area operasi terpencil.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16B: Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean — transisi dari Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)) ke Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan cara FMS mengoptimalkan penugasan truk secara dinamis menuju alat muat yang paling siap.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: peningkatan produktivitas armada tambang tanpa menambah jumlah unit fisik.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Penyeimbangan beban kerja dinamis, pelacakan <em>dumping point</em>, dan deteksi anomali waktu henti.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran pengurangan waktu tunggu antrean sebelum dan sesudah penerapan <em>dispatch</em> otomatis.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pengalihan rute truk secara otomatis ke <em>excavator</em> yang tidak mengantre mampu meredam fluktuasi <em>bunching</em> sehingga jam kerja efektif per shift meningkat nyata.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean</em> (Bab 16B); prasyarat di Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)), lanjutan di Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)) → Bab 16B → Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menganggap perangkat lunak FMS bekerja otomatis tanpa disiplin operator dalam menekan status aktivitas di kabin.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16C: Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan — transisi dari Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean) ke Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memanfaatkan data telematika dan sensor kabin untuk menekan risiko kecelakaan dan konsumsi bahan bakar berlebih.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: integrasi teknologi pemantau dengan budaya keselamatan operasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Deteksi pengereman mendadak, <em>over-speeding</em>, <em>idling</em> berlebihan, serta kamera pemantau kantuk.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perancangan umpan balik pembinaan operator berbasis data objektif harian.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Menekan waktu <em>idling</em> truk yang tidak produktif sebesar 10% melalui pemantauan dasbor telematika langsung memangkas konsumsi solar dan jam akumulasi keausan mesin.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan</em> (Bab 16C); prasyarat di Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean), lanjutan di Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean) → Bab 16C → Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan data telematika semata untuk sanksi tanpa program pelatihan dan perbaikan rute kerja.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16D: Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel — transisi dari Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan) ke Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghubungkan peringatan dini telematika ke dalam perintah kerja (<em>work order</em>) dan pemesanan suku cadang otomatis.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pergeseran budaya pemeliharaan dari reaktif menuju berbasis kondisi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Triase kode gangguan (<em>fault code</em>), tingkat keparahan merah/kuning, dan kesiapan teknisi sebelum unit masuk.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Alur tanggap dari kemunculan kode peringatan hingga penjadwalan perbaikan di pit atau <em>workshop</em>.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ketika sensor suhu pendingin memicu peringatan kuning berulang, perencana bengkel dapat menyiapkan komponen termostat dan slot perbaikan pada pergantian shift sebelum terjadi <em>overheat</em>.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel</em> (Bab 16D); prasyarat di Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan), lanjutan di Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan) → Bab 16D → Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengabaikan banjir peringatan (<em>alarm fatigue</em>) dari telematika tanpa penyaringan prioritas gangguan kritis.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16E: Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet) — transisi dari Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel) ke Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengatasi tantangan integrasi data pada kontraktor yang mengoperasikan berbagai merek alat berat secara bersamaan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengambilan keputusan strategis armada berbasis data terverifikasi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Standar antarmuka API industri (mis. ISO 15143-3 / AEMP 2.0) dan konsolidasi satu dasbor.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan kesetaraan definisi jam kerja, konsumsi solar, dan kode lokasi antar-vendor telematika.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Menyatukan data konsumsi bahan bakar dan SMU dari tiga merek alat berbeda ke satu standar laporan memastikan perbandingan efisiensi antar-armada berjalan adil.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</em> (Bab 16E); prasyarat di Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel), lanjutan di Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel) → Bab 16E → Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menumpuk tiga portal web vendor terpisah sehingga manajer armada tidak memiliki gambaran total operasi.</p>
+
+</details>
+
+<details>
+<summary><h3>F. Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 16F: Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika — transisi dari Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)) ke Bab 17.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengidentifikasi risiko dasar kehilangan data, spoofing GPS, dan akses tidak sah pada ekosistem armada terkoneksi.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: perlindungan integritas data produksi dan keselamatan operasi armada digital.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Enkripsi saluran data, segmentasi jaringan internal kendaraan, dan cadangan log lokal.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Audit berkala hak akses portal manajemen armada dan pembaruan <em>firmware</em> perangkat telematika.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pembatasan hak akses berbasis peran mencegah perubahan parameter batas kecepatan truk oleh pihak yang tidak berwenang di portal manajemen armada.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</em> (Bab 16F); prasyarat di Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)), lanjutan di Bab 17.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)) → Bab 16F → Bab 17. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menggunakan kata sandi bersama bawaan pabrik untuk seluruh perangkat telematika armada.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Studi Kasus Terintegrasi: Kinerja Armada Tambang Batubara Kalimantan</h2></summary>
+
+<p><strong>Catatan:</strong> Menyajikan sintesis kasus nyata terintegrasi dari sebuah kontraktor pertambangan terbuka di Kalimantan yang menggabungkan disiplin pemeliharaan dan pengangkutan. Rujukan utama bab ini: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<details>
+<summary><h3>A. Profil Armada, Target Produksi, dan Tantangan Awal</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 17A: Profil Armada, Target Produksi, dan Tantangan Awal — transisi dari Bab 16 ke Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun konteks operasional kasus meliputi skala armada, kondisi geografi, dan kesenjangan kinerja awal.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: identifikasi simultan hambatan teknis, logistik, dan operasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Komposisi <em>excavator</em> kelas 120 ton dan truk angkut kelas 100 ton pada kondisi curah hujan tinggi.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Audit dasar indikator PA, UA, EU, MF, dan biaya solar per BCM sebelum intervensi.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam skenario kasus referensi, armada menghadapi penurunan PA di bawah target kontrak akibat tingginya gangguan ban, keterlambatan suku cadang regional, dan tingginya <em>rolling resistance</em> jalan angkut.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Profil Armada, Target Produksi, dan Tantangan Awal</em> (Bab 17A); prasyarat di Bab 16, lanjutan di Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 16 → Bab 17A → Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari berupaya memperbaiki produksi hanya dengan menambah jam lembur operator tanpa mengurai akar masalah ketersediaan.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 17B: Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor — transisi dari Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal) ke Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memisahkan kehilangan produksi akibat kegagalan teknis armada dari kehilangan akibat cuaca dan ketidakseimbangan truk.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pemfokusan sumber daya perbaikan pada 20% akar masalah terbesar.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Diagram <em>loss tree</em> jam kalender dari <em>planned downtime</em>, <em>unscheduled breakdown</em>, hingga <em>rain/slippery</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi kontribusi tiap kategori kerugian terhadap total defisit produksi bulanan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Analisis data historis menunjukkan kombinasi <em>unscheduled breakdown</em> dan <em>rain delay</em> sebagai dua penyumbang kehilangan produksi terbesar yang membutuhkan dua paket solusi berbeda.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</em> (Bab 17B); prasyarat di Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal), lanjutan di Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal) → Bab 17B → Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menghamburkan anggaran perbaikan pada masalah minor sambil membiarkan hambatan terbesar jalan angkut tidak tersentuh.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 17C: Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan — transisi dari Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor) ke Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merancang paket perbaikan paralel antara bengkel, rantai pasok, dan departemen penunjang jalan tambang.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: sinergi lintas fungsi antara pemilik tambang, kontraktor, dan ATPM.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Penjadwalan PM merata, penempatan stok konsinyasi komponen <em>vital</em> di <em>site</em>, dan standar <em>grading</em> jalan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Rencana implementasi bertahap 90 hari beserta penanggung jawab tiap metrik sasaran.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Kombinasi stok konsinyasi filter/selang hidrolik di <em>site</em> dan perawatan rutin permukaan jalan menurunkan waktu tunggu suku cadang sekaligus memperpanjang umur komponen ban dan suspensi.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</em> (Bab 17C); prasyarat di Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor), lanjutan di Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor) → Bab 17C → Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menjalankan proyek perbaikan parsial di bengkel saja tanpa dukungan pengadaan suku cadang dan perawatan jalan.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 17D: Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi — transisi dari Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan) ke Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan pencapaian indikator kunci sebelum dan sesudah implementasi program perbaikan terpadu.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pembuktian nilai rekayasa operasional pada keberlanjutan kontrak jangka panjang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Perbandingan PA, UA, EU, MTBF, konsumsi solar/BCM, dan kepatuhan inspeksi keselamatan SMKP Minerba.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Verifikasi bahwa kenaikan produktivitas dicapai tanpa meningkatkan tingkat insiden atau pelanggaran rem.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pada evaluasi pascaintervensi, peningkatan stabilitas jalan angkut, ketepatan PM, dan penyesuaian jumlah truk menaikkan efektivitas pemanfaatan armada dengan tetap mematuhi Lampiran III Kepmen ESDM 1827/2018.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi</em> (Bab 17D); prasyarat di Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan), lanjutan di Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan) → Bab 17D → Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengklaim keberhasilan hanya dari lonjakan tonase 1 minggu tanpa memverifikasi tren konsisten minimal 1 kuartal.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Keberlanjutan Program dan Audit Berkala (SMKP Minerba)</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 17E: Keberlanjutan Program dan Audit Berkala (SMKP Minerba) — transisi dari Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi) ke Bab 18.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memastikan perbaikan tidak kembali merosot setelah masa pendampingan selesai melalui audit internal berkala.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pelembagaan standar kerja terbaik di organisasi pertambangan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Siklus tinjauan manajemen minimal setahun sekali sesuai Lampiran IV Kepmen ESDM 1827/2018 dan Kepdirjen 185/2019.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pelaporan indikator awal (<em>leading indicators</em>) seperti kepatuhan PM dan penutupan temuan inspeksi P2H.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Integrasi target pemeliharaan armada ke dalam tinjauan manajemen SMKP tahunan menjaga konsistensi keselamatan sarana dan mencegah degradasi disiplin perawatan saat terjadi pergantian pengawas.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Keberlanjutan Program dan Audit Berkala (SMKP Minerba)</em> (Bab 17E); prasyarat di Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi), lanjutan di Bab 18.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi) → Bab 17E → Bab 18. Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memperlakukan program perbaikan sebagai proyek sementara yang dihentikan begitu target tercapai sekali.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Terintegrasi: Ekosistem Jaringan Servis ATPM Nasional</h2></summary>
+
+<p><strong>Catatan:</strong> Menyajikan analisis kasus terintegrasi tentang bagaimana ATPM kendaraan niaga mengelola ketersediaan armada pelanggan di berbagai pulau Indonesia. Rujukan utama bab ini: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<details>
+<summary><h3>A. Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 18A: Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan — transisi dari Bab 17 ke Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan kompleksitas layanan pelanggan armada besar terpusat versus pemilik usaha angkutan skala kecil.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penyesuaian strategi purnajual ATPM terhadap realitas geografis Indonesia.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Perbedaan kebutuhan diler Jawa–Bali yang padat dibanding cabang Sumatra, Kalimantan, dan Sulawesi.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Segmentasi layanan berdasarkan jarak dari gudang suku cadang regional dan nilai kontrak armada.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pelanggan logistik lintas pulau membutuhkan respons darurat 24/7 dan jaminan ketersediaan suku cadang cepat di sepanjang jalur utama dibanding sekadar ruang tunggu nyaman.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan</em> (Bab 18A); prasyarat di Bab 17, lanjutan di Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 17 → Bab 18A → Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menyeragamkan jam layanan dan kedalaman stok seluruh cabang tanpa membedakan profil armada daerah.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 18B: Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital — transisi dari Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) ke Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merancang inovasi layanan purnajual untuk memangkas <em>downtime</em> pelanggan dan mengoptimalkan kapasitas stall.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: peningkatan retensi pelanggan dan utilisasi aset armada nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Jalur perawatan cepat (<em>express service</em>), armada teknisi keliling, dan pemesanan suku cadang pra-kedatangan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Evaluasi perbandingan waktu penyelesaian servis sebelum dan sesudah pemisahan jalur kerja.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pengiriman unit <em>mobile service</em> ke pool pelanggan armada besar pada malam hari memungkinkan perawatan rutin selesai tanpa mengambil jam operasional pengiriman siang hari.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital</em> (Bab 18B); prasyarat di Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan), lanjutan di Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) → Bab 18B → Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari meluncurkan aplikasi <em>booking</em> digital tanpa menyiapkan kesiapan stok suku cadang sebelum unit tiba.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 18C: Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder — transisi dari Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital) ke Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi mekanisme transfer stok antar-diler (<em>dealer-to-dealer transfer</em>) dan pengiriman udara darurat.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengendalian biaya ekspedisi darurat tanpa mengorbankan kepercayaan pelanggan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Skema pengalokasian stok nasional, visibilitas inventori terintegrasi, dan waktu tunggu kargo antar-pulau.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran tingkat penyelesaian pesanan darurat dalam 24 jam dan dampak penurunan <em>unit down</em>.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Visibilitas stok <em>real-time</em> antar-diler regional memungkinkan pemenuhan komponen <em>vital</em> dari kota terdekat dalam hitungan jam dibanding menunggu kiriman dari gudang pusat.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder</em> (Bab 18C); prasyarat di Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital), lanjutan di Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital) → Bab 18C → Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membiarkan tiap diler menyimpan data stok secara tertutup sehingga memicu duplikasi stok mati dan <em>backorder</em>.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 18D: Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal — transisi dari Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder) ke Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan alur pelaporan masalah teknis khas Indonesia dari bengkel cabang menuju tim rekayasa prinsipal.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: peran strategis tim purnajual sebagai sensor kualitas bagi pabrikan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Analisis tren klaim garansi, kondisi jalan/bahan bakar lokal, dan penerbitan buletin layanan teknis (<em>TSB</em>).</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan dari lonjakan klaim satu komponen menuju modifikasi spesifikasi lokal (<em>tropicalization</em>).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Temuan berulang kerusakan suspensi atau korosi kabel pada kondisi jalan basah pesisir menjadi dasar penerbitan buletin perbaikan teknis dan penyesuaian material pada generasi berikutnya.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em> (Bab 18D); prasyarat di Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder), lanjutan di Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder) → Bab 18D → Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM). Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menangani klaim garansi sebagai urusan administrasi belaka tanpa menganalisis pola teknis kegagalan.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 18E: Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM — transisi dari Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal) ke Bab 19.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menilai kontribusi stabilisasi bisnis purnajual (jasa dan suku cadang) saat siklus penjualan unit baru melambat.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keseimbangan bisnis antara penjualan unit, purnajual, dan kepuasan pelanggan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Rasio penyerapan purnajual (<em>service absorption rate</em>) terhadap biaya operasional diler.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Perhitungan kontribusi pendapatan berulang dari kontrak servis armada jangka panjang.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ketika penjualan unit kendaraan baru bersifat siklikal mengikuti kondisi ekonomi, pendapatan jasa servis dan suku cadang menjaga keberlanjutan arus kas jaringan diler.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</em> (Bab 18E); prasyarat di Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal), lanjutan di Bab 19.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal) → Bab 18E → Bab 19. Sumber: Kemenperin & GAIKINDO (2026), data ekspor dan TKDN industri otomotif nasional.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memangkas investasi pelatihan teknisi dan stok suku cadang saat pasar penjualan unit sedang melemah.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Pelajaran Penting (Lessons Learned) Rekayasa, Bisnis, dan Kebijakan</h2></summary>
+
+<p><strong>Catatan:</strong> Menyintesis pembelajaran lintas studi kasus otomotif dan alat berat Indonesia agar dapat direplikasi oleh insinyur operasi, manajer armada, dan pembuat kebijakan. Rujukan utama bab ini: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<details>
+<summary><h3>A. Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 19A: Integrasi Rekayasa Operasi, Keuangan, dan Regulasi — transisi dari Bab 18 ke Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu merangkum pelajaran utama bahwa keputusan teknis armada tidak pernah terlepas dari model bisnis dan aturan hukum.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: pengambilan keputusan sistemik bagi pemimpin operasi dan manajemen puncak.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Keterkaitan indikator PA/MTBF dengan skema kontrak FMC/MARC, serta kepatuhan PP No. 55/2012 dan SMKP.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Kerangka evaluasi keputusan armada tiga dimensi: keandalan teknis, keekonomian siklus hidup, dan kepatuhan keselamatan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Keputusan menambah bak muatan melampaui batas legal atau menunda PM demi target bulanan terbukti selalu menumpuk biaya tersembunyi yang jauh lebih mahal di kuartal berikutnya.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</em> (Bab 19A); prasyarat di Bab 18, lanjutan di Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 18 → Bab 19A → Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengambil keputusan pengadaan atau modifikasi armada dari satu indikator sempit seperti harga awal termurah.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Pentingnya Standarisasi Data dan Definisi KPI Bersama</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 19B: Pentingnya Standarisasi Data dan Definisi KPI Bersama — transisi dari Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi) ke Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menegaskan pentingnya kesepakatan definisi matematis metrik kinerja sebelum kontrak operasi dijalankan.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: transparansi kemitraan jangka panjang berbasis fakta terverifikasi.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Kesamaan rumus PA, MA, UA, EU, fill rate, FIRFT, dan kriteria <em>excluded downtime</em>.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Audit berkala kualitas pencatatan waktu dan kode kerusakan di lapangan.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Perselisihan kontrak antara pemilik tambang dan kontraktor kerap bersumber dari perbedaan interpretasi kategori <em>standby</em> versus <em>breakdown</em> yang tidak dikunci sejak awal.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Pentingnya Standarisasi Data dan Definisi KPI Bersama</em> (Bab 19B); prasyarat di Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi), lanjutan di Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi) → Bab 19B → Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari memulai proyek kolaborasi bernilai besar dengan definisi KPI yang multitafsir dan pencatatan manual.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Desain yang Menghormati Lingkungan Kerja Indonesia</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 19C: Desain yang Menghormati Lingkungan Kerja Indonesia — transisi dari Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama) ke Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menekankan perlunya adaptasi desain, spesifikasi, dan jadwal perawatan terhadap iklim tropis dan kondisi jalan lokal.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: ketahanan aset jangka panjang dan pencegahan kegagalan dini berulang.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Ketahanan korosi, filtrasi udara dan bahan bakar biodiesel, serta kesiapan jalan angkut musim hujan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Daftar periksa <em>tropicalization</em> saat menyusun spesifikasi tender pembelian unit baru.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Spesifikasi teknis yang berhasil di negara bermusim dingin tidak otomatis optimal di tambang batubara Kalimantan atau jalan lintas pulau tanpa penyesuaian pendinginan dan penyaringan.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Desain yang Menghormati Lingkungan Kerja Indonesia</em> (Bab 19C); prasyarat di Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama), lanjutan di Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama) → Bab 19C → Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menyalin mentah spesifikasi standar brosur luar negeri ke dalam dokumen pengadaan armada domestik.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Membangun Ekosistem SDM Teknis dan Budaya Keselamatan</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 19D: Membangun Ekosistem SDM Teknis dan Budaya Keselamatan — transisi dari Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia) ke Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyimpulkan bahwa teknologi terbaik dan standar tertulis gagal tanpa teknisi, operator, dan pengawas yang kompeten.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: keberlanjutan keunggulan operasional industri otomotif dan alat berat nasional.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Investasi pelatihan berkelanjutan, sertifikasi POP/POM/POU tambang, dan kepemimpinan keselamatan di lapangan.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian efektivitas program kompetensi melalui penurunan <em>comeback</em> bengkel dan insiden operasional.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pelaksanaan Kepmen ESDM 1827/2018 membuktikan bahwa kejelasan tanggung jawab pengawas operasional bersertifikat menjadi pilar utama mencegah kecelakaan fatal alat berat.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Membangun Ekosistem SDM Teknis dan Budaya Keselamatan</em> (Bab 19D); prasyarat di Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia), lanjutan di Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia) → Bab 19D → Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membeli perangkat digital dan alat berat mutakhir namun memotong anggaran pelatihan operator dan mekanik.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 19E: Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional — transisi dari Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan) ke Bab 20.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun prinsip rekomendasi kebijakan yang realistis untuk memperkuat industri otomotif dan alat berat Indonesia.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: kontribusi disiplin teknik mesin terhadap perumusan kebijakan industri berbasis bukti.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Konsistensi penegakan <em>Zero ODOL</em>, percepatan ekosistem logistik/pelabuhan, dan insentif pendalaman TKDN bernilai tambah.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penyelarasan standar bahan bakar, regulasi keselamatan, dan peta jalan elektrifikasi bertahap.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pendalaman TKDN yang dibarengi efisiensi biaya logistik pelabuhan dan kepastian standar bahan bakar Euro 4/5 menciptakan iklim investasi yang sehat bagi prinsipal dan pemasok lokal.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional</em> (Bab 19E); prasyarat di Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan), lanjutan di Bab 20.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan) → Bab 19E → Bab 20. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menetapkan target regulasi ambisius tanpa kesiapan infrastruktur bahan bakar, uji tipe, dan masa transisi industri.</p>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis, Peta Rujukan Primer, dan Pengembangan Studi Lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Menutup buku dengan sintesis terpadu seluruh studi kasus, kompilasi pustaka primer terverifikasi, serta panduan arah pengembangan kajian lanjutan. Rujukan utama bab ini: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<details>
+<summary><h3>A. Matriks Sintesis Lintas Bab dan Keterpaduan Indikator</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 20A: Matriks Sintesis Lintas Bab dan Keterpaduan Indikator — transisi dari Bab 19 ke Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyatukan seluruh metrik teknis dari jaringan ATPM, armada tambang, konstruksi, karoseri, hingga rantai pasok.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: evaluasi menyeluruh performa bisnis otomotif dan alat berat di Indonesia.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Benang merah antara keandalan, produktivitas, biaya per satuan output, keselamatan, dan kepatuhan regulasi.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Ringkasan hubungan input–proses–output untuk tiap segmen studi kasus dalam buku ini.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Ketersediaan armada (PA) di Bab 4, <em>Match Factor</em> di Bab 6, produktivitas <em>excavator</em> di Bab 8, biaya O&O di Bab 10, dan batas beban gandar PP No. 55/2012 di Bab 11 membentuk satu kesatuan keputusan operasi.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Matriks Sintesis Lintas Bab dan Keterpaduan Indikator</em> (Bab 20A); prasyarat di Bab 19, lanjutan di Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 19 → Bab 20A → Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mempelajari masing-masing topik sebagai silo terpisah tanpa melihat keterkaitan antar-indikator.</p>
+
+</details>
+
+<details>
+<summary><h3>B. Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 20B: Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi — transisi dari Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator) ke Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyajikan daftar rujukan utama terverifikasi beserta identitas bibliografi dan nomor peraturan resmi.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: validitas akademik dan kepatuhan teknis seluruh isi buku.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Buku teks Peurifoy et al. (2024), Hartman & Mutmansky (2002), Caterpillar Performance Handbook (2022), serta regulasi RI.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Verifikasi silang kesesuaian edisi dan status keberlakuan tiap peraturan sebelum dikutip dalam dokumen kerja.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pustaka inti mencakup Peurifoy et al. (2024, ISBN 978-1-264-27872-5), Hartman & Mutmansky (2002, ISBN 978-0-471-34851-1), Caterpillar Performance Handbook ed. 50 (SEBD0351-50), UU No. 22/2009, PP No. 55/2012, Kepmen ESDM 1827 K/30/MEM/2018, dan Kepdirjen Minerba 185.K/37.04/DJB/2019.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi</em> (Bab 20B); prasyarat di Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator), lanjutan di Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator) → Bab 20B → Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengutip regulasi yang telah dicabut atau menggunakan edisi buku teks lama tanpa memeriksa pembaruan.</p>
+
+</details>
+
+<details>
+<summary><h3>C. Keterbatasan Kajian dan Batas Disiplin Terkait</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 20C: Keterbatasan Kajian dan Batas Disiplin Terkait — transisi dari Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi) ke Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menegaskan batasan analisis dalam buku studi kasus ini agar tidak tumpang tindih dengan rumpun ilmu lain.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: menjaga fokus tajam buku pada operasi armada, purnajual, dan konteks industri Indonesia.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Batas terhadap FMEA komponen mikro, homologasi hukum administratif penuh, dan teori ekonomi makro global.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Arahan referensi lanjutan menuju rumpun Analisis Kegagalan Mesin, Manajemen Perawatan, dan Teknik Industri.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Perhitungan kelelahan logam rangka karoseri atau kegagalan <em>bearing</em> transmisi dibahas lebih dalam pada rumpun Analisis Kegagalan Mesin dan FMEA di cabang ini.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Keterbatasan Kajian dan Batas Disiplin Terkait</em> (Bab 20C); prasyarat di Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi), lanjutan di Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi) → Bab 20C → Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari mengharapkan satu buku studi kasus operasi mencakup seluruh teori desain mesin dan hukum administrasi negara.</p>
+
+</details>
+
+<details>
+<summary><h3>D. Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 20D: Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM — transisi dari Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait) ke Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular).</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyediakan instrumen evaluasi praktis yang dapat langsung diterapkan pada bengkel, proyek konstruksi, atau <em>site</em> tambang.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: penerapan langsung pembelajaran buku ke lingkungan kerja nyata.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Cek kesiapan kapasitas bengkel, stok suku cadang <em>vital</em>, KPI ketersediaan, perawatan jalan, dan kepatuhan karoseri.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Penilaian cepat skor kepatuhan dalam skala prioritas tindakan jangka pendek (30 hari) dan menengah (90 hari).</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Tim operasi dapat mengaudit lima titik kritis sekaligus: akurasi pencatatan SMU/waktu, kepatuhan PM, nilai MF lapangan, disiplin batas beban gandar, serta kesiapan keselamatan operasi SMKP.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</em> (Bab 20D); prasyarat di Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait), lanjutan di Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular).</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait) → Bab 20D → Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari membaca indikator kinerja secara pasif tanpa tindak lanjut jadwal perbaikan dan penanggung jawab jelas.</p>
+
+</details>
+
+<details>
+<summary><h3>E. Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular</h3></summary>
+
+<p><strong>Catatan:</strong> Fokus 20E: Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular — transisi dari Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM) ke implementasi lapangan dan buku lanjutan.</p>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengidentifikasi tema riset dan studi kasus masa depan bagi industri otomotif dan alat berat Indonesia.</p>
+
+<h4>Poin bahasan</h4>
+<p>Cakupan: jembatan menuju seri buku lanjutan rekayasa terapan dan teknologi masa depan.</p>
+
+<h4>Definisi &amp; notasi</h4>
+<p>Truk tambang otonom, <em>digital twin</em> armada, daur ulang baterai listrik, dan <em>remanufacturing</em> berskala besar.</p>
+
+<h4>Rumus &amp; prosedur</h4>
+<p>Pemetaan kesiapan infrastruktur dan kompetensi lokal yang perlu disiapkan sejak sekarang.</p>
+
+<h4>Contoh &amp; latihan</h4>
+<p>Pengembangan <em>remanufacturing</em> komponen alat berat dan pengelolaan akhir masa pakai baterai kendaraan listrik membuka peluang studi kasus teknik mesin baru di Indonesia pada dekade mendatang.</p>
+
+<h4>Batas Cakupan</h4>
+<p>Khusus <em>Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular</em> (Bab 20E); prasyarat di Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM), lanjutan di implementasi lapangan dan buku lanjutan.</p>
+
+<h4>Keterkaitan</h4>
+<p>Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM) → Bab 20E → implementasi lapangan dan buku lanjutan. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
+
+<h4>Kesalahan umum</h4>
+<p>Hindari menganggap arsitektur operasi armada hari ini bersifat statis tanpa menyiapkan strategi transisi teknologi.</p>
+
+</details>
 
 </details>
