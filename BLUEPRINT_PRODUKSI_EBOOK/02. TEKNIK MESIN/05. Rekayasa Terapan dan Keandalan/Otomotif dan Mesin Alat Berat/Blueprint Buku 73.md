@@ -33,11 +33,11 @@
 
 <details>
 <summary><h2>Bab 1: Peta Arsitektur Kendaraan Bermotor Modern</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 membedah peta arsitektur kendaraan bermotor modern dalam 6 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 1 membedah topik <em>Peta Arsitektur Kendaraan Bermotor Modern</em> dalam 6 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Kendaraan sebagai Sistem Rekayasa Terintegrasi</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.A memeriksa memandang mobil, truk, dan bus sebagai satu kesatuan subsistem yang saling bertukar gaya, energi, dan sinyal.</p>
+<p><strong>Catatan:</strong> Subbab 1.A memandang mobil, truk, dan bus sebagai satu kesatuan subsistem yang saling bertukar gaya, energi, dan sinyal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memandang mobil, truk, dan bus sebagai satu kesatuan subsistem yang saling bertukar gaya, energi, dan sinyal.</p>
@@ -71,7 +71,7 @@
 
 <details>
 <summary><h3>B. Evolusi Arsitektur: Murni Mekanis ke Software-Defined Vehicle</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.B memeriksa menjelaskan pergeseran bertahap kendaraan dari tuas mekanis murni menuju sistem <em>mechatronic</em> dan perangkat lunak.</p>
+<p><strong>Catatan:</strong> Subbab 1.B menjelaskan pergeseran bertahap kendaraan dari tuas mekanis murni menuju sistem <em>mechatronic</em> dan perangkat lunak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan pergeseran bertahap kendaraan dari tuas mekanis murni menuju sistem <em>mechatronic</em> dan perangkat lunak.</p>
@@ -105,7 +105,7 @@
 
 <details>
 <summary><h3>C. Koordinat Kendaraan dan Bahasa Dasar Gaya Dinamik (ISO 8855)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.C memeriksa menetapkan sumbu acuan standar agar arah gerak, gaya, dan momen selalu dibaca secara konsisten.</p>
+<p><strong>Catatan:</strong> Subbab 1.C menetapkan sumbu acuan standar agar arah gerak, gaya, dan momen selalu dibaca secara konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menetapkan sumbu acuan standar agar arah gerak, gaya, dan momen selalu dibaca secara konsisten.</p>
@@ -140,7 +140,7 @@
 
 <details>
 <summary><h3>D. Perbedaan Kebutuhan Arsitektur: Penumpang vs Komersial vs Khusus</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.D memeriksa membandingkan prioritas desain utama antara mobil keluarga, truk logistik, dan alat berat.</p>
+<p><strong>Catatan:</strong> Subbab 1.D membandingkan prioritas desain utama antara mobil keluarga, truk logistik, dan alat berat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan prioritas desain utama antara mobil keluarga, truk logistik, dan alat berat.</p>
@@ -174,7 +174,7 @@
 
 <details>
 <summary><h3>E. Konteks Spesifik Pasar dan Infrastruktur Jalan di Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.E memeriksa menyoroti faktor lokal Indonesia yang wajib dipertimbangkan dalam arsitektur kendaraan.</p>
+<p><strong>Catatan:</strong> Subbab 1.E menyoroti faktor lokal Indonesia yang wajib dipertimbangkan dalam arsitektur kendaraan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyoroti faktor lokal Indonesia yang wajib dipertimbangkan dalam arsitektur kendaraan.</p>
@@ -208,7 +208,7 @@
 
 <details>
 <summary><h3>F. Peta Jalur Baca Buku 73 (Bab 2 hingga Bab 18)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.F memeriksa menjelaskan susunan sistematis buku dari arsitektur fisik, klasifikasi, pengembangan produk, hingga tren masa depan.</p>
+<p><strong>Catatan:</strong> Subbab 1.F menjelaskan susunan sistematis buku dari arsitektur fisik, klasifikasi, pengembangan produk, hingga tren masa depan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan susunan sistematis buku dari arsitektur fisik, klasifikasi, pengembangan produk, hingga tren masa depan.</p>
@@ -246,11 +246,11 @@
 
 <details>
 <summary><h2>Bab 2: Klasifikasi Kendaraan, Dimensi, dan Distribusi Bobot</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 membedah klasifikasi kendaraan, dimensi, dan distribusi bobot dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 2 membedah topik <em>Klasifikasi Kendaraan, Dimensi, dan Distribusi Bobot</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Segmentasi Kendaraan Penumpang (Sedan, Hatchback, MPV, SUV)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 2.A memeriksa membedakan karakteristik tata letak ruang, ketinggian <em>CG</em>, dan fungsi masing-masing tipe bodi.</p>
+<p><strong>Catatan:</strong> Subbab 2.A membedakan karakteristik tata letak ruang, ketinggian <em>CG</em>, dan fungsi masing-masing tipe bodi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan karakteristik tata letak ruang, ketinggian <em>CG</em>, dan fungsi masing-masing tipe bodi.</p>
@@ -284,7 +284,7 @@
 
 <details>
 <summary><h3>B. Kendaraan Komersial Ringan, Truk Berat, dan Bus</h3></summary>
-<p><strong>Catatan:</strong> Subbab 2.B memeriksa menjelaskan pengelompokan kendaraan niaga berdasarkan konfigurasi sumbu (<em>axle</em>) dan <em>GVW</em>.</p>
+<p><strong>Catatan:</strong> Subbab 2.B menjelaskan pengelompokan kendaraan niaga berdasarkan konfigurasi sumbu (<em>axle</em>) dan <em>GVW</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan pengelompokan kendaraan niaga berdasarkan konfigurasi sumbu (<em>axle</em>) dan <em>GVW</em>.</p>
@@ -318,7 +318,7 @@
 
 <details>
 <summary><h3>C. Dimensi Kritis: Wheelbase, Track Width, Overhang, dan Turning Radius</h3></summary>
-<p><strong>Catatan:</strong> Subbab 2.C memeriksa menghubungkan ukuran luar kendaraan dengan kestabilan lurus, ruang kabin, dan kelincahan manuver.</p>
+<p><strong>Catatan:</strong> Subbab 2.C menghubungkan ukuran luar kendaraan dengan kestabilan lurus, ruang kabin, dan kelincahan manuver.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghubungkan ukuran luar kendaraan dengan kestabilan lurus, ruang kabin, dan kelincahan manuver.</p>
@@ -353,7 +353,7 @@
 
 <details>
 <summary><h3>D. Distribusi Beban Statis Depan-Belakang dan Pengaruh Muatan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 2.D memeriksa menghitung pembagian berat kendaraan pada sumbu depan dan belakang untuk desain rem dan suspensi.</p>
+<p><strong>Catatan:</strong> Subbab 2.D menghitung pembagian berat kendaraan pada sumbu depan dan belakang untuk desain rem dan suspensi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung pembagian berat kendaraan pada sumbu depan dan belakang untuk desain rem dan suspensi.</p>
@@ -387,7 +387,7 @@
 
 <details>
 <summary><h3>E. Strategi Pengurangan Bobot (Lightweighting) dan Efisiensi Energi</h3></summary>
-<p><strong>Catatan:</strong> Subbab 2.E memeriksa menunjukkan dampak langsung pengurangan massa kendaraan terhadap akselerasi, pengereman, dan konsumsi energi.</p>
+<p><strong>Catatan:</strong> Subbab 2.E menunjukkan dampak langsung pengurangan massa kendaraan terhadap akselerasi, pengereman, dan konsumsi energi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan dampak langsung pengurangan massa kendaraan terhadap akselerasi, pengereman, dan konsumsi energi.</p>
@@ -423,11 +423,11 @@
 
 <details>
 <summary><h2>Bab 3: Sasis dan Struktur Bodi Kendaraan</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 membedah sasis dan struktur bodi kendaraan dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 3 membedah topik <em>Sasis dan Struktur Bodi Kendaraan</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Perbandingan Monocoque (Unibody) vs Ladder Frame</h3></summary>
-<p><strong>Catatan:</strong> Subbab 3.A memeriksa membedakan dua arsitektur struktur dasar kendaraan yang mendominasi industri otomotif.</p>
+<p><strong>Catatan:</strong> Subbab 3.A membedakan dua arsitektur struktur dasar kendaraan yang mendominasi industri otomotif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan dua arsitektur struktur dasar kendaraan yang mendominasi industri otomotif.</p>
@@ -461,7 +461,7 @@
 
 <details>
 <summary><h3>B. Arsitektur Skateboard pada Kendaraan Listrik (EV)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 3.B memeriksa menjelaskan tata letak sasis khusus <em>EV</em> yang menempatkan paket baterai rata di bawah lantai kabin.</p>
+<p><strong>Catatan:</strong> Subbab 3.B menjelaskan tata letak sasis khusus <em>EV</em> yang menempatkan paket baterai rata di bawah lantai kabin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan tata letak sasis khusus <em>EV</em> yang menempatkan paket baterai rata di bawah lantai kabin.</p>
@@ -495,7 +495,7 @@
 
 <details>
 <summary><h3>C. Zona Remuk (Crumple Zone) dan Sel Keselamatan Kabin</h3></summary>
-<p><strong>Catatan:</strong> Subbab 3.C memeriksa menjelaskan bagaimana struktur bodi mengelola energi tabrakan agar penumpang tetap aman.</p>
+<p><strong>Catatan:</strong> Subbab 3.C menjelaskan bagaimana struktur bodi mengelola energi tabrakan agar penumpang tetap aman.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana struktur bodi mengelola energi tabrakan agar penumpang tetap aman.</p>
@@ -529,7 +529,7 @@
 
 <details>
 <summary><h3>D. Kekakuan Bodi, NVH (Noise, Vibration, Harshness), dan Subframe</h3></summary>
-<p><strong>Catatan:</strong> Subbab 3.D memeriksa menghubungkan kualitas kekakuan rangka dengan keheningan kabin dan presisi pengendalian.</p>
+<p><strong>Catatan:</strong> Subbab 3.D menghubungkan kualitas kekakuan rangka dengan keheningan kabin dan presisi pengendalian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghubungkan kualitas kekakuan rangka dengan keheningan kabin dan presisi pengendalian.</p>
@@ -563,7 +563,7 @@
 
 <details>
 <summary><h3>E. Perlindungan Korosi dan Umur Pakai Struktur di Iklim Lembap</h3></summary>
-<p><strong>Catatan:</strong> Subbab 3.E memeriksa menjamin rangka kendaraan tidak rapuh dimakan karat selama masa pakai <code>10–15 tahun</code>.</p>
+<p><strong>Catatan:</strong> Subbab 3.E menjamin rangka kendaraan tidak rapuh dimakan karat selama masa pakai <code>10–15 tahun</code>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjamin rangka kendaraan tidak rapuh dimakan karat selama masa pakai <code>10–15 tahun</code>.</p>
@@ -599,11 +599,11 @@
 
 <details>
 <summary><h2>Bab 4: Arsitektur Powertrain: ICE, Hibrida, dan Listrik (EV)</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 membedah arsitektur powertrain: ice, hibrida, dan listrik (ev) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 4 membedah topik <em>Arsitektur Powertrain: ICE, Hibrida, dan Listrik (EV)</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Tata Letak Penggerak: FWD, RWD, dan AWD/4WD</h3></summary>
-<p><strong>Catatan:</strong> Subbab 4.A memeriksa membandingkan keunggulan mekanis, ruang kabin, dan perilaku traksi tiga tata letak utama.</p>
+<p><strong>Catatan:</strong> Subbab 4.A membandingkan keunggulan mekanis, ruang kabin, dan perilaku traksi tiga tata letak utama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan keunggulan mekanis, ruang kabin, dan perilaku traksi tiga tata letak utama.</p>
@@ -637,7 +637,7 @@
 
 <details>
 <summary><h3>B. Karakteristik Mesin Pembakaran Dalam (Bensin & Diesel)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 4.B memeriksa merangkum kurva torsi, efisiensi termal, dan peran masing-masing jenis <em>ICE</em>.</p>
+<p><strong>Catatan:</strong> Subbab 4.B merangkum kurva torsi, efisiensi termal, dan peran masing-masing jenis <em>ICE</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum kurva torsi, efisiensi termal, dan peran masing-masing jenis <em>ICE</em>.</p>
@@ -671,7 +671,7 @@
 
 <details>
 <summary><h3>C. Arsitektur Hibrida: Mild, Full (HEV), dan Plug-in (PHEV)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 4.C memeriksa menjelaskan cara menggabungkan mesin <em>ICE</em> dan motor listrik untuk menekan konsumsi bahan bakar perkotaan.</p>
+<p><strong>Catatan:</strong> Subbab 4.C menjelaskan cara menggabungkan mesin <em>ICE</em> dan motor listrik untuk menekan konsumsi bahan bakar perkotaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan cara menggabungkan mesin <em>ICE</em> dan motor listrik untuk menekan konsumsi bahan bakar perkotaan.</p>
@@ -705,7 +705,7 @@
 
 <details>
 <summary><h3>D. Arsitektur Kendaraan Listrik Murni (BEV)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 4.D memeriksa membedakan komponen utama <em>BEV</em>: paket baterai tegangan tinggi, <em>inverter</em>, <em>e-motor</em>, dan <em>on-board charger</em>.</p>
+<p><strong>Catatan:</strong> Subbab 4.D membedakan komponen utama <em>BEV</em>: paket baterai tegangan tinggi, <em>inverter</em>, <em>e-motor</em>, dan <em>on-board charger</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan komponen utama <em>BEV</em>: paket baterai tegangan tinggi, <em>inverter</em>, <em>e-motor</em>, dan <em>on-board charger</em>.</p>
@@ -739,7 +739,7 @@
 
 <details>
 <summary><h3>E. Perbandingan Efisiensi Well-to-Wheel Antar Powertrain</h3></summary>
-<p><strong>Catatan:</strong> Subbab 4.E memeriksa memberikan pandangan objektif mengenai efisiensi energi dari sumber hingga putaran roda.</p>
+<p><strong>Catatan:</strong> Subbab 4.E memberikan pandangan objektif mengenai efisiensi energi dari sumber hingga putaran roda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memberikan pandangan objektif mengenai efisiensi energi dari sumber hingga putaran roda.</p>
@@ -775,11 +775,11 @@
 
 <details>
 <summary><h2>Bab 5: Drivetrain, Transmisi, dan Dinamika Traksi</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 membedah drivetrain, transmisi, dan dinamika traksi dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 5 membedah topik <em>Drivetrain, Transmisi, dan Dinamika Traksi</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Fungsi Transmisi dan Rasio Gigi Akhir (Final Drive)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 5.A memeriksa menjelaskan bagaimana transmisi menyesuaikan torsi dan putaran mesin terhadap kebutuhan jalan raya.</p>
+<p><strong>Catatan:</strong> Subbab 5.A menjelaskan bagaimana transmisi menyesuaikan torsi dan putaran mesin terhadap kebutuhan jalan raya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana transmisi menyesuaikan torsi dan putaran mesin terhadap kebutuhan jalan raya.</p>
@@ -813,7 +813,7 @@
 
 <details>
 <summary><h3>B. Jenis Transmisi: MT, AT Torque Converter, CVT, dan DCT</h3></summary>
-<p><strong>Catatan:</strong> Subbab 5.B memeriksa membandingkan kelebihan mekanis dan kenyamanan empat jenis transmisi mobil modern.</p>
+<p><strong>Catatan:</strong> Subbab 5.B membandingkan kelebihan mekanis dan kenyamanan empat jenis transmisi mobil modern.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan kelebihan mekanis dan kenyamanan empat jenis transmisi mobil modern.</p>
@@ -848,7 +848,7 @@
 
 <details>
 <summary><h3>C. Diferensial Terbuka, LSD, dan Penguncian Diferensial</h3></summary>
-<p><strong>Catatan:</strong> Subbab 5.C memeriksa menjelaskan mengapa roda kiri dan kanan harus berputar beda kecepatan saat menikung.</p>
+<p><strong>Catatan:</strong> Subbab 5.C menjelaskan mengapa roda kiri dan kanan harus berputar beda kecepatan saat menikung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa roda kiri dan kanan harus berputar beda kecepatan saat menikung.</p>
@@ -882,7 +882,7 @@
 
 <details>
 <summary><h3>D. Gaya Hambatan Gerak: Rolling, Aerodinamika, dan Tanjakan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 5.D memeriksa menghitung beban total yang wajib dilawan mesin agar kendaraan dapat melaju atau mendaki.</p>
+<p><strong>Catatan:</strong> Subbab 5.D menghitung beban total yang wajib dilawan mesin agar kendaraan dapat melaju atau mendaki.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung beban total yang wajib dilawan mesin agar kendaraan dapat melaju atau mendaki.</p>
@@ -916,7 +916,7 @@
 
 <details>
 <summary><h3>E. Batas Traksi Ban-Jalan dan Kemampuan Menanjak (Gradeability)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 5.E memeriksa menjelaskan kapan kendaraan berhenti maju karena ban selip meski torsi mesin masih tersisa.</p>
+<p><strong>Catatan:</strong> Subbab 5.E menjelaskan kapan kendaraan berhenti maju karena ban selip meski torsi mesin masih tersisa.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan kapan kendaraan berhenti maju karena ban selip meski torsi mesin masih tersisa.</p>
@@ -952,11 +952,11 @@
 
 <details>
 <summary><h2>Bab 6: Sistem Suspensi dan Kenyamanan Berkendara</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 membedah sistem suspensi dan kenyamanan berkendara dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 6 membedah topik <em>Sistem Suspensi dan Kenyamanan Berkendara</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Arsitektur Suspensi: MacPherson, Double Wishbone, Multi-Link, Torsion Beam</h3></summary>
-<p><strong>Catatan:</strong> Subbab 6.A memeriksa membandingkan geometri, ruang mesin, dan presisi pengendalian empat jenis suspensi umum.</p>
+<p><strong>Catatan:</strong> Subbab 6.A membandingkan geometri, ruang mesin, dan presisi pengendalian empat jenis suspensi umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan geometri, ruang mesin, dan presisi pengendalian empat jenis suspensi umum.</p>
@@ -991,7 +991,7 @@
 
 <details>
 <summary><h3>B. Peran Pegas, Peredam Kejut (Damper), dan Anti-Roll Bar</h3></summary>
-<p><strong>Catatan:</strong> Subbab 6.B memeriksa membedakan tugas tiga komponen utama yang bekerja bersama meredam guncangan jalan.</p>
+<p><strong>Catatan:</strong> Subbab 6.B membedakan tugas tiga komponen utama yang bekerja bersama meredam guncangan jalan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan tugas tiga komponen utama yang bekerja bersama meredam guncangan jalan.</p>
@@ -1025,7 +1025,7 @@
 
 <details>
 <summary><h3>C. Geometri Roda: Camber, Caster, dan Toe</h3></summary>
-<p><strong>Catatan:</strong> Subbab 6.C memeriksa menjelaskan tiga sudut penyetelan roda yang menjaga kestabilan lurus dan keawetan ban.</p>
+<p><strong>Catatan:</strong> Subbab 6.C menjelaskan tiga sudut penyetelan roda yang menjaga kestabilan lurus dan keawetan ban.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan tiga sudut penyetelan roda yang menjaga kestabilan lurus dan keawetan ban.</p>
@@ -1059,7 +1059,7 @@
 
 <details>
 <summary><h3>D. Rasio Sprung vs Unsprung Mass dan Pengaruh Ukuran Pelek</h3></summary>
-<p><strong>Catatan:</strong> Subbab 6.D memeriksa menunjukkan mengapa mengganti pelek terlalu berat memperburuk kenyamanan dan cengkeraman.</p>
+<p><strong>Catatan:</strong> Subbab 6.D menunjukkan mengapa mengganti pelek terlalu berat memperburuk kenyamanan dan cengkeraman.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan mengapa mengganti pelek terlalu berat memperburuk kenyamanan dan cengkeraman.</p>
@@ -1093,7 +1093,7 @@
 
 <details>
 <summary><h3>E. Suspensi Udara (Air Suspension) dan Peredam Adaptif</h3></summary>
-<p><strong>Catatan:</strong> Subbab 6.E memeriksa memperkenalkan teknologi suspensi aktif yang menyesuaikan ketinggian dan kekerasan secara otomatis.</p>
+<p><strong>Catatan:</strong> Subbab 6.E memperkenalkan teknologi suspensi aktif yang menyesuaikan ketinggian dan kekerasan secara otomatis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan teknologi suspensi aktif yang menyesuaikan ketinggian dan kekerasan secara otomatis.</p>
@@ -1129,11 +1129,11 @@
 
 <details>
 <summary><h2>Bab 7: Sistem Kemudi (Steering) dan Kestabilan Manuver</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 membedah sistem kemudi (steering) dan kestabilan manuver dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 7 membedah topik <em>Sistem Kemudi (Steering) dan Kestabilan Manuver</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Mekanisme Rack-and-Pinion vs Recirculating Ball</h3></summary>
-<p><strong>Catatan:</strong> Subbab 7.A memeriksa membedakan dua desain kotak gigi kemudi utama pada mobil penumpang dan truk berat.</p>
+<p><strong>Catatan:</strong> Subbab 7.A membedakan dua desain kotak gigi kemudi utama pada mobil penumpang dan truk berat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan dua desain kotak gigi kemudi utama pada mobil penumpang dan truk berat.</p>
@@ -1167,7 +1167,7 @@
 
 <details>
 <summary><h3>B. Bantuan Tenaga Kemudi: Hidrolik (HPS) vs Elektrik (EPS)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 7.B memeriksa menjelaskan keuntungan efisiensi <em>EPS</em> dibandingkan pompa hidrolik bertenaga mesin.</p>
+<p><strong>Catatan:</strong> Subbab 7.B menjelaskan keuntungan efisiensi <em>EPS</em> dibandingkan pompa hidrolik bertenaga mesin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan keuntungan efisiensi <em>EPS</em> dibandingkan pompa hidrolik bertenaga mesin.</p>
@@ -1201,7 +1201,7 @@
 
 <details>
 <summary><h3>C. Geometri Ackermann dan Radius Putar Kendaraan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 7.C memeriksa menjelaskan mengapa roda depan dalam harus berbelok lebih tajam dibanding roda depan luar.</p>
+<p><strong>Catatan:</strong> Subbab 7.C menjelaskan mengapa roda depan dalam harus berbelok lebih tajam dibanding roda depan luar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa roda depan dalam harus berbelok lebih tajam dibanding roda depan luar.</p>
@@ -1235,7 +1235,7 @@
 
 <details>
 <summary><h3>D. Perilaku Understeer vs Oversteer Secara Intuitif</h3></summary>
-<p><strong>Catatan:</strong> Subbab 7.D memeriksa memahami kecenderungan arah kendaraan saat menikung cepat agar desain sasis aman bagi pengemudi umum.</p>
+<p><strong>Catatan:</strong> Subbab 7.D memahami kecenderungan arah kendaraan saat menikung cepat agar desain sasis aman bagi pengemudi umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memahami kecenderungan arah kendaraan saat menikung cepat agar desain sasis aman bagi pengemudi umum.</p>
@@ -1269,7 +1269,7 @@
 
 <details>
 <summary><h3>E. Pengantar Steer-by-Wire dan Rear-Wheel Steering</h3></summary>
-<p><strong>Catatan:</strong> Subbab 7.E memeriksa memperkenalkan tren kemudi masa depan yang menghilangkan sambungan poros mekanis atau menggerakkan roda belakang.</p>
+<p><strong>Catatan:</strong> Subbab 7.E memperkenalkan tren kemudi masa depan yang menghilangkan sambungan poros mekanis atau menggerakkan roda belakang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan tren kemudi masa depan yang menghilangkan sambungan poros mekanis atau menggerakkan roda belakang.</p>
@@ -1305,11 +1305,11 @@
 
 <details>
 <summary><h2>Bab 8: Pengantar Sistem Rem, Roda, dan Ban</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 membedah pengantar sistem rem, roda, dan ban dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 8 membedah topik <em>Pengantar Sistem Rem, Roda, dan Ban</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Prinsip Kerja Sistem Rem: Energi Kinetik ke Panas</h3></summary>
-<p><strong>Catatan:</strong> Subbab 8.A memeriksa menjelaskan tugas dasar pengereman sebagai pengubah energi gerak menjadi panas secara aman dan terkendali.</p>
+<p><strong>Catatan:</strong> Subbab 8.A menjelaskan tugas dasar pengereman sebagai pengubah energi gerak menjadi panas secara aman dan terkendali.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan tugas dasar pengereman sebagai pengubah energi gerak menjadi panas secara aman dan terkendali.</p>
@@ -1343,7 +1343,7 @@
 
 <details>
 <summary><h3>B. Konstruksi Ban Radial, Kode Ukuran, dan Indeks Beban</h3></summary>
-<p><strong>Catatan:</strong> Subbab 8.B memeriksa membaca kode teknis dinding samping ban agar pemilihan pengganti tepat dan aman.</p>
+<p><strong>Catatan:</strong> Subbab 8.B membaca kode teknis dinding samping ban agar pemilihan pengganti tepat dan aman.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membaca kode teknis dinding samping ban agar pemilihan pengganti tepat dan aman.</p>
@@ -1377,7 +1377,7 @@
 
 <details>
 <summary><h3>C. Pengaruh Tekanan Angin Ban pada Keselamatan dan Efisiensi</h3></summary>
-<p><strong>Catatan:</strong> Subbab 8.C memeriksa menjelaskan akibat langsung ban kurang angin maupun kelebihan tekanan terhadap bidang kontak dan suhu.</p>
+<p><strong>Catatan:</strong> Subbab 8.C menjelaskan akibat langsung ban kurang angin maupun kelebihan tekanan terhadap bidang kontak dan suhu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan akibat langsung ban kurang angin maupun kelebihan tekanan terhadap bidang kontak dan suhu.</p>
@@ -1411,7 +1411,7 @@
 
 <details>
 <summary><h3>D. Aquaplaning dan Peran Alur Tapak di Jalan Basah Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Subbab 8.D memeriksa menjelaskan mengapa kendaraan tiba-tiba kehilangan kendali saat melintasi genangan air kecepatan tinggi.</p>
+<p><strong>Catatan:</strong> Subbab 8.D menjelaskan mengapa kendaraan tiba-tiba kehilangan kendali saat melintasi genangan air kecepatan tinggi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa kendaraan tiba-tiba kehilangan kendali saat melintasi genangan air kecepatan tinggi.</p>
@@ -1445,7 +1445,7 @@
 
 <details>
 <summary><h3>E. Hubungan Rem Gesek dan Pengereman Regeneratif pada EV/HEV</h3></summary>
-<p><strong>Catatan:</strong> Subbab 8.E memeriksa menunjukkan bagaimana kendaraan elektrifikasi memadukan dua sumber deselerasi dalam satu pedal.</p>
+<p><strong>Catatan:</strong> Subbab 8.E menunjukkan bagaimana kendaraan elektrifikasi memadukan dua sumber deselerasi dalam satu pedal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan bagaimana kendaraan elektrifikasi memadukan dua sumber deselerasi dalam satu pedal.</p>
@@ -1481,11 +1481,11 @@
 
 <details>
 <summary><h2>Bab 9: Arsitektur Kelistrikan dan Jaringan Data Kendaraan</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 membedah arsitektur kelistrikan dan jaringan data kendaraan dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 9 membedah topik <em>Arsitektur Kelistrikan dan Jaringan Data Kendaraan</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Sistem Tegangan Rendah 12 V / 24 V dan Beban Aksesoris</h3></summary>
-<p><strong>Catatan:</strong> Subbab 9.A memeriksa memetakan fungsi aki, alternator/<em>DC-DC converter</em>, dan sekring pada kelistrikan bodi kendaraan.</p>
+<p><strong>Catatan:</strong> Subbab 9.A memetakan fungsi aki, alternator/<em>DC-DC converter</em>, dan sekring pada kelistrikan bodi kendaraan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memetakan fungsi aki, alternator/<em>DC-DC converter</em>, dan sekring pada kelistrikan bodi kendaraan.</p>
@@ -1519,7 +1519,7 @@
 
 <details>
 <summary><h3>B. Jaringan Komunikasi Data: CAN Bus, LIN, dan Automotive Ethernet</h3></summary>
-<p><strong>Catatan:</strong> Subbab 9.B memeriksa menjelaskan bagaimana puluhan <em>ECU</em> saling berbagi data sensor secara cepat tanpa ribuan kabel terpisah.</p>
+<p><strong>Catatan:</strong> Subbab 9.B menjelaskan bagaimana puluhan <em>ECU</em> saling berbagi data sensor secara cepat tanpa ribuan kabel terpisah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana puluhan <em>ECU</em> saling berbagi data sensor secara cepat tanpa ribuan kabel terpisah.</p>
@@ -1553,7 +1553,7 @@
 
 <details>
 <summary><h3>C. Arsitektur E/E: Terdistribusi, Domain, dan Zonal</h3></summary>
-<p><strong>Catatan:</strong> Subbab 9.C memeriksa menunjukkan arah desain elektronika kendaraan terbaru guna menyederhanakan ratusan <em>ECU</em>.</p>
+<p><strong>Catatan:</strong> Subbab 9.C menunjukkan arah desain elektronika kendaraan terbaru guna menyederhanakan ratusan <em>ECU</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan arah desain elektronika kendaraan terbaru guna menyederhanakan ratusan <em>ECU</em>.</p>
@@ -1587,7 +1587,7 @@
 
 <details>
 <summary><h3>D. Keselamatan Tegangan Tinggi (HV) pada Hibrida dan EV</h3></summary>
-<p><strong>Catatan:</strong> Subbab 9.D memeriksa mengenali aturan dasar penandaan dan isolasi tegangan tinggi (<code>&gt; 60 V DC</code>) untuk keamanan bengkel dan tabrakan.</p>
+<p><strong>Catatan:</strong> Subbab 9.D mengenali aturan dasar penandaan dan isolasi tegangan tinggi (<code>&gt; 60 V DC</code>) untuk keamanan bengkel dan tabrakan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengenali aturan dasar penandaan dan isolasi tegangan tinggi (<code>&gt; 60 V DC</code>) untuk keamanan bengkel dan tabrakan.</p>
@@ -1621,7 +1621,7 @@
 
 <details>
 <summary><h3>E. Diagnosis Sistem Melalui OBD-II dan Kode DTC</h3></summary>
-<p><strong>Catatan:</strong> Subbab 9.E memeriksa memahami peran port diagnostik standar dalam menemukan kerusakan sensor dan <em>ECU</em> dengan cepat.</p>
+<p><strong>Catatan:</strong> Subbab 9.E memahami peran port diagnostik standar dalam menemukan kerusakan sensor dan <em>ECU</em> dengan cepat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memahami peran port diagnostik standar dalam menemukan kerusakan sensor dan <em>ECU</em> dengan cepat.</p>
@@ -1657,11 +1657,11 @@
 
 <details>
 <summary><h2>Bab 10: Manajemen Termal, Pendinginan, dan Aerodinamika</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 membedah manajemen termal, pendinginan, dan aerodinamika dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 10 membedah topik <em>Manajemen Termal, Pendinginan, dan Aerodinamika</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Arsitektur Pendinginan Mesin ICE di Iklim Tropis</h3></summary>
-<p><strong>Catatan:</strong> Subbab 10.A memeriksa menjelaskan jalur pembuangan panas mesin bensin/diesel agar tetap berada pada suhu kerja optimum.</p>
+<p><strong>Catatan:</strong> Subbab 10.A menjelaskan jalur pembuangan panas mesin bensin/diesel agar tetap berada pada suhu kerja optimum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan jalur pembuangan panas mesin bensin/diesel agar tetap berada pada suhu kerja optimum.</p>
@@ -1695,7 +1695,7 @@
 
 <details>
 <summary><h3>B. Manajemen Termal Baterai dan Inverter pada EV</h3></summary>
-<p><strong>Catatan:</strong> Subbab 10.B memeriksa menjelaskan mengapa baterai <em>lithium-ion</em> membutuhkan suhu jauh lebih ketat daripada mesin <em>ICE</em>.</p>
+<p><strong>Catatan:</strong> Subbab 10.B menjelaskan mengapa baterai <em>lithium-ion</em> membutuhkan suhu jauh lebih ketat daripada mesin <em>ICE</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa baterai <em>lithium-ion</em> membutuhkan suhu jauh lebih ketat daripada mesin <em>ICE</em>.</p>
@@ -1729,7 +1729,7 @@
 
 <details>
 <summary><h3>C. Aerodinamika Bodi: Drag Coefficient (Cd) dan Luas Frontal (A)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 10.C memeriksa menghubungkan bentuk luar kendaraan dengan efisiensi bahan bakar dan kesenyapan suara angin di tol.</p>
+<p><strong>Catatan:</strong> Subbab 10.C menghubungkan bentuk luar kendaraan dengan efisiensi bahan bakar dan kesenyapan suara angin di tol.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghubungkan bentuk luar kendaraan dengan efisiensi bahan bakar dan kesenyapan suara angin di tol.</p>
@@ -1763,7 +1763,7 @@
 
 <details>
 <summary><h3>D. HVAC Kabin dan Beban Energi pada Iklim Panas Lembap</h3></summary>
-<p><strong>Catatan:</strong> Subbab 10.D memeriksa menunjukkan porsi besar energi <em>AC</em> di kota tropis Indonesia dan cara meningkatkannya.</p>
+<p><strong>Catatan:</strong> Subbab 10.D menunjukkan porsi besar energi <em>AC</em> di kota tropis Indonesia dan cara meningkatkannya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan porsi besar energi <em>AC</em> di kota tropis Indonesia dan cara meningkatkannya.</p>
@@ -1797,7 +1797,7 @@
 
 <details>
 <summary><h3>E. Pendinginan Udara Rem, Oli Transmisi, dan Komponen Bawah Kap</h3></summary>
-<p><strong>Catatan:</strong> Subbab 10.E memeriksa menjaga agar komponen panas selain mesin tidak mengalami penuaan dini.</p>
+<p><strong>Catatan:</strong> Subbab 10.E menjaga agar komponen panas selain mesin tidak mengalami penuaan dini.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjaga agar komponen panas selain mesin tidak mengalami penuaan dini.</p>
@@ -1833,11 +1833,11 @@
 
 <details>
 <summary><h2>Bab 11: Keselamatan Pasif, Aktif, dan Pengantar ADAS</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 membedah keselamatan pasif, aktif, dan pengantar adas dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 11 membedah topik <em>Keselamatan Pasif, Aktif, dan Pengantar ADAS</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Keselamatan Pasif: Sabuk Pengaman, Airbag, dan Sandaran Kepala</h3></summary>
-<p><strong>Catatan:</strong> Subbab 11.A memeriksa menjelaskan bagaimana perangkat pasif melindungi penumpang setelah tabrakan tak terhindarkan.</p>
+<p><strong>Catatan:</strong> Subbab 11.A menjelaskan bagaimana perangkat pasif melindungi penumpang setelah tabrakan tak terhindarkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana perangkat pasif melindungi penumpang setelah tabrakan tak terhindarkan.</p>
@@ -1871,7 +1871,7 @@
 
 <details>
 <summary><h3>B. Keselamatan Aktif: ABS, EBD, BA, dan ESC</h3></summary>
-<p><strong>Catatan:</strong> Subbab 11.B memeriksa membedakan peran masing-masing sistem elektronik pencegah kecelakaan sebelum benturan terjadi.</p>
+<p><strong>Catatan:</strong> Subbab 11.B membedakan peran masing-masing sistem elektronik pencegah kecelakaan sebelum benturan terjadi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan peran masing-masing sistem elektronik pencegah kecelakaan sebelum benturan terjadi.</p>
@@ -1905,7 +1905,7 @@
 
 <details>
 <summary><h3>C. Pengantar ADAS: AEB, LKA, ACC, dan BSM</h3></summary>
-<p><strong>Catatan:</strong> Subbab 11.C memeriksa memperkenalkan fitur bantu pengemudi tingkat awal yang mulai menjadi standar pada mobil modern.</p>
+<p><strong>Catatan:</strong> Subbab 11.C memperkenalkan fitur bantu pengemudi tingkat awal yang mulai menjadi standar pada mobil modern.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan fitur bantu pengemudi tingkat awal yang mulai menjadi standar pada mobil modern.</p>
@@ -1939,7 +1939,7 @@
 
 <details>
 <summary><h3>D. Tingkatan Otomasi Mengemudi SAE Level 0 hingga 5</h3></summary>
-<p><strong>Catatan:</strong> Subbab 11.D memeriksa menggunakan klasifikasi resmi <em>SAE J3016</em> agar tidak salah menilai kemampuan fitur kendaraan.</p>
+<p><strong>Catatan:</strong> Subbab 11.D menggunakan klasifikasi resmi <em>SAE J3016</em> agar tidak salah menilai kemampuan fitur kendaraan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menggunakan klasifikasi resmi <em>SAE J3016</em> agar tidak salah menilai kemampuan fitur kendaraan.</p>
@@ -1973,7 +1973,7 @@
 
 <details>
 <summary><h3>E. Pengantar Keselamatan Fungsional (ISO 26262)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 11.E memeriksa memperkenalkan standar industri untuk mencegah kegagalan berbahaya pada sistem elektronik dan perangkat lunak.</p>
+<p><strong>Catatan:</strong> Subbab 11.E memperkenalkan standar industri untuk mencegah kegagalan berbahaya pada sistem elektronik dan perangkat lunak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan standar industri untuk mencegah kegagalan berbahaya pada sistem elektronik dan perangkat lunak.</p>
@@ -2009,11 +2009,11 @@
 
 <details>
 <summary><h2>Bab 12: Alur Pengembangan Produk Kendaraan (V-Model)</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 membedah alur pengembangan produk kendaraan (v-model) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 12 membedah topik <em>Alur Pengembangan Produk Kendaraan (V-Model)</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Siklus Hidup Konsep hingga Produksi Massal (SOP)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 12.A memeriksa memetakan perjalanan <code>3–4 tahun</code> merancang kendaraan baru dari sketsa awal hingga pabrik berjalan.</p>
+<p><strong>Catatan:</strong> Subbab 12.A memetakan perjalanan <code>3–4 tahun</code> merancang kendaraan baru dari sketsa awal hingga pabrik berjalan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memetakan perjalanan <code>3–4 tahun</code> merancang kendaraan baru dari sketsa awal hingga pabrik berjalan.</p>
@@ -2048,7 +2048,7 @@
 
 <details>
 <summary><h3>B. Simulasi Virtual CAD dan CAE Sebelum Membuat Prototipe</h3></summary>
-<p><strong>Catatan:</strong> Subbab 12.B memeriksa menjelaskan bagaimana perangkat lunak memangkas jumlah unit uji fisik mahal.</p>
+<p><strong>Catatan:</strong> Subbab 12.B menjelaskan bagaimana perangkat lunak memangkas jumlah unit uji fisik mahal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana perangkat lunak memangkas jumlah unit uji fisik mahal.</p>
@@ -2082,7 +2082,7 @@
 
 <details>
 <summary><h3>C. Manajemen Persyaratan dan Pengendalian Perubahan (ECO)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 12.C memeriksa menjaga agar ratusan insinyur lintas disiplin tetap bekerja pada spesifikasi versi yang sama.</p>
+<p><strong>Catatan:</strong> Subbab 12.C menjaga agar ratusan insinyur lintas disiplin tetap bekerja pada spesifikasi versi yang sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjaga agar ratusan insinyur lintas disiplin tetap bekerja pada spesifikasi versi yang sama.</p>
@@ -2116,7 +2116,7 @@
 
 <details>
 <summary><h3>D. Peran Model-V dalam Integrasi Hardware dan Software</h3></summary>
-<p><strong>Catatan:</strong> Subbab 12.D memeriksa memvisualisasikan keseimbangan antara dekomposisi desain (sisi kiri) dan verifikasi pengujian (sisi kanan).</p>
+<p><strong>Catatan:</strong> Subbab 12.D memvisualisasikan keseimbangan antara dekomposisi desain (sisi kiri) dan verifikasi pengujian (sisi kanan).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memvisualisasikan keseimbangan antara dekomposisi desain (sisi kiri) dan verifikasi pengujian (sisi kanan).</p>
@@ -2150,7 +2150,7 @@
 
 <details>
 <summary><h3>E. Design for Manufacturing (DFM) dan Kesiapan Lini Perakitan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 12.E memeriksa memastikan kendaraan yang dirancang indah di komputer juga mudah, cepat, dan konsisten dirakit di pabrik.</p>
+<p><strong>Catatan:</strong> Subbab 12.E memastikan kendaraan yang dirancang indah di komputer juga mudah, cepat, dan konsisten dirakit di pabrik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan kendaraan yang dirancang indah di komputer juga mudah, cepat, dan konsisten dirakit di pabrik.</p>
@@ -2186,11 +2186,11 @@
 
 <details>
 <summary><h2>Bab 13: Pengujian dan Validasi Kendaraan (Proving Ground)</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 membedah pengujian dan validasi kendaraan (proving ground) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 13 membedah topik <em>Pengujian dan Validasi Kendaraan (Proving Ground)</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Pengujian Ketahanan (Durability) dan Jalan Rusak</h3></summary>
-<p><strong>Catatan:</strong> Subbab 13.A memeriksa membuktikan kendaraan sanggup bertahan <code>150.000–250.000 km</code> tanpa retak rangka maupun kegagalan dini.</p>
+<p><strong>Catatan:</strong> Subbab 13.A membuktikan kendaraan sanggup bertahan <code>150.000–250.000 km</code> tanpa retak rangka maupun kegagalan dini.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membuktikan kendaraan sanggup bertahan <code>150.000–250.000 km</code> tanpa retak rangka maupun kegagalan dini.</p>
@@ -2224,7 +2224,7 @@
 
 <details>
 <summary><h3>B. Uji Iklim Ekstrem: Panas Tropis, Hujan Deras, dan Genangan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 13.B memeriksa memastikan sistem pendinginan, <em>AC</em>, dan kelistrikan tahan menghadapi kondisi alam berat.</p>
+<p><strong>Catatan:</strong> Subbab 13.B memastikan sistem pendinginan, <em>AC</em>, dan kelistrikan tahan menghadapi kondisi alam berat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan sistem pendinginan, <em>AC</em>, dan kelistrikan tahan menghadapi kondisi alam berat.</p>
@@ -2258,7 +2258,7 @@
 
 <details>
 <summary><h3>C. Uji Dinamika Kendaraan: Slalom, Moose Test, dan Pengereman</h3></summary>
-<p><strong>Catatan:</strong> Subbab 13.C memeriksa menguji batas kendali kendaraan pada manuver darurat untuk mencegah tergelincir atau terguling.</p>
+<p><strong>Catatan:</strong> Subbab 13.C menguji batas kendali kendaraan pada manuver darurat untuk mencegah tergelincir atau terguling.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menguji batas kendali kendaraan pada manuver darurat untuk mencegah tergelincir atau terguling.</p>
@@ -2292,7 +2292,7 @@
 
 <details>
 <summary><h3>D. Uji Tabrak (Crash Test) dan Penilaian Bintang Keselamatan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 13.D memeriksa mengukur kinerja nyata <em>crumple zone</em>, sabuk pengaman, dan <em>airbag</em> melindungi boneka uji (<em>dummy</em>).</p>
+<p><strong>Catatan:</strong> Subbab 13.D mengukur kinerja nyata <em>crumple zone</em>, sabuk pengaman, dan <em>airbag</em> melindungi boneka uji (<em>dummy</em>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur kinerja nyata <em>crumple zone</em>, sabuk pengaman, dan <em>airbag</em> melindungi boneka uji (<em>dummy</em>).</p>
@@ -2326,7 +2326,7 @@
 
 <details>
 <summary><h3>E. Uji Emisi, Konsumsi Energi, dan Korelasi Dunia Nyata</h3></summary>
-<p><strong>Catatan:</strong> Subbab 13.E memeriksa mengukur gas buang dan konsumsi energi memakai siklus uji standar untuk transparansi konsumen.</p>
+<p><strong>Catatan:</strong> Subbab 13.E mengukur gas buang dan konsumsi energi memakai siklus uji standar untuk transparansi konsumen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur gas buang dan konsumsi energi memakai siklus uji standar untuk transparansi konsumen.</p>
@@ -2362,11 +2362,11 @@
 
 <details>
 <summary><h2>Bab 14: Regulasi Teknis dan Homologasi Kendaraan (Pengantar)</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 membedah regulasi teknis dan homologasi kendaraan (pengantar) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 14 membedah topik <em>Regulasi Teknis dan Homologasi Kendaraan (Pengantar)</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Apa Itu Homologasi (Type Approval) Sebelum Kendaraan Dijual</h3></summary>
-<p><strong>Catatan:</strong> Subbab 14.A memeriksa menjelaskan kewajiban pembuktian resmi bahwa setiap model baru memenuhi aturan keselamatan dan lingkungan negara.</p>
+<p><strong>Catatan:</strong> Subbab 14.A menjelaskan kewajiban pembuktian resmi bahwa setiap model baru memenuhi aturan keselamatan dan lingkungan negara.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan kewajiban pembuktian resmi bahwa setiap model baru memenuhi aturan keselamatan dan lingkungan negara.</p>
@@ -2400,7 +2400,7 @@
 
 <details>
 <summary><h3>B. Standar Emisi Euro dan Transisi Bahan Bakar</h3></summary>
-<p><strong>Catatan:</strong> Subbab 14.B memeriksa merangkum perkembangan batas gas buang kendaraan bermotor (<em>CO, HC, NOx, PM</em>) di industri global dan Indonesia.</p>
+<p><strong>Catatan:</strong> Subbab 14.B merangkum perkembangan batas gas buang kendaraan bermotor (<em>CO, HC, NOx, PM</em>) di industri global dan Indonesia.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum perkembangan batas gas buang kendaraan bermotor (<em>CO, HC, NOx, PM</em>) di industri global dan Indonesia.</p>
@@ -2434,7 +2434,7 @@
 
 <details>
 <summary><h3>C. Uji Tipe (SUT) dan Uji Berkala (KIR) di Konteks Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Subbab 14.C memeriksa memperkenalkan perbedaan pengujian awal model baru dengan pengujian kelaikan jalan armada niaga.</p>
+<p><strong>Catatan:</strong> Subbab 14.C memperkenalkan perbedaan pengujian awal model baru dengan pengujian kelaikan jalan armada niaga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan perbedaan pengujian awal model baru dengan pengujian kelaikan jalan armada niaga.</p>
@@ -2468,7 +2468,7 @@
 
 <details>
 <summary><h3>D. Standar Keselamatan Baterai dan Pengisian EV</h3></summary>
-<p><strong>Catatan:</strong> Subbab 14.D memeriksa menjelaskan syarat khusus keselamatan kendaraan listrik terkait benturan, air, dan bahaya termal.</p>
+<p><strong>Catatan:</strong> Subbab 14.D menjelaskan syarat khusus keselamatan kendaraan listrik terkait benturan, air, dan bahaya termal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan syarat khusus keselamatan kendaraan listrik terkait benturan, air, dan bahaya termal.</p>
@@ -2502,7 +2502,7 @@
 
 <details>
 <summary><h3>E. Penarikan Kembali Produk (Recall) dan Tanggung Jawab Pabrikan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 14.E memeriksa menunjukkan bagaimana sistem mutu industri menangani cacat keselamatan yang ditemukan setelah mobil beredar.</p>
+<p><strong>Catatan:</strong> Subbab 14.E menunjukkan bagaimana sistem mutu industri menangani cacat keselamatan yang ditemukan setelah mobil beredar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan bagaimana sistem mutu industri menangani cacat keselamatan yang ditemukan setelah mobil beredar.</p>
@@ -2538,11 +2538,11 @@
 
 <details>
 <summary><h2>Bab 15: Rantai Pasok, Manufaktur, dan Standar Mutu Otomotif</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 membedah rantai pasok, manufaktur, dan standar mutu otomotif dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 15 membedah topik <em>Rantai Pasok, Manufaktur, dan Standar Mutu Otomotif</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Empat Bengkel Utama di Pabrik Perakitan Kendaraan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 15.A memeriksa memetakan alur fisik pembentukan mobil dari lembaran baja hingga kendaraan siap uji.</p>
+<p><strong>Catatan:</strong> Subbab 15.A memetakan alur fisik pembentukan mobil dari lembaran baja hingga kendaraan siap uji.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memetakan alur fisik pembentukan mobil dari lembaran baja hingga kendaraan siap uji.</p>
@@ -2577,7 +2577,7 @@
 
 <details>
 <summary><h3>B. Konsep CKD, IKD, dan CBU pada Industri Otomotif Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Subbab 15.B memeriksa membedakan tiga skema perakitan dan impor kendaraan beserta dampaknya pada tingkat kandungan lokal.</p>
+<p><strong>Catatan:</strong> Subbab 15.B membedakan tiga skema perakitan dan impor kendaraan beserta dampaknya pada tingkat kandungan lokal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan tiga skema perakitan dan impor kendaraan beserta dampaknya pada tingkat kandungan lokal.</p>
@@ -2611,7 +2611,7 @@
 
 <details>
 <summary><h3>C. Struktur Pemasok Tier 1, Tier 2, dan Tier 3</h3></summary>
-<p><strong>Catatan:</strong> Subbab 15.C memeriksa menjelaskan pembagian kerja antara pabrikan kendaraan (<em>OEM</em>) dan jaringan pemasok komponen.</p>
+<p><strong>Catatan:</strong> Subbab 15.C menjelaskan pembagian kerja antara pabrikan kendaraan (<em>OEM</em>) dan jaringan pemasok komponen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan pembagian kerja antara pabrikan kendaraan (<em>OEM</em>) dan jaringan pemasok komponen.</p>
@@ -2645,7 +2645,7 @@
 
 <details>
 <summary><h3>D. Peran Sistem Mutu IATF 16949 dan Traceability Suku Cadang</h3></summary>
-<p><strong>Catatan:</strong> Subbab 15.D memeriksa menjamin setiap unit komponen memiliki identitas asal <em>batch</em> bila terjadi investigasi lapangan.</p>
+<p><strong>Catatan:</strong> Subbab 15.D menjamin setiap unit komponen memiliki identitas asal <em>batch</em> bila terjadi investigasi lapangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjamin setiap unit komponen memiliki identitas asal <em>batch</em> bila terjadi investigasi lapangan.</p>
@@ -2679,7 +2679,7 @@
 
 <details>
 <summary><h3>E. Ekonomi Sirkular, Daur Ulang Baterai, dan Akhir Masa Pakai (ELV)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 15.E memeriksa menjelaskan tanggung jawab daur ulang material logam, plastik, dan baterai kendaraan bekas.</p>
+<p><strong>Catatan:</strong> Subbab 15.E menjelaskan tanggung jawab daur ulang material logam, plastik, dan baterai kendaraan bekas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan tanggung jawab daur ulang material logam, plastik, dan baterai kendaraan bekas.</p>
@@ -2715,11 +2715,11 @@
 
 <details>
 <summary><h2>Bab 16: Kendaraan Komersial, Truk Berat, dan Mesin Alat Berat</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 membedah kendaraan komersial, truk berat, dan mesin alat berat dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 16 membedah topik <em>Kendaraan Komersial, Truk Berat, dan Mesin Alat Berat</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Arsitektur Truk Berat: Sasis, Suspensi Daun, dan Rem Udara</h3></summary>
-<p><strong>Catatan:</strong> Subbab 16.A memeriksa membedakan struktur tangguh truk logistik dari mobil penumpang harian.</p>
+<p><strong>Catatan:</strong> Subbab 16.A membedakan struktur tangguh truk logistik dari mobil penumpang harian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan struktur tangguh truk logistik dari mobil penumpang harian.</p>
@@ -2753,7 +2753,7 @@
 
 <details>
 <summary><h3>B. Mesin Alat Berat: Ekskavator, Dozer, dan Dump Truck Tambang</h3></summary>
-<p><strong>Catatan:</strong> Subbab 16.B memeriksa memperkenalkan peran sistem hidrolik tekanan tinggi dan penggerak rantai pada alat berat.</p>
+<p><strong>Catatan:</strong> Subbab 16.B memperkenalkan peran sistem hidrolik tekanan tinggi dan penggerak rantai pada alat berat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan peran sistem hidrolik tekanan tinggi dan penggerak rantai pada alat berat.</p>
@@ -2787,7 +2787,7 @@
 
 <details>
 <summary><h3>C. Power Take-Off (PTO) dan Integrasi Karoseri Khusus</h3></summary>
-<p><strong>Catatan:</strong> Subbab 16.C memeriksa menjelaskan bagaimana kendaraan niaga menyalurkan tenaga mesin untuk memutar alat tambahan.</p>
+<p><strong>Catatan:</strong> Subbab 16.C menjelaskan bagaimana kendaraan niaga menyalurkan tenaga mesin untuk memutar alat tambahan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan bagaimana kendaraan niaga menyalurkan tenaga mesin untuk memutar alat tambahan.</p>
@@ -2821,7 +2821,7 @@
 
 <details>
 <summary><h3>D. Total Cost of Ownership (TCO) pada Armada Komersial</h3></summary>
-<p><strong>Catatan:</strong> Subbab 16.D memeriksa menunjukkan mengapa pembeli truk/bus lebih peduli biaya per kilometer daripada harga beli awal semata.</p>
+<p><strong>Catatan:</strong> Subbab 16.D menunjukkan mengapa pembeli truk/bus lebih peduli biaya per kilometer daripada harga beli awal semata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan mengapa pembeli truk/bus lebih peduli biaya per kilometer daripada harga beli awal semata.</p>
@@ -2855,7 +2855,7 @@
 
 <details>
 <summary><h3>E. Elektrifikasi Bus Kota dan Truk Logistik Jarak Pendek</h3></summary>
-<p><strong>Catatan:</strong> Subbab 16.E memeriksa menilai kapan <em>EV</em> niaga sudah sangat masuk akal secara teknis maupun ekonomi.</p>
+<p><strong>Catatan:</strong> Subbab 16.E menilai kapan <em>EV</em> niaga sudah sangat masuk akal secara teknis maupun ekonomi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menilai kapan <em>EV</em> niaga sudah sangat masuk akal secara teknis maupun ekonomi.</p>
@@ -2891,11 +2891,11 @@
 
 <details>
 <summary><h2>Bab 17: Pasar Indonesia, Transisi Energi, dan Tantangan Lokal</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 membedah pasar indonesia, transisi energi, dan tantangan lokal dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 17 membedah topik <em>Pasar Indonesia, Transisi Energi, dan Tantangan Lokal</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Mengapa MPV 7-Penumpang Mendominasi Jalanan Indonesia</h3></summary>
-<p><strong>Catatan:</strong> Subbab 17.A memeriksa menjelaskan hubungan antara struktur sosial, kondisi jalan, dan efisiensi ruang pada mobil paling laris.</p>
+<p><strong>Catatan:</strong> Subbab 17.A menjelaskan hubungan antara struktur sosial, kondisi jalan, dan efisiensi ruang pada mobil paling laris.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan hubungan antara struktur sosial, kondisi jalan, dan efisiensi ruang pada mobil paling laris.</p>
@@ -2929,7 +2929,7 @@
 
 <details>
 <summary><h3>B. Kesiapan Bahan Bakar Nabati (Biodiesel B35/B40 & Etanol)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 17.B memeriksa menjelaskan dampak teknis pencampuran biodiesel sawit (<em>FAME</em>) dan bioetanol pada sistem bahan bakar.</p>
+<p><strong>Catatan:</strong> Subbab 17.B menjelaskan dampak teknis pencampuran biodiesel sawit (<em>FAME</em>) dan bioetanol pada sistem bahan bakar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan dampak teknis pencampuran biodiesel sawit (<em>FAME</em>) dan bioetanol pada sistem bahan bakar.</p>
@@ -2963,7 +2963,7 @@
 
 <details>
 <summary><h3>C. Tantangan Infrastruktur Pengisian EV Lintas Pulau</h3></summary>
-<p><strong>Catatan:</strong> Subbab 17.C memeriksa mengidentifikasi kendala nyata jarak antar <em>SPKLU</em>, keandalan jaringan listrik, dan kepadatan mudik.</p>
+<p><strong>Catatan:</strong> Subbab 17.C mengidentifikasi kendala nyata jarak antar <em>SPKLU</em>, keandalan jaringan listrik, dan kepadatan mudik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengidentifikasi kendala nyata jarak antar <em>SPKLU</em>, keandalan jaringan listrik, dan kepadatan mudik.</p>
@@ -2997,7 +2997,7 @@
 
 <details>
 <summary><h3>D. Perawatan Kendaraan di Daerah Tropis Macet dan Berdebu</h3></summary>
-<p><strong>Catatan:</strong> Subbab 17.D memeriksa menjelaskan penyesuaian jadwal servis kondisi berat (<em>severe duty</em>) dibanding buku manual negara empat musim.</p>
+<p><strong>Catatan:</strong> Subbab 17.D menjelaskan penyesuaian jadwal servis kondisi berat (<em>severe duty</em>) dibanding buku manual negara empat musim.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan penyesuaian jadwal servis kondisi berat (<em>severe duty</em>) dibanding buku manual negara empat musim.</p>
@@ -3031,7 +3031,7 @@
 
 <details>
 <summary><h3>E. Peta Kompetensi Insinyur Otomotif Lokal Masa Depan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 17.E memeriksa merangkum keahlian lintas disiplin yang paling dicari industri otomotif di dekade mendatang.</p>
+<p><strong>Catatan:</strong> Subbab 17.E merangkum keahlian lintas disiplin yang paling dicari industri otomotif di dekade mendatang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum keahlian lintas disiplin yang paling dicari industri otomotif di dekade mendatang.</p>
@@ -3067,11 +3067,11 @@
 
 <details>
 <summary><h2>Bab 18: Sintesis Arsitektur Kendaraan Masa Depan</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 membedah sintesis arsitektur kendaraan masa depan dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
+<p><strong>Catatan:</strong> Bab 18 membedah topik <em>Sintesis Arsitektur Kendaraan Masa Depan</em> dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
 <summary><h3>A. Arsitektur Terintegrasi: Sasis, Energi, dan Perangkat Lunak</h3></summary>
-<p><strong>Catatan:</strong> Subbab 18.A memeriksa menyatukan kembali seluruh bab buku ke dalam satu gambaran sistem kendaraan yang kohesif.</p>
+<p><strong>Catatan:</strong> Subbab 18.A menyatukan kembali seluruh bab buku ke dalam satu gambaran sistem kendaraan yang kohesif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyatukan kembali seluruh bab buku ke dalam satu gambaran sistem kendaraan yang kohesif.</p>
@@ -3105,7 +3105,7 @@
 
 <details>
 <summary><h3>B. Menilai Modifikasi Kendaraan Secara Ilmiah dan Aman</h3></summary>
-<p><strong>Catatan:</strong> Subbab 18.B memeriksa memberikan alat cek rasional sebelum mengubah ban, suspensi, rem, atau lampu kendaraan.</p>
+<p><strong>Catatan:</strong> Subbab 18.B memberikan alat cek rasional sebelum mengubah ban, suspensi, rem, atau lampu kendaraan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memberikan alat cek rasional sebelum mengubah ban, suspensi, rem, atau lampu kendaraan.</p>
@@ -3139,7 +3139,7 @@
 
 <details>
 <summary><h3>C. Tren 10 Tahun ke Depan: Baterai Solid-State, Zonal E/E, dan V2X</h3></summary>
-<p><strong>Catatan:</strong> Subbab 18.C memeriksa memperkenalkan tiga inovasi paling menjanjikan yang akan mengubah arsitektur generasi berikutnya.</p>
+<p><strong>Catatan:</strong> Subbab 18.C memperkenalkan tiga inovasi paling menjanjikan yang akan mengubah arsitektur generasi berikutnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan tiga inovasi paling menjanjikan yang akan mengubah arsitektur generasi berikutnya.</p>
@@ -3173,7 +3173,7 @@
 
 <details>
 <summary><h3>D. Jembatan Menuju Buku 74: Sistem Rem Modern</h3></summary>
-<p><strong>Catatan:</strong> Subbab 18.D memeriksa menyiapkan pembaca melanjutkan pendalaman dari arsitektur umum kendaraan ke rekayasa pengereman rinci.</p>
+<p><strong>Catatan:</strong> Subbab 18.D menyiapkan pembaca melanjutkan pendalaman dari arsitektur umum kendaraan ke rekayasa pengereman rinci.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyiapkan pembaca melanjutkan pendalaman dari arsitektur umum kendaraan ke rekayasa pengereman rinci.</p>
@@ -3207,7 +3207,7 @@
 
 <details>
 <summary><h3>E. Daftar Periksa Analisis Cepat Arsitektur Sebuah Kendaraan</h3></summary>
-<p><strong>Catatan:</strong> Subbab 18.E memeriksa menyediakan lembar kerja ringkas <code>1</code> halaman untuk membedah spesifikasi teknis kendaraan apa pun.</p>
+<p><strong>Catatan:</strong> Subbab 18.E menyediakan lembar kerja ringkas <code>1</code> halaman untuk membedah spesifikasi teknis kendaraan apa pun.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyediakan lembar kerja ringkas <code>1</code> halaman untuk membedah spesifikasi teknis kendaraan apa pun.</p>
