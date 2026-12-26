@@ -21,7 +21,7 @@
   <p>Pembaca mampu memahami mengapa serat pre-impregnated menghasilkan keseragaman mutu tertinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep definisi prepreg dan tahap b-stage resin serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Definisi prepreg dan tahap B-stage resin: peran parameter kunci $V_f \approx 55$, $62\%$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pastikan kandungan resin prepreg (biasanya 32–40% hingga Catat masa simpan ruang (out-time) saat.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuka plastik pembungkus prepreg langsung saat masih beku.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Prepreg adalah kain atau pita serat UD yang sudah diresapi resin B-stage (setengah matang) oleh pabrik dengan rasio serat-resin sangat presisi ($V_f \approx 55$–$62\%$).</p>
@@ -36,7 +36,7 @@
   <p>Tidak mengulang dasar rule of mixtures yang dibahas pada Buku 78.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab pembuka ini menyiapkan pijakan teknis langsung menuju <em>Penyimpanan freezer $-18^\circ\text{C}$ dan pencatatan out-time</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Subbab pembuka ini menyiapkan pijakan teknis langsung menuju <em>Penyimpanan freezer $-18^\circ\text{C}$ dan pencatatan out-time</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuka plastik pembungkus prepreg langsung saat masih beku dari freezer sehingga uap air mengembun di permukaan resin.</p>
@@ -53,7 +53,7 @@
   <p>Pembaca mampu mengelola rantai dingin prepreg agar reaksi ikatan silang prematur tidak terjadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penyimpanan freezer $-18^\circ\text{c}$ dan pencatatan out-time serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penyimpanan freezer $-18^\circ\text{C}$ dan pencatatan out-time: peran parameter kunci $-18^\circ\text{C}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pantau log suhu freezer secara otomatis hingga Segel ulang plastik kedap udara sebelum.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mencatat hanya tanggal kedaluwarsa freezer tanpa menghitung akumulasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Suhu $-18^\circ\text{C}$ memperlambat kinetika reaksi epoksi secara drastis sehingga umur simpan mencapai 6–12 bulan.</p>
@@ -68,7 +68,7 @@
   <p>Tidak membahas sistem manajemen gudang ERP bahan kimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Definisi prepreg dan tahap B-stage resin</em>, subbab ini menjadi fondasi langsung untuk <em>Sifat tack, drape, dan pemotongan CNC ply cutter</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Definisi prepreg dan tahap B-stage resin</em>, subbab ini menjadi fondasi langsung untuk <em>Sifat tack, drape, dan pemotongan CNC ply cutter</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencatat hanya tanggal kedaluwarsa freezer tanpa menghitung akumulasi jam berada di suhu ruang.</p>
@@ -85,7 +85,7 @@
   <p>Pembaca mampu memilih dan memotong lembar prepreg secara akurat mengikuti geometri cetakan lengkung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep sifat tack, drape, dan pemotongan cnc ply cutter serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Sifat tack, drape, dan pemotongan CNC ply cutter: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Potong ply menggunakan pisau ultrasonik/CNC ply hingga Jaga konsistensi debulking tiap 3–4 lapis.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa lupa melepas lapisan film pemisah (polyethylene backing film).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tack adalah daya lengket ringan antar-lapisan; drape adalah kemampuan kain menyesuaikan kontur lengkung cetakan tanpa berkerut.</p>
@@ -100,7 +100,7 @@
   <p>Tidak membahas perangkat lunak nesting optimal pemotongan kain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penyimpanan freezer $-18^\circ\text{C}$ dan pencatatan out-time</em>, subbab ini menjadi fondasi langsung untuk <em>Debulking vakum berkala antar-lapisan prepreg</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penyimpanan freezer $-18^\circ\text{C}$ dan pencatatan out-time</em>, subbab ini menjadi fondasi langsung untuk <em>Debulking vakum berkala antar-lapisan prepreg</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa melepas lapisan film pemisah (polyethylene backing film) di antara dua ply prepreg saat lay-up.</p>
@@ -117,7 +117,7 @@
   <p>Pembaca mampu mengeluarkan udara terjebak sejak dini sebelum siklus pemanasan curing dimulai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep debulking vakum berkala antar-lapisan prepreg serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Debulking vakum berkala antar-lapisan prepreg: peran parameter kunci 10–15 m terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Lakukan debulking di ply pertama agar hingga Pastikan sudut jari-jari dalam tertekan sempurna.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menumpuk 30 ply sekaligus tanpa debulking sehingga udara.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Debulking menarik vakum sekitar 10–15 menit setiap beberapa lapis prepreg untuk memadatkan tumpukan dan menghindari kerutan sudut.</p>
@@ -132,7 +132,7 @@
   <p>Tidak membahas teknologi automated tape laying (ATL/AFP) penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sifat tack, drape, dan pemotongan CNC ply cutter</em>, subbab ini menjadi fondasi langsung untuk <em>Prepreg out-of-autoclave (OOA) versus autoklaf standar</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Sifat tack, drape, dan pemotongan CNC ply cutter</em>, subbab ini menjadi fondasi langsung untuk <em>Prepreg out-of-autoclave (OOA) versus autoklaf standar</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menumpuk 30 ply sekaligus tanpa debulking sehingga udara terjebak membentuk rongga besar di bagian tengah.</p>
@@ -149,7 +149,7 @@
   <p>Pembaca mampu membandingkan biaya investasi dan porositas kedua kelas prepreg canggih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep prepreg out-of-autoclave (ooa) versus autoklaf standar serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Prepreg out-of-autoclave (OOA) versus autoklaf standar: peran parameter kunci $6$, $7$, $V_v < 1\%$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Evaluasi ukuran komponen dan ketersediaan mesin hingga Verifikasi $V_v$ melalui kupon saksi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengasumsikan prepreg autoklaf biasa bisa langsung di-cure di.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Prepreg autoklaf memerlukan tekanan luar $6$–$7$ bar; prepreg OOA memiliki jalur evakuasi udara kering khusus agar mampu mencapai $V_v < 1\%$ hanya dengan vakum oven $1$ bar.</p>
@@ -158,13 +158,13 @@
   <p>1. Evaluasi ukuran komponen dan ketersediaan mesin autoklaf; 2. Terapkan hold vakum dingin lebih lama pada OOA agar udara sempat keluar lewat jalur kering; 3. Verifikasi $V_v$ melalui kupon saksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa prepreg OOA mampu memangkas biaya produksi komponen besar (mis. bilah turbin atau kulit pesawat) secara signifikan? <em>Kunci singkat:</em> Menghilangkan kebutuhan membeli dan mengoperasikan bejana tekan autoklaf berdiameter besar yang sangat mahal.</p>
+  <p>Biaya energi siklus autoklaf $6\text{ bar}$ adalah USD 420 per batch (target porositas $V_v \le 1{,}0\%$), sedangkan oven OOA $1\text{ bar}$ USD 110 per batch ($V_v \approx 1{,}5\%$). Berapa penghematan biaya energi per batch dan per 50 batch? <em>Kunci singkat:</em> USD $420 - 110 = 310$/batch, atau USD $15.500$ per 50 batch.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan proses resin infusion/RTM rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Debulking vakum berkala antar-lapisan prepreg</em>, subbab ini menjadi fondasi langsung untuk <em>Siklus suhu-tekanan curing dua tahap (dwell)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Debulking vakum berkala antar-lapisan prepreg</em>, subbab ini menjadi fondasi langsung untuk <em>Siklus suhu-tekanan curing dua tahap (dwell)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan prepreg autoklaf biasa bisa langsung di-cure di oven vakum biasa tanpa kenaikan porositas drastis.</p>
@@ -188,7 +188,7 @@
   <p>Pembaca mampu menyusun profil ramp, hold antara (dwell), dan puncak curing untuk menghindari runaway eksotermis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep siklus suhu-tekanan curing dua tahap (dwell) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Siklus suhu-tekanan curing dua tahap (dwell): peran parameter kunci $1$, $3^\circ\text{C}$, $120^\circ\text{C}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pasang thermocouple pada bagian cetakan paling hingga Terapkan tekanan autoklaf saat viskositas resin.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengendalikan oven hanya berdasar suhu udara ruang tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Profil tipikal epoksi: ramp $1$–$3^\circ\text{C}$/menit → dwell antara (mis. $120^\circ\text{C}$ untuk viskositas rendah & penguapan gas) → cure puncak (mis. $180^\circ\text{C}$ selama 2 jam).</p>
@@ -203,7 +203,7 @@
   <p>Tidak membahas kinetika persamaan Kamal-Sourour curing penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Prepreg out-of-autoclave (OOA) versus autoklaf standar</em>, subbab ini menjadi fondasi langsung untuk <em>Peran tekanan autoklaf dalam menekan porositas</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Prepreg out-of-autoclave (OOA) versus autoklaf standar</em>, subbab ini menjadi fondasi langsung untuk <em>Peran tekanan autoklaf dalam menekan porositas</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengendalikan oven hanya berdasar suhu udara ruang tanpa mengukur suhu aktual laminat tebal.</p>
@@ -220,7 +220,7 @@
   <p>Pembaca mampu menjelaskan mengapa tekanan $6$–$7$ bar mampu mengecilkan dan melarutkan gelembung gas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep peran tekanan autoklaf dalam menekan porositas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Peran tekanan autoklaf dalam menekan porositas: peran parameter kunci $P V = \text{konstan}$, $1$, $7$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pastikan ventilasi vakum dihubungkan ke luar hingga Jaga tekanan tetap hingga suhu turun.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa melepas tekanan autoklaf terlalu dini saat suhu masih.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menurut hukum Boyle ($P V = \text{konstan}$), menaikkan tekanan dari $1$ bar ke $7$ bar mengecilkan volume gelembung gas sisa menjadi sepertujuhnya.</p>
@@ -235,7 +235,7 @@
   <p>Tidak membahas desain ketebalan dinding bejana autoklaf.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Siklus suhu-tekanan curing dua tahap (dwell)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengelolaan cetakan (tooling) dan koefisien muai termal</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Siklus suhu-tekanan curing dua tahap (dwell)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengelolaan cetakan (tooling) dan koefisien muai termal</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melepas tekanan autoklaf terlalu dini saat suhu masih di atas $T_g$ sehingga gelembung kembali mengembang.</p>
@@ -252,7 +252,7 @@
   <p>Pembaca mampu mencegah distorsi dimensi dan tegangan sisa akibat beda muai termal cetakan vs CFRP.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengelolaan cetakan (tooling) dan koefisien muai termal serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengelolaan cetakan (tooling) dan koefisien muai termal: peran parameter kunci $\alpha \approx 23\times 10^{-6}\ /\text{K}$, $\alpha \approx 1$, $3\times 10^{-6}\ /\text{K}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung selisih ekspansi panjang hingga Gunakan mold release semi-permanen tahan suhu.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuat komponen CFRP panjang presisi dirgantara di atas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cetakan aluminium ($\alpha \approx 23\times 10^{-6}\ /\text{K}$) memuai jauh lebih besar dari CFRP ($\alpha \approx 1$–$3\times 10^{-6}\ /\text{K}$); cetakan baja atau komposit karbon digunakan untuk presisi tinggi.</p>
@@ -267,7 +267,7 @@
   <p>Tidak mencakup perancangan pemesinan CNC cetakan Invar 36.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran tekanan autoklaf dalam menekan porositas</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi kebocoran kantong vakum (drop test)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Peran tekanan autoklaf dalam menekan porositas</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi kebocoran kantong vakum (drop test)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat komponen CFRP panjang presisi dirgantara di atas cetakan aluminium tanpa kompensasi termal.</p>
@@ -284,7 +284,7 @@
   <p>Pembaca mampu memverifikasi kekedapan kantong vakum sebelum pintu autoklaf atau oven ditutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep deteksi kebocoran kantong vakum (drop test) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Deteksi kebocoran kantong vakum (drop test): peran parameter kunci $\le 0{,}01$, $0{,}05$, $5$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tarik vakum penuh lalu tutup katup hingga Jika turun melewati batas, cari bocor.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa langsung menyalakan oven meski tekanan vakum sudah tidak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batas kebocoran standar industri umumnya penurunan vakum $\le 0{,}01$–$0{,}05$ bar ($5$ inHg atau sesuai spesifikasi) selama 5 menit isolasi.</p>
@@ -299,7 +299,7 @@
   <p>Tidak mencakup desain sistem pompa vakum sentral pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengelolaan cetakan (tooling) dan koefisien muai termal</em>, subbab ini menjadi fondasi langsung untuk <em>Pendinginan terkendali (cool-down) dan pelepasan cetakan</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengelolaan cetakan (tooling) dan koefisien muai termal</em>, subbab ini menjadi fondasi langsung untuk <em>Pendinginan terkendali (cool-down) dan pelepasan cetakan</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung menyalakan oven meski tekanan vakum sudah tidak sanggup turun di bawah $-0{,}6$ bar.</p>
@@ -316,7 +316,7 @@
   <p>Pembaca mampu meminimalkan tegangan sisa termal dan retak mikro matriks saat komponen mendingin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pendinginan terkendali (cool-down) dan pelepasan cetakan serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pendinginan terkendali (cool-down) dan pelepasan cetakan: peran parameter kunci $2$, $5^\circ\text{C}$, $\sim 60^\circ\text{C}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pertahankan tekanan vakum/autoklaf selama fase pendinginan hingga Lepas komponen hati-hati memakai baji plastik.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mencongkel pelat CFRP keluar dari cetakan memakai pahat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Laju pendinginan terkendali ($2$–$5^\circ\text{C}$/menit) menjaga keseragaman suhu cetakan dan komponen hingga di bawah suhu aman pelepasan ($\sim 60^\circ\text{C}$).</p>
@@ -331,7 +331,7 @@
   <p>Tidak mencakup pemodelan viskoelastis tegangan sisa curing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Deteksi kebocoran kantong vakum (drop test)</em>, subbab ini menjadi fondasi langsung untuk <em>Kekakuan spesifik dan keunggulan CFRP pada struktur lentur</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Deteksi kebocoran kantong vakum (drop test)</em>, subbab ini menjadi fondasi langsung untuk <em>Kekakuan spesifik dan keunggulan CFRP pada struktur lentur</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencongkel pelat CFRP keluar dari cetakan memakai pahat baja keras sehingga tepi laminat retak delaminasi.</p>
@@ -355,7 +355,7 @@
   <p>Pembaca mampu menguantifikasi penghematan bobot struktur CFRP dibanding paduan titanium dan aluminium.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kekakuan spesifik dan keunggulan cfrp pada struktur lentur serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kekakuan spesifik dan keunggulan CFRP pada struktur lentur: peran parameter kunci $E \approx 50$, $70$, $\rho \approx 1.550\ \text{kg/m}^3$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih kelas serat (IM7 untuk kekuatan hingga Hitung indeks Ashby untuk geometri balok.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengasumsikan kekuatan tekan CFRP sama besar dengan kekuatan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>CFRP quasi-isotropik ($E \approx 50$–$70$ GPa, $\rho \approx 1.550\ \text{kg/m}^3$) melampaui baja dan aluminium pada kekuatan serta kekakuan spesifik.</p>
@@ -370,7 +370,7 @@
   <p>Tidak mencakup analisis rotordinamik poros penggerak CFRP panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pendinginan terkendali (cool-down) dan pelepasan cetakan</em>, subbab ini menjadi fondasi langsung untuk <em>Kurva S–N dan ketahanan lelah (fatigue) CFRP</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pendinginan terkendali (cool-down) dan pelepasan cetakan</em>, subbab ini menjadi fondasi langsung untuk <em>Kurva S–N dan ketahanan lelah (fatigue) CFRP</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kekuatan tekan CFRP sama besar dengan kekuatan tarik longitudinalnya.</p>
@@ -387,7 +387,7 @@
   <p>Pembaca mampu memanfaatkan kurva kelelahan yang jauh lebih landai dibanding logam aluminium.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kurva s–n dan ketahanan lelah (fatigue) cfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kurva S–N dan ketahanan lelah (fatigue) CFRP: peran parameter kunci $10^7$, $R=0{,}1$, $60$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Bedakan beban tarik-tarik ($R=0{,}1$, sangat awet) hingga Terapkan margin keamanan berbasis data uji.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menerapkan ketahanan lelah tarik-tarik yang tinggi pada komponen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aluminium kehilangan banyak kekuatan di $10^7$ siklus; CFRP tarik-tarik ($R=0{,}1$) masih mampu menahan $60$–$70\%$ kekuatan statisnya pada $10^7$ siklus.</p>
@@ -402,7 +402,7 @@
   <p>Tidak mencakup model akumulasi kerusakan Miner non-linier komposit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kekakuan spesifik dan keunggulan CFRP pada struktur lentur</em>, subbab ini menjadi fondasi langsung untuk <em>Compression After Impact (CAI) sebagai batas desain kritis</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kekakuan spesifik dan keunggulan CFRP pada struktur lentur</em>, subbab ini menjadi fondasi langsung untuk <em>Compression After Impact (CAI) sebagai batas desain kritis</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan ketahanan lelah tarik-tarik yang tinggi pada komponen yang mengalami beban tekan-bolak-balik berimpak.</p>
@@ -419,7 +419,7 @@
   <p>Pembaca mampu memahami mengapa impak energi rendah dapat memangkas kekuatan tekan CFRP hingga separuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep compression after impact (cai) sebagai batas desain kritis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Compression After Impact (CAI) sebagai batas desain kritis: peran parameter kunci $\varepsilon_{\text{izin}}$, $3000$, $4500\,\mu\varepsilon$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tentukan modulus tekan efektif laminat ($E_c$) hingga Evaluasi kecocokan terhadap beban tekan layanan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengizinkan regangan tekan kerja $8.000\ \mu\varepsilon$ tanpa mempertimbangkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada tahap awal desain laminat CFRP, insinyur membatasi regangan kerja tekan ($\varepsilon_{\text{izin}}$) di kisaran $3000$–$4500\,\mu\varepsilon$ agar struktur tetap memiliki margin terhadap tekuk mikro dan kerusakan layanan.</p>
@@ -434,7 +434,7 @@
   <p>Mekanisme sub-laminate buckling dan angka reduksi CAI pasca-impak dibahas terpisah pada Bab 14B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kurva S–N dan ketahanan lelah (fatigue) CFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Modus retak delaminasi Mode I, Mode II, dan Mode III</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kurva S–N dan ketahanan lelah (fatigue) CFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Modus retak delaminasi Mode I, Mode II, dan Mode III</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengizinkan regangan tekan kerja $8.000\ \mu\varepsilon$ tanpa mempertimbangkan skenario kejatuhan alat kerja (BVID).</p>
@@ -451,7 +451,7 @@
   <p>Pembaca mampu membedakan energi lepas regangan kritis ($G_{Ic}$ vs $G_{IIc}$) pada pertumbuhan delaminasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep modus retak delaminasi mode i, mode ii, dan mode iii serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Modus retak delaminasi Mode I, Mode II, dan Mode III: peran parameter kunci $G_{IC}$, $G_{IIC}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Ukur $G_{IC}$ dan $G_{IIC}$ pada batch hingga Simpan evaluasi interleaf toughening untuk Bab.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa hanya memakai kriteria tegangan dalam bidang tanpa mengecek.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat dasar delaminasi CFRP dicirikan oleh perbandingan ketangguhan retak mode pembukaan ($G_{IC}$) dan mode geser ($G_{IIC}$); pada banyak epoksi struktural nilai $G_{IIC}$ jauh lebih besar dibanding $G_{IC}$.</p>
@@ -483,7 +483,7 @@
   <p>Pembaca mampu memastikan daya tahan struktur komposit canggih dalam lingkungan operasional nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penyerapan air, uv, dan ketahanan kimia cfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penyerapan air, UV, dan ketahanan kimia CFRP: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan cat pelindung UV pada permukaan hingga Isolasi sambungan logam terhadap korosi galvanik.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membiarkan struktur CFRP tanpa cat pelindung UV di.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat karbon sendiri sangat stabil terhadap air dan bahan kimia; titik rentannya adalah matriks resin dan antarmuka saat suhu tinggi lembap.</p>
@@ -522,7 +522,7 @@
   <p>Pembaca mampu menyajikan perbandingan kuantitatif langsung untuk membantu seleksi proyek.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep rasio kekuatan, kekakuan, dan densitas gfrp vs cfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Rasio kekuatan, kekakuan, dan densitas GFRP vs CFRP: peran parameter kunci $E \approx 35$, $45$, $\rho \approx 1.900\ \text{kg/m}^3$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Bandingkan apakah komponen dikendalikan oleh kekakuan hingga Pilih GFRP bila batas biaya atau.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memilih CFRP untuk komponen yang sebenarnya hanya butuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>GFRP ($E \approx 35$–$45$ GPa UD, $\rho \approx 1.900\ \text{kg/m}^3$); CFRP ($E \approx 120$–$145$ GPa UD, $\rho \approx 1.550\ \text{kg/m}^3$).</p>
@@ -554,7 +554,7 @@
   <p>Pembaca mampu menghitung biaya total per komponen untuk melihat selisih nyata antara kedua serat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep analisis biaya bahan per kilogram dan biaya manufaktur serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Analisis biaya bahan per kilogram dan biaya manufaktur: peran parameter kunci $5$, $15\times$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung massa serat dan resin masing-masing hingga Bandingkan selisih biaya per kilogram bobot.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengalikan rasio harga per kg bahan baku langsung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Harga serat karbon umumnya $5$–$15\times$ lebih mahal per kg dibanding E-glass; biaya cetakan dan tenaga kerja sering kali serupa.</p>
@@ -586,7 +586,7 @@
   <p>Pembaca mampu memilih GFRP atau CFRP berdasarkan kebutuhan konduktivitas atau radome radar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep sifat listrik, termal, dan transparansi gelombang radio serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Sifat listrik, termal, dan transparansi gelombang radio: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Wajib gunakan GFRP (atau kuarsa/aramid) untuk hingga Pada pesawat CFRP, tambahkan anyaman kawat.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membungkus antena nirkabel GPS/Wi-Fi di dalam kotak pelindung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>GFRP adalah isolator listrik dan transparan terhadap gelombang RF/radar; CFRP konduktor listrik (memerlukan proteksi sambaran petir khusus di pesawat).</p>
@@ -595,7 +595,7 @@
   <p>1. Wajib gunakan GFRP (atau kuarsa/aramid) untuk penutup antena dan radome; 2. Gunakan CFRP bila membutuhkan shielding EMI ringan; 3. Pada pesawat CFRP, tambahkan anyaman kawat tembaga (expanded copper foil) di kulit luar untuk proteksi petir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa hidung pesawat (radome) selalu dibuat dari GFRP/aramid dan bukan CFRP walau badan pesawat lainnya berbahan CFRP? <em>Kunci singkat:</em> CFRP bersifat konduktif listrik sehingga memantulkan/memblokir sinyal radar cuaca.</p>
+  <p>Dinding radome GFRP ($\varepsilon_r = 4{,}0$) dirancang setebal setengah panjang gelombang pada frekuensi $10\text{ GHz}$ ($\lambda_0 = 30\text{ mm}$). Berapa tebal dinding optimumnya? <em>Kunci singkat:</em> $t = \frac{\lambda_0}{2\sqrt{\varepsilon_r}} = \frac{30}{2\times 2} = 7{,}5\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan sistem grounding petir pesawat penuh.</p>
@@ -618,7 +618,7 @@
   <p>Pembaca mampu menggabungkan serat karbon di lapisan luar dan serat kaca di lapisan dalam dekat sumbu netral.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep struktur hibrida karbon-kaca untuk efisiensi biaya serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Struktur hibrida karbon-kaca untuk efisiensi biaya: peran parameter kunci $\sigma = M y / I$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pertahankan tumpukan hibrida tetap simetris terhadap hingga Waspadai tegangan sisa termal akibat perbedaan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memasang lapisan CFRP di satu sisi saja yang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tegangan lentur memuncak di kulit luar ($\sigma = M y / I$); menaruh CFRP hanya di tepi luar memberi hampir seluruh kekakuan lentur dengan biaya jauh lebih rendah.</p>
@@ -627,13 +627,13 @@
   <p>1. Pertahankan tumpukan hibrida tetap simetris terhadap bidang tengah; 2. Letakkan CFRP di $y$ terjauh dari sumbu netral dan GFRP di inti tengah; 3. Waspadai tegangan sisa termal akibat perbedaan koefisien $\alpha$ karbon-kaca.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelat lentur hibrida menempatkan CFRP hanya $30\%$ di kulit luar dan GFRP $70\%$ di bagian dalam. Mengapa efisiensi biaya/kekakuannya sangat tinggi? <em>Kunci singkat:</em> Bagian inti dekat sumbu netral hanya memikul tegangan lentur kecil sehingga cukup memakai E-glass yang jauh lebih murah.</p>
+  <p>Pelat 100% CFRP berbiaya USD 180/kg dan 100% GFRP USD 25/kg. Berapa biaya material per kg untuk laminat hibrida 30% massa CFRP dan 70% massa GFRP? <em>Kunci singkat:</em> $0{,}30(180) + 0{,}70(25) = 54 + 17{,}5 = 71{,}5$ USD/kg (hemat $60{,}3\%$ dibanding full CFRP).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi topologi multi-material FEA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sifat listrik, termal, dan transparansi gelombang radio</em>, subbab ini menjadi fondasi langsung untuk <em>Matriks keputusan GFRP vs CFRP untuk rekayasa produk</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Sifat listrik, termal, dan transparansi gelombang radio</em>, subbab ini menjadi fondasi langsung untuk <em>Matriks keputusan GFRP vs CFRP untuk rekayasa produk</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang lapisan CFRP di satu sisi saja yang langsung memicu pelengkungan akibat beda muai termal.</p>
@@ -650,7 +650,7 @@
   <p>Pembaca mampu mendokumentasikan alasan teknis dan bisnis pemilihan serat pada tinjauan desain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep matriks keputusan gfrp vs cfrp untuk rekayasa produk serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Matriks keputusan GFRP vs CFRP untuk rekayasa produk: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Terapkan syarat wajib (mis. transparan RF hingga Hitung skor total untuk menentukan pilihan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memilih CFRP hanya demi alasan pemasaran estetika pada.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kriteria bobot utama: target penghematan massa, kekakuan lentur, biaya satuan, insulasi listrik, ketahanan impak, dan fasilitas curing.</p>
@@ -665,7 +665,7 @@
   <p>Tidak mencakup prosedur audit pengadaan pemasok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Struktur hibrida karbon-kaca untuk efisiensi biaya</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip I-beam pada panel sandwich (skin dan core)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Struktur hibrida karbon-kaca untuk efisiensi biaya</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip I-beam pada panel sandwich (skin dan core)</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih CFRP hanya demi alasan pemasaran estetika pada komponen yang tidak peka berat.</p>
@@ -689,7 +689,7 @@
   <p>Pembaca mampu menjelaskan mengapa memisahkan dua kulit tipis dengan inti ringan melambungkan kekakuan lentur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep prinsip i-beam pada panel sandwich (skin dan core) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Prinsip I-beam pada panel sandwich (skin dan core): peran parameter kunci $D \approx \frac{E_f t_f d^2}{2}$, $d = t_c + t_f$, $t_c$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Rancang kulit tipis (facesheet) untuk memikul hingga Pastikan ikatan perekat kulit-inti sempurna.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menebalkan kulit luar berkali-kali lipat padahal menambah tebal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kekakuan lentur $D \approx \frac{E_f t_f d^2}{2}$ (dengan $d = t_c + t_f$ jarak antar-pusat kulit) meningkat kuadratik terhadap tebal inti $t_c$.</p>
@@ -721,16 +721,16 @@
   <p>Pembaca mampu menghitung tegangan kulit dan tegangan geser inti dari uji lentur balok sandwich.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kekuatan dan kekakuan lentur sandwich menurut astm c393 serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kekuatan dan kekakuan lentur sandwich menurut ASTM C393: peran parameter kunci $t_f \ll t_c$, $d_0 = t_c + t_f$, $M$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung jarak antar-pusat kulit $d_0 = t_c + t_f$ hingga Evaluasi defleksi lentur menggunakan kekakuan $D$.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa lupa mengecek apakah inti gagal geser atau hancur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam standar ASTM C393, $h = t_c + 2t_f$ adalah ketebalan total panel sandwich, $d_0 = t_c + t_f$ adalah jarak antar-pusat kulit, $t_c$ tebal inti, $b$ lebar balok, dan $P$ beban total lentur; tegangan geser inti rata-rata adalah $\tau_c = \frac{P}{(h + t_c)b} = \frac{P}{2(t_c + t_f)b}$.</p>
+  <p>Pada balok sandwich tipis ($t_f \ll t_c$) dengan jarak antar-pusat kulit $d_0 = t_c + t_f$, kulit atas dan bawah memikul hampir seluruh momen lentur $M$ dengan tegangan normal kulit $\sigma_f = \frac{M}{t_f d_0 b}$, sedangkan kekakuan lentur efektif didekati oleh $D \approx \frac{E_f t_f d_0^2}{2}$ per satuan lebar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur tebal total $h$, tebal inti $t_c$, dan tebal kulit $t_f$ sebelum pengujian; 2. Hitung tegangan geser inti $\tau_c = \frac{P}{(h + t_c)b}$ (dengan $h = t_c + 2t_f$); 3. Bandingkan dengan batas kekuatan geser inti dari lembar data.</p>
+  <p>1. Hitung jarak antar-pusat kulit $d_0 = t_c + t_f$; 2. Tentukan momen lentur maksimum $M$ lalu hitung tegangan normal kulit $\sigma_f = \frac{M}{t_f d_0 b}$; 3. Evaluasi defleksi lentur menggunakan kekakuan $D$ (uji geser inti ASTM C393 dibahas khusus pada Bab 16B).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Balok sandwich lebar $b = 50\text{ mm}$ dengan $t_c = 20\text{ mm}$ dan $t_f = 1{,}0\text{ mm}$ ($h = 22\text{ mm}$) memikul $P = 2000\text{ N}$. Berapa $\tau_c$? <em>Kunci singkat:</em> $\tau_c = \frac{2000}{(22 + 20)\times 50} = \frac{2000}{2100} \approx 0{,}95\text{ MPa}$.</p>
+  <p>Balok sandwich lebar $b = 100\text{ mm}$, $t_c = 20\text{ mm}$, dan $t_f = 1{,}0\text{ mm}$ ($d_0 = 21\text{ mm}$) memikul momen $M = 210\text{ N}\cdot\text{m}$. Berapa tegangan normal pada kulit? <em>Kunci singkat:</em> $\sigma_f = \frac{210000}{1{,}0 \times 21 \times 100} = 100\text{ MPa}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian lentur empat titik bentang panjang.</p>
@@ -753,7 +753,7 @@
   <p>Pembaca mampu membandingkan massa pelat padat CFRP vs panel sandwich berkekakuan lentur setara.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengaruh rasio kekakuan lentur terhadap bobot serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengaruh rasio kekakuan lentur terhadap bobot: peran parameter kunci $d$, $I \propto d^2$, $20$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung kekakuan lentur target $D_{\text{target}}$ hingga Periksa batas ketebalan ruang instalasi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memilih sandwich tanpa memeriksa apakah area tersebut rawan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambah jarak $d$ meningkatkan $I \propto d^2$, sehingga pelat sandwich sering hanya berbobot $20$–$35\%$ dari pelat monolitik berkekakuan sama.</p>
@@ -768,7 +768,7 @@
   <p>Tidak mencakup optimasi tebal inti menggunakan perangkat lunak CAE.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kekuatan dan kekakuan lentur sandwich menurut ASTM C393</em>, subbab ini menjadi fondasi langsung untuk <em>Lapisan perekat film (adhesive film) kulit-inti</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kekuatan dan kekakuan lentur sandwich menurut ASTM C393</em>, subbab ini menjadi fondasi langsung untuk <em>Lapisan perekat film (adhesive film) kulit-inti</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih sandwich tanpa memeriksa apakah area tersebut rawan penyok akibat beban titik tajam.</p>
@@ -785,7 +785,7 @@
   <p>Pembaca mampu memilih perekat film terukur untuk menghasilkan fillet kuat pada dinding sel honeycomb.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep lapisan perekat film (adhesive film) kulit-inti serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Lapisan perekat film (adhesive film) kulit-inti: peran parameter kunci 150–300 g terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan perekat film berbobot gramasi sesuai hingga Hindari tekanan autoklaf terlalu tinggi yang.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa hanya mengandalkan sisa resin tipis dari prepreg tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Perekat film (mis. 150–300 gsm) meleleh membentuk fillet melengkung di ujung sel sarang lebah untuk memperluas bidang rekat.</p>
@@ -800,7 +800,7 @@
   <p>Tidak membahas kimia perekat film epoksi terbusa (foaming adhesive).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengaruh rasio kekakuan lentur terhadap bobot</em>, subbab ini menjadi fondasi langsung untuk <em>Penutupan tepi (edge closeout) dan sisipan titik baut</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengaruh rasio kekakuan lentur terhadap bobot</em>, subbab ini menjadi fondasi langsung untuk <em>Penutupan tepi (edge closeout) dan sisipan titik baut</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mengandalkan sisa resin tipis dari prepreg tanpa perekat film sehingga kulit mudah mengelupas (disbond).</p>
@@ -817,7 +817,7 @@
   <p>Pembaca mampu mencegah hancurnya inti ringan saat baut dikencangkan atau kelembapan masuk ke sel inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penutupan tepi (edge closeout) dan sisipan titik baut serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penutupan tepi (edge closeout) dan sisipan titik baut: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Sisipkan blok padat/potting epoksi pada lokasi hingga Pastikan transisi ramp kulit mulus tanpa.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membiarkan tepi panel sandwich honeycomb aluminium terbuka di.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Inti busa/honeycomb tidak kuat menahan gaya jepit baut; area baut wajib diganti dengan solid laminate (ramp down) atau potting epoksi padat.</p>
@@ -826,13 +826,13 @@
   <p>1. Sisipkan blok padat/potting epoksi pada lokasi baut atau engsel; 2. Tutup seluruh tepi terbuka panel sandwich agar air/uap tidak masuk; 3. Pastikan transisi ramp kulit mulus tanpa konsentrasi tegangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa mengencangkan baut M8 langsung menembus panel sandwich berinti busa $60\ \text{kg/m}^3$ pasti gagal? <em>Kunci singkat:</em> Busa langsung remuk tertekan gaya jepit baut sehingga tegangan pratarik hilang dan kulit retak.</p>
+  <p>Baut M8 menghasilkan gaya jepit $F = 4000\text{ N}$ melalui ring berluas efektif $A = 200\text{ mm}^2$. Jika kuat tekan inti busa $60\text{ kg/m}^3$ hanya $0{,}8\text{ MPa}$, berapa tekanan kontak yang terjadi? <em>Kunci singkat:</em> $p = 4000/200 = 20\text{ MPa}$ ($25$ kali melampaui kuat tekan busa, wajib memakai potting atau insert padat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manufaktur sisipan potting aluminium khusus pesawat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Lapisan perekat film (adhesive film) kulit-inti</em>, subbab ini menjadi fondasi langsung untuk <em>Inti honeycomb aluminium dan aramid (Nomex)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Lapisan perekat film (adhesive film) kulit-inti</em>, subbab ini menjadi fondasi langsung untuk <em>Inti honeycomb aluminium dan aramid (Nomex)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan tepi panel sandwich honeycomb aluminium terbuka di area hujan luar ruangan.</p>
@@ -856,7 +856,7 @@
   <p>Pembaca mampu membandingkan sifat mekanik, massa, ketahanan korosi, dan harga kedua inti sarang lebah utama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep inti honeycomb aluminium dan aramid (nomex) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Inti honeycomb aluminium dan aramid (Nomex): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih Nomex untuk badan pesawat/balap CFRP hingga Periksa arah pita (ribbon L vs.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menempelkan kulit CFRP langsung ke honeycomb aluminium tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Nomex (kertas aramid berlapis resin fenolik) sangat ringan, tahan korosi/getaran, dan isolator listrik; aluminium lebih kaku dan menghantar panas tetapi rentan korosi di dekat CFRP.</p>
@@ -871,7 +871,7 @@
   <p>Tidak membahas inti honeycomb baja tahan karat brazed untuk suhu ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penutupan tepi (edge closeout) dan sisipan titik baut</em>, subbab ini menjadi fondasi langsung untuk <em>Inti busa polimer: PVC, PET, PMI, dan PU</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penutupan tepi (edge closeout) dan sisipan titik baut</em>, subbab ini menjadi fondasi langsung untuk <em>Inti busa polimer: PVC, PET, PMI, dan PU</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempelkan kulit CFRP langsung ke honeycomb aluminium tanpa barrier glass scrim sehingga inti hancur terkorosi.</p>
@@ -888,7 +888,7 @@
   <p>Pembaca mampu memilih inti sel tertutup tahan air untuk lambung kapal, turbin angin, dan otomotif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep inti busa polimer: pvc, pet, pmi, dan pu serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Inti busa polimer: PVC, PET, PMI, dan PU: peran parameter kunci $180^\circ\text{C}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pastikan suhu curing resin tidak melebihi hingga Sesuaikan kerapatan busa ($60$–$200\ \text{kg/m}^3$) dengan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memakai busa polystyrene (styrofoam) bersama resin poliester berstirena.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>PVC cross-linked (serbaguna, tahan stirena), PET (daur ulang, ekonomis), PMI/Rohacell (tahan suhu curing autoklaf tinggi $180^\circ\text{C}$), PU (murah, rapuh).</p>
@@ -897,13 +897,13 @@
   <p>1. Pastikan suhu curing resin tidak melebihi batas suhu distorsi termal busa; 2. Pilih busa sel tertutup agar tidak menyerap air bila kulit retak; 3. Sesuaikan kerapatan busa ($60$–$200\ \text{kg/m}^3$) dengan kuat geser target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apakah busa PVC standar (tahan suhu $\sim 80^\circ\text{C}$) aman digunakan bersama prepreg epoksi autoklaf yang di-cure pada $180^\circ\text{C}$? <em>Kunci singkat:</em> Tidak; busa PVC akan meleleh dan mengempis. Wajib gunakan inti PMI (Rohacell) atau Nomex honeycomb.</p>
+  <p>Suhu curing prepreg adalah $180^\circ\text{C}$. Busa PVC memiliki batas distorsi termal $80^\circ\text{C}$, sedangkan busa PMI tahan hingga $190^\circ\text{C}$. Berapa margin suhu masing-masing inti terhadap curing? <em>Kunci singkat:</em> PVC defisit $-100^\circ\text{C}$ (runtuh), PMI surplus $+10^\circ\text{C}$ (aman).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas busa sintaktik laut dalam bertekanan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Inti honeycomb aluminium dan aramid (Nomex)</em>, subbab ini menjadi fondasi langsung untuk <em>Tekanan remuk (crush strength) inti saat curing</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Inti honeycomb aluminium dan aramid (Nomex)</em>, subbab ini menjadi fondasi langsung untuk <em>Tekanan remuk (crush strength) inti saat curing</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai busa polystyrene (styrofoam) bersama resin poliester berstirena sehingga busa langsung larut hilang.</p>
@@ -920,7 +920,7 @@
   <p>Pembaca mampu memastikan tekanan vakum/autoklaf tidak melebihi kekuatan tekan stabilisasi inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep tekanan remuk (crush strength) inti saat curing serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Tekanan remuk (crush strength) inti saat curing: peran parameter kunci $P_{\text{cure}}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Bandingkan kekuatan tekan inti pada suhu hingga Terapkan margin aman minimal $1{,}5$ terhadap.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengecek kuat tekan inti hanya pada suhu ruang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada tahap curing, inti menerima tekanan merata $P_{\text{cure}}$; di sisi miring, inti tanpa bevel juga menerima komponen geser yang dapat meremukkannya.</p>
@@ -935,7 +935,7 @@
   <p>Tidak membahas proses termoforming inti busa lengkung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Inti busa polimer: PVC, PET, PMI, dan PU</em>, subbab ini menjadi fondasi langsung untuk <em>Kayu balsa end-grain sebagai inti alami ekonomis</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Inti busa polimer: PVC, PET, PMI, dan PU</em>, subbab ini menjadi fondasi langsung untuk <em>Kayu balsa end-grain sebagai inti alami ekonomis</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengecek kuat tekan inti hanya pada suhu ruang $25^\circ\text{C}$ sebelum masuk ke autoklaf panas.</p>
@@ -952,7 +952,7 @@
   <p>Pembaca mampu memanfaatkan rasio kekuatan tekan/berat tinggi balsa pada bilah turbin dan kapal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kayu balsa end-grain sebagai inti alami ekonomis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kayu balsa end-grain sebagai inti alami ekonomis: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Segel pori permukaan kayu balsa agar hingga Gunakan blok scrim-backed balsa untuk area.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memasang balsa end-grain tanpa isolasi di area lubang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Balsa yang disusun end-grain (serat tegak lurus kulit) memiliki kekuatan tekan sangat tinggi dan biaya rendah dibanding busa padat.</p>
@@ -984,7 +984,7 @@
   <p>Pembaca mampu membandingkan laju penyerapan air antara inti sel terbuka dan sel tertutup serta mendeteksi inti basah lewat uji massa.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penyerapan air dan bahaya pembekuan (freeze-thaw) inti serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penyerapan air dan bahaya pembekuan (freeze-thaw) inti: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Timbang massa kering awal panel ($m_0$) hingga Hitung persen serapan massa.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menulis volume air dalam satuan luas atau menganggap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Inti sel terbuka (seperti honeycomb tanpa segel atau busa retikulasi) dapat menyerap kelembapan signifikan hingga menaikkan bobot panel, sedangkan inti sel tertutup (closed-cell foam) menahan ingress air jauh lebih baik.</p>
@@ -999,7 +999,7 @@
   <p>Mekanisme ekspansi air membeku ($+9\%$) dan siklus freeze-thaw dibahas khusus pada Bab 13C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kayu balsa end-grain sebagai inti alami ekonomis</em>, subbab ini menjadi fondasi langsung untuk <em>Geser inti (core shear) dan crimping</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kayu balsa end-grain sebagai inti alami ekonomis</em>, subbab ini menjadi fondasi langsung untuk <em>Geser inti (core shear) dan crimping</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis volume air dalam satuan luas atau menganggap inti busa sel terbuka tahan rendam seperti busa sel tertutup.</p>
@@ -1023,7 +1023,7 @@
   <p>Pembaca mampu mengidentifikasi keruntuhan diagonal inti akibat beban geser melintang melampaui batas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep geser inti (core shear) dan crimping serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Geser inti (core shear) dan crimping: peran parameter kunci $45^\circ$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung tegangan geser maksimum hingga Naikkan kerapatan inti atau sisipkan strip.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengecek kekuatan inti hanya di tengah bentang (momen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Geser inti memicu retak diagonal $45^\circ$; crimping adalah pergeseran lokal pendek satu kulit terhadap kulit lain di atas inti lunak.</p>
@@ -1038,7 +1038,7 @@
   <p>Tidak membahas analisis stabilitas pelat sandwich ortotropik non-linier.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penyerapan air dan bahaya pembekuan (freeze-thaw) inti</em>, subbab ini menjadi fondasi langsung untuk <em>Kerutan kulit tekan (face wrinkling) dan dimpling</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penyerapan air dan bahaya pembekuan (freeze-thaw) inti</em>, subbab ini menjadi fondasi langsung untuk <em>Kerutan kulit tekan (face wrinkling) dan dimpling</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengecek kekuatan inti hanya di tengah bentang (momen puncak) sambil melupakan geser puncak di dekat tumpuan.</p>
@@ -1055,7 +1055,7 @@
   <p>Pembaca mampu menghitung tegangan kritis tekuk lokal kulit tipis di atas fondasi elastis inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kerutan kulit tekan (face wrinkling) dan dimpling serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kerutan kulit tekan (face wrinkling) dan dimpling: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Perkirakan tegangan kritis wrinkling hingga Jaga ikatan perekat kulit-inti bebas cacat.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menipiskan kulit hingga 1 ply tunggal di atas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Wrinkling terjadi ketika kulit tertekan melengkung bergelombang bersama inti; dimpling terjadi saat kulit menekuk masuk ke rongga sel honeycomb lebar.</p>
@@ -1070,7 +1070,7 @@
   <p>Tidak membahas penurunan persamaan gelombang sinus Euler-Hoff penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Geser inti (core shear) dan crimping</em>, subbab ini menjadi fondasi langsung untuk <em>Lekukan lokal (local indentation) dan impak benda jatuh</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Geser inti (core shear) dan crimping</em>, subbab ini menjadi fondasi langsung untuk <em>Lekukan lokal (local indentation) dan impak benda jatuh</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menipiskan kulit hingga 1 ply tunggal di atas sel honeycomb berdiameter lebar hingga melesak dimpling.</p>
@@ -1087,7 +1087,7 @@
   <p>Pembaca mampu melindungi panel sandwich dari beban titik tajam seperti tumit sepatu atau alat jatuh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep lekukan lokal (local indentation) dan impak benda jatuh serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Lekukan lokal (local indentation) dan impak benda jatuh: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tambahkan ketebalan kulit sisi atas (sisi hingga Hindari tumpuan tajam tanpa pelat penyebar.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa merancang lantai sandwich hanya dengan beban merata $\text{kg/m}^2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kulit tipis sangat rentan ditembus atau penyok lokal yang mematahkan dinding sel inti tepat di bawah titik beban.</p>
@@ -1102,7 +1102,7 @@
   <p>Tidak mencakup pengujian impak energi rendah khusus ASTM D7766.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kerutan kulit tekan (face wrinkling) dan dimpling</em>, subbab ini menjadi fondasi langsung untuk <em>Disbond kulit-inti dan perambatan lepuh</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kerutan kulit tekan (face wrinkling) dan dimpling</em>, subbab ini menjadi fondasi langsung untuk <em>Disbond kulit-inti dan perambatan lepuh</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merancang lantai sandwich hanya dengan beban merata $\text{kg/m}^2$ tanpa menguji beban titik kaki orang/roda troli.</p>
@@ -1119,7 +1119,7 @@
   <p>Pembaca mampu memahami bahaya area terkelupas tersembunyi yang memicu tekuk dini kulit tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep disbond kulit-inti dan perambatan lepuh serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Disbond kulit-inti dan perambatan lepuh: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Cek kekedapan permukaan dan ketepatan gramasi hingga Evaluasi perbaikan segera untuk disbond melebihi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengabaikan bunyi kosong (hollow tap) kecil saat inspeksi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Begitu perekat antara kulit dan inti terlepas di suatu area, kulit tipis kehilangan penopang dan mudah menekuk seperti pelat sangat tipis.</p>
@@ -1128,13 +1128,13 @@
   <p>1. Cek kekedapan permukaan dan ketepatan gramasi perekat film; 2. Inspeksi ketuk/ultrasonik pada panel pasca-curing; 3. Evaluasi perbaikan segera untuk disbond melebihi batas ukuran izin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika area disbond seluas $50$ mm diameter berada pada zona tekan tinggi, mengapa kekuatan tekan panel jatuh drastis? <em>Kunci singkat:</em> Kulit kehilangan fondasi elastis inti sehingga langsung menekuk keluar (local buckling) pada tegangan jauh di bawah kuat bahan.</p>
+  <p>Sebuah disbond kulit-inti membentuk panjang tak tertopang $L_d = 50\text{ mm}$ dibandingkan lebar sel sehat $L_s = 5\text{ mm}$. Karena beban tekuk kritis Euler berbanding terbalik dengan $L^2$, berapa faktor penurunan beban tekuk kulit? <em>Kunci singkat:</em> $(50/5)^2 = 100$ kali lebih mudah menekuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode NDT termografi aktif penuh (Buku 49).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Lekukan lokal (local indentation) dan impak benda jatuh</em>, subbab ini menjadi fondasi langsung untuk <em>Kriteria evaluasi batas kerusakan izin (allowable damage)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Lekukan lokal (local indentation) dan impak benda jatuh</em>, subbab ini menjadi fondasi langsung untuk <em>Kriteria evaluasi batas kerusakan izin (allowable damage)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan bunyi kosong (hollow tap) kecil saat inspeksi akhir panel baru.</p>
@@ -1151,7 +1151,7 @@
   <p>Pembaca mampu memisahkan cacat kosmetik kecil dari cacat struktural yang wajib diperbaiki atau dibuang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kriteria evaluasi batas kerusakan izin (allowable damage) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kriteria evaluasi batas kerusakan izin (allowable damage): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Ukur diameter, kedalaman, dan lokasi kerusakan hingga Catat setiap perbaikan agar tidak menumpuk.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membiarkan retak tembus pada zona engsel utama tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panduan perbaikan mengelompokkan kerusakan ke dalam: (1) Negligible (hanya segel cat), (2) Repairable (scarf/potting), dan (3) Scrap/ganti panel.</p>
@@ -1160,13 +1160,13 @@
   <p>1. Ukur diameter, kedalaman, dan lokasi kerusakan (area tumpuan vs tengah); 2. Bandingkan terhadap peta batas kerusakan izin gambar desain; 3. Catat setiap perbaikan agar tidak menumpuk di area sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah lekukan dangkal berdiameter 8 mm muncul di tengah panel non-struktural pintu kabin, tanpa menembus kulit. Kategori mana yang paling wajar? <em>Kunci singkat:</em> Negligible/cosmetic repair (isi resin penutup bila perlu untuk cegah air masuk).</p>
+  <p>Sebuah zona panel memiliki luas $4000\text{ cm}^2$ dengan batas kerusakan izin maksimum $1{,}5\%$ luas zona. Jika terdeteksi lekukan berdiameter $8\text{ cm}$ ($A = \pi \times 4^2 \approx 50{,}3\text{ cm}^2$), apakah masih dalam batas? <em>Kunci singkat:</em> Batas $60\text{ cm}^2$; $50{,}3 \le 60\text{ cm}^2$ sehingga masih lolos batas repair lokal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup prosedur sertifikasi Structural Repair Manual (SRM) penerbangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Disbond kulit-inti dan perambatan lepuh</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian ketuk koin (coin tap test) dan tap hammer</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Disbond kulit-inti dan perambatan lepuh</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian ketuk koin (coin tap test) dan tap hammer</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan retak tembus pada zona engsel utama tanpa kajian teknis.</p>
@@ -1190,7 +1190,7 @@
   <p>Pembaca mampu menggunakan perbedaan nada akustik sederhana untuk memetakan area kosong atau delaminasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengujian ketuk koin (coin tap test) dan tap hammer serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengujian ketuk koin (coin tap test) dan tap hammer: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan koin logam tebal atau tap hingga Tandai perubahan nada menggunakan spidol untuk.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa melakukan tap test di ruang mesin yang sangat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panel sehat berbunyi nyaring tinggi (stiff); area delaminasi/disbond berbunyi rendah tumpul (dead/hollow) karena kekakuan lokal turun drastis.</p>
@@ -1199,13 +1199,13 @@
   <p>1. Gunakan koin logam tebal atau tap hammer ringan terkalibrasi; 2. Ketuk berpola grid rapat (tiap 20–25 mm) dengan tenaga seragam; 3. Tandai perubahan nada menggunakan spidol untuk pemetaan luas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengapa pengujian ketuk koin menjadi kurang peka pada kulit CFRP yang sangat tebal (mis. $>5$ mm)? <em>Kunci singkat:</em> Kekakuan lentur lokal kulit tebal tetap tinggi di atas cacat dalam sehingga perbedaan nada bunyi semakin samar.</p>
+  <p>Panel berukuran $1{,}0\text{ m} \times 0{,}5\text{ m}$ ($1000\text{ mm} \times 500\text{ mm}$) diketuk memakai grid $25\text{ mm}$. Berapa jumlah titik uji dan estimasi waktu bila tiap titik butuh $0{,}5\text{ detik}$? <em>Kunci singkat:</em> $(40+1)\times(20+1) = 861$ titik; waktu $\approx 430{,}5\text{ detik} \approx 7{,}2\text{ menit}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan NDT ultrasonik/radiografi penuh (Buku 49).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kriteria evaluasi batas kerusakan izin (allowable damage)</em>, subbab ini menjadi fondasi langsung untuk <em>Inspeksi visual pencahayaan miring dan ketebalan</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kriteria evaluasi batas kerusakan izin (allowable damage)</em>, subbab ini menjadi fondasi langsung untuk <em>Inspeksi visual pencahayaan miring dan ketebalan</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melakukan tap test di ruang mesin yang sangat bising sehingga perubahan nada halus tidak terdengar.</p>
@@ -1222,7 +1222,7 @@
   <p>Pembaca mampu mendeteksi kerutan serat, benjolan inti, dan bekas impak permukaan secara cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep inspeksi visual pencahayaan miring dan ketebalan serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Inspeksi visual pencahayaan miring dan ketebalan: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Arahkan senter LED sejajar hampir mendatar hingga Periksa ulang area yang mencurigakan menggunakan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengandalkan penglihatan tegak lurus di bawah lampu neon.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cahaya miring rendah (raking light) memperjelas bayangan penyok dangkal, print-through sel honeycomb, atau gelombang serat.</p>
@@ -1231,13 +1231,13 @@
   <p>1. Arahkan senter LED sejajar hampir mendatar dengan permukaan panel; 2. Tandai setiap anomali pantulan cahaya atau retak garis tipis; 3. Periksa ulang area yang mencurigakan menggunakan tap test.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila ditemukan bekas goresan cat disertai penyok dangkal $0{,}3$ mm pada kulit luar CFRP, apa langkah pemeriksaan selanjutnya? <em>Kunci singkat:</em> Wajib uji lanjut (tap test / ultrasonik) karena bisa jadi menyembunyikan BVID delaminasi lebih luas di bawahnya.</p>
+  <p>Lekukan permukaan sedalam $h = 0{,}3\text{ mm}$ disinari cahaya miring pada sudut elevasi $\theta = 10^\circ$ terhadap permukaan panel. Berapa panjang bayangan yang terbentuk? <em>Kunci singkat:</em> $L = h / \tan(10^\circ) = 0{,}3 / 0{,}176 \approx 1{,}70\text{ mm}$ ($5{,}7$ kali kedalaman cacat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas inspeksi borescope optik internal struktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengujian ketuk koin (coin tap test) dan tap hammer</em>, subbab ini menjadi fondasi langsung untuk <em>Pengenalan inspeksi ultrasonik dan termografi (rujuk Buku 49)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengujian ketuk koin (coin tap test) dan tap hammer</em>, subbab ini menjadi fondasi langsung untuk <em>Pengenalan inspeksi ultrasonik dan termografi (rujuk Buku 49)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan penglihatan tegak lurus di bawah lampu neon terang sehingga penyok halus terlewat.</p>
@@ -1254,7 +1254,7 @@
   <p>Pembaca mampu memilih metode NDT tingkat lanjut bila ketebalan kulit atau luas panel melampaui batas tap test.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengenalan inspeksi ultrasonik dan termografi (rujuk buku 49) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengenalan inspeksi ultrasonik dan termografi (rujuk Buku 49): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Rujuk ke prosedur NDT penuh di hingga Siapkan standar kalibrasi dengan cacat buatan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memakai pengujian ultrasonik standar dengan gel langsung ke.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ultrasonik A/C-scan unggul pada laminat padat; termografi inframerah aktif cepat memindai area luas kulit tipis sandwich; X-ray melihat air/kerusakan inti.</p>
@@ -1263,13 +1263,13 @@
   <p>1. Rujuk ke prosedur NDT penuh di Buku 49 untuk pelaksanaan teknis terakreditasi; 2. Tentukan cacat target (delaminasi vs air dalam sel vs disbond); 3. Siapkan standar kalibrasi dengan cacat buatan (reference standard).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk memindai cepat disbond dan air terperangkap pada kulit luar sayap sandwich seluas $20\ \text{m}^2$, metode NDT mana yang paling efisien sebagai skrining awal? <em>Kunci singkat:</em> Termografi inframerah aktif (memindai area luas cepat tanpa kontak).</p>
+  <p>Panel seluas $20\text{ m}^2$ dipindai dengan termografi inframerah berbingkai $0{,}5\text{ m}^2$ selama $5\text{ detik}$ per frame (abaikan tumpang tindih). Berapa total waktu pemindaian? <em>Kunci singkat:</em> $(20 / 0{,}5) \times 5 = 200\text{ detik} \approx 3{,}3\text{ menit}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>TIDAK membahas teori gelombang, transduser, dan sertifikasi NDT penuh (milik Buku 49).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Inspeksi visual pencahayaan miring dan ketebalan</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi kelembapan internal dan timbang massa ulang</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Inspeksi visual pencahayaan miring dan ketebalan</em>, subbab ini menjadi fondasi langsung untuk <em>Deteksi kelembapan internal dan timbang massa ulang</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai pengujian ultrasonik standar dengan gel langsung ke permukaan honeycomb terbuka yang menyerap cairan.</p>
@@ -1286,7 +1286,7 @@
   <p>Pembaca mampu membandingkan berat komponen saat baru vs setelah servis untuk mendeteksi masuknya air.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep deteksi kelembapan internal dan timbang massa ulang serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Deteksi kelembapan internal dan timbang massa ulang: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Timbang komponen setelah selesai diproduksi dan hingga Gunakan moisture meter dielektrik untuk melokalisasi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa tidak pernah mencatat massa baseline panel saat serah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kenaikan berat komponen yang signifikan pada panel sandwich tertutup mengindikasikan akumulasi air di dalam inti.</p>
@@ -1301,7 +1301,7 @@
   <p>Tidak mencakup pengujian radiografi neutron laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengenalan inspeksi ultrasonik dan termografi (rujuk Buku 49)</em>, subbab ini menjadi fondasi langsung untuk <em>Pemetaan dan dokumentasi peta cacat (defect mapping)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengenalan inspeksi ultrasonik dan termografi (rujuk Buku 49)</em>, subbab ini menjadi fondasi langsung untuk <em>Pemetaan dan dokumentasi peta cacat (defect mapping)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tidak pernah mencatat massa baseline panel saat serah terima baru.</p>
@@ -1318,7 +1318,7 @@
   <p>Pembaca mampu mencatat lokasi koordinat dan ukuran setiap temuan untuk analisis tren antar-inspeksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pemetaan dan dokumentasi peta cacat (defect mapping) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pemetaan dan dokumentasi peta cacat (defect mapping): peran parameter kunci $(x, y)$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tetapkan titik acuan $(0,0)$ yang jelas hingga Bandingkan peta terbaru terhadap peta inspeksi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa hanya menulis 'ada sedikit bunyi kosong' di laporan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta cacat menggambar grid $(x, y)$ pada panel sehingga insinyur dapat menilai apakah ukuran delaminasi bertambah setelah jam terbang/siklus beban.</p>
@@ -1333,7 +1333,7 @@
   <p>Tidak membahas sistem pelacakan inspeksi digital pesawat penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Deteksi kelembapan internal dan timbang massa ulang</em>, subbab ini menjadi fondasi langsung untuk <em>Struktur primer dan sekunder pesawat berbahan CFRP</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Deteksi kelembapan internal dan timbang massa ulang</em>, subbab ini menjadi fondasi langsung untuk <em>Struktur primer dan sekunder pesawat berbahan CFRP</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya menulis 'ada sedikit bunyi kosong' di laporan tanpa koordinat dan ukuran milimeter.</p>
@@ -1357,7 +1357,7 @@
   <p>Pembaca mampu memahami mengapa pesawat modern memakai komposit lebih dari 50% massa strukturnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep struktur primer dan sekunder pesawat berbahan cfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Struktur primer dan sekunder pesawat berbahan CFRP: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Bedakan struktur primer (sayap, fuselage, penahan hingga Gunakan autoklaf untuk mutu $V_v < 1\%$.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menyamakan standar kualitas fairing sekunder dengan spar sayap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penghematan bobot struktur memotong konsumsi bahan bakar dan memungkinkan tekanan kabin serta kelembapan lebih nyaman tanpa korosi logam.</p>
@@ -1366,13 +1366,13 @@
   <p>1. Bedakan struktur primer (sayap, fuselage, penahan beban utama) dari sekunder (fairing, pintu); 2. Terapkan syarat toleransi kerusakan (damage tolerance) dan BVID; 3. Gunakan autoklaf untuk mutu $V_v < 1\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika pengurangan massa struktur pesawat $1.000$ kg menghemat bahan bakar bernilai besar selama 25 tahun, mengapa pesawat modern rela memakai CFRP mahal meski biaya awalnya lebih tinggi? <em>Kunci singkat:</em> Penghematan bahan bakar dan perawatan korosi jauh melampaui selisih harga material awal.</p>
+  <p>Pengurangan massa struktur pesawat CFRP sebesar $1000\text{ kg}$ menghemat sekitar $120\text{ L}$ bahan bakar per tahun per kg bobot pada armada rute sibuk. Berapa estimasi penghematan per tahun? <em>Kunci singkat:</em> $1000 \times 120 = 120.000\text{ L/tahun}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup regulasi sertifikasi FAA AC 20-107B lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemetaan dan dokumentasi peta cacat (defect mapping)</em>, subbab ini menjadi fondasi langsung untuk <em>Monocoque CFRP dan zona serap energi otomotif</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemetaan dan dokumentasi peta cacat (defect mapping)</em>, subbab ini menjadi fondasi langsung untuk <em>Monocoque CFRP dan zona serap energi otomotif</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan standar kualitas fairing sekunder dengan spar sayap utama.</p>
@@ -1389,7 +1389,7 @@
   <p>Pembaca mampu memanfaatkan orientasi serat untuk merancang kokpit kaku dan zona tabrakan terkendali.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep monocoque cfrp dan zona serap energi otomotif serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Monocoque CFRP dan zona serap energi otomotif: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Rancang struktur sel keselamatan kaku untuk hingga Pertimbangkan biaya siklus produksi cepat (mis..</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuat struktur depan terlalu kaku tanpa pemicu hancur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk monocoque sandwich CFRP sangat kaku terhadap puntir (torsional stiffness); crush cone depan menyerap energi tabrakan secara progresif.</p>
@@ -1421,7 +1421,7 @@
   <p>Pembaca mampu mengevaluasi keuntungan inersia putar rendah dan frekuensi kritis tinggi poros CFRP.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep poros penggerak, pegas daun, dan pelek komposit serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Poros penggerak, pegas daun, dan pelek komposit: peran parameter kunci $E/\rho$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Susun lapisan $\pm 45^\circ$ dominan untuk hingga Lindungi permukaan luar dari kerikil jalanan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menaruh seluruh serat hanya pada $0^\circ$ pada poros.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Poros penggerak CFRP memungkinkan bentang lebih panjang tanpa bantalan tengah (center bearing) karena rasio $E/\rho$ tinggi menaikkan kecepatan kritis lentur.</p>
@@ -1430,7 +1430,7 @@
   <p>1. Susun lapisan $\pm 45^\circ$ dominan untuk torsi dan lapisan $0^\circ$ untuk kekakuan lentur; 2. Rancang sambungan logam-komposit ujung poros dengan teliti; 3. Lindungi permukaan luar dari kerikil jalanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengurangi inersia putar pelek dan poros mobil memangkas energi akselerasi putar yang jauh lebih terasa dibanding massa tak berputar. Mengapa? <em>Kunci singkat:</em> Massa berputar memiliki energi kinetik ganda (translasi + rotasi $\frac{1}{2}I\omega^2$).</p>
+  <p>Sebuah poros putar tabung CFRP bermassa $1{,}8\text{ kg}$ menggantikan poros baja $6{,}0\text{ kg}$ pada jari-jari rata-rata $r = 0{,}05\text{ m}$. Berapa penurunan momen inersia massa ($I = mr^2$)? <em>Kunci singkat:</em> Baja $0{,}015\text{ kg}\cdot\text{m}^2$ turun menjadi CFRP $0{,}0045\text{ kg}\cdot\text{m}^2$ (hemat $70\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manufaktur filament winding poros torsi penuh.</p>
@@ -1453,7 +1453,7 @@
   <p>Pembaca mampu menyesuaikan kekakuan lentur rangka sepeda, raket, dan kaki palsu lewat orientasi ply.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep peralatan olahraga presisi dan prostetik karbon serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Peralatan olahraga presisi dan prostetik karbon: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih variasi modulus serat untuk menyetel hingga Gunakan cetakan internal bladder molding untuk.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menekan sekrup pengunci sadel atau stang karbon melebihi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bilah kaki prostetik (running blade) memanfaatkan sifat elastis linier tinggi CFRP untuk menyimpan dan melepaskan energi langkah.</p>
@@ -1485,7 +1485,7 @@
   <p>Pembaca mampu menghubungkan manfaat bobot ringan, insulasi termal, dan akustik pada kereta dan kapal cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep ringkasan aplikasi struktur sandwich pada transportasi cepat serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Ringkasan aplikasi struktur sandwich pada transportasi cepat: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Evaluasi sifat tahan api dan asap hingga Lindungi lantai dari beban titik dan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memakai inti busa mudah terbakar beracun pada interior.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panel sandwich dipakai luas untuk lantai kereta cepat, dinding kabin, sekat kapal feri cepat, dan badan drone/UAV.</p>
@@ -1500,7 +1500,7 @@
   <p>Tidak membahas regulasi pengujian api EN 45545 penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peralatan olahraga presisi dan prostetik karbon</em>, subbab ini menjadi fondasi langsung untuk <em>Orientasi serat 0°, ±45°, dan 90° dalam quasi-isotropic</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Peralatan olahraga presisi dan prostetik karbon</em>, subbab ini menjadi fondasi langsung untuk <em>Orientasi serat 0°, ±45°, dan 90° dalam quasi-isotropic</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai inti busa mudah terbakar beracun pada interior kereta api atau pesawat penumpang.</p>
@@ -1524,7 +1524,7 @@
   <p>Pembaca mampu memahami peran tiap sudut serat terhadap beban tarik, geser, dan tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep orientasi serat 0°, ±45°, dan 90° dalam quasi-isotropic serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Orientasi serat 0°, ±45°, dan 90° dalam quasi-isotropic: peran parameter kunci $[0/\pm 45/90]_s$, $0^\circ$, $\pm 45^\circ$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tentukan proporsi arah beban utama sebelum hingga Verifikasi kesimetrisan tumpukan terhadap bidang tengah.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan 100% serat $0^\circ$ pada panel beralur beban.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tumpukan kuasi-isotropik seperti $[0/\pm 45/90]_s$ memberikan kekakuan dalam-bidang yang seragam ke segala arah, dengan serat $0^\circ$ menahan beban aksial, $\pm 45^\circ$ menahan geser, dan $90^\circ$ menahan beban melintang.</p>
@@ -1556,7 +1556,7 @@
   <p>Pembaca mampu menjelaskan efek kopling ekstensi-lentur $[B]=0$ pada panel datar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep mengapa simetri mencegah pelengkungan termal pasca-curing serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Mengapa simetri mencegah pelengkungan termal pasca-curing: peran parameter kunci $[B]$, $180^\circ\text{C}$, $25^\circ\text{C}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Susun urutan sudut cermin dari atas hingga Tandai kode $[0/90]_s$ secara eksplisit pada.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuat panel asimetris $[0_4/90_4]$ untuk kulit pesawat datar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Laminat simetris memiliki susunan lapis atas dan bawah identik terhadap bidang tengah sehingga matriks kopling $[B]$ bernilai nol dan panel tidak melengkung (warping) saat mendingin dari suhu curing $180^\circ\text{C}$ ke $25^\circ\text{C}$.</p>
@@ -1588,7 +1588,7 @@
   <p>Pembaca mampu mencegah punter (twist) saat panel menerima beban tarik murni.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep keseimbangan (balance) untuk menghilangkan kopling tarik-geser serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Keseimbangan (balance) untuk menghilangkan kopling tarik-geser: peran parameter kunci $+\theta$, $-\theta$, $A_{16}, A_{26}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pasangkan setiap lapis $+45^\circ$ dengan lapis hingga Hindari pasangan tak imbang kecuali memang.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengabaikan tanda positif dan negatif sudut serat saat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Laminat seimbang mengandung pasangan lapis $+\theta$ dan $-\theta$ dalam jumlah serta ketebalan sama sehingga suku kopling ekstensi-geser ($A_{16}, A_{26}$) bernilai nol.</p>
@@ -1603,7 +1603,7 @@
   <p>Tidak membahas aeroelastic tailoring pada sayap komposit maju.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Mengapa simetri mencegah pelengkungan termal pasca-curing</em>, subbab ini menjadi fondasi langsung untuk <em>Teknik ply drop-off untuk peralihan ketebalan mulus</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Mengapa simetri mencegah pelengkungan termal pasca-curing</em>, subbab ini menjadi fondasi langsung untuk <em>Teknik ply drop-off untuk peralihan ketebalan mulus</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan tanda positif dan negatif sudut serat saat pemotongan pola prepreg di ruang bersih.</p>
@@ -1620,7 +1620,7 @@
   <p>Pembaca mampu mengurangi konsentrasi tegangan geser interlaminar pada daerah transisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep teknik ply drop-off untuk peralihan ketebalan mulus serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Teknik ply drop-off untuk peralihan ketebalan mulus: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Hentikan lapis internal terlebih dahulu bukan hingga Hindari memotong dua lapis bertetangga di.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menghentikan seluruh lapis tambahan sekaligus di satu garis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengurangan ketebalan panel dilakukan bertahap menggunakan kemiringan (ramp ratio) tipikal 1:20 hingga 1:30 sambil mempertahankan sedikitnya satu lapis penutup kontinu di permukaan luar.</p>
@@ -1635,7 +1635,7 @@
   <p>Tidak mengkaji analisis elemen hingga 3D pada tepi bebas (free-edge effect).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Keseimbangan (balance) untuk menghilangkan kopling tarik-geser</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh urutan tumpukan terhadap kekuatan lentur</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Keseimbangan (balance) untuk menghilangkan kopling tarik-geser</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh urutan tumpukan terhadap kekuatan lentur</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghentikan seluruh lapis tambahan sekaligus di satu garis sehingga timbul lonjakan tegangan dan delaminasi dini.</p>
@@ -1652,7 +1652,7 @@
   <p>Pembaca mampu memaksimalkan momen inersia efektif lapis $0^\circ$ pada beban tekuk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengaruh urutan tumpukan terhadap kekuatan lentur serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengaruh urutan tumpukan terhadap kekuatan lentur: peran parameter kunci $[A]$, $0^\circ$, $D_{11}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Letakkan lapis $0^\circ$ di zona luar hingga Uji keduanya dengan perbandingan nilai $D_{11}$.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menukar urutan $[0/\pm 45]_s$ menjadi $[\pm 45/0]_s$ dengan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Walaupun dua laminat simetris punya matriks $[A]$ sama, meletakkan lapis $0^\circ$ lebih jauh dari sumbu netral meningkatkan kontribusinya terhadap kekakuan lentur $D_{11}$ secara kuadratik terhadap jarak $z$ ($t \cdot z^2$, sementara tebal total pelat homogen berperan kubik $h^3/12$).</p>
@@ -1691,7 +1691,7 @@
   <p>Pembaca mampu meningkatkan energi permukaan sebelum aplikasi perekat epoksi struktural.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep persiapan permukaan peel ply dan abrasi terkendali serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Persiapan permukaan peel ply dan abrasi terkendali: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Kelupas peel ply tepat sebelum perekatan hingga Gunakan sarung tangan nitril bebas silikon.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menyentuh area siap rekat dengan tangan telanjang atau.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lapisan peel ply (kain pengelupas) menghasilkan tekstur mikro kasar seragam serta melindungi area rekat dari kontaminasi minyak sebelum perekat diaplikasikan.</p>
@@ -1706,7 +1706,7 @@
   <p>Tidak membahas perlakuan plasma atmosferik skala lini otomotif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengaruh urutan tumpukan terhadap kekuatan lentur</em>, subbab ini menjadi fondasi langsung untuk <em>Sambungan single-lap, double-lap, dan scarf joint</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengaruh urutan tumpukan terhadap kekuatan lentur</em>, subbab ini menjadi fondasi langsung untuk <em>Sambungan single-lap, double-lap, dan scarf joint</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyentuh area siap rekat dengan tangan telanjang atau mengelap dengan pelarut berminyak.</p>
@@ -1723,7 +1723,7 @@
   <p>Pembaca mampu memilih geometri sambungan adhesif sesuai tingkat beban kupas (peel).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep sambungan single-lap, double-lap, dan scarf joint serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Sambungan single-lap, double-lap, dan scarf joint: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih single-lap hanya untuk beban geser hingga Terapkan scarf joint (rasio 1:20–1:30) untuk.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengganti sambungan scarf pada kulit sayap utama dengan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sambungan single-lap mengalami momen eksentris yang memicu tegangan kupas pada ujung ikatan, sedangkan double-lap dan scarf joint menyalurkan beban geser jauh lebih merata.</p>
@@ -1738,7 +1738,7 @@
   <p>Tidak mencakup pemodelan kohesif (CZM) pada perangkat lunak elemen hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Persiapan permukaan peel ply dan abrasi terkendali</em>, subbab ini menjadi fondasi langsung untuk <em>Kontrol ketebalan bondline dengan manik kaca (glass beads)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Persiapan permukaan peel ply dan abrasi terkendali</em>, subbab ini menjadi fondasi langsung untuk <em>Kontrol ketebalan bondline dengan manik kaca (glass beads)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengganti sambungan scarf pada kulit sayap utama dengan sambungan tumpang tindih tebal yang menciptakan eksentrisitas beban.</p>
@@ -1755,7 +1755,7 @@
   <p>Pembaca mampu menjaga kinerja geser perekat epoksi film maupun pasta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep kontrol ketebalan bondline dengan manik kaca (glass beads) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Kontrol ketebalan bondline dengan manik kaca (glass beads): peran parameter kunci $0{,}10$, $0{,}25\text{ mm}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih perekat yang mengandung spacer beads hingga Ukur ketebalan garis rekat menggunakan mikroskop.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menjepit sambungan dengan klem paksa tanpa spacer sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Perekat struktural mencapai kekuatan geser optimum pada ketebalan bondline tipis seragam sekitar $0{,}10$–$0{,}25\text{ mm}$; terlalu tipis menyebabkan adhesive starvation sedangkan terlalu tebal meningkatkan risiko void.</p>
@@ -1787,7 +1787,7 @@
   <p>Pembaca mampu mendiagnosis akar masalah saat spesimen uji geser gagal di bawah target.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep perbedaan kegagalan kohesif dan kegagalan adhesif serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Perbedaan kegagalan kohesif dan kegagalan adhesif: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Amati kedua sisi patahan di bawah hingga Hentikan produksi bila kegagalan adhesif melebihi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menyalahkan mutu perekat ketika patahan memperlihatkan permukaan komposit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kegagalan kohesif meninggalkan lapisan perekat di kedua permukaan substrat dan menandakan persiapan permukaan berhasil, sedangkan kegagalan adhesif lepas bersih di antarmuka pertanda kontaminasi.</p>
@@ -1802,7 +1802,7 @@
   <p>Tidak membahas spektroskopi XPS untuk mengidentifikasi residu silikon atomik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kontrol ketebalan bondline dengan manik kaca (glass beads)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian lap-shear dan jaminan mutu kupon saksi</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Kontrol ketebalan bondline dengan manik kaca (glass beads)</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian lap-shear dan jaminan mutu kupon saksi</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan mutu perekat ketika patahan memperlihatkan permukaan komposit yang mulus mengilap tanpa sisa perekat.</p>
@@ -1819,7 +1819,7 @@
   <p>Pembaca mampu memverifikasi kekuatan sambungan produksi tanpa merusak komponen asli.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengujian lap-shear dan jaminan mutu kupon saksi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengujian lap-shear dan jaminan mutu kupon saksi: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tempatkan kupon saksi berdampingan di dalam hingga Bandingkan nilai tegangan rata-rata dengan batas.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menguji kupon yang dicuring terpisah di luar autoklaf.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kupon uji (traveler coupon) dibuat bersama komponen asli dengan siklus permukaan dan suhu curing sama, lalu ditarik pada mesin uji universal untuk mencatat tegangan geser rata-rata.</p>
@@ -1858,7 +1858,7 @@
   <p>Pembaca mampu memahami mengapa komposit getas lebih sensitif terhadap lubang dibanding logam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep konsentrasi tegangan di sekitar lubang bor cfrp/gfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Konsentrasi tegangan di sekitar lubang bor CFRP/GFRP: peran parameter kunci $K_t$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tambahkan bantalan penguat lokal (pad-up) dengan hingga Hindari pengeboran tumpang tindih terlalu rapat.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengebor lubang baut dekat tepi pelat memakai aturan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tanpa kemampuan luluh plastis yang besar, faktor konsentrasi tegangan $K_t$ di tepi lubang komposit tidak banyak mereda sebelum serat putus secara tiba-tiba.</p>
@@ -1873,7 +1873,7 @@
   <p>Tidak mengkaji metode lubang ekspansi dingin (cold expansion) pada logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengujian lap-shear dan jaminan mutu kupon saksi</em>, subbab ini menjadi fondasi langsung untuk <em>Modus kegagalan net-tension, bearing, dan shear-out</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengujian lap-shear dan jaminan mutu kupon saksi</em>, subbab ini menjadi fondasi langsung untuk <em>Modus kegagalan net-tension, bearing, dan shear-out</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengebor lubang baut dekat tepi pelat memakai aturan pelat baja ($e/d = 1{,}5$) sehingga terjadi sobekan shear-out.</p>
@@ -1890,7 +1890,7 @@
   <p>Pembaca mampu mengenali mode gagal yang aman dan bertahap pada sambungan baut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep modus kegagalan net-tension, bearing, dan shear-out serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Modus kegagalan net-tension, bearing, dan shear-out: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Rancang geometri agar mode bearing tercapai hingga Evaluasi hasil uji bearing untuk melihat.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memperkecil lebar pelat demi menghemat massa hingga sambungan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mode bearing (penghancuran lokal dinding lubang) bersifat progresif dan dapat dideteksi sebelum runtuh total, sedangkan net-tension dan shear-out bersifat getas mendadak.</p>
@@ -1905,7 +1905,7 @@
   <p>Tidak mencakup pemodelan kerusakan progresif tiga dimensi pada pin-joint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Konsentrasi tegangan di sekitar lubang bor CFRP/GFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Pencegahan korosi galvanik antara serat karbon dan baut logam</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Konsentrasi tegangan di sekitar lubang bor CFRP/GFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Pencegahan korosi galvanik antara serat karbon dan baut logam</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memperkecil lebar pelat demi menghemat massa hingga sambungan putus melintang (net-tension) tanpa peringatan.</p>
@@ -1922,7 +1922,7 @@
   <p>Pembaca mampu melindungi pengencang logam dari degradasi elektrokimia cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pencegahan korosi galvanik antara serat karbon dan baut logam serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pencegahan korosi galvanik antara serat karbon dan baut logam: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan baut titanium (Ti-6Al-4V) atau baja hingga Lapisi batang baut dengan sealant pelindung.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memasang baut aluminium anodisasi polos langsung ke kulit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Serat karbon bersifat konduktif dan sangat mulia (katodik), sehingga kontak langsung dengan baut aluminium atau baja biasa memicu korosi galvanik cepat pada logam di lingkungan lembap.</p>
@@ -1954,7 +1954,7 @@
   <p>Pembaca mampu menekan kerusakan keluar-masuk mata bor (entry/exit delamination).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep teknik pengeboran bebas delaminasi dan pemilihan mata bor serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Teknik pengeboran bebas delaminasi dan pemilihan mata bor: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan mata bor karbida/PCD khusus komposit hingga Ukur diameter lubang dengan pin gauge.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan mata bor HSS baja tumpul tanpa pelat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gaya dorong aksial (thrust force) berlebih saat mata bor menembus sisi keluar akan mendesak lapis terakhir hingga terkelupas; mata bor berlapis berlian atau geometri brad-point tajam menurunkan gaya dorong tersebut.</p>
@@ -1969,7 +1969,7 @@
   <p>Tidak membahas proses pemotongan waterjet abrasif maupun laser femtodetik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pencegahan korosi galvanik antara serat karbon dan baut logam</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh torsi pengencangan dan relaksasi viskoelastik</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pencegahan korosi galvanik antara serat karbon dan baut logam</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaruh torsi pengencangan dan relaksasi viskoelastik</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan mata bor HSS baja tumpul tanpa pelat penyangga belakang pada kecepatan rendah.</p>
@@ -1986,7 +1986,7 @@
   <p>Pembaca mampu mempertahankan gaya jepit (clamp-up) selama masa pakai struktur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pengaruh torsi pengencangan dan relaksasi viskoelastik serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pengaruh torsi pengencangan dan relaksasi viskoelastik: peran parameter kunci $T_g$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan ring lebar (oversized washer) untuk hingga Lakukan pemeriksaan torsi ulang sesuai jadwal.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengencangkan baut komposit sampai batas luluh baut baja.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks polimer di bawah ring baut dapat mengalami rayapan (creep) sehingga gaya prategang turun seiring waktu, terutama pada suhu layanan mendekati $T_g$.</p>
@@ -2025,7 +2025,7 @@
   <p>Pembaca mampu memperkirakan penurunan sifat matriks polimer akibat penyerapan air.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep difusi kelembapan fickian dan penurunan suhu transisi gelas ($t_g$) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Difusi kelembapan Fickian dan penurunan suhu transisi gelas ($T_g$): peran parameter kunci $T_g$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tentukan kondisi jenuh kelembapan untuk desain hingga Terapkan margin keamanan suhu sekurang-kurangnya $28^\circ\text{C}$.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan data uji kering suhu ruang untuk komponen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Molekul air yang berdifusi ke dalam matriks epoksi bertindak sebagai plastisizer yang menurunkan $T_g$ serta menurunkan kekuatan tekan dan geser antar-lapis pada kondisi panas-basah (hot-wet).</p>
@@ -2040,7 +2040,7 @@
   <p>Tidak membahas difusi non-Fickian akibat retak mikro kapiler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengaruh torsi pengencangan dan relaksasi viskoelastik</em>, subbab ini menjadi fondasi langsung untuk <em>Efek radiasi UV pada matriks epoksi dan kebutuhan pelapis</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pengaruh torsi pengencangan dan relaksasi viskoelastik</em>, subbab ini menjadi fondasi langsung untuk <em>Efek radiasi UV pada matriks epoksi dan kebutuhan pelapis</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan data uji kering suhu ruang untuk komponen yang bekerja di iklim tropis panas-basah.</p>
@@ -2057,7 +2057,7 @@
   <p>Pembaca mampu mencegah pengapuran (chalking) dan kerapuhan permukaan luar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep efek radiasi uv pada matriks epoksi dan kebutuhan pelapis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Efek radiasi UV pada matriks epoksi dan kebutuhan pelapis: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Aplikasikan cat poliuretan tahan UV atau hingga Hindari penggunaan epoksi bening tanpa penstabil.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membiarkan struktur CFRP eksterior pesawat atau sepeda tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Radiasi ultraviolet memutus ikatan kimia polimer di permukaan tipis resin sehingga permukaan memudar, kasar, dan perlahan mengekspos serat ke lingkungan luar.</p>
@@ -2089,7 +2089,7 @@
   <p>Pembaca mampu memahami kerusakan akibat ekspansi air yang terjebak dalam sel inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep siklus beku-cair (freeze-thaw) pada inti sandwich basah serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Siklus beku-cair (freeze-thaw) pada inti sandwich basah: peran parameter kunci 9% terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Segel seluruh lubang pemotongan dan sisipan hingga Keringkan panel tersedot air sebelum melakukan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menutup lubang kecil di kulit sandwich dengan selotip.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila air masuk melalui cacat kulit ke dalam sel honeycomb atau busa terbuka lalu membeku pada ketinggian terbang, ekspansi volume air sekitar 9% memicu delaminasi kulit-inti.</p>
@@ -2104,7 +2104,7 @@
   <p>Tidak membahas pemodelan konduksi panas transien saat pengeringan vakum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Efek radiasi UV pada matriks epoksi dan kebutuhan pelapis</em>, subbab ini menjadi fondasi langsung untuk <em>Ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Efek radiasi UV pada matriks epoksi dan kebutuhan pelapis</em>, subbab ini menjadi fondasi langsung untuk <em>Ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menutup lubang kecil di kulit sandwich dengan selotip biasa tanpa mengeringkan air yang terperangkap di dalam inti.</p>
@@ -2121,7 +2121,7 @@
   <p>Pembaca mampu menjaga integritas matriks di lingkungan operasional otomotif dan penerbangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pilih sistem resin sesuai daftar kompatibilitas hingga Uji perendaman singkat bila cairan baru.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa merendam komponen epoksi dalam cairan pengupas cat berbasis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Epoksi terikat-silang tinggi umumnya tahan terhadap bahan bakar jet dan oli hidrolik, namun pelarut keton kuat (seperti aseton atau MEK) dalam kontak lama dapat melunakkan permukaan matriks.</p>
@@ -2153,7 +2153,7 @@
   <p>Pembaca mampu mengatasi konduktivitas listrik CFRP yang jauh lebih rendah dibanding aluminium.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep perlindungan sambaran petir pada struktur cfrp dirgantara serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Perlindungan sambaran petir pada struktur CFRP dirgantara: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tambahkan lapisan copper/aluminum mesh pada permukaan hingga Perbaiki mesh konduktif setiap kali kulit.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa melupakan pemasangan kembali lapisan mesh konduktif saat memperbaiki.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena resistivitas listrik serat karbon jauh lebih tinggi daripada aluminium, arus petir ekstrem dapat memanaskan dan menguapkan resin secara lokal bila tidak dipasang lapisan kawat tembaga atau aluminium tipis (expanded foil).</p>
@@ -2168,7 +2168,7 @@
   <p>Tidak membahas simulasi medan elektromagnetik petir zona 1A/2A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut</em>, subbab ini menjadi fondasi langsung untuk <em>Konsep Barely Visible Impact Damage (BVID)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Ketahanan kimia terhadap bahan bakar, pelumas, dan pelarut</em>, subbab ini menjadi fondasi langsung untuk <em>Konsep Barely Visible Impact Damage (BVID)</em>. <em>Sumber:</em> CMH-17 Vol. 2 (<em>Polymer Matrix Composites: Material Properties</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan pemasangan kembali lapisan mesh konduktif saat memperbaiki kerusakan lokal kulit sayap CFRP.</p>
@@ -2192,7 +2192,7 @@
   <p>Pembaca mampu memahami mengapa benturan kecil dari luar bisa menyembunyikan delaminasi luas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep konsep barely visible impact damage (bvid) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Konsep Barely Visible Impact Damage (BVID): peran parameter kunci $< 1\text{ mm}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Tetapkan ambang deteksi visual untuk perawatan hingga Evaluasi luas delaminasi memakai alat ultrasonik.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengasumsikan kulit karbon baik-baik saja hanya karena permukaan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>BVID adalah kerusakan impak energi rendah (seperti alat jatuh) yang meninggalkan lekukan permukaan sangat dangkal (tipikal $< 1\text{ mm}$), namun mampu memicu delaminasi kerucut luas di bagian dalam laminat.</p>
@@ -2207,7 +2207,7 @@
   <p>Tidak membahas impak balistik kecepatan tinggi atau serpihan mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perlindungan sambaran petir pada struktur CFRP dirgantara</em>, subbab ini menjadi fondasi langsung untuk <em>Penurunan kekuatan tekan pasca-impak (Compression After Impact/CAI)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Perlindungan sambaran petir pada struktur CFRP dirgantara</em>, subbab ini menjadi fondasi langsung untuk <em>Penurunan kekuatan tekan pasca-impak (Compression After Impact/CAI)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kulit karbon baik-baik saja hanya karena permukaan luarnya terlihat licin tanpa retak besar.</p>
@@ -2224,7 +2224,7 @@
   <p>Pembaca mampu mengukur kerentanan utama laminat komposit terhadap beban tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penurunan kekuatan tekan pasca-impak (compression after impact/cai) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penurunan kekuatan tekan pasca-impak (Compression After Impact/CAI): peran parameter kunci 40–60% terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan data kuat tekan CAI sebagai hingga Validasi dengan uji CAI sesuai standar.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mendesain panel sayap atas CFRP yang tertekan menggunakan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Delaminasi akibat impak membagi laminat menjadi sub-laminat tipis yang lebih mudah menekuk (sub-laminate buckling) sehingga nilai kuat tekan CAI bisa turun hingga 40–60% dibanding nilai awal tanpa cacat.</p>
@@ -2239,7 +2239,7 @@
   <p>Tidak mencakup detail kalibrasi rig uji impak menara jatuh (drop tower).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Konsep Barely Visible Impact Damage (BVID)</em>, subbab ini menjadi fondasi langsung untuk <em>Peran ketangguhan interlaminar ($G_{IC}$ dan $G_{IIC}$)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Konsep Barely Visible Impact Damage (BVID)</em>, subbab ini menjadi fondasi langsung untuk <em>Peran ketangguhan interlaminar ($G_{IC}$ dan $G_{IIC}$)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendesain panel sayap atas CFRP yang tertekan menggunakan kekuatan tekan kupon utuh tanpa reduksi CAI.</p>
@@ -2256,7 +2256,7 @@
   <p>Pembaca mampu meningkatkan ketahanan terhadap perambatan delaminasi mode I dan II.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep peran ketangguhan interlaminar ($g_{ic}$ dan $g_{iic}$) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Peran ketangguhan interlaminar ($G_{IC}$ dan $G_{IIC}$): peran parameter kunci $G_{IC}$, $G_{IIC}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Bandingkan nilai $G_{IC}$ dan $G_{IIC}$ saat hingga Hindari matriks terlalu getas untuk struktur.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa hanya membandingkan kuat tarik serat $0^\circ$ ketika memilih.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai energi pelepasan regangan kritis mode pembukaan ($G_{IC}$) dan mode geser ($G_{IIC}$) menentukan seberapa besar hambatan matriks terhadap pelebaran retak di antara dua lapis serat.</p>
@@ -2288,7 +2288,7 @@
   <p>Pembaca mampu menjelaskan perbedaan pendekatan kelelahan komposit versus logam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep filosofi desain no-growth pada struktur komposit kritis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Filosofi desain no-growth pada struktur komposit kritis: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tahan tegangan kerja siklik di bawah hingga Jadwalkan inspeksi ulang bila terdeteksi kerusakan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengadopsi tabel inspeksi retak logam untuk memperkirakan laju.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena laju pertumbuhan delaminasi komposit sangat curam bila sudah terpicu di atas ambang tertentu, desain umumnya menganut prinsip no-growth: cacat sebesar BVID tidak boleh melebar sepanjang masa pakai.</p>
@@ -2303,7 +2303,7 @@
   <p>Tidak menguraikan persamaan Paris Law pada pertumbuhan retak logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran ketangguhan interlaminar ($G_{IC}$ dan $G_{IIC}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Penguatan lokal dan penahan retak (crack arrestor)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Peran ketangguhan interlaminar ($G_{IC}$ dan $G_{IIC}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Penguatan lokal dan penahan retak (crack arrestor)</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengadopsi tabel inspeksi retak logam untuk memperkirakan laju pembesaran delaminasi CFRP.</p>
@@ -2320,7 +2320,7 @@
   <p>Pembaca mampu membatasi perluasan kerusakan bila terjadi impak lokal di lapangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penguatan lokal dan penahan retak (crack arrestor) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penguatan lokal dan penahan retak (crack arrestor): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Integrasikan batas penghenti pada tepi sambungan hingga Terapkan hanya pada zona prioritas.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuat sambungan kulit-stiffener murni rekat tanpa mekanisme penahan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Fitur seperti penjahitan Z-pinning, tali jahit (stitching), atau garis baut penahan berfungsi menghentikan delaminasi agar tidak merambat keluar dari satu petak panel ke panel tetangga.</p>
@@ -2335,7 +2335,7 @@
   <p>Tidak membahas proses manufaktur tekstil 3D braided skala besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Filosofi desain no-growth pada struktur komposit kritis</em>, subbab ini menjadi fondasi langsung untuk <em>Klasifikasi perbaikan kosmetik, sementara, dan struktural permanen</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Filosofi desain no-growth pada struktur komposit kritis</em>, subbab ini menjadi fondasi langsung untuk <em>Klasifikasi perbaikan kosmetik, sementara, dan struktural permanen</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat sambungan kulit-stiffener murni rekat tanpa mekanisme penahan retak pada struktur utama pesawat.</p>
@@ -2359,7 +2359,7 @@
   <p>Pembaca mampu menentukan tingkat intervensi berdasarkan ukuran dan lokasi kerusakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep klasifikasi perbaikan kosmetik, sementara, dan struktural permanen serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Klasifikasi perbaikan kosmetik, sementara, dan struktural permanen: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Petakan batas kerusakan secara presisi memakai hingga Pilih metode perbaikan resmi sebelum memulai.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menutup lubang tembus kulit sandwich dengan dempul otomotif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kerusakan kecil non-struktural cukup ditutup resin penutup (cosmetic patch), kerusakan sedang sementara dapat ditambal cepat untuk penerbangan feri, sedangkan kerusakan besar memerlukan perbaikan scarf struktural permanen.</p>
@@ -2374,7 +2374,7 @@
   <p>Tidak membahas rincian dokumen sertifikasi otoritas penerbangan tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penguatan lokal dan penahan retak (crack arrestor)</em>, subbab ini menjadi fondasi langsung untuk <em>Pemotongan dan penggantian inti honeycomb yang hancur</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penguatan lokal dan penahan retak (crack arrestor)</em>, subbab ini menjadi fondasi langsung untuk <em>Pemotongan dan penggantian inti honeycomb yang hancur</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menutup lubang tembus kulit sandwich dengan dempul otomotif biasa tanpa pemulihan serat.</p>
@@ -2391,7 +2391,7 @@
   <p>Pembaca mampu memulihkan ketahanan tekan dan geser lokal pada panel sandwich.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pemotongan dan penggantian inti honeycomb yang hancur serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pemotongan dan penggantian inti honeycomb yang hancur: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Potong kulit rusak secara bulat atau hingga Rekatkan core plug memakai perekat busa.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memasang sumbat inti baru tanpa menyamakan arah ribbon.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sel honeycomb yang penyok atau basah harus dipotong bersih hingga batas dinding sel utuh, dibersihkan, lalu diisi sumbat inti (core plug) berorientasi arah pita (ribbon direction) sama dengan inti asli.</p>
@@ -2406,7 +2406,7 @@
   <p>Tidak mencakup penggantian seluruh penampang inti sayap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Klasifikasi perbaikan kosmetik, sementara, dan struktural permanen</em>, subbab ini menjadi fondasi langsung untuk <em>Perbaikan scarf step-sanded pada kulit CFRP</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Klasifikasi perbaikan kosmetik, sementara, dan struktural permanen</em>, subbab ini menjadi fondasi langsung untuk <em>Perbaikan scarf step-sanded pada kulit CFRP</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang sumbat inti baru tanpa menyamakan arah ribbon (L-direction) dengan panel asli.</p>
@@ -2423,7 +2423,7 @@
   <p>Pembaca mampu menyalurkan beban secara mulus melintasi area tambalan kulit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep perbaikan scarf step-sanded pada kulit cfrp serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Perbaikan scarf step-sanded pada kulit CFRP: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan jig pengamplasan atau tanda warna hingga Verifikasi konsolidasi vakum sebelum curing.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menumpuk seluruh lapis tambalan berdiameter sama di dalam.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap lapis serat rusak diamplas melebar bertahap (step sanding) dengan rasio 1:20 hingga 1:30, lalu ditambal balik menggunakan lapis serat sejenis dengan arah sudut persis sama ditambah satu lapis penutup luar.</p>
@@ -2438,7 +2438,7 @@
   <p>Tidak membahas mesin pengamplas robotik otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemotongan dan penggantian inti honeycomb yang hancur</em>, subbab ini menjadi fondasi langsung untuk <em>Penggunaan selimut pemanas (heat blanket) untuk curing di lokasi</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemotongan dan penggantian inti honeycomb yang hancur</em>, subbab ini menjadi fondasi langsung untuk <em>Penggunaan selimut pemanas (heat blanket) untuk curing di lokasi</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menumpuk seluruh lapis tambalan berdiameter sama di dalam lubang tanpa kemiringan tangga.</p>
@@ -2455,7 +2455,7 @@
   <p>Pembaca mampu mencapai suhu curing merata di luar oven atau autoklaf.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penggunaan selimut pemanas (heat blanket) untuk curing di lokasi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penggunaan selimut pemanas (heat blanket) untuk curing di lokasi: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pasang minimal dua termokopel di titik hingga Catat log suhu dan tekanan vakum.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menempatkan satu termokopel saja di tengah tambalan tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Saat perbaikan harus dilakukan pada komponen besar yang tak bisa dilepas, selimut pemanas fleksibel dengan termokopel multi-titik digunakan di dalam kantong vakum untuk menjaga suhu tetap di rentang spesifikasi.</p>
@@ -2470,7 +2470,7 @@
   <p>Tidak membahas kalibrasi elektronik kontroler PID.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbaikan scarf step-sanded pada kulit CFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Pemeriksaan ulang pasca-perbaikan dan pelapisan akhir</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Perbaikan scarf step-sanded pada kulit CFRP</em>, subbab ini menjadi fondasi langsung untuk <em>Pemeriksaan ulang pasca-perbaikan dan pelapisan akhir</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempatkan satu termokopel saja di tengah tambalan tanpa memantau penurunan suhu di dekat rangka aluminium tebal.</p>
@@ -2487,7 +2487,7 @@
   <p>Pembaca mampu memastikan perbaikan tidak menyisakan rongga atau ketidakseimbangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pemeriksaan ulang pasca-perbaikan dan pelapisan akhir serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pemeriksaan ulang pasca-perbaikan dan pelapisan akhir: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Periksa kerataan tepi tambalan terhadap kulit hingga Terapkan cat pelindung UV dan dokumentasikan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa langsung mengecat area tambalan sebelum memeriksa kualitas ikatan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah curing selesai dan kantong vakum dilepas, permukaan diratakan ringan, diperiksa suara ketuk maupun ultrasonik untuk memastikan nol void besar, lalu dilapisi primer dan cat tahan UV.</p>
@@ -2526,7 +2526,7 @@
   <p>Pembaca mampu menentukan kekuatan tarik, regangan patah, dan modulus Young.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep uji tarik laminat menurut astm d3039/d3039m serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Uji tarik laminat menurut ASTM D3039/D3039M: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pastikan arah serat sejajar sumbu beban hingga Terima data hanya jika patahan terjadi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menjepit pelat CFRP searah langsung ke rahang baja.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Spesimen pelat persegi panjang dipasang tab penguat (end tab) di kedua ujung untuk mencegah hancur akibat penjepit hidrolik, lalu ditarik hingga putus untuk merekam kurva tegangan-regangan.</p>
@@ -2558,7 +2558,7 @@
   <p>Pembaca mampu memperoleh kekakuan lentur serta tegangan muka dan geser inti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep uji lentur tiga dan empat titik balok sandwich (astm c393) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Uji lentur tiga dan empat titik balok sandwich (ASTM C393): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan bantalan pemuat lebar guna mencegah hingga Identifikasi mode gagal utama pada spesimen.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan rol pemuat baja runcing berdiameter kecil yang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Beban diberikan pada tengah bentang (3-point) atau dua titik simetris (4-point) balok sandwich untuk memicu kegagalan lentur kulit atau geser inti bergantung rasio bentang terhadap tebal.</p>
@@ -2590,7 +2590,7 @@
   <p>Pembaca mampu menilai mutu konsolidasi resin dan kekuatan ikatan serat-matriks secara cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep uji geser antar-lapis (short-beam shear, ilss) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Uji geser antar-lapis (Short-Beam Shear, ILSS): karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Siapkan spesimen dengan rasio bentang terhadap hingga Konfirmasi retak geser mendatar pada bidang.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memakai nilai ILSS untuk desain sambungan geser struktural.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Balok pendek ber-rasio bentang terhadap tebal kecil (tipikal 4:1) ditekuk agar tegangan geser interlaminar mendominasi dan memicu pecah geser di bidang tengah.</p>
@@ -2605,7 +2605,7 @@
   <p>Tidak memakai nilai ILSS sebagai parameter desain absolut dalam simulasi elemen hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Uji lentur tiga dan empat titik balok sandwich (ASTM C393)</em>, subbab ini menjadi fondasi langsung untuk <em>Penentuan fraksi volume serat dan void (burn-off / acid digestion)</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Uji lentur tiga dan empat titik balok sandwich (ASTM C393)</em>, subbab ini menjadi fondasi langsung untuk <em>Penentuan fraksi volume serat dan void (burn-off / acid digestion)</em>. <em>Sumber:</em> CMH-17 Vol. 1 (<em>Polymer Matrix Composites: Guidelines for Characterization of Structural Materials</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai ILSS untuk desain sambungan geser struktural penuh padahal uji ini bersifat kendali mutu kualitatif.</p>
@@ -2622,10 +2622,10 @@
   <p>Pembaca mampu memverifikasi konsistensi proses pencetakan terhadap target desain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penentuan fraksi volume serat dan void (burn-off / acid digestion) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penentuan fraksi volume serat dan void (burn-off / acid digestion): peran parameter kunci $\rho_{\text{teoretis}}$ terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Ukur massa jenis komposit dengan metode hingga Hitung fraksi volume serat ($V_f$) dan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan metode pembakaran tungku udara pada suhu tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kandungan serat dan rongga udara dihitung dari perbandingan massa jenis komposit terukur dengan massa jenis teoretis setelah matriks dihilangkan melalui pembakaran terkendali (GFRP) atau pencernaan asam (CFRP).</p>
+  <p>Kandungan serat dan rongga udara dihitung dari perbandingan massa jenis komposit terukur dengan massa jenis teoretis ($\rho_{\text{teoretis}}$ yang ditentukan dari fraksi massa serat-resin hasil uji burn-off atau pencernaan asam sesuai ASTM D2734).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ukur massa jenis komposit dengan metode Archimedes; 2. Lakukan burn-off untuk kaca atau pencernaan kimia untuk karbon; 3. Hitung fraksi volume serat ($V_f$) dan fraksi void ($V_v$).</p>
@@ -2654,7 +2654,7 @@
   <p>Pembaca mampu menetapkan nilai kekuatan aman berdasarkan sebaran sampel uji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep statistik nilai desain a-basis dan b-basis (cmh-17) serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Statistik nilai desain A-basis dan B-basis (CMH-17): peran parameter kunci 90%, 95%, 99% terhadap kinerja teknis.</li><li>Alur pelaksanaan (3 tahap): diawali Uji minimal jumlah kupon lintas beberapa hingga Pilih B-basis untuk struktur redundan dan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan nilai rata-rata dari tiga sampel uji tunggal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai B-basis berarti 90% populasi diharapkan melampaui nilai tersebut dengan tingkat keyakinan 95%, sedangkan A-basis memperketat kriteria menjadi 99% populasi dengan keyakinan 95% untuk jalur beban tunggal kritis.</p>
@@ -2669,7 +2669,7 @@
   <p>Tidak menjabarkan rumus tabel faktor toleransi satu-sisi Weibull.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penentuan fraksi volume serat dan void (burn-off / acid digestion)</em>, subbab ini menjadi fondasi langsung untuk <em>Keselamatan debu serat karbon dan perlindungan pernapasan</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penentuan fraksi volume serat dan void (burn-off / acid digestion)</em>, subbab ini menjadi fondasi langsung untuk <em>Keselamatan debu serat karbon dan perlindungan pernapasan</em>. <em>Sumber:</em> CMH-17 Vol. 1 (<em>Polymer Matrix Composites: Guidelines for Characterization of Structural Materials</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai rata-rata dari tiga sampel uji tunggal sebagai kekuatan izin desain struktur pesawat.</p>
@@ -2693,7 +2693,7 @@
   <p>Pembaca mampu mengendalikan bahaya inhalasi dan iritasi kulit saat pemotongan dan pengamplasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep keselamatan debu serat karbon dan perlindungan pernapasan serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Keselamatan debu serat karbon dan perlindungan pernapasan: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Gunakan sistem isap debu lokal (HEPA hingga Bersihkan ruang kerja dengan vakum, bukan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa meniup debu karbon dengan kompresor udara sehingga menyebar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Debu halus hasil pemotongan CFRP maupun GFRP bersifat abrasif dan dapat mengiritasi kulit, mata, serta saluran napas, selain berisiko menyebabkan korsleting pada peralatan listrik terbuka.</p>
@@ -2708,7 +2708,7 @@
   <p>Tidak membahas audit ergonomi lingkungan pabrik secara keseluruhan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Statistik nilai desain A-basis dan B-basis (CMH-17)</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan bahan kimia resin, pengeras, dan pembuangan limbah B3</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Statistik nilai desain A-basis dan B-basis (CMH-17)</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan bahan kimia resin, pengeras, dan pembuangan limbah B3</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meniup debu karbon dengan kompresor udara sehingga menyebar ke seluruh bengkel dan masuk ke panel listrik.</p>
@@ -2725,7 +2725,7 @@
   <p>Pembaca mampu menjaga keselamatan operator dari sensitisasi kulit dan uap beracun.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penanganan bahan kimia resin, pengeras, dan pembuangan limbah b3 serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penanganan bahan kimia resin, pengeras, dan pembuangan limbah B3: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Baca Lembar Data Keselamatan (SDS) sebelum hingga Kumpulkan limbah B3 sesuai prosedur pengolahan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membuang sisa resin epoksi cair ke saluran air.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Resin epoksi dan pengeras amina yang belum mengeras (uncured) dapat memicu alergi kulit permanen (dermatitis) serta mencemari lingkungan bila dibuang sembarangan.</p>
@@ -2757,7 +2757,7 @@
   <p>Pembaca mampu memahami pilihan pengolahan akhir masa pakai limbah CFRP dan GFRP.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep metode daur ulang mekanik, pirolisis, dan solvolisis serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Metode daur ulang mekanik, pirolisis, dan solvolisis: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Pisahkan limbah potongan kering (dry offcuts) hingga Arahkan GFRP cacahan ke industri semen.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menyatakan seluruh limbah komposit termoset dapat langsung dilebur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena matriks termoset tidak dapat dilelehkan ulang, daur ulang dilakukan melalui pencacahan mekanik menjadi filler, pirolisis termal bebas oksigen, atau solvolisis kimia untuk memulihkan serat karbon bernilai tinggi.</p>
@@ -2789,7 +2789,7 @@
   <p>Pembaca mampu mengenal inovasi matriks generasi baru yang dapat dibentuk ulang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep penggunaan matriks termoplastik dan vitrimer untuk sirkularitas serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Penggunaan matriks termoplastik dan vitrimer untuk sirkularitas: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Bandingkan suhu leleh pemrosesan termoplastik terhadap hingga Evaluasi ketahanan rayapan pada suhu kerja.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mengasumsikan seluruh resin termoplastik memerlukan oven curing autoklaf.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks termoplastik seperti PEEK, PA6, dan vitrimer memungkinkan pencetakan cepat, pengelasan termal tanpa perekat, serta peluang daur ulang yang jauh lebih baik dibandingkan termoset epoksi konvensional.</p>
@@ -2804,7 +2804,7 @@
   <p>Tidak mengulas sintesis kimia jaringan ikatan kovalen dinamis vitrimer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Metode daur ulang mekanik, pirolisis, dan solvolisis</em>, subbab ini menjadi fondasi langsung untuk <em>Analisis siklus hidup (LCA) dan jejak karbon ringan</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Metode daur ulang mekanik, pirolisis, dan solvolisis</em>, subbab ini menjadi fondasi langsung untuk <em>Analisis siklus hidup (LCA) dan jejak karbon ringan</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan seluruh resin termoplastik memerlukan oven curing autoklaf berjam-jam seperti epoksi klasik.</p>
@@ -2821,7 +2821,7 @@
   <p>Pembaca mampu menyeimbangkan energi manufaktur tinggi dengan penghematan energi operasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep analisis siklus hidup (lca) dan jejak karbon ringan serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Analisis siklus hidup (LCA) dan jejak karbon ringan: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung total energi produksi termasuk pemrosesan hingga Bandingkan kedua angka untuk menentukan apakah.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menilai keberlanjutan komposit hanya dari energi produksi pabrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Meskipun produksi serat karbon membutuhkan energi tinggi (embodied energy), pengurangan bobot kendaraan dan pesawat menurunkan konsumsi bahan bakar sehingga titik impas karbon (carbon payback) tercapai selama masa operasi.</p>
@@ -2836,7 +2836,7 @@
   <p>Tidak mencakup penyusunan inventori LCA sesuai standar ISO 14040 secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penggunaan matriks termoplastik dan vitrimer untuk sirkularitas</em>, subbab ini menjadi fondasi langsung untuk <em>Pemilihan CFRP vs GFRP untuk lengan robot kecepatan tinggi</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Penggunaan matriks termoplastik dan vitrimer untuk sirkularitas</em>, subbab ini menjadi fondasi langsung untuk <em>Pemilihan CFRP vs GFRP untuk lengan robot kecepatan tinggi</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai keberlanjutan komposit hanya dari energi produksi pabrik tanpa menghitung penghematan selama fase pakai.</p>
@@ -2860,7 +2860,7 @@
   <p>Pembaca mampu menerapkan kriteria kekakuan spesifik dan inersia rendah pada otomasi industri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep pemilihan cfrp vs gfrp untuk lengan robot kecepatan tinggi serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Pemilihan CFRP vs GFRP untuk lengan robot kecepatan tinggi: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung momen inersia massa lengan terhadap hingga Bandingkan penghematan biaya motor servo terhadap.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa memilih GFRP tipis tanpa mengecek penurunan frekuensi alami.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada lengan robot bergerak cepat, kekakuan spesifik tinggi CFRP mengurangi getaran ujung dan menurunkan torsi motor penggerak meski biaya bahan baku jauh di atas GFRP.</p>
@@ -2892,7 +2892,7 @@
   <p>Pembaca mampu mengintegrasikan syarat lentur, beban lokal kursi, dan penghematan berat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep desain awal lantai kabin sandwich honeycomb pesawat serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Desain awal lantai kabin sandwich honeycomb pesawat: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tentukan beban lantai merata dan beban hingga Tambahkan penguatan tepi dan sisipan berulir.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa menggunakan ketebalan kulit atas dan bawah identik tanpa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panel lantai kabin menggabungkan kulit CFRP tipis dan inti Nomex honeycomb guna menahan beban lentur merata sekaligus impak lokal dari sepatu atau troli kargo dengan bobot per meter persegi sangat rendah.</p>
@@ -2907,7 +2907,7 @@
   <p>Tidak mencakup analisis akustik peredaman suara kabin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemilihan CFRP vs GFRP untuk lengan robot kecepatan tinggi</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-curing ruang bersih dan kantong vakum</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Pemilihan CFRP vs GFRP untuk lengan robot kecepatan tinggi</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-curing ruang bersih dan kantong vakum</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan ketebalan kulit atas dan bawah identik tanpa mempertimbangkan beban tusuk dari roda troli di sisi atas.</p>
@@ -2924,7 +2924,7 @@
   <p>Pembaca mampu mencegah cacat mahal sebelum pintu autoklaf atau oven ditutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep daftar periksa pra-curing ruang bersih dan kantong vakum serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Daftar periksa pra-curing ruang bersih dan kantong vakum: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Verifikasi out-time gulungan dan catatan urutan hingga Pastikan lokasi termokopel tidak menekan permukaan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa melewatkan uji kebocoran vakum karena tergesa-gesa mengejar jadwal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan sistematis terhadap masa simpan prepreg, kelengkapan peel ply, selimut breather, segel pita vakum, dan uji kebocoran (leak-down test) menyelamatkan bahan bernilai tinggi dari kegagalan konsolidasi.</p>
@@ -2939,7 +2939,7 @@
   <p>Tidak membahas pemrograman PLC pada mesin autoklaf industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Desain awal lantai kabin sandwich honeycomb pesawat</em>, subbab ini menjadi fondasi langsung untuk <em>Alur disposisi cacat manufaktur: gunakan, perbaiki, atau afkir</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Desain awal lantai kabin sandwich honeycomb pesawat</em>, subbab ini menjadi fondasi langsung untuk <em>Alur disposisi cacat manufaktur: gunakan, perbaiki, atau afkir</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melewatkan uji kebocoran vakum karena tergesa-gesa mengejar jadwal masuk oven.</p>
@@ -2956,7 +2956,7 @@
   <p>Pembaca mampu mengambil keputusan mutu yang terukur untuk produk tidak sesuai standar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep alur disposisi cacat manufaktur: gunakan, perbaiki, atau afkir serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Alur disposisi cacat manufaktur: gunakan, perbaiki, atau afkir: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Petakan ukuran dan kedalaman cacat terhadap hingga Dokumentasikan alasan keputusan pada laporan ketidaksesuaian.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa langsung mengafkirkan seluruh panel karena cacat kosmetik kecil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cacat produksi seperti void lokal, kerutan serat, atau delaminasi tepi dievaluasi menggunakan batas spesifikasi untuk memutuskan apakah layak pakai (use-as-is), diperbaiki (rework/repair), atau diafkir (scrap).</p>
@@ -2971,7 +2971,7 @@
   <p>Tidak membahas perangkat lunak manajemen mutu ERP perusahaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Daftar periksa pra-curing ruang bersih dan kantong vakum</em>, subbab ini menjadi fondasi langsung untuk <em>Estimasi biaya kasar fabrikasi CFRP vs logam</em>. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Melanjutkan pembahasan <em>Daftar periksa pra-curing ruang bersih dan kantong vakum</em>, subbab ini menjadi fondasi langsung untuk <em>Estimasi biaya kasar fabrikasi CFRP vs logam</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung mengafkirkan seluruh panel karena cacat kosmetik kecil tanpa mengevaluasi zona beban.</p>
@@ -2988,7 +2988,7 @@
   <p>Pembaca mampu membandingkan biaya material, jam kerja lay-up, dan penyusutan cetakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep estimasi biaya kasar fabrikasi cfrp vs logam serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Estimasi biaya kasar fabrikasi CFRP vs logam: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Hitung biaya material ditambah rasio sisa hingga Bagi biaya cetakan dengan volume produksi.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa membandingkan harga bahan baku per kilogram karbon dengan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya komponen komposit tidak hanya berasal dari harga prepreg per kilogram, melainkan juga tenaga kerja ruang bersih, biaya listrik autoklaf, bahan habis pakai vakum, serta amortisasi cetakan (tooling).</p>
@@ -3020,7 +3020,7 @@
   <p>Pembaca mampu memastikan setiap komponen dapat ditelusuri hingga nomor lot serat dan resin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lingkup konsep integrasi akhir dokumentasi produksi dan keterlacakan batch serta parameter satuan baku yang mengatur kinerjanya.</li><li>Urutan prosedur kerja, persamaan acuan, dan kriteria penerimaan mutu dalam praktik rekayasa.</li><li>Batasan aplikasi terhadap topik berdekatan serta pencegahan kesalahan lapangan paling umum.</li></ul>
+  <ul><li>Cakupan Integrasi akhir dokumentasi produksi dan keterlacakan batch: karakteristik utama yang membedakannya dari pendekatan konvensional.</li><li>Alur pelaksanaan (3 tahap): diawali Tempelkan label identitas unik pada setiap hingga Tautkan nomor seri komponen ke laporan.</li><li>Mitigasi risiko lapangan: cegah praktik keliru berupa mencampur potongan sisa dari beberapa gulungan prepreg berbeda.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Keterlacakan penuh (traceability) meliputi nomor lot prepreg, tanggal kedaluwarsa freezer, log curing autoklaf, hasil uji kupon saksi, serta hasil inspeksi akhir agar penarikan atau audit mutu berjalan cepat.</p>
@@ -3035,7 +3035,7 @@
   <p>Tidak merancang skema basis data digital MES pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab penutup ini merangkum alur sejak <em>Estimasi biaya kasar fabrikasi CFRP vs logam</em> sebagai panduan aplikasi rekayasa. <em>Sumber:</em> CMH-17 (<em>Composite Materials Handbook, Vol. 1–3: Polymer Matrix Composites</em>).</p>
+  <p>Subbab penutup ini merangkum alur sejak <em>Estimasi biaya kasar fabrikasi CFRP vs logam</em> sebagai panduan aplikasi rekayasa. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur potongan sisa dari beberapa gulungan prepreg berbeda lot tanpa mencatat label sumbernya.</p>
