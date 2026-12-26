@@ -1194,7 +1194,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Oles tipis pewarna pada 3-4 gigi $\rightarrow$ putar pasangan beberapa putaran $\rightarrow$ foto pola yang tercetak pada gigi pasangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika pita kontak hanya mengenai <code>35%</code> lebar gigi di ujung kanan, meluruskan kembali posisi <em>bearing block</em> hingga mencapai <code>75%</code> lebar langsung memotong tegangan kontak puncak lebih dari separuhnya (<code>35/75 ≈ 47%</code>). Latihan: Mengapa ujung-ujung ekstrem gigi tidak boleh menanggung kontak penuh? Jawaban: Karena ujung gigi tidak memiliki dukungan samping sehingga rentan mengalami <em>spalling</em> dan patah sudut.</p>
+  <p>Jika pita kontak hanya mengenai <code>35%</code> lebar gigi di ujung kanan, meluruskan kembali posisi <em>bearing block</em> hingga mencapai <code>75%</code> lebar langsung memangkas tegangan kontak puncak menjadi <code>35/75 ≈ 47%</code> dari nilai semula (turun lebih dari separuhnya). Latihan: Mengapa ujung-ujung ekstrem gigi tidak boleh menanggung kontak penuh? Jawaban: Karena ujung gigi tidak memiliki dukungan samping sehingga rentan mengalami <em>spalling</em> dan patah sudut.</p>
   <h4>Batas Cakupan</h4>
   <p>Prosedur modifikasi <em>crowning/lead relief</em> desain berada di rumpun Elemen Mesin.</p>
   <h4>Keterkaitan</h4>
@@ -1326,7 +1326,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) ukur lebar total gigi ($b_{\text{penuh}}$), (2) ukur panjang pita kontak mengilap/pitting aktual ($b_{\text{aktif}}$), (3) bagi keduanya untuk memperoleh faktor $k_w$, dan (4) evaluasi kenaikan persennya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Roda gigi selebar <code>120 mm</code> hanya menunjukkan jejak kontak aktif selebar <code>30 mm</code> di ujung kiri akibat poros miring. Hitung faktor konsentrasi beban dan persentase kenaikannya! <strong>Jawaban:</strong> $k_w = 120 / 48 = 4{,}0\times$ (naik <code>300%</code> di atas beban rata-rata normal). Latihan mandiri: Jika perbaikan <em>alignment</em> melebarkan kontak menjadi <code>96 mm</code>, berapa faktor $k_w$ barunya? Jawaban: <code>120 / 96 = 1,25×</code>.</p>
+  <p>Hitung: Roda gigi selebar <code>120 mm</code> hanya menunjukkan jejak kontak aktif selebar <code>30 mm</code> di ujung kiri akibat poros miring. Hitung faktor konsentrasi beban dan persentase kenaikannya! <strong>Jawaban:</strong> $k_w = 120 / 30 = 4{,}0\times$ (naik <code>300%</code> di atas beban rata-rata normal). Latihan mandiri: Jika perbaikan <em>alignment</em> melebarkan kontak menjadi <code>96 mm</code>, berapa faktor $k_w$ barunya? Jawaban: <code>120 / 96 = 1,25×</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti analisis penuh <code>ISO 6336</code> faktor $K_{H\beta}$.</p>
   <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) jumlahkan biaya per kejadian ganti bantalan, (2) kalikan frekuensi kegagalan per tahun, dan (3) bagi biaya proteksi dengan biaya bulanan kegagalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Motor <em>VFD</em> mengganti bantalan <code>2</code> kali setahun dengan total biaya <code>Rp15 juta</code> per kejadian (<code>Rp30 juta/tahun</code>). Biaya pemasangan <em>shaft grounding ring</em> dan <em>insulated bearing</em> adalah <code>Rp10 juta</code>. Hitung waktu balik modalnya! <strong>Jawaban:</strong> Biaya gagal/bulan $= 30/12 = \text{Rp}4{,}0\text{ juta}$; $\text{Payback} = 10 / 4{,}0 = 4\text{ bulan}$. Latihan mandiri: Berapa penghematan bersih pada tahun pertama? Jawaban: <code>30 - 10 = Rp20 juta</code>.</p>
+  <p>Hitung: Motor <em>VFD</em> mengganti bantalan <code>2</code> kali setahun dengan total biaya <code>Rp15 juta</code> per kejadian (<code>Rp30 juta/tahun</code>). Biaya pemasangan <em>shaft grounding ring</em> dan <em>insulated bearing</em> adalah <code>Rp10 juta</code>. Hitung waktu balik modalnya! <strong>Jawaban:</strong> Biaya gagal/bulan $= 30/12 = \text{Rp}2{,}5\text{ juta}$; $\text{Payback} = 10 / 2{,}5 = 4\text{ bulan}$. Latihan mandiri: Berapa penghematan bersih pada tahun pertama? Jawaban: <code>30 - 10 = Rp20 juta</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka rupiah adalah contoh evaluasi tekno-ekonomi lapangan.</p>
   <h4>Keterkaitan</h4>
