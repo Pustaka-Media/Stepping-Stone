@@ -37,7 +37,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Gambarkan blok diagram dari ruang utilitas ke area produksi. 2) Tandai batas kepemilikan energi (listrik kW, panas kW_th). 3) Identifikasi titik ukur suhu, laju alir, dan daya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik farmasi mengoperasikan <em>chilled water plant</em> 600 TR untuk ruang bersih dan penukar panas reaktor; konsumsi listrik total plant mencakup chiller (68%), pompa CHW/CW (20%), dan kipas <em>cooling tower</em> (12%). Latihan: sebutkan empat blok utama dalam sistem <em>chilled water</em> berpendingin air. (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings; U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas neraca utilitas uap/udara tekan lintas pabrik (milik Buku 47).</p>
-  <h4>Keterkaitan</h4><p>Menjadi peta dasar sebelum masuk ke efisiensi <em>chiller plant</em> pada Bab 2–5.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peta dasar sebelum masuk ke efisiensi <em>chiller plant</em> pada Bab 2–4.</p>
   <h4>Kesalahan umum</h4><p>Mengukur efisiensi utilitas dingin hanya dari daya kompresor chiller tanpa memasukkan pompa dan kipas menara.</p>
   </details>
   <details>
@@ -63,7 +63,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan batas sistem (unit tunggal atau seluruh <em>plant</em>). 2) Hitung beban pendinginan aktual (TR atau kW_th). 3) Bagi daya listrik terukur dengan beban lalu konversikan sesuai standar acuan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: chiller sentrifugal bekerja pada kW/ton = 0,56. Maka COP = 3,51685 / 0,56 = 6,28 dan EER = 12 / 0,56 = 21,43 BTU/(Wh). Latihan: jika COP sebuah <em>plant</em> lengkap tercatat 4,4, berapa nilai kW/ton sistem tersebut? (Sumber: AHRI Standard 550/590 &amp; 551/591, Performance Rating of Water-Chilling and Heat Pump Water-Heating Packages; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup metode uji pabrikan bertekanan ruang uji penuh sesuai AHRI 550/590.</p>
-  <h4>Keterkaitan</h4><p>Menjadi indikator kinerja utama (KPI) di Bab 15 dan 16.</p>
+  <h4>Keterkaitan</h4><p>Menjadi indikator kinerja utama (KPI) di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan angka kW/ton <em>chiller-only</em> katalog (0,55) dengan kW/ton <em>plant</em> total di lapangan (0,85) secara tidak sebanding.</p>
   </details>
   <details>
@@ -76,7 +76,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Urutkan data beban termal per jam selama setahun dari tertinggi ke terendah. 2) Kelompokkan ke dalam bin beban (misal 0–25%, 25–50%, 50–75%, 75–100%). 3) Hitung porsi jam operasi dan konsumsi energi di tiap bin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik elektronik beroperasi 6.000 jam/tahun dengan beban puncak 1.000 TR hanya selama 180 jam (3%), sementara 4.200 jam (70%) berada pada 450–650 TR. Optimasi beban parsial menghasilkan penghematan jauh lebih besar daripada sekadar mengejar efisiensi puncak. Latihan: sebutkan mengapa <em>part-load efficiency</em> lebih penting bagi operasi 24/7. (Sumber: U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas peramalan beban cuaca berbasis jaringan saraf tiruan.</p>
-  <h4>Keterkaitan</h4><p>Mendasari pemilihan strategi <em>staging</em> chiller (Bab 4) dan pompa VFD (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Mendasari pemilihan strategi <em>staging</em> chiller (Bab 3D), pompa VFD (Bab 7E), dan <em>retrofit</em> VFD (Bab 13B).</p>
   <h4>Kesalahan umum</h4><p>Merancang dan mengoperasikan utilitas semata-mata pada titik beban puncak 100%.</p>
   </details>
   <details>
@@ -105,7 +105,7 @@
   <h4>Poin bahasan</h4><p>Sentrifugal berpendingin air (≥ 300 TR): batas ASHRAE 90.1-2022 maks 0,560 kW/ton (<em>full-load</em> Path A); tingkat FEMP Okt 2024: 0,544 kW/ton (300–399 TR); <em>Screw/scroll</em> berpendingin air: batas referensi sekitar 0,610 kW/ton (300 TR) dengan keunggulan keandalan beban menengah; <em>Air-cooled chiller</em>: efisiensi lebih rendah (≈ 1,188 kW/ton pada batas 90.1) namun tanpa <em>cooling tower</em>; Absorpsi satu tahap (uap/panas buang): COP termal sekitar 0,6–0,8 (ASHRAE min 0,700).</p>
   <h4>Definisi &amp; notasi</h4><p>Chiller sentrifugal; <em>screw</em>; <em>air-cooled</em>; absorpsi <em>single-effect</em>; <em>Path A</em> vs <em>Path B</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Catat tipe kompresor/penggerak dan kapasitas nominal di <em>nameplate</em>. 2) Bandingkan data lapangan dengan acuan ASHRAE 90.1-2022 yang sesuai. 3) Pisahkan penilaian chiller listrik (kW/ton) dari absorpsi berbasis panas (COP_th).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: chiller sentrifugal 350 TR yang beroperasi 2.000 jam/tahun pada 0,544 kW/ton mengonsumsi 326.400 kWh/tahun (acuan FEMP), sedangkan model lama 0,687 kW/ton mengonsumsi 412.200 kWh/tahun—hemat 85.800 kWh/tahun. Latihan: mengapa kW/ton listrik tidak adil dipakai untuk membandingkan chiller absorpsi uap dengan sentrifugal? (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings; U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kapasitas 350 TR dan 2.000 jam/tahun, chiller sentrifugal berpendingin air (0,560 kW/ton) mengonsumsi 392.000 kWh/tahun, sedangkan unit <em>air-cooled</em> (1,188 kW/ton) mengonsumsi 831.600 kWh/tahun—selisih 439.600 kWh/tahun (sebelum menghitung pompa &amp;amp; menara). Latihan: mengapa kW/ton listrik tidak adil dipakai untuk membandingkan chiller absorpsi uap dengan sentrifugal? (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings; U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan impeler kompresor, <em>oil return</em>, atau pemilihan refrigeran ramah lingkungan mendalam (milik rumpun Refrigerasi).</p>
   <h4>Keterkaitan</h4><p>Memberikan konteks dasar bagi optimasi <em>staging</em> di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu patokan angka 0,60 kW/ton untuk semua jenis chiller termasuk unit <em>air-cooled</em>.</p>
@@ -146,7 +146,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Catat CHWST, LCWT, dan suhu jenuh refrigeran evaporator/kondensor saat beban stabil. 2) Hitung selisih untuk mendapat nilai <em>approach</em>. 3) Bandingkan dengan data <em>commissioning</em> awal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada data <em>commissioning</em>, <em>condenser approach</em> tercatat 1,8°C; enam bulan kemudian melonjak menjadi 4,2°C (+2,4°C). Pembersihan <em>tube</em> kondensor menurunkan <em>approach</em> kembali ke 1,9°C dan menghemat daya chiller ≈ 4–5%. Latihan: jika CHWST = 6,5°C dan T_ref_evap = 2,0°C, berapa nilai <em>evaporator approach</em>? (Sumber: TEMA Standards 10th Edition, Tubular Exchanger Manufacturers Association; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Analisis perpindahan panas <em>tube-side</em> detail dibahas pada Buku 42.</p>
-  <h4>Keterkaitan</h4><p>Terhubung langsung ke pembahasan <em>fouling</em> penukar panas di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke pembahasan <em>fouling</em> penukar panas di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Membaca <em>approach</em> saat chiller baru <em>start-up</em> sebelum suhu stabil.</p>
   </details>
   <details>
@@ -159,7 +159,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur daya kW keempat kelompok beban pada rentang waktu sama. 2) Jumlahkan daya total (kW_tot). 3) Bagi dengan beban pendinginan terukur (TR) untuk mendapatkan metrik <em>plant</em> sejati.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan ECWT dari 29°C ke 26°C memangkas daya chiller 18 kW, namun memaksa kipas <em>cooling tower</em> berputar penuh dan menambah daya 26 kW—total daya <em>plant</em> justru naik +8 kW. Latihan: hitung kW/ton_plant jika chiller menyerap 280 kW, pompa 55 kW, kipas CT 25 kW pada beban 450 TR. (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings; U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas algoritma optimasi <em>model predictive control</em> tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kerangka penilaian bagi Bab 3, 6, 9, dan 10.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka penilaian bagi Bab 3, 4, 6, 7, 9, dan 10.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim efisiensi berhasil turun hanya karena angka daya di layar panel chiller menurun sementara daya pompa/CT melonjak.</p>
   </details>
 </details>
@@ -177,7 +177,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan titik suhu minimum (beban puncak) dan maksimum (beban rendah). 2) Hubungkan dengan sinyal posisi katup beban terjauh. 3) Pantau total kW chiller ditambah pompa CHW selama masa uji.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada malam hari saat beban ruang turun ke 45%, CHWST dinaikkan otomatis dari 6,5°C ke 8,5°C; daya kompresor turun ≈ 6% sementara RH ruang tetap 56%. Latihan: apa dampak samping jika CHWST dinaikkan terlalu tinggi pada ruang dengan proses pengeringan lembap? (Sumber: U.S. DOE FEMP (Oktober 2024/November 2025), Purchasing Energy-Efficient Electric Chillers; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain sistem kontrol DDC/PLC terperinci.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan prinsip <em>lift</em> dari Bab 2B dan memantau efek pompa dari Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan prinsip <em>lift</em> dari Bab 2B dan memantau efek pompa dari Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan CHWST tanpa memeriksa katup beban paling jauh (<em>worst-case zone</em>).</p>
   </details>
   <details>
@@ -190,7 +190,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Baca WBT aktual secara kontinu. 2) Tetapkan <em>set-point</em> ECWT = WBT + margin optimal (misal 4°C). 3) Pastikan <em>set-point</em> tidak pernah di bawah batas minimum chiller.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: ketika WBT turun dari 26°C (siang) ke 22°C (malam), <em>set-point</em> ECWT diturunkan bertahap dari 30°C ke 26°C sehingga chiller bekerja pada <em>lift</em> lebih rendah tanpa memaksa kipas bekerja berlebihan. Latihan: mengapa ECWT tidak dapat diturunkan lebih rendah daripada suhu bola basah udara sekitar? (Sumber: CTI ATC-105 (edisi September 2022), Acceptance Test Code for Cooling Towers; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Analisis psikrometrik udara lembap mendalam berada pada rumpun Tata Udara.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan bersama kendali kipas VFD menara di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan bersama kendali kipas VFD menara di Bab 4D.</p>
   <h4>Kesalahan umum</h4><p>Menjaga <em>set-point</em> ECWT tetap 29,5°C selama 24 jam penuh padahal udara malam dingin.</p>
   </details>
   <details>
@@ -203,7 +203,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan ΔT aktual tiap zona/AHU terhadap nilai desain. 2) Urutkan tiga zona dengan ΔT terendah. 3) Periksa kondisi fisik katup, <em>strainer</em>, dan <em>fouling</em> koil sebelum menambah chiller.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah <em>plant</em> berdesain ΔT = 5,6°C ternyata beroperasi pada 3,0°C; untuk menyuplai 500 TR diperlukan aliran hampir dua kali lipat sehingga dua pompa besar menyala penuh sepanjang hari. Latihan: sebutkan dua penyebab mekanis paling sering yang memicu <em>low-ΔT syndrome</em>. (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup simulasi jaringan hidrolik CFD perpipaan.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan erat dengan kinerja pompa sirkulasi (Bab 9–10).</p>
+  <h4>Keterkaitan</h4><p>Berhubungan erat dengan kinerja pompa sirkulasi (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Langsung menyalakan chiller tambahan hanya karena laju alir penuh padahal beban kW belum maksimal.</p>
   </details>
   <details>
@@ -268,7 +268,7 @@
   <p><strong>Catatan:</strong> Mengelola keseimbangan air <em>cooling tower</em> secara operasional tanpa masuk ke formulasi kimia pengolahan air mendalam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kebutuhan <em>makeup water</em> dan <em>blowdown</em> dari target <em>cycles of concentration</em> (COC).</p>
-  <h4>Poin bahasan</h4><p>Kehilangan air utama: penguapan (<em>evaporation</em>, E), <em>drift</em> (D), dan <em>blowdown</em> (B); Rumus praktis penguapan: E ≈ Q_circ × (<em>Range</em> (°F) / 1.000) atau ≈ 0,00153 × m_dot_CW × <em>Range</em> (°C); Hubungan COC: B = E / (COC - 1) (bila <em>drift</em> sangat kecil diabaikan); <em>makeup</em> M = E + B + D; Target operasional umum: menaikkan COC dari 3 ke 5 memangkas air <em>blowdown</em> hingga separuhnya.</p>
+  <h4>Poin bahasan</h4><p>Kehilangan air utama: penguapan (<em>evaporation</em>, E), <em>drift</em> (D), dan <em>blowdown</em> (B); Rumus praktis penguapan: E ≈ 0,00085 × Q_circ × <em>Range</em> (°F) atau ≈ 0,00153 × m_dot_CW × <em>Range</em> (°C); Hubungan COC: B = E / (COC - 1) (bila <em>drift</em> sangat kecil diabaikan); <em>makeup</em> M = E + B + D; Target operasional umum: menaikkan COC dari 3 ke 5 memangkas air <em>blowdown</em> hingga separuhnya.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Cycles of concentration</em> (COC); <em>evaporation</em> (E); <em>blowdown</em> (B); <em>drift</em> (D); <em>makeup water</em> (M).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur konduktivitas air sirkulasi dan air <em>makeup</em> untuk estimasi COC. 2) Hitung penguapan berdasarkan aliran dan <em>range</em>. 3) Tentukan laju <em>blowdown</em> minimum agar air tidak boros terbuang namun kerak tetap terkendali.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika penguapan E = 10 m³/jam, pada COC = 3 dibutuhkan B = 10 / (3 - 1) = 5,0 m³/jam (<em>makeup</em> 15 m³/jam). Jika dinaikkan aman ke COC = 5, maka B = 10 / 4 = 2,5 m³/jam—hemat 2,5 m³/jam air. Latihan: hitung laju <em>blowdown</em> bila E = 8 m³/jam dan target COC = 4. (Sumber: CTI ATC-105 (edisi September 2022), Acceptance Test Code for Cooling Towers).</p>
@@ -299,7 +299,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Periksa sebaran air di atas <em>fill</em> saat pompa menyala. 2) Bandingkan suhu bola basah di <em>intake</em> dengan suhu udara bebas jarak 20 m. 3) Jadwalkan pembersihan <em>fill</em> dan penggantian <em>nozzle</em> rusak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: suhu WBT di sisi <em>intake</em> menara yang menempel dinding tercatat 2,2°C lebih tinggi dibanding udara bebas akibat <em>recirculation</em> udara panas; pemasangan <em>baffle</em> pemisah menurunkan ECWT 1,8°C secara permanen. Latihan: sebutkan tanda fisik utama terjadinya <em>channeling</em> pada <em>fill</em> menara pendingin. (Sumber: CTI ATC-105 (edisi September 2022), Acceptance Test Code for Cooling Towers).</p>
   <h4>Batas Cakupan</h4><p>Pengelolaan biologis dan pencegahan <em>Legionella</em> penuh mengikuti pedoman K3/kesehatan khusus di luar buku ini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi panduan pemeliharaan menara di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi panduan pemeliharaan menara di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa air di <em>basin</em> bawah tanpa pernah mengecek pola semprotan <em>nozzle</em> di bagian atas.</p>
   </details>
   <details>
@@ -312,7 +312,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Kumpulkan data HWT, CWT, WBT, daya kipas, dan meter <em>makeup/blowdown</em> mingguan. 2) Hitung tiga KPI inti. 3) Tinjau tren tiga bulan berturut-turut untuk menjadwalkan pencucian <em>fill</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik menetapkan batas peringatan <em>approach</em> > 4,5°C dan COC < 3,5. Ketika keduanya memburuk bersamaan pada kuartal kedua, tim menemukan sensor konduktivitas <em>blowdown</em> kotor sehingga katup terbuka terlalu lama. Latihan: sebutkan tiga KPI utama untuk mengevaluasi kinerja bulanan <em>cooling tower</em>. (Sumber: CTI ATC-105 (edisi September 2022), Acceptance Test Code for Cooling Towers; ISO 50001:2018 + Amd 1:2024 &amp; ISO 50006:2023, Sistem dan Indikator Kinerja Energi).</p>
   <h4>Batas Cakupan</h4><p>Bukan standar pengujian penerimaan kontrak resmi.</p>
-  <h4>Keterkaitan</h4><p>Diteruskan langsung ke bab sistem KPI utilitas termal (Bab 15).</p>
+  <h4>Keterkaitan</h4><p>Diteruskan langsung ke bab sistem KPI utilitas termal (Bab 10).</p>
   <h4>Kesalahan umum</h4><p>Mengukur keberhasilan menara hanya dari tagihan air tanpa pernah melihat dampak naiknya ECWT ke chiller.</p>
   </details>
 </details>
@@ -343,7 +343,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur suhu permukaan dan suhu fluida pada beberapa titik sepanjang pipa. 2) Gunakan kamera termal untuk memetakan bagian isolasi rusak. 3) Hitung kehilangan daya tahunan (kW × jam kerja).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jalur pipa air panas 85°C memiliki penurunan 3,2°C sepanjang 120 m dengan aliran 10 kg/s, sehingga rugi panas ≈ 10 × 4,187 × 3,2 = 134 kW_th yang terbuang sia-sia. Latihan: mengapa flensa dan katup tanpa jaket isolasi kerap menyumbang porsi rugi panas besar? (Sumber: ASTM C680-23a, Estimate of the Heat Gain or Loss and the Surface Temperatures of Insulated Systems).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan konduksi silinder detail dan pemilihan tebal isolasi ekonomis dibahas pada Buku 43.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas isolasi (Bab 12) dengan efisiensi total jaringan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas isolasi (Bab 8) dengan efisiensi total jaringan.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kerugian panas dari beberapa katup terbuka hanya kecil tanpa mengukurnya dengan termografi.</p>
   </details>
   <details>
@@ -369,7 +369,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Petakan suhu balik setiap cabang utama. 2) Catat cabang yang suhunya terlalu tinggi atau terlalu rendah. 3) Lakukan penyesuaian katup bertahap dari cabang terdekat menuju terjauh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tiga lini pencelupan menggunakan satu <em>header</em> air panas; lini 1 (terdekat) menerima 130% aliran desain sementara lini 3 (terjauh) hanya 65% sehingga waktu pemanasan membengkak 40 menit. Penyetelan <em>balancing valve</em> menormalkan seluruh waktu proses. Latihan: bagaimana tanda paling mudah mengenali cabang jaringan yang kelebihan aliran (<em>short-circuit</em>)? (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan tata letak pipa isometrik baru.</p>
-  <h4>Keterkaitan</h4><p>Sejalan dengan konsep hidrolika pompa sirkulasi di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan konsep hidrolika pompa sirkulasi di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menutup masalah kekurangan aliran cabang jauh dengan langsung menaikkan kecepatan pompa utama ke maksimum.</p>
   </details>
   <details>
@@ -382,7 +382,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Lakukan pemetaan suhu permukaan pada area setinggi jangkauan manusia (≤ 2 m). 2) Beri tanda bahaya pada titik sementara. 3) Pasang jaket isolasi lepas-pasang pada katup yang sering diservis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pipa air panas 95°C di dekat jalur inspeksi memiliki suhu permukaan 91°C tanpa isolasi; pemasangan isolasi setebal 50 mm menurunkan suhu permukaan luar menjadi ≈ 41°C sehingga aman tersentuh sekaligus menekan rugi panas > 80%. Latihan: mengapa jaket isolasi lepas-pasang lebih disarankan untuk katup dibanding isolasi permanen? (Sumber: ASTM C680-23a, Estimate of the Heat Gain or Loss and the Surface Temperatures of Insulated Systems).</p>
   <h4>Batas Cakupan</h4><p>Bukan pengganti prosedur K3 industri rinci (milik rumpun K3 dan Ergonomi Industri).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5 dengan pemilihan isolasi di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5 dengan pemilihan isolasi di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Melepas isolasi katup saat perbaikan lalu tidak pernah memasangnya kembali.</p>
   </details>
 </details>
@@ -413,7 +413,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur keempat suhu masuk/keluar serta laju alir pada beban stabil. 2) Hitung Q dan LMTD. 3) Bagi Q dengan (luas area A × LMTD) untuk mendapat U_aktual lalu bandingkan dengan data awal (U_desain).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: penukar panas dengan U_desain = 1.200 W/(m²·K) turun menjadi U_aktual = 960 W/(m²·K). Maka CF = (960 / 1.200) × 100% = 80%, yang berarti sudah melewati ambang 85% sehingga perlu dijadwalkan pembersihan. Latihan: apa makna fisis dari naiknya nilai R_f dari 0,0001 ke 0,0004 m²·K/W? (Sumber: TEMA Standards 10th Edition, Tubular Exchanger Manufacturers Association).</p>
   <h4>Batas Cakupan</h4><p>Derivasi korelasi angka Nusselt, Reynolds, dan Prandtl untuk tiap geometri dibahas di <strong>Buku 42</strong>.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan data suhu harian dengan jadwal pembersihan preventif di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data suhu harian dengan jadwal pembersihan preventif di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menghitung U_aktual menggunakan selisih suhu rata-rata sederhana ketika perbandingan ΔT_1 / ΔT_2 > 2.</p>
   </details>
   <details>
@@ -426,7 +426,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan daya chiller/pompa sebelum dan sesudah pencucian terakhir. 2) Hitung biaya listrik tambahan per minggu akibat <em>fouling</em>. 3) Jadwalkan cuci ketika akumulasi rugi listrik mendekati biaya pembersihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kondensor yang kotor selama 4 bulan menaikkan suhu kondensasi 2,8°C (≈ +5°F) sehingga daya chiller 350 kW naik ≈ 28 kW ekstra; pembersihan mekanis akhir pekan langsung memulihkan konsumsi listrik normal. Latihan: sebutkan dua dampak energi sekaligus ketika kerak menumpuk di sisi air penukar panas. (Sumber: TEMA Standards 10th Edition, Tubular Exchanger Manufacturers Association; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Optimasi ekonomi <em>cleaning cycle</em> finansial tingkat lanjut merujuk rumpun Matematika Keuangan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi evaluasi <em>approach</em> Bab 2D dan jadwal perawatan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi <em>approach</em> Bab 2D dan jadwal perawatan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menunda pembersihan kondensor hingga alarm <em>high pressure trip</em> berbunyi di tengah puncak produksi.</p>
   </details>
   <details>
@@ -452,7 +452,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Lakukan pengukuran ΔT, ΔP, dan <em>approach</em> sebelum pencucian. 2) Jalankan pembersihan sesuai jenis kotoran. 3) Ulangi pengukuran pada beban serupa setelah unit kembali normal untuk memastikan pemulihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: setelah <em>backwash</em> 20 menit pada <em>plate heat exchanger</em> air pendingin, ΔP turun dari 1,4 bar ke 0,55 bar dan suhu keluar kembali turun 2,3°C. Latihan: mengapa pencatatan CF dan ΔP sesudah pembersihan wajib dilakukan? (Sumber: TEMA Standards 10th Edition, Tubular Exchanger Manufacturers Association).</p>
   <h4>Batas Cakupan</h4><p>Pembersihan kimia (<em>acid cleaning</em>) dan penanganan limbah kimia harus mengikuti prosedur keselamatan spesialis.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan dalam siklus pemeliharaan utilitas pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan dalam siklus pemeliharaan utilitas pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Melakukan pencucian fisik tanpa pernah mencatat bukti kenaikan efisiensi sebelum dan sesudah.</p>
   </details>
 </details>
@@ -470,7 +470,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Plot kapasitas aliran (Q) dan <em>head</em> (TDH) terukur di atas kurva pabrikan. 2) Periksa jarak titik kerja terhadap BEP. 3) Evaluasi apakah pompa mengalami <em>oversizing</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa CHW 150 m³/jam dipilih untuk <em>head</em> 35 m namun hambatan aktual jaringan hanya 22 m; pompa bekerja jauh di kanan BEP dengan efisiensi turun dari 79% ke 61% dan boros listrik. Latihan: apa perbedaan utama kurva sistem <em>closed loop</em> CHW dibanding <em>open loop</em> menara pendingin? (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perancangan geometri impeler atau simulasi CFD kavitasi.</p>
-  <h4>Keterkaitan</h4><p>Mendasari penerapan VFD di Bab 8 dan <em>trimming</em> impeler.</p>
+  <h4>Keterkaitan</h4><p>Mendasari penerapan VFD di Bab 7E, <em>retrofit</em> VFD di Bab 13B, dan <em>trimming</em> impeler.</p>
   <h4>Kesalahan umum</h4><p>Memilih pompa dengan margin keamanan <em>head</em> +30% lalu membuang kelebihannya lewat katup <em>throttle</em>.</p>
   </details>
   <details>
@@ -483,7 +483,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur aliran Q (ultrasonic <em>flowmeter</em>), tekanan <em>suction/discharge</em> (ΔP), dan daya listrik 3-fasa (kW). 2) Konversi ΔP ke <em>head</em> (H). 3) Hitung η_tot dan bandingkan dengan kurva pabrikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa CHW mengalirkan 0,04 m³/s (144 m³/jam) pada <em>head</em> 24 m dengan daya listrik masuk 15,2 kW. Maka P_hid = (1.000 × 9,81 × 0,04 × 24) / 1.000 = 9,42 kW, sehingga η_tot = 9,42 / 15,2 = 62%. Latihan: hitung efisiensi <em>wire-to-water</em> bila Q = 0,03 m³/s, H = 30 m, dan daya listrik = 13,5 kW. (Sumber: ISO 50001:2018 + Amd 1:2024 &amp; ISO 50006:2023, Sistem dan Indikator Kinerja Energi).</p>
   <h4>Batas Cakupan</h4><p>Bukan uji penerimaan laboratorium pompa penuh ISO 9906.</p>
-  <h4>Keterkaitan</h4><p>Menjadi input langsung audit efisiensi pompa dan target KPI Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung audit efisiensi pompa dan target KPI Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengira arus motor (Ampere) saja sudah cukup untuk menghitung daya nyata tanpa faktor daya dan tegangan.</p>
   </details>
   <details>
@@ -496,7 +496,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur penurunan tekanan melintasi katup buang yang dicekik. 2) Jika katup selalu tertutup sebagian sepanjang tahun, hitung diameter impeler baru. 3) Konsultasikan dengan pabrikan sebelum pemesinan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pompa <em>condenser water</em> terus beroperasi dengan katup buang tertutup 40% (membuang 7 m <em>head</em>). <em>Impeller trimming</em> sebesar 10% memangkas <em>head</em> dan menurunkan daya listrik hampir 25% tanpa mengubah pipa. Latihan: sebutkan satu kondisi kapan <em>VFD</em> lebih cocok dibanding <em>impeller trimming</em>. (Sumber: ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur bubut mekanis atau <em>dynamic balancing</em> impeler di bengkel.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi strategi pompa variabel di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi strategi pompa variabel di Bab 7D–E dan Bab 13B.</p>
   <h4>Kesalahan umum</h4><p>Menutup katup buang pompa terlalu jauh hingga memicu panas berlebih dan kerusakan <em>mechanical seal</em>.</p>
   </details>
   <details>
@@ -566,7 +566,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Susuri jalur pipa dari ruang utilitas sampai mesin pengguna. 2) Ambil foto titik panas/dingin ekstrem. 3) Beri label nomor titik langsung di gambar tata letak pipa agar mudah ditindaklanjuti.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: survei termografi di pabrik tekstil menemukan 14 katup air panas tanpa penutup isolasi dan 8 meter isolasi pipa CHW yang basah kuyup; penutupan jaket lepas-pasang memulihkan suhu pasokan proses dengan cepat. Latihan: mengapa permukaan aluminium mengilap (<em>cladding</em>) memberi pembacaan suhu semu pada kamera termal? (Sumber: ASTM C680-23a, Estimate of the Heat Gain or Loss and the Surface Temperatures of Insulated Systems).</p>
   <h4>Batas Cakupan</h4><p>Analisis NDT struktur metalurgi pipa berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan data suhu jaringan di Bab 5B dengan rencana perbaikan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan data suhu jaringan di Bab 5B dengan rencana aksi Bab 14 dan inspeksi tahunan Bab 15E.</p>
   <h4>Kesalahan umum</h4><p>Memeriksa hanya pipa lurus panjang namun melewatkan seluruh sambungan flensa dan katup.</p>
   </details>
   <details>
@@ -610,7 +610,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Gambar diagram <em>metering</em> yang menandai setiap kWh dan aliran panas utama. 2) Pastikan titik hitung kW/ton_plant tercakup penuh. 3) Catat spesifikasi rentang ukur dan akurasi tiap alat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik memasang tiga meter daya baru (chiller, kelompok pompa, kipas menara) dan satu <em>flowmeter</em> ultrasonik permanen sehingga dapat melacak kW/ton_plant per <em>shift</em> secara otomatis. Latihan: sebutkan minimal empat titik ukur daya listrik untuk menghitung kW/ton_plant. (Sumber: ISO 50001:2018 + Amd 1:2024 &amp; ISO 50006:2023, Sistem dan Indikator Kinerja Energi; ASHRAE Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas protokol pengkabelan sinyal industri secara rinci.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar ketersediaan data untuk target dan KPI Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar ketersediaan data untuk target dan KPI Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memasang banyak sensor mahal di cabang kecil tetapi membiarkan daya total chiller dan pompa bergabung dalam satu panel.</p>
   </details>
   <details>
