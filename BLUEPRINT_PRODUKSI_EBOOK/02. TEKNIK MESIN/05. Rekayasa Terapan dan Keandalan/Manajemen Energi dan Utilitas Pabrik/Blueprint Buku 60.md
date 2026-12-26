@@ -2217,11 +2217,11 @@
 
   <h4>Rumus &amp; prosedur</h4><p>Cari setiap PRV besar yang menurunkan tekanan uap di atas 5 bar secara terus-menerus (misal dari ketel 25 bar ke header proses 4 bar); evaluasi potensi pemasangan turbin uap mini sebagai pengganti paralel.</p>
 
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik kimia menurunkan uap 15 ton/jam (4,17 kg/s) dari 20 bar jenuh ke 4 bar jenuh melalui PRV; dengan turbin uap tekanan balik (eta isentropik 65% dan eta generator 95%), dapat dibangkitkan sekitar 450–500 kW listrik secara terus-menerus hampir tanpa tambahan bahan bakar. Latihan: identifikasi apakah PRV tetap harus dipasang sebagai jalur bypass otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik kimia menurunkan uap 15 ton/jam (4,17 kg/s) dari 20 bar jenuh ke 4 bar jenuh melalui PRV; dengan turbin uap tekanan balik (eta isentropik 65% dan eta generator 95%), dengan penurunan entalpi isentropik sekitar 265–290 kJ/kg (nilai tengah 275 kJ/kg), dapat dibangkitkan sekitar 680–740 kW listrik (titik tengah sekitar 708 kW) secara terus-menerus hampir tanpa tambahan bahan bakar. Latihan: identifikasi apakah PRV tetap harus dipasang sebagai jalur bypass otomatis.</p>
 
   <h4>Batas Cakupan</h4><p>Desain sudu turbin dan sistem gubernur hidrolik rinci dibahas pada rumpun Turbin, Pompa, dan Kompresor.</p>
 
-  <h4>Keterkaitan</h4><p>Berhubungan erat dengan keseimbangan header uap bertingkat HP/MP/LP pada Buku 54. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4–5.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan erat dengan keseimbangan header uap bertingkat HP/MP/LP pada Buku 54. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4.</p>
 
   <h4>Kesalahan umum</h4><p>Melepas PRV eksisting seluruhnya setelah memasang turbin uap sehingga saat turbin dirawat aliran uap proses pabrik terputus total.</p>
 
@@ -2246,7 +2246,7 @@
 
   <h4>Batas Cakupan</h4><p>Kontrol kimia air kondensor dan vakum ejektor dibahas dalam literatur pembangkit daya dan Buku 57.</p>
 
-  <h4>Keterkaitan</h4><p>Menutup perbandingan opsi turbin uap industri dalam kerangka CHP. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4–5.</p>
+  <h4>Keterkaitan</h4><p>Menutup perbandingan opsi turbin uap industri dalam kerangka CHP. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4.</p>
 
   <h4>Kesalahan umum</h4><p>Menyalahkan rendahnya efisiensi total sistem saat mode kondensasi aktif penuh karena lupa bahwa kondensor memang membuang panas laten ke menara pendingin.</p>
 
@@ -2271,7 +2271,7 @@
 
   <h4>Batas Cakupan</h4><p>Kepekaan debu halus pada penyaring udara masuk dan tekanan kompresor gas tetap wajib diperhatikan.</p>
 
-  <h4>Keterkaitan</h4><p>Melengkapi pilihan skala mikro di katalog U.S. EPA. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4–5.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pilihan skala mikro di katalog U.S. EPA. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 5.</p>
 
   <h4>Kesalahan umum</h4><p>Memasang mikroturbin di lingkungan pabrik berat berdebu tebal tanpa filtrasi udara masuk ekstra yang menyumbat recuperator internalnya.</p>
 
@@ -2296,7 +2296,7 @@
 
   <h4>Batas Cakupan</h4><p>Teknologi elektrolisis produksi hidrogen hijau dan kimia elektrokimia berada di luar cakupan pengantar Buku 60.</p>
 
-  <h4>Keterkaitan</h4><p>Menutup daftar lima prime mover utama dalam U.S. EPA Catalog of CHP Technologies. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4–5.</p>
+  <h4>Keterkaitan</h4><p>Menutup daftar lima prime mover utama dalam U.S. EPA Catalog of CHP Technologies. Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 6.</p>
 
   <h4>Kesalahan umum</h4><p>Mengabaikan biaya penggantian tumpukan sel (stack replacement cost) dalam proyeksi OPEX 15 tahun.</p>
 
@@ -2321,7 +2321,7 @@
 
   <h4>Batas Cakupan</h4><p>Pastikan ketersediaan teknisi lokal dan suku cadang resmi di Indonesia sebelum memilih merek paket impor.</p>
 
-  <h4>Keterkaitan</h4><p>Mempersiapkan pertimbangan praktis menuju integrasi trigenerasi (Bab 17). Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 4–5.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan pertimbangan praktis menuju integrasi trigenerasi (Bab 17). Sumber: U.S. EPA (2017/2026), Catalog of CHP Technologies, Section 7.</p>
 
   <h4>Kesalahan umum</h4><p>Mengasumsikan harga paket kontainer sudah mencakup fondasi beton, crane angkat berat, pipa penghubung ke ketel, dan biaya uji laik operasi.</p>
 
