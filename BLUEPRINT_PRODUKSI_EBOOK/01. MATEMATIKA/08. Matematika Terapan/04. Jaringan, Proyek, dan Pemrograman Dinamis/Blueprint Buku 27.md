@@ -1254,7 +1254,7 @@
   <h4>Poin bahasan</h4>
   <p>Rumus $T_j = \max(0, C_{2,j} - d_j)$ dan $n_T = \sum \mathbf{1}_{T_j \gt 0}$. Rujukan bab: [S2] Ch. 6, [S3] Ch. 2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Indikator ketepatan waktu pengiriman sangat krusial bila kontrak pelanggan memuat penalti keterlambatan.</p>
+  <p>Indikator ketepatan waktu pengiriman sangat penting bila kontrak pelanggan memuat penalti keterlambatan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>$T_j = \max(0, C_{2,j} - d_j), \qquad L_{\max} = \max_j (C_{2,j} - d_j).$</p>
   <h4>Contoh &amp; latihan</h4>
