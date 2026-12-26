@@ -24,7 +24,7 @@
   <summary><h3>B. Konfigurasi FWD, RWD, AWD, dan 4WD</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan efisiensi ruang, distribusi bobot, serta keunggulan traksi keempat tata letak penggerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan efisiensi ruang, distribusi bobot, serta keunggulan traksi keempat tata letak penggerak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan efisiensi ruang, distribusi bobot, serta keunggulan traksi keempat tata letak penggerak.</p>
   <h4>Poin bahasan</h4><p>FWD unggul pada efisiensi ruang dan traksi salju/hujan ringan, RWD unggul pada keseimbangan distribusi bobot dan beban tarik, sedangkan AWD/4WD memaksimalkan traksi empat roda. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>FF (FWD), FR (RWD), AWD (full-time), 4WD (part-time + transfer case).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi posisi mesin (transversal vs longitudinal). 2. Periksa ada tidaknya poros kopel panjang dan transfer case.</p>
@@ -37,7 +37,7 @@
   <summary><h3>C. Efisiensi mekanis dan rugi parasitik drivetrain</h3></summary>
   <p><strong>Catatan:</strong> Memahami porsi kehilangan daya akibat gesekan roda gigi, pengadukan oli, bantalan, dan sambungan universal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami porsi kehilangan daya akibat gesekan roda gigi, pengadukan oli, bantalan, dan sambungan universal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami porsi kehilangan daya akibat gesekan roda gigi, pengadukan oli, bantalan, dan sambungan universal.</p>
   <h4>Poin bahasan</h4><p>Semakin banyak pasangan gigi dan belokan sudut (misal gardan hipoid dan transfer case), semakin besar rugi daya drivetrain. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>eta_FWD ≈ 0,90-0,93; eta_RWD ≈ 0,85-0,90; eta_AWD ≈ 0,80-0,86.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung daya di roda = daya mesin × eta. 2. Pahami perbedaan angka tenaga mesin (flywheel HP) vs tenaga roda (wheel HP di dyno).</p>
@@ -50,7 +50,7 @@
   <summary><h3>D. Kebutuhan rasio gigi: tanjakan curam vs jalan tol</h3></summary>
   <p><strong>Catatan:</strong> Menghitung rentang rasio (ratio spread) agar mesin tetap bekerja pada putaran torsi puncak dan hemat bahan bakar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung rentang rasio (ratio spread) agar mesin tetap bekerja pada putaran torsi puncak dan hemat bahan bakar.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menghitung rentang rasio (ratio spread) agar mesin tetap bekerja pada putaran torsi puncak dan hemat bahan bakar.</p>
   <h4>Poin bahasan</h4><p>Gigi rendah melipatgandakan torsi untuk start awal dan menanjak; gigi overdrive (rasio di bawah 1,0) menurunkan rpm mesin saat melaju kencang. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Ratio spread = i_gigi1 / i_gigi_tertinggi; Overdrive = i kurang dari 1,0.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kecepatan kendaraan dari rpm mesin, rasio total, dan keliling ban. 2. Evaluasi rpm cruising 100 km/jam.</p>
@@ -63,7 +63,7 @@
   <summary><h3>E. Batas cakupan terhadap Buku 75, Buku 76, dan bidang Kelistrikan</h3></summary>
   <p><strong>Catatan:</strong> Menegaskan batas bahasan Buku 77 pada mekanika penyalur torsi dari kopling hingga gardan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menegaskan batas bahasan Buku 77 pada mekanika penyalur torsi dari kopling hingga gardan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menegaskan batas bahasan Buku 77 pada mekanika penyalur torsi dari kopling hingga gardan.</p>
   <h4>Poin bahasan</h4><p>Detail kemudi/suspensi berada di Buku 75, ban/roda di Buku 76, kontrol elektronik kompleks transmisi otomatis di Bidang 04 Kelistrikan, dan detail powertrain EV/hibrida lanjutan di Buku 24. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Buku 77 = mekanika kopling, transmisi, driveshaft, diferensial, dan diagnosis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Fokuskan kajian pada cara kerja mekanis, perawatan oli, dan diagnosis gejala slip/bising/getar. 2. Rujuk Bidang 04 untuk rangkaian solenoid TCU rinci.</p>
@@ -76,7 +76,7 @@
   <summary><h3>F. Standar keselamatan servis drivetrain</h3></summary>
   <p><strong>Catatan:</strong> Menekankan pengamanan jack stand, ganjal roda, suhu oli panas, dan risiko bagian berputar saat servis kolong.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menekankan pengamanan jack stand, ganjal roda, suhu oli panas, dan risiko bagian berputar saat servis kolong.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menekankan pengamanan jack stand, ganjal roda, suhu oli panas, dan risiko bagian berputar saat servis kolong.</p>
   <h4>Poin bahasan</h4><p>Pekerjaan melepas transmisi atau gardan melibatkan beban logam ratusan kilogram yang wajib ditopang dongkrak transmisi khusus. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Transmission jack; wheel chock; pelindung mata terhadap tetesan oli panas.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ganjal roda dan pastikan posisi transmisi aman sebelum melepas baut kopel. 2. Biarkan oli transmisi sedikit mendingin sebelum dikuras.</p>
@@ -107,7 +107,7 @@
   <summary><h3>B. Perhitungan kapasitas torsi kopling gesek</h3></summary>
   <p><strong>Catatan:</strong> Menghitung torsi maksimum yang mampu disalurkan pelat kopling sebelum mengalami selip.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung torsi maksimum yang mampu disalurkan pelat kopling sebelum mengalami selip.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menghitung torsi maksimum yang mampu disalurkan pelat kopling sebelum mengalami selip.</p>
   <h4>Poin bahasan</h4><p>Kapasitas torsi bergantung pada koefisien gesek kampas, gaya tekan pegas diafragma, jumlah bidang gesek, dan jari-jari efektif pelat. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>T_c = mu × F_clamp × n_bidang × r_efektif.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan satuan gaya N dan jari-jari m. 2. Kalikan faktor n = 2 untuk dua sisi kampas pelat tunggal.</p>
@@ -120,7 +120,7 @@
   <summary><h3>C. Aktuator kopling: kabel mekanis versus hidrolik</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan perawatan dan rasa pedal kopling kabel terhadap master-slave cylinder hidrolik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan perawatan dan rasa pedal kopling kabel terhadap master-slave cylinder hidrolik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan perawatan dan rasa pedal kopling kabel terhadap master-slave cylinder hidrolik.</p>
   <h4>Poin bahasan</h4><p>Sistem hidrolik lebih ringan diinjak dan menyetel otomatis keausan kampas namun membutuhkan pemeriksaan kebocoran cairan dan bleeding udara. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Master cylinder; slave cylinder; DOT 3/4 brake fluid.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cek ketinggian reservoir cairan kopling dan rembesan di bawah pedal/transmisi. 2. Buang udara bila pedal terasa empuk dan gigi sulit masuk.</p>
@@ -133,7 +133,7 @@
   <summary><h3>D. Kopling fluida dan torque converter pada transmisi otomatis</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan cara impeller, turbine, dan stator menyalurkan serta melipatgandakan torsi lewat aliran fluida ATF.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan cara impeller, turbine, dan stator menyalurkan serta melipatgandakan torsi lewat aliran fluida ATF.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan cara impeller, turbine, dan stator menyalurkan serta melipatgandakan torsi lewat aliran fluida ATF.</p>
   <h4>Poin bahasan</h4><p>Stator mengarahkan balik aliran oli dari turbine menuju impeller sehingga menghasilkan pelipatgandaan torsi (stall torque ratio ~1,8-2,5×) saat mobil mulai bergerak. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Impeller (pump); Turbine; Stator (one-way clutch); ATF.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa perbedaan putaran impeller dan turbine menghasilkan geseran fluida halus bebas hentakan. 2. Jaga suhu ATF agar tidak mendidih saat macet menanjak.</p>
@@ -146,7 +146,7 @@
   <summary><h3>E. Lock-up clutch pada torque converter modern</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan penguncian mekanis langsung antara mesin dan poros input transmisi pada kecepatan jelajah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan penguncian mekanis langsung antara mesin dan poros input transmisi pada kecepatan jelajah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan penguncian mekanis langsung antara mesin dan poros input transmisi pada kecepatan jelajah.</p>
   <h4>Poin bahasan</h4><p>Lock-up clutch menghilangkan rugi selip fluida di jalan tol sehingga memangkas konsumsi bahan bakar secara nyata dan menurunkan suhu ATF. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>TCC = Torque Converter Clutch; direct mechanical lock.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Amati penurunan rpm tipis (~200-400 rpm) saat TCC mengunci di sekitar 60-80 km/jam. 2. Periksa gejala bergetar (shudder) jika oli ATF tua.</p>
@@ -177,7 +177,7 @@
   <summary><h3>B. Cara kerja cincin sinkromesh (synchronizer)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana gesekan kerucut kuningan menyamakan kecepatan poros dan gigi sebelum selongsong pengunci bergeser.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana gesekan kerucut kuningan menyamakan kecepatan poros dan gigi sebelum selongsong pengunci bergeser.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bagaimana gesekan kerucut kuningan menyamakan kecepatan poros dan gigi sebelum selongsong pengunci bergeser.</p>
   <h4>Poin bahasan</h4><p>Tanpa sinkromesh, pengemudi harus melakukan teknik double-clutching untuk menyamakan putaran gigi agar tidak beradu keras (krek). (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Synchronizer hub; sleeve; blocker ring (kuningan/karbon); dog teeth.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan oli transmisi manual dengan spesifikasi API GL-4 yang ramah logam kuningan bila diminta pabrikan. 2. Injak penuh kopling saat berpindah gigi.</p>
@@ -190,7 +190,7 @@
   <summary><h3>C. Roda gigi lurus (spur) versus gigi miring (helical)</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan tingkat kebisingan, kapasitas torsi, serta timbulnya gaya dorong aksial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan tingkat kebisingan, kapasitas torsi, serta timbulnya gaya dorong aksial.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan tingkat kebisingan, kapasitas torsi, serta timbulnya gaya dorong aksial.</p>
   <h4>Poin bahasan</h4><p>Gigi miring memiliki kontak bertahap sehingga jauh lebih senyap untuk gigi maju, namun menimbulkan gaya aksial yang menuntut bantalan tirus/bola penahan. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Helix angle; axial thrust load.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi bantalan ujung poros bila terdengar suara mendengung meningkat di gigi tertentu. 2. Pahami alasan gigi mundur memakai gigi lurus yang lebih murah.</p>
@@ -203,7 +203,7 @@
   <summary><h3>D. Shift linkage, kabel pemindah, dan detent mechanism</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan fungsi mekanisme bola pegas penahan agar gigi tidak mudah terlepas (pop-out) ke netral.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan fungsi mekanisme bola pegas penahan agar gigi tidak mudah terlepas (pop-out) ke netral.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan fungsi mekanisme bola pegas penahan agar gigi tidak mudah terlepas (pop-out) ke netral.</p>
   <h4>Poin bahasan</h4><p>Kelonggaran bushing tuas atau kabel pemindah membuat rasa tuas lembek dan gigi sulit tepat pada jalurnya. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Shift fork; detent ball/spring; interlock pin (pencegah dua gigi masuk bersamaan).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa keausan bushing karet tuas persneling bila posisi gigi terasa longgar. 2. Periksa bantalan ujung poros bila gigi melompat sendiri ke netral saat lepas gas.</p>
@@ -216,7 +216,7 @@
   <summary><h3>E. Rasio gigi mundur dan perhitungan kecepatan kendaraan</h3></summary>
   <p><strong>Catatan:</strong> Menghitung putaran roda dan kecepatan maksimum teoretis pada setiap tingkat gigi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung putaran roda dan kecepatan maksimum teoretis pada setiap tingkat gigi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menghitung putaran roda dan kecepatan maksimum teoretis pada setiap tingkat gigi.</p>
   <h4>Poin bahasan</h4><p>Gigi 1 memiliki rasio terbesar untuk menanjak dan berakselerasi; gigi tertinggi memiliki rasio terkecil agar mesin berputar tenang di kecepatan tol. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>v (km/jam) = (RPM × 60 × Keliling_ban_m) / (i_trans × i_gardan × 1000).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Masukkan RPM mesin, keliling ban dalam meter, dan rasio total. 2. Bandingkan lompatan RPM antar-gigi saat berpindah naik.</p>
@@ -247,7 +247,7 @@
   <summary><h3>B. Kopling basah (multi-plate clutch) dan rem pita (band)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana tekanan oli hidrolik mengunci cakram gesek majemuk terendam ATF untuk mengaktifkan tiap gigi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana tekanan oli hidrolik mengunci cakram gesek majemuk terendam ATF untuk mengaktifkan tiap gigi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bagaimana tekanan oli hidrolik mengunci cakram gesek majemuk terendam ATF untuk mengaktifkan tiap gigi.</p>
   <h4>Poin bahasan</h4><p>Serangkaian pelat baja dan kampas tipis terendam oli menyalurkan torsi besar dalam ruang sempit dengan disipasi panas lebih baik dari kopling kering. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Multi-plate wet clutch; brake band; servo piston.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jaga kebersihan filter ATF agar katup kontrol tidak tersumbat partikel gesek. 2. Hindari menahan mobil di tanjakan memakai gas (slip).</p>
@@ -260,7 +260,7 @@
   <summary><h3>C. Peran valve body, solenoid, dan sinyal kontrol (ringkas)</h3></summary>
   <p><strong>Catatan:</strong> Memahami bagaimana otak hidrolik-elektronik mengarahkan aliran ATF sesuai posisi gas dan kecepatan kendaraan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bagaimana otak hidrolik-elektronik mengarahkan aliran ATF sesuai posisi gas dan kecepatan kendaraan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami bagaimana otak hidrolik-elektronik mengarahkan aliran ATF sesuai posisi gas dan kecepatan kendaraan.</p>
   <h4>Poin bahasan</h4><p>Transmisi otomatis modern menggunakan katup solenoid elektronik untuk mengatur kehalusan perpindahan gigi secara adaptif. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Valve body; shift solenoid; line pressure; TCM/TCU.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kelayakan oli dan konektor kabel eksternal sebelum menyimpulkan kerusakan mekanis. 2. Rujuk Bidang 04 Kelistrikan untuk detail rangkaian elektronik TCU.</p>
@@ -273,7 +273,7 @@
   <summary><h3>D. Pendinginan ATF dan bahaya panas berlebih (overheating)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa panas adalah pembunuh nomor satu umur transmisi otomatis terutama saat macet atau menarik beban.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa panas adalah pembunuh nomor satu umur transmisi otomatis terutama saat macet atau menarik beban.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan mengapa panas adalah pembunuh nomor satu umur transmisi otomatis terutama saat macet atau menarik beban.</p>
   <h4>Poin bahasan</h4><p>Kenaikan suhu ATF melampaui batas optimal (~90-100 °C) mempercepat oksidasi oli dan pengerasan sil karet dalam hitungan bulan. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>ATF cooler (di dalam radiator atau eksternal); batas panas tipikal ~110-120 °C.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pasang cooler ATF tambahan bila kendaraan sering menarik trailer atau melewati jalur pegunungan berat. 2. Pastikan kisi radiator bebas kotoran.</p>
@@ -286,7 +286,7 @@
   <summary><h3>E. Park pawl dan keselamatan parkir di tanjakan</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan fungsi pasak kecil mekanis yang mengunci poros output saat tuas berada di posisi 'P'.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan fungsi pasak kecil mekanis yang mengunci poros output saat tuas berada di posisi 'P'.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan fungsi pasak kecil mekanis yang mengunci poros output saat tuas berada di posisi 'P'.</p>
   <h4>Poin bahasan</h4><p>Park pawl tidak dirancang menahan bobot mobil penuh sendirian di tanjakan curam tanpa bantuan rem parkir tangan/kaki. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Parking pawl; parking gear; parking brake.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Di tanjakan: berhenti → tarik rem parkir kuat → lepas pedal rem sebentar agar beban pindah ke rem parkir → baru geser ke P. 2. Lakukan sebaliknya saat berangkat.</p>
@@ -317,7 +317,7 @@
   <summary><h3>B. Dual-Clutch Transmission (DCT) basah vs kering</h3></summary>
   <p><strong>Catatan:</strong> Menguraikan dua poros input terpisah (gigi ganjil dan genap) yang memungkinkan perpindahan gigi super cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguraikan dua poros input terpisah (gigi ganjil dan genap) yang memungkinkan perpindahan gigi super cepat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menguraikan dua poros input terpisah (gigi ganjil dan genap) yang memungkinkan perpindahan gigi super cepat.</p>
   <h4>Poin bahasan</h4><p>Saat mobil berjalan di gigi 2, gigi 3 sudah terpasang siap di kopling sebelah sehingga perpindahan berlangsung dalam hitungan milidetik. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Dry DCT (mobil kecil, efisien) vs Wet DCT (torsi besar, lebih tahan macet panas).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hindari kebiasaan menahan mobil merayap pelan (creeping) terlalu lama pada DCT kering. 2. Ganti oli DCT basah sesuai interval ketat.</p>
@@ -330,7 +330,7 @@
   <summary><h3>C. Automated Manual Transmission (AMT / AGS)</h3></summary>
   <p><strong>Catatan:</strong> Memahami konstruksi transmisi manual standar yang pengoperasian kopling dan pemindah giginya digerakkan aktuator listrik/hidrolik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami konstruksi transmisi manual standar yang pengoperasian kopling dan pemindah giginya digerakkan aktuator listrik/hidrolik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami konstruksi transmisi manual standar yang pengoperasian kopling dan pemindah giginya digerakkan aktuator listrik/hidrolik.</p>
   <h4>Poin bahasan</h4><p>AMT menawarkan biaya pembuatan rendah dan efisiensi mirip manual namun memiliki jeda hentakan halus saat perpindahan gigi dibanding otomatis penuh. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Aktuator kopling; aktuator shift; kontrol elektronik.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Beradaptasi dengan sedikit mengangkat pedal gas halus saat berpindah gigi agar perpindahan makin mulus. 2. Kalibrasi titik temu kopling saat servis besar.</p>
@@ -343,7 +343,7 @@
   <summary><h3>D. Perbandingan efisiensi, torsi maks, dan biaya servis</h3></summary>
   <p><strong>Catatan:</strong> Menyandingkan manual, AT konvensional, CVT, DCT, dan AMT dalam satu tabel keputusan pemilihan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyandingkan manual, AT konvensional, CVT, DCT, dan AMT dalam satu tabel keputusan pemilihan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menyandingkan manual, AT konvensional, CVT, DCT, dan AMT dalam satu tabel keputusan pemilihan.</p>
   <h4>Poin bahasan</h4><p>Tidak ada satu transmisi terbaik untuk semua kebutuhan: AT tangguh untuk beban berat, CVT efisien kota halus, DCT cepat sporty, dan manual murah tahan banting. (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Kriteria: Efisiensi, Halus, Torsi Maks, Biaya Servis, Kemacetan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cocokkan jenis transmisi terhadap karakter rute utama (macet, tol, tanjakan, beban berat). 2. Pertimbangkan disiplin perawatan oli sesuai jenisnya.</p>
@@ -356,7 +356,7 @@
   <summary><h3>E. Mengapa EV menghilangkan transmisi multi-gigi</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana kurva torsi datar motor listrik memungkinkan penggunaan satu rasio reduksi tetap (single-speed).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana kurva torsi datar motor listrik memungkinkan penggunaan satu rasio reduksi tetap (single-speed).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bagaimana kurva torsi datar motor listrik memungkinkan penggunaan satu rasio reduksi tetap (single-speed).</p>
   <h4>Poin bahasan</h4><p>Motor listrik menghasilkan torsi puncak sejak 0 rpm dan berputar hingga 15.000+ rpm sehingga tidak membutuhkan kopling maupun 6-8 tingkat gigi maju. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Single-speed reduction gear (rasio tipikal ~8:1 hingga 10:1).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa arah mundur EV dicapai cukup dengan membalik putaran motor secara elektronik. 2. Rujuk Buku 24 untuk detail arsitektur powertrain EV/hibrida.</p>
@@ -387,7 +387,7 @@
   <summary><h3>B. Constant Velocity (CV) joint pada mobil FWD dan suspensi independen</h3></summary>
   <p><strong>Catatan:</strong> Membedakan outer CV joint (Rzeppa, sudut belok tajam) dari inner CV joint (tripod, mampu memanjang-memendek).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan outer CV joint (Rzeppa, sudut belok tajam) dari inner CV joint (tripod, mampu memanjang-memendek).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membedakan outer CV joint (Rzeppa, sudut belok tajam) dari inner CV joint (tripod, mampu memanjang-memendek).</p>
   <h4>Poin bahasan</h4><p>CV joint menjaga kecepatan putar roda tetap konstan tanpa denyut bahkan ketika roda depan berbelok 40° sambil suspensi mengayun. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Rzeppa joint (outer); Tripod/plunge joint (inner); CV boot.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi karet boot CV setiap rotasi ban. 2. Segera ganti boot yang sobek sebelum pasir masuk merusak bola baja dan gemuk.</p>
@@ -400,7 +400,7 @@
   <summary><h3>C. Kecepatan kritis poros kopel dan balancing driveshaft</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bahaya lendutan resonansi (whirling) pada poros panjang berdiameter tipis yang berputar sangat cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bahaya lendutan resonansi (whirling) pada poros panjang berdiameter tipis yang berputar sangat cepat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bahaya lendutan resonansi (whirling) pada poros panjang berdiameter tipis yang berputar sangat cepat.</p>
   <h4>Poin bahasan</h4><p>Makin panjang poros L dan makin kecil diameternya, makin rendah kecepatan kritis resonansi putar poros tersebut. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>N_kritis sebanding dengan d / L^2; center support bearing (kopel 2 bagian).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan poros kopel dua bagian dengan center bearing pada truk/SUV panjang. 2. Lindungi poros dari benturan batu yang dapat membuatnya penyok dan tak seimbang.</p>
@@ -413,7 +413,7 @@
   <summary><h3>D. Flex disc (guibo) dan peredam getaran torsional</h3></summary>
   <p><strong>Catatan:</strong> Mengenal cakram karet-serat penghubung transmisi dan kopel yang meredam kejutan torsi dan kebisingan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenal cakram karet-serat penghubung transmisi dan kopel yang meredam kejutan torsi dan kebisingan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengenal cakram karet-serat penghubung transmisi dan kopel yang meredam kejutan torsi dan kebisingan.</p>
   <h4>Poin bahasan</h4><p>Flex disc menghilangkan suara dentingan logam saat perpindahan gigi dan mengurangi kelelahan pada poros transmisi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Guibo / flex coupling; retak rambut karet.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa retakan karet dan kelonggaran lubang baut tiap servis besar. 2. Kencangkan baut dari sisi mur agar badan karet tidak terpuntir.</p>
@@ -426,7 +426,7 @@
   <summary><h3>E. Sudut driveline pasca-modifikasi tinggi suspensi</h3></summary>
   <p><strong>Catatan:</strong> Mengevaluasi akibat sudut kerja U-joint terlalu tajam pasca pemasangan lift kit truk atau SUV.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi akibat sudut kerja U-joint terlalu tajam pasca pemasangan lift kit truk atau SUV.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengevaluasi akibat sudut kerja U-joint terlalu tajam pasca pemasangan lift kit truk atau SUV.</p>
   <h4>Poin bahasan</h4><p>Sudut kerja U-joint berlebih mempercepat keausan bearing jarum, memicu getaran berat saat berakselerasi, dan menurunkan efisiensi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Double-cardan (CV) driveshaft; pinion angle shim.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur sudut keluaran transmisi dan sudut pinion gardan. 2. Gunakan poros double-cardan atau baji koreksi bila sudut melebihi batas aman pabrikan.</p>
@@ -457,7 +457,7 @@
   <summary><h3>B. Cara kerja diferensial terbuka (open differential)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa roda luar harus berputar lebih cepat di tikungan namun justru selip habis di lumpur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa roda luar harus berputar lebih cepat di tikungan namun justru selip habis di lumpur.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan mengapa roda luar harus berputar lebih cepat di tikungan namun justru selip habis di lumpur.</p>
   <h4>Poin bahasan</h4><p>Diferensial terbuka membagi torsi hampir selalu sama besar (50:50) ke kedua roda, sehingga roda yang licin langsung menyerap semua putaran sementara roda bertraksi diam. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Side gear; spider/pinion gear; hukum pembagi torsi 50:50.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami bahwa pada jalan kering lurus kedua roda berputar sama cepat sehingga gigi spider diam. 2. Di tikungan, gigi spider berputar untuk mengizinkan beda kecepatan kiri-kanan.</p>
@@ -470,7 +470,7 @@
   <summary><h3>C. Limited-Slip Differential (LSD) dan Differential Lock</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan mekanisme kopling gesek, Torsen (gigi heliks), dan pengunci penuh 100% untuk medan berat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan mekanisme kopling gesek, Torsen (gigi heliks), dan pengunci penuh 100% untuk medan berat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan mekanisme kopling gesek, Torsen (gigi heliks), dan pengunci penuh 100% untuk medan berat.</p>
   <h4>Poin bahasan</h4><p>LSD membatasi selisih putaran agar torsi tetap mengalir ke roda bertraksi di tikungan atau jalan licin, sedangkan locker mengunci keras kedua poros jadi satu. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Clutch-type LSD (wajib aditif friction modifier); Torsen; E-locker/Air-locker.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan diff lock hanya di medan lurus licin/lumpur dan segera matikan saat kembali ke aspal kering agar as roda tidak patah. 2. Pastikan oli LSD sesuai spesifikasi.</p>
@@ -483,7 +483,7 @@
   <summary><h3>D. Penyetelan backlash dan preload bearing gardan</h3></summary>
   <p><strong>Catatan:</strong> Memahami alasan suara meraung (whine) pada gardan yang terlalu rapat atau terlalu longgar celah giginya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami alasan suara meraung (whine) pada gardan yang terlalu rapat atau terlalu longgar celah giginya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami alasan suara meraung (whine) pada gardan yang terlalu rapat atau terlalu longgar celah giginya.</p>
   <h4>Poin bahasan</h4><p>Celah kecil antar-gigi (backlash, tipikal ~0,12 hingga 0,20 mm) menyediakan ruang pemuaian panas dan film oli pelumas. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Backlash; pinion bearing preload; contact pattern (Prussian blue).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur backlash memakai dial indicator setelah perakitan. 2. Uji pola kontak gigi memakai pasta pewarna (marking compound) pada kedua sisi gigi.</p>
@@ -496,7 +496,7 @@
   <summary><h3>E. Ventilasi gardan (breather) dan masuknya air banjir</h3></summary>
   <p><strong>Catatan:</strong> Mencegah kerusakan cepat bearing gardan akibat kontaminasi air dan lumpur yang terhisap saat gardan panas masuk genangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah kerusakan cepat bearing gardan akibat kontaminasi air dan lumpur yang terhisap saat gardan panas masuk genangan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mencegah kerusakan cepat bearing gardan akibat kontaminasi air dan lumpur yang terhisap saat gardan panas masuk genangan.</p>
   <h4>Poin bahasan</h4><p>Gardan yang panas lalu tiba-tiba terendam banjir mengalami penyusutan udara internal yang menyedot air melalui sil atau selang breather pendek. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Axle breather valve; extended breather hose; emulsi oli susu.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Segera periksa warna oli gardan setelah menerobos banjir dalam (bila putih susu, segera kuras ulang). 2. Periksa lubang breather agar tidak tersumbat lumpur kering.</p>
@@ -527,7 +527,7 @@
   <summary><h3>B. Bahaya driveline wind-up pada 4WD part-time</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan tegangan puntir parah yang menumpuk saat poros depan dan belakang dikunci tanpa diferensial tengah di aspal kering.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan tegangan puntir parah yang menumpuk saat poros depan dan belakang dikunci tanpa diferensial tengah di aspal kering.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan tegangan puntir parah yang menumpuk saat poros depan dan belakang dikunci tanpa diferensial tengah di aspal kering.</p>
   <h4>Poin bahasan</h4><p>Di tikungan, roda depan menempuh lintasan lebih panjang daripada roda belakang sehingga penguncian keras di aspal kering memaksa roda melompat dan mematahkan komponen. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Driveline wind-up / binding; center differential.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hanya gunakan mode 4H/4L part-time di tanah, kerikil, lumpur, atau pasir yang mengizinkan sedikit selip roda. 2. Kembalikan ke 2H segera saat kembali ke aspal kering.</p>
@@ -540,7 +540,7 @@
   <summary><h3>C. Sistem AWD full-time dan kopling tengah elektronik</h3></summary>
   <p><strong>Catatan:</strong> Memahami bagaimana mobil modern membagi torsi depan-belakang otomatis memakai kopling multi-pelat atau diferensial tengah Torsen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bagaimana mobil modern membagi torsi depan-belakang otomatis memakai kopling multi-pelat atau diferensial tengah Torsen.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami bagaimana mobil modern membagi torsi depan-belakang otomatis memakai kopling multi-pelat atau diferensial tengah Torsen.</p>
   <h4>Poin bahasan</h4><p>Sensor kecepatan keempat roda mendeteksi selip halus lalu langsung mengalirkan torsi ke sumbu belakang dalam hitungan milidetik. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Haldex/multi-plate coupling; Torsen center diff; torque vectoring.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Wajib menjaga keseragaman ukuran ban keempat roda sesuai Bab 7D Buku 76. 2. Ganti oli kopling AWD sesuai jadwal pabrikan.</p>
@@ -553,7 +553,7 @@
   <summary><h3>D. Torque vectoring untuk kelincahan menikung</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan pengiriman torsi lebih besar ke roda luar belakang guna membantu mobil membelok lebih tajam dan mengurangi understeer.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan pengiriman torsi lebih besar ke roda luar belakang guna membantu mobil membelok lebih tajam dan mengurangi understeer.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan pengiriman torsi lebih besar ke roda luar belakang guna membantu mobil membelok lebih tajam dan mengurangi understeer.</p>
   <h4>Poin bahasan</h4><p>Torque vectoring dapat dilakukan secara pasif memakai rem selektif (ESC) atau aktif memakai dua kopling independen di gardan belakang. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Active rear differential; brake-based torque vectoring.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kenali perbedaan efisiensi antara sistem berbasis rem vs kopling mekanis aktif. 2. Pastikan oli gardan khusus torque vectoring diganti tepat waktu.</p>
@@ -566,7 +566,7 @@
   <summary><h3>E. Perawatan rantai, pelumas, dan sil pada transfer case</h3></summary>
   <p><strong>Catatan:</strong> Menjaga keawetan komponen 4WD lewat inspeksi rantai kendor, kebocoran sil output, dan penggantian oli rutin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjaga keawetan komponen 4WD lewat inspeksi rantai kendor, kebocoran sil output, dan penggantian oli rutin.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjaga keawetan komponen 4WD lewat inspeksi rantai kendor, kebocoran sil output, dan penggantian oli rutin.</p>
   <h4>Poin bahasan</h4><p>Transfer case yang kering oli atau berantai melar menimbulkan suara gemeretak keras saat akselerasi di mode 4WD. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Transfer case fluid; chain stretch; output shaft seal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa rembesan oli di sambungan poros depan dan belakang. 2. Aktifkan mode 4WD sebentar sebulan sekali di jalur lurus licin/lurus lembut agar oli melumasi seluruh mekanisme.</p>
@@ -585,7 +585,7 @@
   <p><strong>Catatan:</strong> Memahami alasan alat berat seperti wheel loader dan bulldozer menggunakan transmisi powershift bebas hentakan dan reduksi hub di roda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami alasan alat berat seperti wheel loader dan bulldozer menggunakan transmisi powershift bebas hentakan dan reduksi hub di roda.</p>
-  <h4>Poin bahasan</h4><p>Final drive planetari di dalam hub roda memperbesar torsi tepat di titik akhir sehingga poros as roda dalam tidak perlu terlalu besar dan berat. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Final drive planetari di dalam hub roda memperbesar torsi tepat di titik akhir sehingga poros as roda dalam tidak perlu terlalu besar dan berat. (Esposito, 2009; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Powershift transmission; planetary hub reduction; bevel gear.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa level oli terpisah di masing-masing hub roda final drive. 2. Pantau serpihan logam magnetik pada baut pembuangan oli.</p>
   <h4>Contoh &amp; latihan</h4><p>Dump truck dan excavator berat meletakkan rasio reduksi sangat besar langsung di dalam hub roda agar beban torsi ekstrem hanya diterima oleh beberapa gigi pendek di luar. Mengapa baut sumbat magnetik sangat berguna saat kuras oli final drive?</p>
@@ -597,7 +597,7 @@
   <summary><h3>B. Transmisi multi-range (splitter dan range-box) pada truk</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana truk berat menggabungkan kotak gigi utama dengan splitter dan range sehingga memiliki 12 hingga 18 percepatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bagaimana truk berat menggabungkan kotak gigi utama dengan splitter dan range sehingga memiliki 12 hingga 18 percepatan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bagaimana truk berat menggabungkan kotak gigi utama dengan splitter dan range sehingga memiliki 12 hingga 18 percepatan.</p>
   <h4>Poin bahasan</h4><p>Banyaknya rasio rapat menjaga mesin diesel truk tetap berada di pita torsi puncak sempit saat membawa muatan 40 ton menanjak. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Range selector (Low/High); Splitter (Half-step); PTO.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Operasikan sakelar range/splitter sesuai urutan panduan pabrikan saat kopling ditekan penuh. 2. Hindari pindah range pada kecepatan berlebih.</p>
@@ -610,8 +610,8 @@
   <summary><h3>C. Final drive hidrostatis pada excavator dan skid steer</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan penyaluran daya dari pompa oli bertekanan tinggi ke motor hidrolik roda/track tanpa poros mekanik panjang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan penyaluran daya dari pompa oli bertekanan tinggi ke motor hidrolik roda/track tanpa poros mekanik panjang.</p>
-  <h4>Poin bahasan</h4><p>Penggerak hidrostatis memungkinkan kontrol kecepatan sangat halus maju-mundur serta kemampuan berputar di tempat (zero-turn) pada skid steer. (Halderman, 2020)</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan penyaluran daya dari pompa oli bertekanan tinggi ke motor hidrolik roda/track tanpa poros mekanik panjang.</p>
+  <h4>Poin bahasan</h4><p>Penggerak hidrostatis memungkinkan kontrol kecepatan sangat halus maju-mundur serta kemampuan berputar di tempat (zero-turn) pada skid steer. (Esposito, 2009; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Hydraulic pump; travel motor; travel reduction gearbox.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jaga kebersihan filter oli hidrolik pada tingkat mikron tinggi. 2. Periksa tekanan operasi dan suhu kerja hidrolik secara rutin.</p>
   <h4>Contoh &amp; latihan</h4><p>Kontaminasi pasir kecil saja di dalam sistem hidrostatis bertekanan ratusan bar dapat menggores komponen pompa dan langsung melumpuhkan tenaga dorong alat berat. Mengapa excavator berantai baja (track) hampir seluruhnya memakai motor hidrostatis?</p>
@@ -623,8 +623,8 @@
   <summary><h3>D. Pengantar drivetrain kendaraan hibrida (HEV/PHEV)</h3></summary>
   <p><strong>Catatan:</strong> Mengenal cara kerja penggabungan mesin bensin dan motor listrik pada konfigurasi paralel, seri, dan power-split (ringkas).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenal cara kerja penggabungan mesin bensin dan motor listrik pada konfigurasi paralel, seri, dan power-split (ringkas).</p>
-  <h4>Poin bahasan</h4><p>Motor listrik membantu torsi awal efisiensi rendah mesin bensin sekaligus memulihkan energi pengereman menjadi listrik baterai. (Halderman, 2020)</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengenal cara kerja penggabungan mesin bensin dan motor listrik pada konfigurasi paralel, seri, dan power-split (ringkas).</p>
+  <h4>Poin bahasan</h4><p>Motor listrik membantu torsi awal efisiensi rendah mesin bensin sekaligus memulihkan energi pengereman menjadi listrik baterai. (Esposito, 2009; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>HEV; PHEV; E-CVT power-split (detail lengkap dirujuk ke Buku 24).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi apakah kendaraan memakai kopling pemisah mesin atau planetari power-split. 2. Patuhi prosedur K3 tegangan tinggi saat servis drivetrain hibrida.</p>
   <h4>Contoh &amp; latihan</h4><p>Sistem E-CVT pada mobil hibrida memakai satu set roda gigi planetari tanpa sabuk baja sehingga sangat awet dan bebas masalah selip sabuk CVT biasa. Sebutkan alasan mengapa pembaca diarahkan merujuk Buku 24 untuk detail termodinamika dan kontrol hibrida.</p>
@@ -636,7 +636,7 @@
   <summary><h3>E. Beban regeneratif dan pelumasan pada drivetrain EV</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bahwa transmisi 1-percepatan EV tetap memiliki oli reduksi yang butuh perawatan serta menerima beban torsi dua arah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan bahwa transmisi 1-percepatan EV tetap memiliki oli reduksi yang butuh perawatan serta menerima beban torsi dua arah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan bahwa transmisi 1-percepatan EV tetap memiliki oli reduksi yang butuh perawatan serta menerima beban torsi dua arah.</p>
   <h4>Poin bahasan</h4><p>Saat pengereman regeneratif aktif, torsi motor listrik berbalik arah untuk mengisi baterai sehingga membalik sisi beban kontak gigi. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Reduction gearbox EV; bi-directional torque; oil shear stability.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa jadwal ganti oli gearbox reduksi EV sesuai manual (umumnya 60.000-120.000 km). 2. Gunakan pelumas khusus EV berkonduktivitas listrik aman bila motor terintegrasi.</p>
@@ -667,7 +667,7 @@
   <summary><h3>B. Gigi manual keras masuk atau melompat keluar (pop-out)</h3></summary>
   <p><strong>Catatan:</strong> Membedakan masalah kopling kurang lepas (drag), kabel pemindah kendor, dari sinkromesh dan detent aus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan masalah kopling kurang lepas (drag), kabel pemindah kendor, dari sinkromesh dan detent aus.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membedakan masalah kopling kurang lepas (drag), kabel pemindah kendor, dari sinkromesh dan detent aus.</p>
   <h4>Poin bahasan</h4><p>Bila semua gigi keras terutama gigi 1 dan mundur, curigai kopling tidak memutus penuh; bila hanya satu gigi tertentu (misal gigi 2), curigai sinkromesh gigi tersebut. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Clutch drag; blocker ring wear; shift fork bent.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Uji kondisi mesin mati vs menyala. 2. Jika lancar saat mesin mati namun keras saat menyala, fokuskan pemeriksaan ke sistem pelepas kopling/hidrolik.</p>
@@ -680,7 +680,7 @@
   <summary><h3>C. Diagnosis transmisi otomatis: selip, delay, dan flare</h3></summary>
   <p><strong>Catatan:</strong> Mengenali gejala jeda lama saat pindah dari N ke D/R serta lonjakan rpm sesaat di antara pergantian gigi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali gejala jeda lama saat pindah dari N ke D/R serta lonjakan rpm sesaat di antara pergantian gigi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengenali gejala jeda lama saat pindah dari N ke D/R serta lonjakan rpm sesaat di antara pergantian gigi.</p>
   <h4>Poin bahasan</h4><p>Jeda panjang masuk gigi dan lonjakan rpm (flare) umumnya dipicu level ATF rendah, filter tersumbat, sil piston mengeras, atau tekanan pompa lemah. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Engagement delay; shift flare; harsh shift; limp mode.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa level dan bau ATF sesuai prosedur suhu kerja pabrikan. 2. Pindai kode DTC modul TCM sebelum menyimpulkan kerusakan mekanis dalam.</p>
@@ -693,7 +693,7 @@
   <summary><h3>D. Diagnosis getaran shudder pada CVT dan TCC otomatis</h3></summary>
   <p><strong>Catatan:</strong> Membedakan getaran halus di kecepatan 40 hingga 80 km/jam akibat fluida tua dari ketidakseimbangan roda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan getaran halus di kecepatan 40 hingga 80 km/jam akibat fluida tua dari ketidakseimbangan roda.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membedakan getaran halus di kecepatan 40 hingga 80 km/jam akibat fluida tua dari ketidakseimbangan roda.</p>
   <h4>Poin bahasan</h4><p>Getaran seperti melindas pita kejut jalan (rumble strip) saat akselerasi lembut sering disebabkan oli CVT/ATF yang kehilangan sifat aditif geseknya. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>TCC shudder; CVT belt judder.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Amati apakah getaran berubah saat kecepatan tetap namun gigi diturunkan manual. 2. Lakukan penggantian fluida sesuai spesifikasi terlebih dahulu sebelum overhaul.</p>
@@ -706,7 +706,7 @@
   <summary><h3>E. Menghindari overhaul mahal karena salah diagnosis sensor</h3></summary>
   <p><strong>Catatan:</strong> Menekankan pemeriksaan sensor kecepatan (VSS), posisi throttle (TPS), dan kabel massa sebelum membongkar transmisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menekankan pemeriksaan sensor kecepatan (VSS), posisi throttle (TPS), dan kabel massa sebelum membongkar transmisi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menekankan pemeriksaan sensor kecepatan (VSS), posisi throttle (TPS), dan kabel massa sebelum membongkar transmisi.</p>
   <h4>Poin bahasan</h4><p>Satu sensor kecepatan output rusak dapat mengirim sinyal salah sehingga transmisi berpindah gigi kacau meski seluruh roda gigi bajanya masih baru. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>VSS = Vehicle Speed Sensor; TPS; uji data langsung (live data OBD-II).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Baca kode DTC dan pantau live data kecepatan roda/transmisi saat uji jalan. 2. Periksa konektor terhadap air atau korosi pin.</p>
@@ -737,7 +737,7 @@
   <summary><h3>B. Bunyi denting 'clunk' saat pindah dari D ke R atau lepas gas</h3></summary>
   <p><strong>Catatan:</strong> Mengidentifikasi kelonggaran gabungan pada U-joint, backlash gardan, atau engine/transmission mount sobek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi kelonggaran gabungan pada U-joint, backlash gardan, atau engine/transmission mount sobek.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengidentifikasi kelonggaran gabungan pada U-joint, backlash gardan, atau engine/transmission mount sobek.</p>
   <h4>Poin bahasan</h4><p>Hentakan bunyi logam sekali saat torsi berbalik arah menandakan ada celah bebas (slack) berlebihan di sepanjang jalur pemindah tenaga. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>U-joint play; axle backlash; torque mount tear.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Saat mobil diam dan rem ditahan, minta rekan mengamati pergerakan mesin ketika pindah D-R secara perlahan. 2. Goyangkan poros kopel saat di atas lift untuk mengecek celah U-joint.</p>
@@ -750,7 +750,7 @@
   <summary><h3>C. Bunyi raungan gardan: drive side vs coast side</h3></summary>
   <p><strong>Catatan:</strong> Membedakan bunyi dengung saat menginjak gas, melepas gas, atau terus-menerus dari bearing dan gigi hipoid.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan bunyi dengung saat menginjak gas, melepas gas, atau terus-menerus dari bearing dan gigi hipoid.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membedakan bunyi dengung saat menginjak gas, melepas gas, atau terus-menerus dari bearing dan gigi hipoid.</p>
   <h4>Poin bahasan</h4><p>Raungan hanya saat gas ditekan mengarah pada keausan/penyetelan pinion sisi tarik; dengung konstan yang ikut kecepatan mobil sering berasal dari wheel atau carrier bearing. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Drive whine; coast whine; bearing hum.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat rentang kecepatan tepat munculnya dengung (misal 60-80 km/jam). 2. Bedakan perubahan suara saat pedal gas ditekan vs dilepas meluncur.</p>
@@ -763,7 +763,7 @@
   <summary><h3>D. Bunyi gemericik saat pedal kopling ditekan vs dilepas</h3></summary>
   <p><strong>Catatan:</strong> Memisahkan kerusakan release bearing dari bantalan poros input transmisi manual.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan kerusakan release bearing dari bantalan poros input transmisi manual.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memisahkan kerusakan release bearing dari bantalan poros input transmisi manual.</p>
   <h4>Poin bahasan</h4><p>Bunyi mendesis/berdecit saat pedal ditekan mengarah ke release bearing (aktif bekerja); bunyi gemeretak saat pedal dilepas di posisi netral mengarah ke bearing input transmisi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Throw-out/release bearing; pilot bearing; input shaft bearing.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Dengarkan perubahan suara di posisi netral dengan mesin idle. 2. Injak pedal kopling penuh dan catat apakah bunyi muncul atau justru menghilang.</p>
@@ -776,7 +776,7 @@
   <summary><h3>E. Pengaruh frekuensi getaran untuk memisahkan roda vs kopel</h3></summary>
   <p><strong>Catatan:</strong> Menggunakan rasio final drive untuk menghitung apakah getaran berasal dari putaran roda (1×) atau kopel (3-4×).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan rasio final drive untuk menghitung apakah getaran berasal dari putaran roda (1×) atau kopel (3-4×).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menggunakan rasio final drive untuk menghitung apakah getaran berasal dari putaran roda (1×) atau kopel (3-4×).</p>
   <h4>Poin bahasan</h4><p>Pada kecepatan 100 km/jam, roda berputar sekitar 14 Hz sedangkan poros kopel dengan rasio gardan 4,0 berputar sekitar 56 Hz (terasa seperti dengungan cepat di lantai!). (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>f_kopel = FDR × f_roda (Hz).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah getaran terasa lambat di setir (roda depan) atau cepat mendengung di kursi/lantai (kopel). 2. Periksa timah kopel yang lepas atau sudut U-joint.</p>
@@ -807,7 +807,7 @@
   <summary><h3>B. Drain-and-fill versus mesin flush transmisi otomatis</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan keamanan penggantian oli bertahap (gravitasi) dari penyedotan paksa (power flush) pada transmisi tua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan keamanan penggantian oli bertahap (gravitasi) dari penyedotan paksa (power flush) pada transmisi tua.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan keamanan penggantian oli bertahap (gravitasi) dari penyedotan paksa (power flush) pada transmisi tua.</p>
   <h4>Poin bahasan</h4><p>Metode drain-and-fill mengganti sekitar 40% hingga 60% oli dengan aman tanpa melontarkan kotoran terendap ke saluran sempit valve body. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Drain-and-fill (aman berkala); cooler line flush (terkontrol); pan drop &amp; ganti filter.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pada transmisi berjarak tempuh tinggi yang jarang diganti oli, prioritaskan drain-and-fill bertahap + ganti filter. 2. Bersihkan magnet penangkap serbuk besi di bak oli (oil pan).</p>
@@ -820,7 +820,7 @@
   <summary><h3>C. Membaca warna, bau, dan serpihan oli sebagai indikator kesehatan</h3></summary>
   <p><strong>Catatan:</strong> Mengenali oli sehat, oli teroksidasi gosong, emulsi air susu, serta serpihan logam mengilap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali oli sehat, oli teroksidasi gosong, emulsi air susu, serta serpihan logam mengilap.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengenali oli sehat, oli teroksidasi gosong, emulsi air susu, serta serpihan logam mengilap.</p>
   <h4>Poin bahasan</h4><p>Oli adalah 'darah' transmisi dan gardan; perubahan warna dan bau memberi peringatan dini sebelum kerusakan berubah menjadi pecah gigi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Merah/bening (sehat), coklat tua/gosong (panas), merah muda susu (bocor coolant), serbuk berkilau (aus logam).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Teteskan sedikit oli di tisu putih bersih untuk melihat endapan karbon atau logam. 2. Jika terlihat warna susu keruh, segera periksa pendingin radiator atau air banjir.</p>
@@ -833,7 +833,7 @@
   <summary><h3>D. Mengatasi kebocoran sil poros (oil seal) dan paking</h3></summary>
   <p><strong>Catatan:</strong> Mengidentifikasi titik rawan rembesan seperti rear main seal, input/output shaft seal, dan pinion seal gardan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi titik rawan rembesan seperti rear main seal, input/output shaft seal, dan pinion seal gardan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengidentifikasi titik rawan rembesan seperti rear main seal, input/output shaft seal, dan pinion seal gardan.</p>
   <h4>Poin bahasan</h4><p>Rembesan oli kecil yang dibiarkan terus-menerus dapat mengosongkan isi oli gardan hingga kering atau merusak pelat kopling kering. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Output shaft seal; axle seal; pinion seal; breather tersumbat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bersihkan area oli kotor lalu pantau asal tetesan baru. 2. Periksa juga selang breather karena penyumbatan memicu kenaikan tekanan yang menjebol sil.</p>
@@ -846,7 +846,7 @@
   <summary><h3>E. Interval perawatan preventif dan catatan servis armada</h3></summary>
   <p><strong>Catatan:</strong> Menyusun jadwal praktis penggantian oli transmisi, CVT, gardan, transfer case, dan inspeksi karet boot CV.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun jadwal praktis penggantian oli transmisi, CVT, gardan, transfer case, dan inspeksi karet boot CV.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menyusun jadwal praktis penggantian oli transmisi, CVT, gardan, transfer case, dan inspeksi karet boot CV.</p>
   <h4>Poin bahasan</h4><p>Mengganti oli jauh lebih murah dibanding mengganti satu unit transmisi utuh; kondisi macet parah dan panas tropis memerlukan jadwal lebih pendek (severe service). (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Normal vs Severe Service (macet, tanjakan, towing, banjir).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Terapkan interval severe service untuk kota besar macet (misal ATF/CVTF tiap 40.000 km, oli gardan tiap 40.000 km). 2. Catat jenis dan merek oli yang dipakai.</p>
@@ -877,7 +877,7 @@
   <summary><h3>B. Mengemudi transmisi otomatis dan CVT di tanjakan panjang</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan kapan harus memindahkan tuas ke mode L/2/S/M atau engine brake agar rem dan oli tidak panas berlebih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kapan harus memindahkan tuas ke mode L/2/S/M atau engine brake agar rem dan oli tidak panas berlebih.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan kapan harus memindahkan tuas ke mode L/2/S/M atau engine brake agar rem dan oli tidak panas berlebih.</p>
   <h4>Poin bahasan</h4><p>Pada turunan curam panjang, mengandalkan rem kaki terus-menerus memicu rem blong (brake fade); menggunakan gigi rendah membiarkan mesin menahan laju kendaraan secara aman. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Engine braking; mode manual/S/L; penguncian gigi rendah.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pindah ke gigi lebih rendah (2 atau L) sebelum memasuki turunan curam panjang. 2. Di tanjakan macet, gunakan rem kaki saat berhenti penuh daripada menahan dengan gas.</p>
@@ -890,7 +890,7 @@
   <summary><h3>C. Bahaya memindahkan D ke R atau P saat mobil masih bergerak</h3></summary>
   <p><strong>Catatan:</strong> Menegaskan beban kejut ekstrem pada kopling basah, poros, dan pasak park pawl jika perpindahan arah dilakukan sebelum berhenti total.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menegaskan beban kejut ekstrem pada kopling basah, poros, dan pasak park pawl jika perpindahan arah dilakukan sebelum berhenti total.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menegaskan beban kejut ekstrem pada kopling basah, poros, dan pasak park pawl jika perpindahan arah dilakukan sebelum berhenti total.</p>
   <h4>Poin bahasan</h4><p>Menghentikan putaran mesin dan bodi seberat 1,5 ton secara tiba-tiba melalui roda gigi menimbulkan tegangan puntir berlipat ganda. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Zero vehicle speed shift; shock load.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan roda berhenti 100% penuh sebelum berpindah maju-mundur (D↔R) atau masuk P. 2. Tunggu setengah detik hingga gigi terasa tersambung sebelum menekan gas.</p>
@@ -903,7 +903,7 @@
   <summary><h3>D. Praktik aman menarik beban (towing) dan melewati banjir</h3></summary>
   <p><strong>Catatan:</strong> Memahami dampak tambahan massa trailer pada suhu transmisi serta risiko air masuk ke gardan dan transmisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami dampak tambahan massa trailer pada suhu transmisi serta risiko air masuk ke gardan dan transmisi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memahami dampak tambahan massa trailer pada suhu transmisi serta risiko air masuk ke gardan dan transmisi.</p>
   <h4>Poin bahasan</h4><p>Saat menarik beban berat, gunakan gigi satu tingkat di bawah overdrive tertinggi agar torque converter mengunci penuh dan oli tidak mendidih. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Tow/haul mode; ATF cooler; water crossing breather check.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Matikan mode overdrive saat menanjak atau menarik beban berat. 2. Pasca melewati banjir tinggi, periksa kondisi oli gardan dan transmisi.</p>
@@ -916,7 +916,7 @@
   <summary><h3>E. Kebiasaan berhenti di lampu merah: D vs N pada mobil otomatis</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan trade-off antara pengurangan beban panas geser ringan di N dan penambahan siklus kerja aktuator kopling.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan trade-off antara pengurangan beban panas geser ringan di N dan penambahan siklus kerja aktuator kopling.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan trade-off antara pengurangan beban panas geser ringan di N dan penambahan siklus kerja aktuator kopling.</p>
   <h4>Poin bahasan</h4><p>Untuk berhenti singkat di bawah 20-30 detik tetap di D sambil menginjak rem adalah praktis; untuk berhenti lama beberapa menit di kemacetan panas, geser ke N dan tarik rem parkir. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Berhenti singkat vs berhenti lama; heat soak ATF.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan N + rem tangan saat berhenti lama di lampu merah panjang. 2. Jangan memindahkan D ke N saat mobil masih meluncur cepat di jalan raya.</p>
@@ -935,7 +935,7 @@
   <p><strong>Catatan:</strong> Menghitung koreksi rasio final drive agar akselerasi dan akurasi speedometer kembali normal setelah memasang ban off-road besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung koreksi rasio final drive agar akselerasi dan akurasi speedometer kembali normal setelah memasang ban off-road besar.</p>
-  <h4>Poin bahasan</h4><p>Jika ban diperbesar dari 29 inci menjadi 33 inci (+13,8%), rasio gardan harus diperbesar sekitar 13,8% (misal dari 3,73 ke 4,27 atau 4,30) agar torsi roda pulih. (Gillespie, 2021)</p>
+  <h4>Poin bahasan</h4><p>Jika ban diperbesar dari 29 inci menjadi 33 inci (+13,8%), rasio gardan harus diperbesar sekitar 13,8% (misal dari 3,73 ke 4,24 (dibulatkan ke rasio pasar 4,30)) agar torsi roda pulih. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>FDR_baru = FDR_lama × (D_ban_baru / D_ban_lama).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung rasio perubahan diameter ban. 2. Kalikan FDR lama dengan rasio tersebut. 3. Pilih rasio pasar terdekat (misal 4,10, 4,30, 4,56).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: naik ban dari 30 inci ke 35 inci dengan FDR awal 3,73 membutuhkan FDR_baru = 3,73 × (35/30) = 4,35 (pilih terdekat 4,30 atau 4,56). Hitung FDR_baru jika ban naik dari 28 inci ke 32 inci pada FDR awal 3,90.</p>
@@ -947,7 +947,7 @@
   <summary><h3>B. Kasus 2: Menghitung kemampuan tanjakan maksimum (gradeability)</h3></summary>
   <p><strong>Catatan:</strong> Menilai apakah gaya dorong roda di gigi 1 cukup untuk mendorong kendaraan bermuatan penuh di tanjakan curam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai apakah gaya dorong roda di gigi 1 cukup untuk mendorong kendaraan bermuatan penuh di tanjakan curam.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menilai apakah gaya dorong roda di gigi 1 cukup untuk mendorong kendaraan bermuatan penuh di tanjakan curam.</p>
   <h4>Poin bahasan</h4><p>Kendaraan mampu menanjak jika gaya traksi F_x di roda melampaui gaya gravitasi sejajar tanjakan (m × g × sin theta) ditambah hambatan gulir. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Grade (%) = tan(theta) × 100%; F_tanjak = m × g × sin(theta).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung F_x maksimum roda pada gigi 1. 2. Kurangi hambatan gulir. 3. Bandingkan terhadap gaya berat sejajar tanjakan.</p>
@@ -960,7 +960,7 @@
   <summary><h3>C. Kasus 3: Evaluasi efisiensi cruising rpm di jalan tol</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan putaran mesin pada 100 km/jam antara transmisi 4-percepatan tua dan 6/8-percepatan modern.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan putaran mesin pada 100 km/jam antara transmisi 4-percepatan tua dan 6/8-percepatan modern.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membandingkan putaran mesin pada 100 km/jam antara transmisi 4-percepatan tua dan 6/8-percepatan modern.</p>
   <h4>Poin bahasan</h4><p>Transmisi modern dengan rasio gigi atas lebih panjang menurunkan putaran mesin di tol dari ~3.000 rpm ke ~1.800 rpm sehingga suara kabin lebih senyap dan lebih irit. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>RPM = (v_kmh × i_trans × i_gardan × 1000) / (60 × Keliling_ban_m).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Masukkan v = 100 km/jam dan keliling ban 2,0 m. 2. Bandingkan RPM antara rasio total 3,6 dan rasio total 2,2.</p>
@@ -973,7 +973,7 @@
   <summary><h3>D. Kasus 4: Diagnosis selisih daya mesin (flywheel) vs dyno roda</h3></summary>
   <p><strong>Catatan:</strong> Membantu pembaca menafsirkan grafik dynamometer yang selalu terbaca lebih rendah dari brosur pabrikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membantu pembaca menafsirkan grafik dynamometer yang selalu terbaca lebih rendah dari brosur pabrikan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: membantu pembaca menafsirkan grafik dynamometer yang selalu terbaca lebih rendah dari brosur pabrikan.</p>
   <h4>Poin bahasan</h4><p>Pengurangan daya sebesar 10% hingga 18% adalah normal karena rugi gesekan transmisi, kopel, gardan, dan ban pada drum dyno. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Drivetrain loss (%) = [(HP_mesin - HP_roda) / HP_mesin] × 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jenis penggerak (FWD paling kecil rugi, AWD paling besar). 2. Bandingkan angka dyno terhadap rentang normal kelasnya.</p>
@@ -986,7 +986,7 @@
   <summary><h3>E. Kasus 5: Menentukan penyebab kerusakan kopling berulang</h3></summary>
   <p><strong>Catatan:</strong> Menyusun investigasi teknis bila pelat kopling baru selalu kembali aus atau bau dalam waktu kurang dari 20.000 km.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun investigasi teknis bila pelat kopling baru selalu kembali aus atau bau dalam waktu kurang dari 20.000 km.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menyusun investigasi teknis bila pelat kopling baru selalu kembali aus atau bau dalam waktu kurang dari 20.000 km.</p>
   <h4>Poin bahasan</h4><p>Akar masalah hampir selalu kombinasi kebiasaan pengendara (setengah kopling), kabel/aktuator tidak bebas (no free play), kebocoran oli, atau modifikasi torsi berlebih. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>RCA kopling berulang: Mekanik + Fluida + Operasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi permukaan aus (licin gosong vs berminyak vs pegas patah). 2. Wawancarai kondisi rute dan kebiasaan pengemudi. 3. Perbaiki akar masalah sebelum pasang baru.</p>
@@ -1017,7 +1017,7 @@
   <summary><h3>B. Memeriksa suhu operasi dengan termometer inframerah</h3></summary>
   <p><strong>Catatan:</strong> Menggunakan pemindaian suhu cepat pada casing transmisi, gardan, dan rumah bearing pasca-perjalanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan pemindaian suhu cepat pada casing transmisi, gardan, dan rumah bearing pasca-perjalanan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menggunakan pemindaian suhu cepat pada casing transmisi, gardan, dan rumah bearing pasca-perjalanan.</p>
   <h4>Poin bahasan</h4><p>Suhu permukaan casing gardan yang jauh lebih panas dibanding unit kembar sejenis menandakan masalah level oli rendah, bearing macet, atau preload terlalu rapat. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>IR thermal check; perbandingan antar-poros.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur suhu casing segera setelah unit berhenti kerja (tetap jaga jarak aman dari bagian berputar/knalpot). 2. Catat dan bandingkan terhadap garis dasar normal.</p>
@@ -1030,7 +1030,7 @@
   <summary><h3>C. Pengelolaan suku cadang dan mutu oli armada</h3></summary>
   <p><strong>Catatan:</strong> Mencegah salah isi oli atau pemasangan sil tiruan dengan kode warna tutup drum dan checklist verifikasi barang masuk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah salah isi oli atau pemasangan sil tiruan dengan kode warna tutup drum dan checklist verifikasi barang masuk.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mencegah salah isi oli atau pemasangan sil tiruan dengan kode warna tutup drum dan checklist verifikasi barang masuk.</p>
   <h4>Poin bahasan</h4><p>Banyak kerusakan transmisi armada berawal dari kesalahan mekanik baru mengambil oli dari jerigen tak berlabel. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Color-coded fluid labels; FIFO stok oli; suku cadang OEM/terpercaya.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Beri label besar jelas (misal ATF, CVTF, GL-4, GL-5) pada setiap pompa dan drum. 2. Simpan oli di tempat tertutup bebas masuknya air hujan.</p>
@@ -1043,7 +1043,7 @@
   <summary><h3>D. Pencatatan riwayat kerusakan dan MTBF komponen</h3></summary>
   <p><strong>Catatan:</strong> Mengukur ketahanan rata-rata antar-kegagalan (MTBF) untuk mengevaluasi mutu perbaikan dan merek suku cadang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengukur ketahanan rata-rata antar-kegagalan (MTBF) untuk mengevaluasi mutu perbaikan dan merek suku cadang.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengukur ketahanan rata-rata antar-kegagalan (MTBF) untuk mengevaluasi mutu perbaikan dan merek suku cadang.</p>
   <h4>Poin bahasan</h4><p>Dengan melacak jarak tempuh setiap penggantian kopling, U-joint, atau CVT, manajer armada dapat menemukan merek/rute paling bermasalah. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>MTBF = Mean Time/Distance Between Failures; data Work Order.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat odometer, kode komponen, penyebab ganti, dan merek pada sistem CMMS. 2. Tinjau komponen yang paling sering gagal setiap kuartal.</p>
@@ -1056,7 +1056,7 @@
   <summary><h3>E. Daftar periksa inspeksi pra-pembelian mobil bekas (drivetrain)</h3></summary>
   <p><strong>Catatan:</strong> Memberikan panduan ringkas bagi pembaca awam untuk memeriksa kesehatan transmisi dan gardan sebelum membeli kendaraan bekas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memberikan panduan ringkas bagi pembaca awam untuk memeriksa kesehatan transmisi dan gardan sebelum membeli kendaraan bekas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: memberikan panduan ringkas bagi pembaca awam untuk memeriksa kesehatan transmisi dan gardan sebelum membeli kendaraan bekas.</p>
   <h4>Poin bahasan</h4><p>Uji jalan dingin (saat mesin baru dinyalakan) sering paling jujur mengungkap gejala selip, jeda masuk D/R, atau bunyi gardan sebelum oli mengembang panas. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Cold shift test; cek dipstick oli; cek boot CV; cek bunyi belok penuh.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi warna/bau oli transmisi. 2. Uji pindah P-R-N-D saat dingin. 3. Uji belok penuh di ruang aman untuk mendeteksi bunyi klik CV joint.</p>
@@ -1087,7 +1087,7 @@
   <summary><h3>B. Pelumas e-Fluid khusus untuk motor dan gearbox EV</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan tuntutan baru oli reduksi EV terhadap kompatibilitas isolasi tembaga, pendinginan motor, dan viskositas sangat rendah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan tuntutan baru oli reduksi EV terhadap kompatibilitas isolasi tembaga, pendinginan motor, dan viskositas sangat rendah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan tuntutan baru oli reduksi EV terhadap kompatibilitas isolasi tembaga, pendinginan motor, dan viskositas sangat rendah.</p>
   <h4>Poin bahasan</h4><p>Pada beberapa desain e-Axle, oli mengalir langsung menyentuh lilitan tembaga motor sehingga harus menjaga kestabilan dielektrik sekaligus melumasi gigi kecepatan tinggi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>e-Fluid; dielectric compatibility; low-viscosity high-speed gear oil.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Wajib gunakan e-Fluid resmi sesuai spesifikasi kelistrikan pabrikan. 2. Jangan mengisi oli gardan GL-5 biasa ke unit motor-gearbox terintegrasi.</p>
@@ -1100,7 +1100,7 @@
   <summary><h3>C. Transmisi otomatis 8 hingga 10 percepatan dan efisiensi</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan alasan pabrikan mobil konvensional dan hibrida terus menambah tingkat gigi sebelum beralih penuh ke listrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan alasan pabrikan mobil konvensional dan hibrida terus menambah tingkat gigi sebelum beralih penuh ke listrik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menjelaskan alasan pabrikan mobil konvensional dan hibrida terus menambah tingkat gigi sebelum beralih penuh ke listrik.</p>
   <h4>Poin bahasan</h4><p>Langkah gigi yang rapat menjaga mesin selalu bekerja di zona efisiensi puncak sekaligus menghadirkan akselerasi awal sangat responsif dan rpm tol super rendah. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>8AT/9AT/10AT; wide ratio spread (~7 hingga 10×).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi manfaat efisiensi bahan bakar dan kelancaran perpindahan dibanding kerumitan komponen dan biaya perbaikan. 2. Perhatikan disiplin perawatan oli bersih.</p>
@@ -1113,7 +1113,7 @@
   <summary><h3>D. Teknologi penggerak independen 4-motor (in-wheel / quad-motor)</h3></summary>
   <p><strong>Catatan:</strong> Mengenal kendali torsi penuh di setiap sudut roda secara terpisah untuk traksi luar biasa dan gerak berputar di tempat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenal kendali torsi penuh di setiap sudut roda secara terpisah untuk traksi luar biasa dan gerak berputar di tempat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengenal kendali torsi penuh di setiap sudut roda secara terpisah untuk traksi luar biasa dan gerak berputar di tempat.</p>
   <h4>Poin bahasan</h4><p>Dengan satu motor di setiap roda, torque vectoring bekerja seinstan kilat tanpa satu pun diferensial mekanis, poros kopel, atau kopling gesek. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Quad-motor; in-wheel motor (tantangan unsprung mass!).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi kelebihan kendali traksi mutlak terhadap kenaikan bobot unsprung bila motor dipasang di dalam roda (rujuk Buku 75 Bab 1B).</p>
@@ -1126,7 +1126,7 @@
   <summary><h3>E. Diagnostik prediktif drivetrain berbasis sensor dan AI</h3></summary>
   <p><strong>Catatan:</strong> Melihat bagaimana analisis pola arus motor, tekanan hidrolik, dan getaran ECU mampu meramal keausan sebelum gagal total.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melihat bagaimana analisis pola arus motor, tekanan hidrolik, dan getaran ECU mampu meramal keausan sebelum gagal total.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: melihat bagaimana analisis pola arus motor, tekanan hidrolik, dan getaran ECU mampu meramal keausan sebelum gagal total.</p>
   <h4>Poin bahasan</h4><p>Peringatan dini saat profil tekanan perpindahan gigi mulai berubah beberapa persen memungkinkan perawatan terencana jauh sebelum kampas habis. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Connected powertrain telemetry; adaptive shift learning.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Manfaatkan data peringatan dini untuk memeriksa kondisi oli dan filter lebih cepat. 2. Tetap gabungkan data elektronik dengan pemeriksaan fisik nyata.</p>
@@ -1157,7 +1157,7 @@
   <summary><h3>B. Ringkasan rumus kunci transmisi dan drivetrain</h3></summary>
   <p><strong>Catatan:</strong> Menghimpun kembali rumus torsi roda, daya roda, kecepatan kendaraan, kapasitas kopling, crawl ratio, gradeability, frekuensi kopel, dan re-gearing.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghimpun kembali rumus torsi roda, daya roda, kecepatan kendaraan, kapasitas kopling, crawl ratio, gradeability, frekuensi kopel, dan re-gearing.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menghimpun kembali rumus torsi roda, daya roda, kecepatan kendaraan, kapasitas kopling, crawl ratio, gradeability, frekuensi kopel, dan re-gearing.</p>
   <h4>Poin bahasan</h4><p>Kumpulan persamaan dasar ini memungkinkan analisis kuantitatif cepat untuk berbagai skenario modifikasi dan performa kendaraan. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>T_roda; P_roda; v; T_c; crawl ratio; FDR_baru; f_kopel.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan seluruh satuan selaras sebelum menghitung. 2. Selalu periksa faktor efisiensi mekanis dan radius efektif ban dari Buku 76.</p>
@@ -1170,7 +1170,7 @@
   <summary><h3>C. Peta diagnosis cepat gejala drivetrain</h3></summary>
   <p><strong>Catatan:</strong> Menyandingkan keluhan utama (selip, flare/delay, shudder, klik belok, getar gas, whine gardan, clunk D-R) dengan komponen tersangka pertama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyandingkan keluhan utama (selip, flare/delay, shudder, klik belok, getar gas, whine gardan, clunk D-R) dengan komponen tersangka pertama.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menyandingkan keluhan utama (selip, flare/delay, shudder, klik belok, getar gas, whine gardan, clunk D-R) dengan komponen tersangka pertama.</p>
   <h4>Poin bahasan</h4><p>Pemeriksaan berurutan dari oli/boot/mount sederhana mencegah pembongkaran transmisi mahal yang tidak perlu. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Peta gejala → cek pertama paling murah.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari cek level/warna/bau oli, boot CV, mount, dan DTC. 2. Baru lanjut ke pembongkaran fisik bila penyebab luar tersingkir.</p>
@@ -1183,7 +1183,7 @@
   <summary><h3>D. Lima kebiasaan emas memperpanjang umur drivetrain</h3></summary>
   <p><strong>Catatan:</strong> Merangkum praktik sederhana harian bagi pemilik kendaraan: oli tepat waktu, rem parkir di tanjakan, berhenti penuh sebelum P/R, cek boot CV, dan hindari 4H di aspal kering.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum praktik sederhana harian bagi pemilik kendaraan: oli tepat waktu, rem parkir di tanjakan, berhenti penuh sebelum P/R, cek boot CV, dan hindari 4H di aspal kering.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: merangkum praktik sederhana harian bagi pemilik kendaraan: oli tepat waktu, rem parkir di tanjakan, berhenti penuh sebelum P/R, cek boot CV, dan hindari 4H di aspal kering.</p>
   <h4>Poin bahasan</h4><p>Lima kebiasaan berbiaya nol hingga rendah ini sanggup menyelamatkan biaya perbaikan transmisi puluhan juta rupiah. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>5 golden drivetrain care habits.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Terapkan kelima kebiasaan ini dan bagikan ke pengemudi armada maupun keluarga.</p>
@@ -1196,7 +1196,7 @@
   <summary><h3>E. Evaluasi integratif akhir Buku 77</h3></summary>
   <p><strong>Catatan:</strong> Menguji penguasaan pembaca dengan kasus diagnosis dan perhitungan terpadu dari kopling hingga ban penggerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji penguasaan pembaca dengan kasus diagnosis dan perhitungan terpadu dari kopling hingga ban penggerak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menguji penguasaan pembaca dengan kasus diagnosis dan perhitungan terpadu dari kopling hingga ban penggerak.</p>
   <h4>Poin bahasan</h4><p>Pembaca diharapkan mampu menelusuri aliran torsi, menghitung efek perubahan rasio/ban, dan memilih strategi diagnosis yang logis. (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Latihan sintesis akhir.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kebutuhan re-gearing saat ban diperbesar. 2. Bedakan penyebab getaran roda vs poros kopel. 3. Pilih langkah perawatan tepat untuk transmisi otomatis yang mulai bergetar halus.</p>
@@ -1227,7 +1227,7 @@
   <summary><h3>B. Daftar periksa pemeliharaan terpadu 10.000 km hingga 40.000 km</h3></summary>
   <p><strong>Catatan:</strong> Menggabungkan seluruh jadwal inspeksi kaki-kaki, rotasi/tekanan ban, boot CV, serta oli transmisi dan gardan dalam satu jadwal ringkas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggabungkan seluruh jadwal inspeksi kaki-kaki, rotasi/tekanan ban, boot CV, serta oli transmisi dan gardan dalam satu jadwal ringkas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menggabungkan seluruh jadwal inspeksi kaki-kaki, rotasi/tekanan ban, boot CV, serta oli transmisi dan gardan dalam satu jadwal ringkas.</p>
   <h4>Poin bahasan</h4><p>Satu jadwal perawatan preventif terpadu memudahkan pemilik kendaraan pribadi maupun manajer armada menjaga keselamatan dan efisiensi. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Jadwal berkala 1k/10k/20k/40k km (severe service).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat seluruh hasil inspeksi dan angka ukur pada satu buku servis terpadu. 2. Tangani temuan kecil sebelum merusak komponen pasangan.</p>
@@ -1240,7 +1240,7 @@
   <summary><h3>C. Rujukan lanjutan menuju powertrain hibrida dan listrik (Buku 24)</h3></summary>
   <p><strong>Catatan:</strong> Mengarahkan pembaca yang ingin mendalami konversi energi mesin, motor listrik, dan manajemen baterai ke buku terkait.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengarahkan pembaca yang ingin mendalami konversi energi mesin, motor listrik, dan manajemen baterai ke buku terkait.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengarahkan pembaca yang ingin mendalami konversi energi mesin, motor listrik, dan manajemen baterai ke buku terkait.</p>
   <h4>Poin bahasan</h4><p>Fokus Buku 77 berhenti pada mekanika penyaluran torsi; aspek termodinamika mesin, baterai, dan elektronika daya dibahas lebih dalam pada cabang Konversi Energi dan Bidang 04 Kelistrikan. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Rujukan lintas cabang: Buku 24 dan Bidang 04.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pemahaman reduksi gigi dan efisiensi drivetrain Buku 77 sebagai fondasi saat menghitung kebutuhan daya motor EV di buku lanjutan.</p>
@@ -1253,7 +1253,7 @@
   <summary><h3>D. Etika teknis, keselamatan jalan, dan tanggung jawab bengkel</h3></summary>
   <p><strong>Catatan:</strong> Menekankan bahwa setiap baut roda, sambungan kopel, dan spesifikasi oli menyangkut langsung keselamatan penumpang dan pengguna jalan lain.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menekankan bahwa setiap baut roda, sambungan kopel, dan spesifikasi oli menyangkut langsung keselamatan penumpang dan pengguna jalan lain.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: menekankan bahwa setiap baut roda, sambungan kopel, dan spesifikasi oli menyangkut langsung keselamatan penumpang dan pengguna jalan lain.</p>
   <h4>Poin bahasan</h4><p>Kejujuran diagnosis, kepatuhan pada kunci torsi, dan penolakan jalan pintas berbahaya merupakan inti profesionalisme insinyur dan teknisi otomotif. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Standar profesi otomotif; dokumentasi kerja.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Biasakan uji jalan verifikasi aman pasca-servis besar. 2. Edukasi pemilik kendaraan secara transparan mengenai risiko menunda perbaikan komponen kritis.</p>
@@ -1266,7 +1266,7 @@
   <summary><h3>E. Penutup dan rangkuman daftar pustaka seri</h3></summary>
   <p><strong>Catatan:</strong> Mengakhiri Buku 77 dengan rekomendasi referensi teknis otomotif klasik dan mutakhir untuk pendalaman lebih lanjut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengakhiri Buku 77 dengan rekomendasi referensi teknis otomotif klasik dan mutakhir untuk pendalaman lebih lanjut.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan dan memverifikasi pokok bahasan berikut: mengakhiri Buku 77 dengan rekomendasi referensi teknis otomotif klasik dan mutakhir untuk pendalaman lebih lanjut.</p>
   <h4>Poin bahasan</h4><p>Empat buku rujukan utama (Gillespie, Pacejka, Halderman, Reimpell et al.) menjadi pijakan kokoh bagi kajian dinamika kendaraan, ban, sasis, dan transmisi secara akademis maupun praktis. (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Daftar pustaka inti seri Buku 75-77.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih satu proyek inspeksi nyata pada kendaraan pribadi atau bengkel terdekat untuk mempraktikkan pemahaman ketiga buku secara langsung.</p>
@@ -1281,6 +1281,6 @@
 <ul>
 <li>Halderman, J. D. (2020). Automotive Technology: Principles, Diagnosis, and Service (6th ed.). Pearson. ISBN 978-0-13-525727-2.</li>
 <li>Gillespie, T. D. (2021). Fundamentals of Vehicle Dynamics (Revised Edition). SAE International. ISBN 978-1-4686-0176-3.</li>
-<li>Reimpell, J., Stoll, H., &amp; Betzler, J. W. (2001). The Automotive Chassis: Engineering Principles (2nd ed.). Butterworth-Heinemann. ISBN 0-7506-5054-0.</li>
-<li>Pacejka, H. B. (2012). Tire and Vehicle Dynamics (3rd ed.). Butterworth-Heinemann/Elsevier. ISBN 978-0-08-097016-5.</li>
+<li>Wong, J. Y. (2024). Terramechanics and Off-Road Vehicle Engineering: Terrain Behaviour and Off-Road Mobility (3rd ed.). Butterworth-Heinemann. ISBN 978-0-443-15614-4.</li>
+<li>Esposito, A. (2009). Fluid Power with Applications (7th ed.). Pearson. ISBN 978-0-13-513690-4.</li>
 </ul>
